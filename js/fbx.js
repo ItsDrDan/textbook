@@ -496,6 +496,8 @@ function fbxMount(root,items,opts){
   S.tries=2;finish(false)}
  /* Per-option feedback: optional q.x array, indexed like q.c (q.x[0] unused), explains why a distractor is wrong. */
  function whyNot(q,k){const x=q&&Array.isArray(q.x)?q.x[k]:null;return x?'<span class="fbx-why">'+x+'</span>':''}
+ /* pick = first choice picked in stored order (0 = the key); ver = wording fingerprint, same formula as Final Boss qver() */
+ function fbxVer(q){let h=2166136261>>>0;const t=String(q.q)+'|'+q.c.join('|');for(const ch of t){h^=ch.charCodeAt(0);h=Math.imul(h,16777619)>>>0}return h.toString(36)}
  function finish(solved){const q=S.q,t=tk(q),first=solved&&S.tries===0;S.done=true;
   root.querySelectorAll('.fbx-opt').forEach(b=>{b.disabled=true;if(+b.dataset.k===0){b.classList.add('right');b.classList.remove('sel')}});
   P.n++;const a=P.byT[t]||(P.byT[t]=[0,0]);a[1]++;
@@ -506,7 +508,7 @@ function fbxMount(root,items,opts){
   const wy=Array.isArray(q.x)?'<details class="fbx-whyall" open><summary>Why the other choices are wrong</summary><ul>'+S.order.filter(k=>k!==0&&q.x[k]).map(k=>'<li><b>'+'ABCD'[S.order.indexOf(k)]+(String(q.c[k]).startsWith('§')?'':' '+q.c[k])+'</b>'+((S.picks||[]).includes(k)?' <span class="fbx-pick">(your pick)</span>':'')+'<br>'+q.x[k]+'</li>').join('')+'</ul></details>':'';
   fb(solved?'good':'info',(first?'✅ <b>Correct!</b> <b>Why it’s right:</b> '+q.w:solved?'✅ <b>Got it on the second try.</b> <b>Why it’s right:</b> '+q.w+later:`👀 The answer is <b>${L}</b>${txt}. <b>Why:</b> ${q.w}${later}`)+wy);
   E('check').disabled=true;E('hintb').disabled=true;E('next').classList.add('go');buildSel();score();
-  try{if(opts.onAnswer)opts.onAnswer(q,first,{solved,revealed:!solved,tries:S.tries+(solved?1:0),hinted:S.hinted,review:S.again,topic:tname(t),topicId:t})}catch(e){console.error(e)}
+  try{if(opts.onAnswer)opts.onAnswer(q,first,{solved,revealed:!solved,tries:S.tries+(solved?1:0),hinted:S.hinted,review:S.again,topic:tname(t),topicId:t,pick:S.picks&&S.picks.length?S.picks[0]:first?0:'',ver:fbxVer(q)})}catch(e){console.error(e)}
   const f=E('fb'),r=f.getBoundingClientRect();if(r.bottom>innerHeight&&f.scrollIntoView)f.scrollIntoView({behavior:'smooth',block:'nearest'})}
  function hint(){if(S.done||!S.q||!S.q.h)return;S.hinted=true;const h=E('hint');h.innerHTML='💡 '+S.q.h;h.hidden=false;E('hintb').disabled=true}
  function next(){if(S.q&&!S.done){P.deck=P.deck.filter(id=>id!==S.q.id);P.deck.push(S.q.id)}show(pick());const r=root.getBoundingClientRect();if(r.top<0&&root.scrollIntoView)root.scrollIntoView({behavior:'smooth',block:'start'})}
