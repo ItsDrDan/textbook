@@ -29,7 +29,10 @@ const title=P.get('title'),kicker=P.get('kicker');
 if(title)$('#title').textContent=title;if(kicker)$('#kicker').textContent=kicker;
 const g=GAMES[P.get('game')];if(g){const a=$('#gameLink');a.href=g[1];a.textContent='Play '+g[0]+' ↗';a.hidden=false}
 document.title=(title||'Practice')+' — CHEM 3B';
-const track=(mode,topic,correct)=>{try{if(window.ddTrack)ddTrack({game:'textbook',course:'3B',mode,topic,correct:!!correct})}catch(e){}};
+const track=(mode,topic,correct,extra)=>{try{if(window.ddTrack)ddTrack(Object.assign({game:'textbook',course:'3B',mode,topic,correct:!!correct},extra||{}))}catch(e){}};
+/* which question: bank items send their bank id + first pick in the bank's stored order (right answer is stored first, key 0) + wording fingerprint;
+   reaction lab items send their template (rxn.<reaction>.<mode>) + an outcome bucket (ver 'out1': pick 0 right first try, 1 wrong) */
+const bankItem=(q,first,info)=>{try{return {item:q.id,pick:info&&(info.pick===0||info.pick>0)?info.pick:(first?0:null),key:0,ver:info&&info.ver||''}}catch(e){return {}}};
 const keyFull=P.get('key')||[...P.entries()].filter(([k])=>['t','ids','q','rxn','mode'].includes(k)).map(([k,v])=>k+'='+v).join('&');
 const keySuffix=keyFull.slice(0,80); /* kept as before: seeds the stable sample below */
 /* storage key: unchanged for suffixes up to 80 chars (keeps saved progress); longer ones get a hash so different widgets no longer collide */
@@ -58,7 +61,7 @@ async function bankMode(){
  if(!items.length){host.innerHTML='<div class="rl-card">No questions matched this widget. (Check the ?t= / ?ids= settings.)</div>';return}
  try{await fbxReady}catch(e){return loadFail(e)}
  host.innerHTML='';
- window.FBX.mount(host,items,{topics:TOPICS,storageKey:'tb-fbx-'+storeSuffix,onAnswer:(q,first,info)=>track('Try it (bank)',info.topic,first)});
+ window.FBX.mount(host,items,{topics:TOPICS,storageKey:'tb-fbx-'+storeSuffix,onAnswer:(q,first,info)=>track('Try it (bank)',info.topic,first,bankItem(q,first,info))});
  if(topics.length===1){const s=host.querySelector('.fbx-tsel');if(s)s.hidden=true}
 }
 function hash(s){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return h>>>0}
@@ -109,7 +112,7 @@ function rxnLab(){
   const ansTxt=S.q.comp?` The name is <b>${esc(S.q.comp.name)}</b>.`:'';
   fb(solved?'good':'info',(first?'✅ <b>Correct!</b> ':solved?'✅ <b>Got it.</b> ':'👀 <b>Here is the answer.</b>'+ansTxt+' '+(S.lastWhy?S.lastWhy+' ':''))+S.q.why);
   $('#rlRef').innerHTML=`<b>Reaction type:</b> ${esc(S.q.r.type)} (${esc(S.q.r.cls.toLowerCase())})`;
-  $('#rlCheck').disabled=true;$('#rlHint').disabled=true;$('#rlNext').classList.add('go');stats();track('Try it (reaction lab)',S.q.r.type,first)}
+  $('#rlCheck').disabled=true;$('#rlHint').disabled=true;$('#rlNext').classList.add('go');stats();track('Try it (reaction lab)',S.q.r.type,first,{item:'rxn.'+S.q.r.key+'.'+S.q.mode,pick:first?0:1,key:0,ver:'out1'})}
  function check(){if(S.done||!S.q)return;
   if(S.q.opts){if(S.sel==null){fb('bad','👆 Tap an answer first, then press Check.');return}
    if(S.q.opts[S.sel].ok)return finish(true);
