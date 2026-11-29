@@ -1,0 +1,347 @@
+{
+ "batch": "AZ",
+ "date": "2026-11-29",
+ "uploads": [],
+ "edits": {
+  "597058": [
+   {
+    "old": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp01_FunctionalGroups.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 1 &ndash; Functional Groups (PDF)</a></p>",
+    "new": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp01_FunctionalGroups.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 1 &ndash; Functional Groups (PDF)</a></p>\n<p style=\"font-size:0.95em;\"><strong>Virtual lab:</strong> <a href=\"https://itsdrdan.github.io/chem3blabs/labs/e01/\" target=\"_blank\" rel=\"noopener\">Experiment 1 &ndash; Functional Groups (simulation)</a></p>",
+    "count": 1,
+    "note": "In the Lab: virtual lab line for e01"
+   }
+  ],
+  "597065": [
+   {
+    "old": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp03_Hydrocarbons.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 3 &ndash; Hydrocarbons (PDF)</a></p>",
+    "new": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp03_Hydrocarbons.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 3 &ndash; Hydrocarbons (PDF)</a></p>\n<p style=\"font-size:0.95em;\"><strong>Virtual lab:</strong> <a href=\"https://itsdrdan.github.io/chem3blabs/labs/e03/\" target=\"_blank\" rel=\"noopener\">Experiment 3 &ndash; Hydrocarbons (simulation)</a></p>",
+    "count": 1,
+    "note": "In the Lab: virtual lab line for e03"
+   }
+  ],
+  "597068": [
+   {
+    "old": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp02_StructuresOfAlkanes.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 2 &ndash; Structures of Alkanes (PDF)</a></p>",
+    "new": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp02_StructuresOfAlkanes.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 2 &ndash; Structures of Alkanes (PDF)</a></p>\n<p style=\"font-size:0.95em;\"><strong>Virtual lab:</strong> <a href=\"https://itsdrdan.github.io/chem3blabs/labs/e02/\" target=\"_blank\" rel=\"noopener\">Experiment 2 &ndash; Structures of Alkanes (simulation)</a></p>",
+    "count": 1,
+    "note": "In the Lab: virtual lab line for e02"
+   }
+  ],
+  "597084": [
+   {
+    "old": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp03_Hydrocarbons.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 3 &ndash; Hydrocarbons (PDF)</a></p>",
+    "new": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp03_Hydrocarbons.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 3 &ndash; Hydrocarbons (PDF)</a></p>\n<p style=\"font-size:0.95em;\"><strong>Virtual lab:</strong> <a href=\"https://itsdrdan.github.io/chem3blabs/labs/e03/\" target=\"_blank\" rel=\"noopener\">Experiment 3 &ndash; Hydrocarbons (simulation)</a></p>",
+    "count": 1,
+    "note": "In the Lab: virtual lab line for e03"
+   }
+  ],
+  "597092": [
+   {
+    "old": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp04_AlcoholsPhenols.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 4 &ndash; Alcohols and Phenols (PDF)</a></p>",
+    "new": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp04_AlcoholsPhenols.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 4 &ndash; Alcohols and Phenols (PDF)</a></p>\n<p style=\"font-size:0.95em;\"><strong>Virtual lab:</strong> <a href=\"https://itsdrdan.github.io/chem3blabs/labs/e04/\" target=\"_blank\" rel=\"noopener\">Experiment 4 &ndash; Alcohols and Phenols (simulation)</a></p>",
+    "count": 1,
+    "note": "In the Lab: virtual lab line for e04"
+   }
+  ],
+  "597094": [
+   {
+    "old": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp04_AlcoholsPhenols.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 4 &ndash; Alcohols and Phenols (PDF)</a></p>",
+    "new": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp04_AlcoholsPhenols.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 4 &ndash; Alcohols and Phenols (PDF)</a></p>\n<p style=\"font-size:0.95em;\"><strong>Virtual lab:</strong> <a href=\"https://itsdrdan.github.io/chem3blabs/labs/e04/\" target=\"_blank\" rel=\"noopener\">Experiment 4 &ndash; Alcohols and Phenols (simulation)</a></p>",
+    "count": 1,
+    "note": "In the Lab: virtual lab line for e04"
+   }
+  ],
+  "597096": [
+   {
+    "old": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp04_AlcoholsPhenols.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 4 &ndash; Alcohols and Phenols (PDF)</a></p>",
+    "new": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp04_AlcoholsPhenols.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 4 &ndash; Alcohols and Phenols (PDF)</a></p>\n<p style=\"font-size:0.95em;\"><strong>Virtual lab:</strong> <a href=\"https://itsdrdan.github.io/chem3blabs/labs/e04/\" target=\"_blank\" rel=\"noopener\">Experiment 4 &ndash; Alcohols and Phenols (simulation)</a></p>",
+    "count": 1,
+    "note": "In the Lab: virtual lab line for e04"
+   }
+  ],
+  "597099": [
+   {
+    "old": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp04_AlcoholsPhenols.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 4 &ndash; Alcohols and Phenols (PDF)</a></p>",
+    "new": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp04_AlcoholsPhenols.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 4 &ndash; Alcohols and Phenols (PDF)</a></p>\n<p style=\"font-size:0.95em;\"><strong>Virtual lab:</strong> <a href=\"https://itsdrdan.github.io/chem3blabs/labs/e04/\" target=\"_blank\" rel=\"noopener\">Experiment 4 &ndash; Alcohols and Phenols (simulation)</a></p>",
+    "count": 1,
+    "note": "In the Lab: virtual lab line for e04"
+   }
+  ],
+  "597103": [
+   {
+    "old": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp05_AldehydesKetones.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 5 &ndash; Aldehydes and Ketones (PDF)</a></p>",
+    "new": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp05_AldehydesKetones.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 5 &ndash; Aldehydes and Ketones (PDF)</a></p>\n<p style=\"font-size:0.95em;\"><strong>Virtual lab:</strong> <a href=\"https://itsdrdan.github.io/chem3blabs/labs/e05/\" target=\"_blank\" rel=\"noopener\">Experiment 5 &ndash; Aldehydes and Ketones (simulation)</a></p>",
+    "count": 1,
+    "note": "In the Lab: virtual lab line for e05"
+   }
+  ],
+  "597105": [
+   {
+    "old": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp05_AldehydesKetones.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 5 &ndash; Aldehydes and Ketones (PDF)</a></p>",
+    "new": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp05_AldehydesKetones.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 5 &ndash; Aldehydes and Ketones (PDF)</a></p>\n<p style=\"font-size:0.95em;\"><strong>Virtual lab:</strong> <a href=\"https://itsdrdan.github.io/chem3blabs/labs/e05/\" target=\"_blank\" rel=\"noopener\">Experiment 5 &ndash; Aldehydes and Ketones (simulation)</a></p>",
+    "count": 1,
+    "note": "In the Lab: virtual lab line for e05"
+   }
+  ],
+  "597106": [
+   {
+    "old": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Workshop_Chirality.pdf\" target=\"_blank\" rel=\"noopener\">Workshop: Chirality Stations (PDF)</a></p>",
+    "new": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Workshop_Chirality.pdf\" target=\"_blank\" rel=\"noopener\">Workshop: Chirality Stations (PDF)</a></p>\n<p style=\"font-size:0.95em;\"><strong>Virtual lab:</strong> <a href=\"https://itsdrdan.github.io/chem3blabs/labs/wchir/\" target=\"_blank\" rel=\"noopener\">Workshop: Chirality Stations (simulation)</a></p>",
+    "count": 1,
+    "note": "In the Lab: virtual lab line for wchir"
+   }
+  ],
+  "597112": [
+   {
+    "old": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp06_CarboxylicAcidsEsters.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 6 &ndash; Carboxylic Acids and Esters (PDF)</a></p>",
+    "new": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp06_CarboxylicAcidsEsters.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 6 &ndash; Carboxylic Acids and Esters (PDF)</a></p>\n<p style=\"font-size:0.95em;\"><strong>Virtual lab:</strong> <a href=\"https://itsdrdan.github.io/chem3blabs/labs/e06/\" target=\"_blank\" rel=\"noopener\">Experiment 6 &ndash; Carboxylic Acids and Esters (simulation)</a></p>",
+    "count": 1,
+    "note": "In the Lab: virtual lab line for e06"
+   }
+  ],
+  "597114": [
+   {
+    "old": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp06_CarboxylicAcidsEsters.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 6 &ndash; Carboxylic Acids and Esters (PDF)</a></p>",
+    "new": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp06_CarboxylicAcidsEsters.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 6 &ndash; Carboxylic Acids and Esters (PDF)</a></p>\n<p style=\"font-size:0.95em;\"><strong>Virtual lab:</strong> <a href=\"https://itsdrdan.github.io/chem3blabs/labs/e06/\" target=\"_blank\" rel=\"noopener\">Experiment 6 &ndash; Carboxylic Acids and Esters (simulation)</a></p>",
+    "count": 1,
+    "note": "In the Lab: virtual lab line for e06"
+   }
+  ],
+  "597115": [
+   {
+    "old": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp10_Aspirin.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 10 &ndash; Aspirin and Analgesics (PDF)</a></p>",
+    "new": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp10_Aspirin.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 10 &ndash; Aspirin and Analgesics (PDF)</a></p>\n<p style=\"font-size:0.95em;\"><strong>Virtual lab:</strong> <a href=\"https://itsdrdan.github.io/chem3blabs/labs/e10/\" target=\"_blank\" rel=\"noopener\">Experiment 10 &ndash; Aspirin and Analgesics (simulation)</a></p>",
+    "count": 1,
+    "note": "In the Lab: virtual lab line for e10"
+   }
+  ],
+  "597116": [
+   {
+    "old": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp06_CarboxylicAcidsEsters.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 6 &ndash; Carboxylic Acids and Esters (PDF)</a></p>",
+    "new": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp06_CarboxylicAcidsEsters.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 6 &ndash; Carboxylic Acids and Esters (PDF)</a></p>\n<p style=\"font-size:0.95em;\"><strong>Virtual lab:</strong> <a href=\"https://itsdrdan.github.io/chem3blabs/labs/e06/\" target=\"_blank\" rel=\"noopener\">Experiment 6 &ndash; Carboxylic Acids and Esters (simulation)</a></p>",
+    "count": 1,
+    "note": "In the Lab: virtual lab line for e06"
+   }
+  ],
+  "597123": [
+   {
+    "old": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp07_AminesAmides.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 7 &ndash; Amines and Amides (PDF)</a></p>",
+    "new": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp07_AminesAmides.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 7 &ndash; Amines and Amides (PDF)</a></p>\n<p style=\"font-size:0.95em;\"><strong>Virtual lab:</strong> <a href=\"https://itsdrdan.github.io/chem3blabs/labs/e07/\" target=\"_blank\" rel=\"noopener\">Experiment 7 &ndash; Amines and Amides (simulation)</a></p>",
+    "count": 1,
+    "note": "In the Lab: virtual lab line for e07"
+   }
+  ],
+  "597127": [
+   {
+    "old": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp07_AminesAmides.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 7 &ndash; Amines and Amides (PDF)</a></p>",
+    "new": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp07_AminesAmides.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 7 &ndash; Amines and Amides (PDF)</a></p>\n<p style=\"font-size:0.95em;\"><strong>Virtual lab:</strong> <a href=\"https://itsdrdan.github.io/chem3blabs/labs/e07/\" target=\"_blank\" rel=\"noopener\">Experiment 7 &ndash; Amines and Amides (simulation)</a></p>",
+    "count": 1,
+    "note": "In the Lab: virtual lab line for e07"
+   }
+  ],
+  "597137": [
+   {
+    "old": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Workshop_Carbohydrates.pdf\" target=\"_blank\" rel=\"noopener\">Workshop &ndash; Types of Carbohydrates (PDF)</a></p>",
+    "new": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Workshop_Carbohydrates.pdf\" target=\"_blank\" rel=\"noopener\">Workshop &ndash; Types of Carbohydrates (PDF)</a></p>\n<p style=\"font-size:0.95em;\"><strong>Virtual lab:</strong> <a href=\"https://itsdrdan.github.io/chem3blabs/labs/wcarb/\" target=\"_blank\" rel=\"noopener\">Workshop &ndash; Types of Carbohydrates (simulation)</a></p>",
+    "count": 1,
+    "note": "In the Lab: virtual lab line for wcarb"
+   }
+  ],
+  "597138": [
+   {
+    "old": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp08_TestsForCarbohydrates.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 8 &ndash; Tests for Carbohydrates (PDF)</a></p>",
+    "new": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp08_TestsForCarbohydrates.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 8 &ndash; Tests for Carbohydrates (PDF)</a></p>\n<p style=\"font-size:0.95em;\"><strong>Virtual lab:</strong> <a href=\"https://itsdrdan.github.io/chem3blabs/labs/e08/\" target=\"_blank\" rel=\"noopener\">Experiment 8 &ndash; Tests for Carbohydrates (simulation)</a></p>",
+    "count": 1,
+    "note": "In the Lab: virtual lab line for e08"
+   }
+  ],
+  "597140": [
+   {
+    "old": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp08_TestsForCarbohydrates.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 8 &ndash; Tests for Carbohydrates (PDF)</a></p>",
+    "new": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp08_TestsForCarbohydrates.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 8 &ndash; Tests for Carbohydrates (PDF)</a></p>\n<p style=\"font-size:0.95em;\"><strong>Virtual lab:</strong> <a href=\"https://itsdrdan.github.io/chem3blabs/labs/e08/\" target=\"_blank\" rel=\"noopener\">Experiment 8 &ndash; Tests for Carbohydrates (simulation)</a></p>",
+    "count": 1,
+    "note": "In the Lab: virtual lab line for e08"
+   }
+  ],
+  "597145": [
+   {
+    "old": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp09_Lipids.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 9 &ndash; Lipids (PDF)</a></p>",
+    "new": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp09_Lipids.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 9 &ndash; Lipids (PDF)</a></p>\n<p style=\"font-size:0.95em;\"><strong>Virtual lab:</strong> <a href=\"https://itsdrdan.github.io/chem3blabs/labs/e09/\" target=\"_blank\" rel=\"noopener\">Experiment 9 &ndash; Lipids (simulation)</a></p>",
+    "count": 1,
+    "note": "In the Lab: virtual lab line for e09"
+   }
+  ],
+  "597156": [
+   {
+    "old": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp11_AminoAcids.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 11 &ndash; Amino Acids (PDF)</a>; <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp12_PeptidesProteins.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 12 &ndash; Peptides and Proteins (PDF)</a></p>",
+    "new": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp11_AminoAcids.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 11 &ndash; Amino Acids (PDF)</a>; <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp12_PeptidesProteins.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 12 &ndash; Peptides and Proteins (PDF)</a></p>\n<p style=\"font-size:0.95em;\"><strong>Virtual lab:</strong> <a href=\"https://itsdrdan.github.io/chem3blabs/labs/e11/\" target=\"_blank\" rel=\"noopener\">Experiment 11 &ndash; Amino Acids (simulation)</a>; <a href=\"https://itsdrdan.github.io/chem3blabs/labs/e12/\" target=\"_blank\" rel=\"noopener\">Experiment 12 &ndash; Peptides and Proteins (simulation)</a></p>",
+    "count": 1,
+    "note": "In the Lab: virtual lab line for e11, e12"
+   }
+  ],
+  "597163": [
+   {
+    "old": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp12_PeptidesProteins.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 12 &ndash; Peptides and Proteins (PDF)</a></p>",
+    "new": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp12_PeptidesProteins.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 12 &ndash; Peptides and Proteins (PDF)</a></p>\n<p style=\"font-size:0.95em;\"><strong>Virtual lab:</strong> <a href=\"https://itsdrdan.github.io/chem3blabs/labs/e12/\" target=\"_blank\" rel=\"noopener\">Experiment 12 &ndash; Peptides and Proteins (simulation)</a></p>",
+    "count": 1,
+    "note": "In the Lab: virtual lab line for e12"
+   }
+  ],
+  "597168": [
+   {
+    "old": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp13_Enzymes.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 13 &ndash; Enzymes (PDF)</a></p>",
+    "new": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp13_Enzymes.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 13 &ndash; Enzymes (PDF)</a></p>\n<p style=\"font-size:0.95em;\"><strong>Virtual lab:</strong> <a href=\"https://itsdrdan.github.io/chem3blabs/labs/e13/\" target=\"_blank\" rel=\"noopener\">Experiment 13 &ndash; Enzymes (simulation)</a></p>",
+    "count": 1,
+    "note": "In the Lab: virtual lab line for e13"
+   }
+  ],
+  "597170": [
+   {
+    "old": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp14_Vitamins.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 14 &ndash; Vitamins (PDF)</a></p>",
+    "new": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp14_Vitamins.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 14 &ndash; Vitamins (PDF)</a></p>\n<p style=\"font-size:0.95em;\"><strong>Virtual lab:</strong> <a href=\"https://itsdrdan.github.io/chem3blabs/labs/e14/\" target=\"_blank\" rel=\"noopener\">Experiment 14 &ndash; Vitamins (simulation)</a></p>",
+    "count": 1,
+    "note": "In the Lab: virtual lab line for e14"
+   }
+  ],
+  "597177": [
+   {
+    "old": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp15_NucleicAcids.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 15 &ndash; Nucleic Acids and DNA Extraction (PDF)</a></p>",
+    "new": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp15_NucleicAcids.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 15 &ndash; Nucleic Acids and DNA Extraction (PDF)</a></p>\n<p style=\"font-size:0.95em;\"><strong>Virtual lab:</strong> <a href=\"https://itsdrdan.github.io/chem3blabs/labs/e15/\" target=\"_blank\" rel=\"noopener\">Experiment 15 &ndash; Nucleic Acids and DNA Extraction (simulation)</a></p>",
+    "count": 1,
+    "note": "In the Lab: virtual lab line for e15"
+   }
+  ],
+  "597191": [
+   {
+    "old": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp08_TestsForCarbohydrates.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 8 &ndash; Tests for Carbohydrates (PDF)</a>; <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp13_Enzymes.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 13 &ndash; Enzymes (PDF)</a></p>",
+    "new": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp08_TestsForCarbohydrates.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 8 &ndash; Tests for Carbohydrates (PDF)</a>; <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp13_Enzymes.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 13 &ndash; Enzymes (PDF)</a></p>\n<p style=\"font-size:0.95em;\"><strong>Virtual lab:</strong> <a href=\"https://itsdrdan.github.io/chem3blabs/labs/e08/\" target=\"_blank\" rel=\"noopener\">Experiment 8 &ndash; Tests for Carbohydrates (simulation)</a>; <a href=\"https://itsdrdan.github.io/chem3blabs/labs/e13/\" target=\"_blank\" rel=\"noopener\">Experiment 13 &ndash; Enzymes (simulation)</a></p>",
+    "count": 1,
+    "note": "In the Lab: virtual lab line for e08, e13"
+   }
+  ],
+  "597215": [
+   {
+    "old": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp12_PeptidesProteins.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 12 &ndash; Peptides and Proteins (PDF)</a></p>",
+    "new": "<p style=\"font-size:0.95em;\"><strong>Lab manual:</strong> <a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp12_PeptidesProteins.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 12 &ndash; Peptides and Proteins (PDF)</a></p>\n<p style=\"font-size:0.95em;\"><strong>Virtual lab:</strong> <a href=\"https://itsdrdan.github.io/chem3blabs/labs/e12/\" target=\"_blank\" rel=\"noopener\">Experiment 12 &ndash; Peptides and Proteins (simulation)</a></p>",
+    "count": 1,
+    "note": "In the Lab: virtual lab line for e12"
+   }
+  ],
+  "597272": [
+   {
+    "old": "Each chapter&rsquo;s &ldquo;In the Lab&rdquo; boxes connect the reading to those experiments; the table lists the sections whose boxes point to each one.</p>",
+    "new": "Each chapter&rsquo;s &ldquo;In the Lab&rdquo; boxes connect the reading to those experiments; the table lists the sections whose boxes point to each one. Every experiment and workshop is also an interactive simulation in the <a href=\"https://itsdrdan.github.io/chem3blabs/\" target=\"_blank\" rel=\"noopener\">CHEM 3B Virtual Lab Hub</a>, for practice before lab or a make-up.</p>",
+    "count": 1,
+    "note": "Alignment: Virtual Lab Hub sentence"
+   },
+   {
+    "old": "<thead><tr><th>Lab manual (PDF)</th><th>Book sections</th></tr></thead>",
+    "new": "<thead><tr><th>Lab manual (PDF)</th><th>Book sections</th><th>Virtual lab</th></tr></thead>",
+    "count": 1,
+    "note": "Alignment: Virtual lab column head"
+   },
+   {
+    "old": "<tr><td data-th=\"Lab manual\"><a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp01_FunctionalGroups.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 1 &ndash; Functional Groups</a></td><td data-th=\"Book sections\"><a href=\"/@go/page/597058\">1.5</a></td></tr>",
+    "new": "<tr><td data-th=\"Lab manual\"><a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp01_FunctionalGroups.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 1 &ndash; Functional Groups</a></td><td data-th=\"Book sections\"><a href=\"/@go/page/597058\">1.5</a></td><td data-th=\"Virtual lab\"><a href=\"https://itsdrdan.github.io/chem3blabs/labs/e01/\" target=\"_blank\" rel=\"noopener\">Open</a></td></tr>",
+    "count": 1,
+    "note": "Alignment row Exp01_FunctionalGroups"
+   },
+   {
+    "old": "<tr><td data-th=\"Lab manual\"><a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp02_StructuresOfAlkanes.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 2 &ndash; Structures of Alkanes</a></td><td data-th=\"Book sections\"><a href=\"/@go/page/597068\">2.4</a></td></tr>",
+    "new": "<tr><td data-th=\"Lab manual\"><a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp02_StructuresOfAlkanes.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 2 &ndash; Structures of Alkanes</a></td><td data-th=\"Book sections\"><a href=\"/@go/page/597068\">2.4</a></td><td data-th=\"Virtual lab\"><a href=\"https://itsdrdan.github.io/chem3blabs/labs/e02/\" target=\"_blank\" rel=\"noopener\">Open</a></td></tr>",
+    "count": 1,
+    "note": "Alignment row Exp02_StructuresOfAlkanes"
+   },
+   {
+    "old": "<tr><td data-th=\"Lab manual\"><a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp03_Hydrocarbons.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 3 &ndash; Hydrocarbons</a></td><td data-th=\"Book sections\"><a href=\"/@go/page/597065\">2.1</a>, <a href=\"/@go/page/597081\">3.4</a>, <a href=\"/@go/page/597084\">3.7</a></td></tr>",
+    "new": "<tr><td data-th=\"Lab manual\"><a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp03_Hydrocarbons.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 3 &ndash; Hydrocarbons</a></td><td data-th=\"Book sections\"><a href=\"/@go/page/597065\">2.1</a>, <a href=\"/@go/page/597081\">3.4</a>, <a href=\"/@go/page/597084\">3.7</a></td><td data-th=\"Virtual lab\"><a href=\"https://itsdrdan.github.io/chem3blabs/labs/e03/\" target=\"_blank\" rel=\"noopener\">Open</a></td></tr>",
+    "count": 1,
+    "note": "Alignment row Exp03_Hydrocarbons"
+   },
+   {
+    "old": "<tr><td data-th=\"Lab manual\"><a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp04_AlcoholsPhenols.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 4 &ndash; Alcohols and Phenols</a></td><td data-th=\"Book sections\"><a href=\"/@go/page/597092\">4.3</a>, <a href=\"/@go/page/597094\">4.5</a>, <a href=\"/@go/page/597096\">4.7</a>, <a href=\"/@go/page/597099\">4.10</a></td></tr>",
+    "new": "<tr><td data-th=\"Lab manual\"><a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp04_AlcoholsPhenols.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 4 &ndash; Alcohols and Phenols</a></td><td data-th=\"Book sections\"><a href=\"/@go/page/597092\">4.3</a>, <a href=\"/@go/page/597094\">4.5</a>, <a href=\"/@go/page/597096\">4.7</a>, <a href=\"/@go/page/597099\">4.10</a></td><td data-th=\"Virtual lab\"><a href=\"https://itsdrdan.github.io/chem3blabs/labs/e04/\" target=\"_blank\" rel=\"noopener\">Open</a></td></tr>",
+    "count": 1,
+    "note": "Alignment row Exp04_AlcoholsPhenols"
+   },
+   {
+    "old": "<tr><td data-th=\"Lab manual\"><a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp05_AldehydesKetones.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 5 &ndash; Aldehydes and Ketones</a></td><td data-th=\"Book sections\"><a href=\"/@go/page/597103\">5.2</a>, <a href=\"/@go/page/597105\">5.4</a></td></tr>",
+    "new": "<tr><td data-th=\"Lab manual\"><a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp05_AldehydesKetones.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 5 &ndash; Aldehydes and Ketones</a></td><td data-th=\"Book sections\"><a href=\"/@go/page/597103\">5.2</a>, <a href=\"/@go/page/597105\">5.4</a></td><td data-th=\"Virtual lab\"><a href=\"https://itsdrdan.github.io/chem3blabs/labs/e05/\" target=\"_blank\" rel=\"noopener\">Open</a></td></tr>",
+    "count": 1,
+    "note": "Alignment row Exp05_AldehydesKetones"
+   },
+   {
+    "old": "<tr><td data-th=\"Lab manual\"><a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp06_CarboxylicAcidsEsters.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 6 &ndash; Carboxylic Acids and Esters</a></td><td data-th=\"Book sections\"><a href=\"/@go/page/597112\">6.4</a>, <a href=\"/@go/page/597114\">6.6</a>, <a href=\"/@go/page/597115\">6.7</a>, <a href=\"/@go/page/597116\">6.8</a></td></tr>",
+    "new": "<tr><td data-th=\"Lab manual\"><a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp06_CarboxylicAcidsEsters.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 6 &ndash; Carboxylic Acids and Esters</a></td><td data-th=\"Book sections\"><a href=\"/@go/page/597112\">6.4</a>, <a href=\"/@go/page/597114\">6.6</a>, <a href=\"/@go/page/597115\">6.7</a>, <a href=\"/@go/page/597116\">6.8</a></td><td data-th=\"Virtual lab\"><a href=\"https://itsdrdan.github.io/chem3blabs/labs/e06/\" target=\"_blank\" rel=\"noopener\">Open</a></td></tr>",
+    "count": 1,
+    "note": "Alignment row Exp06_CarboxylicAcidsEsters"
+   },
+   {
+    "old": "<tr><td data-th=\"Lab manual\"><a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp07_AminesAmides.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 7 &ndash; Amines and Amides</a></td><td data-th=\"Book sections\"><a href=\"/@go/page/597123\">7.3</a>, <a href=\"/@go/page/597127\">7.7</a></td></tr>",
+    "new": "<tr><td data-th=\"Lab manual\"><a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp07_AminesAmides.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 7 &ndash; Amines and Amides</a></td><td data-th=\"Book sections\"><a href=\"/@go/page/597123\">7.3</a>, <a href=\"/@go/page/597127\">7.7</a></td><td data-th=\"Virtual lab\"><a href=\"https://itsdrdan.github.io/chem3blabs/labs/e07/\" target=\"_blank\" rel=\"noopener\">Open</a></td></tr>",
+    "count": 1,
+    "note": "Alignment row Exp07_AminesAmides"
+   },
+   {
+    "old": "<tr><td data-th=\"Lab manual\"><a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp08_TestsForCarbohydrates.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 8 &ndash; Tests for Carbohydrates</a></td><td data-th=\"Book sections\"><a href=\"/@go/page/597138\">8.5</a>, <a href=\"/@go/page/597140\">8.7</a>, <a href=\"/@go/page/597191\">13.3</a></td></tr>",
+    "new": "<tr><td data-th=\"Lab manual\"><a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp08_TestsForCarbohydrates.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 8 &ndash; Tests for Carbohydrates</a></td><td data-th=\"Book sections\"><a href=\"/@go/page/597138\">8.5</a>, <a href=\"/@go/page/597140\">8.7</a>, <a href=\"/@go/page/597191\">13.3</a></td><td data-th=\"Virtual lab\"><a href=\"https://itsdrdan.github.io/chem3blabs/labs/e08/\" target=\"_blank\" rel=\"noopener\">Open</a></td></tr>",
+    "count": 1,
+    "note": "Alignment row Exp08_TestsForCarbohydrates"
+   },
+   {
+    "old": "<tr><td data-th=\"Lab manual\"><a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp09_Lipids.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 9 &ndash; Lipids</a></td><td data-th=\"Book sections\"><a href=\"/@go/page/597145\">9.2</a></td></tr>",
+    "new": "<tr><td data-th=\"Lab manual\"><a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp09_Lipids.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 9 &ndash; Lipids</a></td><td data-th=\"Book sections\"><a href=\"/@go/page/597145\">9.2</a></td><td data-th=\"Virtual lab\"><a href=\"https://itsdrdan.github.io/chem3blabs/labs/e09/\" target=\"_blank\" rel=\"noopener\">Open</a></td></tr>",
+    "count": 1,
+    "note": "Alignment row Exp09_Lipids"
+   },
+   {
+    "old": "<tr><td data-th=\"Lab manual\"><a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp10_Aspirin.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 10 &ndash; Aspirin and Analgesics</a></td><td data-th=\"Book sections\"><a href=\"/@go/page/597115\">6.7</a></td></tr>",
+    "new": "<tr><td data-th=\"Lab manual\"><a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp10_Aspirin.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 10 &ndash; Aspirin and Analgesics</a></td><td data-th=\"Book sections\"><a href=\"/@go/page/597115\">6.7</a></td><td data-th=\"Virtual lab\"><a href=\"https://itsdrdan.github.io/chem3blabs/labs/e10/\" target=\"_blank\" rel=\"noopener\">Open</a></td></tr>",
+    "count": 1,
+    "note": "Alignment row Exp10_Aspirin"
+   },
+   {
+    "old": "<tr><td data-th=\"Lab manual\"><a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp11_AminoAcids.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 11 &ndash; Amino Acids</a></td><td data-th=\"Book sections\"><a href=\"/@go/page/597156\">10.3</a></td></tr>",
+    "new": "<tr><td data-th=\"Lab manual\"><a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp11_AminoAcids.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 11 &ndash; Amino Acids</a></td><td data-th=\"Book sections\"><a href=\"/@go/page/597156\">10.3</a></td><td data-th=\"Virtual lab\"><a href=\"https://itsdrdan.github.io/chem3blabs/labs/e11/\" target=\"_blank\" rel=\"noopener\">Open</a></td></tr>",
+    "count": 1,
+    "note": "Alignment row Exp11_AminoAcids"
+   },
+   {
+    "old": "<tr><td data-th=\"Lab manual\"><a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp12_PeptidesProteins.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 12 &ndash; Peptides and Proteins</a></td><td data-th=\"Book sections\"><a href=\"/@go/page/597156\">10.3</a>, <a href=\"/@go/page/597163\">10.10</a>, <a href=\"/@go/page/597215\">15.7</a></td></tr>",
+    "new": "<tr><td data-th=\"Lab manual\"><a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp12_PeptidesProteins.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 12 &ndash; Peptides and Proteins</a></td><td data-th=\"Book sections\"><a href=\"/@go/page/597156\">10.3</a>, <a href=\"/@go/page/597163\">10.10</a>, <a href=\"/@go/page/597215\">15.7</a></td><td data-th=\"Virtual lab\"><a href=\"https://itsdrdan.github.io/chem3blabs/labs/e12/\" target=\"_blank\" rel=\"noopener\">Open</a></td></tr>",
+    "count": 1,
+    "note": "Alignment row Exp12_PeptidesProteins"
+   },
+   {
+    "old": "<tr><td data-th=\"Lab manual\"><a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp13_Enzymes.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 13 &ndash; Enzymes</a></td><td data-th=\"Book sections\"><a href=\"/@go/page/597168\">11.3</a>, <a href=\"/@go/page/597191\">13.3</a></td></tr>",
+    "new": "<tr><td data-th=\"Lab manual\"><a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp13_Enzymes.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 13 &ndash; Enzymes</a></td><td data-th=\"Book sections\"><a href=\"/@go/page/597168\">11.3</a>, <a href=\"/@go/page/597191\">13.3</a></td><td data-th=\"Virtual lab\"><a href=\"https://itsdrdan.github.io/chem3blabs/labs/e13/\" target=\"_blank\" rel=\"noopener\">Open</a></td></tr>",
+    "count": 1,
+    "note": "Alignment row Exp13_Enzymes"
+   },
+   {
+    "old": "<tr><td data-th=\"Lab manual\"><a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp14_Vitamins.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 14 &ndash; Vitamins</a></td><td data-th=\"Book sections\"><a href=\"/@go/page/597170\">11.5</a></td></tr>",
+    "new": "<tr><td data-th=\"Lab manual\"><a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp14_Vitamins.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 14 &ndash; Vitamins</a></td><td data-th=\"Book sections\"><a href=\"/@go/page/597170\">11.5</a></td><td data-th=\"Virtual lab\"><a href=\"https://itsdrdan.github.io/chem3blabs/labs/e14/\" target=\"_blank\" rel=\"noopener\">Open</a></td></tr>",
+    "count": 1,
+    "note": "Alignment row Exp14_Vitamins"
+   },
+   {
+    "old": "<tr><td data-th=\"Lab manual\"><a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp15_NucleicAcids.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 15 &ndash; Nucleic Acids and DNA Extraction</a></td><td data-th=\"Book sections\"><a href=\"/@go/page/597177\">12.3</a></td></tr>",
+    "new": "<tr><td data-th=\"Lab manual\"><a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp15_NucleicAcids.pdf\" target=\"_blank\" rel=\"noopener\">Experiment 15 &ndash; Nucleic Acids and DNA Extraction</a></td><td data-th=\"Book sections\"><a href=\"/@go/page/597177\">12.3</a></td><td data-th=\"Virtual lab\"><a href=\"https://itsdrdan.github.io/chem3blabs/labs/e15/\" target=\"_blank\" rel=\"noopener\">Open</a></td></tr>",
+    "count": 1,
+    "note": "Alignment row Exp15_NucleicAcids"
+   },
+   {
+    "old": "<tr><td data-th=\"Lab manual\"><a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Workshop_Chirality.pdf\" target=\"_blank\" rel=\"noopener\">Workshop: Chirality Stations</a></td><td data-th=\"Book sections\"><a href=\"/@go/page/597106\">5.5</a></td></tr>",
+    "new": "<tr><td data-th=\"Lab manual\"><a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Workshop_Chirality.pdf\" target=\"_blank\" rel=\"noopener\">Workshop: Chirality Stations</a></td><td data-th=\"Book sections\"><a href=\"/@go/page/597106\">5.5</a></td><td data-th=\"Virtual lab\"><a href=\"https://itsdrdan.github.io/chem3blabs/labs/wchir/\" target=\"_blank\" rel=\"noopener\">Open</a></td></tr>",
+    "count": 1,
+    "note": "Alignment row Workshop_Chirality"
+   },
+   {
+    "old": "<tr><td data-th=\"Lab manual\"><a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Workshop_Carbohydrates.pdf\" target=\"_blank\" rel=\"noopener\">Workshop: Types of Carbohydrates</a></td><td data-th=\"Book sections\"><a href=\"/@go/page/597137\">8.4</a></td></tr>",
+    "new": "<tr><td data-th=\"Lab manual\"><a href=\"https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Workshop_Carbohydrates.pdf\" target=\"_blank\" rel=\"noopener\">Workshop: Types of Carbohydrates</a></td><td data-th=\"Book sections\"><a href=\"/@go/page/597137\">8.4</a></td><td data-th=\"Virtual lab\"><a href=\"https://itsdrdan.github.io/chem3blabs/labs/wcarb/\" target=\"_blank\" rel=\"noopener\">Open</a></td></tr>",
+    "count": 1,
+    "note": "Alignment row Workshop_Carbohydrates"
+   }
+  ]
+ }
+}
