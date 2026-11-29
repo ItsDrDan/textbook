@@ -1,6 +1,6 @@
 # Batch BA review (2026-11-29): front matter and print QR for the virtual labs
 
-**Not published.** Branch `content/2026-11-29-batchBA`. Built by `tools/batchBA_build.py` from `pages/live` (the batch AZ state).
+**Published 2026-11-29** (all 31 pages read back identical). Branch `content/2026-11-29-batchBA`. Built by `tools/batchBA_build.py` from `pages/live` (the batch AZ state).
 34 edits on 31 pages; 17 new short links (`t/vl*.html`) and QR images (`qr/vl*.svg`).
 
 Decisions used (author, 2026-11-29): the Virtual Lab Hub is CC BY 4.0; the review copy stays version 1.3 with a dated update line.
