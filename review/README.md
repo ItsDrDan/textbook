@@ -14,4 +14,4 @@ Everything needed to (1) get the book approved by the FCC Chemistry Department a
 
 Numbers come from the live book on 2026-11-20 (`pages/live/`, `audit/FINAL_VERIFICATION_2026-11-20.md`, `adapt/README.md`), updated 2026-11-29 for the virtual labs (batches AZ and BA). Recount before reusing them after big changes.
 
-**Check before sending:** the item marked [confirm] (the current ADAPT question total). The COR's textbook clause was checked against `3B COR.pdf` on 2026-11-29 and is quoted in the summary.
+**Checked 2026-11-29:** the COR's textbook clause (quoted from `3B COR.pdf`) and the ADAPT total (1,109, read live). No [confirm] items are left in the packet.
