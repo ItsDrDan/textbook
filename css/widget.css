@@ -96,7 +96,7 @@ html,body{margin:0;background:var(--bg,#f5f6fb);color:var(--ink,#1f2a44);font-fa
 .rl-ref b{color:var(--ink)}
 .fbx .fbx-tsel[hidden]{display:none}
 /* keyboard focus (fallback in case the shared brand stylesheet does not load) */
-.fbx .fbx-opt:focus-visible,.rl-opt:focus-visible,.fbx .fbx-btn:focus-visible,.rl-btn:focus-visible{outline:3px solid #9fb0ff;outline-offset:2px}
+.fbx .fbx-opt:focus-visible,.rl-opt:focus-visible,.fbx .fbx-btn:focus-visible,.rl-btn:focus-visible{outline:3px solid #3b5bdb;outline-offset:2px}
 /* Wide frames (laptop and desktop textbook pages): the card fills the box instead of floating in gray (2026-11-14).
    Phones and narrow frames are unchanged. Text and drawings keep their size: scaling them up (tested at 1.05-1.2x on all
    120 Try It sets) pushed the Check button below the box on 4-21 more sets. Skipped when the host resizes the frame to fit
