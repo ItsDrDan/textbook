@@ -51,7 +51,7 @@ Rate each criterion 1–5 (5 = excellent, 3 = adequate, 1 = not usable) for the 
 | 5 | Consistency | Terms and conventions ([H]/[O], 2.5/1.5 ATP, enzyme classes, acid-strength ranking, naming) are the same throughout and match how we teach. | | |
 | 6 | Modularity | Sections can be assigned on their own or in a different order without confusing students. | | |
 | 7 | Organization and flow | Topics build in a logical order; prerequisites (Chapter 1 review, functional groups) come before they are needed; cross-references point to the right sections. | | |
-| 8 | Interface | Pages, figures, tables, Answer buttons, Try It boxes, game labs and videos work and are easy to use, on a phone and in the PDF. | | |
+| 8 | Interface | Pages, figures, tables, Answer buttons, Try It boxes, game labs, virtual labs and videos work and are easy to use, on a phone and in the PDF. | | |
 | 9 | Grammar and mechanics | No spelling, grammar or formatting errors that distract. | | |
 | 10 | Cultural relevance and inclusion | Examples, names and contexts are inclusive and respectful; nothing is insensitive or offensive. | | |
 
