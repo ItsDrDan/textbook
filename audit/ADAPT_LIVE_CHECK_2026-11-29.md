@@ -21,7 +21,7 @@ Read live through the ADAPT API (`/api/assignments/{id}/questions/summary`, assi
 | fb-3B-0182, 0186, 0278, 0958, 0155, 0156, 0162, 0117 | Scenario lead-in added to the stem (co-author's "prominent scenario" rule) | Live versions correct |
 | fb-3B-0170, 0274 | Feedback or one distractor reworded | Minor |
 
-**Fix:** update these 15 in place with the documented PATCH recipe (`adapt/README.md`, "automatically update"). That needs your go-ahead, since it changes live homework.
+**Done 2026-11-29** (his "Yes, update all 15"): all 15 updated in place and read back identical to the bank; see `adapt/README.md`.
 
 ## In the bank but not in ADAPT: 79 items
 
