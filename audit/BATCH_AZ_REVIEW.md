@@ -1,6 +1,6 @@
 # Batch AZ review (2026-11-29): virtual labs in the book
 
-**What:** 47 edits on 29 pages. Not published yet.
+**What:** 47 edits on 29 pages. PUBLISHED 2026-11-29 from the signed-in LibreTexts tab: all 47 old texts found exactly once beforehand; all 29 live pages match the built versions (SHA-256) afterward.
 
 1. **In the Lab boxes (28 pages):** under each box's existing "Lab manual:" line, a new line
    **Virtual lab:** *Experiment N – Title (simulation)*, linking to itsdrdan.github.io/chem3blabs/labs/<id>/ (opens in a new tab).
