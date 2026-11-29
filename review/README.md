@@ -1,4 +1,4 @@
-# Review and OER listing packet: CHEM 3B (2026-11-20)
+# Review and OER listing packet: CHEM 3B (updated 2026-11-29)
 
 Everything needed to (1) get the book approved by the FCC Chemistry Department as the CHEM 3B OER, (2) collect structured faculty reviews, and (3) list the book in OER catalogs once it is approved. Same structure as the CHEM 3A packet (`github/CHEM3Atextbook/review/`).
 
@@ -12,6 +12,6 @@ Everything needed to (1) get the book approved by the FCC Chemistry Department a
 
 **Honesty rule:** the book has had the author's review and internal QA passes (accuracy, sources, accessibility), not an independent peer review. Do not call it peer reviewed until reviews from this packet (or from the Open Textbook Library) exist. Once they do, record the reviewers under "Reviews, errata and acknowledgments" in About This Book and in the listing.
 
-Numbers come from the live book on 2026-11-20 (`pages/live/`, `audit/FINAL_VERIFICATION_2026-11-20.md`, `adapt/README.md`). Recount before reusing them after big changes.
+Numbers come from the live book on 2026-11-20 (`pages/live/`, `audit/FINAL_VERIFICATION_2026-11-20.md`, `adapt/README.md`), updated 2026-11-29 for the virtual labs (batches AZ and BA). Recount before reusing them after big changes.
 
-**Check before sending:** the items marked [confirm] in the files (the COR's textbook clause and ADAPT totals).
+**Check before sending:** the item marked [confirm] (the current ADAPT question total). The COR's textbook clause was checked against `3B COR.pdf` on 2026-11-29 and is quoted in the summary.
