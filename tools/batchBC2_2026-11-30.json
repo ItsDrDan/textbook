@@ -1,0 +1,51 @@
+{
+ "batch": "BC2",
+ "date": "2026-11-30",
+ "uploads": [],
+ "edits": {
+  "597179": [
+   {
+    "old": "<div class=\"showprint\" style=\"font-size:0.9em;overflow:hidden;margin:0.2em 0 0.4em;\"><img src=\"https://itsdrdan.github.io/textbook/qr/yt5bLEDd-PSTQ.svg\" alt=\"QR code for youtu.be/5bLEDd-PSTQ\" width=\"60\" height=\"60\" style=\"float:right;width:60px;height:60px;margin:0 0 4px 12px;\" /><p>Video: scan the QR code or go to <strong>youtu.be/5bLEDd-PSTQ</strong>.</p></div>",
+    "new": "",
+    "count": 1,
+    "note": "video 5bLEDd-PSTQ: LibreTexts prints its own placeholder+QR here (widget or in a figure); drop the duplicate QR line"
+   }
+  ],
+  "597200": [
+   {
+    "old": "<div class=\"showprint\" style=\"font-size:0.9em;overflow:hidden;margin:0.2em 0 0.4em;\"><img src=\"https://itsdrdan.github.io/textbook/qr/yt8Kn6BVGqKd8.svg\" alt=\"QR code for youtu.be/8Kn6BVGqKd8\" width=\"60\" height=\"60\" style=\"float:right;width:60px;height:60px;margin:0 0 4px 12px;\" /><p>Video: scan the QR code or go to <strong>youtu.be/8Kn6BVGqKd8</strong>.</p></div>",
+    "new": "",
+    "count": 1,
+    "note": "video 8Kn6BVGqKd8: LibreTexts prints its own placeholder+QR here (widget or in a figure); drop the duplicate QR line"
+   }
+  ],
+  "597201": [
+   {
+    "old": "<div class=\"showprint\" style=\"font-size:0.9em;overflow:hidden;margin:0.2em 0 0.4em;\"><img src=\"https://itsdrdan.github.io/textbook/qr/ytF6vQKrRjQcQ.svg\" alt=\"QR code for youtu.be/F6vQKrRjQcQ\" width=\"60\" height=\"60\" style=\"float:right;width:60px;height:60px;margin:0 0 4px 12px;\" /><p>Video: scan the QR code or go to <strong>youtu.be/F6vQKrRjQcQ</strong>.</p></div>",
+    "new": "",
+    "count": 1,
+    "note": "video F6vQKrRjQcQ: LibreTexts prints its own placeholder+QR here (widget or in a figure); drop the duplicate QR line"
+   },
+   {
+    "old": "<div class=\"showprint\" style=\"font-size:0.9em;overflow:hidden;margin:0.2em 0 0.4em;\"><img src=\"https://itsdrdan.github.io/textbook/qr/ytxbJ0nbzt5Kw.svg\" alt=\"QR code for youtu.be/xbJ0nbzt5Kw\" width=\"60\" height=\"60\" style=\"float:right;width:60px;height:60px;margin:0 0 4px 12px;\" /><p>Video: scan the QR code or go to <strong>youtu.be/xbJ0nbzt5Kw</strong>.</p></div>",
+    "new": "",
+    "count": 1,
+    "note": "video xbJ0nbzt5Kw: LibreTexts prints its own placeholder+QR here (widget or in a figure); drop the duplicate QR line"
+   }
+  ],
+  "597209": [
+   {
+    "old": "<div class=\"showprint\" style=\"font-size:0.9em;overflow:hidden;margin:0.2em 0 0.4em;\"><img src=\"https://itsdrdan.github.io/textbook/qr/yt2QllhjZWnnw.svg\" alt=\"QR code for youtu.be/2QllhjZWnnw\" width=\"60\" height=\"60\" style=\"float:right;width:60px;height:60px;margin:0 0 4px 12px;\" /><p>Video: scan the QR code or go to <strong>youtu.be/2QllhjZWnnw</strong>.</p></div>",
+    "new": "",
+    "count": 1,
+    "note": "video 2QllhjZWnnw: LibreTexts prints its own placeholder+QR here (widget or in a figure); drop the duplicate QR line"
+   },
+   {
+    "old": "<div class=\"showprint\" style=\"font-size:0.9em;overflow:hidden;margin:0.2em 0 0.4em;\"><img src=\"https://itsdrdan.github.io/textbook/qr/ytD--AtATgfyM.svg\" alt=\"QR code for youtu.be/D--AtATgfyM\" width=\"60\" height=\"60\" style=\"float:right;width:60px;height:60px;margin:0 0 4px 12px;\" /><p>Video: scan the QR code or go to <strong>youtu.be/D--AtATgfyM</strong>.</p></div>",
+    "new": "",
+    "count": 1,
+    "note": "video D--AtATgfyM: LibreTexts prints its own placeholder+QR here (widget or in a figure); drop the duplicate QR line"
+   }
+  ]
+ }
+}
