@@ -738,3 +738,8 @@ Published on LibreTexts (18 pages, 117 replacements; `tools/pka_removal_fixes_20
   - Full-book recompile started for the space measurement.
   - **Recompile 2026-11-30 10:53:** 1,406 → 1,386 pages. Short pages before a pushed figure or box: 69 → 48, and the blank space they leave: about 21 → 13 pages. 72 of 78 videos print the QR line instead of the placeholder, and In the Lab QR codes sit at the top right (pp. 35, 139 viewed).
   - **Batch BC2 (same day):** LibreTexts still prints its own placeholder for its video widgets and for videos inside a `<figure>` (597179, 597200, 597201 ×2, 597209 ×2), whatever the hiding class. The duplicate QR line was removed from those 6 (`tools/batchBC2_*`), and the placeholder keeps its own QR. All 4 pages read back identical, and `pages/live` is synced.
+  - **Refresh (2026-11-30, instructor: "Yes, refresh all three"):**
+    - About This Book (597270): "last updated November 30" and a November 30 update entry for the print changes. Read back identical.
+    - Review packet: 201 pages, a 1,386-page PDF, Key Terms, How to Use, the ACR, honest caption counts (69 of 75 uploaded), and the Nov 29 rescan. Open items now list captions and animated figures.
+    - Chapter PDFs: recut from the 11:38 compile (`~/Downloads/CHEM3B-Full-2026-11-30d.pdf`, 1,386 pp). `tools/cut_chapter_pdfs.py` now reads the ranges from the PDF's bookmarks. The verify script found all 1,386 pages identical in text and pixels, tags kept, 0 bad links, 0 problems. Manifest `tools/chapter_pdfs_2026-11-30.json`; landing page ranges, sizes and date updated.
+    - BC2 confirmed in print: 72 video QR lines plus 6 LibreTexts placeholders, with no video printed twice.

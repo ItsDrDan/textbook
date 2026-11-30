@@ -3,7 +3,14 @@ import sys,os,json,time,pikepdf,fitz,pypdf
 from pikepdf import Name,Array,Dictionary,OutlineItem
 sys.setrecursionlimit(20000)
 FULL,OLD,OUT=sys.argv[1:4]; only=sys.argv[4:] 
-F=[('00_FrontMatter',1,24),('Ch01_BondingReview',25,147),('Ch02_AlkanesAndCycloalkanes',148,226),('Ch03_AlkenesAlkynesAndAromaticCompounds',227,306),('Ch04_AlcoholsPhenolsEthersAndThiols',307,393),('Ch05_AldehydesAndKetones',394,469),('Ch06_CarboxylicAcidsAndEsters',470,547),('Ch07_AminesAndAmides',548,634),('Ch08_Carbohydrates',635,717),('Ch09_Lipids',718,800),('Ch10_AminoAcidsAndProteins',801,892),('Ch11_EnzymesAndVitamins',893,970),('Ch12_NucleicAcidsAndProteinSynthesis',971,1066),('Ch13_CarbohydrateMetabolism',1067,1179),('Ch14_MetabolismAndEnergyProduction',1180,1252),('Ch15_MetabolismOfLipidsAndProteins',1253,1342),('16_BackMatter',1343,1378)]
+NAMES=['00_FrontMatter','Ch01_BondingReview','Ch02_AlkanesAndCycloalkanes','Ch03_AlkenesAlkynesAndAromaticCompounds','Ch04_AlcoholsPhenolsEthersAndThiols','Ch05_AldehydesAndKetones','Ch06_CarboxylicAcidsAndEsters','Ch07_AminesAndAmides','Ch08_Carbohydrates','Ch09_Lipids','Ch10_AminoAcidsAndProteins','Ch11_EnzymesAndVitamins','Ch12_NucleicAcidsAndProteinSynthesis','Ch13_CarbohydrateMetabolism','Ch14_MetabolismAndEnergyProduction','Ch15_MetabolismOfLipidsAndProteins','16_BackMatter']
+# Ranges come from the PDF's own top-level bookmarks (chapter n starts at "n: ...", back matter at "Index"), so a new compile needs no edits here.
+def _ranges(path):
+    D=fitz.open(path); top=[(t,p) for l,t,p in D.get_toc() if l==1]
+    st=[next(p for t,p in top if t.startswith(f'{n}: ')) for n in range(1,16)]+[next(p for t,p in top if t=='Index')]
+    edges=[1]+st+[D.page_count+1]
+    return [(NAMES[k],edges[k],edges[k+1]-1) for k in range(17)]
+F=_ranges(FULL)
 TOC=fitz.open(FULL).get_toc()
 def og(o): return o.objgen
 def names(node,out):

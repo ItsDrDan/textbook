@@ -1,0 +1,138 @@
+{
+ "00_FrontMatter": {
+  "first": 1,
+  "last": 32,
+  "pages": 32,
+  "bytes": 435791,
+  "internal_links": 6,
+  "links_removed": 188
+ },
+ "Ch01_BondingReview": {
+  "first": 33,
+  "last": 153,
+  "pages": 121,
+  "bytes": 2924396,
+  "internal_links": 11,
+  "links_removed": 0
+ },
+ "Ch02_AlkanesAndCycloalkanes": {
+  "first": 154,
+  "last": 233,
+  "pages": 80,
+  "bytes": 1505014,
+  "internal_links": 12,
+  "links_removed": 0
+ },
+ "Ch03_AlkenesAlkynesAndAromaticCompounds": {
+  "first": 234,
+  "last": 314,
+  "pages": 81,
+  "bytes": 1761307,
+  "internal_links": 11,
+  "links_removed": 0
+ },
+ "Ch04_AlcoholsPhenolsEthersAndThiols": {
+  "first": 315,
+  "last": 402,
+  "pages": 88,
+  "bytes": 1806336,
+  "internal_links": 13,
+  "links_removed": 0
+ },
+ "Ch05_AldehydesAndKetones": {
+  "first": 403,
+  "last": 479,
+  "pages": 77,
+  "bytes": 1380058,
+  "internal_links": 8,
+  "links_removed": 0
+ },
+ "Ch06_CarboxylicAcidsAndEsters": {
+  "first": 480,
+  "last": 558,
+  "pages": 79,
+  "bytes": 1503948,
+  "internal_links": 13,
+  "links_removed": 0
+ },
+ "Ch07_AminesAndAmides": {
+  "first": 559,
+  "last": 645,
+  "pages": 87,
+  "bytes": 1514538,
+  "internal_links": 14,
+  "links_removed": 0
+ },
+ "Ch08_Carbohydrates": {
+  "first": 646,
+  "last": 727,
+  "pages": 82,
+  "bytes": 2002235,
+  "internal_links": 10,
+  "links_removed": 0
+ },
+ "Ch09_Lipids": {
+  "first": 728,
+  "last": 809,
+  "pages": 82,
+  "bytes": 1851279,
+  "internal_links": 9,
+  "links_removed": 0
+ },
+ "Ch10_AminoAcidsAndProteins": {
+  "first": 810,
+  "last": 902,
+  "pages": 93,
+  "bytes": 2582925,
+  "internal_links": 13,
+  "links_removed": 0
+ },
+ "Ch11_EnzymesAndVitamins": {
+  "first": 903,
+  "last": 982,
+  "pages": 80,
+  "bytes": 1344341,
+  "internal_links": 10,
+  "links_removed": 0
+ },
+ "Ch12_NucleicAcidsAndProteinSynthesis": {
+  "first": 983,
+  "last": 1076,
+  "pages": 94,
+  "bytes": 2804794,
+  "internal_links": 12,
+  "links_removed": 0
+ },
+ "Ch13_CarbohydrateMetabolism": {
+  "first": 1077,
+  "last": 1189,
+  "pages": 113,
+  "bytes": 1827569,
+  "internal_links": 12,
+  "links_removed": 0
+ },
+ "Ch14_MetabolismAndEnergyProduction": {
+  "first": 1190,
+  "last": 1260,
+  "pages": 71,
+  "bytes": 1593432,
+  "internal_links": 8,
+  "links_removed": 0
+ },
+ "Ch15_MetabolismOfLipidsAndProteins": {
+  "first": 1261,
+  "last": 1350,
+  "pages": 90,
+  "bytes": 1785614,
+  "internal_links": 14,
+  "links_removed": 0
+ },
+ "16_BackMatter": {
+  "first": 1351,
+  "last": 1386,
+  "pages": 36,
+  "bytes": 474167,
+  "internal_links": 3,
+  "links_removed": 668
+ }
+}
