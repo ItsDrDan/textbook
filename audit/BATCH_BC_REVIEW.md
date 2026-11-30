@@ -1,6 +1,6 @@
 # Batch BC review (2026-11-30): print space use
 
-**Not published, except the 8.3 test page (597136, live 2026-11-30).** Branch `content/2026-11-30-batchBC-print`. Built by `tools/batchBC_build.py`: 256 edits on 120 pages, all print-only (the screen view does not change). From the Nov 30 full-PDF check: `audit/pdf_spacing_2026-11-30/FINDINGS.md`.
+**Published 2026-11-30** (8.3 first as a test, then the other 119 pages; PR #118). Branch `content/2026-11-30-batchBC-print`. Built by `tools/batchBC_build.py`: 256 edits on 120 pages, all print-only (the screen view does not change). From the Nov 30 full-PDF check: `audit/pdf_spacing_2026-11-30/FINDINGS.md`.
 
 ## A. Figures that leave the bottom of a page blank (90 pages)
 
