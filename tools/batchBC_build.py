@@ -100,7 +100,8 @@ for p in ids:
 # ---------- 1. figures + page print style (last on the page) ----------
 FIG_RULE = ('figure { float: top unless-fit; } '
             'div[class^="box"] figure, section[class^="box"] figure, li figure, td figure, details figure, .showprint figure { float: none; } ')
-ROW = 'figure.dd-row img { display: inline-block !important; vertical-align: top; max-width: 32% !important; height: auto; margin: 0 0.3%; } '
+ROW = ('figure.dd-row { float: none !important; } figure.dd-row td { border: 0 !important; background: none !important; } '
+       'figure.dd-row img { width: auto !important; height: auto !important; max-width: 100% !important; max-height: 1.9in !important; } ')
 VID = '.hideprint.dd-vid { display: none !important; } '
 
 
@@ -119,10 +120,18 @@ def fig_outside_box(t):
     return False
 
 
-# 8.3: three photos side by side
+# 8.3: three photos side by side. In LibreTexts' PDF they printed stacked down a page; a CSS row (inline-block, then
+# flex) did not hold in Prince (single-page compiles 2026-11-30), so the photos sit in a one-row layout table (screen too:
+# same three-across look), and this figure is kept out of the top-float.
 p83 = '597136'
-old83 = '<figure><img alt="Photograph of a bunch of red grapes'
-e(p83, old83, '<figure class="dd-row"><img alt="Photograph of a bunch of red grapes', '8.3 Figure 1: three photos in one row in print')
+m83 = re.search(r'<figure>(<img alt="Photograph of a bunch of red grapes.*?)\s*<figcaption>', cur(p83), re.S)
+imgs83 = re.findall(r'<img [^>]*/>', m83.group(1))
+assert len(imgs83) == 3
+cells = ''.join('<td style="width:%s;text-align:center;vertical-align:top;border:0;padding:0 0.3em;">%s</td>'
+                % (w, re.sub(r'style="max-width:\d+%;height:auto;"', 'style="max-width:100%;height:auto;"', im))
+                for w, im in zip(('31%', '36%', '31%'), imgs83))
+e(p83, '<figure>' + m83.group(1), '<figure class="dd-row"><table role="presentation" style="width:100%;border:0;border-collapse:collapse;margin:0 auto;"><tr>'
+  + cells + '</tr></table>', '8.3 Figure 1: three photos in a one-row layout table')
 
 nfig = 0
 for p in ids:

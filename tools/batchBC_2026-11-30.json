@@ -1351,14 +1351,14 @@
   ],
   "597136": [
    {
-    "old": "<figure><img alt=\"Photograph of a bunch of red grapes",
-    "new": "<figure class=\"dd-row\"><img alt=\"Photograph of a bunch of red grapes",
+    "old": "<figure><img alt=\"Photograph of a bunch of red grapes on the vine; grapes are rich in glucose.\" width=\"170\" style=\"max-width:31%;height:auto;\" src=\"/@api/deki/files/512653/pd-grapes.jpg\" fileid=\"512653\" /> <img alt=\"Photograph of black-and-white Holstein dairy cows; galactose is part of lactose, the sugar in milk.\" width=\"250\" style=\"max-width:36%;height:auto;\" src=\"/@api/deki/files/512654/pd-holstein-cows.jpg\" fileid=\"512654\" /> <img alt=\"Photograph of honey dripping from a spoon; honey is rich in fructose.\" width=\"170\" style=\"max-width:31%;height:auto;\" src=\"/@api/deki/files/512650/pd-honey.jpg\" fileid=\"512650\" />",
+    "new": "<figure class=\"dd-row\"><table role=\"presentation\" style=\"width:100%;border:0;border-collapse:collapse;margin:0 auto;\"><tr><td style=\"width:31%;text-align:center;vertical-align:top;border:0;padding:0 0.3em;\"><img alt=\"Photograph of a bunch of red grapes on the vine; grapes are rich in glucose.\" width=\"170\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512653/pd-grapes.jpg\" fileid=\"512653\" /></td><td style=\"width:36%;text-align:center;vertical-align:top;border:0;padding:0 0.3em;\"><img alt=\"Photograph of black-and-white Holstein dairy cows; galactose is part of lactose, the sugar in milk.\" width=\"250\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512654/pd-holstein-cows.jpg\" fileid=\"512654\" /></td><td style=\"width:31%;text-align:center;vertical-align:top;border:0;padding:0 0.3em;\"><img alt=\"Photograph of honey dripping from a spoon; honey is rich in fructose.\" width=\"170\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512650/pd-honey.jpg\" fileid=\"512650\" /></td></tr></table>",
     "count": 1,
-    "note": "8.3 Figure 1: three photos in one row in print"
+    "note": "8.3 Figure 1: three photos in a one-row layout table"
    },
    {
     "old": "is smaller than the mmol/L value, you divided when you should have multiplied.</p></div></div>\n</div></div>\n</div></div>",
-    "new": "is smaller than the mmol/L value, you divided when you should have multiplied.</p></div></div>\n</div></div>\n</div></div>\n<style type=\"text/css\">@media print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } figure.dd-row img { display: inline-block !important; vertical-align: top; max-width: 32% !important; height: auto; margin: 0 0.3%; } }</style>",
+    "new": "is smaller than the mmol/L value, you divided when you should have multiplied.</p></div></div>\n</div></div>\n</div></div>\n<style type=\"text/css\">@media print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } figure.dd-row { float: none !important; } figure.dd-row td { border: 0 !important; background: none !important; } figure.dd-row img { width: auto !important; height: auto !important; max-width: 100% !important; max-height: 1.9in !important; } }</style>",
     "count": 1,
     "note": "print style (figures / videos), last on the page"
    }

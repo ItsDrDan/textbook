@@ -1,6 +1,6 @@
 # Batch BC review (2026-11-30): print space use
 
-**Not published.** Branch `content/2026-11-30-batchBC-print`. Built by `tools/batchBC_build.py`: 256 edits on 120 pages, all print-only (the screen view does not change). From the Nov 30 full-PDF check: `audit/pdf_spacing_2026-11-30/FINDINGS.md`.
+**Not published, except the 8.3 test page (597136, live 2026-11-30).** Branch `content/2026-11-30-batchBC-print`. Built by `tools/batchBC_build.py`: 256 edits on 120 pages, all print-only (the screen view does not change). From the Nov 30 full-PDF check: `audit/pdf_spacing_2026-11-30/FINDINGS.md`.
 
 ## A. Figures that leave the bottom of a page blank (90 pages)
 
@@ -9,7 +9,7 @@
 - This is the same rule the CHEM 3A book has used since November 19. It was confirmed in that book's PDF (Full (36)).
 - Figures inside boxes, lists, tables and Hint/Answer blocks stay in place.
 - **Trade-off:** a moved figure can print a few lines after the sentence that mentions it. Every figure is numbered, so the reference still works.
-- **8.3 Important Hexoses:** the three food photos (grapes, cows, honey) print in one row instead of stacked down a whole page.
+- **8.3 Important Hexoses:** the three food photos (grapes, cows, honey) print in one row instead of stacked down a whole page. They now sit in a one-row layout table, which also shows them three across on screen, as before.
 
 ## B. Video boxes (78 embeds, 75 videos, 52 pages)
 
@@ -30,7 +30,15 @@
 - The style text contains no Glossary term (the 3A book's glossary script broke a style that contained "solid").
 - Print-mode render in Chromium of 8.3 (597136), 4.x In the Lab (597099) and 12.x Videos (597179): the layout is as intended.
 
+## 8.3 test (2026-11-30, single-page compiles of 597136)
+
+1. **Figure rule only:** works. The photo figure moved to the top of page 2, and page 1 filled with text: 7 pages became 6. The CSS row rule (inline-block) did not hold, and the photos still printed stacked.
+2. **Flex row:** worse. The floated figure shrank to a narrow column and squeezed the photos. Dropped.
+3. **Layout table, figure kept out of the float:** works. The photos print in one row under the opening paragraph, and 8.3 is 6 pages. On screen the photos are three across, as before.
+
+LibreTexts moves the page's final style inside the last section div and adds `/*<![CDATA[*/` markers. The rule still applies. `pages/live/597136.html` is not yet synced; the full publish must skip 8.3's edits, which are already live, and sync it from the live read-back.
+
 ## Not checked (needs LibreTexts)
 
 - `float: top unless-fit` works only in LibreTexts' PDF engine (Prince). Chromium ignores it.
-- Plan: publish one page first (8.3, 597136), compile that page alone, then publish the rest and recompile the full book.
+- Next: publish the other 119 pages, merge the branch first so the 75 `qr/yt*.svg` images are live, and recompile the full book.
