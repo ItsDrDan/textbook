@@ -736,3 +736,5 @@ Published on LibreTexts (18 pages, 117 replacements; `tools/pka_removal_fixes_20
   - LibreTexts wraps the final style in `/*<![CDATA[*/ … /*]]>*/` and on some pages moves it inside the last closing divs. Every edit's new text was present in the read-back.
   - `pages/live` synced for all 120 pages by rebuilding that rewrite locally and matching each read-back SHA-256.
   - Full-book recompile started for the space measurement.
+  - **Recompile 2026-11-30 10:53:** 1,406 → 1,386 pages. Short pages before a pushed figure or box: 69 → 48, and the blank space they leave: about 21 → 13 pages. 72 of 78 videos print the QR line instead of the placeholder, and In the Lab QR codes sit at the top right (pp. 35, 139 viewed).
+  - **Batch BC2 (same day):** LibreTexts still prints its own placeholder for its video widgets and for videos inside a `<figure>` (597179, 597200, 597201 ×2, 597209 ×2), whatever the hiding class. The duplicate QR line was removed from those 6 (`tools/batchBC2_*`), and the placeholder keeps its own QR. All 4 pages read back identical, and `pages/live` is synced.
