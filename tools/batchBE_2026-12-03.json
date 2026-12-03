@@ -1,0 +1,1644 @@
+{
+ "batch": "BE",
+ "date": "2026-12-03",
+ "builds_on": "BD",
+ "uploads": [],
+ "edits": {
+  "597054": [
+   {
+    "old": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n",
+    "new": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597054\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 1.1: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>",
+    "new": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597055": [
+   {
+    "old": "by Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>",
+    "new": "by Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597055\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 1.2: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>",
+    "new": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597056": [
+   {
+    "old": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n",
+    "new": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597056\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 1.3: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597057": [
+   {
+    "old": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>",
+    "new": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597057\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 1.4: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": "=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n\n\n<style type=\"text/css\">/*<![CDATA[*/@media print { .hideprint.dd-vid { display: none !important; } }/*]]>*/</style></div></div>",
+    "new": "=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n\n\n<style type=\"text/css\">/*<![CDATA[*/@media print { .hideprint.dd-vid { display: none !important; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597058": [
+   {
+    "old": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n",
+    "new": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597058\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 1.5: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597059": [
+   {
+    "old": "by Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>",
+    "new": "by Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597059\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 1.6: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>",
+    "new": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597060": [
+   {
+    "old": "by Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>",
+    "new": "by Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597060\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 1.7: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597061": [
+   {
+    "old": "y Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n",
+    "new": "y Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597061\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 1.8: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597062": [
+   {
+    "old": "ne\" href=\"https://itsdrdan.github.io/games/3b.html\" target=\"_blank\" rel=\"noopener\">the CHEM 3B game hub</a>.</p>\n</div>\n",
+    "new": "ne\" href=\"https://itsdrdan.github.io/games/3b.html\" target=\"_blank\" rel=\"noopener\">the CHEM 3B game hub</a>.</p>\n</div>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597062\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 1.9: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597063": [
+   {
+    "old": "h is bent, so its O&ndash;H dipoles do not cancel and it is polar.) Review: Section 1.5.</div></details></div>\n</div>\n\n\n",
+    "new": "h is bent, so its O&ndash;H dipoles do not cancel and it is polar.) Review: Section 1.5.</div></details></div>\n</div>\n\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597063\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 1.10: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": "ask the second question: is the shape symmetrical? (Compare H<sub>2</sub>O, which is bent, so its O&ndash;H dipoles do not cancel and it is polar.) Review: Section 1.5.</div></div>\n</div></div>\n</div>",
+    "new": "ask the second question: is the shape symmetrical? (Compare H<sub>2</sub>O, which is bent, so its O&ndash;H dipoles do not cancel and it is polar.) Review: Section 1.5.</div></div>\n</div></div>\n</div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597065": [
+   {
+    "old": "by Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>",
+    "new": "by Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597065\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 2.1: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": "r wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597065\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n\n</div></div>",
+    "new": "r wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597065\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n\n</div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597066": [
+   {
+    "old": "by Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>",
+    "new": "by Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597066\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 2.2: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>",
+    "new": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597067": [
+   {
+    "old": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>",
+    "new": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597067\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 2.3: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597068": [
+   {
+    "old": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>",
+    "new": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597068\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 2.4: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>",
+    "new": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597069": [
+   {
+    "old": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n",
+    "new": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597069\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 2.5: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597070": [
+   {
+    "old": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n",
+    "new": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597070\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 2.6: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>",
+    "new": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597071": [
+   {
+    "old": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n",
+    "new": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597071\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 2.7: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597072": [
+   {
+    "old": "y Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n",
+    "new": "y Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597072\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 2.8: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": "div><ol start=\"1\" style=\"list-style-type: lower-alpha;\">\n        <li>2-chloro-3-methylbutane</li>\n        <li>1-bromo-2-chloro-4-methylpentane</li>\n    </ol></div></div>\n</div></div></div></div></div>",
+    "new": "div><ol start=\"1\" style=\"list-style-type: lower-alpha;\">\n        <li>2-chloro-3-methylbutane</li>\n        <li>1-bromo-2-chloro-4-methylpentane</li>\n    </ol></div></div>\n</div></div></div></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597073": [
+   {
+    "old": " material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n\n",
+    "new": " material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597073\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 2.9: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>",
+    "new": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597074": [
+   {
+    "old": "ne\" href=\"https://itsdrdan.github.io/games/3b.html\" target=\"_blank\" rel=\"noopener\">the CHEM 3B game hub</a>.</p>\n</div>\n",
+    "new": "ne\" href=\"https://itsdrdan.github.io/games/3b.html\" target=\"_blank\" rel=\"noopener\">the CHEM 3B game hub</a>.</p>\n</div>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597074\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 2.10: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597075": [
+   {
+    "old": "actice runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597075a</strong>.</p></div>\n</div>\n\n",
+    "new": "actice runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597075a</strong>.</p></div>\n</div>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597075\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 2.11: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597078": [
+   {
+    "old": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n",
+    "new": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597078\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 3.1: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597079": [
+   {
+    "old": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n",
+    "new": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597079\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 3.2: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": "lass^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } .hideprint.dd-vid { display: none !important; } }/*]]>*/</style></div></div>",
+    "new": "lass^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } .hideprint.dd-vid { display: none !important; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597080": [
+   {
+    "old": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>",
+    "new": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597080\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 3.3: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": "r wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597080\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n\n</div></div>",
+    "new": "r wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597080\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n\n</div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597081": [
+   {
+    "old": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n",
+    "new": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597081\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 3.4: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597082": [
+   {
+    "old": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n",
+    "new": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597082\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 3.5: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": "ere lost: this is addition polymerization, so the polymer contains every atom of the monomers. The CH<sub>3</sub> group hangs off every other carbon of the chain.</div></div>\n</div></div>\n</div></div>",
+    "new": "ere lost: this is addition polymerization, so the polymer contains every atom of the monomers. The CH<sub>3</sub> group hangs off every other carbon of the chain.</div></div>\n</div></div>\n</div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597083": [
+   {
+    "old": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>",
+    "new": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597083\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 3.6: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>",
+    "new": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597084": [
+   {
+    "old": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>",
+    "new": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597084\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 3.7: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>",
+    "new": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597085": [
+   {
+    "old": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n",
+    "new": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597085\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 3.8: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597086": [
+   {
+    "old": "ne\" href=\"https://itsdrdan.github.io/games/3b.html\" target=\"_blank\" rel=\"noopener\">the CHEM 3B game hub</a>.</p>\n</div>\n",
+    "new": "ne\" href=\"https://itsdrdan.github.io/games/3b.html\" target=\"_blank\" rel=\"noopener\">the CHEM 3B game hub</a>.</p>\n</div>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597086\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 3.9: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597087": [
+   {
+    "old": "actice runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597087a</strong>.</p></div>\n</div>\n\n",
+    "new": "actice runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597087a</strong>.</p></div>\n</div>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597087\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 3.10: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597090": [
+   {
+    "old": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>",
+    "new": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597090\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 4.1: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597091": [
+   {
+    "old": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n",
+    "new": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597091\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 4.2: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597092": [
+   {
+    "old": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>",
+    "new": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597092\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 4.3: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597093": [
+   {
+    "old": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n",
+    "new": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597093\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 4.4: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": "O &rarr; C<sub>5</sub>H<sub>9</sub>OH). The H goes to one carbon of the C=C and the OH to the other; the ring is symmetrical, so only one product is possible.</p></div></div>\n</div></div>\n</div></div>",
+    "new": "O &rarr; C<sub>5</sub>H<sub>9</sub>OH). The H goes to one carbon of the C=C and the OH to the other; the ring is symmetrical, so only one product is possible.</p></div></div>\n</div></div>\n</div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597094": [
+   {
+    "old": "y Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n",
+    "new": "y Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597094\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 4.5: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597095": [
+   {
+    "old": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>",
+    "new": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597095\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 4.6: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": "r wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597095\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n\n</div></div>",
+    "new": "r wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597095\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n\n</div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597096": [
+   {
+    "old": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n",
+    "new": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597096\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 4.7: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>",
+    "new": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597097": [
+   {
+    "old": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n",
+    "new": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597097\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 4.8: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597098": [
+   {
+    "old": " material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n\n",
+    "new": " material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597098\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 4.9: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597099": [
+   {
+    "old": "rel=\"noopener\">CC BY 4.0</a>. Structures drawn by Daniel Kwasniewski with the Bond Voyage! engine; CC BY 4.0.</p></div>\n",
+    "new": "rel=\"noopener\">CC BY 4.0</a>. Structures drawn by Daniel Kwasniewski with the Bond Voyage! engine; CC BY 4.0.</p></div>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597099\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 4.10: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": "nized; it is mostly un-ionized but measurably acidic. Ethanol is no more acidic than water, so essentially none of it is ionized; its acidity plays no role in the body.</div></div>\n</div></div>\n</div>",
+    "new": "nized; it is mostly un-ionized but measurably acidic. Ethanol is no more acidic than water, so essentially none of it is ionized; its acidity plays no role in the body.</div></div>\n</div></div>\n</div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597100": [
+   {
+    "old": "ne\" href=\"https://itsdrdan.github.io/games/3b.html\" target=\"_blank\" rel=\"noopener\">the CHEM 3B game hub</a>.</p>\n</div>\n",
+    "new": "ne\" href=\"https://itsdrdan.github.io/games/3b.html\" target=\"_blank\" rel=\"noopener\">the CHEM 3B game hub</a>.</p>\n</div>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597100\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 4.11: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597101": [
+   {
+    "old": "actice runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597101a</strong>.</p></div>\n</div>\n\n",
+    "new": "actice runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597101a</strong>.</p></div>\n</div>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597101\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 4.12: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597102": [
+   {
+    "old": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n",
+    "new": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597102\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 5.1: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597103": [
+   {
+    "old": "y Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n",
+    "new": "y Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597103\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 5.2: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597104": [
+   {
+    "old": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>",
+    "new": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597104\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 5.3: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597105": [
+   {
+    "old": "by Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>",
+    "new": "by Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597105\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 5.4: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597106": [
+   {
+    "old": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>",
+    "new": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597106\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 5.5: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597107": [
+   {
+    "old": "ne\" href=\"https://itsdrdan.github.io/games/3b.html\" target=\"_blank\" rel=\"noopener\">the CHEM 3B game hub</a>.</p>\n</div>\n",
+    "new": "ne\" href=\"https://itsdrdan.github.io/games/3b.html\" target=\"_blank\" rel=\"noopener\">the CHEM 3B game hub</a>.</p>\n</div>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597107\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 5.6: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597108": [
+   {
+    "old": "actice runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597108a</strong>.</p></div>\n</div>\n\n",
+    "new": "actice runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597108a</strong>.</p></div>\n</div>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597108\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 5.7: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597109": [
+   {
+    "old": " material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n\n",
+    "new": " material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597109\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 6.1: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597110": [
+   {
+    "old": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>",
+    "new": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597110\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 6.2: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": "r wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597110\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n\n</div></div>",
+    "new": "r wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597110\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n\n</div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597111": [
+   {
+    "old": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>",
+    "new": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597111\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 6.3: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>",
+    "new": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597112": [
+   {
+    "old": " material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n\n",
+    "new": " material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597112\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 6.4: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597113": [
+   {
+    "old": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n",
+    "new": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597113\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 6.5: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597114": [
+   {
+    "old": " material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n\n",
+    "new": " material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597114\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 6.6: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>",
+    "new": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597115": [
+   {
+    "old": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>",
+    "new": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597115\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 6.7: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597116": [
+   {
+    "old": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n",
+    "new": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597116\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 6.8: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597117": [
+   {
+    "old": " material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n\n",
+    "new": " material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597117\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 6.9: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>",
+    "new": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597118": [
+   {
+    "old": "by Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>",
+    "new": "by Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597118\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 6.10: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597119": [
+   {
+    "old": "ne\" href=\"https://itsdrdan.github.io/games/3b.html\" target=\"_blank\" rel=\"noopener\">the CHEM 3B game hub</a>.</p>\n</div>\n",
+    "new": "ne\" href=\"https://itsdrdan.github.io/games/3b.html\" target=\"_blank\" rel=\"noopener\">the CHEM 3B game hub</a>.</p>\n</div>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597119\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 6.11: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597120": [
+   {
+    "old": "actice runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597120a</strong>.</p></div>\n</div>\n\n",
+    "new": "actice runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597120a</strong>.</p></div>\n</div>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597120\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 6.12: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597121": [
+   {
+    "old": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n",
+    "new": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597121\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 7.1: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597122": [
+   {
+    "old": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>",
+    "new": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597122\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 7.2: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597123": [
+   {
+    "old": "y Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n",
+    "new": "y Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597123\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 7.3: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597124": [
+   {
+    "old": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n",
+    "new": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597124\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 7.4: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>",
+    "new": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597125": [
+   {
+    "old": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>",
+    "new": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597125\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 7.5: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>",
+    "new": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597126": [
+   {
+    "old": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>",
+    "new": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597126\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 7.6: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597127": [
+   {
+    "old": " material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n\n",
+    "new": " material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597127\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 7.7: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597128": [
+   {
+    "old": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n",
+    "new": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597128\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 7.8: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>",
+    "new": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597129": [
+   {
+    "old": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>",
+    "new": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597129\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 7.9: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>",
+    "new": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597130": [
+   {
+    "old": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>",
+    "new": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597130\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 7.10: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>",
+    "new": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597131": [
+   {
+    "old": "rel=\"noopener\">CC BY 4.0</a>. Structures drawn by Daniel Kwasniewski with the Bond Voyage! engine; CC BY 4.0.</p></div>\n",
+    "new": "rel=\"noopener\">CC BY 4.0</a>. Structures drawn by Daniel Kwasniewski with the Bond Voyage! engine; CC BY 4.0.</p></div>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597131\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 7.11: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": "he enzyme is blocked, the ester is not hydrolyzed. Acetylcholine stays in the synapse, keeps binding its receptors, and the muscle keeps getting the signal to contract.</div></div>\n</div></div>\n</div>",
+    "new": "he enzyme is blocked, the ester is not hydrolyzed. Acetylcholine stays in the synapse, keeps binding its receptors, and the muscle keeps getting the signal to contract.</div></div>\n</div></div>\n</div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597132": [
+   {
+    "old": "ne\" href=\"https://itsdrdan.github.io/games/3b.html\" target=\"_blank\" rel=\"noopener\">the CHEM 3B game hub</a>.</p>\n</div>\n",
+    "new": "ne\" href=\"https://itsdrdan.github.io/games/3b.html\" target=\"_blank\" rel=\"noopener\">the CHEM 3B game hub</a>.</p>\n</div>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597132\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 7.12: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597133": [
+   {
+    "old": "actice runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597133a</strong>.</p></div>\n</div>\n\n",
+    "new": "actice runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597133a</strong>.</p></div>\n</div>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597133\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 7.13: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597134": [
+   {
+    "old": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n",
+    "new": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597134\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 8.1: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": "arbon (an aldotetrose). (c) A carbohydrate: a ketone with an OH on every other carbon (a ketotetrose). (d) Not a carbohydrate: it has no aldehyde or ketone group.</div></div>\n</div></div>\n</div></div>",
+    "new": "arbon (an aldotetrose). (c) A carbohydrate: a ketone with an OH on every other carbon (a ketotetrose). (d) Not a carbohydrate: it has no aldehyde or ketone group.</div></div>\n</div></div>\n</div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597135": [
+   {
+    "old": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n",
+    "new": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597135\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 8.2: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597136": [
+   {
+    "old": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n",
+    "new": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597136\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 8.3: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": "!important; background: none !important; } figure.dd-row img { width: auto !important; height: auto !important; max-width: 100% !important; max-height: 1.9in !important; } }/*]]>*/</style></div></div>",
+    "new": "!important; background: none !important; } figure.dd-row img { width: auto !important; height: auto !important; max-width: 100% !important; max-height: 1.9in !important; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597137": [
+   {
+    "old": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>",
+    "new": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597137\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 8.4: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597138": [
+   {
+    "old": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>",
+    "new": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597138\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 8.5: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597139": [
+   {
+    "old": "y Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n",
+    "new": "y Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597139\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 8.6: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597140": [
+   {
+    "old": "by Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>",
+    "new": "by Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597140\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 8.7: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597141": [
+   {
+    "old": "ne\" href=\"https://itsdrdan.github.io/games/3b.html\" target=\"_blank\" rel=\"noopener\">the CHEM 3B game hub</a>.</p>\n</div>\n",
+    "new": "ne\" href=\"https://itsdrdan.github.io/games/3b.html\" target=\"_blank\" rel=\"noopener\">the CHEM 3B game hub</a>.</p>\n</div>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597141\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 8.8: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597142": [
+   {
+    "old": "actice runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597142a</strong>.</p></div>\n</div>\n\n",
+    "new": "actice runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597142a</strong>.</p></div>\n</div>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597142\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 8.9: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597144": [
+   {
+    "old": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>",
+    "new": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597144\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 9.1: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597145": [
+   {
+    "old": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n",
+    "new": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597145\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 9.2: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597146": [
+   {
+    "old": "y Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n",
+    "new": "y Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597146\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 9.3: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>",
+    "new": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597147": [
+   {
+    "old": " material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n\n",
+    "new": " material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597147\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 9.4: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>",
+    "new": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597148": [
+   {
+    "old": "by Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>",
+    "new": "by Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597148\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 9.5: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597149": [
+   {
+    "old": "by Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>",
+    "new": "by Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597149\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 9.6: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597150": [
+   {
+    "old": "ne\" href=\"https://itsdrdan.github.io/games/3b.html\" target=\"_blank\" rel=\"noopener\">the CHEM 3B game hub</a>.</p>\n</div>\n",
+    "new": "ne\" href=\"https://itsdrdan.github.io/games/3b.html\" target=\"_blank\" rel=\"noopener\">the CHEM 3B game hub</a>.</p>\n</div>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597150\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 9.7: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597151": [
+   {
+    "old": "actice runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597151a</strong>.</p></div>\n</div>\n\n",
+    "new": "actice runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597151a</strong>.</p></div>\n</div>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597151\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 9.8: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597154": [
+   {
+    "old": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>",
+    "new": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597154\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 10.1: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597155": [
+   {
+    "old": " material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n\n",
+    "new": " material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597155\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 10.2: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597156": [
+   {
+    "old": " material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n\n",
+    "new": " material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597156\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 10.3: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": " molecules repel one another and stay spread out in the water. Adding acid puts H<sup>+</sup> back on until the net charge is zero at pH 4.6, and then they clump.</div></div>\n</div></div>\n</div></div>",
+    "new": " molecules repel one another and stay spread out in the water. Adding acid puts H<sup>+</sup> back on until the net charge is zero at pH 4.6, and then they clump.</div></div>\n</div></div>\n</div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597157": [
+   {
+    "old": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>",
+    "new": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597157\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 10.4: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597158": [
+   {
+    "old": "by Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>",
+    "new": "by Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597158\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 10.5: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": "lass^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } .hideprint.dd-vid { display: none !important; } }/*]]>*/</style></div></div>",
+    "new": "lass^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } .hideprint.dd-vid { display: none !important; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597159": [
+   {
+    "old": "y Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n",
+    "new": "y Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597159\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 10.6: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>",
+    "new": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597160": [
+   {
+    "old": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n",
+    "new": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597160\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 10.7: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>",
+    "new": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597161": [
+   {
+    "old": "by Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>",
+    "new": "by Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597161\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 10.8: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>",
+    "new": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597162": [
+   {
+    "old": " material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n\n",
+    "new": " material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597162\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 10.9: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597163": [
+   {
+    "old": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n",
+    "new": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597163\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 10.10: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>",
+    "new": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597164": [
+   {
+    "old": "ne\" href=\"https://itsdrdan.github.io/games/3b.html\" target=\"_blank\" rel=\"noopener\">the CHEM 3B game hub</a>.</p>\n</div>\n",
+    "new": "ne\" href=\"https://itsdrdan.github.io/games/3b.html\" target=\"_blank\" rel=\"noopener\">the CHEM 3B game hub</a>.</p>\n</div>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597164\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 10.11: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597165": [
+   {
+    "old": "actice runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597165a</strong>.</p></div>\n</div>\n\n",
+    "new": "actice runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597165a</strong>.</p></div>\n</div>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597165\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 10.12: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597166": [
+   {
+    "old": " material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n\n",
+    "new": " material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597166\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 11.1: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>",
+    "new": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597167": [
+   {
+    "old": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n",
+    "new": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597167\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 11.2: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>",
+    "new": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597168": [
+   {
+    "old": " material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n\n",
+    "new": " material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597168\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 11.3: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597169": [
+   {
+    "old": "y Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n",
+    "new": "y Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597169\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 11.4: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597170": [
+   {
+    "old": " material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n\n",
+    "new": " material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597170\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 11.5: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>",
+    "new": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597171": [
+   {
+    "old": " material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n\n",
+    "new": " material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597171\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 11.6: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>",
+    "new": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597172": [
+   {
+    "old": "rel=\"noopener\">CC BY 4.0</a>. Structures drawn by Daniel Kwasniewski with the Bond Voyage! engine; CC BY 4.0.</p></div>\n",
+    "new": "rel=\"noopener\">CC BY 4.0</a>. Structures drawn by Daniel Kwasniewski with the Bond Voyage! engine; CC BY 4.0.</p></div>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597172\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 11.7: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": "twice as fast at any given concentration. A fixed daily dose can only balance that faster clearance at a lower concentration, so the steady level settles at about half.</div></div>\n</div></div>\n</div>",
+    "new": "twice as fast at any given concentration. A fixed daily dose can only balance that faster clearance at a lower concentration, so the steady level settles at about half.</div></div>\n</div></div>\n</div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597173": [
+   {
+    "old": "ne\" href=\"https://itsdrdan.github.io/games/3b.html\" target=\"_blank\" rel=\"noopener\">the CHEM 3B game hub</a>.</p>\n</div>\n",
+    "new": "ne\" href=\"https://itsdrdan.github.io/games/3b.html\" target=\"_blank\" rel=\"noopener\">the CHEM 3B game hub</a>.</p>\n</div>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597173\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 11.8: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597174": [
+   {
+    "old": "actice runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597174a</strong>.</p></div>\n</div>\n\n",
+    "new": "actice runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597174a</strong>.</p></div>\n</div>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597174\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 11.9: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597175": [
+   {
+    "old": " material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n\n",
+    "new": " material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597175\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 12.1: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>",
+    "new": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597176": [
+   {
+    "old": "by Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>",
+    "new": "by Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597176\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 12.2: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597177": [
+   {
+    "old": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n",
+    "new": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597177\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 12.3: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": "CUGG&#8209;3&prime; in the standard direction.</div></div>\n</div></div>\n\n<style type=\"text/css\">/*<![CDATA[*/@media print { .hideprint.dd-vid { display: none !important; } }/*]]>*/</style></div></div>",
+    "new": "CUGG&#8209;3&prime; in the standard direction.</div></div>\n</div></div>\n\n<style type=\"text/css\">/*<![CDATA[*/@media print { .hideprint.dd-vid { display: none !important; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597178": [
+   {
+    "old": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n",
+    "new": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597178\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 12.4: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>",
+    "new": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597183": [
+   {
+    "old": "rel=\"noopener\">CC BY 4.0</a>. Structures drawn by Daniel Kwasniewski with the Bond Voyage! engine; CC BY 4.0.</p></div>\n",
+    "new": "rel=\"noopener\">CC BY 4.0</a>. Structures drawn by Daniel Kwasniewski with the Bond Voyage! engine; CC BY 4.0.</p></div>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597183\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 12.5: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": "e proteins because tRNA is a shared tool, while an mRNA is one message. (Cells usually survive such tRNA mutations only because several tRNA genes read the same codon.)</div></div>\n</div></div>\n</div>",
+    "new": "e proteins because tRNA is a shared tool, while an mRNA is one message. (Cells usually survive such tRNA mutations only because several tRNA genes read the same codon.)</div></div>\n</div></div>\n</div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597179": [
+   {
+    "old": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n",
+    "new": " Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597179\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 12.6: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": "lass^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } .hideprint.dd-vid { display: none !important; } }/*]]>*/</style></div></div>",
+    "new": "lass^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } .hideprint.dd-vid { display: none !important; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597180": [
+   {
+    "old": " material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n\n",
+    "new": " material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597180\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 12.7: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": "lass^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } .hideprint.dd-vid { display: none !important; } }/*]]>*/</style></div></div>",
+    "new": "lass^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } .hideprint.dd-vid { display: none !important; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597181": [
+   {
+    "old": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n",
+    "new": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597181\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 12.8: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": "lass^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } .hideprint.dd-vid { display: none !important; } }/*]]>*/</style></div></div>",
+    "new": "lass^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } .hideprint.dd-vid { display: none !important; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597182": [
+   {
+    "old": "y Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n",
+    "new": "y Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597182\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 12.9: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": "s copied only if the fungus is actually there.</div></div>\n</div></div>\n\n<style type=\"text/css\">/*<![CDATA[*/@media print { .hideprint.dd-vid { display: none !important; } }/*]]>*/</style></div></div>",
+    "new": "s copied only if the fungus is actually there.</div></div>\n</div></div>\n\n<style type=\"text/css\">/*<![CDATA[*/@media print { .hideprint.dd-vid { display: none !important; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597184": [
+   {
+    "old": "ne\" href=\"https://itsdrdan.github.io/games/3b.html\" target=\"_blank\" rel=\"noopener\">the CHEM 3B game hub</a>.</p>\n</div>\n",
+    "new": "ne\" href=\"https://itsdrdan.github.io/games/3b.html\" target=\"_blank\" rel=\"noopener\">the CHEM 3B game hub</a>.</p>\n</div>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597184\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 12.10: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597185": [
+   {
+    "old": "actice runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597185a</strong>.</p></div>\n</div>\n\n",
+    "new": "actice runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597185a</strong>.</p></div>\n</div>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597185\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 12.11: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597188": [
+   {
+    "old": "y Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n",
+    "new": "y Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597188\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 13.1: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597189": [
+   {
+    "old": " material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n\n",
+    "new": " material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597189\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 13.2: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>",
+    "new": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597191": [
+   {
+    "old": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n",
+    "new": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597191\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 13.3: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597192": [
+   {
+    "old": "y Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n",
+    "new": "y Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597192\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 13.4: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597193": [
+   {
+    "old": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n",
+    "new": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597193\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 13.5: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597194": [
+   {
+    "old": "rel=\"noopener\">CC BY 4.0</a>. Structures drawn by Daniel Kwasniewski with the Bond Voyage! engine; CC BY 4.0.</p></div>\n",
+    "new": "rel=\"noopener\">CC BY 4.0</a>. Structures drawn by Daniel Kwasniewski with the Bond Voyage! engine; CC BY 4.0.</p></div>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597194\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 13.6: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": "actose-1-phosphate and galactitol accumulate and damage the liver, brain, and lens. One is a digestion problem; the other is a metabolism problem, and far more serious.</div></div>\n</div></div>\n</div>",
+    "new": "actose-1-phosphate and galactitol accumulate and damage the liver, brain, and lens. One is a digestion problem; the other is a metabolism problem, and far more serious.</div></div>\n</div></div>\n</div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597196": [
+   {
+    "old": "rel=\"noopener\">CC BY 4.0</a>. Structures drawn by Daniel Kwasniewski with the Bond Voyage! engine; CC BY 4.0.</p></div>\n",
+    "new": "rel=\"noopener\">CC BY 4.0</a>. Structures drawn by Daniel Kwasniewski with the Bond Voyage! engine; CC BY 4.0.</p></div>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597196\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 13.7: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": "sted, and alcohol additionally blocks gluconeogenesis, so there is no glucose for glucagon to release. The patient needs glucose supplied directly, such as IV dextrose.</div></div>\n</div></div>\n</div>",
+    "new": "sted, and alcohol additionally blocks gluconeogenesis, so there is no glucose for glucagon to release. The patient needs glucose supplied directly, such as IV dextrose.</div></div>\n</div></div>\n</div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597197": [
+   {
+    "old": "rel=\"noopener\">CC BY 4.0</a>. Structures drawn by Daniel Kwasniewski with the Bond Voyage! engine; CC BY 4.0.</p></div>\n",
+    "new": "rel=\"noopener\">CC BY 4.0</a>. Structures drawn by Daniel Kwasniewski with the Bond Voyage! engine; CC BY 4.0.</p></div>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597197\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 13.8: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": "y alanine and glutamine. The liver converts those amino acids to glucose (hyperglycemia), and the muscle that supplied them wastes, producing negative nitrogen balance.</div></div>\n</div></div>\n</div>",
+    "new": "y alanine and glutamine. The liver converts those amino acids to glucose (hyperglycemia), and the muscle that supplied them wastes, producing negative nitrogen balance.</div></div>\n</div></div>\n</div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597195": [
+   {
+    "old": "rel=\"noopener\">CC BY 4.0</a>. Structures drawn by Daniel Kwasniewski with the Bond Voyage! engine; CC BY 4.0.</p></div>\n",
+    "new": "rel=\"noopener\">CC BY 4.0</a>. Structures drawn by Daniel Kwasniewski with the Bond Voyage! engine; CC BY 4.0.</p></div>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597195\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 13.9: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": "ent are less likely to push glucose below 70 mg/dL).</div></div>\n</div></div>\n\n<style type=\"text/css\">/*<![CDATA[*/@media print { .hideprint.dd-vid { display: none !important; } }/*]]>*/</style></div>",
+    "new": "ent are less likely to push glucose below 70 mg/dL).</div></div>\n</div></div>\n\n<style type=\"text/css\">/*<![CDATA[*/@media print { .hideprint.dd-vid { display: none !important; } }/*]]>*/</style></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597198": [
+   {
+    "old": "ne\" href=\"https://itsdrdan.github.io/games/3b.html\" target=\"_blank\" rel=\"noopener\">the CHEM 3B game hub</a>.</p>\n</div>\n",
+    "new": "ne\" href=\"https://itsdrdan.github.io/games/3b.html\" target=\"_blank\" rel=\"noopener\">the CHEM 3B game hub</a>.</p>\n</div>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597198\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 13.10: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597199": [
+   {
+    "old": "actice runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597199a</strong>.</p></div>\n</div>\n\n",
+    "new": "actice runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597199a</strong>.</p></div>\n</div>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597199\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 13.11: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597200": [
+   {
+    "old": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n",
+    "new": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597200\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 14.1: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": "lass^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } .hideprint.dd-vid { display: none !important; } }/*]]>*/</style></div></div>",
+    "new": "lass^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } .hideprint.dd-vid { display: none !important; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597201": [
+   {
+    "old": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n",
+    "new": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597201\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 14.2: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": "ies at all, because FAD accepts two hydrogens.</div></div>\n</div></div>\n\n<style type=\"text/css\">/*<![CDATA[*/@media print { .hideprint.dd-vid { display: none !important; } }/*]]>*/</style></div></div>",
+    "new": "ies at all, because FAD accepts two hydrogens.</div></div>\n</div></div>\n\n<style type=\"text/css\">/*<![CDATA[*/@media print { .hideprint.dd-vid { display: none !important; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597202": [
+   {
+    "old": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n",
+    "new": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597202\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 14.3: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597203": [
+   {
+    "old": "y Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n",
+    "new": "y Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597203\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 14.4: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597204": [
+   {
+    "old": "ractice runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597204a</strong>.</p></div>\n</div>\n",
+    "new": "ractice runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597204a</strong>.</p></div>\n</div>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597204\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 14.5: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597205": [
+   {
+    "old": "ne\" href=\"https://itsdrdan.github.io/games/3b.html\" target=\"_blank\" rel=\"noopener\">the CHEM 3B game hub</a>.</p>\n</div>\n",
+    "new": "ne\" href=\"https://itsdrdan.github.io/games/3b.html\" target=\"_blank\" rel=\"noopener\">the CHEM 3B game hub</a>.</p>\n</div>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597205\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 14.6: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597206": [
+   {
+    "old": "actice runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597206a</strong>.</p></div>\n</div>\n\n",
+    "new": "actice runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597206a</strong>.</p></div>\n</div>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597206\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 14.7: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597211": [
+   {
+    "old": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>",
+    "new": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597211\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 15.1: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>",
+    "new": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597212": [
+   {
+    "old": "rel=\"noopener\">CC BY 4.0</a>. Structures drawn by Daniel Kwasniewski with the Bond Voyage! engine; CC BY 4.0.</p></div>\n",
+    "new": "rel=\"noopener\">CC BY 4.0</a>. Structures drawn by Daniel Kwasniewski with the Bond Voyage! engine; CC BY 4.0.</p></div>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597212\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 15.2: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": "UCP1) in the inner mitochondrial membrane lets protons flow back into the matrix without passing through ATP synthase, uncoupling electron transport from ATP synthesis.</div></div>\n</div></div>\n</div>",
+    "new": "UCP1) in the inner mitochondrial membrane lets protons flow back into the matrix without passing through ATP synthase, uncoupling electron transport from ATP synthesis.</div></div>\n</div></div>\n</div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597207": [
+   {
+    "old": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>",
+    "new": "al material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597207\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 15.3: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597209": [
+   {
+    "old": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n",
+    "new": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597209\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 15.4: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597213": [
+   {
+    "old": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n",
+    "new": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597213\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 15.5: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597214": [
+   {
+    "old": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n",
+    "new": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597214\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 15.6: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": "16. Palmitic acid has 16 carbons, so seven rounds is right. In all, 8 acetyl CoA are used: 1 as the starter and 7 that were first carboxylated to malonyl CoA.</p></div></div>\n</div></div>\n</div></div>",
+    "new": "16. Palmitic acid has 16 carbons, so seven rounds is right. In all, 8 acetyl CoA are used: 1 as the starter and 7 that were first carboxylated to malonyl CoA.</p></div></div>\n</div></div>\n</div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597215": [
+   {
+    "old": " material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n\n",
+    "new": " material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597215\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 15.7: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>",
+    "new": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597208": [
+   {
+    "old": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n",
+    "new": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597208\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 15.8: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>",
+    "new": " print { figure { float: top unless-fit; } div[class^=\"box\"] figure, section[class^=\"box\"] figure, li figure, td figure, details figure, .showprint figure { float: none; } }/*]]>*/</style></div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597216": [
+   {
+    "old": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n",
+    "new": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597216\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 15.9: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597210": [
+   {
+    "old": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n",
+    "new": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597210\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 15.10: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597217": [
+   {
+    "old": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n",
+    "new": "l material on this page, including the Lecture Connection, is CC BY 4.0; the adapted text keeps its source license.</p>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597217\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 15.11: \"Tell Dr. Dan\" feedback line"
+   },
+   {
+    "old": "a;-keto acid come out. In (b), leucine, lysine and arginine are the two Ls and the lower-case a of PVT TIM HaLL; serine and glutamate are not in the mnemonic.</p></div></div>\n</div></div>\n</div></div>",
+    "new": "a;-keto acid come out. In (b), leucine, lysine and arginine are the two Ls and the lower-case a of PVT TIM HaLL; serine and glutamate are not in the mnemonic.</p></div></div>\n</div></div>\n</div></div>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>",
+    "count": 1,
+    "note": "BE: print rule that hides the line (same as batch AL pages)"
+   }
+  ],
+  "597218": [
+   {
+    "old": "ne\" href=\"https://itsdrdan.github.io/games/3b.html\" target=\"_blank\" rel=\"noopener\">the CHEM 3B game hub</a>.</p>\n</div>\n",
+    "new": "ne\" href=\"https://itsdrdan.github.io/games/3b.html\" target=\"_blank\" rel=\"noopener\">the CHEM 3B game hub</a>.</p>\n</div>\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597218\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 15.12: \"Tell Dr. Dan\" feedback line"
+   }
+  ],
+  "597219": [
+   {
+    "old": "actice runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597219a</strong>.</p></div>\n</div>\n\n",
+    "new": "actice runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597219a</strong>.</p></div>\n</div>\n\n<div class=\"hideprint dd-noprint dd-report\" style=\"margin:1.5em 0 0.5em;padding-top:8px;border-top:1px solid #d9deea;font-size:0.9em;\"><p>Was something on this page confusing or wrong? <a style=\"text-decoration:underline\" href=\"https://itsdrdan.github.io/textbook/report.html?p=597219\" target=\"_blank\" rel=\"noopener\">Tell Dr. Dan</a> (no name is sent).</p></div>\n",
+    "count": 1,
+    "note": "BE 15.13: \"Tell Dr. Dan\" feedback line"
+   }
+  ]
+ }
+}
