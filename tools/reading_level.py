@@ -12,13 +12,14 @@ Two grades per paragraph (Flesch-Kincaid grade level):
 Each paragraph is tagged 'own' (after the Lecture Connection heading, or a Dr. Dan box) or 'inherited'
 (source text above it), so the scan shows where hard prose comes from.
 
-Run: python3 tools/reading_level.py
+Run: python3 tools/reading_level.py [output folder under audit/, default reading_level_2026-12-03]
 """
 import csv, html, os, re, statistics
 from html.parser import HTMLParser
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(ROOT, 'audit', 'reading_level_2026-12-03')
+import sys
+OUT = os.path.join(ROOT, 'audit', sys.argv[1] if len(sys.argv) > 1 else 'reading_level_2026-12-03')
 
 # ---------- page list (current titles) ----------
 titles = {}
