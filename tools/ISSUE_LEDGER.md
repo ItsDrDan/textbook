@@ -763,3 +763,9 @@ Published on LibreTexts (18 pages, 117 replacements; `tools/pka_removal_fixes_20
     - **`tools/check_pdf_bd_be.py`.** These print 0 times: "Tell Dr. Dan", "Not loading", "Swipe sideways", "(opens in a new tab)", "curated by .", and replacement characters. The three new lab boxes print with their QR short links (pp. 105, 827–828, 999–1000). All 31 BD rewrites print as the new text; the checker's flags on 7.2 and 10.7 come from other sentences on those pages.
     - **Test report.** It arrived: `?reports=1&fresh=1` lists `textbook-3b`, `10.2 (page 597155)`, "Something else", 1 open. The row still needs deleting in the sheet.
     - **7.11 (597131).** `pages/live` was synced by hand: the repo copy plus BE, plus the Dose Right "Try the Math" box that another session added on LibreTexts. It matches live by SHA-256 (7c20a299…). The box links open Dose Right! on the "Dental: epinephrine in a cartridge" case, and it prints as a QR line on p. 612.
+- **2026-12-04 Batch BF published (instructor: "go ahead and merge and publish"):**
+  - PR #126 merged first (main 456aa91).
+  - **Pages:** 81 rewrites on 56 pages. The dry run matched every `before` and `after` hash. All 56 were saved with no errors and read back identical to the `after` hashes; no normalization was needed this time.
+  - **Repo:** `pages/live` synced for all 56 pages from the build output, each checked by hash.
+  - **Next full PDF:** run `tools/check_pdf_bd_be.py <pdf> tools/batchBF_2026-12-04.json`.
+  - **Readability queue:** the paragraphs left at fk_adj ≥ 15 are in `audit/reading_level_2026-12-04/paragraphs.csv`. Most of them are source-credit notes or were left out on purpose.
