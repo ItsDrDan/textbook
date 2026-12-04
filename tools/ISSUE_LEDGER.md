@@ -743,3 +743,18 @@ Published on LibreTexts (18 pages, 117 replacements; `tools/pka_removal_fixes_20
     - Review packet: 201 pages, a 1,386-page PDF, Key Terms, How to Use, the ACR, honest caption counts (69 of 75 uploaded), and the Nov 29 rescan. Open items now list captions and animated figures.
     - Chapter PDFs: recut from the 11:38 compile (`~/Downloads/CHEM3B-Full-2026-11-30d.pdf`, 1,386 pp). `tools/cut_chapter_pdfs.py` now reads the ranges from the PDF's bookmarks. The verify script found all 1,386 pages identical in text and pixels, tags kept, 0 bad links, 0 problems. Manifest `tools/chapter_pdfs_2026-11-30.json`; landing page ranges, sizes and date updated.
     - BC2 confirmed in print: 72 video QR lines plus 6 LibreTexts placeholders, with no video printed twice.
+- **2026-12-03 Batches BD and BE published (instructor: "merge and publish BD and BE"):**
+  - PRs #122 (BD) and #123 (BE) merged first (main 85b6fb3). The short links `t/597060lab`, `t/597155zw`, `t/597176lab`, their QR codes and `report.html` were confirmed live on GitHub Pages before any page was saved.
+  - **BD:**
+    - Dry run: all 29 `before` hashes matched. 10.2 was saved first as a pilot, then the other 28.
+    - 25 pages read back identical. The other 4 differ only by LibreTexts normalizing on save: `&#39;` becomes `'` (12.8, 14.5, 15.2), and the print rule is moved inside the closing `</div>`s (1.7).
+  - **Test report:** one report marked "TEST" was sent from the live `report.html?p=597155` (reason "Something else"). The form reported "Sent"; the row is for the instructor to check and delete in the Question reports tab. The receiver's public `?reports=1` returned an empty list, so it could not confirm the row.
+  - **BE:**
+    - Dry run: every edit applied exactly once on all 155 pages. 150 `before` hashes matched; the 5 that didn't are the 4 BD normalizations above plus 7.11 (597131).
+    - 7.11 has a "Try the Math: Epinephrine in a Cartridge" (Dose Right!) box that another session added on LibreTexts and that is not in this repo yet. BE was applied on top of it, so that box is kept.
+    - 155 pages saved with no errors. Each page was re-read and re-checked just before saving.
+  - **Read-back:** 154 pages match the rebuilt `pages/live` copies by SHA-256. The 66 pages that got the print rule have it moved inside the closing divs by LibreTexts (on 2.8, two levels further out than on the others). `pages/live` is synced for 154 pages; **597131 is not synced** and is left for the session that owns the Dose Right box.
+  - **Next full PDF:**
+    - "Tell Dr. Dan" should appear 0 times.
+    - The 3 new lab QR blocks should print (1.7, 10.2, 12.2).
+    - The rewritten paragraphs should print (31 of them, on 26 pages).
