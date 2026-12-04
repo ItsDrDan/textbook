@@ -1,6 +1,7 @@
 """Check a full-book PDF for batches BD and BE (2026-12-03).
 
-Run: <venv with pymupdf>/bin/python tools/check_pdf_bd_be.py <Full.pdf>
+Run: <venv with pymupdf>/bin/python tools/check_pdf_bd_be.py <Full.pdf> [edits json, default tools/batchBD_2026-12-03.json]
+(for batch BF: ... <Full.pdf> tools/batchBF_2026-12-04.json; any rewrite batch with notes 'A '/'F ' works)
 Checks: things that must never print (feedback line, phone hints, "Not loading?"), the three new lab QR blocks,
 and every BD rewrite (a phrase only the new text has must print; a phrase only the old text had must not)."""
 import html, json, re, sys
@@ -40,13 +41,13 @@ for code, title in [('597060lab', 'Condensed and skeletal formulas'), ('597155zw
                     ('597176lab', 'Base pairs and antiparallel strands')]:
     print('  %-10s title on pp %s | short link on pp %s' % (code, where('Hands-on Lab: ' + title), where('textbook/t/' + code)))
 
-print('\n== BD rewrites')
-bd = json.load(open('tools/batchBD_2026-12-03.json', encoding='utf-8'))['edits']
+print('\n== rewrites')
+bd = json.load(open(sys.argv[2] if len(sys.argv) > 2 else 'tools/batchBD_2026-12-03.json', encoding='utf-8'))['edits']
 plain = lambda h: norm(html.unescape(re.sub(r'<[^>]+>', ' ', h))).replace(' .', '.').replace(' ,', ',')
 ok = bad = 0
 for p, es in bd.items():
     for e in es:
-        if not e['note'].startswith('A '):
+        if not e['note'].startswith(('A ', 'F ')):
             continue
         o, n = plain(e['old']), plain(e['new'])
         ow, nw = o.split(), n.split()

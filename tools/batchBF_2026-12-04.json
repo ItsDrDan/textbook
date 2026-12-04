@@ -1,0 +1,605 @@
+{
+ "batch": "BF",
+ "date": "2026-12-04",
+ "uploads": [],
+ "edits": {
+  "597054": [
+   {
+    "old": "<p>The bond in a hydrogen molecule, measured as the distance between the two nuclei, is about 7.4 &times; 10<sup>&minus;11</sup> m, or 74 picometers (pm; 1 pm = 1 &times; 10<sup>&minus;12</sup> m). This particular bond length represents a balance between several forces: the attractions between oppositely charged electrons and nuclei, the repulsion between two negatively charged electrons, and the repulsion between two positively charged nuclei. If the nuclei were closer together, they would repel each other more strongly; if the nuclei were farther apart, there would be less attraction between the positive and negative particles.</p>",
+    "new": "<p>The bond length in a hydrogen molecule is the distance between the two nuclei: about 7.4 &times; 10<sup>&minus;11</sup> m, or 74 picometers (pm; 1 pm = 1 &times; 10<sup>&minus;12</sup> m). This bond length is a balance between three forces: the attraction between the oppositely charged electrons and nuclei, the repulsion between the two negatively charged electrons, and the repulsion between the two positively charged nuclei. If the nuclei were closer together, they would repel each other more strongly. If they were farther apart, there would be less attraction between the positive and negative particles.</p>",
+    "count": 1,
+    "note": "F 1.1: plain-language rewrite"
+   }
+  ],
+  "597057": [
+   {
+    "old": "<p>When placed between oppositely charged plates, polar molecules orient themselves so that their positive ends are closer to the negative plate and their negative ends are closer to the positive plate (see Figure \\(\\PageIndex{6}\\) below).</p>",
+    "new": "<p>Placed between two oppositely charged plates, polar molecules turn so that their positive ends point toward the negative plate and their negative ends point toward the positive plate (see Figure \\(\\PageIndex{6}\\) below).</p>",
+    "count": 1,
+    "note": "F 1.4: plain-language rewrite"
+   }
+  ],
+  "597059": [
+   {
+    "old": "<p>Since the early 1900s, the US Department of Agriculture has been providing science-based dietary guidelines for the public. The MyPlate illustration, introduced in 2011, gives a simple, visual picture of how much of what kind of foods make up a good, balanced diet; the 2025&ndash;2030 <em>Dietary Guidelines for Americans</em>, released in January 2026, present their advice with a new food pyramid graphic instead (<a style=\"text-decoration:underline\" href=\"https://realfood.gov/\" rel=\"noopener\" target=\"_blank\">realfood.gov</a>). The new guidelines still say saturated fat should not exceed 10% of daily calories, advise against added sugars, set sodium below 2,300 mg a day for people 14 and older, and favor oils with essential fatty acids, such as olive oil (Source: USDA and HHS, <a style=\"text-decoration:underline\" href=\"https://realfood.gov/documents/DGA.pdf\" rel=\"noopener\" target=\"_blank\"><em>Dietary Guidelines for Americans, 2025&ndash;2030</em></a>). A difference as simple as a single versus a double carbon&ndash;carbon bond, the difference between &ldquo;good&rdquo; and &ldquo;bad&rdquo; fats, can have a significant impact on health.</p>",
+    "new": "<p>Since the early 1900s, the US Department of Agriculture has been providing science-based dietary guidelines for the public. The MyPlate illustration, introduced in 2011, gives a simple, visual picture of how much of what kind of foods make up a good, balanced diet. The 2025&ndash;2030 <em>Dietary Guidelines for Americans</em>, released in January 2026, present their advice with a new food pyramid graphic instead (<a style=\"text-decoration:underline\" href=\"https://realfood.gov/\" rel=\"noopener\" target=\"_blank\">realfood.gov</a>). The new guidelines still say saturated fat should not exceed 10% of daily calories, advise against added sugars, set sodium below 2,300 mg a day for people 14 and older, and favor oils with essential fatty acids, such as olive oil (Source: USDA and HHS, <a style=\"text-decoration:underline\" href=\"https://realfood.gov/documents/DGA.pdf\" rel=\"noopener\" target=\"_blank\"><em>Dietary Guidelines for Americans, 2025&ndash;2030</em></a>). A difference as simple as a single versus a double carbon&ndash;carbon bond, the difference between &ldquo;good&rdquo; and &ldquo;bad&rdquo; fats, can have a significant impact on health.</p>",
+    "count": 1,
+    "note": "F 1.6: plain-language rewrite"
+   }
+  ],
+  "597060": [
+   {
+    "old": "<p>Since the two \\(\\ce{C's}\\) at the double bond have trigonal planar geometry with bond angles 120<sup>o</sup>, the double bond between them fits in the zigzag skeletal structure, like alkanes, except that two lines are drawn where there is a double bond in the chain.</p>",
+    "new": "<p>The two carbons of a double bond are trigonal planar, with bond angles of 120<sup>o</sup>. So a double bond fits into the zigzag skeletal structure just like the bonds of an alkane. The only difference is that two lines are drawn where there is a double bond in the chain.</p>",
+    "count": 1,
+    "note": "F 1.7: plain-language rewrite"
+   },
+   {
+    "old": "<p><strong>Skeletal formulas</strong> or line-angle formulas overcome these drawbacks by simplifying the representation of organic compounds by omitting \\(\\ce{C's}\\) and \\(\\ce{H's}\\) in the formula and showing only the skeleton of the compound by \\(\\ce{C}\\)-to-\\(\\ce{C}\\) bonds as lines in a geometry that is closer to the actual geometry. Any heteroatom and \\(\\ce{H's}\\) attached to the heteroatom are shown in the skeletal formula.</p>",
+    "new": "<p><strong>Skeletal formulas</strong>, or line-angle formulas, fix these problems. They leave out the C and H symbols and show only the skeleton: each C&ndash;C bond is a line, drawn at an angle closer to the real geometry. Any heteroatom, and any H attached to a heteroatom, is still shown.</p>",
+    "count": 1,
+    "note": "F 1.7: plain-language rewrite"
+   }
+  ],
+  "597061": [
+   {
+    "old": "<p>Deoxyribonucleic acid (DNA) is found in every living organism and contains the genetic information that determines the organism&rsquo;s characteristics, provides the blueprint for making the proteins necessary for life, and serves as a template to pass this information on to the organism&rsquo;s offspring. A DNA molecule consists of two (anti-)parallel chains of repeating nucleotides, which form its well-known double helical structure, as shown in Figure \\(\\PageIndex{10}\\).</p>",
+    "new": "<p>Deoxyribonucleic acid (DNA) is found in every living organism. It holds the genetic information that determines the organism&rsquo;s characteristics. It is the blueprint for making the proteins needed for life, and the template that passes this information on to the organism&rsquo;s offspring. A DNA molecule has two antiparallel chains of repeating nucleotides, which form its well-known double helix (Figure \\(\\PageIndex{10}\\)).</p>",
+    "count": 1,
+    "note": "F 1.8: plain-language rewrite"
+   },
+   {
+    "old": "<p>If you can draw a Lewis structure and decide where the polar bonds are, you can predict almost every physical property we discuss this semester. Lecture ranks the forces <strong>dispersion &lt; dipole&ndash;dipole &lt; hydrogen bonding</strong> and insists on keeping two different comparisons apart: boiling point compares a compound with itself, solubility compares a solute with its solvent.</p>",
+    "new": "<p>If you can draw a Lewis structure and decide where the polar bonds are, you can predict almost every physical property we discuss this semester. Lecture ranks the forces <strong>dispersion &lt; dipole&ndash;dipole &lt; hydrogen bonding</strong>. It also keeps two different comparisons apart: boiling point compares a compound with itself, and solubility compares a solute with its solvent.</p>",
+    "count": 1,
+    "note": "F 1.8: plain-language rewrite"
+   }
+  ],
+  "597065": [
+   {
+    "old": "<p>The section above contrasts hexane with sodium chloride as &quot;organic versus inorganic.&quot; In lecture the same comparison is read as <strong>molecular versus ionic</strong>, which is the comparison that actually predicts properties.</p>",
+    "new": "<p>The section above contrasts hexane with sodium chloride as &quot;organic versus inorganic.&quot; In lecture, the same comparison is read as <strong>molecular versus ionic</strong>. That is the comparison that actually predicts properties.</p>",
+    "count": 1,
+    "note": "F 2.1: plain-language rewrite"
+   },
+   {
+    "old": "<p>Two reminders from Chapter 1 that this chapter leans on: hexane is nonpolar, so dispersion forces are the only attraction between its molecules (Section 1.8), and &quot;flammable&quot; is the one property that makes a hydrocarbon dangerous to handle.</p>",
+    "new": "<p>Two reminders from Chapter 1 that this chapter leans on. First, hexane is nonpolar, so dispersion forces are the only attraction between its molecules (Section 1.8). Second, &quot;flammable&quot; is the one property that makes a hydrocarbon dangerous to handle.</p>",
+    "count": 1,
+    "note": "F 2.1: plain-language rewrite"
+   }
+  ],
+  "597066": [
+   {
+    "old": "<p>The parent names for one to ten carbons (meth-, eth-, prop-, but-, then the Greek numbers pent- through dec-) are the vocabulary for every name in the rest of the course; the table of parents and alkyl groups is in Section 2.5.</p>",
+    "new": "<p>The parent names for one to ten carbons are meth-, eth-, prop-, but-, and then the Greek numbers pent- through dec-. They are the vocabulary for every name in the rest of the course. The table of parents and alkyl groups is in Section 2.5.</p>",
+    "count": 1,
+    "note": "F 2.2: plain-language rewrite"
+   }
+  ],
+  "597067": [
+   {
+    "old": "<p>The structure of isobutane shows a continuous chain of three carbon atoms only, with the fourth attached as a branch off the middle carbon atom of the continuous chain, which is different from the structures of butane (compare the two structures in Figure \\(\\PageIndex{1}\\)).</p>",
+    "new": "<p>In isobutane, the longest continuous chain has only three carbon atoms. The fourth carbon is a branch off the middle carbon of that chain. Butane is different: all four carbons are in one continuous chain (compare the two structures in Figure \\(\\PageIndex{1}\\)).</p>",
+    "count": 1,
+    "note": "F 2.3: plain-language rewrite"
+   },
+   {
+    "old": "<p>Unlike C<sub>4</sub>H<sub>10</sub>, the compounds methane (CH<sub>4</sub>), ethane (C<sub>2</sub>H<sub>6</sub>), and propane (C<sub>3</sub>H<sub>8</sub>) do not exist in isomeric forms because there is only one way to arrange the atoms in each formula so that each carbon atom has four bonds.</p>",
+    "new": "<p>Unlike C<sub>4</sub>H<sub>10</sub>, methane (CH<sub>4</sub>), ethane (C<sub>2</sub>H<sub>6</sub>), and propane (C<sub>3</sub>H<sub>8</sub>) have no isomers. For each of these formulas there is only one way to arrange the atoms so that every carbon atom has four bonds.</p>",
+    "count": 1,
+    "note": "F 2.3: plain-language rewrite"
+   },
+   {
+    "old": "<p>Lecture makes two distinctions here that students mix up on exams: a <strong>conformation</strong> (the same molecule twisted a different way) is not an isomer, and constitutional isomers come in two kinds you must name, <strong>skeletal</strong> and <strong>positional</strong>.</p>",
+    "new": "<p>Lecture makes two distinctions here that students mix up on exams. First, a <strong>conformation</strong> (the same molecule twisted a different way) is not an isomer. Second, constitutional isomers come in two kinds you must name: <strong>skeletal</strong> and <strong>positional</strong>.</p>",
+    "count": 1,
+    "note": "F 2.3: plain-language rewrite"
+   }
+  ],
+  "597071": [
+   {
+    "old": "<p>Combustion is balanced the way you learned in CHEM 3A: carbon first, then hydrogen, then oxygen last (and if the oxygen count comes out odd, double every coefficient). Halogenation is written with &quot;light or heat&quot; over the arrow and gives a <em>mixture</em> whenever the alkane has more than one kind of hydrogen, as Example 2 shows; the methane example earlier in this section gives CH<sub>3</sub>Cl, then CH<sub>2</sub>Cl<sub>2</sub>, CHCl<sub>3</sub>, and CCl<sub>4</sub> as chlorine keeps substituting.</p>",
+    "new": "<p>Combustion is balanced the way you learned in CHEM 3A: carbon first, then hydrogen, then oxygen last. (If the oxygen count comes out odd, double every coefficient.) Halogenation is written with &quot;light or heat&quot; over the arrow. It gives a <em>mixture</em> whenever the alkane has more than one kind of hydrogen, as Example 2 shows. The methane example earlier in this section gives CH<sub>3</sub>Cl, then CH<sub>2</sub>Cl<sub>2</sub>, CHCl<sub>3</sub>, and CCl<sub>4</sub>, as chlorine keeps substituting.</p>",
+    "count": 1,
+    "note": "F 2.7: plain-language rewrite"
+   }
+  ],
+  "597079": [
+   {
+    "old": "<li>Alkenes of the type R&ndash;CH=CH&ndash;R can exist as cis and trans isomers; cis if the two R groups are on the same side of the carbon-to-carbon double bond, and trans if the two R groups are on opposite sides of the carbon-to-carbon double bond.</li>",
+    "new": "<li>Alkenes of the type R&ndash;CH=CH&ndash;R can exist as cis and trans isomers. In the cis isomer the two R groups are on the same side of the carbon-to-carbon double bond; in the trans isomer they are on opposite sides.</li>",
+    "count": 1,
+    "note": "F 3.2: plain-language rewrite"
+   }
+  ],
+  "597082": [
+   {
+    "old": "<p>In this chapter every polymer is an <strong>addition</strong> polymer, and its repeating unit has exactly the atoms of the monomer: copy the monomer, turn its C=C into C&ndash;C, and add a bond sticking out of each end.</p>",
+    "new": "<p>In this chapter every polymer is an <strong>addition</strong> polymer, and its repeating unit has exactly the atoms of the monomer. To draw the repeating unit, copy the monomer, turn its C=C into C&ndash;C, and add a bond sticking out of each end.</p>",
+    "count": 1,
+    "note": "F 3.5: plain-language rewrite"
+   }
+  ],
+  "597085": [
+   {
+    "old": "<p>Lecture's version of this section is a short checklist: benzene is the parent, <em>ortho</em>/<em>meta</em>/<em>para</em> are for exactly two groups, four special parents (toluene, phenol, aniline, benzoic acid) own carbon 1, and when the ring hangs off a longer chain it becomes <strong>phenyl</strong>.</p>",
+    "new": "<p>Lecture's version of this section is a short checklist. Benzene is the parent. <em>Ortho</em>, <em>meta</em> and <em>para</em> are used only for exactly two groups. Four special parents (toluene, phenol, aniline, benzoic acid) own carbon 1. When the ring hangs off a longer chain, it becomes a <strong>phenyl</strong> group.</p>",
+    "count": 1,
+    "note": "F 3.8: plain-language rewrite"
+   },
+   {
+    "old": "<p>Three aromatic stories play out in the operatory. First, <strong>benzocaine</strong>, the active ingredient in topical anesthetic gel applied before scaling or injections, is a <em>para</em>-disubstituted benzene: an amino group (&ndash;NH<sub>2</sub>) on carbon 1 and an ester group straight across on carbon 4. Spotting that 1,4 pattern is exactly the naming skill in this section. Second, tobacco smoke carries <strong>polynuclear aromatic hydrocarbons</strong> such as benzo[<em>a</em>]pyrene directly onto oral tissue, which is why smokers have a much higher rate of oral squamous cell carcinoma (Source: National Cancer Institute, <a style=\"text-decoration:underline\" href=\"https://www.cancer.gov/types/head-and-neck/patient/oral-prevention-pdq\" rel=\"noopener\" target=\"_blank\">Oral Cavity Cancer Prevention</a>) and of <em>periodontitis</em> (infection and bone loss around the teeth that follows untreated <em>gingivitis</em>) (Source: CDC, <a style=\"text-decoration:underline\" href=\"https://www.cdc.gov/tobacco/campaign/tips/diseases/periodontal-gum-disease.html\" rel=\"noopener\" target=\"_blank\">Smoking, Gum Disease, and Tooth Loss</a>). Smoking also narrows gingival blood vessels, so the bleeding that normally signals gum disease may be masked. Third, the resins you work with every day are alkene chemistry: pit-and-fissure sealants and composite restorations are methacrylate monomers (Bis-GMA and its thinner partners) whose C=C bonds open under the curing light and link into a hard addition polymer, and denture bases and orthodontic retainers are poly(methyl methacrylate), the acrylic in the polymer table.</p>",
+    "new": "<p>Three aromatic stories play out in the operatory. First, <strong>benzocaine</strong>, the active ingredient in topical anesthetic gel applied before scaling or injections, is a <em>para</em>-disubstituted benzene. It has an amino group (&ndash;NH<sub>2</sub>) on carbon 1 and an ester group straight across on carbon 4. Spotting that 1,4 pattern is exactly the naming skill in this section. Second, tobacco smoke carries <strong>polynuclear aromatic hydrocarbons</strong>, such as benzo[<em>a</em>]pyrene, directly onto oral tissue. That is why smokers have a much higher rate of oral squamous cell carcinoma (Source: National Cancer Institute, <a style=\"text-decoration:underline\" href=\"https://www.cancer.gov/types/head-and-neck/patient/oral-prevention-pdq\" rel=\"noopener\" target=\"_blank\">Oral Cavity Cancer Prevention</a>) and of <em>periodontitis</em>, the infection and bone loss around the teeth that follows untreated <em>gingivitis</em> (Source: CDC, <a style=\"text-decoration:underline\" href=\"https://www.cdc.gov/tobacco/campaign/tips/diseases/periodontal-gum-disease.html\" rel=\"noopener\" target=\"_blank\">Smoking, Gum Disease, and Tooth Loss</a>). Smoking also narrows gingival blood vessels, so the bleeding that normally signals gum disease may be hidden. Third, the resins you work with every day are alkene chemistry. Pit-and-fissure sealants and composite restorations are methacrylate monomers (Bis-GMA and its thinner partners). Their C=C bonds open under the curing light and link into a hard addition polymer. Denture bases and orthodontic retainers are poly(methyl methacrylate), the acrylic in the polymer table.</p>",
+    "count": 1,
+    "note": "F 3.8: plain-language rewrite"
+   }
+  ],
+  "597092": [
+   {
+    "old": "<p>Alcohols have higher boiling points than do ethers and alkanes of similar molar masses because the OH group allows alcohol molecules to engage in hydrogen bonding. Alcohols of four or fewer carbon atoms are soluble in water because the alcohol molecules engage in hydrogen bonding with water molecules; comparable alkane molecules cannot engage in hydrogen bonding.</p>",
+    "new": "<p>Alcohols have higher boiling points than ethers and alkanes of similar molar mass, because the OH group lets alcohol molecules hydrogen bond with each other. Alcohols with four or fewer carbon atoms dissolve in water, because their molecules hydrogen bond with water molecules. Alkane molecules of similar size cannot hydrogen bond.</p>",
+    "count": 1,
+    "note": "F 4.3: plain-language rewrite"
+   },
+   {
+    "old": "<li><strong>Ethers and thiols</strong> are polar, so they have <strong>dipole&ndash;dipole</strong> forces, but they cannot hydrogen bond with each other: an ether has no H on its O, and the S&ndash;H of a thiol is not polar enough. (S&ndash;H is barely polar, so thiols are weak even at dipole&ndash;dipole; they are known for strong odors, not strong attractions.) Ethers <em>can</em> hydrogen bond to an R&ndash;OH or to water, because the ether oxygen's lone pairs accept the H.</li>",
+    "new": "<li><strong>Ethers and thiols</strong> are polar, so they have <strong>dipole&ndash;dipole</strong> forces. But they cannot hydrogen bond with each other: an ether has no H on its O, and the S&ndash;H of a thiol is not polar enough. (S&ndash;H is barely polar, so thiols are weak even at dipole&ndash;dipole; they are known for strong odors, not strong attractions.) Ethers <em>can</em> hydrogen bond to an R&ndash;OH or to water, because the lone pairs on the ether oxygen accept the H.</li>",
+    "count": 1,
+    "note": "F 4.3: plain-language rewrite"
+   }
+  ],
+  "597095": [
+   {
+    "old": "<p>Glycerin (glycerol) is the water-holding base of suppositories and lubricating gels for the same reason it works in toothpaste: three O&ndash;H groups hold water by hydrogen bonding and keep the product soft. Propylene glycol is a common solvent for drugs that do not dissolve well in water alone, including some injectable and oral liquid medications; its low toxicity, explained above, is what makes that use acceptable.</p>",
+    "new": "<p>Glycerin (glycerol) is the water-holding base of suppositories and lubricating gels, for the same reason it works in toothpaste: its three O&ndash;H groups hold water by hydrogen bonding and keep the product soft. Propylene glycol is a common solvent for drugs that do not dissolve well in water alone, including some injectable and oral liquid medications. Its low toxicity, explained above, is what makes that use acceptable.</p>",
+    "count": 1,
+    "note": "F 4.6: plain-language rewrite"
+   }
+  ],
+  "597098": [
+   {
+    "old": "<p>Thiols are named like alcohols: name the parent carbon chain, keep the <strong>full alkane name (do not drop the -e)</strong>, add the suffix <strong>-thiol</strong>, and number the chain to give the SH the lowest number: CH<sub>3</sub>CH<sub>2</sub>SH is <strong>ethanethiol</strong>, CH<sub>3</sub>CH(SH)CH<sub>2</sub>CH<sub>3</sub> is <strong>2-butanethiol</strong>, (CH<sub>3</sub>)<sub>2</sub>CHCH<sub>2</sub>SH is <strong>2-methyl-1-propanethiol</strong>. Common names use &quot;mercaptan&quot; (ethyl mercaptan), the word the section text uses and the one you will still see on gas-odorant and safety labels. Thiols and related sulfur compounds are responsible for the smells of onions, garlic and skunk spray (the rotten-egg smell is hydrogen sulfide, H<sub>2</sub>S, which is not a thiol), and methanethiol or ethanethiol is added to natural gas and LP gas so leaks can be smelled.</p>",
+    "new": "<p>Thiols are named like alcohols: name the parent carbon chain, keep the <strong>full alkane name (do not drop the -e)</strong>, add the suffix <strong>-thiol</strong>, and number the chain to give the SH the lowest number. Examples: CH<sub>3</sub>CH<sub>2</sub>SH is <strong>ethanethiol</strong>, CH<sub>3</sub>CH(SH)CH<sub>2</sub>CH<sub>3</sub> is <strong>2-butanethiol</strong>, (CH<sub>3</sub>)<sub>2</sub>CHCH<sub>2</sub>SH is <strong>2-methyl-1-propanethiol</strong>. Common names use &quot;mercaptan&quot; (ethyl mercaptan), the word the section text uses and the one you will still see on gas-odorant and safety labels. Thiols and related sulfur compounds are responsible for the smells of onions, garlic and skunk spray. (The rotten-egg smell is hydrogen sulfide, H<sub>2</sub>S, which is not a thiol.) Methanethiol or ethanethiol is added to natural gas and LP gas so leaks can be smelled.</p>",
+    "count": 1,
+    "note": "F 4.9: plain-language rewrite"
+   }
+  ],
+  "597105": [
+   {
+    "old": "<p>Accumulation of lactate after strenuous exercise accompanies muscle fatigue, but lactate itself is no longer thought to be the main cause of that fatigue (Source: Allen, Lamb and Westerblad, <a style=\"text-decoration:underline\" href=\"https://doi.org/10.1152/physrev.00015.2007\" rel=\"noopener\" target=\"_blank\">Skeletal muscle fatigue: cellular mechanisms</a>, <em>Physiological Reviews</em>, 2008).</p>",
+    "new": "<p>Lactate builds up during hard exercise, at the same time as muscle fatigue. But lactate itself is no longer thought to be the main cause of that fatigue (Source: Allen, Lamb and Westerblad, <a style=\"text-decoration:underline\" href=\"https://doi.org/10.1152/physrev.00015.2007\" rel=\"noopener\" target=\"_blank\">Skeletal muscle fatigue: cellular mechanisms</a>, <em>Physiological Reviews</em>, 2008).</p>",
+    "count": 1,
+    "note": "F 5.4: plain-language rewrite"
+   },
+   {
+    "old": "<li>You can never get a 3&deg; alcohol by reducing a carbonyl, and the reverse is also true: a 3&deg; alcohol has no H on the carbinol carbon, so it cannot be oxidized to a carbonyl (Chapter 4).</li>",
+    "new": "<li>You can never get a 3&deg; alcohol by reducing a carbonyl. The reverse is also true: a 3&deg; alcohol has no H on the carbinol carbon, so it cannot be oxidized to a carbonyl (Chapter 4).</li>",
+    "count": 1,
+    "note": "F 5.4: plain-language rewrite"
+   }
+  ],
+  "597109": [
+   {
+    "old": "<p>Examples: CH<sub>3</sub>CH(OCH<sub>3</sub>)COOH is <strong>2-methoxypropanoic acid</strong>; CH<sub>3</sub>CHBrCH<sub>2</sub>CH<sub>2</sub>COOH is <strong>4-bromopentanoic acid</strong>; CH<sub>3</sub>COCH(CH<sub>3</sub>)COOH is <strong>2-methyl-3-oxobutanoic acid</strong>. Ring acids are named as derivatives of benzoic acid, with the ring carbon carrying the COOH as C1 and the lowest possible numbers for the other groups; <em>ortho/meta/para</em> are still used in common names. 2-Hydroxybenzoic acid is <strong>salicylic acid</strong> (the parent of aspirin), and 4-aminobenzoic acid is <strong>PABA</strong> (released when benzocaine is hydrolyzed, Section 6.8).</p>",
+    "new": "<p>Examples: CH<sub>3</sub>CH(OCH<sub>3</sub>)COOH is <strong>2-methoxypropanoic acid</strong>. CH<sub>3</sub>CHBrCH<sub>2</sub>CH<sub>2</sub>COOH is <strong>4-bromopentanoic acid</strong>. CH<sub>3</sub>COCH(CH<sub>3</sub>)COOH is <strong>2-methyl-3-oxobutanoic acid</strong>. Ring acids are named as derivatives of benzoic acid. The ring carbon carrying the COOH is C1, and the other groups get the lowest possible numbers. <em>Ortho/meta/para</em> are still used in common names. 2-Hydroxybenzoic acid is <strong>salicylic acid</strong> (the parent of aspirin), and 4-aminobenzoic acid is <strong>PABA</strong> (released when benzocaine is hydrolyzed, Section 6.8).</p>",
+    "count": 1,
+    "note": "F 6.1: plain-language rewrite"
+   }
+  ],
+  "597114": [
+   {
+    "old": "<p>In Experiment 6 &ndash; Carboxylic Acids and Esters you make five esters and identify them by smell: propyl acetate and pentyl acetate (both pear; the banana ester is isopentyl acetate, its branched isomer), octyl acetate (orange), benzyl acetate (jasmine), and methyl salicylate (wintergreen). Each one is a Fischer esterification (Section 6.7), and the smell that reaches you is the ester, not the acid or the alcohol you started with.</p>",
+    "new": "<p>In Experiment 6 &ndash; Carboxylic Acids and Esters you make five esters and identify them by smell: propyl acetate and pentyl acetate (both pear), octyl acetate (orange), benzyl acetate (jasmine), and methyl salicylate (wintergreen). (The banana ester is isopentyl acetate, the branched isomer of pentyl acetate.) Each one is made by a Fischer esterification (Section 6.7). The smell that reaches you is the ester, not the acid or the alcohol you started with.</p>",
+    "count": 1,
+    "note": "F 6.6: plain-language rewrite"
+   },
+   {
+    "old": "<p>Many small esters have pleasant fruity smells, and the section's table is worth reading as a list of molecules you will make and identify by nose in lab: ethyl butanoate (pineapple), methyl butanoate (apple), pentyl acetate (pear), isopentyl acetate (banana), pentyl butanoate (apricot), octyl acetate (orange), benzyl acetate (jasmine). Their volatility follows from their weak intermolecular forces; a carboxylic acid of the same size would hydrogen bond to itself and stay in the liquid. Esters are also good solvents (the ethyl acetate in nail-polish remover) for the same reason: polar enough to dissolve polar residues, no O&ndash;H to get in the way.</p>",
+    "new": "<p>Many small esters have pleasant fruity smells. Read the section's table as a list of molecules you will make and identify by nose in lab: ethyl butanoate (pineapple), methyl butanoate (apple), pentyl acetate (pear), isopentyl acetate (banana), pentyl butanoate (apricot), octyl acetate (orange), benzyl acetate (jasmine). They evaporate easily because their intermolecular forces are weak. A carboxylic acid of the same size would hydrogen bond to itself and stay in the liquid. Esters are also good solvents, like the ethyl acetate in nail-polish remover, for the same reason. They are polar enough to dissolve polar residues, and they have no O&ndash;H to get in the way.</p>",
+    "count": 1,
+    "note": "F 6.6: plain-language rewrite"
+   }
+  ],
+  "597115": [
+   {
+    "old": "<p><strong>Experiment 10 &ndash; Aspirin and Analgesics:</strong> you make aspirin by esterifying the <em>phenol</em> &ndash;OH of salicylic acid with acetic anhydride (a more reactive relative of acetic acid; the by-product is acetic acid instead of water). Unreacted salicylic acid still has a phenol, so a purple color with <strong>FeCl<sub>3</sub></strong> (Chapter 4) means the product is impure. You will also use thin-layer chromatography (TLC) to identify the analgesics in an over-the-counter pain reliever by comparing its spots with aspirin, acetaminophen, ibuprofen, naproxen, and caffeine.</p>",
+    "new": "<p><strong>Experiment 10 &ndash; Aspirin and Analgesics:</strong> you make aspirin by esterifying the <em>phenol</em> &ndash;OH of salicylic acid with acetic anhydride. Acetic anhydride is a more reactive relative of acetic acid, and the by-product is acetic acid instead of water. Unreacted salicylic acid still has a phenol, so a purple color with <strong>FeCl<sub>3</sub></strong> (Chapter 4) means the product is impure. You will also use thin-layer chromatography (TLC) to identify the analgesics in an over-the-counter pain reliever by comparing its spots with aspirin, acetaminophen, ibuprofen, naproxen, and caffeine.</p>",
+    "count": 1,
+    "note": "F 6.7: plain-language rewrite"
+   }
+  ],
+  "597121": [
+   {
+    "old": "<li><strong>IUPAC, 1&deg; amines:</strong> find the longest carbon chain that contains the carbon holding the NH<sub>2</sub>, change the <em>-e</em> of the alkane to <strong>-amine</strong>, number so that N gets the lowest locant, then apply all the other nomenclature rules: 1-propanamine, 2-butanamine.</li>",
+    "new": "<li><strong>IUPAC, 1&deg; amines:</strong> find the longest carbon chain that contains the carbon holding the NH<sub>2</sub>. Change the <em>-e</em> of the alkane name to <strong>-amine</strong>, and number the chain so that N gets the lowest locant. Then apply all the other naming rules: 1-propanamine, 2-butanamine.</li>",
+    "count": 1,
+    "note": "F 7.1: plain-language rewrite"
+   },
+   {
+    "old": "<li><strong>IUPAC, 2&deg; and 3&deg; amines:</strong> the longest alkyl chain bonded to N is the parent amine; every other group on the nitrogen is named as <em>N-alkyl</em> (the locant <em>N</em> says &quot;this is on the nitrogen&quot;), listed alphabetically if there is more than one: N-methylethanamine, N,N-dimethyl-1-propanamine, N-ethyl-N-methylcyclohexanamine.</li>",
+    "new": "<li><strong>IUPAC, 2&deg; and 3&deg; amines:</strong> the longest alkyl chain bonded to N is the parent amine. Every other group on the nitrogen is named as <em>N-alkyl</em>; the locant <em>N</em> says &quot;this is on the nitrogen.&quot; If there is more than one, list them alphabetically: N-methylethanamine, N,N-dimethyl-1-propanamine, N-ethyl-N-methylcyclohexanamine.</li>",
+    "count": 1,
+    "note": "F 7.1: plain-language rewrite"
+   }
+  ],
+  "597122": [
+   {
+    "old": "<li><strong>Ranking boiling and melting points.</strong> 1&deg; and 2&deg; amines boil <em>lower</em> than alcohols of similar size (weaker hydrogen bonds), <em>higher</em> than ethers of similar size (ethers cannot hydrogen bond with themselves), and <em>higher</em> than 3&deg; amines (no N&ndash;H, so no hydrogen bonding between 3&deg; amine molecules; they rely on dipole&ndash;dipole and dispersion forces). Methylamine, dimethylamine, trimethylamine, and ethylamine are gases at room temperature; most other amines are liquids.</li>",
+    "new": "<li><strong>Ranking boiling and melting points.</strong> 1&deg; and 2&deg; amines boil <em>lower</em> than alcohols of similar size, because their hydrogen bonds are weaker. They boil <em>higher</em> than ethers of similar size, because ethers cannot hydrogen bond with themselves. They also boil <em>higher</em> than 3&deg; amines: a 3&deg; amine has no N&ndash;H, so its molecules cannot hydrogen bond with each other and rely on dipole&ndash;dipole and dispersion forces. Methylamine, dimethylamine, trimethylamine, and ethylamine are gases at room temperature; most other amines are liquids.</li>",
+    "count": 1,
+    "note": "F 7.2: plain-language rewrite"
+   }
+  ],
+  "597125": [
+   {
+    "old": "<p>In lecture we rank amides with the same IMF questions we used for amines, and the answer is always &quot;amides win&quot;: a polar C=O plus N&ndash;H bonds gives the strongest hydrogen bonding of any family in this book, which is why most amides are solids.</p>",
+    "new": "<p>In lecture we rank amides with the same IMF questions we used for amines, and the answer is always &quot;amides win.&quot; A polar C=O plus N&ndash;H bonds gives amides the strongest hydrogen bonding of any family in this book. That is why most amides are solids.</p>",
+    "count": 1,
+    "note": "F 7.5: plain-language rewrite"
+   }
+  ],
+  "597127": [
+   {
+    "old": "<p>In lecture, amide hydrolysis is &quot;cut the C(=O)&ndash;N bond, then ask what each piece does under the conditions.&quot; The carbonyl side always becomes the acid part and the nitrogen side always becomes the amine part; acid or base decides which one ends up as a salt.</p>",
+    "new": "<p>In lecture, amide hydrolysis is &quot;cut the C(=O)&ndash;N bond, then ask what each piece does under the conditions.&quot; The carbonyl side always becomes the acid part, and the nitrogen side always becomes the amine part. Acid or base decides which of the two ends up as a salt.</p>",
+    "count": 1,
+    "note": "F 7.7: plain-language rewrite"
+   },
+   {
+    "old": "<p>Local anesthetics come in two chemical families, and the name tells you which: amide-type drugs have an &quot;i&quot; before the &quot;-caine&quot; (l<strong>i</strong>docaine, art<strong>i</strong>caine, mep<strong>i</strong>vacaine, pr<strong>i</strong>locaine, bup<strong>i</strong>vacaine); ester-type drugs do not (benzocaine, procaine). Most of them contain a 3&deg; amine (prilocaine and articaine have a 2&deg; amine; benzocaine has only an aromatic 1&deg; amine) joined through a short chain to an aromatic ring by either an <strong>amide</strong> or an <strong>ester</strong> link. The link decides the metabolism: esters are hydrolyzed quickly by esterases in plasma and release <em>p</em>-aminobenzoic acid (PABA), a known allergen, which is why ester anesthetics are now mostly limited to topical use; amides are broken down more slowly, mainly by enzymes in the liver, so liver disease matters in the health history.</p>",
+    "new": "<p>Local anesthetics come in two chemical families, and the name tells you which. Amide-type drugs have an &quot;i&quot; before the &quot;-caine&quot; (l<strong>i</strong>docaine, art<strong>i</strong>caine, mep<strong>i</strong>vacaine, pr<strong>i</strong>locaine, bup<strong>i</strong>vacaine). Ester-type drugs do not (benzocaine, procaine). Most of them contain a 3&deg; amine joined through a short chain to an aromatic ring, by either an <strong>amide</strong> or an <strong>ester</strong> link. (Prilocaine and articaine have a 2&deg; amine; benzocaine has only an aromatic 1&deg; amine.) The link decides how the drug is broken down. Esters are hydrolyzed quickly by esterases in plasma and release <em>p</em>-aminobenzoic acid (PABA), a known allergen. That is why ester anesthetics are now mostly limited to topical use. Amides are broken down more slowly, mainly by enzymes in the liver, so liver disease matters in the health history.</p>",
+    "count": 1,
+    "note": "F 7.7: plain-language rewrite"
+   }
+  ],
+  "597131": [
+   {
+    "old": "<p>Run the same scan on every new neurotransmitter: (1) find each nitrogen and count its carbons (1&deg;, 2&deg;, 3&deg;, or quaternary); (2) find each OH and decide whether it is on an aromatic ring (phenol) or a chain (alcohol); (3) find any C=O and ask what is attached (acid, ester, or amide).</p>",
+    "new": "<p>Run the same three-step scan on every new neurotransmitter. (1) Find each nitrogen and count the carbons on it (1&deg;, 2&deg;, 3&deg;, or quaternary). (2) Find each OH and decide whether it is on an aromatic ring (phenol) or on a chain (alcohol). (3) Find any C=O and ask what is attached to it (acid, ester, or amide).</p>",
+    "count": 1,
+    "note": "F 7.11: plain-language rewrite"
+   }
+  ],
+  "597134": [
+   {
+    "old": "<p>Animals, including humans, cannot synthesize carbohydrates from carbon dioxide and water and are therefore dependent on the plant kingdom to provide these vital compounds. We use carbohydrates not only for food (about half of the calories in the average U.S. diet; Source: USDA Agricultural Research Service, <a style=\"text-decoration:underline\" href=\"https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/1718/Table_7_EIN_INC_17.pdf\" rel=\"noopener\" target=\"_blank\">What We Eat in America, NHANES 2017&ndash;2018</a>) but also for clothing (cotton, linen, rayon), shelter (wood), fuel (wood), and paper (wood).</p>",
+    "new": "<p>Animals, including humans, cannot make carbohydrates from carbon dioxide and water, so we depend on plants to provide them. We use carbohydrates for food: they supply about half of the calories in the average U.S. diet (Source: USDA Agricultural Research Service, <a style=\"text-decoration:underline\" href=\"https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/1718/Table_7_EIN_INC_17.pdf\" rel=\"noopener\" target=\"_blank\">What We Eat in America, NHANES 2017&ndash;2018</a>). We also use them for clothing (cotton, linen, rayon), shelter (wood), fuel (wood), and paper (wood).</p>",
+    "count": 1,
+    "note": "F 8.1: plain-language rewrite"
+   }
+  ],
+  "597135": [
+   {
+    "old": "<p>On exams you do not need optical rotation values: read D/L straight from the bottom-most chiral carbon of the Fischer projection, and count chiral carbons as &quot;carbons with four different groups&quot; (an open-chain aldose with <em>n</em> carbons has <em>n</em> &minus; 2 of them).</p>",
+    "new": "<p>On exams you do not need optical rotation values. Read D or L straight from the bottom-most chiral carbon of the Fischer projection. Count chiral carbons as &quot;carbons with four different groups&quot;: an open-chain aldose with <em>n</em> carbons has <em>n</em> &minus; 2 of them.</p>",
+    "count": 1,
+    "note": "F 8.2: plain-language rewrite"
+   }
+  ],
+  "597136": [
+   {
+    "old": "<p>In 2023 the World Health Organization&rsquo;s cancer agency (IARC) listed aspartame as &ldquo;possibly carcinogenic to humans&rdquo; on limited evidence, but the WHO&ndash;FAO expert committee on food additives (JECFA) kept its acceptable daily intake of 40 mg per kg of body weight (Source: World Health Organization, <a style=\"text-decoration:underline\" href=\"https://www.who.int/news/item/14-07-2023-aspartame-hazard-and-risk-assessment-results-released\" rel=\"noopener\" target=\"_blank\">Aspartame Hazard and Risk Assessment Results Released</a>, 2023). The sweeteners approved in the United States are considered safe for healthy people in moderate amounts.</p>",
+    "new": "<p>In 2023 the World Health Organization&rsquo;s cancer agency (IARC) listed aspartame as &ldquo;possibly carcinogenic to humans&rdquo; on limited evidence. But the WHO&ndash;FAO expert committee on food additives (JECFA) kept its acceptable daily intake of 40 mg per kg of body weight (Source: World Health Organization, <a style=\"text-decoration:underline\" href=\"https://www.who.int/news/item/14-07-2023-aspartame-hazard-and-risk-assessment-results-released\" rel=\"noopener\" target=\"_blank\">Aspartame Hazard and Risk Assessment Results Released</a>, 2023). The sweeteners approved in the United States are considered safe for healthy people in moderate amounts.</p>",
+    "count": 1,
+    "note": "F 8.3: plain-language rewrite"
+   }
+  ],
+  "597137": [
+   {
+    "old": "<p><strong>HbA1c</strong> (glycated hemoglobin) is open-chain chemistry inside a red blood cell: the small open-chain fraction of glucose has a free aldehyde, which reacts with an amine group of hemoglobin (the N-terminal valine of the &beta; chain) and stays attached for the life of the cell, about 120 days. Higher average glucose means a larger glycated fraction, so HbA1c (normal below 5.7%; 5.7&ndash;6.4% is prediabetes; 6.5% or higher supports a diagnosis of diabetes; source: American Diabetes Association, <a style=\"text-decoration:underline\" href=\"https://doi.org/10.2337/dc26-S002\" rel=\"noopener\" target=\"_blank\">Standards of Care in Diabetes&mdash;2026, Section 2</a>) reports the average over two to three months, not today's value. Mutarotation keeps feeding that trace of aldehyde, which is why even a sugar that is 99.9% ring can still do aldehyde chemistry.</p>",
+    "new": "<p><strong>HbA1c</strong> (glycated hemoglobin) is open-chain chemistry inside a red blood cell. The small open-chain fraction of glucose has a free aldehyde. It reacts with an amine group of hemoglobin (the N-terminal valine of the &beta; chain) and stays attached for the life of the cell, about 120 days. Higher average glucose means a larger glycated fraction, so HbA1c reports the average over two to three months, not today's value. Normal is below 5.7%, 5.7&ndash;6.4% is prediabetes, and 6.5% or higher supports a diagnosis of diabetes (source: American Diabetes Association, <a style=\"text-decoration:underline\" href=\"https://doi.org/10.2337/dc26-S002\" rel=\"noopener\" target=\"_blank\">Standards of Care in Diabetes&mdash;2026, Section 2</a>). Mutarotation keeps feeding that trace of aldehyde. That is why even a sugar that is 99.9% ring can still do aldehyde chemistry.</p>",
+    "count": 1,
+    "note": "F 8.4: plain-language rewrite"
+   }
+  ],
+  "597138": [
+   {
+    "old": "<p>In lecture the chemistry of a monosaccharide is just the chemistry of its functional groups: hydroxyl groups explain every physical property, and the aldehyde and the terminal alcohol explain every reaction. Oxidation at C1, at C6, or at both gives three different sugar acids; reduction at C1 gives a sugar alcohol; and &quot;reducing sugar&quot; is a lab result you should be able to predict from one question: is there a free hemiacetal?</p>",
+    "new": "<p>In lecture, the chemistry of a monosaccharide is just the chemistry of its functional groups. The hydroxyl groups explain every physical property, and the aldehyde and the terminal alcohol explain every reaction. Oxidation at C1, at C6, or at both gives three different sugar acids. Reduction at C1 gives a sugar alcohol. And &quot;reducing sugar&quot; is a lab result you should be able to predict by asking one question: is there a free hemiacetal?</p>",
+    "count": 1,
+    "note": "F 8.5: plain-language rewrite"
+   },
+   {
+    "old": "<p>Above the kidney's threshold (about 180 mg/dL) glucose spills into the urine (<em>glucosuria</em>). Dipsticks use glucose oxidase and detect only glucose; the older copper-reduction tablet test (Clinitest) reacts with <em>any</em> reducing sugar, which is why it was used to screen infants' urine for galactose (galactosemia). The liver attaches glucuronic acid (the alduronic acid of glucose) to bilirubin and to drugs such as acetaminophen to make them water soluble (glucuronidation); newborns do this slowly, one cause of neonatal <em>jaundice</em>. On a lab report, bilirubin that already carries glucuronic acid is called <em>conjugated</em> or <em>direct</em> bilirubin; almost all jaundice in a baby&rsquo;s first days is <em>unconjugated</em> (indirect) bilirubin, because the newborn liver is short of the enzyme that attaches glucuronic acid (a glucuronosyltransferase) and the newborn&rsquo;s red blood cells have a shorter life span, so more bilirubin is made.<sup>1</sup> Two sugar alcohols are drugs: IV <strong>mannitol</strong> pulls water from tissue by osmosis (an osmotic diuretic); oral <strong>sorbitol</strong> holds water in the gut (an osmotic laxative).</p>",
+    "new": "<p>Above the kidney's threshold (about 180 mg/dL), glucose spills into the urine (<em>glucosuria</em>). Dipsticks use glucose oxidase and detect only glucose. The older copper-reduction tablet test (Clinitest) reacts with <em>any</em> reducing sugar, which is why it was used to screen infants' urine for galactose (galactosemia). The liver attaches glucuronic acid (the alduronic acid of glucose) to bilirubin and to drugs such as acetaminophen to make them water soluble (glucuronidation). Newborns do this slowly, which is one cause of neonatal <em>jaundice</em>. On a lab report, bilirubin that already carries glucuronic acid is called <em>conjugated</em> or <em>direct</em> bilirubin. Almost all jaundice in a baby&rsquo;s first days is <em>unconjugated</em> (indirect) bilirubin, for two reasons: the newborn liver is short of the enzyme that attaches glucuronic acid (a glucuronosyltransferase), and the newborn&rsquo;s red blood cells have a shorter life span, so more bilirubin is made.<sup>1</sup> Two sugar alcohols are drugs. IV <strong>mannitol</strong> pulls water from tissue by osmosis (an osmotic diuretic). Oral <strong>sorbitol</strong> holds water in the gut (an osmotic laxative).</p>",
+    "count": 1,
+    "note": "F 8.5: plain-language rewrite"
+   }
+  ],
+  "597140": [
+   {
+    "old": "<p><strong>Heparin</strong>, the IV anticoagulant, is a sulfated polysaccharide of uronic acids and amino sugars, too large and charged to be absorbed from the gut, which is why it is given by injection and never by mouth. Glycogen is the reason a fasting patient keeps a normal blood glucose for most of a day: the liver breaks glucose units off the many branch ends of its glycogen (Chapter 13 covers the enzymes).</p>",
+    "new": "<p><strong>Heparin</strong>, the IV anticoagulant, is a sulfated polysaccharide of uronic acids and amino sugars. It is too large and too charged to be absorbed from the gut, which is why it is given by injection and never by mouth. Glycogen is the reason a fasting patient keeps a normal blood glucose for most of a day. The liver breaks glucose units off the many branch ends of its glycogen (Chapter 13 covers the enzymes).</p>",
+    "count": 1,
+    "note": "F 8.7: plain-language rewrite"
+   }
+  ],
+  "597144": [
+   {
+    "old": "<p>In lecture, lipids are the one family defined by a physical property, not a functional group: they dissolve in nonpolar solvents and not in water. The first sort is <strong>hydrolyzable</strong> (contains an ester or amide you can split with water) versus <strong>non-hydrolyzable</strong>; every hydrolyzable lipid is built from the fatty acids of this section, so the skills here (saturation, cis/trans, omega numbering, melting-point ranking) carry through the whole chapter.</p>",
+    "new": "<p>In lecture, lipids are the one family defined by a physical property, not a functional group: they dissolve in nonpolar solvents and not in water. The first sort is <strong>hydrolyzable</strong> (contains an ester or amide you can split with water) versus <strong>non-hydrolyzable</strong>. Every hydrolyzable lipid is built from the fatty acids of this section. So the skills here (saturation, cis/trans, omega numbering, melting-point ranking) carry through the whole chapter.</p>",
+    "count": 1,
+    "note": "F 9.1: plain-language rewrite"
+   },
+   {
+    "old": "<p>The prostaglandins are among the most potent biological substances known. Slight structural differences give them highly distinct biological effects; however, all prostaglandins exhibit some ability to induce smooth muscle contraction, lower blood pressure, and contribute to the inflammatory response. Aspirin and other nonsteroidal anti-inflammatory agents, such as ibuprofen, obstruct the synthesis of prostaglandins by inhibiting cyclooxygenase, the enzyme needed for the initial step in the conversion of arachidonic acid to prostaglandins.</p>",
+    "new": "<p>The prostaglandins are among the most potent biological substances known. Small differences in structure give them very different effects. Still, all prostaglandins can make smooth muscle contract, lower blood pressure, and add to the inflammatory response. Aspirin and other nonsteroidal anti-inflammatory drugs, such as ibuprofen, block prostaglandin synthesis. They inhibit cyclooxygenase, the enzyme for the first step in turning arachidonic acid into prostaglandins.</p>",
+    "count": 1,
+    "note": "F 9.1: plain-language rewrite"
+   },
+   {
+    "old": "<p>Waxes are tools of the trade: baseplate, bite-registration, and orthodontic relief waxes (paraffin hydrocarbons blended with beeswax esters) soften near mouth temperature, and lanolin lip balm protects patients' lips during long appointments.</p>",
+    "new": "<p>Waxes are tools of the trade. Baseplate, bite-registration, and orthodontic relief waxes are paraffin hydrocarbons blended with beeswax esters, and they soften near mouth temperature. Lanolin lip balm protects patients' lips during long appointments.</p>",
+    "count": 1,
+    "note": "F 9.1: plain-language rewrite"
+   }
+  ],
+  "597146": [
+   {
+    "old": "<p>One older test of fetal lung maturity measures the lecithin-to-sphingomyelin (L/S) ratio in the amniotic fluid; an L/S ratio of about 2 or more suggests the lungs are mature. Prevention and treatment include corticosteroids given to the mother before an expected preterm birth (to speed lung development), surfactant given into the baby's lungs, and breathing support such as a ventilator.</p>",
+    "new": "<p>One older test of fetal lung maturity measures the lecithin-to-sphingomyelin (L/S) ratio in the amniotic fluid. An L/S ratio of about 2 or more suggests the lungs are mature. Prevention and treatment include corticosteroids given to the mother before an expected preterm birth (to speed lung development), surfactant given into the baby's lungs, and breathing support such as a ventilator.</p>",
+    "count": 1,
+    "note": "F 9.3: plain-language rewrite"
+   }
+  ],
+  "597149": [
+   {
+    "old": "<p>The sex hormones are a class of steroid hormones secreted by the gonads (ovaries or testes), the placenta, and the adrenal glands. Testosterone and androstenedione are the primary male sex hormones, or <em>androgens</em>, controlling the primary sexual characteristics of males, or the development of the male genital organs and the continuous production of sperm. Androgens are also responsible for the development of secondary male characteristics, such as facial hair, deep voice, and muscle strength. Two kinds of sex hormones are of particular importance in females: progesterone, which prepares the uterus for pregnancy and prevents the further release of eggs from the ovaries during pregnancy, and the estrogens, which are mainly responsible for the development of female secondary sexual characteristics, such as breast development and increased deposition of fat tissue in the breasts, the buttocks, and the thighs. Both males and females produce androgens and estrogens, differing in the amounts of secreted hormones rather than in the presence or absence of one or the other.</p>",
+    "new": "<p>The sex hormones are steroid hormones made by the gonads (ovaries or testes), the placenta, and the adrenal glands. Testosterone and androstenedione are the main male sex hormones, or <em>androgens</em>. They control the primary sexual characteristics of males: the development of the male genital organs and the continuous production of sperm. Androgens are also responsible for secondary male characteristics, such as facial hair, a deep voice, and muscle strength. Two kinds of sex hormones are especially important in females. Progesterone prepares the uterus for pregnancy and stops the ovaries from releasing more eggs during pregnancy. The estrogens are mainly responsible for female secondary sexual characteristics, such as breast development and more fat tissue in the breasts, the buttocks, and the thighs. Both males and females make androgens and estrogens; they differ in the amounts, not in having one kind and not the other.</p>",
+    "count": 1,
+    "note": "F 9.6: plain-language rewrite"
+   }
+  ],
+  "597154": [
+   {
+    "old": "<p>(a) The carboxyl group is the C(=O)O<sup>&minus;</sup> on the right; the amine group is the &ndash;NH<sub>3</sub><sup>+</sup> above the central carbon; the &alpha;-carbon is that central carbon, the one bonded to both; the R group is everything hanging off it to the left, &ndash;CH(OH)CH<sub>3</sub>.</p>",
+    "new": "<p>(a) The carboxyl group is the C(=O)O<sup>&minus;</sup> on the right. The amine group is the &ndash;NH<sub>3</sub><sup>+</sup> above the central carbon. The &alpha;-carbon is that central carbon, the one bonded to both. The R group is everything hanging off it to the left: &ndash;CH(OH)CH<sub>3</sub>.</p>",
+    "count": 1,
+    "note": "F 10.1: plain-language rewrite"
+   }
+  ],
+  "597155": [
+   {
+    "old": "<p>Because charge depends on pH, a mixture of amino acids (or proteins) can be separated by placing it in a buffer of known pH on a gel between two electrodes. Anything with a net negative charge migrates toward the positive electrode, anything positive toward the negative electrode, and a molecule sitting at its pI does not move. At pH 6.0, for example, glutamate (net &minus;) moves toward the positive electrode, lysine (net +) toward the negative electrode, and alanine (at its pI) stays put. Clinical labs use the same principle to separate hemoglobin variants such as sickle hemoglobin (HbS), which has lost two negative charges (one Glu &rarr; Val in each &beta; chain) and therefore migrates more slowly toward the positive electrode than normal HbA, and to separate serum proteins into albumin and globulin fractions. A protein is also least soluble at its pI, because with no net charge the molecules no longer repel one another and clump; that is how casein is precipitated from milk in the lab by adding acid to pH 4.6 (see Section 10.3).</p>",
+    "new": "<p>Because charge depends on pH, a mixture of amino acids (or proteins) can be separated on a gel in a buffer of known pH, between two electrodes. Anything with a net negative charge moves toward the positive electrode, and anything positive moves toward the negative electrode. A molecule sitting at its pI does not move. At pH 6.0, for example, glutamate (net &minus;) moves toward the positive electrode, lysine (net +) moves toward the negative electrode, and alanine (at its pI) stays put. Clinical labs use the same idea to separate hemoglobin variants. Sickle hemoglobin (HbS) has lost two negative charges (one Glu &rarr; Val in each &beta; chain), so it moves more slowly toward the positive electrode than normal HbA. Labs also separate serum proteins into albumin and globulin fractions this way. A protein is also least soluble at its pI: with no net charge, the molecules no longer repel one another, so they clump. That is how casein is precipitated from milk in the lab, by adding acid to pH 4.6 (see Section 10.3).</p>",
+    "count": 1,
+    "note": "F 10.2: plain-language rewrite"
+   }
+  ],
+  "597158": [
+   {
+    "old": "<p>Most of what a hygienist touches is protein. <strong>Type I collagen</strong> is the main protein of gingival connective tissue, the <em>periodontal ligament</em> (the fibers anchoring the tooth to bone) and the organic matrix of dentin and cementum. Enamel is about 96% hydroxyapatite mineral with almost no protein left after it matures, which is why it cannot repair itself; dentin is about 70% mineral and 20% collagen by weight, so it is tougher but softer, and in <em>periodontitis</em> (inflammatory loss of the tooth's supporting tissues) bacterial and host enzymes hydrolyze the collagen of the ligament and gum. <strong>Saliva</strong> is a protein solution: <em>mucins</em> (glycoproteins) lubricate and coat the mucosa; salivary <em>amylase</em> starts starch digestion; <em>lysozyme</em>, an enzyme, hydrolyzes the polysaccharide of bacterial cell walls; <em>lactoferrin</em> binds iron that bacteria need; and <em>statherin</em> keeps saliva's calcium and phosphate from precipitating, so the fluid stays supersaturated and ready to remineralize enamel. Within minutes of a prophylaxis, these proteins adsorb to the enamel as the <em>acquired pellicle</em>, the film that plaque biofilm attaches to; it protects against acid, but tea and coffee stains bind to it, and whitening pastes are rated by how well they remove it. <strong>Chlorhexidine</strong>, a positively charged antiseptic, binds to the negatively charged proteins of the pellicle and mucosa and is released over hours, a property called <em>substantivity</em>. Finally, hair and nails get their toughness from keratin's many disulfide bonds; enamel has none, because its strength is mineral, not protein.</p>",
+    "new": "<p>Most of what a hygienist touches is protein. <strong>Type I collagen</strong> is the main protein of gingival connective tissue, of the <em>periodontal ligament</em> (the fibers anchoring the tooth to bone), and of the organic matrix of dentin and cementum. Enamel is about 96% hydroxyapatite mineral, with almost no protein left after it matures, which is why it cannot repair itself. Dentin is about 70% mineral and 20% collagen by weight, so it is tougher but softer. In <em>periodontitis</em> (inflammatory loss of the tooth's supporting tissues), bacterial and host enzymes hydrolyze the collagen of the ligament and gum. <strong>Saliva</strong> is a protein solution. <em>Mucins</em> (glycoproteins) lubricate and coat the mucosa. Salivary <em>amylase</em> starts starch digestion. <em>Lysozyme</em>, an enzyme, hydrolyzes the polysaccharide of bacterial cell walls. <em>Lactoferrin</em> binds iron that bacteria need. <em>Statherin</em> keeps saliva's calcium and phosphate from precipitating, so the fluid stays supersaturated and ready to remineralize enamel. Within minutes of a prophylaxis, these proteins adsorb to the enamel as the <em>acquired pellicle</em>, the film that plaque biofilm attaches to. The pellicle protects against acid, but tea and coffee stains bind to it, and whitening pastes are rated by how well they remove it. <strong>Chlorhexidine</strong>, a positively charged antiseptic, binds to the negatively charged proteins of the pellicle and mucosa and is released over hours; this property is called <em>substantivity</em>. Finally, hair and nails get their toughness from the many disulfide bonds in keratin. Enamel has none, because its strength comes from mineral, not protein.</p>",
+    "count": 1,
+    "note": "F 10.5: plain-language rewrite"
+   }
+  ],
+  "597159": [
+   {
+    "old": "<p>The peptide bond's rigidity limits the peptide backbone's possible orientations, affecting its secondary and tertiary structure. The \\(\\ce{N-H}\\) groups can establish hydrogen bonds with the \\(\\ce{C=O}\\) groups within the same chain or between the neighboring chains that play an essential role in determining the secondary and tertiary structures of proteins that are described in a later section.</p>",
+    "new": "<p>The peptide bond is rigid, which limits the shapes the backbone can take and so affects secondary and tertiary structure. The \\(\\ce{N-H}\\) groups can hydrogen bond with \\(\\ce{C=O}\\) groups in the same chain or in a neighboring chain. These hydrogen bonds play a key role in the secondary and tertiary structures of proteins, described in later sections.</p>",
+    "count": 1,
+    "note": "F 10.6: plain-language rewrite"
+   }
+  ],
+  "597160": [
+   {
+    "old": "<p>The triple helix is made of three collagen peptides which are left-handed helices that are placed together on a common axis and displaced (translated) along the axis, forming a right-handed triple helix, as shown in Figure \\(\\PageIndex{1}\\) and Figure \\(\\PageIndex{5}\\).</p>",
+    "new": "<p>The triple helix is made of three collagen chains, and each chain is a left-handed helix. The three are wound together around a common axis, each shifted a little along it, to form a right-handed triple helix (Figure \\(\\PageIndex{1}\\) and Figure \\(\\PageIndex{5}\\)).</p>",
+    "count": 1,
+    "note": "F 10.7: plain-language rewrite"
+   }
+  ],
+  "597161": [
+   {
+    "old": "<p>The secondary structure of proteins represents the folding of portions of the polypeptide held primarily by hydrogen bonding between \\(\\ce{C=O}\\) and \\(\\ce{N-H}\\) groups of the polymer backbone. The overall protein chain also folds in a configuration that causes more stabilizing interaction primarily between the groups on the side chains (\\(\\ce{-R}\\)) and between side chain groups and the groups on the polymer backbone.</p>",
+    "new": "<p>Secondary structure is the folding of parts of the polypeptide, held mainly by hydrogen bonds between the \\(\\ce{C=O}\\) and \\(\\ce{N-H}\\) groups of the backbone. The whole chain also folds further, in a way that adds more stabilizing interactions. These are mainly between side-chain groups (\\(\\ce{-R}\\)), and between side-chain groups and backbone groups.</p>",
+    "count": 1,
+    "note": "F 10.8: plain-language rewrite"
+   },
+   {
+    "old": "<p>The three-dimensional arrangement of all the atoms of a single polypeptide chain in space, held together by stabilizing interactions between the side chain and the backbone groups, is called the <strong>tertiary structure of proteins</strong>.</p>",
+    "new": "<p>The <strong>tertiary structure of proteins</strong> is the three-dimensional arrangement of all the atoms of one polypeptide chain. It is held together by stabilizing interactions between the side chains and the backbone groups.</p>",
+    "count": 1,
+    "note": "F 10.8: plain-language rewrite"
+   }
+  ],
+  "597162": [
+   {
+    "old": "<li>Hemoglobin is the classic case: two &alpha; subunits (141 residues each) and two &beta; subunits (146 residues each), each cradling a heme group whose Fe<sup>2+</sup> binds one O<sub>2</sub> and carries it through the blood. Carbon monoxide is poisonous because it binds that same Fe<sup>2+</sup> more than 200 times more tightly than O<sub>2</sub> does (Source: ATSDR, <a style=\"text-decoration:underline\" href=\"https://www.atsdr.cdc.gov/ToxProfiles/tp201-c2.pdf\" rel=\"noopener\" target=\"_blank\">Toxicological Profile for Carbon Monoxide, ch. 2</a>), so a small amount of CO takes a large share of the oxygen-carrying sites out of service; the patient looks pink and the pulse oximeter can read normal while the tissues starve.</li>",
+    "new": "<li>Hemoglobin is the classic case. It has two &alpha; subunits (141 residues each) and two &beta; subunits (146 residues each). Each subunit cradles a heme group whose Fe<sup>2+</sup> binds one O<sub>2</sub> and carries it through the blood. Carbon monoxide is poisonous because it binds that same Fe<sup>2+</sup> more than 200 times more tightly than O<sub>2</sub> does (Source: ATSDR, <a style=\"text-decoration:underline\" href=\"https://www.atsdr.cdc.gov/ToxProfiles/tp201-c2.pdf\" rel=\"noopener\" target=\"_blank\">Toxicological Profile for Carbon Monoxide, ch. 2</a>). So a small amount of CO takes a large share of the oxygen-carrying sites out of service. The patient looks pink, and the pulse oximeter can read normal, while the tissues starve.</li>",
+    "count": 1,
+    "note": "F 10.9: plain-language rewrite"
+   }
+  ],
+  "597163": [
+   {
+    "old": "<p>Loss of the secondary, tertiary, and quaternary structures of proteins by a physical process or a chemical agent while maintaining the primary structure almost intact is called <strong>denaturation of proteins</strong>.</p>",
+    "new": "<p><strong>Denaturation of proteins</strong> is the loss of a protein&rsquo;s secondary, tertiary, and quaternary structure, caused by a physical process or a chemical agent. The primary structure stays almost intact.</p>",
+    "count": 1,
+    "note": "F 10.10: plain-language rewrite"
+   }
+  ],
+  "597168": [
+   {
+    "old": "<p>When the concentration of the enzyme is significantly lower than the concentration of the substrate (as when the number of taxis is far lower than the number of waiting passengers), the rate of an enzyme-catalyzed reaction is directly dependent on the enzyme concentration (part (b) of Figure \\(\\PageIndex{1}\\)). This is true for any catalyst; the reaction rate increases as the concentration of the catalyst is increased.</p>",
+    "new": "<p>When there is much less enzyme than substrate (like far fewer taxis than waiting passengers), the rate of an enzyme-catalyzed reaction depends directly on the enzyme concentration (part (b) of Figure \\(\\PageIndex{1}\\)). This is true for any catalyst: the reaction rate increases as the concentration of the catalyst increases.</p>",
+    "count": 1,
+    "note": "F 11.3: plain-language rewrite"
+   }
+  ],
+  "597177": [
+   {
+    "old": "<p>Four things must be remembered in answering this question: (1) the DNA strand and the RNA strand being synthesized are antiparallel; (2) RNA is synthesized in a 5&prime; to 3&prime; direction, so transcription begins at the 3&prime; end of the template strand; (3) ribonucleotides are used in place of deoxyribonucleotides; and (4) thymine (T) base pairs with adenine (A), A base pairs with uracil (U; in RNA), and cytosine (C) base pairs with guanine (G). The sequence is determined to be 3&prime;&#8209;AGGUACUCAACU&#8209;5&prime; (can also be written as 5&prime;&#8209;UCAACUCAUGGA&#8209;3&prime;).</p>",
+    "new": "<p>Remember four things when you answer this question. (1) The DNA strand and the RNA strand being made are antiparallel. (2) RNA is made in the 5&prime; to 3&prime; direction, so transcription begins at the 3&prime; end of the template strand. (3) Ribonucleotides are used instead of deoxyribonucleotides. (4) Thymine (T) pairs with adenine (A), A pairs with uracil (U; in RNA), and cytosine (C) pairs with guanine (G). The sequence is 3&prime;&#8209;AGGUACUCAACU&#8209;5&prime; (it can also be written as 5&prime;&#8209;UCAACUCAUGGA&#8209;3&prime;).</p>",
+    "count": 1,
+    "note": "F 12.3: plain-language rewrite"
+   }
+  ],
+  "597180": [
+   {
+    "old": "<p>Two inherited conditions you will see on radiographs are mutations in the genes for tooth matrix proteins: <strong>amelogenesis imperfecta</strong> (defective enamel proteins; thin, pitted, discolored enamel) and <strong>dentinogenesis imperfecta</strong> (defective dentin protein; opalescent teeth). Both are examples of a change in primary structure (Chapter 10) that traces back to a change in a gene, and both are diagnosed from the family history and the radiograph rather than from a blood test.</p>",
+    "new": "<p>Two inherited conditions you will see on radiographs come from mutations in the genes for tooth matrix proteins. In <strong>amelogenesis imperfecta</strong>, the enamel proteins are defective, and the enamel is thin, pitted, and discolored. In <strong>dentinogenesis imperfecta</strong>, a dentin protein is defective, and the teeth look opalescent. Both are examples of a change in primary structure (Chapter 10) that traces back to a change in a gene. Both are diagnosed from the family history and the radiograph rather than from a blood test.</p>",
+    "count": 1,
+    "note": "F 12.7: plain-language rewrite"
+   },
+   {
+    "old": "<li><strong>Ionizing radiation</strong> (X-rays, gamma rays, radioactive particles) breaks the backbone directly or makes reactive radicals from water that attack the bases. Dental radiographs use ionizing radiation, which is why you follow <strong>ALARA</strong> (as low as reasonably achievable): digital sensors, collimation, thyroid collars, and radiographs only when they change the treatment plan.</li>",
+    "new": "<li><strong>Ionizing radiation</strong> (X-rays, gamma rays, radioactive particles) breaks the backbone directly or makes reactive radicals from water that attack the bases. Dental radiographs use ionizing radiation. That is why you follow <strong>ALARA</strong> (as low as reasonably achievable): digital sensors, collimation, thyroid collars, and radiographs only when they change the treatment plan.</li>",
+    "count": 1,
+    "note": "F 12.7: plain-language rewrite"
+   },
+   {
+    "old": "<p>Common types of mutations include <strong>substitution </strong>(a different nucleotide is substituted), <strong>insertion </strong>(the addition of a new nucleotide), and <strong>deletion </strong>(the loss of a nucleotide). Some books call all three &ldquo;point mutations&rdquo; because only one nucleotide changes. In this course the terms are narrower: a <strong>point mutation</strong> means one base replaced by another (a substitution), an <strong>insertion mutation</strong> adds a base, and a <strong>deletion mutation</strong> removes one (Figure \\(\\PageIndex{1}\\)). Because an insertion or deletion results in a frame-shift that changes the reading of subsequent codons and, therefore, alters the entire amino acid sequence that follows the mutation, insertions and deletions are usually more harmful than a substitution in which only a single amino acid is altered.</p>",
+    "new": "<p>Common types of mutations include <strong>substitution </strong>(a different nucleotide is substituted), <strong>insertion </strong>(the addition of a new nucleotide), and <strong>deletion </strong>(the loss of a nucleotide). Some books call all three &ldquo;point mutations&rdquo; because only one nucleotide changes. In this course the terms are narrower: a <strong>point mutation</strong> means one base replaced by another (a substitution), an <strong>insertion mutation</strong> adds a base, and a <strong>deletion mutation</strong> removes one (Figure \\(\\PageIndex{1}\\)). An insertion or a deletion causes a frame-shift: it changes how every later codon is read, so the whole amino acid sequence after the mutation changes. That is why insertions and deletions are usually more harmful than a substitution, which changes only a single amino acid.</p>",
+    "count": 1,
+    "note": "F 12.7: plain-language rewrite"
+   }
+  ],
+  "597181": [
+   {
+    "old": "<p>Be able to name the three groups of viruses with one example each (DNA virus: herpes or HPV; RNA virus: influenza or SARS-CoV-2; retrovirus: HIV) and to explain why a retrovirus needs reverse transcriptase and an ordinary RNA virus does not.</p>",
+    "new": "<p>Be able to name the three groups of viruses, with one example each: a DNA virus (herpes or HPV), an RNA virus (influenza or SARS-CoV-2), and a retrovirus (HIV). Also be able to explain why a retrovirus needs reverse transcriptase and an ordinary RNA virus does not.</p>",
+    "count": 1,
+    "note": "F 12.8: plain-language rewrite"
+   },
+   {
+    "old": "<p>Viruses are part of every day in the operatory. <strong>Human papillomavirus</strong> type 16 is a DNA virus whose proteins disable two of the cell's growth-control proteins, and HPV is now linked to about 60% to 70% of <strong>oropharyngeal cancers</strong> (base of tongue, tonsils) (Source: CDC, <a style=\"text-decoration:underline\" href=\"https://www.cdc.gov/cancer/hpv/basic-information.html\" rel=\"noopener\" target=\"_blank\">Basic Information about HPV and Cancer</a>); oral cancer screening at each recall visit and the HPV vaccine, a recombinant viral coat protein, are the defenses. <strong>Hepatitis B</strong> is a bloodborne DNA virus that stays infectious on surfaces for at least 7 days (Source: CDC, <a style=\"text-decoration:underline\" href=\"https://www.cdc.gov/hepatitis-b/hcp/clinical-overview/index.html\" rel=\"noopener\" target=\"_blank\">Clinical Overview of Hepatitis B</a>), so clinicians are vaccinated (again a recombinant protein made in yeast) and follow standard precautions. <strong>Herpes simplex virus 1</strong> hides in the trigeminal nerve and reactivates as <strong>herpes labialis</strong> (cold sores); during an active lesion elective treatment is deferred because the virus spreads by contact and aerosol, and antiviral nucleoside look-alikes, which the viral DNA polymerase builds into DNA and which then stop chain growth, shorten outbreaks. Saliva carries DNA from shed epithelial cells and microbes, and viral genetic material, so a saliva sample serves PCR tests for oral HPV (a DNA virus) or SARS-CoV-2 (an RNA virus, detected after reverse transcriptase copies its RNA into DNA: RT-PCR) (Section 12.9).</p>",
+    "new": "<p>Viruses are part of every day in the operatory. <strong>Human papillomavirus</strong> type 16 is a DNA virus whose proteins disable two of the cell's growth-control proteins. HPV is now linked to about 60% to 70% of <strong>oropharyngeal cancers</strong> (base of tongue, tonsils) (Source: CDC, <a style=\"text-decoration:underline\" href=\"https://www.cdc.gov/cancer/hpv/basic-information.html\" rel=\"noopener\" target=\"_blank\">Basic Information about HPV and Cancer</a>). The defenses are oral cancer screening at each recall visit and the HPV vaccine, which is a recombinant viral coat protein. <strong>Hepatitis B</strong> is a bloodborne DNA virus that stays infectious on surfaces for at least 7 days (Source: CDC, <a style=\"text-decoration:underline\" href=\"https://www.cdc.gov/hepatitis-b/hcp/clinical-overview/index.html\" rel=\"noopener\" target=\"_blank\">Clinical Overview of Hepatitis B</a>). So clinicians are vaccinated (again with a recombinant protein made in yeast) and follow standard precautions. <strong>Herpes simplex virus 1</strong> hides in the trigeminal nerve and reactivates as <strong>herpes labialis</strong> (cold sores). During an active lesion, elective treatment is put off, because the virus spreads by contact and aerosol. Antiviral nucleoside look-alikes shorten outbreaks: the viral DNA polymerase builds them into DNA, and then chain growth stops. Saliva carries DNA from shed epithelial cells and microbes, and also viral genetic material. So a saliva sample can be used for PCR tests for oral HPV (a DNA virus) or SARS-CoV-2 (an RNA virus). For the RNA virus, reverse transcriptase first copies its RNA into DNA: RT-PCR (Section 12.9).</p>",
+    "count": 1,
+    "note": "F 12.8: plain-language rewrite"
+   },
+   {
+    "old": "<p>HIV can become resistant to any single drug, so people with HIV take a combination of drugs that block different viral enzymes, today usually an integrase inhibitor plus reverse transcriptase inhibitors, often combined in one pill a day. With steady treatment the amount of virus in the blood can fall so low that standard tests cannot detect it, and a person whose virus stays undetectable cannot pass HIV to sexual partners (<strong>U=U</strong>, &ldquo;undetectable = untransmittable&rdquo;) (Source: CDC, <a style=\"text-decoration:underline\" href=\"https://www.cdc.gov/hivpartners/php/hiv-treatment/index.html\" rel=\"noopener\" target=\"_blank\">HIV Treatment as Prevention</a>). People without HIV who are at risk can take some of the same drugs as <strong>PrEP</strong> (pre-exposure prophylaxis) to prevent infection.</p>",
+    "new": "<p>HIV can become resistant to any single drug, so people with HIV take a combination of drugs that block different viral enzymes. Today that is usually an integrase inhibitor plus reverse transcriptase inhibitors, often combined in one pill a day. With steady treatment the amount of virus in the blood can fall so low that standard tests cannot detect it. A person whose virus stays undetectable cannot pass HIV to sexual partners (<strong>U=U</strong>, &ldquo;undetectable = untransmittable&rdquo;) (Source: CDC, <a style=\"text-decoration:underline\" href=\"https://www.cdc.gov/hivpartners/php/hiv-treatment/index.html\" rel=\"noopener\" target=\"_blank\">HIV Treatment as Prevention</a>). People without HIV who are at risk can take some of the same drugs as <strong>PrEP</strong> (pre-exposure prophylaxis) to prevent infection.</p>",
+    "count": 1,
+    "note": "F 12.8: plain-language rewrite"
+   }
+  ],
+  "597182": [
+   {
+    "old": "<p><strong>Genetic testing.</strong> PCR and DNA sequencing of a blood or saliva sample can identify carriers of sickle cell trait, cystic fibrosis, and many other conditions (Section 12.7), screen for the BRCA1 and BRCA2 variants linked to breast cancer, and show which patients will metabolize a drug slowly or quickly (<em>pharmacogenomics</em>), so a dose can be adjusted before the first tablet. A PCR test for a viral gene is also how a swab is read for SARS-CoV-2 or influenza: these viruses have RNA genomes, so the viral RNA is first copied into DNA by reverse transcriptase (RT-PCR); if the virus's sequence is present, the primers find it and the DNA doubles every cycle until the signal is detectable.</p>",
+    "new": "<p><strong>Genetic testing.</strong> PCR and DNA sequencing of a blood or saliva sample can identify carriers of sickle cell trait, cystic fibrosis, and many other conditions (Section 12.7). They can screen for the BRCA1 and BRCA2 variants linked to breast cancer. They can also show which patients will break down a drug slowly or quickly (<em>pharmacogenomics</em>), so a dose can be adjusted before the first tablet. A PCR test for a viral gene is also how a swab is read for SARS-CoV-2 or influenza. These viruses have RNA genomes, so reverse transcriptase first copies the viral RNA into DNA (RT-PCR). If the virus's sequence is present, the primers find it, and the DNA doubles every cycle until the signal can be detected.</p>",
+    "count": 1,
+    "note": "F 12.9: plain-language rewrite"
+   },
+   {
+    "old": "<p>The <strong>polymerase chain reaction (PCR)</strong> uses a heat-stable DNA polymerase to copy a chosen stretch of DNA over and over: heat separates the strands (breaking the hydrogen bonds, Section 12.2), cooling lets short primers pair with them, and the polymerase extends the primers 5&prime;&rarr;3&prime;; each cycle doubles the DNA, so thirty cycles give about a billion copies. PCR is behind forensic DNA profiling, many genetic tests, and the laboratory tests that detect viral genes.</p>",
+    "new": "<p>The <strong>polymerase chain reaction (PCR)</strong> uses a heat-stable DNA polymerase to copy a chosen stretch of DNA over and over. Each cycle has three steps: heat separates the strands (breaking the hydrogen bonds, Section 12.2), cooling lets short primers pair with them, and the polymerase extends the primers 5&prime;&rarr;3&prime;. Each cycle doubles the DNA, so thirty cycles give about a billion copies. PCR is behind forensic DNA profiling, many genetic tests, and the laboratory tests that detect viral genes.</p>",
+    "count": 1,
+    "note": "F 12.9: plain-language rewrite"
+   }
+  ],
+  "597183": [
+   {
+    "old": "<p>Transcription itself is regulated: a cell makes a given mRNA only when it needs the protein, slowing it by <strong>repression</strong> when the end product is plentiful and switching it on by <strong>enzyme induction</strong> when a reactant is abundant (Section 11.7).</p>",
+    "new": "<p>Transcription itself is regulated: a cell makes a given mRNA only when it needs the protein. It slows transcription by <strong>repression</strong> when the end product is plentiful, and switches it on by <strong>enzyme induction</strong> when a reactant is abundant (Section 11.7).</p>",
+    "count": 1,
+    "note": "F 12.5: plain-language rewrite"
+   },
+   {
+    "old": "<p>Two RNA viruses matter in the operatory: <strong>influenza</strong> and <strong>SARS-CoV-2</strong> spread in the aerosols that ultrasonic scalers produce, which is the reason for high-volume evacuation, pre-procedural rinses, and the annual flu vaccine for clinicians. A <strong>saliva sample</strong> can be tested for these viruses because it carries their RNA; the laboratory first copies that RNA into DNA with reverse transcriptase and then amplifies the DNA by the polymerase chain reaction (PCR; see Section 12.9). Saliva also contains <strong>nucleases</strong>, hydrolases that break down the RNA of viruses and of shed cells, which is part of the mouth's defense and part of why a saliva sample must be stabilized quickly. Finally, some antibiotics used in periodontal care work by binding bacterial ribosomes, which differ enough from human ribosomes in their rRNA that bacterial protein synthesis stops while the patient's own continues; the selectivity comes from a difference in the machine, not in the genetic code, which is the same in both.</p>",
+    "new": "<p>Two RNA viruses matter in the operatory: <strong>influenza</strong> and <strong>SARS-CoV-2</strong>. Both spread in the aerosols that ultrasonic scalers produce. That is the reason for high-volume evacuation, pre-procedural rinses, and the annual flu vaccine for clinicians. A <strong>saliva sample</strong> can be tested for these viruses because it carries their RNA. The laboratory first copies that RNA into DNA with reverse transcriptase, then amplifies the DNA by the polymerase chain reaction (PCR; see Section 12.9). Saliva also contains <strong>nucleases</strong>, hydrolases that break down the RNA of viruses and of shed cells. They are part of the mouth's defense, and part of why a saliva sample must be stabilized quickly. Finally, some antibiotics used in periodontal care work by binding bacterial ribosomes. Bacterial ribosomes differ enough from human ribosomes in their rRNA that bacterial protein synthesis stops while the patient's own continues. The selectivity comes from a difference in the machine, not in the genetic code, which is the same in both.</p>",
+    "count": 1,
+    "note": "F 12.5: plain-language rewrite"
+   },
+   {
+    "old": "<p>An <strong>mRNA vaccine</strong> is this section in a vial. The active ingredient is a synthetic mRNA with a reading frame for one viral protein (the SARS-CoV-2 spike), packaged in <strong>lipid nanoparticles</strong>, tiny spheres of phospholipid and cholesterol (Chapter 9) that fuse with a cell membrane and deliver the message to the cytoplasm. Ribosomes translate it for a few days, the immune system learns the protein, and the mRNA is hydrolyzed within days. It stays in the cytoplasm and never enters the nucleus, where our DNA is kept; it is not converted into DNA or added to our genes. mRNA vaccines are shipped and stored cold, some frozen, because of the chemistry of the 2&prime;-OH: RNA slowly breaks itself apart in water, and <strong>nucleases</strong>, the hydrolases that digest RNA, are on every surface, so the storage temperatures and use-by times on the label must be followed. <strong>Influenza</strong> and <strong>SARS-CoV-2</strong> are RNA viruses that mutate quickly, which is why the flu vaccine is updated every year; <strong>HIV</strong> is a retrovirus whose reverse transcriptase, also without proofreading, generates drug-resistant variants unless several drugs are given together.</p>",
+    "new": "<p>An <strong>mRNA vaccine</strong> is this section in a vial. The active ingredient is a synthetic mRNA with a reading frame for one viral protein (the SARS-CoV-2 spike), packaged in <strong>lipid nanoparticles</strong>, tiny spheres of phospholipid and cholesterol (Chapter 9) that fuse with a cell membrane and deliver the message to the cytoplasm. Ribosomes translate it for a few days, the immune system learns the protein, and the mRNA is hydrolyzed within days. It stays in the cytoplasm and never enters the nucleus, where our DNA is kept; it is not converted into DNA or added to our genes. mRNA vaccines are shipped and stored cold, some frozen, for two reasons. Because of its 2&prime;-OH, RNA slowly breaks itself apart in water. And <strong>nucleases</strong>, the hydrolases that digest RNA, are on every surface. So the storage temperatures and use-by times on the label must be followed. <strong>Influenza</strong> and <strong>SARS-CoV-2</strong> are RNA viruses that mutate quickly, which is why the flu vaccine is updated every year; <strong>HIV</strong> is a retrovirus whose reverse transcriptase, also without proofreading, generates drug-resistant variants unless several drugs are given together.</p>",
+    "count": 1,
+    "note": "F 12.5: plain-language rewrite"
+   }
+  ],
+  "597188": [
+   {
+    "old": "<p><strong>Stage 3ii: </strong> It is <strong>electron transport</strong> where coenzymes \\(\\ce{NADH}\\) and \\(\\ce{FADH2}\\) are oxidized back to their oxidized forms \\(\\ce{NAD^+}\\) and \\(\\ce{FAD}\\) at the expense of reduction of oxygen (\\(\\ce{O2}\\)) into water (\\(\\ce{H2O}\\)) via electron transport process with release of energy.</p>",
+    "new": "<p><strong>Stage 3ii: </strong> <strong>electron transport</strong>. The coenzymes \\(\\ce{NADH}\\) and \\(\\ce{FADH2}\\) are oxidized back to \\(\\ce{NAD^+}\\) and \\(\\ce{FAD}\\), and oxygen (\\(\\ce{O2}\\)) is reduced to water (\\(\\ce{H2O}\\)). This process releases energy.</p>",
+    "count": 1,
+    "note": "F 13.1: plain-language rewrite"
+   }
+  ],
+  "597194": [
+   {
+    "old": "<p>In muscle and adipose tissue, which lack fructokinase, hexokinase can phosphorylate fructose to <strong>fructose-6-phosphate</strong> directly, entering at step 3 under normal control; but hexokinase much prefers glucose, so this route carries little traffic. In <strong>hereditary fructose intolerance</strong>, aldolase B is missing, fructose-1-phosphate accumulates after any fructose or sucrose intake and ties up the liver&rsquo;s phosphate and ATP, causing hypoglycemia, vomiting, and liver damage; management is dietary, keeping fructose and sucrose out of the diet.</p>",
+    "new": "<p>Muscle and adipose tissue lack fructokinase. There, hexokinase can phosphorylate fructose directly to <strong>fructose-6-phosphate</strong>, which enters glycolysis at step 3 under normal control. But hexokinase much prefers glucose, so this route carries little traffic. In <strong>hereditary fructose intolerance</strong>, aldolase B is missing. After any fructose or sucrose is eaten, fructose-1-phosphate builds up and ties up the liver&rsquo;s phosphate and ATP. The result is hypoglycemia, vomiting, and liver damage. Management is dietary: keeping fructose and sucrose out of the diet.</p>",
+    "count": 1,
+    "note": "F 13.6: plain-language rewrite"
+   }
+  ],
+  "597195": [
+   {
+    "old": "<li>Hormones act through regulatory enzymes: PFK-1 and pyruvate kinase (allosteric; ATP, citrate, AMP, fructose-1,6-bisphosphate), and phosphorylation that turns glycogen phosphorylase on and glycogen synthase off (glucagon, epinephrine) or the reverse (insulin).</li>",
+    "new": "<li>Hormones act through regulatory enzymes. PFK-1 and pyruvate kinase are controlled allosterically (ATP, citrate, AMP, fructose-1,6-bisphosphate). Glucagon and epinephrine trigger phosphorylation, which turns glycogen phosphorylase on and glycogen synthase off; insulin does the reverse.</li>",
+    "count": 1,
+    "note": "F 13.9: plain-language rewrite"
+   }
+  ],
+  "597196": [
+   {
+    "old": "<p>A patient who has been NPO (nothing by mouth) since midnight, a marathon runner at mile 20, and a child with a glycogen storage disease are all living on the same chemistry: how fast the body can tuck glucose away as glycogen and how fast it can get it back. This section follows one glucose unit into the glycogen granule and out again, and shows you which enzymes, nucleotides, and hormones decide the direction of traffic.</p>",
+    "new": "<p>A patient who has been NPO (nothing by mouth) since midnight, a marathon runner at mile 20, and a child with a glycogen storage disease are all living on the same chemistry. It comes down to how fast the body can tuck glucose away as glycogen and how fast it can get it back. This section follows one glucose unit into the glycogen granule and out again. It shows you which enzymes, nucleotides, and hormones decide the direction of traffic.</p>",
+    "count": 1,
+    "note": "F 13.7: plain-language rewrite"
+   }
+  ],
+  "597197": [
+   {
+    "old": "<li>The Cori cycle (muscle lactate &rarr; liver glucose &rarr; muscle) costs the body 4 ATP per turn and shifts the energy burden to the liver; the glucose&ndash;alanine cycle does the same with alanine and carries nitrogen to the liver.</li>",
+    "new": "<li>The Cori cycle (muscle lactate &rarr; liver glucose &rarr; muscle) costs the body 4 ATP per turn and shifts the energy burden to the liver. The glucose&ndash;alanine cycle does the same with alanine, and it also carries nitrogen to the liver.</li>",
+    "count": 1,
+    "note": "F 13.8: plain-language rewrite"
+   },
+   {
+    "old": "<li>Reciprocal regulation: AMP and fructose 2,6-bisphosphate favor glycolysis (activate PFK-1, inhibit F1,6BPase); citrate and ATP favor gluconeogenesis; acetyl-CoA activates pyruvate carboxylase; insulin favors glycolysis and glucagon/cortisol favor gluconeogenesis.</li>",
+    "new": "<li>Reciprocal regulation: AMP and fructose 2,6-bisphosphate favor glycolysis (they activate PFK-1 and inhibit F1,6BPase). Citrate and ATP favor gluconeogenesis. Acetyl-CoA activates pyruvate carboxylase. Insulin favors glycolysis, and glucagon and cortisol favor gluconeogenesis.</li>",
+    "count": 1,
+    "note": "F 13.8: plain-language rewrite"
+   },
+   {
+    "old": "<p><strong>Alcohol-related hypoglycemia</strong> (Example 2) is why an intoxicated, unresponsive patient gets a fingerstick glucose at once. <strong>Metformin</strong>, a common oral drug for type 2 diabetes, lowers blood glucose mainly by reducing hepatic gluconeogenesis; because the liver then clears less lactate, a rare but serious adverse effect is <em>lactic acidosis</em>. <strong>Stress hormones</strong> push the pathway the other way: cortisol and glucagon raise gluconeogenesis during trauma, surgery, or infection, producing <em>stress hyperglycemia</em> even in patients without diabetes, and corticosteroid drugs (cortisol look-alikes) do the same, which is why glucose is monitored during steroid therapy. Cortisol also breaks down muscle protein to supply alanine and glutamine, so a patient in prolonged critical illness loses muscle and is in <em>negative nitrogen balance</em> (excreting more nitrogen than is taken in; Chapter 15). In <strong>sepsis</strong>, poorly perfused tissues make lactate faster than the liver can run the Cori cycle; a rising serum lactate signals that mismatch, and falling lactate (&quot;lactate clearance&quot;) is a sign that treatment is working. Finally, <strong>neonatal hypoglycemia</strong> is common in the first hours of life because a newborn's glycogen store is small and the gluconeogenic enzymes, especially PEP carboxykinase, are still being switched on.</p>",
+    "new": "<p><strong>Alcohol-related hypoglycemia</strong> (Example 2) is why an intoxicated, unresponsive patient gets a fingerstick glucose at once. <strong>Metformin</strong>, a common oral drug for type 2 diabetes, lowers blood glucose mainly by reducing hepatic gluconeogenesis. Because the liver then clears less lactate, a rare but serious adverse effect is <em>lactic acidosis</em>. <strong>Stress hormones</strong> push the pathway the other way: cortisol and glucagon raise gluconeogenesis during trauma, surgery, or infection, producing <em>stress hyperglycemia</em> even in patients without diabetes. Corticosteroid drugs (cortisol look-alikes) do the same, which is why glucose is monitored during steroid therapy. Cortisol also breaks down muscle protein to supply alanine and glutamine, so a patient in prolonged critical illness loses muscle and is in <em>negative nitrogen balance</em> (excreting more nitrogen than is taken in; Chapter 15). In <strong>sepsis</strong>, poorly perfused tissues make lactate faster than the liver can run the Cori cycle. A rising serum lactate signals that mismatch, and falling lactate (&quot;lactate clearance&quot;) is a sign that treatment is working. Finally, <strong>neonatal hypoglycemia</strong> is common in the first hours of life, for two reasons: a newborn's glycogen store is small, and the gluconeogenic enzymes, especially PEP carboxykinase, are still being switched on.</p>",
+    "count": 1,
+    "note": "F 13.8: plain-language rewrite"
+   }
+  ],
+  "597203": [
+   {
+    "old": "<p>The section above adds oligomycin (which blocks the H<sup>+</sup> channel of ATP synthase) and very high doses of aspirin (salicylate, which acts as an uncoupler); you need only the pattern: <em>blocker</em> &rarr; oxygen use falls, <em>uncoupler</em> &rarr; oxygen use rises, and ATP falls either way.</p>",
+    "new": "<p>The section above adds two more examples: oligomycin, which blocks the H<sup>+</sup> channel of ATP synthase, and very high doses of aspirin (salicylate), which acts as an uncoupler. You need only the pattern. With a <em>blocker</em>, oxygen use falls; with an <em>uncoupler</em>, oxygen use rises; ATP falls either way.</p>",
+    "count": 1,
+    "note": "F 14.4: plain-language rewrite"
+   }
+  ],
+  "597204": [
+   {
+    "old": "<p>When a patient in shock has a lactate of 6 mmol/L, or when a tooth's pulp dies after its blood supply is cut, what has really gone wrong is arithmetic: the cell needs more ATP than it can make without oxygen. This section does the accounting for one glucose molecule, from the first phosphorylation in the cytosol to the last water molecule formed at Complex IV, so that you can see exactly how big the difference between aerobic and anaerobic metabolism is and where every ATP comes from.</p>",
+    "new": "<p>When a patient in shock has a lactate of 6 mmol/L, or when a tooth's pulp dies after its blood supply is cut, what has really gone wrong is arithmetic. The cell needs more ATP than it can make without oxygen. This section does the accounting for one glucose molecule, from the first phosphorylation in the cytosol to the last water molecule formed at Complex IV. You will see exactly how big the difference between aerobic and anaerobic metabolism is, and where every ATP comes from.</p>",
+    "count": 1,
+    "note": "F 14.5: plain-language rewrite"
+   }
+  ],
+  "597210": [
+   {
+    "old": "<p>Degradation of amino acids has two sets of catabolic pathways: one that deals with the processing of \\(\\ce{N}\\) and the other that deals with the processing of the remaining \\(\\ce{C}\\) skeleton of the amino acids.</p>",
+    "new": "<p>Amino acids are broken down by two sets of pathways: one handles the \\(\\ce{N}\\), and the other handles the rest of the amino acid, its \\(\\ce{C}\\) skeleton.</p>",
+    "count": 1,
+    "note": "F 15.10: plain-language rewrite"
+   }
+  ],
+  "597212": [
+   {
+    "old": "<li>After a meal, lipoprotein lipase (a hydrolase, increased by insulin) releases fatty acids from chylomicrons and VLDL; adipocytes re-esterify them with glycerol 3-phosphate made from glucose, because they lack glycerol kinase.</li>",
+    "new": "<li>After a meal, lipoprotein lipase (a hydrolase, increased by insulin) releases fatty acids from chylomicrons and VLDL. Adipocytes re-esterify them with glycerol 3-phosphate made from glucose, because adipocytes lack glycerol kinase.</li>",
+    "count": 1,
+    "note": "F 15.2: plain-language rewrite"
+   },
+   {
+    "old": "<p>The <strong>epinephrine</strong> in a local anesthetic cartridge is there to constrict blood vessels, but it is the same hormone that raises cAMP in fat cells, so a nervous patient's own adrenaline, plus the cartridge, produces a small, brief burst of lipolysis and a rise in blood glucose; this is negligible for most patients but one more reason to minimize epinephrine in a poorly controlled diabetic patient. Chronic stress raises <strong>cortisol</strong>, which keeps lipolysis and protein breakdown running and, over time, impairs healing of periodontal tissues. And a patient who reports losing weight without trying, especially with a fruity breath odor or dry mouth (<em>xerostomia</em>), may be showing the unopposed lipolysis of undiagnosed diabetes; a referral for a blood glucose test is appropriate.</p>",
+    "new": "<p>The <strong>epinephrine</strong> in a local anesthetic cartridge is there to constrict blood vessels. But it is the same hormone that raises cAMP in fat cells. So a nervous patient's own adrenaline, plus the cartridge, causes a small, brief burst of lipolysis and a rise in blood glucose. This is negligible for most patients, but it is one more reason to keep epinephrine to a minimum in a patient whose diabetes is poorly controlled. Chronic stress raises <strong>cortisol</strong>, which keeps lipolysis and protein breakdown running and, over time, slows healing of periodontal tissues. Finally, a patient who reports losing weight without trying, especially with a fruity breath odor or dry mouth (<em>xerostomia</em>), may be showing the unopposed lipolysis of undiagnosed diabetes. A referral for a blood glucose test is appropriate.</p>",
+    "count": 1,
+    "note": "F 15.2: plain-language rewrite"
+   }
+  ]
+ }
+}
