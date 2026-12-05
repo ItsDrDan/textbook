@@ -23,6 +23,21 @@
       "what": "3B Try It banks with per-choice right and wrong reasons",
       "where": "bank/*.json",
       "use": "Reuse the w/x reasons before writing new ones"
+    },
+    {
+      "what": "Reading-level scan of a LibreTexts book: Flesch-Kincaid grade per paragraph, with course terms counted as one syllable (fk_adj), own vs inherited text",
+      "where": "tools/reading_level.py",
+      "use": "python3 tools/reading_level.py [output folder under audit/]; hardest paragraphs first in paragraphs.csv"
+    },
+    {
+      "what": "Full-book PDF checker: text that must not print, lab QR blocks, and whether a rewrite batch prints as the new text",
+      "where": "tools/check_pdf_bd_be.py",
+      "use": "<python with pymupdf> tools/check_pdf_bd_be.py <Full.pdf> [batch edits json]"
+    },
+    {
+      "what": "\"Tell Dr. Dan\" page feedback form: posts {type:report, game:textbook-3b} to the shared stats script's Question reports tab",
+      "where": "report.html",
+      "use": "link each page to report.html?p=<LibreTexts page id>; section titles in its SECTIONS map"
     }
   ]
 }
