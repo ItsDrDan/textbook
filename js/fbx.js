@@ -439,8 +439,15 @@ const FBX_DIFF=['','● Easy','●● Medium','●●● Hard'];
 const fbxGet=(k,d)=>{try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}};
 const fbxSet=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 const FBX_REVIEW_GAP=4; // a missed question comes back after this many other answers
+/* OpenStax-style molar-mass sums (games/brand/mathfmt.v1.js, display only, 2026-12-08): an explanation (w) with a worked sum such as
+   9(12.01) + 8(1.008) + 4(16.00) = 180.15 g mol⁻¹ shows the sum as a centered line. Only w with an atomic-mass product changes; q, c, x,
+   answers and grading never do. If the page has no ddMath, it is loaded only when the items include such a sum; a page that already
+   loads ddMath keeps its own settings. If the layout would drop a character (ddMath.verify), or ddMath can't load, w shows as before. */
+const FBX_MM=/\d\((?:1\.008|12\.01|14\.01|16\.00|32\.07|35\.45|19\.00|79\.90)\)/;
+function fbxMathLoad(items){try{if(window.ddMath||fbxMathLoad.t||!items.some(q=>FBX_MM.test(q.w||'')))return;fbxMathLoad.t=1;const sc=document.createElement('script');sc.src='https://itsdrdan.github.io/games/brand/mathfmt.v1.js';sc.onload=()=>{try{window.ddMath.config({vars:[],chem:true})}catch(e){}};document.head.appendChild(sc)}catch(e){}}
+function fbxW(w){if(!w||!window.ddMath||!FBX_MM.test(w))return w;try{const o=window.ddMath.disp(w);return window.ddMath.verify(w,o).length?w:o}catch(e){return w}}
 function fbxMount(root,items,opts){
- opts=opts||{};items=(items||[]).filter(q=>q&&q.id&&Array.isArray(q.c)&&q.c.length===4);
+ opts=opts||{};items=(items||[]).filter(q=>q&&q.id&&Array.isArray(q.c)&&q.c.length===4);fbxMathLoad(items);
  if(root.__fbx)root.__fbx.destroy();
  const KEY=opts.storageKey||'fbx-progress',tk=q=>q.g||q.t;
  const TL=(opts.topics||[]).map(t=>Array.isArray(t)?t:[t.id,t.name,t.icon||'']),TN={},TI={};TL.forEach(([id,n,ic])=>{TN[id]=n;TI[id]=ic||''});
@@ -503,10 +510,10 @@ function fbxMount(root,items,opts){
   P.n++;const a=P.byT[t]||(P.byT[t]=[0,0]);a[1]++;
   if(first){a[0]++;P.first++;P.streak++;P.best=Math.max(P.best,P.streak)}else{P.streak=0;P.miss=P.miss.filter(m=>m[0]!==q.id);P.miss.push([q.id,P.n+FBX_REVIEW_GAP])}
   P.cur=null;save();
-  const L='ABCD'[S.order.indexOf(0)],txt=String(q.c[0]).startsWith('§')?'':' ('+q.c[0]+')',later='<small>🔁 This question will come back later for review.</small>';
+  const W=fbxW(q.w),L='ABCD'[S.order.indexOf(0)],txt=String(q.c[0]).startsWith('§')?'':' ('+q.c[0]+')',later='<small>🔁 This question will come back later for review.</small>';
   /* every wrong choice's reason once the question is over (Dr. Dan, 2026-11-14) */
   const wy=Array.isArray(q.x)?'<details class="fbx-whyall" open><summary>Why the other choices are wrong</summary><ul>'+S.order.filter(k=>k!==0&&q.x[k]).map(k=>'<li><b>'+'ABCD'[S.order.indexOf(k)]+(String(q.c[k]).startsWith('§')?'':' '+q.c[k])+'</b>'+((S.picks||[]).includes(k)?' <span class="fbx-pick">(your pick)</span>':'')+'<br>'+q.x[k]+'</li>').join('')+'</ul></details>':'';
-  fb(solved?'good':'info',(first?'✅ <b>Correct!</b> <b>Why it’s right:</b> '+q.w:solved?'✅ <b>Got it on the second try.</b> <b>Why it’s right:</b> '+q.w+later:`👀 The answer is <b>${L}</b>${txt}. <b>Why:</b> ${q.w}${later}`)+wy);
+  fb(solved?'good':'info',(first?'✅ <b>Correct!</b> <b>Why it’s right:</b> '+W:solved?'✅ <b>Got it on the second try.</b> <b>Why it’s right:</b> '+W+later:`👀 The answer is <b>${L}</b>${txt}. <b>Why:</b> ${W}${later}`)+wy);
   E('check').disabled=true;E('hintb').disabled=true;E('next').classList.add('go');buildSel();score();
   try{if(opts.onAnswer)opts.onAnswer(q,first,{solved,revealed:!solved,tries:S.tries+(solved?1:0),hinted:S.hinted,review:S.again,topic:tname(t),topicId:t,pick:S.picks&&S.picks.length?S.picks[0]:first?0:'',ver:fbxVer(q)})}catch(e){console.error(e)}
   const f=E('fb'),r=f.getBoundingClientRect();if(r.bottom>innerHeight&&f.scrollIntoView)f.scrollIntoView({behavior:'smooth',block:'nearest'})}
