@@ -465,8 +465,8 @@ function fbxMount(root,items,opts){
  root.classList.add('fbx');
  root.innerHTML=`<div class="fbx-card"><div class="fbx-head"><label class="fbx-tsel"><span>Topic</span><select aria-label="Choose a topic"></select></label><div class="fbx-score" aria-live="polite"></div></div>
 <div class="fbx-note" hidden></div><div class="fbx-meta"></div><div class="fbx-q"></div><div class="fbx-opts" role="group" aria-label="Answer choices"></div>
-<div class="fbx-btns"><button type="button" class="fbx-btn fbx-check">Check</button><button type="button" class="fbx-btn fbx-hintb">💡 Hint</button><button type="button" class="fbx-btn fbx-next">New Question ▸</button></div>
-<div class="fbx-hint" hidden></div><div class="fbx-fb" role="status" aria-live="polite"></div></div>`;
+<div class="fbx-hint" hidden></div><div class="fbx-fb" role="status" aria-live="polite"></div>
+<div class="fbx-btns"><button type="button" class="fbx-btn fbx-check">Check Answer</button><button type="button" class="fbx-btn fbx-hintb">💡 Hint</button><button type="button" class="fbx-btn fbx-next">Skip ↻</button></div></div>`;
  const E=c=>root.querySelector('.fbx-'+c),sel=E('tsel').querySelector('select');
  const inPool=q=>P.topic==='all'||tk(q)===P.topic,pool=()=>items.filter(inPool);
  function acc(t){const a=P.byT[t];return a&&a[1]?Math.round(100*a[0]/a[1])+'%':''}
@@ -486,7 +486,7 @@ function fbxMount(root,items,opts){
   return byId[P.deck.splice(i,1)[0]]}
  function show(q){S.q=q;S.order=opts.shuffle===false?[0,1,2,3]:shuf([0,1,2,3]);S.sel=null;S.tries=0;S.picks=[];S.done=false;S.hinted=false;S.lastWhy='';P.cur=q?q.id:null;save();
   note(S.note);S.note='';E('hint').hidden=true;E('hint').innerHTML='';fb('','');
-  const ck=E('check'),hb=E('hintb'),nx=E('next');nx.classList.remove('go');
+  /* button standard (2026-12-09, hand-edited: build_fbx.py is gone): one filled button at a time. The button row sits under the explanation; before an answer it is Check Answer + Hint + a quiet Skip; once the question is over Check and Hint hide and Skip becomes the one filled Next question. */const ck=E('check'),hb=E('hintb'),nx=E('next');nx.classList.remove('go');nx.textContent='Skip ↻';ck.hidden=hb.hidden=false;
   if(!q){E('meta').innerHTML='';E('q').innerHTML='<div class="fbx-empty">No questions for this topic yet.</div>';E('opts').innerHTML='';ck.disabled=hb.disabled=true;score();return}
   ck.disabled=false;hb.disabled=!q.h;const t=tk(q);
   E('meta').innerHTML=`${S.again?'<span class="fbx-chip again">🔁 Review</span>':''}<span class="fbx-chip">${TI[t]?TI[t]+' ':''}${esc(tname(t))}</span>${q.k?'<span class="fbx-chip calc">🧮 Calculator</span>':''}<span class="fbx-chip lvl">${FBX_DIFF[q.d]||''}</span>`;
@@ -514,7 +514,7 @@ function fbxMount(root,items,opts){
   /* every wrong choice's reason once the question is over (Dr. Dan, 2026-11-14) */
   const wy=Array.isArray(q.x)?'<details class="fbx-whyall" open><summary>Why the other choices are wrong</summary><ul>'+S.order.filter(k=>k!==0&&q.x[k]).map(k=>'<li><b>'+'ABCD'[S.order.indexOf(k)]+(String(q.c[k]).startsWith('§')?'':' '+q.c[k])+'</b>'+((S.picks||[]).includes(k)?' <span class="fbx-pick">(your pick)</span>':'')+'<br>'+q.x[k]+'</li>').join('')+'</ul></details>':'';
   fb(solved?'good':'info',(first?'✅ <b>Correct!</b> <b>Why it’s right:</b> '+W:solved?'✅ <b>Got it on the second try.</b> <b>Why it’s right:</b> '+W+later:`👀 The answer is <b>${L}</b>${txt}. <b>Why:</b> ${W}${later}`)+wy);
-  E('check').disabled=true;E('hintb').disabled=true;E('next').classList.add('go');buildSel();score();
+  E('check').disabled=true;E('hintb').disabled=true;E('check').hidden=E('hintb').hidden=true;E('next').classList.add('go');E('next').textContent='Next question →';buildSel();score();
   try{if(opts.onAnswer)opts.onAnswer(q,first,{solved,revealed:!solved,tries:S.tries+(solved?1:0),hinted:S.hinted,review:S.again,topic:tname(t),topicId:t,pick:S.picks&&S.picks.length?S.picks[0]:first?0:'',ver:fbxVer(q)})}catch(e){console.error(e)}
   const f=E('fb'),r=f.getBoundingClientRect();if(r.bottom>innerHeight&&f.scrollIntoView)f.scrollIntoView({behavior:'smooth',block:'nearest'})}
  function hint(){if(S.done||!S.q||!S.q.h)return;S.hinted=true;const h=E('hint');h.innerHTML='💡 '+S.q.h;h.hidden=false;E('hintb').disabled=true}
