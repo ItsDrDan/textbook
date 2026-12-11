@@ -83,6 +83,17 @@ Full current text, evidence and proposed wording for every row are in `work/bank
 
 S3 rows (bank 29, chapters 117) stay in the reviewer CSVs and are not repeated here. By type: 28 minor confirmed errors (wording, numbers, figure labels), 26 ambiguous, 44 feedback, 48 pedagogy. None blocks release. Suggested order: the 28 S3 confirmed errors first (filter `severity=S3, type=CONFIRMED ERROR`), then feedback.
 
+**Status 2026-12-11: done, except the items below.** The S3 rows and the ledger's "partly right" claims were applied as follows:
+
+- **Pages:** batch BI, 313 edits on 115 pages (edit sets `patches/s3_edits_ch01-05.json`, `s3_edits_ch06-10.json`, `s3_edits_ch11-15.json`, `s3_edits_extra.json`). Saved after a before/after SHA dry run, read back 115/115. New sources were opened and checked before they were cited. Already fixed before BI: CL-A-031, CL-A-042, CL-C-015.
+- **Bank (Try It):** `patches/bank_patch_2026-12-11_s3.py`, 19 edits on 14 items. The same 14 items went to ADAPT (3 with redrawn images: fb-3B-0681, 0682, 0692 now show [H]) and 12 to Final Boss (finalexam a52a1a4).
+- **Left for the author (needs a drawing, a source or a decision):**
+  - Images: CH-A-015 and CH-A-034 (crop slides 3.2.5 and 5.5.8), CH-A-018 (relabel "phenyl alcohol" on the slide), CH-B-506 (alt text must be written from the image, file 25914), bank fb-3B-0764 and 0854 (redraws).
+  - Decisions: CH-A-006 (text alternative for the MathJax structures), CH-A-009 (tip matches the instructor's exam policy), CH-A-010 (Lecture Connection example numbering, about 18 pages), CH-C-025 (heading structure in "Fats versus carbs"), CH-C-034 (license statement; see RTS-03).
+  - Sources not yet opened: CLM-7-18 (saliva pH range), CLM-7-38 (California DPR/CDPH), CLM-8-38 (cellulosic fiber share), CLM-9-21 (county crop value), CLM-10-34 (100 °F days).
+  - Not a problem: CH-C-018 (the two copies are the wide and phone versions of one figure; each needs its alt text).
+  - Still by hand: CH-C-033 changed the Index page list, but the printed index comes from page tags, which need the same change.
+
 ## D. Dependent copies to update after the authors accept the edits
 
 1. ADAPT course 4605 and `adapt/CHEM3B_ADAPT_question_list.csv`: items fb-3B-0969, 2020, 0835, 0902, 0307, 0161, 0320, 2101 and the other 11 patched items (list in `patches/bank_patch_2026-12-10.py`).

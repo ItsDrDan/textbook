@@ -145,3 +145,9 @@ When the answer choices are drawn structures, the A–D grid is shuffled for eac
 - The instructions on all 15 chapter assignments (223782–223796) said "Questions by Dr. Dan (Daniel Kwasniewski), CC BY-NC-SA 4.0." That did not match the questions (CC BY 4.0) or the textbook's homework boxes. All 15 now end "CC BY 4.0."; nothing else in the instructions changed.
 - Saved from each assignment's Properties page: the page's own Save request was recorded with the PATCH blocked, then sent with only the license text changed. Read back: all 15 say CC BY 4.0, none say NC-SA; every other field of each assignment summary unchanged (dates, points, 3 attempts, questions drawn, shown). Course total still 1,109.
 - Same day, batch BH: the "Graded Homework in ADAPT" boxes in the book now give each assignment's live bank size.
+
+## Update of 2026-12-11: minor (S3) review fixes
+
+- 14 live questions updated in place to match `audit/final-review-2026-12/patches/bank_patch_2026-12-11_s3.py` (same save method and reason as above): fb-3B-0659, 0960, 0227, 0661, 0681, 0682, 0692, 2003, 0855, 0354, 0652, 2274, 2295, 0445.
+- fb-3B-0681, 0682 and 0692: the reaction images were redrawn with [H] over the arrow (files in `adapt/images-2026-12-11/`), uploaded to ADAPT, and the image src in each stem replaced.
+- Read back: every edit present, keys unchanged, CC BY 4.0 and public. Course total still 1,109.

@@ -33,3 +33,14 @@ Resume from here. Local branch: `review/2026-12-final-publication` in `github.no
 | ADAPT course 4605 | 15 live questions updated (19 edits), read back; see adapt/README.md. |
 | Final Boss | data/bank-3B.json, 11 items, pushed as finalexam 441016d. |
 | PDF | Full compile 785f7482 (after BG): every BG probe prints. Final compile d316beec after BG2/BG3 → chapter re-cut below. |
+
+## Publishing log, 2026-12-11 (minor fixes: S3 findings and "partly right" claims)
+
+| What | Result |
+|---|---|
+| Bank (Try It) | 19 edits on 14 items (patches/bank_patch_2026-12-11_s3.py); 0764 and 0854 left for redraws. |
+| ADAPT course 4605 | The same 14 questions updated and read back; 3 new [H] images (fb-3B-0681, 0682, 0692). See adapt/README.md. |
+| Final Boss | 12 items, finalexam a52a1a4. |
+| Batch BI (tools/batchBI_2026-12-11.json) | 313 edits on 115 pages from patches/s3_edits_*.json; 5.3 (597104) also got the shared Answer-button and answer-key styles. SHA dry run 115/115; saved; read back 115/115 identical; pages/live synced. Skipped items are listed in 06 section C. |
+| Phone check | iPhone Air simulator, signed out: 5.3 Exercise 1 and 9.2 saponification Answer buttons are styled and open to the new answers; answer key hidden on screen. |
+
