@@ -1,0 +1,35 @@
+{
+ "batch": "BJ",
+ "date": "2026-12-11",
+ "uploads": [],
+ "edits": {
+  "597193": [
+   {
+    "old": "and recovers gradually as saliva clears and buffers the acid (Source: Dentalcare (Procter &amp; Gamble), <a style=\"text-decoration:underline\" href=\"https://www.dentalcare.com/en-us/ce-courses/ce713/stephan-curve\" rel=\"noopener\" target=\"_blank\">Caries Process, Prevention and Management: The Diet, Stephan Curve</a>);",
+    "new": "and returns to normal over about 30&ndash;60 minutes as saliva clears and buffers the acid (Sources: Dentalcare (Procter &amp; Gamble), <a style=\"text-decoration:underline\" href=\"https://www.dentalcare.com/en-us/ce-courses/ce713/stephan-curve\" rel=\"noopener\" target=\"_blank\">Caries Process, Prevention and Management: The Diet, Stephan Curve</a>; Hurlbutt, Novy and Young, <em>CDHA Journal</em>, Winter 2010, <a style=\"text-decoration:underline\" href=\"https://www.dentalhealthcolorado.com/wp-content/uploads/2012/03/pHMediatedDisease.pdf\" rel=\"noopener\" target=\"_blank\">Dental Caries: A pH-mediated disease</a>);",
+    "count": 1,
+    "note": "BJ plaque-pH time 30-60 min"
+   }
+  ],
+  "597199": [
+   {
+    "old": "would normally recover in 20&ndash;40 minutes as saliva buffers it,",
+    "new": "would normally recover in about 30&ndash;60 minutes as saliva buffers it (Section 13.5),",
+    "count": 2,
+    "note": "BJ plaque-pH time 30-60 min"
+   },
+   {
+    "old": "release lactic acid for about 20&ndash;40 minutes afterward (the &ldquo;Stephan curve&rdquo;).",
+    "new": "release lactic acid; plaque pH stays low for about 30&ndash;60 minutes afterward (the &ldquo;Stephan curve,&rdquo; Section 13.5).",
+    "count": 1,
+    "note": "BJ plaque-pH time 30-60 min"
+   },
+   {
+    "old": "drops the plaque pH below 5.5 for about 20&ndash;40 minutes, the time it takes saliva to buffer and wash the acid away.",
+    "new": "drops the plaque pH, often below 5.5, and it takes about 30&ndash;60 minutes for saliva to buffer and wash the acid away.",
+    "count": 2,
+    "note": "BJ plaque-pH time 30-60 min"
+   }
+  ]
+ }
+}
