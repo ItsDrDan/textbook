@@ -29,7 +29,7 @@ e('CH-A-021', '597094', 'with an OH above and a CH3 below the third carbon: 3-me
 e('CH-A-021', '597094', 'with an OH above the second carbon and a CH3 below the third carbon: 3-methyl-2-hexanol, a secondary alcohol."',
   'with an OH above the second carbon and a CH3 below the third carbon."')
 e('CH-A-023', '597097', 'alt="A cyclobutane ring (square) bonded to an OCH2CH3 group: cyclobutyl ethyl ether."',
-  'alt="A cyclobutane ring (square) bonded through an oxygen atom to a CH2CH3 group: ring–O–CH2CH3."')
+  'alt="A cyclobutane ring (square) bonded through an oxygen atom to a CH2CH3 group: ring&ndash;O&ndash;CH2CH3."')
 e('CH-A-028', '597103', 'Urine ketone strips detect the ketone bodies; details come in Chapter 15.',
   'Urine ketone strips detect acetoacetate (and, weakly, acetone) but not &beta;-hydroxybutyrate, the most abundant ketone body in DKA, so a strip can under-read DKA; details come in Chapter 15.')
 e('CH-A-031', '597105', 'The bottom row is a lecture practice set: decide which structures would give a mirror. (Figure: Daniel Kwasniewski, CC BY 4.0.)</figcaption></figure>',
