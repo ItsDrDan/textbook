@@ -92,7 +92,8 @@ S3 rows (bank 29, chapters 117) stay in the reviewer CSVs and are not repeated h
   - Decisions: CH-A-006 (text alternative for the MathJax structures), CH-A-009 (tip matches the instructor's exam policy), CH-A-010 (Lecture Connection example numbering, about 18 pages), CH-C-025 (heading structure in "Fats versus carbs"), CH-C-034 (license statement; see RTS-03).
   - Sources not yet opened: CLM-7-18 (saliva pH range), CLM-7-38 (California DPR/CDPH), CLM-8-38 (cellulosic fiber share), CLM-9-21 (county crop value), CLM-10-34 (100 °F days).
   - Not a problem: CH-C-018 (the two copies are the wide and phone versions of one figure; each needs its alt text).
-  - Still by hand: CH-C-033 changed the Index page list, but the printed index comes from page tags, which need the same change.
+  - Index tags (CH-C-033): **done live 2026-12-11.** Page tags changed to match the Index page list: "pi" tag removed from 10.2 (the printed index is all lowercase, so "pI" would still print as "pi"; "isoelectric point" already points to 10.2); "ubiquinone" moved from 14.2 to 14.4; "essential amino acids" added to 15.11.
+  - Plaque-pH recovery time (follow-up): **done live 2026-12-11, batch BJ.** No source supported the book's "20–40 minutes"; the author chose 30–60 minutes (Hurlbutt, Novy and Young, *CDHA Journal*, Winter 2010). 13.5 now gives the time with that source; Problem 13.51 and Cumulative Problem 13.6 (questions, inline answers and key) say 30–60.
 
 ## D. Dependent copies to update after the authors accept the edits
 
