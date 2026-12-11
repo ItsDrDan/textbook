@@ -1,0 +1,49 @@
+{
+ "batch": "BL",
+ "date": "2026-12-11",
+ "uploads": [],
+ "edits": {
+  "597079": [
+   {
+    "old": "https://itsdrdan.github.io/textbook/figures/Slide1.png",
+    "new": "https://itsdrdan.github.io/textbook/figures/Slide1-top.png",
+    "count": 1,
+    "note": "BL CH-A-015 cropped image"
+   },
+   {
+    "old": " labeled cis equals same. The lower half of the slide shows unrelated structures used for a drawing exercise: complete structural formulas of ethane and ethene, ethyne drawn as H-C triple-bond C-H, the condensed formula of 2-butene again, and 2,3-dibromobutane as CH3-CHBr-CHBr-CH3.\"",
+    "new": " labeled cis equals same.\"",
+    "count": 1,
+    "note": "BL CH-A-015 alt"
+   },
+   {
+    "old": "Cis and trans isomers of 2-butene (top row); the lower structures are drawing practice.",
+    "new": "Cis and trans isomers of 2-butene.",
+    "count": 1,
+    "note": "BL CH-A-015 caption"
+   }
+  ],
+  "597106": [
+   {
+    "old": "https://itsdrdan.github.io/textbook/figures/Slide35.png",
+    "new": "https://itsdrdan.github.io/textbook/figures/Slide35-no-methanol.png",
+    "count": 1,
+    "note": "BL CH-A-034 image without methanol"
+   },
+   {
+    "old": " Bottom center: the expanded structure of methanol, H3C-O-H, for comparison.",
+    "new": "",
+    "count": 1,
+    "note": "BL CH-A-034 alt"
+   }
+  ],
+  "597157": [
+   {
+    "old": "alt=\"Peptide bond formation: H2N-CH(R)-COO minus (the carboxyl OH in red) plus H3N plus-CH(R prime)-COO minus (the amino H in red), with an arrow, give a dipeptide in which the carbonyl carbon is bonded to the nitrogen (the peptide bond, labeled in tan), plus H2O (red).\"",
+    "new": "alt=\"Peptide bond formation. Two amino acids, each drawn as a zwitterion: H3N plus-CH(R)-COO minus, with its COO minus group in red, plus H3N plus-CH(R prime)-COO minus, with its H3N plus group in red. An arrow points to the dipeptide H3N plus-CH(R)-C(=O)-NH-CH(R prime)-COO minus, in which the C=O and the NH are red and the new carbon-nitrogen bond between them is circled with a green dashed line and labeled Peptide bond, plus H2O in red.\"",
+    "count": 1,
+    "note": "BL CH-B-506 alt from the image"
+   }
+  ]
+ }
+}
