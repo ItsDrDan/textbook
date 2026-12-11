@@ -151,3 +151,9 @@ When the answer choices are drawn structures, the A–D grid is shuffled for eac
 - 14 live questions updated in place to match `audit/final-review-2026-12/patches/bank_patch_2026-12-11_s3.py` (same save method and reason as above): fb-3B-0659, 0960, 0227, 0661, 0681, 0682, 0692, 2003, 0855, 0354, 0652, 2274, 2295, 0445.
 - fb-3B-0681, 0682 and 0692: the reaction images were redrawn with [H] over the arrow (files in `adapt/images-2026-12-11/`), uploaded to ADAPT, and the image src in each stem replaced.
 - Read back: every edit present, keys unchanged, CC BY 4.0 and public. Course total still 1,109.
+
+## Update of 2026-12-11: two triacylglycerols redrawn (BANK-C-001/002)
+
+- fb-3B-0764 (355005) is now triolein, with three 18:1 cis-9 chains. fb-3B-0854 (355013) is now stearoyl (left), oleoyl (top) and linoleoyl (bottom), so it still takes 3 mol H₂.
+- New images (`adapt/images-2026-12-11b/`) were uploaded, and each stem's image src and alt text replaced. The alt text comes from `tools/struct_alt.py` (C₅₇H₁₀₄O₆ for both). The stems, choices, keys and feedback are unchanged.
+- Saved with the same method as above: the editor's save body was recorded again on 355005 with the PATCH blocked. Read back: both images load, the keys are unchanged, both are CC BY and public, Chapter 9 still has 75 questions, and none has a revision pending.
