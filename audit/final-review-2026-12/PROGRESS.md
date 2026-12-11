@@ -1,6 +1,6 @@
 # Progress ledger: final publication review (started 2026-12-10)
 
-Resume from here. Local branch: `review/2026-12-final-publication` in `github.nosync/textbook`. Not pushed. Nothing has been published to LibreTexts, ADAPT or GitHub Pages.
+Resume from here. Local branch: `review/2026-12-final-publication` in `github.nosync/textbook`, committed 0f55be0 (2026-12-11). Not pushed. Nothing has been published to LibreTexts, ADAPT or GitHub Pages.
 
 | Step | Status | Output |
 |---|---|---|
