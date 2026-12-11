@@ -139,3 +139,9 @@ When the answer choices are drawn structures, the A–D grid is shuffled for eac
 - Not in ADAPT: fb-3B-0307, 0320, 0329. Not applied: the per-choice wrong reasons (`x`) for 0462 and 0897, because ADAPT stores only one "incorrect" feedback, so 0897 needed no change.
 - Read back: every edit present, the old wording gone, keys unchanged, CC BY 4.0 and public. Course total still 1,109; no duplicate titles; no assignment waiting on a revision.
 - Save method: the editor (pencil, Save, reason, Submit) was opened once on 355144 with the PATCH blocked to record its body; then each question was PATCHed with that body's keys filled from get-question-to-edit, `automatically_update_revision` "1" and `assignment_id` set to the chapter assignment. Note that the success message says "added to" the chapter assignment even though no copy is made.
+
+## Update of 2026-12-11: assignment instructions say CC BY 4.0
+
+- The instructions on all 15 chapter assignments (223782–223796) said "Questions by Dr. Dan (Daniel Kwasniewski), CC BY-NC-SA 4.0." That did not match the questions (CC BY 4.0) or the textbook's homework boxes. All 15 now end "CC BY 4.0."; nothing else in the instructions changed.
+- Saved from each assignment's Properties page: the page's own Save request was recorded with the PATCH blocked, then sent with only the license text changed. Read back: all 15 say CC BY 4.0, none say NC-SA; every other field of each assignment summary unchanged (dates, points, 3 attempts, questions drawn, shown). Course total still 1,109.
+- Same day, batch BH: the "Graded Homework in ADAPT" boxes in the book now give each assignment's live bank size.
