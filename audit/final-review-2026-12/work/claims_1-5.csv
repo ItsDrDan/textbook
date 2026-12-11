@@ -1,0 +1,44 @@
+claim_id,page_id,section,quote,type
+CL-A-001,597039,"Ch 1 opener, Career Spotlight",Pharmacy technicians prepare and label medications under a pharmacist’s supervision.,clinical
+CL-A-002,597057,1.4 To Your Health (Pauling),"Most clinical research failed to show a connection, but Pauling continued to take large doses daily.",historical
+CL-A-003,597059,1.6 To Your Health,"Studies have linked higher amounts of saturated fats in people’s diets with a greater likelihood of developing heart disease, high cholesterol, and other diet-related diseases.",clinical
+CL-A-004,597059,1.6 To Your Health,"Since the early 1900s, the US Department of Agriculture has been providing science-based dietary guidelines for the public.",historical
+CL-A-005,597059,1.6 To Your Health,"The MyPlate illustration, introduced in 2011, gives a simple, visual picture of how much of what kind of foods make up a good, balanced diet.",historical
+CL-A-006,597059,1.6 Career Spotlight,"The job takes a bachelor’s degree with chemistry and biology courses, and a closely related career, medical laboratory technician, usually starts with a two-year associate degree.",clinical
+CL-A-007,597061,1.8 Looking Closer (geckos),"In 2014, two scientists developed a model to explain how geckos can rapidly transition from “sticky” to “non-sticky.” Alex Greaney and Congcong Hu at Oregon State University described how geckos can achieve this by changing the angle between their spatulae and the surface.",historical
+CL-A-008,597062,1.9 Health Career Connection (Nursing),"The IMF reasoning in this chapter is the same reasoning behind instructions like ""take with food"" or ""dissolve in water.""",clinical
+CL-A-009,597040,"Ch 2 opener, Career Spotlight",Anesthesia technicians set up and maintain the equipment that delivers inhaled anesthetics.,clinical
+CL-A-010,597070,2.6 Clinical Connection: Dental Hygiene,Petroleum jelly (petrolatum) is painted on the lips and sometimes the gingiva (gum tissue) before in-office bleaching.,clinical
+CL-A-011,597070,2.6 Clinical Connection: Dental Hygiene,It is the slick coating on some dental floss and the thin tape used to isolate adjacent teeth during composite placement,clinical
+CL-A-012,597070,2.6 Clinical Connection: Dental Hygiene,"Orthodontic relief wax and the wax used for bite registration are paraffin, a blend of C20–C40 alkanes",quantitative
+CL-A-013,597071,2.7 Clinical Connection,"A standard pulse oximeter cannot tell CO-bound hemoglobin from oxygen-bound hemoglobin, so it can show a normal oxygen saturation in a patient who is badly poisoned.",clinical
+CL-A-014,597071,2.7 Valley Connection (ozone),"where respiratory therapists give bronchodilator treatments, check oxygen levels, and teach patients to use their inhalers and check the daily air-quality forecast.",clinical
+CL-A-015,597075,2.11 Cumulative Problem 2.4,"binds hemoglobin about 200 times more tightly than O2 does, so a few hundred parts per million in the air can be fatal.",quantitative
+CL-A-016,597041,"Ch 3 opener, Rosa’s Story Part 3","The hygienist places a liquid monomer with C=C double bonds, and a curing light starts the addition polymerization that hardens it in seconds.",clinical
+CL-A-017,597082,3.5 Polymers,More than half the compounds produced by the chemical industry are synthetic polymers.,quantitative
+CL-A-018,597085,3.8 Clinical Connection: Dental Hygiene,"Smoking also narrows gingival blood vessels, so the bleeding that normally signals gum disease may be hidden.",clinical
+CL-A-019,597085,3.8 To Your Health (PAHs),"For many years, it has been known that workers in coal-tar refineries are susceptible to a type of skin cancer known as tar cancer.",historical
+CL-A-020,597085,3.8 Clinical Connection,"When the liver tries to oxidize benzo[a]pyrene to make it water soluble for excretion, some of the intermediate products react with DNA, which is how a chemically ""stable"" aromatic compound becomes a carcinogen (a cancer-causing agent).",clinical
+CL-A-021,597086,3.9 Health Career Connection (Nursing),"Pure PVC is rigid; it is made flexible with a plasticizer, most often DEHP (di(2-ethylhexyl) phthalate, an ester), which can leach into lipid-containing fluids.",safety
+CL-A-022,597086,3.9 Health Career Connection (Nursing),That is why DEHP-free tubing is specified for neonatal units and for infusions of fat emulsions.,safety
+CL-A-023,597042,"Ch 4 opener, Career Spotlight","Infection preventionists, often registered nurses, choose the disinfectants and hand rubs a hospital or clinic uses.",clinical
+CL-A-024,597042,"Ch 4 opener, Rosa’s Story Part 4","Because her mouth is already dry, the hygienist suggests an alcohol-free rinse instead.",clinical
+CL-A-025,597093,4.4 To Your Health,Ingestion of as little as 4 to 10 mL of methanol can cause permanent blindness,safety
+CL-A-026,597093,4.4 To Your Health,"The rapid ingestion of 1 pt (about 500 mL) of pure ethanol would kill most people, and acute alcohol poisoning still causes deaths in the United States every year, often after binge drinking.",safety
+CL-A-027,597093,4.4 Clinical Connection: Nursing,pure isopropyl alcohol evaporates before it can do the job.,clinical
+CL-A-028,597093,4.4 To Your Health,"It is toxic when ingested but, compared to methanol, is less readily absorbed through the skin.",safety
+CL-A-029,597094,4.5 Valley Connection,About 40% of people of East Asian descent carry it.,quantitative
+CL-A-030,597095,4.6 Polyhydric Alcohols,A solution of 60% ethylene glycol in water freezes at −49°C (−56°F) and thus protects an automobile radiator down to that temperature.,quantitative
+CL-A-031,597095,4.6 Clinical Connection: Dental Hygiene,"They taste sweet, yet plaque bacteria cannot ferment them to acid, so they are noncariogenic (do not cause dental caries, tooth decay).",clinical
+CL-A-032,597096,4.7 Phenols in health care,it has since been removed from most U.S. toothpastes.,historical
+CL-A-033,597096,4.7 Molecule in the Clinic (eugenol),Eugenol is also why a clove can numb a toothache.,clinical
+CL-A-034,597098,4.9 Career Spotlight: Paramedic,Paramedics give emergency care before a patient reaches the hospital.,clinical
+CL-A-035,597098,4.9 Clinical Connection: Dental Hygiene,Zinc-containing rinses work by binding the thiol sulfur as a nonvolatile zinc salt,clinical
+CL-A-036,597099,4.10 Clinical Connection: Dental Hygiene,patients with xerostomia (dry mouth) often cannot tolerate an alcohol-based phenolic rinse.,clinical
+CL-A-037,597099,4.10 Clinical Connection: Dental Hygiene,"The rinse is formulated near neutral pH, so the phenol stays mostly un-ionized and able to cross bacterial membranes.",quantitative
+CL-A-038,597043,"Ch 5 opener, Career Spotlight",Sterile processing technicians clean and disinfect reusable instruments.,clinical
+CL-A-039,597103,5.2 Clinical Connection: Dental Hygiene,The photoinitiator in most light-cured composites is camphorquinone,clinical
+CL-A-040,597103,5.2 Molecule in the Clinic (glutaraldehyde),glutaraldehyde irritates them and can cause allergic sensitization.,safety
+CL-A-041,597105,5.4 Oxidation of alcohols in living systems,"Unpleasant effects of drinking alcohol, i.e., flushing, nausea, dizziness, sweating, headache, and low blood pressure, are caused by ethanal (acetaldehyde).",clinical
+CL-A-042,597105,5.4 Clinical Connection: Nursing,glucose meters and dipsticks use the enzyme glucose oxidase and respond to glucose only (Chapter 8).,clinical
+CL-A-043,597106,5.5 Clinical Connection: Dental Hygiene,its enantiomer (mirror image) smells musty and barely cools.,clinical

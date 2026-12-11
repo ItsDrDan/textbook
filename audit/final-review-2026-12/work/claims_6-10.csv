@@ -1,0 +1,234 @@
+claim_id,page_id,section,quote,type
+CLM-6-01,597044,"Opener, Rosa Part 6","plaque bacteria ferment the sugar into lactic acid, and the pH at the tooth surface can drop below about 5.5, the point at which enamel starts to dissolve",health/clinical (source given: Dawes 2003)
+CLM-6-02,597044,"Opener, Career Spotlight",Pharmacists counsel patients on how a drug is absorbed and how long it lasts.,professional role
+CLM-6-03,597044,"Opener, Career Spotlight",many “prodrugs” are esters that the body hydrolyzes into the active drug,health/clinical
+CLM-6-04,597109,6.1 common-acid table,Made by gut bacteria from fiber; its calcium salt keeps bread from molding,health/clinical
+CLM-6-05,597109,6.1 common-acid table,a fuel for the cells lining the colon,health/clinical
+CLM-6-06,597109,6.1 common-acid table,blood lactate is a marker of poor tissue oxygenation,health/clinical
+CLM-6-07,597109,6.1 common-acid table,citrate anticoagulant in blood-collection tubes,health/clinical
+CLM-6-08,597112,6.4 Lecture Connection,Sodium salicylate and sodium citrate are the water-soluble forms used in solutions and IV preparations.,health/clinical
+CLM-6-09,597112,6.4 Lecture Connection,"ibuprofen lysine, dissolves well enough to be given intravenously and to be absorbed faster from fast-acting oral products",health/clinical
+CLM-6-10,597112,6.4 Clinical Connection: Nursing,rapid transfusion of citrate-preserved blood can lower blood calcium (hypocalcemia),health/clinical
+CLM-6-11,597112,6.4 Clinical Connection: Dental Hygiene,Below a mouth pH of about 5.5 it starts to dissolve,health/clinical (source given: Dawes 2003)
+CLM-6-12,597112,6.4 Clinical Connection: Dental Hygiene,brushing right after an acidic drink is discouraged,health/clinical
+CLM-6-13,597113,6.5 Valley Connection,The Fresno County town of Selma proudly calls itself the “Raisin Capital of the World.”,regional statistic (source 1)
+CLM-6-14,597113,6.5 Valley Connection,"About 1,500 growers make up the industry, and roughly 86% of the raisins sold in the United States are California raisins.",regional statistic (source 2)
+CLM-6-15,597113,6.5 Valley Connection,with Fresno and Madera producing the most,regional statistic (source 2)
+CLM-6-16,597113,6.5 Valley Connection,"grape juice holds about 4 to 8 grams of tartaric acid per liter, which helps give it a pH of roughly 2.9 to 3.8",regional/agricultural statistic (source 3)
+CLM-6-17,597113,6.5 Valley Connection,"Peaches are also among Fresno County’s top ten crops (eighth in 2024, worth about $423 million), and the county grows nearly half of California’s peaches by value.","regional statistic (sources 4, 7; check that 'nearly half' uses the same year as 'eighth in 2024')"
+CLM-6-18,597113,6.5 Clinical Connection: Dental Hygiene,the ester monomer is what causes the burning sensation or contact sensitivity some patients report; soaking the appliance in water for a day lets the residual monomer leach out,health/clinical
+CLM-6-19,597113,6.5 Clinical Connection: Dental Hygiene,"the enamel is roughened with 37% phosphoric acid (the acid-etch step), which dissolves a few micrometers of hydroxyapatite",health/clinical
+CLM-6-20,597113,6.5 Clinical Connection: Dental Hygiene,methyl salicylate (oil of wintergreen) ... flavors many mouthwashes,health/consumer
+CLM-6-21,597115,6.7 A Closer Look,"A knitted polyester tube, which is biologically inert, can be used in surgery to repair or replace diseased sections of blood vessels.",health/clinical
+CLM-6-22,597116,6.8 Clinical Connection: Nursing,"Old aspirin tablets that smell like vinegar have been hydrolyzed by moisture, releasing acetic acid; they should be discarded.",health/clinical
+CLM-6-23,597116,6.8 Clinical Connection: Nursing,"In the stomach and blood the same ester is hydrolyzed quickly by esterases to salicylate, the carboxylate ion that actually circulates and is measured in a serum salicylate level",health/clinical (see CH-B-107)
+CLM-6-24,597116,6.8 Clinical Connection: Dental Hygiene,"Ester-type anesthetics are hydrolyzed quickly by esterase enzymes in the blood, which is why they are short-acting, and one of the hydrolysis products, PABA, is behind most true allergies to this class.",health/clinical
+CLM-6-25,597116,6.8 Clinical Connection: Dental Hygiene,"why amide-type anesthetics (Chapter 7), which hydrolyze far more slowly, are used for injections",health/clinical
+CLM-6-26,597118,6.10 Lecture Connection,That rule is the one piece of this section a nurse uses every shift.,professional role
+CLM-6-27,597118,6.10 Ionized or not at body pH?,"more than 99% of lactic acid, pyruvic acid, citric acid, aspirin and ibuprofen in the blood exist as the carboxylate ion",health/clinical (quantitative)
+CLM-6-28,597118,6.10 Clinical Connection: Nursing,it also disrupts the cell's energy metabolism so that lactic acid and ketone acids build up; the result is metabolic acidosis,health/clinical
+CLM-6-29,597118,6.10 Clinical Connection: Nursing,making the urine alkaline with sodium bicarbonate traps salicylate in the kidney tubule as the charged carboxylate ... so it is excreted faster,health/clinical
+CLM-6-30,597120,6.12 Problem 6.57(d) answer,salicylic acid is more irritating to the stomach lining than aspirin; a vinegar smell is the standard sign that the product has degraded,health/clinical
+CLM-6-31,597120,6.12 Problem 6.58,A patient in septic shock has a blood lactate of 6 mmol/L (normal is under 2),health/clinical (reference range)
+CLM-6-32,597120,6.12 Problem 6.59,The usual advice is to soak the new denture in water for 24 hours before wearing it.,health/clinical
+CLM-6-33,597120,6.12 Problem 6.60(b) answer,the pH stays below 5.5 for many minutes after each sip,health/clinical
+CLM-6-34,597120,6.12 Problem 6.60(d) answer,Xylitol is a sugar alcohol that plaque bacteria cannot ferment to lactic acid,health/clinical
+CLM-6-35,597120,6.12 Problem 6.62,procaine (an injectable anesthetic no longer in common use),health/clinical
+CLM-6-36,597120,6.12 Problem 6.62(c) answer,"PABA (or a derivative of it) is the usual trigger of true allergy to ester anesthetics. Lidocaine ... is hydrolyzed by different enzymes, more slowly",health/clinical
+CLM-6-37,597120,6.12 Problem 6.71(c) answer,the polyester (polylactic acid) used in absorbable sutures,health/clinical
+CLM-6-38,597120,6.12 Cumulative 6.6(c),Why is aspirin formulated as a sodium or calcium salt in some products?,health/clinical (product claim)
+CLM-7-01,597045,"Opener, Rosa Part 7","She explains that inflamed tissue is more acidic than healthy tissue, and local anesthetics often work less well there.",health/clinical
+CLM-7-02,597045,Career Spotlight: Registered Dental Hygienist,"In many states, including California, dental hygienists may give local anesthetic injections after additional training.",professional role
+CLM-7-03,597045,Career Spotlight,"benzocaine’s aromatic amine is too weak a base, so it is used only topically.",health/clinical
+CLM-7-04,597122,7.2 Clinical Connection: Dental Hygiene,"Bacteria in periodontal pockets break down proteins into the same diamines, which contribute to the characteristic odor of periodontal disease",health/clinical
+CLM-7-05,597122,7.2 To Your Health,"Several aromatic amines, including β-naphthylamine, are potent carcinogens.",health/clinical
+CLM-7-06,597123,7.3 To Your Health: Three Well-Known Alkaloids,"The effective dose of caffeine is about 200 mg, about two 8-ounce cups of coffee at 80–100 mg each",health/clinical (cited FDA; check that the source states an 'effective dose')
+CLM-7-07,597123,7.3 Nicotine,"current estimates are much higher, roughly 0.5 to 1 g",health/clinical (cited)
+CLM-7-08,597123,7.3 Nicotine,"swallowing liquid nicotine from e-cigarette refills, or nicotine pouches or gum, can cause serious poisoning",health/clinical
+CLM-7-09,597123,7.3 Cocaine,"After the binge, dopamine is depleted in less than an hour.",health/clinical
+CLM-7-10,597123,7.3 Cocaine,the high lasts only 5 to 10 minutes,health/clinical (cited NIDA)
+CLM-7-11,597123,7.3 Valley Connection,"The Valley releases about 325 tons of ammonia per day. Confined animal facilities are the biggest source (about 187 tons per day), and dairy cattle account for about two-thirds of that; farm fertilizers add about 111 tons per day.",regional statistic (cited CARB/SJVAPCD)
+CLM-7-12,597123,7.3 Valley Connection,about 40% of PM2.5 mass over a year and 55–60% on peak days,regional statistic (cited)
+CLM-7-13,597123,7.3 Valley Connection,Winter measurements show Valley air usually has more ammonia than the reaction needs,regional statistic (cited)
+CLM-7-14,597123,"7.3 Valley Connection, In the clinic",PM2.5 particles are about 30 times smaller than the width of a human hair and can travel deep into the lungs; some can even reach the bloodstream.,health/clinical (cited EPA)
+CLM-7-15,597123,"7.3 Valley Connection, In the clinic","Particle pollution is linked to aggravated asthma, decreased lung function, irregular heartbeat, heart attacks, and early death in people with heart or lung disease.",health/clinical (cited EPA)
+CLM-7-16,597123,7.3 Clinical Connection: Nursing,"The catecholamines epinephrine, norepinephrine, and dopamine ... are IV drugs for shock and cardiac arrest",health/clinical
+CLM-7-17,597123,7.3 Clinical Connection: Nursing,mixing it with an alkaline solution can push the equilibrium back toward the poorly soluble free amine,health/clinical
+CLM-7-18,597123,7.3 Clinical Connection: Dental Hygiene,"The cartridge solution is acidic (about pH 3.5–6.5, lowest in cartridges that contain epinephrine)",health/clinical
+CLM-7-19,597123,7.3 Clinical Connection: Dental Hygiene,"Cartridges with epinephrine ... are the most acidic, to protect its phenol groups from oxidation.",health/clinical
+CLM-7-20,597123,"7.3 Dental Hygiene, oral care","Chlorhexidine ... binds the negatively charged surfaces of bacteria, plaque biofilm, and enamel and keeps working for hours (substantivity).",health/clinical
+CLM-7-21,597123,"7.3 Dental Hygiene, oral care","Benzalkonium chloride is a disinfectant in surgical scrubs, instrument-storage solutions, and some mouthwashes.",health/clinical
+CLM-7-22,597124,7.4 Clinical Connection: Nursing,"the blood urea nitrogen (BUN) test tracks kidney function, and a failing liver lets ammonia build up",health/clinical
+CLM-7-23,597127,7.7 Career Spotlight: Athletic Trainer,They need to understand how common drugs work ... and to check supplements so that an athlete does not take a banned substance.,professional role
+CLM-7-24,597127,7.7 Clinical Connection: Nursing,Amide bonds survive the hour or two a drug spends in stomach acid,health/clinical
+CLM-7-25,597127,7.7 Clinical Connection: Nursing,"acetaminophen is mostly cleared by attaching a glucuronide or sulfate group to its phenol OH ... Ester drugs, by contrast, are hydrolyzed quickly by esterases in plasma. Liver disease slows the metabolism of amide drugs",health/clinical
+CLM-7-26,597127,7.7 Clinical Connection: Dental Hygiene,"Esters are hydrolyzed quickly by esterases in plasma and release p-aminobenzoic acid (PABA), a known allergen. That is why ester anesthetics are now mostly limited to topical use.",health/clinical
+CLM-7-27,597129,7.9 Lecture Connection,"Morphine is very addictive, and patients using it long-term need ever-increasing doses for the same effect",health/clinical
+CLM-7-28,597129,7.9 Lecture Connection,Eat enough poppy seeds and you can test positive for opiates on a drug screen.,health/clinical
+CLM-7-29,597129,7.9 Nursing: Fentanyl and naloxone,"In California, fentanyl was involved in 7,137 overdose deaths in 2023.",regional statistic (cited CDPH)
+CLM-7-30,597129,7.9 Nursing: Fentanyl and naloxone,"on March 29, 2023, the FDA approved the 4 mg nasal spray for sale without a prescription",health/clinical (cited FDA)
+CLM-7-31,597129,7.9 Nursing: Fentanyl and naloxone,so nurses and dental hygienists may be the ones who show patients and families how to use it.,professional role
+CLM-7-32,597129,7.9 Clinical Connection: Dental Hygiene,"In the lozenge, nicotine is present as a salt (nicotine polacrilex, bound to an acidic resin). The lozenge also contains a carbonate buffer that makes the saliva around it slightly basic.",health/clinical
+CLM-7-33,597130,7.10 Clinical Connection: Nursing,Polyglycolic acid sutures ... gradually loses strength and is absorbed ... nylon is a nonabsorbable suture,health/clinical (cited)
+CLM-7-34,597130,7.10 Clinical Connection: Nursing,"When you chart a wound closure, the suture type tells you whether a removal visit is needed.",professional role
+CLM-7-35,597130,7.10 text,"Nylon-6,6 was first made by Wallace Carothers’s group at DuPont on February 28, 1935",historical (cited)
+CLM-7-36,597131,7.11 Serotonin,most of the body's serotonin is in the intestine,health/clinical
+CLM-7-37,597131,7.11 Clinical Connection: Nursing,SSRIs ... the full effect builds over weeks as receptors adjust.,health/clinical
+CLM-7-38,597131,7.11 Valley Connection,"Farmworkers, pesticide handlers and families who live near treated fields can be exposed through the skin, by breathing spray drift, or by residue carried home on clothing.",regional/health
+CLM-7-39,597131,7.11 Valley Connection,"California requires medical supervision for workers who regularly handle the most toxic organophosphate and carbamate pesticides, including blood tests that track cholinesterase activity",regional/regulatory (cited 3 CCR 6728)
+CLM-7-40,597131,7.11 Valley Connection,"sales ended in February 2020, and growers had to stop using it by the end of that year, after state regulators linked it to harm to the developing brains of children",regional/regulatory (cited CalEPA/DPR)
+CLM-7-41,597131,7.11 Clinical Connection: Dental Hygiene,"Most anesthetic cartridges contain two amines: the anesthetic ... and epinephrine, typically 1:100,000.",health/clinical
+CLM-7-42,597131,7.11 Clinical Connection: Dental Hygiene,"that preservative, not the anesthetic, is what a sulfite-sensitive patient reacts to ... the health history asks about cardiovascular disease before a cartridge that contains it is chosen.",health/clinical; professional role
+CLM-7-43,597132,7.12 Health Career Connection,"Almost every amine drug you will handle (lidocaine, diphenhydramine, dopamine, morphine) is dispensed as an ammonium salt",health/clinical
+CLM-7-44,597133,7.13 Problem 7.54(c) key,"it is a known allergen, one reason ester anesthetics fell out of use for injection",health/clinical
+CLM-8-01,597046,"Ch 8 opener, Rosa's Story Part 8",soluble fiber slows the rise in blood glucose after a meal,health/clinical
+CLM-8-02,597046,"Ch 8 opener, Rosa's Story Part 8","Chewing increases saliva, and the mouth bacteria that make acid cannot ferment xylitol.",health/clinical
+CLM-8-03,597046,"Ch 8 opener, Career Spotlight",Dietitians teach people with diabetes to count carbohydrates and read food labels.,professional role
+CLM-8-04,597134,8.1 Lecture Connection,Carbohydrates supply about half of our calories (47% for U.S. adults),statistic (no source on this line; section text cites NHANES 2017–2018)
+CLM-8-05,597136,8.3 Galactose/Fructose,honey (which is 40% fructose),statistic
+CLM-8-06,597136,8.3 Lecture Connection,"In galactosemia an enzyme needed to use galactose is missing, galactose accumulates, and untreated infants develop cataracts and liver damage.",health/clinical
+CLM-8-07,597136,8.3 Clinical Connection: Nursing,"D5W is 5% dextrose in water: 5 g of D-glucose per 100 mL (about 170 kcal/L), isotonic in the bag and a source of free water once the glucose is metabolized",health/clinical
+CLM-8-08,597136,"8.3 Lecture Connection, blood types",In the United States type O is the most common blood type and type A the second.,statistic
+CLM-8-09,597136,8.3 Looking Closer: Artificial Sweeteners,"Because of the danger to people with PKU, all products containing aspartame must carry a warning label.",health/regulatory
+CLM-8-10,597136,8.3 Looking Closer: Artificial Sweeteners,The sweeteners approved in the United States are considered safe for healthy people in moderate amounts.,health/clinical
+CLM-8-11,597136,8.3 Glucose in the blood,A normal fasting level is about 70–99 mg/dL. Below about 70 mg/dL is hypoglycemia; a fasting value of 100–125 mg/dL is prediabetes; a fasting value of 126 mg/dL or higher,health/clinical (source printed: ADA 2026)
+CLM-8-12,597137,8.4 Clinical Connection: Nursing,"stays attached for the life of the cell, about 120 days",health/clinical
+CLM-8-13,597137,8.4 Clinical Connection: Nursing,"Normal is below 5.7%, 5.7–6.4% is prediabetes, and 6.5% or higher supports a diagnosis of diabetes",health/clinical (source printed: ADA 2026)
+CLM-8-14,597138,8.5 Clinical Connection: Nursing,"Above the kidney's threshold (about 180 mg/dL), glucose spills into the urine (glucosuria).",health/clinical
+CLM-8-15,597138,8.5 Clinical Connection: Nursing,IV mannitol pulls water from tissue by osmosis (an osmotic diuretic). Oral sorbitol holds water in the gut (an osmotic laxative).,health/clinical
+CLM-8-16,597138,8.5 Clinical Connection: Dental Hygiene,"sorbitol slowly, xylitol almost not at all",health/clinical
+CLM-8-17,597138,8.5 Clinical Connection: Dental Hygiene,Xylitol also enters Streptococcus mutans and slows its growth.,health/clinical
+CLM-8-18,597138,8.5 Clinical Connection: Nursing,"Newborns do this slowly, which is one cause of neonatal jaundice.",health/clinical (source printed: MSD Manual)
+CLM-8-19,597139,8.6 Lactose,"Human milk contains about 7.5% lactose, and cow's milk contains about 4.5%.",statistic
+CLM-8-20,597139,8.6 To Your Health,Lactose supplies about 40% of the energy that a fully breast-fed infant takes in,statistic (source printed)
+CLM-8-21,597139,8.6 To Your Health,U.S. newborns are screened for it,health/clinical
+CLM-8-22,597139,8.6 To Your Health,"Classic galactosemia occurs in about 1 in 30,000 to 60,000 newborns",statistic (source printed)
+CLM-8-23,597139,8.6 Sucrose,"about 68 lb of refined cane and beet sugar (sucrose) per person was available for consumption in 2023, down from about 102 lb in 1972",statistic (source printed: USDA ERS)
+CLM-8-24,597139,8.6 Valley Connection,"Tulare County ranked first of all U.S. counties in sales of milk from cows, about $2.8 billion.",regional statistic (source printed)
+CLM-8-25,597139,8.6 Valley Connection,"Dairy is also California's most valuable farm commodity ($8.6 billion in 2024), and the state leads the nation in dairy production.",regional statistic (source printed)
+CLM-8-26,597139,8.6 Valley Connection,NIH estimates that about 68% of people worldwide and about 36% of people in the U.S. have trouble digesting lactose.,statistic (source printed)
+CLM-8-27,597139,8.6 Valley Connection,"It is more common among African American, American Indian, Asian American, and Hispanic/Latino people and least common among people of European ancestry.",health/clinical (source printed)
+CLM-8-28,597139,8.6 Valley Connection,"So in a region famous for milk, many local families may not digest it well.",regional health inference
+CLM-8-29,597139,8.6 Valley Connection,Its glucosyltransferase enzymes split sucrose—their only substrate,health/clinical (source printed)
+CLM-8-30,597139,8.6 Valley Connection,"the ADA suggests eating sweets with meals, when saliva flow is higher, and rinsing with water afterward",health/clinical (source printed)
+CLM-8-31,597139,8.6 Valley Connection,Future dental hygienists will give this advice every day.,professional role
+CLM-8-32,597139,8.6 Molecule in the Clinic: Lactulose,That second effect is why lactulose is given to patients with liver failure and high blood ammonia.,health/clinical
+CLM-8-33,597139,8.6 Clinical Connection: Dental Hygiene,plaque pH falls below the critical pH of about 5.5 ... saliva's bicarbonate buffer needs roughly 30 to 60 minutes to restore the pH,health/clinical
+CLM-8-34,597139,8.6 Clinical Connection: Dental Hygiene,Sucrose-sweetened liquid pediatric medicines and bottles of juice or formula at bedtime cause early childhood caries,health/clinical
+CLM-8-35,597139,8.6 To Your Health,"The most common treatment for lactose intolerance, however, is the use of lactase preparations (e.g., Lactaid)",health/clinical
+CLM-8-36,597140,8.7 Starch,Starch is the most important source of carbohydrates in the human diet and accounts for more than 50% of our carbohydrate intake.,statistic
+CLM-8-37,597140,8.7 Glycogen,About 70% of the total glycogen in the body is stored in muscle cells.,statistic
+CLM-8-38,597140,8.7 Cellulose,"in 2024, polyester made up about 59% of world fiber production, cotton about 19%, and rayon and other cellulose-based fibers about 6%",statistic (source printed: Textile Exchange)
+CLM-8-39,597140,8.7 Career Focus,"Certified diabetes care and education specialists (called certified diabetes educators before 2020) come from a variety of health professions, such as nursing and dietetics",professional role
+CLM-8-40,597140,8.7 Clinical Connection: Nursing,"It is too large and too charged to be absorbed from the gut, which is why it is given by injection and never by mouth.",health/clinical
+CLM-8-41,597140,8.7 Clinical Connection: Nursing,Glycogen is the reason a fasting patient keeps a normal blood glucose for most of a day.,health/clinical
+CLM-8-42,597140,8.7 Clinical Connection: Dental Hygiene,"carboxymethylcellulose, which thickens toothpaste and artificial saliva for patients with xerostomia",health/clinical
+CLM-8-43,597142,8.9 Board-Style Case Set,Health-care licensing exams such as the National Board Dental Hygiene Examination use case sets,professional role
+CLM-8-44,597142,8.9 Problem 8.63(c),it even inhibits S. mutans,health/clinical
+CLM-9-01,597047,Opener Rosa Part 9,High triglycerides and low HDL are common in type 2 diabetes.,health (no source given)
+CLM-9-02,597047,Opener Rosa Part 9,suggests eating fish such as salmon or sardines twice a week for their omega-3 fatty acids,clinical/diet advice (no source given)
+CLM-9-03,597047,Opener Rosa Part 9,"atorvastatin, which lowers the liver’s production of cholesterol",clinical drug claim (no source given)
+CLM-9-04,597047,Career Spotlight,Clinical laboratory scientists run the tests behind a lipid panel,professional role (no source given)
+CLM-9-05,597144,9.1 essential fatty acids,Adults need about 12–17 g of linoleic acid and 1.1–1.6 g of α-linolenic acid each day,health (sourced inline: Penn State Extension citing IOM)
+CLM-9-06,597144,9.1 To Your Health,Derivatives of PGE_2 are now used in the United States to induce labor.,clinical (no source given)
+CLM-9-07,597144,9.1 To Your Health,"Other prostaglandins have been employed clinically to lower or increase blood pressure, inhibit stomach secretions, relieve nasal congestion, relieve asthma, and prevent the formation of blood clots",clinical (no source given)
+CLM-9-08,597144,9.1 Eicosanoids,"Newer asthma drugs block leukotriene synthesis or its receptors, so they treat the cause rather than only the symptoms.",clinical (no source given)
+CLM-9-09,597144,9.1 How NSAIDs work,long-term NSAID use can cause gastric ulcers and why they are taken with food,clinical (no source given)
+CLM-9-10,597144,9.1 How NSAIDs work,That is the chemical reason an inhaled corticosteroid controls asthma while an NSAID does not.,clinical (no source given)
+CLM-9-11,597144,9.1 Clinical Connection: Nursing,thromboxane stays low for the platelet's 7–10 day life,clinical (no source given)
+CLM-9-12,597144,9.1 Clinical Connection: Nursing,patients on aspirin may bleed more during procedures,clinical/dental (no source given)
+CLM-9-13,597144,9.1 Clinical Connection: Dental Hygiene,"Baseplate, bite-registration, and orthodontic relief waxes are paraffin hydrocarbons blended with beeswax esters, and they soften near mouth temperature.",professional (no source given)
+CLM-9-14,597144,9.1 Waxes,"it is the base of many lip balms, nipple creams, and hand creams",product/health (no source given)
+CLM-9-15,597145,9.2 (Ball text),"The high consumption of saturated fats is a factor, along with the high consumption of cholesterol, in increased risks of heart disease.",health (no source given)
+CLM-9-16,597145,9.2 (Ball text),Studies have shown that trans fatty acids also raise cholesterol levels and increase the incidence of heart disease.,health (no source given; 'studies' unnamed)
+CLM-9-17,597145,9.2,"In 2015 the FDA ruled that partially hydrogenated oils are no longer “generally recognized as safe,” and they were phased out of U.S. foods by 2018–2021",regulatory (sourced inline: FDA)
+CLM-9-18,597145,9.2,keep saturated fat at or below 10% of daily calories,health (sourced inline: DGA 2025–2030)
+CLM-9-19,597145,9.2 Valley Connection,"In the 2024/25 crop year the United States, almost all of it California, grew about 73% of the world’s almonds.",regional statistic (sourced inline: Almond Board 2025)
+CLM-9-20,597145,9.2 Valley Connection,"California has more than 7,600 almond farms, nearly 90% of them family farms, and Fresno County alone produced about 21% of the state’s crop.",regional statistic (sourced inline)
+CLM-9-21,597145,9.2 Valley Connection,"In 2024 almonds were again Fresno County’s highest-value crop, worth about $1.46 billion",regional statistic (sourced inline: Fresno Co. crop report)
+CLM-9-22,597145,9.2 Valley Connection,"Tulare County sold about $2.8 billion of milk in 2022, more than any other U.S. county",regional statistic (sourced inline: USDA NASS)
+CLM-9-23,597145,9.2 Valley Connection,"oleic acid ... made up about 58% to 71% of the oil, linoleic acid about 16% to 30%, and saturated palmitic acid only about 6% to 7.5%",composition (sourced inline: Zhu et al. 2016)
+CLM-9-24,597145,9.2 Valley Connection,"a one-ounce serving of almonds has 14 g of fat, of which 9 g is monounsaturated, 3.5 g polyunsaturated, and only 1 g saturated",nutrition (sourced inline)
+CLM-9-25,597145,9.2 Valley Connection,A tablespoon of butter carries about 7 g of saturated fat.^6,"nutrition (sourced to note 6, a Harvard Nutrition Source article on the DGA; check that note 6 actually contains this figure, else cite USDA FoodData Central)"
+CLM-9-26,597145,"9.2 Valley Connection, In the clinic",replacing animal fats like butter with plant oils has been shown to lower LDL (“bad”) cholesterol and cardiovascular risk.^6,health (sourced only to a news/blog article; a primary or guideline source is preferable)
+CLM-9-27,597145,"9.2 Valley Connection, In the clinic","When nurses teach heart-healthy eating, suggesting that patients swap some butter for unsaturated fats such as nuts or nut oils is a practical, Valley-grown example.",professional role (no source given)
+CLM-9-28,597145,9.2 Lecture 'The three reactions',"diets high in either raise the LDL-to-HDL cholesterol ratio and the risk of cardiovascular disease, and partially hydrogenated oils have been phased out of U.S. processed foods",health (no source given here; FDA cited earlier on page)
+CLM-9-29,597145,9.2 Oxidation of fats,"fish oil and flaxseed oil go rancid in weeks, olive oil (mostly 18:1) lasts months",food science (no source given)
+CLM-9-30,597145,9.2 Clinical Connection: Nursing,"saturated fats stimulate cholesterol synthesis, and plaque in arteries leads to high blood pressure, heart attack, and stroke",health (no source given; see CH-B-410)
+CLM-9-31,597145,9.2 Clinical Connection: Nursing,"Omega-3 fatty acids (fish oils, EPA and DHA) are associated with heart health, and prescription omega-3 lowers triglycerides.",clinical (no source given)
+CLM-9-32,597146,9.3 IRDS,the problem is uncommon in babies born at 39 weeks or later,clinical (sourced inline: MedlinePlus)
+CLM-9-33,597146,9.3 IRDS,An L/S ratio of about 2 or more suggests the lungs are mature.,clinical lab (no source given)
+CLM-9-34,597146,9.3 IRDS,"Prevention and treatment include corticosteroids given to the mother before an expected preterm birth (to speed lung development), surfactant given into the baby's lungs, and breathing support",clinical (no source given in this paragraph; CRICO/DailyMed cited in box below)
+CLM-9-35,597146,9.3 Snake venom,This poses a significant health risk and may kill humans.,health (no source given)
+CLM-9-36,597146,9.3 Molecule in the Clinic,Propofol is the most common drug for starting general anesthesia and for procedural sedation.,clinical (no source given)
+CLM-9-37,597146,9.3 Molecule in the Clinic,"Because the emulsion is also a good food for bacteria, opened vials must be used promptly or discarded.",clinical practice (no source given)
+CLM-9-38,597146,9.3 Clinical Connection: Nursing,"Premature infants who cannot make enough are given surfactant through the endotracheal tube, a job shared by respiratory therapists and NICU nurses.",professional role (no source given)
+CLM-9-39,597146,9.3 Clinical Connection: Nursing,"The products used are natural surfactants taken from animal lungs: beractant (Survanta), poractant alfa (Curosurf) and calfactant (Infasurf).",clinical (sourced inline: DailyMed)
+CLM-9-40,597146,9.3 Clinical Connection: Nursing,"a pregnant patient at risk of delivering within seven days, between 24 and 34 weeks, is usually given two injections of the corticosteroid betamethasone 24 hours apart",clinical (sourced inline: CRICO OB Guideline 11)
+CLM-9-41,597146,9.3 Clinical Connection: Nursing,IV lipid nutrition and the anesthetic propofol are oil-in-water emulsions stabilized by egg-yolk phospholipids,clinical/product (no source given)
+CLM-9-42,597147,9.4 Multiple sclerosis,Studies indicate that vitamin D may lessen the severity of the disease.,health (no source given)
+CLM-9-43,597147,9.4 Multiple sclerosis,Nearly 1 million people in the US and about 2.8 million worldwide have multiple sclerosis.,statistic (no source given)
+CLM-9-44,597148,9.5 Three ways across,The Na^+/K^+-ATPase is in every cell and uses a large share of a resting cell's ATP,physiology (no source given)
+CLM-9-45,597148,9.5 Clinical Connection: Dental Hygiene,"chlorhexidine, the positively charged bis-biguanide that is the professional ""gold standard"" for plaque control ... (brown staining of teeth is a known side effect of long-term use)",clinical/professional (no source given; 'Further reading' ChemistryViews only)
+CLM-9-46,597148,9.5 Clinical Connection: Dental Hygiene,"essential-oil rinses (thymol, eucalyptol, menthol, methyl salicylate) dissolve into that bilayer and disrupt it",clinical (no source given)
+CLM-9-47,597148,9.5 Clinical Connection: Dental Hygiene,"An abscess is acidic, which pushes the drug toward the charged form, so anesthesia near inflamed tissue is less reliable.",clinical (no source given)
+CLM-9-48,597148,9.5 Clinical Connection: Dental Hygiene,"Drug from inhaled corticosteroids deposits in the mouth, suppresses local immunity, and allows oral candidiasis (thrush); teach patients to rinse and spit after each dose.",clinical/professional instruction (no source given)
+CLM-9-49,597148,9.5 Osmosis and IV fluids,"D5W (5% dextrose in water) is isotonic in the bag, but the body quickly uses the glucose, so it ends up acting like free water",clinical (no source given)
+CLM-9-50,597149,9.6 To Your Health,Heart disease is the leading cause of death in the United States for both men and women. It causes roughly one in five deaths in the country.,statistic (no source given)
+CLM-9-51,597149,9.6 To Your Health,"about 11% of U.S. adults had high total cholesterol (240 mg/dL or more), the share was highest in men aged 40–59 (18%)",statistic (sourced inline: CDC NCHS)
+CLM-9-52,597149,9.6 Cholesterol,an adult body contains roughly 35 g,physiology (no source given)
+CLM-9-53,597149,9.6 To Your Health,"the body itself, which makes about 1 g each day, mostly in the liver",physiology (no source given)
+CLM-9-54,597149,9.6 To Your Health,Today LDL cholesterol is the main number used to guide treatment,clinical (no source given)
+CLM-9-55,597149,9.6 Steroid Hormones,"Hormone therapy is also used in cancer care: testosterone can speed the growth of prostate cancer, so treatment often lowers testosterone or blocks its action (androgen deprivation therapy).",clinical (no source given)
+CLM-9-56,597149,9.6 Bile Salts,This surgery does not seriously affect digestion because bile is still produced by the liver,clinical (no source given)
+CLM-9-57,597149,9.6 Fat-soluble vitamins table,"high doses can increase bleeding, especially with anticoagulants; ... newborns receive a vitamin K injection",clinical (no source given)
+CLM-9-58,597149,9.6 Clinical Connection: Nursing,"It is often drawn without fasting; a fasting sample (usually 9–12 hours) may be ordered ... Typical targets: total cholesterol below 200; LDL ... below 100; HDL ... 60 or higher is protective, below 40 (men) or below 50 (women) is low; triglycerides ... below 150",clinical (sourced inline: MedlinePlus)
+CLM-9-59,597149,9.6 Example 1 Check,Labs stop using this formula when triglycerides are above 400 mg/dL,clinical lab (no source given)
+CLM-9-60,597149,9.6 Clinical Connection: Nursing,"warfarin blocks vitamin K recycling, so a sudden change in leafy-green intake changes the INR",clinical (no source given)
+CLM-9-61,597149,9.6 Clinical Connection: Dental Hygiene,"low vitamin D is associated with periodontal bone loss and poorer healing after extractions. Patients on long-term corticosteroids (prednisone, inhalers) heal more slowly and lose bone",clinical/professional (no source given)
+CLM-9-62,597151,9.8 Problem 9.57(c),"If a toxic amount of anesthetic reached the bloodstream, an IV lipid emulsion could be given.",clinical (no source given)
+CLM-9-63,597151,9.8 Board-Style Case Set,Health-care licensing exams such as the National Board Dental Hygiene Examination use case sets,professional (no source given)
+CLM-9-64,597151,9.8 Problem 9.58(c),Vitamin K loss shows up first as easy bruising and bleeding.,clinical (no source given)
+CLM-10-01,597048,Rosa Part 10,"a urine albumin-to-creatinine ratio of 45 mg/g, where under 30 is normal; a result like this is repeated to confirm it",clinical (sourced: NKF)
+CLM-10-02,597048,Rosa Part 10,A little leaking through is an early warning sign of kidney damage from diabetes and high blood pressure; her lisinopril helps protect the kidneys.,clinical
+CLM-10-03,597048,Rosa Part 10,"in periodontitis, enzymes from bacteria and from Rosa's own immune cells break down the collagen fibers that hold her teeth in their sockets",clinical
+CLM-10-04,597048,Career Spotlight,Respiratory therapists manage oxygen delivery and read blood gases.,professional role
+CLM-10-05,597154,10.1 Lecture Connection,Proteins make up about half of the dry weight of the body,health
+CLM-10-06,597154,10.1 Lecture Connection,"about 0.8 g per kilogram of body weight for adults (Source: Wolfe et al., Advances in Nutrition, Optimizing Protein Intake in Adults, 2017)",health (sourced)
+CLM-10-07,597154,10.1 Lecture Connection,"meat, eggs and milk supply all ten, while grains, beans and nuts are each short of one or more",health/nutrition
+CLM-10-08,597155,10.2 Electrophoresis,Clinical labs use the same idea to separate hemoglobin variants. ... Labs also separate serum proteins into albumin and globulin fractions this way.,clinical practice
+CLM-10-09,597155,10.2 pI,histidine is close to neutral in blood and is the side chain that does most of a protein's buffering,health
+CLM-10-10,597156,10.3 Valley Connection,"milk brought in $10.4 billion in 2022, and California led the nation in milk production with 18.2% of the U.S. supply",regional statistic (sourced: CDFA)
+CLM-10-11,597156,10.3 Valley Connection,"Tulare County was the state's leading agricultural county that year, and California ranked first in the country in making Hispanic-style cheeses",regional statistic (sourced: CDFA)
+CLM-10-12,597158,10.5 Clinical Connection: Dental Hygiene,Enamel is about 96% hydroxyapatite mineral ... Dentin is about 70% mineral and 20% collagen by weight,health
+CLM-10-13,597158,10.5 Clinical Connection: Dental Hygiene,"Statherin keeps saliva's calcium and phosphate from precipitating ... Within minutes of a prophylaxis, these proteins adsorb to the enamel as the acquired pellicle",clinical
+CLM-10-14,597158,10.5 Clinical Connection: Dental Hygiene,"whitening pastes are rated by how well they remove it. Chlorhexidine, a positively charged antiseptic, binds to the negatively charged proteins of the pellicle and mucosa and is released over hours",clinical/professional practice
+CLM-10-15,597159,10.6 section text,"Bovine (cow) insulin was once used to treat people with diabetes, but it caused more allergic reactions. It is no longer sold in the United States",clinical
+CLM-10-16,597159,10.6 section text,"aspartame, a sugar substitute about 200 times sweeter than sucrose (Source: MedlinePlus, Sweeteners – sugar substitutes)",health (sourced)
+CLM-10-17,597159,Molecule in the Clinic: Insulin,Rapid-acting “insulin lispro” ... which makes it cluster less and absorb faster after injection,clinical
+CLM-10-18,597159,Clinical Connection: Nursing,"Albumin, the most abundant globular protein in plasma (normal about 3.4–5.4 g/dL; Source: MedlinePlus, Albumin blood test)",clinical (sourced)
+CLM-10-19,597159,Clinical Connection: Nursing,The urine dipstick protein pad detects mainly albumin,clinical
+CLM-10-20,597159,Clinical Connection: Nursing,so newborns are screened and the diet (and aspartame) is restricted ... the Glu → Val swap described above causes vaso-occlusive pain crises and hemolytic anemia,clinical
+CLM-10-21,597159,Clinical Connection: Nursing,"nitrogen balance: protein intake versus the nitrogen lost as urea, negative after surgery, burns or starvation",clinical
+CLM-10-22,597160,10.7 Triple helix,"It is the most abundant protein in mammals, making up about 30% of their protein by mass (Source: Ricard-Blum, ... 2011)",health (sourced)
+CLM-10-23,597160,10.7 Clinical Connection: Dental Hygiene,"deficiency (scurvy) shows up first in the mouth as bleeding, swollen gums and loose teeth, because gingival collagen turns over quickly",clinical
+CLM-10-24,597162,10.9 Lecture Connection,binds that same Fe^2+ more than 200 times more tightly than O_2 does (Source: ATSDR ...),health (sourced)
+CLM-10-25,597162,10.9 Lecture Connection,"The patient looks pink, and the pulse oximeter can read normal, while the tissues starve.",clinical
+CLM-10-26,597162,10.9 Valley Connection,"When UC Davis tested 200 domestic wells in Stanislaus, Merced, Tulare and Kings counties, 42–46% had nitrate above the drinking-water limit",regional statistic (sourced)
+CLM-10-27,597162,10.9 Valley Connection,"about 254,000 people in the Tulare Lake Basin and Salinas Valley have drinking water at risk",regional statistic (sourced)
+CLM-10-28,597162,10.9 Valley Connection,"Many rural Valley families drink water from private wells, and those wells are not routinely tested.",regional claim
+CLM-10-29,597162,10.9 Valley Connection,Infants under about 6 months are most at risk ... only about half the adult activity of the enzyme ... The federal limit of 10 mg/L nitrate-nitrogen ... Boiling does not help; it concentrates the nitrate.,clinical (sourced)
+CLM-10-30,597162,10.9 Valley Connection,A nurse who asks a new parent “What water do you use to mix the formula?” is asking a chemistry question.,professional role
+CLM-10-31,597163,10.10 Denaturation,"some human enzymes begin to unfold just above 41 °C, which is why a high fever or heat stroke is dangerous",clinical
+CLM-10-32,597163,10.10 Denaturation,Egg white or milk was once given after heavy-metal poisoning ... Today the advice for any suspected poisoning is to call Poison Control (1-800-222-1222) or 911; vomiting should not be induced.,clinical
+CLM-10-33,597163,10.10 Valley Connection,"from 1992 to 2006, U.S. crop workers died from heat at a rate nearly 20 times higher than all U.S. civilian workers (0.39 vs. 0.02 deaths per 100,000 workers)",regional/occupational statistic (sourced: CDC MMWR)
+CLM-10-34,597163,10.10 Valley Connection,"Valley summers are long and hot, and many families work outside picking crops, packing fruit, or building roads.",regional claim
+CLM-10-35,597163,10.10 Valley Connection,"Heat stroke is defined by a core body temperature above 40 °C (104 °F) along with brain dysfunction, and one of the earliest effects inside cells is protein denaturation",clinical (sourced)
+CLM-10-36,597163,10.10 Valley Connection,"requires employers to provide free, fresh water—one quart per worker per hour ... shade whenever it is hotter than 80 °F ... At 95 °F or above, farmworkers also get a 10-minute cool-down rest every two hours ... first 14 days",legal/regulatory (sourced: Cal/OSHA)
+CLM-10-37,597163,10.10 Valley Connection,EMTs and nurses must spot heat stroke fast ... Body temperature can reach 106 °F or higher within 10 to 15 minutes. Call 911 and cool the person quickly,professional role/clinical (sourced: CDC/NIOSH)
+CLM-10-38,597163,10.10 Misfolding,a standard autoclave denatures ordinary proteins but does not reliably destroy prions,clinical
+CLM-10-39,597163,10.10 Clinical Connection: Nursing,"Vials of protein drugs are rolled, never shaken, because agitation at the air–liquid surface denatures them.",clinical practice
+CLM-10-40,597163,10.10 table,Cooking does not lower the nutritional value of a protein ... it actually makes the protein easier to digest.,health/nutrition
+CLM-10-41,597165,Board-Style Case Set,Health-care licensing exams such as the National Board Dental Hygiene Examination use case sets,professional
+CLM-10-42,597165,Cumulative Problem 10.5,"the water in the mixture helps the alcohol penetrate, which is why 70% works better than 100%",clinical
+CLM-10-43,597165,Cumulative Problem 10.2,"D-amino acids occur in some bacterial cell walls and in a few antibiotics, which is part of why those antibiotics are not digested by our enzymes",health
