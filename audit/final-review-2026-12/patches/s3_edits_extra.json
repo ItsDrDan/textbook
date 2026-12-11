@@ -1,0 +1,22 @@
+{
+ "edits": [
+  {
+   "id": "CH-B-406",
+   "page": "597211",
+   "old": "A fasting lipid panel reports total cholesterol, <strong>LDL</strong>, <strong>HDL</strong>, and <strong>triglycerides</strong> (the clinical word for triacylglycerols). The &ldquo;fasting&rdquo; matters because of this section&rsquo;s chemistry: after a meal",
+   "new": "A lipid panel reports total cholesterol, <strong>LDL</strong>, <strong>HDL</strong>, and <strong>triglycerides</strong> (the clinical word for triacylglycerols). Most routine panels can now be drawn without fasting, but a fasting sample may be ordered when triglycerides are high, because of this section&rsquo;s chemistry: after a meal",
+   "count": 1,
+   "note": "15.1 lipid panel: non-fasting is routine (matches 9.6 and 15.2)"
+  },
+  {
+   "id": "CH-A-030",
+   "page": "597104",
+   "old": "<style type=\"text/css\">/*<![CDATA[*/.fig-scroll-hint { display: none !important; }",
+   "new": "<style type=\"text/css\">/*<![CDATA[*/@media screen { .mt-content-container details > summary { display:inline-flex; align-items:center; gap:0.45em; list-style:none; min-height:44px; box-sizing:border-box; padding:0 1em; margin:0.35em 0; border:0; box-shadow:inset 0 0 0 1.5px #2f6f9f; border-radius:8px; background:#fff; color:#1d4f7a; font-weight:600; font-size:1rem; line-height:1.2; cursor:pointer; } .mt-content-container details > summary::-webkit-details-marker { display:none; } .mt-content-container details > summary::before { content:\"▸\"; content:\"▸\" / \"\"; font-size:1.1em; } .mt-content-container details[open] > summary::before { content:\"▾\"; content:\"▾\" / \"\"; } .mt-content-container details[open] > summary { background:#e3eef8; } .mt-content-container details > summary:focus-visible { outline:3px auto #1d4f7a; box-shadow:inset 0 0 0 1.5px #2f6f9f, 0 0 0 3px #fff, 0 0 0 6px #1d4f7a; } }/*]]>*/</style><style type=\"text/css\">/*<![CDATA[*/@media print { .hideprint, details.hideprint { display: none !important; } } @media screen { .showprint.answer-key { display: none !important; } }/*]]>*/</style><style type=\"text/css\">/*<![CDATA[*/.fig-scroll-hint { display: none !important; }",
+   "count": 1,
+   "note": "shared Answer-button and print/answer-key styles (copied from 597119) for the new Exercise 1 answer"
+  }
+ ],
+ "already_fixed": [],
+ "skipped": []
+}

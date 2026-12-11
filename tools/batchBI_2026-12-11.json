@@ -1,0 +1,2115 @@
+{
+ "batch": "BI",
+ "date": "2026-12-11",
+ "uploads": [],
+ "edits": {
+  "597055": [
+   {
+    "old": "Compounds that are composed of only non-metals or semi-metals with non-metals will display covalent bonding and will be classified as molecular compounds.",
+    "new": "Compounds made only of nonmetals (or semimetals with nonmetals) are usually covalent, molecular compounds. The main exception in this course is a salt of the ammonium ion, NH<sub>4</sub><sup>+</sup>, such as NH<sub>4</sub>Cl, which is ionic.",
+    "count": 1,
+    "note": "BI CH-A-002"
+   },
+   {
+    "old": "are usually poor conductors because they do not form ions in water.",
+    "new": "are usually poor conductors because most of them do not form ions in water (acids such as HCl and acetic acid are the exception: they ionize in water, Chapter 6).",
+    "count": 1,
+    "note": "BI CH-A-003"
+   }
+  ],
+  "597058": [
+   {
+    "old": "<td data-th=\"Molecular Compounds\">Nonmetals only</td>",
+    "new": "<td data-th=\"Molecular Compounds\">Nonmetals only (except ammonium salts such as NH<sub>4</sub>Cl, which are ionic)</td>",
+    "count": 1,
+    "note": "BI CH-A-002"
+   }
+  ],
+  "597060": [
+   {
+    "old": "The structural formulas in Table 1 represent the linear conformation of n-alkanes which is the most stable conformation.",
+    "new": "The structural formulas in Table 1 show each n-alkane as one unbranched chain. (A real chain zigzags, because each carbon is tetrahedral, and rotation about its single bonds changes its shape but not the compound.)",
+    "count": 1,
+    "note": "BI CH-A-004"
+   },
+   {
+    "old": "<span style=\"font-size:17.6px;\">methylethylamine</span>",
+    "new": "<span style=\"font-size:17.6px;\">ethylmethylamine (CH<sub>3</sub>CH<sub>2</sub>NHCH<sub>3</sub>)</span>",
+    "count": 1,
+    "note": "BI CH-A-005"
+   }
+  ],
+  "597062": [
+   {
+    "old": "<li><strong>Nursing &ndash; why some drugs are injected and others are swallowed:</strong>",
+    "new": "<li><strong>Nursing &ndash; why polarity matters for drugs:</strong>",
+    "count": 1,
+    "note": "BI CH-A-007"
+   },
+   {
+    "old": "that hydrogen bond with water. The IMF reasoning in this chapter is the same reasoning behind instructions like &quot;take with food&quot; or &quot;dissolve in water.&quot;</li>",
+    "new": "that hydrogen bond with water. A drug too polar to cross the gut wall may have to be injected instead of swallowed.</li>",
+    "count": 1,
+    "note": "BI CH-A-007"
+   },
+   {
+    "old": "so water molecules surround it readily. Polar dissolves polar: like dissolves like.</div>",
+    "new": "so water molecules surround it readily. Polar dissolves polar: like dissolves like. In the tablet it is metformin hydrochloride, an ionic salt, which dissolves even more readily.</div>",
+    "count": 2,
+    "note": "BI CH-A-008"
+   }
+  ],
+  "597066": [
+   {
+    "old": "Hydrocarbons with only carbon-to-carbon single bonds (C&ndash;C) and existing as a continuous chain of carbon atoms also bonded to hydrogen atoms are called alkanes (or saturated hydrocarbons).",
+    "new": "Hydrocarbons with only carbon-to-carbon single bonds (C&ndash;C), whether the chain is straight or branched, are called alkanes (or saturated hydrocarbons).",
+    "count": 1,
+    "note": "BI CH-A-011"
+   }
+  ],
+  "597074": [
+   {
+    "old": "such as cyclohexane.</td><td><a href=\"/@go/page/597066\">2.2</a></td>",
+    "new": "such as cyclohexane.</td><td><a href=\"/@go/page/597073\">2.9</a></td>",
+    "count": 1,
+    "note": "BI CH-A-012"
+   }
+  ],
+  "597075": [
+   {
+    "old": "(a C&equiv;O triple bond with a lone pair on each atom, Chapter 1)",
+    "new": "(a C&equiv;O triple bond with a lone pair on each atom, so carbon carries a &minus;1 and oxygen a +1 formal charge, Chapter 1)",
+    "count": 2,
+    "note": "BI CH-A-013"
+   }
+  ],
+  "597087": [
+   {
+    "old": "Addition and elimination are the same reaction run in opposite directions.",
+    "new": "Here the elimination happens to lead back to the alkene you started with. That is not guaranteed: addition and elimination are reverse reaction types, but they do not always retrace the same path (Section 3.4).",
+    "count": 2,
+    "note": "BI CH-A-017"
+   }
+  ],
+  "597092": [
+   {
+    "old": "Its electron-group geometry is tetrahedral, its molecular geometry is <strong>bent</strong>, and the C&ndash;O&ndash;H (or C&ndash;O&ndash;C) angle is about 109.5&deg;.",
+    "new": "Its electron-group geometry is tetrahedral and its molecular geometry is <strong>bent</strong>. As in water (about 105&deg;), the two lone pairs squeeze the angle, but the larger carbon groups push it back open, so the C&ndash;O&ndash;H (or C&ndash;O&ndash;C) angle is close to 109.5&deg;.",
+    "count": 1,
+    "note": "BI CH-A-019"
+   }
+  ],
+  "597100": [
+   {
+    "old": "The oxygen is bent (about 109.5&deg;), so all four families are polar.",
+    "new": "The oxygen is bent, like the O in water (angle close to 109.5&deg;), so all four families are polar.",
+    "count": 1,
+    "note": "BI CH-A-019"
+   },
+   {
+    "old": "xylitol and sorbitol are noncariogenic sugar alcohols,",
+    "new": "xylitol and sorbitol are sugar alcohols that cause little or no tooth decay,",
+    "count": 1,
+    "note": "BI CH-A-022"
+   },
+   {
+    "old": "it oxidizes to a ketone.</td><td><a href=\"/@go/page/597094\">4.5</a></td>",
+    "new": "it oxidizes to a ketone.</td><td><a href=\"/@go/page/597091\">4.2</a></td>",
+    "count": 1,
+    "note": "BI CH-A-026"
+   },
+   {
+    "old": "it is not oxidized.</td><td><a href=\"/@go/page/597094\">4.5</a></td>",
+    "new": "it is not oxidized.</td><td><a href=\"/@go/page/597091\">4.2</a></td>",
+    "count": 1,
+    "note": "BI CH-A-026"
+   }
+  ],
+  "597093": [
+   {
+    "old": "Ethanol is believed to act on nerve cell membranes, causing a diminution in speech, thought, cognition, and judgment.",
+    "new": "Ethanol acts on receptor proteins in nerve-cell membranes, slowing speech, thought, cognition, and judgment.",
+    "count": 1,
+    "note": "BI CH-A-020"
+   },
+   {
+    "old": "The rapid ingestion of 1 pt (about 500 mL) of pure ethanol would kill most people, and acute alcohol poisoning still causes deaths in the United States every year, often after binge drinking.",
+    "new": "Drinking a large amount of ethanol quickly can be fatal, and alcohol poisoning kills more than 2,000 people in the United States each year, usually after high-intensity binge drinking (Source: Kanny et al., <a style=\"text-decoration:underline\" href=\"https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6353a2.htm\" rel=\"noopener\" target=\"_blank\">Vital Signs: Alcohol Poisoning Deaths</a>, <em>MMWR</em>, 2015).",
+    "count": 1,
+    "note": "BI CL-A-026"
+   },
+   {
+    "old": "pure isopropyl alcohol evaporates before it can do the job.",
+    "new": "pure isopropyl alcohol works less well, because proteins are denatured more quickly when water is present (Source: CDC, <a style=\"text-decoration:underline\" href=\"https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/chemical-disinfectants.html\" rel=\"noopener\" target=\"_blank\">Chemical Disinfectants</a>).",
+    "count": 1,
+    "note": "BI CL-A-027"
+   },
+   {
+    "old": "More alcohol is not always better: pure alcohol evaporates before it can do its job, which is why swabs are 70%, not 100%.",
+    "new": "More alcohol is not always better: pure alcohol denatures proteins more slowly than alcohol with some water in it, which is why swabs are 70%, not 100%.",
+    "count": 1,
+    "note": "BI CL-A-027"
+   }
+  ],
+  "597095": [
+   {
+    "old": "so they are <em>noncariogenic</em> (do not cause <em>dental caries</em>, tooth decay).",
+    "new": "so they are <em>low-</em> or <em>noncariogenic</em> (cause little or no <em>dental caries</em>, tooth decay).",
+    "count": 1,
+    "note": "BI CH-A-022"
+   }
+  ],
+  "597099": [
+   {
+    "old": "whose SH group is the one most often found in an enzyme's active site.",
+    "new": "whose SH group does the chemistry in the active sites of many enzymes.",
+    "count": 1,
+    "note": "BI CH-A-024"
+   },
+   {
+    "old": "regenerating phenol, which is only slightly soluble and separates out:",
+    "new": "regenerating phenol, which is far less soluble than its salt, so it clouds the solution or separates as an oily layer:",
+    "count": 2,
+    "note": "BI CH-A-025"
+   },
+   {
+    "old": "often cannot tolerate an alcohol-based phenolic rinse.",
+    "new": "are usually advised to use an alcohol-free rinse, because alcohol can be drying (Source: American Dental Association, <a style=\"text-decoration:underline\" href=\"https://www.ada.org/resources/ada-library/oral-health-topics/mouthrinse-mouthwash\" rel=\"noopener\" target=\"_blank\">Mouthrinse (Mouthwash)</a>).",
+    "count": 1,
+    "note": "BI CL-A-036"
+   }
+  ],
+  "597101": [
+   {
+    "old": "never the ketone, and hydration of 1-butene does not produce it in any case.",
+    "new": "never the ketone, and hydration of 1-butene gives it only as a minor product.",
+    "count": 2,
+    "note": "BI CH-A-027"
+   }
+  ],
+  "597104": [
+   {
+    "old": "Acetals are stable in base and in neutral water, so they survive the small intestine's near-neutral pH until an enzyme does the hydrolysis instead of acid.",
+    "new": "Acetals are stable in base and in neutral water. In the body, enzymes (not acid) hydrolyze the acetal links of starch and sugars, mostly in the near-neutral small intestine.",
+    "count": 1,
+    "note": "BI CH-A-029"
+   },
+   {
+    "old": "for now, make sure you can spot the hemiacetal carbon in a ring.</p>\n",
+    "new": "for now, make sure you can spot the hemiacetal carbon in a ring.</p>\n\n<div class=\"box-exercise\">\n<p class=\"boxtitle\">Exercise 1</p>\n<p>Each molecule below is a six-membered ring that contains one oxygen. Classify each as a <strong>cyclic hemiacetal</strong>, a <strong>cyclic acetal</strong> or <strong>just a ring ether</strong>. For any hemiacetal, name the open-chain compound it comes from.</p>\n<p>(a) The ring carbon next to the ring O carries an &ndash;OH.<br />(b) The ring carbon next to the ring O carries an &ndash;OCH<sub>3</sub>.<br />(c) The ring carbon next to the ring O carries only H atoms. An &ndash;OH sits on a different ring carbon, two carbons away from the O.</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>Find the ring carbon bonded to the ring oxygen and ask what else that carbon holds. (a) That carbon has two single-bonded oxygens: the ring O and an OH. It is a <strong>cyclic hemiacetal</strong>. Opened up, it is 5-hydroxypentanal. (b) That carbon again has two single-bonded oxygens, but neither has an H. It is a <strong>cyclic acetal</strong>, made when the hemiacetal in (a) reacts with methanol. (c) No carbon holds two oxygens, so there is no &ldquo;goggle-eyed&rdquo; carbon. The ring O is <strong>just an ether</strong>, and the OH is an ordinary alcohol on a different carbon. <em>If you called (c) a hemiacetal,</em> you found an O and an OH in the same molecule. They must be on the <strong>same carbon</strong>. This is the check you will use on every sugar ring in Chapter 8.</div></details></div>\n</div>\n",
+    "count": 1,
+    "note": "BI CH-A-030"
+   },
+   {
+    "old": "(no name is sent).</p></div>\n\n\n<style type=\"text/css\">/*<![CDATA[*/@media print { .hideprint.dd-vid",
+    "new": "(no name is sent).</p></div>\n<div class=\"showprint answer-key\"><div class=\"mt-section\"><h2 class=\"editable\">Answers</h2>\n<div class=\"answer-key-item\"><p style=\"page-break-after:avoid;break-after:avoid\"><strong>Exercise 1</strong></p><div>Find the ring carbon bonded to the ring oxygen and ask what else that carbon holds. (a) That carbon has two single-bonded oxygens: the ring O and an OH. It is a <strong>cyclic hemiacetal</strong>. Opened up, it is 5-hydroxypentanal. (b) That carbon again has two single-bonded oxygens, but neither has an H. It is a <strong>cyclic acetal</strong>, made when the hemiacetal in (a) reacts with methanol. (c) No carbon holds two oxygens, so there is no &ldquo;goggle-eyed&rdquo; carbon. The ring O is <strong>just an ether</strong>, and the OH is an ordinary alcohol on a different carbon. <em>If you called (c) a hemiacetal,</em> you found an O and an OH in the same molecule. They must be on the <strong>same carbon</strong>. This is the check you will use on every sugar ring in Chapter 8.</div></div>\n</div></div>\n\n\n<style type=\"text/css\">/*<![CDATA[*/@media print { .hideprint.dd-vid",
+    "count": 1,
+    "note": "BI CH-A-030"
+   },
+   {
+    "old": "aria-label=\"Scroll sideways: Hemiacetal formation: ethanal (acetaldehyde) + methanol gives 1-methoxyethanol\"><img class=\"fig-w660 internal\" alt=\"Hemiacetal formation: ethanal (acetaldehyde) + methanol gives 1-methoxyethanol\"",
+    "new": "aria-label=\"Scroll sideways: Hemiacetal formation: ethanal (acetaldehyde) + methanol gives 1-methoxyethanol, CH3CH(OH)OCH3, whose end carbon holds an H, a CH3, an OH and an OCH3\"><img class=\"fig-w660 internal\" alt=\"Hemiacetal formation: ethanal (acetaldehyde) + methanol gives 1-methoxyethanol, CH3CH(OH)OCH3, whose end carbon holds an H, a CH3, an OH and an OCH3\"",
+    "count": 1,
+    "note": "BI CH-A-037"
+   },
+   {
+    "old": "aria-label=\"Scroll sideways: Acetal formation: ethanal (acetaldehyde) + methanol gives 1,1-dimethoxyethane\"><img class=\"fig-w780 internal\" alt=\"Acetal formation: ethanal (acetaldehyde) + methanol gives 1,1-dimethoxyethane\"",
+    "new": "aria-label=\"Scroll sideways: Acetal formation: ethanal + 2 methanol gives 1,1-dimethoxyethane, CH3CH(OCH3)2, whose end carbon holds an H, a CH3 and two OCH3 groups, plus water\"><img class=\"fig-w780 internal\" alt=\"Acetal formation: ethanal + 2 methanol gives 1,1-dimethoxyethane, CH3CH(OCH3)2, whose end carbon holds an H, a CH3 and two OCH3 groups, plus water\"",
+    "count": 1,
+    "note": "BI CH-A-037"
+   },
+   {
+    "old": "<style type=\"text/css\">/*<![CDATA[*/.fig-scroll-hint { display: none !important; }",
+    "new": "<style type=\"text/css\">/*<![CDATA[*/@media screen { .mt-content-container details > summary { display:inline-flex; align-items:center; gap:0.45em; list-style:none; min-height:44px; box-sizing:border-box; padding:0 1em; margin:0.35em 0; border:0; box-shadow:inset 0 0 0 1.5px #2f6f9f; border-radius:8px; background:#fff; color:#1d4f7a; font-weight:600; font-size:1rem; line-height:1.2; cursor:pointer; } .mt-content-container details > summary::-webkit-details-marker { display:none; } .mt-content-container details > summary::before { content:\"▸\"; content:\"▸\" / \"\"; font-size:1.1em; } .mt-content-container details[open] > summary::before { content:\"▾\"; content:\"▾\" / \"\"; } .mt-content-container details[open] > summary { background:#e3eef8; } .mt-content-container details > summary:focus-visible { outline:3px auto #1d4f7a; box-shadow:inset 0 0 0 1.5px #2f6f9f, 0 0 0 3px #fff, 0 0 0 6px #1d4f7a; } }/*]]>*/</style><style type=\"text/css\">/*<![CDATA[*/@media print { .hideprint, details.hideprint { display: none !important; } } @media screen { .showprint.answer-key { display: none !important; } }/*]]>*/</style><style type=\"text/css\">/*<![CDATA[*/.fig-scroll-hint { display: none !important; }",
+    "count": 1,
+    "note": "BI CH-A-030"
+   }
+  ],
+  "597105": [
+   {
+    "old": "Do not confuse reduction with hydrogenation. Hydrogenation (<a href=\"/@go/page/597081\">Section 3.4</a>) is H<sub>2</sub> with a metal catalyst (Ni, Pd or Pt) adding across a C=C; reduction ([H]) turns a C=O into C&ndash;OH.",
+    "new": "Keep the two notations apart. Hydrogenation (<a href=\"/@go/page/597081\">Section 3.4</a>) is H<sub>2</sub> with a metal catalyst (Ni, Pd or Pt) adding across a C=C; when a C=O becomes C&ndash;OH, this course writes [H]. Both are reductions.",
+    "count": 1,
+    "note": "BI CH-A-032"
+   },
+   {
+    "old": "Unpleasant effects of drinking alcohol, i.e., flushing, nausea, dizziness, sweating, headache, and low blood pressure, are caused by ethanal (acetaldehyde).",
+    "new": "When ethanal (acetaldehyde) builds up in the blood, it causes unpleasant effects such as flushing, nausea, dizziness, sweating, headache, and low blood pressure (Source: DailyMed, <a style=\"text-decoration:underline\" href=\"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=40f5497f-fe84-43b2-8ff4-32d59edf3917\" rel=\"noopener\" target=\"_blank\">Disulfiram tablets label</a>).",
+    "count": 1,
+    "note": "BI CL-A-041"
+   }
+  ],
+  "597108": [
+   {
+    "old": "(b) Reduction (adding H<sub>2</sub> across the C=O) gives back",
+    "new": "(b) Reduction with [H] (two H atoms added across the C=O) gives back",
+    "count": 2,
+    "note": "BI CH-A-035"
+   }
+  ],
+  "597059": [
+   {
+    "old": "alt=\"Line structure of acetaminophen: a benzene ring with an OH group on one carbon and an NH-C(=O)-CH3 amide group on the opposite carbon\"",
+    "new": "alt=\"Line structure of acetaminophen: a benzene ring; one ring carbon carries an O bonded to an H, and the opposite ring carbon carries an NH bonded to a C(=O)CH3 unit\"",
+    "count": 1,
+    "note": "BI CH-A-036"
+   },
+   {
+    "old": "Since the early 1900s, the US Department of Agriculture has been providing science-based dietary guidelines for the public.",
+    "new": "Since the late 1800s (W. O. Atwater&rsquo;s food tables and dietary standards of 1894), the US Department of Agriculture has been providing science-based dietary guidance for the public (Source: Jahns et al., <a style=\"text-decoration:underline\" href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC5916427/\" rel=\"noopener\" target=\"_blank\">The History and Future of Dietary Guidance in America</a>, <em>Advances in Nutrition</em>, 2018).",
+    "count": 1,
+    "note": "BI CL-A-004"
+   }
+  ],
+  "597069": [
+   {
+    "old": "alt=\"Condensed formula CH3CHCH2CH2CH3 with a CH3 branch drawn below the second carbon (2-methylpentane).\"",
+    "new": "alt=\"Condensed formula CH3CHCH2CH2CH3 with a CH3 branch drawn below the second carbon.\"",
+    "count": 1,
+    "note": "BI CH-A-036"
+   },
+   {
+    "old": "alt=\"Condensed formula CH3CHCH2CH2CHCH3 with CH3 branches drawn below the second and fifth carbons (2,5-dimethylhexane).\"",
+    "new": "alt=\"Condensed formula CH3CHCH2CH2CHCH3 with CH3 branches drawn below the second and fifth carbons.\"",
+    "count": 1,
+    "note": "BI CH-A-036"
+   },
+   {
+    "old": "alt=\"Condensed formula CH3CH2CH2CCH2CH2CH2CH3 with a CH2CH3 group drawn above and a CH3 group below the fourth carbon (4-ethyl-4-methyloctane).\"",
+    "new": "alt=\"Condensed formula CH3CH2CH2CCH2CH2CH2CH3 with a CH2CH3 group drawn above and a CH3 group below the fourth carbon.\"",
+    "count": 1,
+    "note": "BI CH-A-036"
+   }
+  ],
+  "597072": [
+   {
+    "old": "alt=\"Condensed formula CH3CHCH2CH2CH3 with Br attached below the second carbon (2-bromopentane).\"",
+    "new": "alt=\"Condensed formula CH3CHCH2CH2CH3 with Br attached below the second carbon.\"",
+    "count": 1,
+    "note": "BI CH-A-036"
+   },
+   {
+    "old": "alt=\"Condensed formula CH3CHCH2CHCH2CH3 with CH3 below the second carbon and Br below the fourth carbon (4-bromo-2-methylhexane).\"",
+    "new": "alt=\"Condensed formula CH3CHCH2CHCH2CH3 with CH3 below the second carbon and Br below the fourth carbon.\"",
+    "count": 1,
+    "note": "BI CH-A-036"
+   }
+  ],
+  "597085": [
+   {
+    "old": "alt=\"A benzene ring (hexagon with inscribed circle) bearing a Cl: chlorobenzene.\"",
+    "new": "alt=\"A six-carbon ring drawn as a hexagon with a circle inside, bearing a Cl.\"",
+    "count": 1,
+    "note": "BI CH-A-036"
+   },
+   {
+    "old": "alt=\"A cyclohexene ring (hexagon with one double bond) bearing a Cl next to the double bond: 3-chlorocyclohexene, not aromatic.\"",
+    "new": "alt=\"A six-carbon ring drawn as a hexagon with one double bond, bearing a Cl on a carbon next to the double bond.\"",
+    "count": 1,
+    "note": "BI CH-A-036"
+   },
+   {
+    "old": "alt=\"A benzene ring bearing a CH2CH2CH3 group: propylbenzene.\"",
+    "new": "alt=\"A six-carbon ring drawn as a hexagon with a circle inside, bearing a CH2CH2CH3 group.\"",
+    "count": 1,
+    "note": "BI CH-A-036"
+   },
+   {
+    "old": "alt=\"A cyclohexane ring (plain hexagon) bearing a CH2CH=CH2 group: allylcyclohexane, not aromatic.\"",
+    "new": "alt=\"A six-carbon ring drawn as a plain hexagon (no double bonds), bearing a CH2CH=CH2 group.\"",
+    "count": 1,
+    "note": "BI CH-A-036"
+   }
+  ],
+  "597094": [
+   {
+    "old": "alt=\"CH3CCH2CH3 with a CH3 above and an OH below the second carbon: 2-methyl-2-butanol, a tertiary alcohol.\"",
+    "new": "alt=\"CH3CCH2CH3 with a CH3 above and an OH below the second carbon.\"",
+    "count": 1,
+    "note": "BI CH-A-036"
+   },
+   {
+    "old": "alt=\"CH3CHCH2CH2CH2CH3 with an OH below the second carbon: 2-hexanol, a secondary alcohol.\"",
+    "new": "alt=\"CH3CHCH2CH2CH2CH3 with an OH below the second carbon.\"",
+    "count": 1,
+    "note": "BI CH-A-036"
+   }
+  ],
+  "597097": [
+   {
+    "old": "alt=\"CH3CHOCH3 with a CH3 below the CH: isopropyl methyl ether, an oxygen bonded to an isopropyl group and a methyl group.\"",
+    "new": "alt=\"CH3CHOCH3 with a CH3 below the CH: an oxygen bonded on one side to a CH that carries two CH3 groups and on the other side to a CH3 group.\"",
+    "count": 1,
+    "note": "BI CH-A-036"
+   }
+  ],
+  "597102": [
+   {
+    "old": "alt=\"CH3CH2CH2-C(=O)-H: butanal, an aldehyde with a three-carbon chain on the carbonyl carbon.\"",
+    "new": "alt=\"CH3CH2CH2-C(=O)-H: a three-carbon chain bonded to a carbonyl carbon that also holds an H.\"",
+    "count": 1,
+    "note": "BI CH-A-036"
+   },
+   {
+    "old": "alt=\"CH3CH2CH2-C(=O)-CH2CH2CH3: 4-heptanone, a carbonyl carbon bonded to two propyl groups.\"",
+    "new": "alt=\"CH3CH2CH2-C(=O)-CH2CH2CH3: a carbonyl carbon bonded to two three-carbon chains.\"",
+    "count": 1,
+    "note": "BI CH-A-036"
+   },
+   {
+    "old": "alt=\"CH3-C(=O)-CHCH3 with a CH3 above the CH: 3-methyl-2-butanone, a carbonyl bonded to a methyl and an isopropyl group.\"",
+    "new": "alt=\"CH3-C(=O)-CHCH3 with a CH3 above the CH: a carbonyl carbon bonded to a CH3 and to a CH that carries two CH3 groups.\"",
+    "count": 1,
+    "note": "BI CH-A-036"
+   },
+   {
+    "old": "alt=\"CH3CH2CH2CH-C(=O)-H with a CH3 above the CH: 2-methylpentanal.\"",
+    "new": "alt=\"CH3CH2CH2CH-C(=O)-H with a CH3 above the CH.\"",
+    "count": 1,
+    "note": "BI CH-A-036"
+   },
+   {
+    "old": "alt=\"CH3CH-C(=O)-CHCH3 with a CH3 above each CH: 2,4-dimethyl-3-pentanone.\"",
+    "new": "alt=\"CH3CH-C(=O)-CHCH3 with a CH3 above each CH.\"",
+    "count": 1,
+    "note": "BI CH-A-036"
+   },
+   {
+    "old": "alt=\"A hexagon with a C=O on one corner: cyclohexanone.\"",
+    "new": "alt=\"A six-carbon ring drawn as a hexagon with a C=O on one corner.\"",
+    "count": 1,
+    "note": "BI CH-A-036"
+   }
+  ],
+  "597107": [
+   {
+    "old": "alt=\"Skeletal structure of 4-hydroxy-2-pentanone: a five-carbon chain with a ketone on C2 and a hydroxyl group on C4\"",
+    "new": "alt=\"Skeletal structure: a five-carbon chain with a C=O on the second carbon and an OH on the fourth carbon\"",
+    "count": 1,
+    "note": "BI CH-A-036"
+   },
+   {
+    "old": "alt=\"Skeletal structure of 3-oxobutanal: a four-carbon chain with an aldehyde at C1 and a ketone on C3\"",
+    "new": "alt=\"Skeletal structure: a four-carbon chain with a CHO at one end and a C=O on the third carbon\"",
+    "count": 1,
+    "note": "BI CH-A-036"
+   }
+  ],
+  "597061": [
+   {
+    "old": "by changing the angle between their spatulae and the surface.",
+    "new": "by changing the angle of their setae, the tiny hairs that branch into spatulae, relative to the surface (Source: AIP Publishing, <a style=\"text-decoration:underline\" href=\"https://publishing.aip.org/publications/latest-content/geckos-use-toe-hairs-to-turn-stickiness-on-off/\" rel=\"noopener\" target=\"_blank\">Geckos Use Toe Hairs to Turn Stickiness On/Off</a>, on Hu and Greaney, <em>Journal of Applied Physics</em>, 2014).",
+    "count": 1,
+    "note": "BI CL-A-007"
+   }
+  ],
+  "597070": [
+   {
+    "old": "is painted on the lips and sometimes the gingiva (gum tissue) before in-office bleaching.",
+    "new": "is often painted on the lips before in-office bleaching, while the gingiva (gum tissue) is covered with a light-cured resin barrier (Source: Santana et al., <a style=\"text-decoration:underline\" href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC10822166/\" rel=\"noopener\" target=\"_blank\">Effect of gingival barrier brands on operator perception, cervical adaptation, and patient comfort during in-office tooth bleaching</a>, <em>BMC Oral Health</em>, 2024).",
+    "count": 1,
+    "note": "BI CL-A-010"
+   },
+   {
+    "old": "the gel beads up on the barrier instead of reaching tissue",
+    "new": "the gel beads up on the petroleum jelly instead of reaching the lips",
+    "count": 1,
+    "note": "BI CL-A-010"
+   }
+  ],
+  "597071": [
+   {
+    "old": "give bronchodilator treatments, check oxygen levels, and teach patients to use their inhalers and check the daily air-quality forecast.</p>",
+    "new": "give breathing treatments and medications, check oxygen levels, and teach patients how to use their medications and equipment.<sup>6</sup></p>",
+    "count": 1,
+    "note": "BI CL-A-014"
+   },
+   {
+    "old": "Health Effects of Ozone Pollution</a>.</p>",
+    "new": "Health Effects of Ozone Pollution</a>. 6. U.S. Bureau of Labor Statistics, <a style=\"text-decoration:underline\" href=\"https://www.bls.gov/ooh/healthcare/respiratory-therapists.htm\" rel=\"noopener\" target=\"_blank\">Occupational Outlook Handbook: Respiratory Therapists</a>.</p>",
+    "count": 1,
+    "note": "BI CL-A-014"
+   }
+  ],
+  "597086": [
+   {
+    "old": "That is why DEHP-free tubing is specified for neonatal units and for infusions of fat emulsions.",
+    "new": "That is why lipid-emulsion labels say not to use DEHP-containing tubing, and why the FDA recommends considering DEHP-free devices for high-exposure procedures in newborns (Sources: DailyMed, <a style=\"text-decoration:underline\" href=\"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=193290b1-a0a1-4054-a22a-de5c9e7a8b73\" rel=\"noopener\" target=\"_blank\">Nutrilipid I.V. Fat Emulsion label</a>; U.S. FDA, <a style=\"text-decoration:underline\" href=\"https://webharvest.gov/peth04/20041015194019/http://www.fda.gov/cdrh/safety/dehp.pdf\" rel=\"noopener\" target=\"_blank\">PVC Devices Containing the Plasticizer DEHP</a>, 2002).",
+    "count": 1,
+    "note": "BI CL-A-022"
+   }
+  ],
+  "597042": [
+   {
+    "old": "Infection preventionists, often registered nurses, choose the disinfectants",
+    "new": "Infection preventionists, many of whom have a nursing background, help choose the disinfectants",
+    "count": 1,
+    "note": "BI CL-A-023"
+   }
+  ],
+  "597096": [
+   {
+    "old": "it has since been removed from most U.S. toothpastes.",
+    "new": "it was removed in 2019 from Colgate Total, the main U.S. toothpaste that contained it (Source: Colgate-Palmolive, <a style=\"text-decoration:underline\" href=\"https://www.colgatepalmolive.com/en-us/core-values/our-policies/ingredient-safety\" rel=\"noopener\" target=\"_blank\">Ingredient Safety</a>).",
+    "count": 1,
+    "note": "BI CL-A-032"
+   }
+  ],
+  "597098": [
+   {
+    "old": "Zinc-containing rinses work by binding the thiol sulfur as a nonvolatile zinc salt;",
+    "new": "Zinc-containing rinses work partly by binding the sulfur as a nonvolatile zinc compound and partly by slowing the growth of the bacteria that make these gases (Source: Suzuki et al., <a style=\"text-decoration:underline\" href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC5777415/\" rel=\"noopener\" target=\"_blank\">Two mechanisms of oral malodor inhibition by zinc ions</a>, <em>J Appl Oral Sci</em>, 2018);",
+    "count": 1,
+    "note": "BI CL-A-035"
+   }
+  ],
+  "597043": [
+   {
+    "old": "Sterile processing technicians clean and disinfect reusable instruments.",
+    "new": "Sterile processing technicians clean, disinfect and sterilize reusable instruments.",
+    "count": 1,
+    "note": "BI CL-A-038"
+   }
+  ],
+  "597106": [
+   {
+    "old": "its enantiomer (mirror image) smells musty and barely cools.",
+    "new": "its enantiomer (mirror image) smells mustier and less minty and cools only about a quarter as strongly (Source: Cotton, University of Bristol, <a style=\"text-decoration:underline\" href=\"https://www.chm.bris.ac.uk/motm/menthol/mentholh.htm\" rel=\"noopener\" target=\"_blank\">Menthol</a>, Molecule of the Month, 2007).",
+    "count": 1,
+    "note": "BI CL-A-043"
+   }
+  ],
+  "597120": [
+   {
+    "old": "This is isobutyl formate, the raspberry-scented ester from the lab.",
+    "new": "This is isobutyl formate, an ester with a raspberry-like smell.",
+    "count": 2,
+    "note": "BI CH-B-101"
+   },
+   {
+    "old": "<li>A carboxylic acid can be part of a ring, like a cyclic ester.</li>",
+    "new": "<li>The COOH carbon of a carboxylic acid can be inside a ring, like the single-bonded O of a cyclic ester.</li>",
+    "count": 1,
+    "note": "BI CH-B-110"
+   }
+  ],
+  "597109": [
+   {
+    "old": "acetic acid (ethanoic; vinegar) and benzoic acid. A carboxyl group",
+    "new": "acetic acid (ethanoic; vinegar), propionic acid (propanoic), butyric acid (butanoic) and benzoic acid. A carboxyl group",
+    "count": 1,
+    "note": "BI CH-B-102"
+   },
+   {
+    "old": "<li>List the prefixes alphabetically (ignore di-, tri-), then the chain name ending in <em>-oic acid</em>.</li>\n</ol>",
+    "new": "<li>List the prefixes alphabetically (ignore di-, tri-), then the chain name ending in <em>-oic acid</em>.</li>\n<li>An acid with a COOH at each end of the chain keeps the -e of the alkane and adds <em>-dioic acid</em>: HOOCCH<sub>2</sub>CH<sub>2</sub>COOH is <strong>butanedioic acid</strong> (succinic acid, a citric acid cycle intermediate in Chapter 14).</li>\n</ol>",
+    "count": 1,
+    "note": "BI CH-B-103"
+   }
+  ],
+  "597119": [
+   {
+    "old": "Know the common names formic, acetic, lactic, pyruvic and citric.",
+    "new": "Know the common names formic, acetic, propionic, butyric and benzoic acid, plus lactic, pyruvic and citric acid.",
+    "count": 1,
+    "note": "BI CH-B-102"
+   },
+   {
+    "old": "<strong>Acid hydrolysis:</strong> ester + H<sub>2</sub>O (H<sup>+</sup>) &rarr; acid + alcohol.",
+    "new": "<strong>Acid hydrolysis:</strong> ester + H<sub>2</sub>O (H<sup>+</sup>) \\(\\rightleftharpoons\\) acid + alcohol (reversible).",
+    "count": 1,
+    "note": "BI CH-B-104"
+   },
+   {
+    "old": "alt=\"Esterification: ethanoic acid (acetic acid) + ethanol gives ethyl ethanoate\"",
+    "new": "alt=\"Esterification: acetic acid (ethanoic acid), CH3C(=O)OH, plus ethanol, CH3CH2OH, with H+ and heat over the arrow, gives ethyl ethanoate, CH3C(=O)OCH2CH3, plus H2O. The reaction is reversible.\"",
+    "count": 2,
+    "note": "BI CH-B-106"
+   },
+   {
+    "old": "alt=\"Saponification: ethyl ethanoate gives ethanoate (acetate) ion + ethanol\"",
+    "new": "alt=\"Saponification: ethyl ethanoate, CH3C(=O)OCH2CH3, plus NaOH, with heat over a one-way arrow, gives the ethanoate (acetate) ion, CH3C(=O)O minus, with Na+, plus ethanol, CH3CH2OH. The NaOH is used up.\"",
+    "count": 1,
+    "note": "BI CH-B-106"
+   },
+   {
+    "old": "alt=\"Hydrolysis: ethyl ethanoate gives ethanoic acid (acetic acid) + ethanol\"",
+    "new": "alt=\"Acid hydrolysis: ethyl ethanoate, CH3C(=O)OCH2CH3, plus H2O, with H+ and heat over the arrow, gives ethanoic acid (acetic acid), CH3C(=O)OH, plus ethanol, CH3CH2OH. The H+ is a catalyst and the reaction is reversible.\"",
+    "count": 1,
+    "note": "BI CH-B-106"
+   },
+   {
+    "old": "alt=\"Saponification: methyl ethanoate gives ethanoate (acetate) ion + methanol\"",
+    "new": "alt=\"Saponification: methyl ethanoate, CH3C(=O)OCH3, plus NaOH, with heat over a one-way arrow, gives the ethanoate (acetate) ion, CH3C(=O)O minus, with Na+, plus methanol, CH3OH. The NaOH is used up.\"",
+    "count": 1,
+    "note": "BI CH-B-106"
+   },
+   {
+    "old": "Hydrolysis (split by water; acid acid + alcohol; base carboxylate salt (saponification))",
+    "new": "Hydrolysis (split by water; acid hydrolysis gives acid + alcohol; base hydrolysis gives carboxylate salt + alcohol (saponification))",
+    "count": 1,
+    "note": "BI CH-B-106"
+   },
+   {
+    "old": "which starts a cavity.</div></details></div>\n</div>\n",
+    "new": "which starts a cavity.</div></details></div>\n</div>\n<div class=\"box-exercise\">\n<p class=\"boxtitle\">Case Question 6.4</p>\n<p>Rosa held an aspirin tablet against her gum until it dissolved there. Aspirin is a weak acid (its &ndash;COOH group). Use Section 6.4 to explain why a tablet held in one spot can burn the tissue, while the same tablet swallowed with a glass of water does not burn the mouth.</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>The &ndash;COOH group of aspirin gives up H<sup>+</sup> to water: RCOOH + H<sub>2</sub>O \\(\\rightleftharpoons\\) RCOO<sup>&minus;</sup> + H<sub>3</sub>O<sup>+</sup>. Only a small fraction ionizes at any moment, but as the H<sup>+</sup> reacts with the tissue, more aspirin ionizes to replace it. Held against the gum, the solid tablet keeps feeding acid into the small amount of moisture on that one patch, so the pH there stays low long enough to damage the surface cells. Swallowed with water, the acid is diluted and carried away, so no single spot stays acidic. If you said &ldquo;because aspirin is a strong acid&rdquo;: aspirin is a weak acid, like every carboxylic acid. The damage comes from a weak acid held in one place for a long time, not from complete ionization.</div></details></div>\n</div>\n",
+    "count": 1,
+    "note": "BI CH-B-109"
+   },
+   {
+    "old": "which starts a cavity.</div></div>\n",
+    "new": "which starts a cavity.</div></div>\n<div class=\"answer-key-item\"><p style=\"page-break-after:avoid;break-after:avoid\"><strong>Case Question 6.4</strong></p><div>The &ndash;COOH group of aspirin gives up H<sup>+</sup> to water: RCOOH + H<sub>2</sub>O \\(\\rightleftharpoons\\) RCOO<sup>&minus;</sup> + H<sub>3</sub>O<sup>+</sup>. Only a small fraction ionizes at any moment, but as the H<sup>+</sup> reacts with the tissue, more aspirin ionizes to replace it. Held against the gum, the solid tablet keeps feeding acid into the small amount of moisture on that one patch, so the pH there stays low long enough to damage the surface cells. Swallowed with water, the acid is diluted and carried away, so no single spot stays acidic. If you said &ldquo;because aspirin is a strong acid&rdquo;: aspirin is a weak acid, like every carboxylic acid. The damage comes from a weak acid held in one place for a long time, not from complete ionization.</div></div>\n",
+    "count": 1,
+    "note": "BI CH-B-109"
+   },
+   {
+    "old": "<li>Giving a carboxylic acid a positional isomer or a ring. The COOH is always at the end of the chain (C1), so &quot;2-butanoic acid&quot; and &quot;cyclohexanoic acid&quot; cannot exist.</li>",
+    "new": "<li>Putting the COOH carbon inside a ring or giving it a position number. The COOH carbon is always C1 at the end of a chain, so &quot;2-butanoic acid&quot; and &quot;cyclohexanoic acid&quot; cannot exist (a COOH attached to a ring, as in benzoic acid, is fine).</li>",
+    "count": 1,
+    "note": "BI CH-B-110"
+   }
+  ],
+  "597116": [
+   {
+    "old": "alt=\"Skeletal structure of aspirin: a benzene ring carrying a carboxylic acid group (COOH) and, on the neighboring carbon, an ester group O&ndash;C(=O)&ndash;CH3.\"",
+    "new": "alt=\"Skeletal structure of aspirin: a benzene ring; on one ring carbon a &ndash;C(=O)&ndash;OH group, and on the neighboring ring carbon an &ndash;O&ndash;C(=O)&ndash;CH3 group.\"",
+    "count": 1,
+    "note": "BI CH-B-105"
+   },
+   {
+    "old": "alt=\"Hydrolysis: ethyl butanoate gives butanoic acid + ethanol\"",
+    "new": "alt=\"Acid hydrolysis: ethyl butanoate, CH3CH2CH2C(=O)OCH2CH3, plus H2O, with H+ and heat over the arrow, gives butanoic acid, CH3CH2CH2C(=O)OH, plus ethanol, CH3CH2OH. The H+ is a catalyst and the reaction is reversible.\"",
+    "count": 1,
+    "note": "BI CH-B-106"
+   },
+   {
+    "old": "alt=\"Saponification: ethyl butanoate gives butanoate ion + ethanol\"",
+    "new": "alt=\"Saponification: ethyl butanoate, CH3CH2CH2C(=O)OCH2CH3, plus NaOH, with heat over a one-way arrow, gives the butanoate ion, CH3CH2CH2C(=O)O minus, with Na+, plus ethanol, CH3CH2OH. The NaOH is used up.\"",
+    "count": 1,
+    "note": "BI CH-B-106"
+   },
+   {
+    "old": "In the stomach and blood the same ester is hydrolyzed quickly by esterases to <em>salicylate</em>",
+    "new": "In the gut wall, liver and blood the same ester is hydrolyzed quickly by esterases to <em>salicylate</em>",
+    "count": 1,
+    "note": "BI CH-B-107"
+   },
+   {
+    "old": "<td>Stomach acid hydrolyzing ester drugs; the &quot;vinegar smell&quot; of old aspirin</td>",
+    "new": "<td>Esterase enzymes splitting ester drugs in the body (aspirin, benzocaine); the &quot;vinegar smell&quot; of old aspirin</td>",
+    "count": 1,
+    "note": "BI CH-B-107"
+   },
+   {
+    "old": "do the same job at pH 7.4 without strong acid or base.</p>",
+    "new": "do the same job at pH 7.4 without strong acid or base. Because the products are made at pH 7.4, the acid comes out as its carboxylate ion (Section 6.10): enzyme hydrolysis of a fat gives glycerol and fatty acid anions. You will see this for fats in Section 9.2 and for digestion in Section 15.1.</p>",
+    "count": 1,
+    "note": "BI CH-B-108"
+   },
+   {
+    "old": "Read the reagent over the arrow before you write the product.</p>\n</div>\n",
+    "new": "Read the reagent over the arrow before you write the product.</p>\n</div>\n<div class=\"box-example\">\n<p class=\"boxtitle\">Worked Example: Hydrolyzing a triester</p>\n<p><strong>Problem.</strong> Triacetin (glyceryl triacetate) is a small fat-like molecule used as a food additive: glycerol, HOCH<sub>2</sub>&ndash;CH(OH)&ndash;CH<sub>2</sub>OH, with each &ndash;OH esterified by acetic acid. Give the products when triacetin is (a) heated with water and an acid catalyst, (b) heated with excess NaOH, and (c) hydrolyzed by a lipase in the small intestine at about pH 7. How many water molecules or NaOH units are used in each case?</p>\n<p style=\"page-break-after:avoid;break-after:avoid\"><strong>Solution</strong></p>\n<p>Find each C=O and cut the single bond between that carbon and the oxygen next to it, three times. The C=O side of each cut is an acid part (acetate, two carbons). The other side of all three cuts is the same molecule, glycerol.</p>\n<p>(a) Triacetin + 3 H<sub>2</sub>O \\(\\rightleftharpoons\\) glycerol + 3 CH<sub>3</sub>COOH (acetic acid), with H<sup>+</sup> as a catalyst. Three waters are used, and the reaction is reversible.</p>\n<p>(b) Triacetin + 3 NaOH &rarr; glycerol + 3 CH<sub>3</sub>COO<sup>&minus;</sup>Na<sup>+</sup> (sodium acetate). Three NaOH are used up, one per ester, and the reaction goes to completion.</p>\n<p>(c) The enzyme makes the same three cuts with three waters, but at pH 7 each acetic acid gives up its H<sup>+</sup> (Section 6.10), so the products are glycerol and three acetate ions.</p>\n<p><strong>Check.</strong> Count carbons: glycerol has 3 and three acetates have 6, so 9 in all, the same as triacetin, C<sub>9</sub>H<sub>14</sub>O<sub>6</sub>. The alcohol part always comes out as the free alcohol, whatever the reagent.</p>\n<p><strong>Looking ahead.</strong> Replace each two-carbon acetate with a long fatty acid chain and you have a triacylglycerol, a fat or oil. Making soap from one is Section 9.2. Digesting one is Section 15.1, where pancreatic lipase usually cuts only the two outer esters.</p>\n<p><strong>Your turn:</strong> Tributyrin, found in butter, is glycerol with three butanoate groups. Write the products of its saponification with NaOH and state how many NaOH are used up.</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>Glycerol + 3 sodium butanoate, CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>COO<sup>&minus;</sup>Na<sup>+</sup>; 3 NaOH, one per ester. If you wrote butanoic acid: NaOH is a reactant, not a catalyst, so any acid that forms is neutralized at once and base hydrolysis gives the salt. If you wrote three alcohol molecules: all three ester oxygens belong to the same glycerol, so there is only one alcohol product.</div></details></div>\n</div>\n",
+    "count": 1,
+    "note": "BI CH-B-108"
+   },
+   {
+    "old": "used up) and ethanol.</p></div></div>\n",
+    "new": "used up) and ethanol.</p></div></div>\n<div class=\"answer-key-item\"><p style=\"page-break-after:avoid;break-after:avoid\"><strong>Worked Example: Hydrolyzing a triester (Your turn)</strong></p><div>Glycerol + 3 sodium butanoate, CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>COO<sup>&minus;</sup>Na<sup>+</sup>; 3 NaOH, one per ester. If you wrote butanoic acid: NaOH is a reactant, not a catalyst, so any acid that forms is neutralized at once and base hydrolysis gives the salt. If you wrote three alcohol molecules: all three ester oxygens belong to the same glycerol, so there is only one alcohol product.</div></div>\n",
+    "count": 1,
+    "note": "BI CH-B-108"
+   }
+  ],
+  "597115": [
+   {
+    "old": "alt=\"Esterification: ethanoic acid (acetic acid) + ethanol gives ethyl ethanoate\"",
+    "new": "alt=\"Esterification: acetic acid (ethanoic acid), CH3C(=O)OH, plus ethanol, CH3CH2OH, with H+ and heat over the arrow, gives ethyl ethanoate, CH3C(=O)OCH2CH3, plus H2O. The reaction is reversible.\"",
+    "count": 1,
+    "note": "BI CH-B-106"
+   }
+  ],
+  "597111": [
+   {
+    "old": "but too long to dissolve in the water of saliva, so they linger",
+    "new": "but only slightly soluble in the water of saliva, so they linger",
+    "count": 1,
+    "note": "BI CH-B-111"
+   }
+  ],
+  "597123": [
+   {
+    "old": "It works mainly by blocking the receptors for adenosine, a heterocyclic base that acts as a neurotransmitter, a substance that carries messages across a tiny gap (synapse) from one nerve cell (neuron) to another cell.",
+    "new": "It works mainly by blocking the receptors for adenosine, a nucleoside (the base adenine joined to the sugar ribose) that acts as a chemical messenger between nerve cells; such messengers carry signals across a tiny gap (synapse) from one nerve cell (neuron) to another cell.",
+    "count": 1,
+    "note": "BI CH-B-201"
+   },
+   {
+    "old": "Many heterocyclic amines occur naturally in plants. Like other amines, these compounds are basic. Such a compound",
+    "new": "Many heterocyclic amines occur naturally in plants. Most of these compounds are basic, like other amines (caffeine is an exception: most of its nitrogens sit next to a C=O, as in an amide, so it is barely basic). Such a compound",
+    "count": 1,
+    "note": "BI CH-B-203"
+   },
+   {
+    "old": "Only the nitrogen picks up H<sup>+</sup>; the ether oxygen is far too weak a base.</p>\n</div>\n",
+    "new": "Only the nitrogen picks up H<sup>+</sup>; the ether oxygen is far too weak a base.</p>\n</div>\n\n<div class=\"box-example\">\n<p class=\"boxtitle\">Example 3: Which nitrogen picks up H<sup>+</sup>?</p>\n<p>Not every nitrogen is a base. Before you put a + charge on an N, run three checks:</p>\n<ol>\n<li><strong>Is the N bonded to a C=O?</strong> Then it is an amide N. The C=O holds its lone pair, so it is not basic (Section 7.4).</li>\n<li><strong>Is the N bonded directly to a benzene ring, or is it an N&ndash;H inside a five-membered aromatic ring (pyrrole, indole)?</strong> The ring shares the lone pair. An aniline-type N is a very weak base and stays neutral at pH 7.4. A pyrrole-type N&ndash;H is not basic at all (Section 7.8).</li>\n<li><strong>Otherwise (an alkyl amine, 1&deg;, 2&deg; or 3&deg;)</strong> it is basic. At pH 7.4 it is mostly &ndash;NH<sub>3</sub><sup>+</sup> (or R<sub>3</sub>NH<sup>+</sup>). A quaternary N<sup>+</sup> is already charged and is not a base.</li>\n</ol>\n<p><strong>Problem.</strong> Procaine is H<sub>2</sub>N&ndash;C<sub>6</sub>H<sub>4</sub>&ndash;C(=O)&ndash;O&ndash;CH<sub>2</sub>CH<sub>2</sub>&ndash;N(CH<sub>2</sub>CH<sub>3</sub>)<sub>2</sub>. Which of its two nitrogens carries the H<sup>+</sup> at pH 7.4?</p>\n<p style=\"page-break-after:avoid;break-after:avoid\"><strong>Solution</strong></p>\n<ul>\n<li>The H<sub>2</sub>N on the ring fails check 2. It stays &ndash;NH<sub>2</sub> at pH 7.4.</li>\n<li>The N(CH<sub>2</sub>CH<sub>3</sub>)<sub>2</sub> at the end is a 3&deg; alkyl amine (check 3). It is the basic site, and it is the N that is protonated in procaine hydrochloride.</li>\n</ul>\n<p>So at pH 7.4 most procaine is H<sub>2</sub>N&ndash;C<sub>6</sub>H<sub>4</sub>&ndash;COO&ndash;CH<sub>2</sub>CH<sub>2</sub>&ndash;NH<sup>+</sup>(CH<sub>2</sub>CH<sub>3</sub>)<sub>2</sub>: one + charge, on the chain nitrogen only.</p>\n<p><strong>Your turn:</strong> Lidocaine has an amide N (bonded to the C=O and to the ring) and an N(CH<sub>2</sub>CH<sub>3</sub>)<sub>2</sub> group. Which nitrogen carries the H<sup>+</sup> in lidocaine hydrochloride?</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>The N(CH<sub>2</sub>CH<sub>3</sub>)<sub>2</sub>, a 3&deg; alkyl amine. The amide N fails check 1. If you protonated the amide N, look for the C=O next to it; that is the &ldquo;amides are not basic&rdquo; rule of Section 7.4. If you put a + on a ring NH<sub>2</sub>, recall from this section that aniline-type amines are much weaker bases.</div></details></div>\n</div>\n",
+    "count": 1,
+    "note": "BI CH-B-212"
+   },
+   {
+    "old": "is left as the other ion of the salt.</p></div></div>\n",
+    "new": "is left as the other ion of the salt.</p></div></div>\n<div class=\"answer-key-item\"><p style=\"page-break-after:avoid;break-after:avoid\"><strong>Example 3: Your turn</strong></p><div>The N(CH<sub>2</sub>CH<sub>3</sub>)<sub>2</sub>, a 3&deg; alkyl amine. The amide N fails check 1. If you protonated the amide N, look for the C=O next to it; that is the &ldquo;amides are not basic&rdquo; rule of Section 7.4. If you put a + on a ring NH<sub>2</sub>, recall from this section that aniline-type amines are much weaker bases.</div></div>\n",
+    "count": 1,
+    "note": "BI CH-B-212"
+   },
+   {
+    "old": "The effective dose of caffeine is about 200 mg, about two 8-ounce cups of coffee at 80&ndash;100 mg each (Source: U.S. Food and Drug Administration, <a",
+    "new": "A single dose of up to about 200 mg of caffeine (one or two 8-ounce cups of brewed coffee) is considered safe for healthy adults, and the FDA cites 400 mg a day as an amount not generally associated with negative effects (Sources: European Food Safety Authority, <a style=\"text-decoration:underline\" href=\"https://www.efsa.europa.eu/en/efsajournal/pub/4102\" rel=\"noopener\" target=\"_blank\">Scientific Opinion on the safety of caffeine</a>, 2015; U.S. Food and Drug Administration, <a",
+    "count": 1,
+    "note": "BI CLM-7-06"
+   }
+  ],
+  "597129": [
+   {
+    "old": "Every alkaloid is an amine. So every one can be pulled out of a plant with dilute acid,",
+    "new": "Nearly every alkaloid is a basic amine, so most can be pulled out of a plant with dilute acid,",
+    "count": 1,
+    "note": "BI CH-B-203"
+   }
+  ],
+  "597133": [
+   {
+    "old": "(a) Aspirin (ester): sodium salicylate + sodium acetate. Acetaminophen (amide): 4-aminophenol (its phenol OH is also deprotonated by excess NaOH) + sodium acetate.",
+    "new": "(a) Aspirin (ester): salicylate, with both the &ndash;COOH and the phenol OH deprotonated in excess NaOH (disodium salicylate), + sodium acetate. Acetaminophen (amide): 4-aminophenol, present as its phenoxide (sodium 4-aminophenolate) in excess NaOH, + sodium acetate.",
+    "count": 2,
+    "note": "BI CH-B-204"
+   },
+   {
+    "old": "Which contains an aromatic 1&deg; amine?",
+    "new": "Which contain an aromatic 1&deg; amine?",
+    "count": 1,
+    "note": "BI CH-B-205"
+   },
+   {
+    "old": "<th>Where it is hydrolyzed</th>",
+    "new": "<th>Where it is mainly broken down</th>",
+    "count": 1,
+    "note": "BI CH-B-206"
+   }
+  ],
+  "597132": [
+   {
+    "old": "<td>Hydrolysis of an ester or amide with water and an acid catalyst, giving a carboxylic acid and an alcohol (from an ester) or an ammonium salt (from an amide).</td>",
+    "new": "<td>Hydrolysis with water and acid: an ester gives a carboxylic acid and an alcohol (the acid is a catalyst); an amide gives a carboxylic acid and an ammonium salt (the acid is used up).</td>",
+    "count": 1,
+    "note": "BI CH-B-207"
+   },
+   {
+    "old": "so amines up to about six carbons dissolve;",
+    "new": "so amines up to about five or six carbons dissolve;",
+    "count": 1,
+    "note": "BI CH-B-209"
+   }
+  ],
+  "597127": [
+   {
+    "old": "fileid=\"128181\" width=\"646px\" height=\"83px\" /></p>\n",
+    "new": "fileid=\"128181\" width=\"646px\" height=\"83px\" /></p>\n\n<p>At body pH these products are present as acetate, CH<sub>3</sub>COO<sup>&minus;</sup>, and ammonium ion, NH<sub>4</sub><sup>+</sup> (see the table in Predicting the products below).</p>\n",
+    "count": 1,
+    "note": "BI CH-B-208"
+   },
+   {
+    "old": "</tbody>\n</table>\n<div class=\"box-note\">\n<p class=\"boxtitle\">Professor Tip</p>\n<p>It works just like esters:",
+    "new": "</tbody>\n</table>\n<div class=\"box-note\">\n<p class=\"boxtitle\">Same cut, different salts: esters (Section 6.8) vs amides</p>\n<p>You already know how to hydrolyze an ester (<a href=\"/@go/page/597116\">Section 6.8</a>). An amide is cut in exactly the same place, the bond between the C=O carbon and the atom after it. What changes is what the second piece does afterward.</p>\n<table class=\"mt-responsive-table\" tabindex=\"0\"><caption>Ester and amide hydrolysis side by side</caption>\n<thead><tr><th></th><th>Ester: methyl acetate, CH<sub>3</sub>COOCH<sub>3</sub></th><th>Amide: N-methylacetamide, CH<sub>3</sub>CONHCH<sub>3</sub></th></tr></thead>\n<tbody>\n<tr><td>Bond cut</td><td>C(=O)&ndash;O</td><td>C(=O)&ndash;N</td></tr>\n<tr><td>In acid (HCl, H<sub>2</sub>O, heat)</td><td>CH<sub>3</sub>COOH + CH<sub>3</sub>OH. Neither piece is a salt: methanol is not a base. The acid is only a catalyst.</td><td>CH<sub>3</sub>COOH + CH<sub>3</sub>NH<sub>3</sub><sup>+</sup>Cl<sup>&minus;</sup>. Methylamine is a base, so it picks up H<sup>+</sup>. The acid is used up.</td></tr>\n<tr><td>In base (NaOH, H<sub>2</sub>O, heat)</td><td>CH<sub>3</sub>COO<sup>&minus;</sup>Na<sup>+</sup> + CH<sub>3</sub>OH</td><td>CH<sub>3</sub>COO<sup>&minus;</sup>Na<sup>+</sup> + CH<sub>3</sub>NH<sub>2</sub></td></tr>\n<tr><td>In the body (enzyme, pH 7.4)</td><td>CH<sub>3</sub>COO<sup>&minus;</sup> + CH<sub>3</sub>OH</td><td>CH<sub>3</sub>COO<sup>&minus;</sup> + CH<sub>3</sub>NH<sub>3</sub><sup>+</sup></td></tr>\n</tbody>\n</table>\n<p>The rule: after the cut, ask &ldquo;is either piece an acid or a base?&rdquo; A carboxylic acid is neutralized by base. An amine is neutralized by acid. An alcohol is neither, so it never becomes a salt.</p>\n<p><strong>Try it.</strong> Ethyl propanoate and N-ethylpropanamide are each heated with HCl in water. Which one gives a salt? Give all the products.</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>Only the amide gives a salt. Ethyl propanoate gives propanoic acid + ethanol. N-ethylpropanamide gives propanoic acid + ethylammonium chloride, CH<sub>3</sub>CH<sub>2</sub>NH<sub>3</sub><sup>+</sup>Cl<sup>&minus;</sup>. If you wrote &ldquo;ethyl chloride&rdquo; or &ldquo;ethanol hydrochloride&rdquo; for the ester: an alcohol is not basic enough to keep an H<sup>+</sup>, so it comes out as the free alcohol. If you wrote free ethylamine next to HCl: the amine is a base and the acid is right there to protonate it (Section 7.3).</div></details></div>\n<p><strong>Looking ahead.</strong> This is the reaction your digestive enzymes carry out on every peptide bond (Chapter 10; protein digestion in Chapter 15). It is also why the fats in Chapter 9 come apart like esters, not like amides.</p>\n</div>\n<div class=\"box-note\">\n<p class=\"boxtitle\">Professor Tip</p>\n<p>It works just like esters:",
+    "count": 1,
+    "note": "BI CH-B-211"
+   },
+   {
+    "old": "ends up as its carboxylate salt.</p></div></div>\n",
+    "new": "ends up as its carboxylate salt.</p></div></div>\n<div class=\"answer-key-item\"><p style=\"page-break-after:avoid;break-after:avoid\"><strong>Same cut, different salts: Try it</strong></p><div>Only the amide gives a salt. Ethyl propanoate gives propanoic acid + ethanol. N-ethylpropanamide gives propanoic acid + ethylammonium chloride, CH<sub>3</sub>CH<sub>2</sub>NH<sub>3</sub><sup>+</sup>Cl<sup>&minus;</sup>. If you wrote &ldquo;ethyl chloride&rdquo; or &ldquo;ethanol hydrochloride&rdquo; for the ester: an alcohol is not basic enough to keep an H<sup>+</sup>, so it comes out as the free alcohol. If you wrote free ethylamine next to HCl: the amine is a base and the acid is right there to protonate it (Section 7.3).</div></div>\n",
+    "count": 1,
+    "note": "BI CH-B-211"
+   }
+  ],
+  "597122": [
+   {
+    "old": "<li>Compare the solubilities in water of amines of five or fewer carbon atoms with",
+    "new": "<li>Compare the solubilities in water of amines of up to about five or six carbon atoms with",
+    "count": 1,
+    "note": "BI CH-B-209"
+   },
+   {
+    "old": "Amines with up to about six carbons have appreciable water solubility; beyond that",
+    "new": "Amines with up to about five or six carbons dissolve in water; beyond that",
+    "count": 1,
+    "note": "BI CH-B-209"
+   }
+  ],
+  "597124": [
+   {
+    "old": "Because amides are neutral, none of these drugs is supplied as a hydrochloride salt; that label belongs to amines (Section 7.3).",
+    "new": "Because amide nitrogens are not basic, and an aromatic amine (as in the sulfonamides) is only a very weak base, none of these drugs is supplied as a hydrochloride salt; that label belongs to alkyl amines (Section 7.3).",
+    "count": 1,
+    "note": "BI CH-B-210"
+   }
+  ],
+  "597141": [
+   {
+    "old": "and (d) reduced with hydrogen and a catalyst.</p>",
+    "new": "and (d) reduced with [H] (a reducing agent such as NaBH<sub>4</sub>).</p>",
+    "count": 1,
+    "note": "BI CH-B-302"
+   },
+   {
+    "old": "Pure &beta;-D-glucose is dissolved in water. After an hour, what fraction",
+    "new": "Pure &beta;-D-glucose is dissolved in water. After several hours (at equilibrium), what fraction",
+    "count": 1,
+    "note": "BI CH-B-311"
+   },
+   {
+    "old": "<strong>xylitol</strong>, which mouth bacteria cannot ferment.</p>",
+    "new": "<strong>xylitol</strong>, which the main acid-making plaque bacteria (<em>S. mutans</em>) cannot ferment.</p>",
+    "count": 1,
+    "note": "BI CH-B-313"
+   },
+   {
+    "old": "such as sorbitol and xylitol; xylitol is not fermented by mouth bacteria.</td>",
+    "new": "such as sorbitol and xylitol; xylitol is not fermented by the main acid-making plaque bacteria (<em>S. mutans</em>).</td>",
+    "count": 1,
+    "note": "BI CH-B-313"
+   }
+  ],
+  "597142": [
+   {
+    "old": "<p>A ketohexose is drawn as a Fischer projection with the OH on C5 pointing left. The sugar is</p>",
+    "new": "<p>A ketohexose is drawn as a Fischer projection with OH groups right (C3), left (C4) and left (C5). The sugar is</p>",
+    "count": 1,
+    "note": "BI CH-B-303"
+   },
+   {
+    "old": "so (D) is out.</div>",
+    "new": "so (D) is out. It is the mirror image of D-fructose (left, right, right), so every center is flipped.</div>",
+    "count": 2,
+    "note": "BI CH-B-303"
+   },
+   {
+    "old": "the &alpha; link (anomeric OH down)",
+    "new": "the &alpha; link (the bond from the anomeric carbon to the bridging O points down)",
+    "count": 2,
+    "note": "BI CH-B-304"
+   },
+   {
+    "old": "&beta;(1&rarr;4) links (anomeric OH up)",
+    "new": "&beta;(1&rarr;4) links (that bond points up)",
+    "count": 2,
+    "note": "BI CH-B-304"
+   },
+   {
+    "old": "A urine test strip for glucose turns color because of the same chemistry as Benedict&rsquo;s test.",
+    "new": "A urine test strip for glucose also detects the oxidation of glucose&rsquo;s C1 aldehyde, but it uses an enzyme (glucose oxidase) that reacts only with glucose.",
+    "count": 1,
+    "note": "BI CH-B-306"
+   },
+   {
+    "old": "(c) <strong>Oxidation of glucose&rsquo;s aldehyde group</strong> (Chapter 5). The strip uses the enzyme glucose oxidase instead of copper, but the principle is the same: a reducing sugar is oxidized and a dye changes color.",
+    "new": "(c) <strong>Oxidation of glucose&rsquo;s C1 aldehyde group</strong> (Chapter 5), which makes a dye change color. Unlike Benedict&rsquo;s reagent, the enzyme is specific for glucose, so other reducing sugars such as galactose do not register (Problem 8.65).",
+    "count": 2,
+    "note": "BI CH-B-306"
+   },
+   {
+    "old": "HOCH<sub>2</sub>(CHOH)<sub>3</sub>CH<sub>2</sub>OH, which the bacteria cannot ferment.",
+    "new": "HOCH<sub>2</sub>(CHOH)<sub>3</sub>CH<sub>2</sub>OH, which <em>S. mutans</em>, the main acid-making plaque bacterium, cannot ferment.",
+    "count": 1,
+    "note": "BI CH-B-313"
+   }
+  ],
+  "597139": [
+   {
+    "old": "A polysaccharide of <em>n</em> glucose units has lost (<em>n</em> &minus; 1) waters: (C<sub>6</sub>H<sub>10</sub>O<sub>5</sub>)<sub><em>n</em></sub>.</p>",
+    "new": "A polysaccharide of <em>n</em> glucose units has lost (<em>n</em> &minus; 1) waters, so its formula is H(C<sub>6</sub>H<sub>10</sub>O<sub>5</sub>)<sub><em>n</em></sub>OH; because <em>n</em> is in the thousands, it is usually written (C<sub>6</sub>H<sub>10</sub>O<sub>5</sub>)<sub><em>n</em></sub>.</p>",
+    "count": 1,
+    "note": "BI CH-B-305"
+   },
+   {
+    "old": "the bond from ring 1's anomeric carbon to the linking O points up (beta), the bond from ring 2's anomeric carbon to the next linking O points down (alpha), and ring 3",
+    "new": "the bond from ring 1's anomeric carbon to the linking O points up, the bond from ring 2's anomeric carbon to the next linking O points down, and ring 3",
+    "count": 1,
+    "note": "BI CH-B-309"
+   },
+   {
+    "old": "Human milk contains about 7.5% lactose, and cow&rsquo;s milk contains about 4.5%.",
+    "new": "Human milk contains about 7% lactose, and cow&rsquo;s milk contains about 4.5&ndash;5%.",
+    "count": 1,
+    "note": "BI CLM-8-19"
+   },
+   {
+    "old": "least common among people of European ancestry.<sup>1</sup> So in a region famous for milk, many local families may not digest it well.",
+    "new": "least common among people of European ancestry.<sup>1</sup> More than half of Fresno County residents are Hispanic or Latino (U.S. Census), so in a region famous for milk, many local families may not digest it well.",
+    "count": 1,
+    "note": "BI CLM-8-28"
+   },
+   {
+    "old": "needs roughly 30 to 60 minutes to restore the pH",
+    "new": "needs roughly 20 to 60 minutes to restore the pH",
+    "count": 1,
+    "note": "BI CLM-8-33"
+   }
+  ],
+  "597138": [
+   {
+    "old": "gives the oxidized sugar, sugar-COOH, plus Cu2O solid (labeled red).",
+    "new": "gives the oxidized sugar, drawn as sugar-COOH (in the basic reagent it is present as its carboxylate, sugar-COO minus), plus Cu2O solid (labeled red).",
+    "count": 1,
+    "note": "BI CH-B-307"
+   },
+   {
+    "old": "Above the kidney's threshold (about 180 mg/dL), glucose",
+    "new": "Above the kidney's threshold (typically about 180 mg/dL, though it varies), glucose",
+    "count": 1,
+    "note": "BI CLM-8-14"
+   }
+  ],
+  "597137": [
+   {
+    "old": "(b) alpha-D-(-)-fructose, the open-chain ketone D-(-)-fructose, and beta-D-(-)-fructose, each a five-membered ring.",
+    "new": "(b) alpha-D-(-)-fructose and beta-D-(-)-fructose, each a five-membered ring, in equilibrium with the open-chain ketone D-(-)-fructose between them.",
+    "count": 1,
+    "note": "BI CH-B-308"
+   }
+  ],
+  "597134": [
+   {
+    "old": "and CH2OH at the bottom (an aldotriose).",
+    "new": "and CH2OH at the bottom.",
+    "count": 1,
+    "note": "BI CH-B-309"
+   },
+   {
+    "old": "alt=\"CH2OH at the top, a middle carbon with H on the left and OH on the right, CH2OH at the bottom: not a carbohydrate by the aldehyde or ketone test (glycerol).\"",
+    "new": "alt=\"CH2OH at the top, a middle carbon with H on the left and OH on the right, CH2OH at the bottom.\"",
+    "count": 1,
+    "note": "BI CH-B-309"
+   },
+   {
+    "old": "alt=\"CH2OH at the top, C=O in the middle, CH2OH at the bottom: dihydroxyacetone, a ketotriose.\"",
+    "new": "alt=\"CH2OH at the top, C=O in the middle, CH2OH at the bottom.\"",
+    "count": 1,
+    "note": "BI CH-B-309"
+   },
+   {
+    "old": "alt=\"CH3 at the top, C=O in the middle, CH2OH at the bottom: hydroxyacetone, which has a ketone but only one OH.\"",
+    "new": "alt=\"CH3 at the top, C=O in the middle, CH2OH at the bottom.\"",
+    "count": 1,
+    "note": "BI CH-B-309"
+   }
+  ],
+  "597136": [
+   {
+    "old": "Every red blood cell carries a short core chain of monosaccharides (the <strong>O</strong> antigen).",
+    "new": "Every red blood cell carries a short core chain of monosaccharides (called the <strong>H antigen</strong>; type O cells carry only this chain).",
+    "count": 1,
+    "note": "BI CH-B-310"
+   }
+  ],
+  "597140": [
+   {
+    "old": "&beta;(1&rarr;4), linear, up to about 3000 units;",
+    "new": "&beta;(1&rarr;4), linear, often 5000 or more units;",
+    "count": 1,
+    "note": "BI CH-B-312"
+   },
+   {
+    "old": "<p>About 70% of the total glycogen in the body is stored in muscle cells.",
+    "new": "<p>About three-quarters of the total glycogen in the body is stored in muscle cells.",
+    "count": 1,
+    "note": "BI CLM-8-37"
+   }
+  ],
+  "597046": [
+   {
+    "old": "Chewing increases saliva, and the mouth bacteria that make acid cannot ferment xylitol.",
+    "new": "Chewing increases saliva, and the main acid-making plaque bacteria (<em>Streptococcus mutans</em>) cannot ferment xylitol.",
+    "count": 1,
+    "note": "BI CH-B-313"
+   }
+  ],
+  "488232": [
+   {
+    "old": "such as sorbitol and xylitol; xylitol is not fermented by mouth bacteria.",
+    "new": "such as sorbitol and xylitol; xylitol is not fermented by the main acid-making plaque bacteria (<em>S. mutans</em>).",
+    "count": 1,
+    "note": "BI CH-B-313"
+   }
+  ],
+  "597144": [
+   {
+    "old": "Still, all prostaglandins can make smooth muscle contract, lower blood pressure, and add to the inflammatory response.",
+    "new": "As a group, prostaglandins can make some smooth muscle contract (uterus, airways), relax other smooth muscle (many blood vessels), and add to the inflammatory response.",
+    "count": 1,
+    "note": "BI CH-B-402"
+   }
+  ],
+  "597145": [
+   {
+    "old": "heated with KOH (saponification). (Figure: Daniel Kwasniewski, CC BY 4.0.)</figcaption></figure>\n",
+    "new": "heated with KOH (saponification). (Figure: Daniel Kwasniewski, CC BY 4.0.)</figcaption></figure>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>Glycerol + potassium oleate + potassium myristate + the potassium salt of the chain with two <em>cis</em> C=C (three soap molecules). Three KOH are used, one per ester, and the C=C bonds are untouched.</div></details></div>\n",
+    "count": 1,
+    "note": "BI CH-B-403"
+   },
+   {
+    "old": "<figcaption>Figure 9.2.4: Saponification of a triacylglycerol. (Figure: Daniel Kwasniewski, CC BY 4.0.)</figcaption></figure>\n",
+    "new": "<figcaption>Figure 9.2.4: Saponification of a triacylglycerol. (Figure: Daniel Kwasniewski, CC BY 4.0.)</figcaption></figure>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>Glycerol + sodium oleate + sodium laurate, CH<sub>3</sub>(CH<sub>2</sub>)<sub>10</sub>COO<sup>&minus;</sup>Na<sup>+</sup> + the sodium salt of the chain with two <em>cis</em> C=C. Three NaOH are used.</div></details></div>\n",
+    "count": 1,
+    "note": "BI CH-B-403"
+   },
+   {
+    "old": "heated with LiOH (saponification). (Figure: Daniel Kwasniewski, CC BY 4.0.)</figcaption></figure>\n",
+    "new": "heated with LiOH (saponification). (Figure: Daniel Kwasniewski, CC BY 4.0.)</figcaption></figure>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>Glycerol + 3 lithium oleate, CH<sub>3</sub>(CH<sub>2</sub>)<sub>7</sub>CH=CH(CH<sub>2</sub>)<sub>7</sub>COO<sup>&minus;</sup> Li<sup>+</sup>. Three LiOH are used, and the C=C bonds are untouched.</div></details></div>\n",
+    "count": 1,
+    "note": "BI CH-B-403"
+   },
+   {
+    "old": "(it is a liquid at room temperature).</div></div>\n",
+    "new": "(it is a liquid at room temperature).</div></div>\n<div class=\"answer-key-item\"><p style=\"page-break-after:avoid;break-after:avoid\"><strong>Figure 9.2.3 practice</strong></p><div>Glycerol + potassium oleate + potassium myristate + the potassium salt of the chain with two <em>cis</em> C=C (three soap molecules). Three KOH are used, one per ester, and the C=C bonds are untouched.</div></div>\n<div class=\"answer-key-item\"><p style=\"page-break-after:avoid;break-after:avoid\"><strong>Figure 9.2.4 practice</strong></p><div>Glycerol + sodium oleate + sodium laurate, CH<sub>3</sub>(CH<sub>2</sub>)<sub>10</sub>COO<sup>&minus;</sup>Na<sup>+</sup> + the sodium salt of the chain with two <em>cis</em> C=C. Three NaOH are used.</div></div>\n<div class=\"answer-key-item\"><p style=\"page-break-after:avoid;break-after:avoid\"><strong>Figure 9.2.5 practice</strong></p><div>Glycerol + 3 lithium oleate, CH<sub>3</sub>(CH<sub>2</sub>)<sub>7</sub>CH=CH(CH<sub>2</sub>)<sub>7</sub>COO<sup>&minus;</sup> Li<sup>+</sup>. Three LiOH are used, and the C=C bonds are untouched.</div></div>\n",
+    "count": 1,
+    "note": "BI CH-B-403"
+   },
+   {
+    "old": "saturated fats stimulate cholesterol synthesis, and plaque in arteries leads to high blood pressure, heart attack, and stroke.",
+    "new": "saturated fats stimulate cholesterol synthesis, and plaque that builds up in arteries can block blood flow and cause a heart attack or stroke (high blood pressure speeds plaque formation).",
+    "count": 1,
+    "note": "BI CH-B-410"
+   },
+   {
+    "old": "Lipids dissolve in nonpolar solvents such as methylene chloride but not in water.",
+    "new": "Lipids dissolve in organic solvents such as methylene chloride (only weakly polar, no hydrogen bonding) but not in water.",
+    "count": 1,
+    "note": "BI CH-B-411"
+   },
+   {
+    "old": "<p>Each of the three ester bonds is split by one OH<sup>&minus;</sup>, so <strong>3 mol KOH</strong>",
+    "new": "<p>Use the Section 6.8 rule three times: at each C=O, cut the single bond from the carbonyl carbon to the glycerol O. The O stays on glycerol (it becomes an &ndash;OH again); the acyl part leaves with the OH<sup>&minus;</sup> and becomes a carboxylate.</p>\n<p>Each of the three ester bonds is split by one OH<sup>&minus;</sup>, so <strong>3 mol KOH</strong>",
+    "count": 1,
+    "note": "BI CH-B-413"
+   },
+   {
+    "old": "California has more than 7,600 almond farms, nearly 90% of them family farms, and Fresno County alone produced about 21% of the state&rsquo;s crop.<sup>1</sup>",
+    "new": "California has more than 7,600 almond farmers, nearly 90% of them family farms, and Fresno County alone accounted for about 21% of the state&rsquo;s 2024/25 almond crop (by pounds received by handlers).<sup>1</sup>",
+    "count": 1,
+    "note": "BI CLM-9-20"
+   }
+  ],
+  "597151": [
+   {
+    "old": "<p>Is linolenic acid (18:3) saturated,",
+    "new": "<p>Is &alpha;-linolenic acid (18:3) saturated,",
+    "count": 1,
+    "note": "BI CH-B-404"
+   },
+   {
+    "old": "The enzyme lipase does the same hydrolysis in your small intestine, releasing fatty acids and monoacylglycerols. (In this course, write the complete hydrolysis: glycerol + 3 fatty acids.)",
+    "new": "Pancreatic lipase in the small intestine hydrolyzes the same ester bonds at body pH (no NaOH, so no soap), stopping at two fatty acids and a monoacylglycerol (Section 15.1). When a question asks for complete hydrolysis (acid, or lipase inside fat cells), write glycerol + 3 fatty acids.",
+    "count": 2,
+    "note": "BI CH-B-412"
+   }
+  ],
+  "597150": [
+   {
+    "old": "vitamin D. LDL carries cholesterol out to the tissues, and high LDL is linked to plaque",
+    "new": "vitamin D. Cholesterol itself is not bad: it is the same molecule in LDL and HDL. &ldquo;Bad&rdquo; and &ldquo;good&rdquo; describe the particle carrying it. LDL carries cholesterol out to the tissues, and high LDL is linked to plaque",
+    "count": 2,
+    "note": "BI CH-B-405"
+   },
+   {
+    "old": "and the fasting lipid panel, statins,",
+    "new": "and the lipid panel (fasting or non-fasting), statins,",
+    "count": 1,
+    "note": "BI CH-B-406"
+   },
+   {
+    "old": "D (cholecalciferol, a modified steroid made from cholesterol by UV light)",
+    "new": "D (cholecalciferol, a modified steroid made in the skin from 7-dehydrocholesterol, a close relative of cholesterol, by UV light)",
+    "count": 1,
+    "note": "BI CH-B-414"
+   }
+  ],
+  "597149": [
+   {
+    "old": "<p>All the lipids discussed so far are <em>saponifiable</em>",
+    "new": "<p>All the ester and amide lipids discussed so far (waxes, fats and oils, glycerophospholipids, sphingolipids) are <em>saponifiable</em>",
+    "count": 1,
+    "note": "BI CH-B-407"
+   },
+   {
+    "old": "<td>regulates the synthesis of clotting proteins (prothrombin and clotting factors VII, IX, and X) in the liver</td>",
+    "new": "<td>needed to activate the clotting proteins (prothrombin and clotting factors VII, IX, and X) made in the liver</td>",
+    "count": 1,
+    "note": "BI CH-B-408"
+   },
+   {
+    "old": "Vitamin D can be synthesized from cholesterol in a multistep process that starts with UVB light from the sun acting on the skin, so vitamin D is a modified steroid.",
+    "new": "Vitamin D is made in the skin from 7-dehydrocholesterol, a close relative of cholesterol, when UVB light from the sun breaks open one of its rings; the liver and kidneys then finish the job. So vitamin D is a modified steroid.",
+    "count": 1,
+    "note": "BI CH-B-414"
+   },
+   {
+    "old": "which makes about 1 g each day, mostly in the liver.",
+    "new": "which makes about 1 g each day (the liver is a major site).",
+    "count": 1,
+    "note": "BI CLM-9-53"
+   }
+  ],
+  "597146": [
+   {
+    "old": "the alcohol attached to the phosphate is usually an <em>amino alcohol</em>, which is ionized at physiological pH 7.4.",
+    "new": "the alcohol attached to the phosphate is usually an <em>amino alcohol</em> that carries a positive charge in the body: choline always (a quaternary ammonium ion, Chapter 7), ethanolamine and serine because their &ndash;NH<sub>2</sub> is protonated at pH 7.4.",
+    "count": 1,
+    "note": "BI CH-B-409"
+   }
+  ],
+  "597154": [
+   {
+    "old": "alt=\"Expanded structure of threonine as a zwitterion: an alpha carbon carrying H3N-plus above, H below, COO-minus on the right, and the side chain CH(OH)-CH3 extending to the left.\"",
+    "new": "alt=\"Expanded structure of an amino acid as a zwitterion: an alpha carbon carrying H3N-plus above, H below, COO-minus on the right, and a side chain CH(OH)-CH3 extending to the left.\"",
+    "count": 1,
+    "note": "BI CH-B-504"
+   },
+   {
+    "old": "Cysteine and tyrosine side chains can also lose a proton, but only at pH values well above 8.",
+    "new": "Cysteine and tyrosine side chains can also lose a proton, but only in basic solution (above about pH 8 for cysteine and about pH 10 for tyrosine), so at body pH you draw them neutral.",
+    "count": 1,
+    "note": "BI CH-B-509"
+   }
+  ],
+  "597159": [
+   {
+    "old": "with its (CH2)4NH2 side chain;",
+    "new": "with its (CH2)4-NH3 plus side chain;",
+    "count": 1,
+    "note": "BI CH-B-505"
+   },
+   {
+    "old": "<li>Primary structure is <strong>covalent</strong>: it survives heat, alcohol, acid and heavy metals, and only hydrolysis (Section 10.10) breaks it.</li>",
+    "new": "<li>Primary structure is <strong>covalent</strong>: it survives heat, alcohol, a change in pH and heavy metals. Only hydrolysis breaks it: hours of hot strong acid in the lab or digestive enzymes in the body (Section 10.10).</li>",
+    "count": 1,
+    "note": "BI CH-B-511"
+   }
+  ],
+  "597158": [
+   {
+    "old": "Some proteins, such as gamma globulin, chymotrypsin, and cytochrome c, have little or no helical structure.",
+    "new": "Some proteins, such as gamma globulin (antibodies) and chymotrypsin, have little or no helical structure.",
+    "count": 1,
+    "note": "BI CH-B-507"
+   },
+   {
+    "old": "The clear egg white turns opaque as the albumin denatures and coagulates. No one has yet reversed that process.",
+    "new": "The clear egg white turns opaque as the albumin denatures and coagulates, and in the kitchen that change cannot be undone.",
+    "count": 1,
+    "note": "BI CH-B-508"
+   }
+  ],
+  "597156": [
+   {
+    "old": "Ninhydrin is used to detect fingerprints because it reacts with amino acids from the proteins in skin cells transferred to the surface by the individual leaving the fingerprint.",
+    "new": "Ninhydrin is used to detect fingerprints because it reacts with the free amino acids in the sweat that a fingertip leaves on a surface.",
+    "count": 1,
+    "note": "BI CH-B-510"
+   }
+  ],
+  "597164": [
+   {
+    "old": "a charged side chain pushes it to about 3 (acidic) or 10 (basic).",
+    "new": "a charged side chain pushes it down to about 3 (acidic) or up above 7 (basic: about 7.6 for His, 10 to 11 for Lys and Arg).",
+    "count": 1,
+    "note": "BI CH-B-512"
+   },
+   {
+    "old": "which stays the same.</div></details></div>\n</div>\n",
+    "new": "which stays the same.</div></details></div>\n</div>\n<div class=\"box-exercise\">\n<p class=\"boxtitle\">Case Question 10.4</p>\n<p><em>Why does albumin stay in the blood?</em> Rosa&rsquo;s kidneys filter her blood plasma through tiny openings in a filter whose surface carries many negative charges. Serum albumin is a large globular protein with a pI of about 4.7. (a) At blood pH 7.4, is albumin&rsquo;s net charge positive, negative or zero? (b) Give two reasons a healthy filter keeps albumin in the blood. (c) High blood sugar and high blood pressure slowly damage the filter: the openings widen and some negative charge is lost. Use your answer to (b) to explain why a little albumin shows up in Rosa&rsquo;s urine. (d) Glucose and urea pass through a healthy filter easily. Why are they not held back the same way?</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>(a) Negative. A pH of 7.4 is well above the pI of 4.7. The many Asp and Glu side chains are &ndash;COO<sup>&minus;</sup> and outnumber the &ndash;NH<sub>3</sub><sup>+</sup> groups, so albumin carries a net negative charge. (b) It is large: a folded globular protein of about 585 amino acids, too big for the openings. And it is negative, so the negative filter surface repels it (like charges repel). (c) With bigger openings and fewer negative charges, both barriers weaken and a small amount of albumin slips through. That is why a urine albumin test is an early warning. (d) They are small and carry no charge, so neither size nor charge holds them back. If you missed (a): compare the pH with the pI first; above the pI the net charge is negative (Section 10.2). If you missed (b): think about the protein&rsquo;s size (globular protein, Section 10.5) and about how charged particles behave in electrophoresis.</div></details></div>\n</div>\n",
+    "count": 1,
+    "note": "BI CH-B-517"
+   },
+   {
+    "old": "No. The amino acid sequence is unchanged; a sugar has been chemically attached to an amino group on the existing chain. The primary structure is the sequence of amino acids, which stays the same.",
+    "new": "No. The sequence of amino acids, which is what primary structure means, is unchanged. The protein has been chemically modified: a new covalent bond joins glucose to the end amino group, much as hydroxyproline is a modified residue in collagen, but no amino acid was added, removed or swapped.",
+    "count": 2,
+    "note": "BI CH-B-518"
+   },
+   {
+    "old": "<strong>Case Question 10.3</strong></p><div>No. The sequence of amino acids, which is what primary structure means, is unchanged. The protein has been chemically modified: a new covalent bond joins glucose to the end amino group, much as hydroxyproline is a modified residue in collagen, but no amino acid was added, removed or swapped.</div></div>\n",
+    "new": "<strong>Case Question 10.3</strong></p><div>No. The sequence of amino acids, which is what primary structure means, is unchanged. The protein has been chemically modified: a new covalent bond joins glucose to the end amino group, much as hydroxyproline is a modified residue in collagen, but no amino acid was added, removed or swapped.</div></div>\n<div class=\"answer-key-item\"><p style=\"page-break-after:avoid;break-after:avoid\"><strong>Case Question 10.4</strong></p><div>(a) Negative. A pH of 7.4 is well above the pI of 4.7. The many Asp and Glu side chains are &ndash;COO<sup>&minus;</sup> and outnumber the &ndash;NH<sub>3</sub><sup>+</sup> groups, so albumin carries a net negative charge. (b) It is large: a folded globular protein of about 585 amino acids, too big for the openings. And it is negative, so the negative filter surface repels it (like charges repel). (c) With bigger openings and fewer negative charges, both barriers weaken and a small amount of albumin slips through. That is why a urine albumin test is an early warning. (d) They are small and carry no charge, so neither size nor charge holds them back. If you missed (a): compare the pH with the pI first; above the pI the net charge is negative (Section 10.2). If you missed (b): think about the protein&rsquo;s size (globular protein, Section 10.5) and about how charged particles behave in electrophoresis.</div></div>\n",
+    "count": 1,
+    "note": "BI CH-B-517"
+   }
+  ],
+  "597165": [
+   {
+    "old": "None of the intact protein reaches the blood, so albumin (like insulin) must be given intravenously.",
+    "new": "None of the intact protein reaches the blood, so albumin, like any protein drug, must be given by injection or infusion (albumin intravenously; insulin is usually injected under the skin).",
+    "count": 2,
+    "note": "BI CH-B-513"
+   },
+   {
+    "old": "<p class=\"boxtitle\">Problem 10.14</p>\n<p>Give the 3-letter and 1-letter codes for alanine and classify its R group.</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>Ala, A; nonpolar</div>",
+    "new": "<p class=\"boxtitle\">Problem 10.14</p>\n<p>Give the 3-letter and 1-letter codes for alanine and classify its R group.</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>Ala, A; nonpolar: the R group is &ndash;CH<sub>3</sub>, a small hydrocarbon.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<strong>Problem 10.14</strong></p><div>Ala, A; nonpolar</div>",
+    "new": "<strong>Problem 10.14</strong></p><div>Ala, A; nonpolar: the R group is &ndash;CH<sub>3</sub>, a small hydrocarbon.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<p class=\"boxtitle\">Problem 10.15</p>\n<p>Give the 3-letter and 1-letter codes for leucine and classify its R group.</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>Leu, L; nonpolar</div>",
+    "new": "<p class=\"boxtitle\">Problem 10.15</p>\n<p>Give the 3-letter and 1-letter codes for leucine and classify its R group.</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>Leu, L; nonpolar: the R group is an all-hydrocarbon branched chain.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<strong>Problem 10.15</strong></p><div>Leu, L; nonpolar</div>",
+    "new": "<strong>Problem 10.15</strong></p><div>Leu, L; nonpolar: the R group is an all-hydrocarbon branched chain.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<p class=\"boxtitle\">Problem 10.16</p>\n<p>Give the 3-letter and 1-letter codes for proline and classify its R group.</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>Pro, P; nonpolar</div>",
+    "new": "<p class=\"boxtitle\">Problem 10.16</p>\n<p>Give the 3-letter and 1-letter codes for proline and classify its R group.</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>Pro, P; nonpolar: the R group is a hydrocarbon ring that loops back to the backbone N.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<strong>Problem 10.16</strong></p><div>Pro, P; nonpolar</div>",
+    "new": "<strong>Problem 10.16</strong></p><div>Pro, P; nonpolar: the R group is a hydrocarbon ring that loops back to the backbone N.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<p class=\"boxtitle\">Problem 10.17</p>\n<p>Give the 3-letter and 1-letter codes for tryptophan and classify its R group.</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>Trp, W; nonpolar</div>",
+    "new": "<p class=\"boxtitle\">Problem 10.17</p>\n<p>Give the 3-letter and 1-letter codes for tryptophan and classify its R group.</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>Trp, W; nonpolar: the large two-ring side chain is mostly carbon and hydrogen.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<strong>Problem 10.17</strong></p><div>Trp, W; nonpolar</div>",
+    "new": "<strong>Problem 10.17</strong></p><div>Trp, W; nonpolar: the large two-ring side chain is mostly carbon and hydrogen.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<p class=\"boxtitle\">Problem 10.18</p>\n<p>Give the 3-letter and 1-letter codes for serine and classify its R group.</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>Ser, S; polar neutral</div>",
+    "new": "<p class=\"boxtitle\">Problem 10.18</p>\n<p>Give the 3-letter and 1-letter codes for serine and classify its R group.</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>Ser, S; polar neutral: the &ndash;CH<sub>2</sub>OH can hydrogen bond but does not ionize at pH 7.4.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<strong>Problem 10.18</strong></p><div>Ser, S; polar neutral</div>",
+    "new": "<strong>Problem 10.18</strong></p><div>Ser, S; polar neutral: the &ndash;CH<sub>2</sub>OH can hydrogen bond but does not ionize at pH 7.4.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<p class=\"boxtitle\">Problem 10.19</p>\n<p>Give the 3-letter and 1-letter codes for cysteine and classify its R group.</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>Cys, C; polar neutral</div>",
+    "new": "<p class=\"boxtitle\">Problem 10.19</p>\n<p>Give the 3-letter and 1-letter codes for cysteine and classify its R group.</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>Cys, C; polar neutral: the &ndash;SH is polar but does not ionize at pH 7.4.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<strong>Problem 10.19</strong></p><div>Cys, C; polar neutral</div>",
+    "new": "<strong>Problem 10.19</strong></p><div>Cys, C; polar neutral: the &ndash;SH is polar but does not ionize at pH 7.4.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<p class=\"boxtitle\">Problem 10.20</p>\n<p>Give the 3-letter and 1-letter codes for asparagine and classify its R group.</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>Asn, N; polar neutral</div>",
+    "new": "<p class=\"boxtitle\">Problem 10.20</p>\n<p>Give the 3-letter and 1-letter codes for asparagine and classify its R group.</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>Asn, N; polar neutral: the side chain is an amide, &ndash;CH<sub>2</sub>CONH<sub>2</sub>, which hydrogen bonds but is not basic.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<strong>Problem 10.20</strong></p><div>Asn, N; polar neutral</div>",
+    "new": "<strong>Problem 10.20</strong></p><div>Asn, N; polar neutral: the side chain is an amide, &ndash;CH<sub>2</sub>CONH<sub>2</sub>, which hydrogen bonds but is not basic.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<p class=\"boxtitle\">Problem 10.21</p>\n<p>Give the 3-letter and 1-letter codes for aspartate and classify its R group.</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>Asp, D; acidic</div>",
+    "new": "<p class=\"boxtitle\">Problem 10.21</p>\n<p>Give the 3-letter and 1-letter codes for aspartate and classify its R group.</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>Asp, D; acidic: the side chain carries a second carboxyl group, &ndash;COO<sup>&minus;</sup> at pH 7.4.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<strong>Problem 10.21</strong></p><div>Asp, D; acidic</div>",
+    "new": "<strong>Problem 10.21</strong></p><div>Asp, D; acidic: the side chain carries a second carboxyl group, &ndash;COO<sup>&minus;</sup> at pH 7.4.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<p class=\"boxtitle\">Problem 10.22</p>\n<p>Give the 3-letter and 1-letter codes for lysine and classify its R group.</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>Lys, K; basic</div>",
+    "new": "<p class=\"boxtitle\">Problem 10.22</p>\n<p>Give the 3-letter and 1-letter codes for lysine and classify its R group.</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>Lys, K; basic: the side chain ends in an amino group, &ndash;NH<sub>3</sub><sup>+</sup> at pH 7.4.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<strong>Problem 10.22</strong></p><div>Lys, K; basic</div>",
+    "new": "<strong>Problem 10.22</strong></p><div>Lys, K; basic: the side chain ends in an amino group, &ndash;NH<sub>3</sub><sup>+</sup> at pH 7.4.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<p class=\"boxtitle\">Problem 10.27</p>\n<p>Alanine has pI &asymp; 6.0. What is its overall charge at pH 1.0?</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>net positive</div>",
+    "new": "<p class=\"boxtitle\">Problem 10.27</p>\n<p>Alanine has pI &asymp; 6.0. What is its overall charge at pH 1.0?</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>net positive (+1): pH 1.0 is far below the pI, so the groups are &ndash;NH<sub>3</sub><sup>+</sup> and &ndash;COOH.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<strong>Problem 10.27</strong></p><div>net positive</div>",
+    "new": "<strong>Problem 10.27</strong></p><div>net positive (+1): pH 1.0 is far below the pI, so the groups are &ndash;NH<sub>3</sub><sup>+</sup> and &ndash;COOH.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<p class=\"boxtitle\">Problem 10.28</p>\n<p>Alanine has pI &asymp; 6.0. What is its overall charge at pH 11.0?</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>net negative</div>",
+    "new": "<p class=\"boxtitle\">Problem 10.28</p>\n<p>Alanine has pI &asymp; 6.0. What is its overall charge at pH 11.0?</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>net negative (&minus;1): pH 11.0 is far above the pI, so the groups are &ndash;NH<sub>2</sub> and &ndash;COO<sup>&minus;</sup>.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<strong>Problem 10.28</strong></p><div>net negative</div>",
+    "new": "<strong>Problem 10.28</strong></p><div>net negative (&minus;1): pH 11.0 is far above the pI, so the groups are &ndash;NH<sub>2</sub> and &ndash;COO<sup>&minus;</sup>.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<p class=\"boxtitle\">Problem 10.29</p>\n<p>Aspartate has pI &asymp; 3.0. What is its overall charge at pH 7.4?</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>net negative</div>",
+    "new": "<p class=\"boxtitle\">Problem 10.29</p>\n<p>Aspartate has pI &asymp; 3.0. What is its overall charge at pH 7.4?</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>net negative (&minus;1): pH 7.4 is above the pI; two &ndash;COO<sup>&minus;</sup> and one &ndash;NH<sub>3</sub><sup>+</sup>.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<strong>Problem 10.29</strong></p><div>net negative</div>",
+    "new": "<strong>Problem 10.29</strong></p><div>net negative (&minus;1): pH 7.4 is above the pI; two &ndash;COO<sup>&minus;</sup> and one &ndash;NH<sub>3</sub><sup>+</sup>.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<p class=\"boxtitle\">Problem 10.30</p>\n<p>Lysine has pI &asymp; 9.7. What is its overall charge at pH 7.4?</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>net positive</div>",
+    "new": "<p class=\"boxtitle\">Problem 10.30</p>\n<p>Lysine has pI &asymp; 9.7. What is its overall charge at pH 7.4?</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>net positive (+1): pH 7.4 is below the pI; two &ndash;NH<sub>3</sub><sup>+</sup> and one &ndash;COO<sup>&minus;</sup>.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<strong>Problem 10.30</strong></p><div>net positive</div>",
+    "new": "<strong>Problem 10.30</strong></p><div>net positive (+1): pH 7.4 is below the pI; two &ndash;NH<sub>3</sub><sup>+</sup> and one &ndash;COO<sup>&minus;</sup>.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<p class=\"boxtitle\">Problem 10.31</p>\n<p>Serine has pI &asymp; 5.7. What is its overall charge at pH 5.7?</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>net zero (isoelectric)</div>",
+    "new": "<p class=\"boxtitle\">Problem 10.31</p>\n<p>Serine has pI &asymp; 5.7. What is its overall charge at pH 5.7?</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>net zero (isoelectric): the pH equals the pI, so the zwitterion (&ndash;NH<sub>3</sub><sup>+</sup> and &ndash;COO<sup>&minus;</sup>) is the main form.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<strong>Problem 10.31</strong></p><div>net zero (isoelectric)</div>",
+    "new": "<strong>Problem 10.31</strong></p><div>net zero (isoelectric): the pH equals the pI, so the zwitterion (&ndash;NH<sub>3</sub><sup>+</sup> and &ndash;COO<sup>&minus;</sup>) is the main form.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<p class=\"boxtitle\">Problem 10.32</p>\n<p>Glutamate has pI &asymp; 3.2. What is its overall charge at pH 1.0?</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>net positive</div>",
+    "new": "<p class=\"boxtitle\">Problem 10.32</p>\n<p>Glutamate has pI &asymp; 3.2. What is its overall charge at pH 1.0?</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>net positive (+1): pH 1.0 is below the pI; both carboxyl groups keep their H as &ndash;COOH, and the &ndash;NH<sub>3</sub><sup>+</sup> carries the charge.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<strong>Problem 10.32</strong></p><div>net positive</div>",
+    "new": "<strong>Problem 10.32</strong></p><div>net positive (+1): pH 1.0 is below the pI; both carboxyl groups keep their H as &ndash;COOH, and the &ndash;NH<sub>3</sub><sup>+</sup> carries the charge.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<p class=\"boxtitle\">Problem 10.33</p>\n<p>Arginine has pI &asymp; 10.8. What is its overall charge at pH 12.5?</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>net negative</div>",
+    "new": "<p class=\"boxtitle\">Problem 10.33</p>\n<p>Arginine has pI &asymp; 10.8. What is its overall charge at pH 12.5?</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>net negative: pH 12.5 is above the pI of 10.8, so on average arginine has lost more H<sup>+</sup> than it holds.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<strong>Problem 10.33</strong></p><div>net negative</div>",
+    "new": "<strong>Problem 10.33</strong></p><div>net negative: pH 12.5 is above the pI of 10.8, so on average arginine has lost more H<sup>+</sup> than it holds.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<p class=\"boxtitle\">Problem 10.41</p>\n<p>Name the tertiary interaction between the side chains of Glu and Lys.</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>salt bridge</div>",
+    "new": "<p class=\"boxtitle\">Problem 10.41</p>\n<p>Name the tertiary interaction between the side chains of Glu and Lys.</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>salt bridge: the &ndash;COO<sup>&minus;</sup> of Glu attracts the &ndash;NH<sub>3</sub><sup>+</sup> of Lys.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<strong>Problem 10.41</strong></p><div>salt bridge</div>",
+    "new": "<strong>Problem 10.41</strong></p><div>salt bridge: the &ndash;COO<sup>&minus;</sup> of Glu attracts the &ndash;NH<sub>3</sub><sup>+</sup> of Lys.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<p class=\"boxtitle\">Problem 10.42</p>\n<p>Name the tertiary interaction between the side chains of Cys and Cys.</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>disulfide bond</div>",
+    "new": "<p class=\"boxtitle\">Problem 10.42</p>\n<p>Name the tertiary interaction between the side chains of Cys and Cys.</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>disulfide bond: two &ndash;SH groups are oxidized to a covalent &ndash;S&ndash;S&ndash; link.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<strong>Problem 10.42</strong></p><div>disulfide bond</div>",
+    "new": "<strong>Problem 10.42</strong></p><div>disulfide bond: two &ndash;SH groups are oxidized to a covalent &ndash;S&ndash;S&ndash; link.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<p class=\"boxtitle\">Problem 10.43</p>\n<p>Name the tertiary interaction between the side chains of Val and Ile.</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>hydrophobic interaction</div>",
+    "new": "<p class=\"boxtitle\">Problem 10.43</p>\n<p>Name the tertiary interaction between the side chains of Val and Ile.</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>hydrophobic interaction: both side chains are nonpolar hydrocarbons.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<strong>Problem 10.43</strong></p><div>hydrophobic interaction</div>",
+    "new": "<strong>Problem 10.43</strong></p><div>hydrophobic interaction: both side chains are nonpolar hydrocarbons.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<p class=\"boxtitle\">Problem 10.44</p>\n<p>Name the tertiary interaction between the side chains of Asn and Gln.</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>hydrogen bond</div>",
+    "new": "<p class=\"boxtitle\">Problem 10.44</p>\n<p>Name the tertiary interaction between the side chains of Asn and Gln.</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>hydrogen bond: both side chains are amides, with N&ndash;H and C=O groups.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<strong>Problem 10.44</strong></p><div>hydrogen bond</div>",
+    "new": "<strong>Problem 10.44</strong></p><div>hydrogen bond: both side chains are amides, with N&ndash;H and C=O groups.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<p class=\"boxtitle\">Problem 10.45</p>\n<p>Name the tertiary interaction between the side chains of Arg and Asp.</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>salt bridge</div>",
+    "new": "<p class=\"boxtitle\">Problem 10.45</p>\n<p>Name the tertiary interaction between the side chains of Arg and Asp.</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>salt bridge: the positive side chain of Arg attracts the &ndash;COO<sup>&minus;</sup> of Asp.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<strong>Problem 10.45</strong></p><div>salt bridge</div>",
+    "new": "<strong>Problem 10.45</strong></p><div>salt bridge: the positive side chain of Arg attracts the &ndash;COO<sup>&minus;</sup> of Asp.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<p class=\"boxtitle\">Problem 10.49</p>\n<p>What level of protein structure is described: four subunits joined in hemoglobin?</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>quaternary</div>",
+    "new": "<p class=\"boxtitle\">Problem 10.49</p>\n<p>What level of protein structure is described: four subunits joined in hemoglobin?</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>quaternary: more than one polypeptide chain (subunit) fits together.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   },
+   {
+    "old": "<strong>Problem 10.49</strong></p><div>quaternary</div>",
+    "new": "<strong>Problem 10.49</strong></p><div>quaternary: more than one polypeptide chain (subunit) fits together.</div>",
+    "count": 1,
+    "note": "BI CH-B-516"
+   }
+  ],
+  "597161": [
+   {
+    "old": "it survives heat and alcohol but not a reducing agent.",
+    "new": "it survives heat and alcohol, but a reducing agent or heavy-metal ions can break it.",
+    "count": 1,
+    "note": "BI CH-B-514"
+   }
+  ],
+  "597163": [
+   {
+    "old": "Cooking does not lower the nutritional value of a protein (every amino acid is still there); it actually makes the protein easier to digest.",
+    "new": "Ordinary cooking does not lower the nutritional value of a protein (the amino acid sequence is still there), and it usually makes the protein easier to digest.",
+    "count": 1,
+    "note": "BI CH-B-515"
+   },
+   {
+    "old": "and some human enzymes begin to unfold just above 41 &deg;C, which is why a high fever or heat stroke is dangerous.",
+    "new": "and some human proteins begin to misfold at temperatures only a few degrees above normal body temperature; a core temperature above about 41&ndash;42 &deg;C can be fatal, which is why a high fever or heat stroke is dangerous.",
+    "count": 1,
+    "note": "BI CLM-10-31"
+   }
+  ],
+  "597113": [
+   {
+    "old": "(eighth in 2024, worth about $423 million), and the county grows nearly half of California&rsquo;s peaches by value.<sup>4,7</sup>",
+    "new": "(eighth in 2024, worth about $423 million),<sup>7</sup> and in 2023 the county grew 47% of California&rsquo;s peaches by value.<sup>4</sup>",
+    "count": 1,
+    "note": "BI CLM-6-17"
+   },
+   {
+    "old": "which dissolves a few micrometers of hydroxyapatite in the same way",
+    "new": "which dissolves roughly 10 micrometers of hydroxyapatite and leaves a porous surface, in the same way",
+    "count": 1,
+    "note": "BI CLM-6-19"
+   }
+  ],
+  "597118": [
+   {
+    "old": "aspirin and ibuprofen in the blood exist as the <strong>carboxylate ion</strong>, RCOO<sup>&minus;</sup>.",
+    "new": "aspirin and ibuprofen in the blood exist as the <strong>carboxylate ion</strong>, RCOO<sup>&minus;</sup> (citric acid, with three COOH groups, mostly as its 3&minus; ion).",
+    "count": 1,
+    "note": "BI CLM-6-27"
+   }
+  ],
+  "597147": [
+   {
+    "old": "Nearly 1 million people in the US and about 2.8 million worldwide have multiple sclerosis.</p>",
+    "new": "Nearly 1 million people in the US and about 2.9 million worldwide have multiple sclerosis (Sources: M. T. Wallin et al., <em>Neurology</em>, 2019; MS International Federation, <em>Atlas of MS</em>, 2023 update).</p>",
+    "count": 1,
+    "note": "BI CLM-9-43"
+   }
+  ],
+  "597166": [
+   {
+    "old": "it is <em>catalytic</em>, speeding the regrowth (remineralization) of calcium phosphate crystals in softened enamel.",
+    "new": "it speeds the regrowth (remineralization) of calcium phosphate crystals in softened enamel and is built into them as <em>fluorapatite</em>, which resists acid better.",
+    "count": 1,
+    "note": "BI CH-C-010"
+   }
+  ],
+  "597174": [
+   {
+    "old": "Nucleated cells recover within a day because they can induce fresh enzyme.",
+    "new": "Nucleated cells recover within a day because they can make (synthesize) new enzyme.",
+    "count": 2,
+    "note": "BI CH-C-011"
+   },
+   {
+    "old": "(3) D, a hydrolase; (4) B, an oxidoreductase, which needs NAD<sup>+</sup> or FAD to accept the hydrogens.",
+    "new": "(3) D, a hydrolase; (4) B, an oxidoreductase, which needs NAD<sup>+</sup> or FAD to accept the hydrogens. Careful: classify a deaminase by what happens, not by its name. Removing NH<sub>3</sub> to leave a C=C is a lyase; removing it with water is a hydrolase; oxidative deamination (Section 15.8) is an oxidoreductase.",
+    "count": 2,
+    "note": "BI CH-C-012"
+   }
+  ],
+  "597176": [
+   {
+    "old": "Top: a fused six- and five-membered ring with an NH2 group. Middle: a six-membered ring with one NH2 and one C=O. Bottom: a six-membered ring with two C=O groups and no methyl group.\"",
+    "new": "Top: a fused six- and five-membered ring with an NH2 group. Middle: a six-membered ring with one NH2 and one C=O. Bottom: a six-membered ring with two C=O groups and no methyl group. The phosphate at the top is attached to the CH2 carbon of the first sugar; the sugar at the bottom ends in a free OH on a ring carbon.\"",
+    "count": 1,
+    "note": "BI CH-C-013"
+   },
+   {
+    "old": "Top: a fused six- and five-membered ring with one C=O. Middle: a six-membered ring with two C=O groups and a CH3. Bottom: a six-membered ring with one NH2 and one C=O.\"",
+    "new": "Top: a fused six- and five-membered ring with one C=O and one NH2. Middle: a six-membered ring with two C=O groups and a CH3. Bottom: a six-membered ring with one NH2 and one C=O. The phosphate at the top is attached to the CH2 carbon of the first sugar; the sugar at the bottom ends in a free OH on a ring carbon.\"",
+    "count": 1,
+    "note": "BI CH-C-013"
+   }
+  ],
+  "597188": [
+   {
+    "old": "Nicotinamide adenine dinucleotide is a coenzyme composed of two nucleotides, an adenosine diphosphate (ADP) and a second nucleotide in which the nitrogen base is nicotinamide provided by vitamin niacin. The two nucleotides are linked by diphosphate linkage,",
+    "new": "Nicotinamide adenine dinucleotide is a coenzyme composed of two nucleotides: adenosine monophosphate (AMP) and a second nucleotide in which the nitrogen base is nicotinamide, provided by the vitamin niacin. The two nucleotides are joined through their phosphates by a diphosphate linkage,",
+    "count": 1,
+    "note": "BI CH-C-014"
+   },
+   {
+    "old": "Flavin adenine dinucleotide is a coenzyme composed of two nucleotides, an adenosine diphosphate (ADP) and a second nucleotide which is riboflavin (vitamin B<sub>2</sub>). Riboflavin is composed of flavin and ribitol, which is a sugar alcohol. The two nucleotides are linked by an ester linkage between ribitol and diphosphate,",
+    "new": "Flavin adenine dinucleotide is a coenzyme composed of two nucleotides: adenosine monophosphate (AMP) and flavin mononucleotide (FMN), which is riboflavin (vitamin B<sub>2</sub>) carrying a phosphate. Riboflavin is composed of flavin and ribitol, which is a sugar alcohol. The two nucleotides are joined through their phosphates by a diphosphate linkage, and the ribitol is attached to it by an ester linkage,",
+    "count": 1,
+    "note": "BI CH-C-014"
+   },
+   {
+    "old": "happen rapidly, producing one to two million \\(\\ce{ATP's}\\) per second.",
+    "new": "happens rapidly and continuously.",
+    "count": 1,
+    "note": "BI CH-C-015"
+   },
+   {
+    "old": "transfer of phosphate (\\(\\ce{PO4^{3-}}\\) or \\(\\ce{Pi}\\)) group",
+    "new": "transfer of phosphate groups (inorganic phosphate, \\(\\ce{Pi}\\), is \\(\\ce{HPO4^{2-}}\\) at body pH)",
+    "count": 1,
+    "note": "BI CH-C-016"
+   },
+   {
+    "old": "splits one phosphate ( \\(\\ce{PO4^{3-}}\\) or \\(\\ce{Pi}\\))",
+    "new": "splits off one phosphate (\\(\\ce{Pi}\\), present as \\(\\ce{HPO4^{2-}}\\) at body pH)",
+    "count": 1,
+    "note": "BI CH-C-016"
+   },
+   {
+    "old": "alt=\"Pyruvate to Acetyl CoA. \"",
+    "new": "alt=\"Pyruvate to Acetyl CoA, catalyzed by pyruvate dehydrogenase. Pyruvate, CH3-C(=O)-COO minus (3 C), loses CO2 and is oxidized as NAD+ is reduced to NADH + H+; CoA-SH picks up the remaining acetyl group as a thioester, giving acetyl CoA, CH3-C(=O)-S-CoA (2 C).\"",
+    "count": 1,
+    "note": "BI CH-C-017"
+   },
+   {
+    "old": "but it contains only a small pool, roughly 50&ndash;250 g, of \\(\\ce{ATP}\\) at any moment.",
+    "new": "but it contains only a small pool of \\(\\ce{ATP}\\) (a few hundred grams at most) at any moment (Source: T&ouml;rnroth-Horsefield and Neutze, <a style=\"text-decoration:underline\" href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC2604989/\" rel=\"noopener\" target=\"_blank\">Opening and closing the metabolite gate</a>).",
+    "count": 1,
+    "note": "BI CL-C-053"
+   }
+  ],
+  "597192": [
+   {
+    "old": "alt=\"Pyruvate to Acetaldehyde. \"",
+    "new": "alt=\"Pyruvate to Acetaldehyde, catalyzed by pyruvate decarboxylase (yeast). Pyruvate, CH3-C(=O)-COO minus, loses CO2 to give acetaldehyde, CH3-CH=O; no NAD+ or NADH is used in this step.\"",
+    "count": 1,
+    "note": "BI CH-C-017"
+   },
+   {
+    "old": "alt=\"Acetaldehyde to Ethanol. \"",
+    "new": "alt=\"Acetaldehyde to Ethanol, catalyzed by alcohol dehydrogenase (yeast). NADH + H+ reduces acetaldehyde, CH3-CH=O, to ethanol, CH3-CH2-OH, and NAD+ is regenerated.\"",
+    "count": 1,
+    "note": "BI CH-C-017"
+   }
+  ],
+  "597199": [
+   {
+    "old": "release lactic acid for about 20 minutes afterward (the &ldquo;Stephan curve&rdquo;)",
+    "new": "release lactic acid for about 20&ndash;40 minutes afterward (the &ldquo;Stephan curve&rdquo;)",
+    "count": 1,
+    "note": "BI CH-C-019"
+   },
+   {
+    "old": "(b) Each exposure to sugar drops the plaque pH below 5.5 for about 20 minutes, the time it takes saliva to buffer and wash the acid away. Sipping all afternoon keeps the pH low <strong>continuously</strong>, so enamel is dissolving the whole time; five minutes of exposure costs one 20-minute acid attack.",
+    "new": "(b) Each exposure to sugar drops the plaque pH below 5.5 for about 20&ndash;40 minutes, the time it takes saliva to buffer and wash the acid away. Sipping all afternoon keeps the pH low <strong>continuously</strong>, so enamel is dissolving the whole time; five minutes of exposure costs only one acid attack.",
+    "count": 2,
+    "note": "BI CH-C-019"
+   }
+  ],
+  "597198": [
+   {
+    "old": "it is <strong>anabolic</strong>, about 90% in the liver, and runs",
+    "new": "it is <strong>anabolic</strong>, takes place mostly in the liver (the kidney takes a larger share in prolonged fasting), and runs",
+    "count": 1,
+    "note": "BI CH-C-020"
+   }
+  ],
+  "597202": [
+   {
+    "old": "<td>Hydrolysis, then phosphorylation (deconstructed)</td><td>The thioester bond is hydrolyzed and the energy released converts GDP to GTP</td>",
+    "new": "<td>Thioester cleavage by phosphate, then phosphate transfer (deconstructed)</td><td>Phosphate (P<sub>i</sub>), not water, splits the thioester bond, much like a hydrolysis; the energy released moves that phosphate onto GDP to make GTP</td>",
+    "count": 1,
+    "note": "BI CH-C-021"
+   },
+   {
+    "old": "because a \\(\\ce{2C's}\\) acetyl-\\(\\ce{CoA}\\) produced in the second stage of catabolism of foods reacts with a \\(\\ce{4C's}\\) oxaloacetate and produces \\(\\ce{6C's}\\)-citrate in the first reaction.",
+    "new": "because a two-carbon acetyl-\\(\\ce{CoA}\\) produced in the second stage of catabolism of foods reacts with a four-carbon oxaloacetate and produces six-carbon citrate in the first reaction.",
+    "count": 1,
+    "note": "BI CH-C-024"
+   }
+  ],
+  "597206": [
+   {
+    "old": "(b) hydrolysis then phosphorylation;",
+    "new": "(b) thioester cleavage by phosphate, then phosphorylation;",
+    "count": 1,
+    "note": "BI CH-C-021"
+   },
+   {
+    "old": "(4)&ndash;(b): the thioester is hydrolyzed and the energy released converts GDP to GTP.",
+    "new": "(4)&ndash;(b): phosphate (not water) splits the thioester, much like a hydrolysis, and the energy released converts GDP to GTP.",
+    "count": 2,
+    "note": "BI CH-C-021"
+   },
+   {
+    "old": "<div>energy-producing step; GDP + P<sub>i</sub> &rarr; GTP (= 1 ATP)</div>",
+    "new": "<div>Substrate-level phosphorylation: phosphate (not water) breaks the thioester bond, and the energy released makes GTP from GDP + P<sub>i</sub> (= 1 ATP). No NAD<sup>+</sup> or FAD is used; CoA&ndash;SH is released. Enzyme: succinyl CoA synthetase, a ligase.</div>",
+    "count": 2,
+    "note": "BI CH-C-022"
+   }
+  ],
+  "597205": [
+   {
+    "old": "Long story short, the range is 30&ndash;38 and 32 is the number to use here.",
+    "new": "The course value is 30&ndash;32 ATP per glucose (32 with the malate&ndash;aspartate shuttle); 36&ndash;38 is the older arithmetic.",
+    "count": 1,
+    "note": "BI CH-C-023"
+   }
+  ],
+  "597193": [
+   {
+    "old": "at the expense of two ATP's and converts to two glyceraldehyde-3-phosphate molecules having three \\(\\ce{C's}\\) each.",
+    "new": "at the expense of two ATP and converts to two glyceraldehyde-3-phosphate molecules having three carbons each.",
+    "count": 1,
+    "note": "BI CH-C-024"
+   },
+   {
+    "old": "in which four ATP's are produced",
+    "new": "in which four ATP are produced",
+    "count": 1,
+    "note": "BI CH-C-024"
+   },
+   {
+    "old": "plaque pH falls within 2&ndash;5 minutes of a sugar rinse, dips below the <strong>critical pH of about 5.5</strong> at which hydroxyapatite begins to dissolve (demineralization), and takes 20&ndash;40 minutes of salivary buffering to recover;",
+    "new": "plaque pH falls within minutes of a sugar rinse, dips below the <strong>critical pH of about 5.5</strong> at which hydroxyapatite begins to dissolve (demineralization), and recovers gradually as saliva clears and buffers the acid (Source: Dentalcare (Procter &amp; Gamble), <a style=\"text-decoration:underline\" href=\"https://www.dentalcare.com/en-us/ce-courses/ce713/stephan-curve\" rel=\"noopener\" target=\"_blank\">Caries Process, Prevention and Management: The Diet, Stephan Curve</a>);",
+    "count": 1,
+    "note": "BI CL-C-061"
+   }
+  ],
+  "597203": [
+   {
+    "old": "converts a \\(\\ce{6C's}\\) glucose molecule",
+    "new": "converts a six-carbon glucose molecule",
+    "count": 1,
+    "note": "BI CH-C-024"
+   },
+   {
+    "old": "\\(\\ce{GTP's}\\) later convert to \\(\\ce{ATP's}\\).",
+    "new": "The \\(\\ce{GTP}\\) is later converted to \\(\\ce{ATP}\\).",
+    "count": 1,
+    "note": "BI CH-C-024"
+   },
+   {
+    "old": "\\(\\ce{ATP's}\\)",
+    "new": "\\(\\ce{ATP}\\)",
+    "count": 6,
+    "note": "BI CH-C-024"
+   },
+   {
+    "old": "\\(\\ce{GTP's}\\)",
+    "new": "\\(\\ce{GTP}\\)",
+    "count": 3,
+    "note": "BI CH-C-024"
+   },
+   {
+    "old": "\\(\\ce{NADH's}\\)",
+    "new": "\\(\\ce{NADH}\\)",
+    "count": 5,
+    "note": "BI CH-C-024"
+   },
+   {
+    "old": "\\(\\ce{FADH2{'s}}\\)",
+    "new": "\\(\\ce{FADH2}\\)",
+    "count": 4,
+    "note": "BI CH-C-024"
+   },
+   {
+    "old": "involves a compromised blood supply to bone that cannot keep up with the oxygen demand of healing.",
+    "new": "is linked to a poor blood supply to bone (clearly after radiation, and as one proposed cause with the drugs) that cannot keep up with the oxygen demand of healing (Source: Omolehinwa and Akintoye, <a style=\"text-decoration:underline\" href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC4762602/\" rel=\"noopener\" target=\"_blank\">Chemical and Radiation Associated Jaw Lesions</a>).",
+    "count": 1,
+    "note": "BI CL-C-098"
+   }
+  ],
+  "597209": [
+   {
+    "old": "fragmented into two \\(\\ce{C's}\\) fragments",
+    "new": "fragmented into two-carbon fragments",
+    "count": 1,
+    "note": "BI CH-C-024"
+   },
+   {
+    "old": "with two \\(\\ce{C's}\\) less than",
+    "new": "with two fewer carbons than",
+    "count": 1,
+    "note": "BI CH-C-024"
+   },
+   {
+    "old": "from \\(\\alpha\\) and \\(\\beta\\) \\(\\ce{C's}\\) generating",
+    "new": "from the \\(\\alpha\\) and \\(\\beta\\) carbons, generating",
+    "count": 1,
+    "note": "BI CH-C-024"
+   },
+   {
+    "old": "a typical \\(\\ce{18C's}\\) saturated",
+    "new": "a typical 18-carbon saturated",
+    "count": 1,
+    "note": "BI CH-C-024"
+   },
+   {
+    "old": "If the starting fatty acid has \\(\\ce{nC's}\\), there",
+    "new": "If the starting fatty acid has \\(n\\) carbons, there",
+    "count": 1,
+    "note": "BI CH-C-024"
+   },
+   {
+    "old": "containing \\(\\ce{nC's}\\)",
+    "new": "containing \\(n\\) carbons",
+    "count": 3,
+    "note": "BI CH-C-024"
+   },
+   {
+    "old": "stearic acid has \\(\\ce{18C's}\\) and",
+    "new": "stearic acid has 18 carbons and",
+    "count": 1,
+    "note": "BI CH-C-024"
+   },
+   {
+    "old": "stearic acid contains \\(\\ce{18C's}\\) and",
+    "new": "stearic acid contains 18 carbons and",
+    "count": 1,
+    "note": "BI CH-C-024"
+   },
+   {
+    "old": "\\(\\ce{ATP's}~\\text{produced per fatty acid containing}~\\ce{nC's} =",
+    "new": "\\(\\ce{ATP}~\\text{produced per fatty acid containing}~n~\\text{carbons} =",
+    "count": 2,
+    "note": "BI CH-C-024"
+   },
+   {
+    "old": "~\\ce{ATP's}\\)",
+    "new": "~\\ce{ATP}\\)",
+    "count": 4,
+    "note": "BI CH-C-024"
+   },
+   {
+    "old": "an additional \\(\\ce{10ATP's}\\)",
+    "new": "an additional 10 \\(\\ce{ATP}\\)",
+    "count": 1,
+    "note": "BI CH-C-024"
+   },
+   {
+    "old": "glucose \\(\\ce{C's}\\) is higher than those of fatty acid \\(\\ce{C's}\\).",
+    "new": "glucose carbons is higher than that of fatty acid carbons.",
+    "count": 1,
+    "note": "BI CH-C-024"
+   },
+   {
+    "old": "\\(\\ce{ATP's}\\)",
+    "new": "\\(\\ce{ATP}\\)",
+    "count": 11,
+    "note": "BI CH-C-024"
+   },
+   {
+    "old": "alt=\"Glycerol to Glycerol 3-phosphate. \"",
+    "new": "alt=\"Glycerol to Glycerol 3-phosphate, catalyzed by glycerol kinase: ATP gives a phosphate group to the OH on an end carbon of glycerol, leaving ADP.\"",
+    "count": 1,
+    "note": "BI CH-C-026"
+   },
+   {
+    "old": "alt=\"Glycerol 3-phosphate to Dihydroxyacetone phosphate. \"",
+    "new": "alt=\"Glycerol 3-phosphate to Dihydroxyacetone phosphate, catalyzed by glycerol 3-phosphate dehydrogenase: the middle C-OH carbon is oxidized to a C=O as NAD+ is reduced to NADH + H+.\"",
+    "count": 1,
+    "note": "BI CH-C-026"
+   }
+  ],
+  "597208": [
+   {
+    "old": "alt=\"Glutamate to &alpha;-Ketoglutarate. \"",
+    "new": "alt=\"Glutamate to &alpha;-Ketoglutarate, catalyzed by glutamate dehydrogenase. Glutamate + NAD+ + H2O gives &alpha;-ketoglutarate + NH4+ + NADH + H+: the carbon that carried the NH3+ group becomes a C=O, and the nitrogen leaves as ammonium ion.\"",
+    "count": 1,
+    "note": "BI CH-C-026"
+   },
+   {
+    "old": "and some jobs require a master&rsquo;s degree (Source:",
+    "new": "and master&rsquo;s degree programs are also available (Source:",
+    "count": 1,
+    "note": "BI CL-C-124"
+   }
+  ],
+  "597213": [
+   {
+    "old": "One of the effects of acidosis is a decrease in the ability of hemoglobin to transport oxygen in the blood. ",
+    "new": "",
+    "count": 1,
+    "note": "BI CH-C-027"
+   },
+   {
+    "old": "The lowered oxygen supply and dehydration lead to depression;",
+    "new": "Acidosis and dehydration also depress the central nervous system;",
+    "count": 1,
+    "note": "BI CH-C-027"
+   },
+   {
+    "old": "<td><strong>Hydrogenation</strong> (reduction)</td>",
+    "new": "<td><strong>Reduction</strong> ([H] added to the C=O)</td>",
+    "count": 1,
+    "note": "BI CH-C-028"
+   },
+   {
+    "old": "ketone bodies supply about 70% of its energy.",
+    "new": "ketone bodies supply about 60% (by some estimates up to 70%) of its energy (Source: Jensen and others, <a style=\"text-decoration:underline\" href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC7699472/\" rel=\"noopener\" target=\"_blank\">Effects of Ketone Bodies on Brain Metabolism and Function in Neurodegenerative Diseases</a>).",
+    "count": 1,
+    "note": "BI CL-C-115"
+   },
+   {
+    "old": "A typical value is about 12, and DKA is diagnosed with a gap above about 10 to 12 (each lab sets its own normal range).",
+    "new": "A typical value is about 12; in DKA the gap is usually above about 10 to 12 (each lab sets its own normal range), although DKA is now diagnosed mainly from blood ketones, pH and bicarbonate.",
+    "count": 1,
+    "note": "BI CL-C-120"
+   }
+  ],
+  "597214": [
+   {
+    "old": "<strong>Hydrogenation</strong> (reduction) of the",
+    "new": "<strong>Reduction</strong> of the",
+    "count": 2,
+    "note": "BI CH-C-028"
+   }
+  ],
+  "597218": [
+   {
+    "old": "(b) <strong>Hydrogenation</strong>, that is, a reduction:",
+    "new": "(b) <strong>Reduction</strong>:",
+    "count": 1,
+    "note": "BI CH-C-028"
+   }
+  ],
+  "597211": [
+   {
+    "old": "starts from acetyl CoA (Section 15.10);",
+    "new": "starts from acetyl CoA (see the hub table in Section 15.10 and Figure 14.1.2);",
+    "count": 1,
+    "note": "BI CH-C-029"
+   },
+   {
+    "old": "A fasting lipid panel reports total cholesterol, <strong>LDL</strong>, <strong>HDL</strong>, and <strong>triglycerides</strong> (the clinical word for triacylglycerols). The &ldquo;fasting&rdquo; matters because of this section&rsquo;s chemistry: after a meal",
+    "new": "A lipid panel reports total cholesterol, <strong>LDL</strong>, <strong>HDL</strong>, and <strong>triglycerides</strong> (the clinical word for triacylglycerols). Most routine panels can now be drawn without fasting, but a fasting sample may be ordered when triglycerides are high, because of this section&rsquo;s chemistry: after a meal",
+    "count": 1,
+    "note": "BI CH-B-406"
+   }
+  ],
+  "597210": [
+   {
+    "old": "On exams, use this figure for the cost of getting rid of nitrogen:",
+    "new": "On exams, use this value for the cost of getting rid of nitrogen:",
+    "count": 1,
+    "note": "BI CH-C-030"
+   }
+  ],
+  "597215": [
+   {
+    "old": "A patient recovering from a long illness or major surgery is in positive nitrogen balance and heals well;",
+    "new": "A patient who is eating well and regaining strength after a long illness or major surgery is in positive nitrogen balance and heals well;",
+    "count": 1,
+    "note": "BI CH-C-031"
+   },
+   {
+    "old": "Proteins supply only about <strong>10% of the body&rsquo;s energy</strong>;",
+    "new": "Proteins supply only about <strong>10 to 15% of the body&rsquo;s energy</strong> (U.S. adults get about 15% of their Calories from protein) (Source: CDC National Center for Health Statistics, <a style=\"text-decoration:underline\" href=\"https://www.cdc.gov/nchs/products/databriefs/db573.htm\" rel=\"noopener\" target=\"_blank\">Protein Consumption Among Youth and Adults: United States, August 2021&ndash;August 2023</a>);",
+    "count": 1,
+    "note": "BI CL-C-121"
+   }
+  ],
+  "597219": [
+   {
+    "old": "<strong>Acetone</strong> is volatile and cannot be metabolized, so it leaves in the breath,",
+    "new": "<strong>Acetone</strong> is volatile, and much of it leaves in the breath,",
+    "count": 2,
+    "note": "BI CH-C-032"
+   }
+  ],
+  "488231": [
+   {
+    "old": "<li>pi, 10.2</li>",
+    "new": "<li>pI (isoelectric point), 10.2</li>",
+    "count": 1,
+    "note": "BI CH-C-033"
+   },
+   {
+    "old": "<li>ubiquinone, 14.2</li>",
+    "new": "<li>ubiquinone, 14.4</li>",
+    "count": 1,
+    "note": "BI CH-C-033"
+   },
+   {
+    "old": "<li>essential amino acids, 10.1</li>",
+    "new": "<li>essential amino acids, 10.1, 15.11</li>",
+    "count": 1,
+    "note": "BI CH-C-033"
+   }
+  ],
+  "597244": [
+   {
+    "old": "<strong>New: Rosa&rsquo;s Case Files.</strong>",
+    "new": "<strong>Rosa&rsquo;s Case Files.</strong>",
+    "count": 1,
+    "note": "BI CH-C-035"
+   }
+  ],
+  "597245": [
+   {
+    "old": "<strong>New: Rosa&rsquo;s Case Files.</strong>",
+    "new": "<strong>Rosa&rsquo;s Case Files.</strong>",
+    "count": 1,
+    "note": "BI CH-C-035"
+   }
+  ],
+  "597049": [
+   {
+    "old": "Pharmacists explain these mechanisms to patients every day.",
+    "new": "Pharmacists counsel patients every day on how to take these drugs safely and which side effects and interactions to watch for (Source: U.S. Bureau of Labor Statistics, <a style=\"text-decoration:underline\" href=\"https://www.bls.gov/ooh/healthcare/pharmacists.htm\" rel=\"noopener\" target=\"_blank\">Occupational Outlook Handbook: Pharmacists</a>).",
+    "count": 1,
+    "note": "BI CL-C-003"
+   }
+  ],
+  "597169": [
+   {
+    "old": "And a patient on <strong>warfarin</strong>, which blocks the recycling of vitamin K (Section 11.5) and so slows clotting, needs monitoring before any procedure that will bleed.",
+    "new": "And for a patient on <strong>warfarin</strong>, which blocks the recycling of vitamin K (Section 11.5) and so slows clotting, the clinician reviews a recent INR (a clotting test) and, if needed, consults the physician before a procedure that will bleed; the warfarin dose usually is not changed (Source: American Dental Association, <a style=\"text-decoration:underline\" href=\"https://www.ada.org/resources/ada-library/oral-health-topics/oral-anticoagulant-and-antiplatelet-medications-and-dental-procedures\" rel=\"noopener\" target=\"_blank\">Oral Anticoagulant and Antiplatelet Medications and Dental Procedures</a>).",
+    "count": 1,
+    "note": "BI CL-C-019"
+   }
+  ],
+  "597172": [
+   {
+    "old": "held near 4&ndash;6 mmol/L (about 70&ndash;110 mg/dL)",
+    "new": "held near 4&ndash;5.5 mmol/L (about 70&ndash;100 mg/dL)",
+    "count": 1,
+    "note": "BI CL-C-026"
+   },
+   {
+    "old": "That is one reason the dose of epinephrine-containing anesthetic is limited in patients with poorly controlled diabetes or heart disease.",
+    "new": "That is one reason many dental references advise limiting epinephrine-containing anesthetic in patients with poorly controlled diabetes. Epinephrine also speeds the heart and raises blood pressure, so the smallest effective dose is used in patients with heart disease (Source: DailyMed, <a style=\"text-decoration:underline\" href=\"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1ca96c77-d983-496b-84a6-54709e80f532\" rel=\"noopener\" target=\"_blank\">Lidocaine HCl and Epinephrine Injection label</a>).",
+    "count": 1,
+    "note": "BI CL-C-029"
+   }
+  ],
+  "597177": [
+   {
+    "old": "so with the cell's repair enzymes the final error rate is only about 1 in 10 billion nucleotides.",
+    "new": "so with the cell's repair enzymes the final error rate is less than about 1 in a billion nucleotides (Source: McCulloch and Kunkel, <a style=\"text-decoration:underline\" href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC3639319/\" rel=\"noopener\" target=\"_blank\">The fidelity of DNA synthesis by eukaryotic replicative and translesion synthesis polymerases</a>).",
+    "count": 1,
+    "note": "BI CL-C-036"
+   }
+  ],
+  "597180": [
+   {
+    "old": "(by replication errors that escape proofreading and repair, about 1 in every 10 billion nucleotides copied)",
+    "new": "(by replication errors that escape proofreading and repair, fewer than 1 in every billion nucleotides copied)",
+    "count": 1,
+    "note": "BI CL-C-036"
+   },
+   {
+    "old": "leads to a regression in development, dementia, paralysis, and blindness, with death usually occurring by about age four.",
+    "new": "leads to a regression in development, dementia, paralysis, and blindness; in its most common (infantile) form, death usually occurs by about age four or five.",
+    "count": 1,
+    "note": "BI CL-C-042"
+   },
+   {
+    "old": "which is why crops such as Valley almonds and pistachios are screened for it.",
+    "new": "which is why Valley pistachios must be sampled and tested for it before they are shipped (Source: USDA Agricultural Marketing Service, <a style=\"text-decoration:underline\" href=\"https://www.federalregister.gov/documents/2014/07/03/2014-15596/pistachios-grown-in-california-arizona-and-new-mexico-modification-of-aflatoxin-regulations\" rel=\"noopener\" target=\"_blank\">Pistachios Grown in California, Arizona, and New Mexico; Modification of Aflatoxin Regulations</a>).",
+    "count": 1,
+    "note": "BI CL-C-045"
+   }
+  ],
+  "597183": [
+   {
+    "old": "Its error rate is roughly one mistake per 10,000 to 100,000 bases, thousands of times higher than DNA replication with proofreading and repair. A flu genome is about 13,500 bases, so nearly every new virus particle carries a mutation somewhere.",
+    "new": "Its error rate is roughly one mistake per 5,000 to 100,000 bases, thousands of times higher than DNA replication with proofreading and repair (Source: Pauly, Procario and Lauring, <a style=\"text-decoration:underline\" href=\"https://elifesciences.org/articles/26437\" rel=\"noopener\" target=\"_blank\">A novel twelve class fluctuation test reveals higher than expected mutation rates for influenza A viruses</a>, <em>eLife</em>, 2017). A flu genome is about 13,500 bases, so many new virus particles carry a mutation somewhere.",
+    "count": 1,
+    "note": "BI CL-C-037"
+   },
+   {
+    "old": "(each subunit is roughly 65% rRNA and 35% protein)",
+    "new": "(in our ribosomes a little over half the mass is rRNA; in bacteria about two-thirds)",
+    "count": 1,
+    "note": "BI CL-C-039"
+   },
+   {
+    "old": "makes up about two-thirds of the ribosome,",
+    "new": "makes up about half (in our cells) to two-thirds (in bacteria) of the ribosome&rsquo;s mass,",
+    "count": 1,
+    "note": "BI CL-C-039"
+   }
+  ],
+  "597182": [
+   {
+    "old": "representing only about 1.5% of the human genome.",
+    "new": "representing less than 2% of the human genome.",
+    "count": 1,
+    "note": "BI CL-C-049"
+   }
+  ],
+  "597194": [
+   {
+    "old": "pushes the liver toward lipogenesis; a rising triglyceride on a lipid panel is often the first lab sign.",
+    "new": "pushes the liver toward lipogenesis and can raise blood triglycerides (Source: ter Horst and Serlie, <a style=\"text-decoration:underline\" href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC5622741/\" rel=\"noopener\" target=\"_blank\">Fructose Consumption, Lipogenesis, and Non-Alcoholic Fatty Liver Disease</a>).",
+    "count": 1,
+    "note": "BI CL-C-062"
+   }
+  ],
+  "597196": [
+   {
+    "old": "when muscle and liver glycogen run out near 30&ndash;35 km,",
+    "new": "when muscle and liver glycogen run low, often around the 30-km (20-mile) mark, though the point varies with pace and fitness (Source: Rapoport, <a style=\"text-decoration:underline\" href=\"https://dspace.mit.edu/handle/1721.1/64437\" rel=\"noopener\" target=\"_blank\">Metabolic Factors Limiting Performance in Marathon Runners</a>),",
+    "count": 1,
+    "note": "BI CL-C-064"
+   }
+  ],
+  "597197": [
+   {
+    "old": "In prolonged fasting the <strong>kidney cortex</strong> takes on a growing share, up to about 40% after several days.",
+    "new": "In prolonged fasting the <strong>kidney cortex</strong> takes on a growing share of glucose production (Source: Gerich and others, <a style=\"text-decoration:underline\" href=\"https://doi.org/10.2337/diacare.24.2.382\" rel=\"noopener\" target=\"_blank\">Renal Gluconeogenesis: Its Importance in Human Glucose Homeostasis</a>).",
+    "count": 1,
+    "note": "BI CL-C-066"
+   },
+   {
+    "old": "because the drug only restrains the liver's glucose output rather than forcing glucose into cells.",
+    "new": "because the drug does not make the pancreas release more insulin; it mainly restrains the liver's glucose output.",
+    "count": 1,
+    "note": "BI CL-C-069"
+   },
+   {
+    "old": "Metformin is the first-line drug for type 2 diabetes, and Rosa takes it.",
+    "new": "Metformin has long been the usual first drug for type 2 diabetes (current American Diabetes Association guidance chooses the first drug for each patient), and Rosa takes it.",
+    "count": 1,
+    "note": "BI CL-C-070"
+   }
+  ],
+  "597195": [
+   {
+    "old": "a blood glucose of 140&ndash;200 mg/dL or more in a patient who has never had diabetes.",
+    "new": "a blood glucose above 140 mg/dL in a hospitalized patient who has never had diabetes (Source: American Diabetes Association, <a style=\"text-decoration:underline\" href=\"https://doi.org/10.2337/dc26-S016\" rel=\"noopener\" target=\"_blank\">Diabetes Care in the Hospital: Standards of Care in Diabetes&mdash;2026</a>).",
+    "count": 1,
+    "note": "BI CL-C-073"
+   },
+   {
+    "old": "A patient who is <strong>NPO</strong> (nothing by mouth) still has insulin on board, which is why a dextrose IV such as <strong>D5W</strong> (5% dextrose in water) often runs alongside it: the insulin would otherwise drive glucose too low.",
+    "new": "A patient who is <strong>NPO</strong> (nothing by mouth) but still receiving insulin, especially an IV insulin infusion, may need a dextrose IV fluid such as <strong>D5W</strong> (5% dextrose in water) so the insulin does not drive glucose too low.",
+    "count": 1,
+    "note": "BI CL-C-077"
+   }
+  ],
+  "597052": [
+   {
+    "old": "Respiratory therapists treat hypoxia and carbon monoxide or cyanide exposure, problems that live in this chapter&rsquo;s mitochondria.",
+    "new": "Respiratory therapists care for patients who have trouble breathing and give the oxygen that patients with hypoxia or carbon monoxide poisoning need, problems that live in this chapter&rsquo;s mitochondria (Source: U.S. Bureau of Labor Statistics, <a style=\"text-decoration:underline\" href=\"https://www.bls.gov/ooh/healthcare/respiratory-therapists.htm\" rel=\"noopener\" target=\"_blank\">Occupational Outlook Handbook: Respiratory Therapists</a>).",
+    "count": 1,
+    "note": "BI CL-C-084"
+   }
+  ],
+  "597053": [
+   {
+    "old": "Blood urea nitrogen (BUN), ketones and electrolytes are numbers they watch every treatment.",
+    "new": "They check each patient before, during and after every treatment and review regular lab results such as blood urea nitrogen (BUN) and potassium.",
+    "count": 1,
+    "note": "BI CL-C-103"
+   }
+  ],
+  "597212": [
+   {
+    "old": "The same adult carries about 11 to 12 kg of TAG, close to <strong>100,000 kcal</strong>,",
+    "new": "The same adult carries roughly 11 to 15 kg of TAG, on the order of <strong>100,000 kcal</strong> or more,",
+    "count": 1,
+    "note": "BI CL-C-107"
+   }
+  ],
+  "597207": [
+   {
+    "old": "8- and 10-carbon fatty acids are small enough to enter the matrix without the shuttle, so they can be activated and oxidized inside.",
+    "new": "in the liver, 8- and 10-carbon fatty acids can enter the matrix without the shuttle, so they can be activated and oxidized (and turned into ketone bodies) inside (Source: Pereyra and others, <a style=\"text-decoration:underline\" href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC10642992/\" rel=\"noopener\" target=\"_blank\">Medium-chain fatty acid oxidation is independent of l-carnitine in liver and kidney but not in heart and skeletal muscle</a>).",
+    "count": 1,
+    "note": "BI CL-C-111"
+   }
+  ],
+  "597216": [
+   {
+    "old": "often have more calculus but, paradoxically, fewer caries.",
+    "new": "often have more calculus and, in some studies, fewer caries.",
+    "count": 1,
+    "note": "BI CL-C-130"
+   },
+   {
+    "old": "and clear lidocaine or articaine more slowly; the dentist may limit the dose.",
+    "new": "and clear lidocaine more slowly (articaine is mostly broken down in the blood); the dentist may limit the dose (Source: Becker and Reed, <a style=\"text-decoration:underline\" href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC3403589/\" rel=\"noopener\" target=\"_blank\">Local Anesthetics: Review of Pharmacological Considerations</a>).",
+    "count": 1,
+    "note": "BI CL-C-130"
+   }
+  ],
+  "597217": [
+   {
+    "old": "xylitol-sweetened products are the alternative (Section 13.5).",
+    "new": "a xylitol-sweetened product without aspartame (no phenylalanine warning on the label) is an alternative (Section 13.5).",
+    "count": 1,
+    "note": "BI CL-C-131"
+   }
+  ]
+ }
+}

@@ -1,0 +1,576 @@
+{
+ "edits": [
+  {
+   "id": "CH-A-002",
+   "page": "597055",
+   "old": "Compounds that are composed of only non-metals or semi-metals with non-metals will display covalent bonding and will be classified as molecular compounds.",
+   "new": "Compounds made only of nonmetals (or semimetals with nonmetals) are usually covalent, molecular compounds. The main exception in this course is a salt of the ammonium ion, NH<sub>4</sub><sup>+</sup>, such as NH<sub>4</sub>Cl, which is ionic.",
+   "count": 1,
+   "note": "Add the ammonium-salt exception to the nonmetals rule"
+  },
+  {
+   "id": "CH-A-002",
+   "page": "597058",
+   "old": "<td data-th=\"Molecular Compounds\">Nonmetals only</td>",
+   "new": "<td data-th=\"Molecular Compounds\">Nonmetals only (except ammonium salts such as NH<sub>4</sub>Cl, which are ionic)</td>",
+   "count": 1,
+   "note": "Same rule in Table 1.5.2: note the ammonium exception"
+  },
+  {
+   "id": "CH-A-003",
+   "page": "597055",
+   "old": "are usually poor conductors because they do not form ions in water.",
+   "new": "are usually poor conductors because most of them do not form ions in water (acids such as HCl and acetic acid are the exception: they ionize in water, Chapter 6).",
+   "count": 1,
+   "note": "Molecular acids ionize; soften the rule"
+  },
+  {
+   "id": "CH-A-004",
+   "page": "597060",
+   "old": "The structural formulas in Table 1 represent the linear conformation of n-alkanes which is the most stable conformation.",
+   "new": "The structural formulas in Table 1 show each n-alkane as one unbranched chain. (A real chain zigzags, because each carbon is tetrahedral, and rotation about its single bonds changes its shape but not the compound.)",
+   "count": 1,
+   "note": "Drop 'linear ... most stable conformation'; figure left as is (trimming it is the author's call)"
+  },
+  {
+   "id": "CH-A-005",
+   "page": "597060",
+   "old": "<span style=\"font-size:17.6px;\">methylethylamine</span>",
+   "new": "<span style=\"font-size:17.6px;\">ethylmethylamine (CH<sub>3</sub>CH<sub>2</sub>NHCH<sub>3</sub>)</span>",
+   "count": 1,
+   "note": "Alkyl groups in alphabetical order"
+  },
+  {
+   "id": "CH-A-007",
+   "page": "597062",
+   "old": "<li><strong>Nursing &ndash; why some drugs are injected and others are swallowed:</strong>",
+   "new": "<li><strong>Nursing &ndash; why polarity matters for drugs:</strong>",
+   "count": 1,
+   "note": "Heading promised an explanation the bullet never gave"
+  },
+  {
+   "id": "CH-A-007",
+   "page": "597062",
+   "old": "that hydrogen bond with water. The IMF reasoning in this chapter is the same reasoning behind instructions like &quot;take with food&quot; or &quot;dissolve in water.&quot;</li>",
+   "new": "that hydrogen bond with water. A drug too polar to cross the gut wall may have to be injected instead of swallowed.</li>",
+   "count": 1,
+   "note": "Replace the 'take with food' sentence (not an IMF effect)"
+  },
+  {
+   "id": "CH-A-008",
+   "page": "597062",
+   "old": "so water molecules surround it readily. Polar dissolves polar: like dissolves like.</div>",
+   "new": "so water molecules surround it readily. Polar dissolves polar: like dissolves like. In the tablet it is metformin hydrochloride, an ionic salt, which dissolves even more readily.</div>",
+   "count": 2,
+   "note": "Mention the salt form (inline answer and answer key)"
+  },
+  {
+   "id": "CH-A-011",
+   "page": "597066",
+   "old": "Hydrocarbons with only carbon-to-carbon single bonds (C&ndash;C) and existing as a continuous chain of carbon atoms also bonded to hydrogen atoms are called alkanes (or saturated hydrocarbons).",
+   "new": "Hydrocarbons with only carbon-to-carbon single bonds (C&ndash;C), whether the chain is straight or branched, are called alkanes (or saturated hydrocarbons).",
+   "count": 1,
+   "note": "Definition must include branched alkanes"
+  },
+  {
+   "id": "CH-A-012",
+   "page": "597074",
+   "old": "such as cyclohexane.</td><td><a href=\"/@go/page/597066\">2.2</a></td>",
+   "new": "such as cyclohexane.</td><td><a href=\"/@go/page/597073\">2.9</a></td>",
+   "count": 1,
+   "note": "Key Terms: cycloalkanes are taught in 2.9"
+  },
+  {
+   "id": "CH-A-013",
+   "page": "597075",
+   "old": "(a C&equiv;O triple bond with a lone pair on each atom, Chapter 1)",
+   "new": "(a C&equiv;O triple bond with a lone pair on each atom, so carbon carries a &minus;1 and oxygen a +1 formal charge, Chapter 1)",
+   "count": 2,
+   "note": "State the formal charges (inline answer and answer key)"
+  },
+  {
+   "id": "CH-A-017",
+   "page": "597087",
+   "old": "Addition and elimination are the same reaction run in opposite directions.",
+   "new": "Here the elimination happens to lead back to the alkene you started with. That is not guaranteed: addition and elimination are reverse reaction types, but they do not always retrace the same path (Section 3.4).",
+   "count": 2,
+   "note": "Match 3.4 (inline answer and answer key)"
+  },
+  {
+   "id": "CH-A-019",
+   "page": "597092",
+   "old": "Its electron-group geometry is tetrahedral, its molecular geometry is <strong>bent</strong>, and the C&ndash;O&ndash;H (or C&ndash;O&ndash;C) angle is about 109.5&deg;.",
+   "new": "Its electron-group geometry is tetrahedral and its molecular geometry is <strong>bent</strong>. As in water (about 105&deg;), the two lone pairs squeeze the angle, but the larger carbon groups push it back open, so the C&ndash;O&ndash;H (or C&ndash;O&ndash;C) angle is close to 109.5&deg;.",
+   "count": 1,
+   "note": "Reconcile with water ~105 deg convention; real C-O-H ~108-109, C-O-C ~110-112"
+  },
+  {
+   "id": "CH-A-019",
+   "page": "597100",
+   "old": "The oxygen is bent (about 109.5&deg;), so all four families are polar.",
+   "new": "The oxygen is bent, like the O in water (angle close to 109.5&deg;), so all four families are polar.",
+   "count": 1,
+   "note": "Same fix in Chapter Guide summary"
+  },
+  {
+   "id": "CH-A-020",
+   "page": "597093",
+   "old": "Ethanol is believed to act on nerve cell membranes, causing a diminution in speech, thought, cognition, and judgment.",
+   "new": "Ethanol acts on receptor proteins in nerve-cell membranes, slowing speech, thought, cognition, and judgment.",
+   "count": 1,
+   "note": "Replace outdated membrane-fluidity idea"
+  },
+  {
+   "id": "CH-A-022",
+   "page": "597095",
+   "old": "so they are <em>noncariogenic</em> (do not cause <em>dental caries</em>, tooth decay).",
+   "new": "so they are <em>low-</em> or <em>noncariogenic</em> (cause little or no <em>dental caries</em>, tooth decay).",
+   "count": 1,
+   "note": "Sorbitol is low-cariogenic, not noncariogenic; 'cannot ferment' part was already fixed. Also covers CL-A-031"
+  },
+  {
+   "id": "CH-A-022",
+   "page": "597100",
+   "old": "xylitol and sorbitol are noncariogenic sugar alcohols,",
+   "new": "xylitol and sorbitol are sugar alcohols that cause little or no tooth decay,",
+   "count": 1,
+   "note": "Same fix in 4.11 Health Career Connection"
+  },
+  {
+   "id": "CH-A-024",
+   "page": "597099",
+   "old": "whose SH group is the one most often found in an enzyme's active site.",
+   "new": "whose SH group does the chemistry in the active sites of many enzymes.",
+   "count": 1,
+   "note": "Remove overstatement"
+  },
+  {
+   "id": "CH-A-025",
+   "page": "597099",
+   "old": "regenerating phenol, which is only slightly soluble and separates out:",
+   "new": "regenerating phenol, which is far less soluble than its salt, so it clouds the solution or separates as an oily layer:",
+   "count": 2,
+   "note": "Consistent with 'moderately soluble' in body (inline answer and answer key)"
+  },
+  {
+   "id": "CH-A-026",
+   "page": "597100",
+   "old": "it oxidizes to a ketone.</td><td><a href=\"/@go/page/597094\">4.5</a></td>",
+   "new": "it oxidizes to a ketone.</td><td><a href=\"/@go/page/597091\">4.2</a></td>",
+   "count": 1,
+   "note": "Key Terms: secondary alcohol defined in 4.2"
+  },
+  {
+   "id": "CH-A-026",
+   "page": "597100",
+   "old": "it is not oxidized.</td><td><a href=\"/@go/page/597094\">4.5</a></td>",
+   "new": "it is not oxidized.</td><td><a href=\"/@go/page/597091\">4.2</a></td>",
+   "count": 1,
+   "note": "Key Terms: tertiary alcohol defined in 4.2"
+  },
+  {
+   "id": "CH-A-027",
+   "page": "597101",
+   "old": "never the ketone, and hydration of 1-butene does not produce it in any case.",
+   "new": "never the ketone, and hydration of 1-butene gives it only as a minor product.",
+   "count": 2,
+   "note": "Anti-Markovnikov product is minor, not absent (inline answer and answer key)"
+  },
+  {
+   "id": "CH-A-029",
+   "page": "597104",
+   "old": "Acetals are stable in base and in neutral water, so they survive the small intestine's near-neutral pH until an enzyme does the hydrolysis instead of acid.",
+   "new": "Acetals are stable in base and in neutral water. In the body, enzymes (not acid) hydrolyze the acetal links of starch and sugars, mostly in the near-neutral small intestine.",
+   "count": 1,
+   "note": "Digestion of acetal links is enzymatic"
+  },
+  {
+   "id": "CH-A-030",
+   "page": "597104",
+   "old": "for now, make sure you can spot the hemiacetal carbon in a ring.</p>\n",
+   "new": "for now, make sure you can spot the hemiacetal carbon in a ring.</p>\n\n<div class=\"box-exercise\">\n<p class=\"boxtitle\">Exercise 1</p>\n<p>Each molecule below is a six-membered ring that contains one oxygen. Classify each as a <strong>cyclic hemiacetal</strong>, a <strong>cyclic acetal</strong> or <strong>just a ring ether</strong>. For any hemiacetal, name the open-chain compound it comes from.</p>\n<p>(a) The ring carbon next to the ring O carries an &ndash;OH.<br />(b) The ring carbon next to the ring O carries an &ndash;OCH<sub>3</sub>.<br />(c) The ring carbon next to the ring O carries only H atoms. An &ndash;OH sits on a different ring carbon, two carbons away from the O.</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>Find the ring carbon bonded to the ring oxygen and ask what else that carbon holds. (a) That carbon has two single-bonded oxygens: the ring O and an OH. It is a <strong>cyclic hemiacetal</strong>. Opened up, it is 5-hydroxypentanal. (b) That carbon again has two single-bonded oxygens, but neither has an H. It is a <strong>cyclic acetal</strong>, made when the hemiacetal in (a) reacts with methanol. (c) No carbon holds two oxygens, so there is no &ldquo;goggle-eyed&rdquo; carbon. The ring O is <strong>just an ether</strong>, and the OH is an ordinary alcohol on a different carbon. <em>If you called (c) a hemiacetal,</em> you found an O and an OH in the same molecule. They must be on the <strong>same carbon</strong>. This is the check you will use on every sugar ring in Chapter 8.</div></details></div>\n</div>\n",
+   "count": 1,
+   "note": "Add the drafted transfer exercise (Chapter 5 bridge 1) after the cyclic-hemiacetal paragraph"
+  },
+  {
+   "id": "CH-A-030",
+   "page": "597104",
+   "old": "(no name is sent).</p></div>\n\n\n<style type=\"text/css\">/*<![CDATA[*/@media print { .hideprint.dd-vid",
+   "new": "(no name is sent).</p></div>\n<div class=\"showprint answer-key\"><div class=\"mt-section\"><h2 class=\"editable\">Answers</h2>\n<div class=\"answer-key-item\"><p style=\"page-break-after:avoid;break-after:avoid\"><strong>Exercise 1</strong></p><div>Find the ring carbon bonded to the ring oxygen and ask what else that carbon holds. (a) That carbon has two single-bonded oxygens: the ring O and an OH. It is a <strong>cyclic hemiacetal</strong>. Opened up, it is 5-hydroxypentanal. (b) That carbon again has two single-bonded oxygens, but neither has an H. It is a <strong>cyclic acetal</strong>, made when the hemiacetal in (a) reacts with methanol. (c) No carbon holds two oxygens, so there is no &ldquo;goggle-eyed&rdquo; carbon. The ring O is <strong>just an ether</strong>, and the OH is an ordinary alcohol on a different carbon. <em>If you called (c) a hemiacetal,</em> you found an O and an OH in the same molecule. They must be on the <strong>same carbon</strong>. This is the check you will use on every sugar ring in Chapter 8.</div></div>\n</div></div>\n\n\n<style type=\"text/css\">/*<![CDATA[*/@media print { .hideprint.dd-vid",
+   "count": 1,
+   "note": "Print answer key for the new exercise (same markup as 4.10)"
+  },
+  {
+   "id": "CH-A-032",
+   "page": "597105",
+   "old": "Do not confuse reduction with hydrogenation. Hydrogenation (<a href=\"/@go/page/597081\">Section 3.4</a>) is H<sub>2</sub> with a metal catalyst (Ni, Pd or Pt) adding across a C=C; reduction ([H]) turns a C=O into C&ndash;OH.",
+   "new": "Keep the two notations apart. Hydrogenation (<a href=\"/@go/page/597081\">Section 3.4</a>) is H<sub>2</sub> with a metal catalyst (Ni, Pd or Pt) adding across a C=C; when a C=O becomes C&ndash;OH, this course writes [H]. Both are reductions.",
+   "count": 1,
+   "note": "Hydrogenation is a reduction; fix the contradictory warning"
+  },
+  {
+   "id": "CH-A-035",
+   "page": "597108",
+   "old": "(b) Reduction (adding H<sub>2</sub> across the C=O) gives back",
+   "new": "(b) Reduction with [H] (two H atoms added across the C=O) gives back",
+   "count": 2,
+   "note": "Carbonyl reduction is written [H] (inline answer and answer key)"
+  },
+  {
+   "id": "CH-A-036",
+   "page": "597059",
+   "old": "alt=\"Line structure of acetaminophen: a benzene ring with an OH group on one carbon and an NH-C(=O)-CH3 amide group on the opposite carbon\"",
+   "new": "alt=\"Line structure of acetaminophen: a benzene ring; one ring carbon carries an O bonded to an H, and the opposite ring carbon carries an NH bonded to a C(=O)CH3 unit\"",
+   "count": 1,
+   "note": "Question alt text must not give the name or class"
+  },
+  {
+   "id": "CH-A-036",
+   "page": "597069",
+   "old": "alt=\"Condensed formula CH3CHCH2CH2CH3 with a CH3 branch drawn below the second carbon (2-methylpentane).\"",
+   "new": "alt=\"Condensed formula CH3CHCH2CH2CH3 with a CH3 branch drawn below the second carbon.\"",
+   "count": 1,
+   "note": "Question alt text must not give the name or class"
+  },
+  {
+   "id": "CH-A-036",
+   "page": "597069",
+   "old": "alt=\"Condensed formula CH3CHCH2CH2CHCH3 with CH3 branches drawn below the second and fifth carbons (2,5-dimethylhexane).\"",
+   "new": "alt=\"Condensed formula CH3CHCH2CH2CHCH3 with CH3 branches drawn below the second and fifth carbons.\"",
+   "count": 1,
+   "note": "Question alt text must not give the name or class"
+  },
+  {
+   "id": "CH-A-036",
+   "page": "597069",
+   "old": "alt=\"Condensed formula CH3CH2CH2CCH2CH2CH2CH3 with a CH2CH3 group drawn above and a CH3 group below the fourth carbon (4-ethyl-4-methyloctane).\"",
+   "new": "alt=\"Condensed formula CH3CH2CH2CCH2CH2CH2CH3 with a CH2CH3 group drawn above and a CH3 group below the fourth carbon.\"",
+   "count": 1,
+   "note": "Question alt text must not give the name or class"
+  },
+  {
+   "id": "CH-A-036",
+   "page": "597072",
+   "old": "alt=\"Condensed formula CH3CHCH2CH2CH3 with Br attached below the second carbon (2-bromopentane).\"",
+   "new": "alt=\"Condensed formula CH3CHCH2CH2CH3 with Br attached below the second carbon.\"",
+   "count": 1,
+   "note": "Question alt text must not give the name or class"
+  },
+  {
+   "id": "CH-A-036",
+   "page": "597072",
+   "old": "alt=\"Condensed formula CH3CHCH2CHCH2CH3 with CH3 below the second carbon and Br below the fourth carbon (4-bromo-2-methylhexane).\"",
+   "new": "alt=\"Condensed formula CH3CHCH2CHCH2CH3 with CH3 below the second carbon and Br below the fourth carbon.\"",
+   "count": 1,
+   "note": "Question alt text must not give the name or class"
+  },
+  {
+   "id": "CH-A-036",
+   "page": "597085",
+   "old": "alt=\"A benzene ring (hexagon with inscribed circle) bearing a Cl: chlorobenzene.\"",
+   "new": "alt=\"A six-carbon ring drawn as a hexagon with a circle inside, bearing a Cl.\"",
+   "count": 1,
+   "note": "Question alt text must not give the name or class"
+  },
+  {
+   "id": "CH-A-036",
+   "page": "597085",
+   "old": "alt=\"A cyclohexene ring (hexagon with one double bond) bearing a Cl next to the double bond: 3-chlorocyclohexene, not aromatic.\"",
+   "new": "alt=\"A six-carbon ring drawn as a hexagon with one double bond, bearing a Cl on a carbon next to the double bond.\"",
+   "count": 1,
+   "note": "Question alt text must not give the name or class"
+  },
+  {
+   "id": "CH-A-036",
+   "page": "597085",
+   "old": "alt=\"A benzene ring bearing a CH2CH2CH3 group: propylbenzene.\"",
+   "new": "alt=\"A six-carbon ring drawn as a hexagon with a circle inside, bearing a CH2CH2CH3 group.\"",
+   "count": 1,
+   "note": "Question alt text must not give the name or class"
+  },
+  {
+   "id": "CH-A-036",
+   "page": "597085",
+   "old": "alt=\"A cyclohexane ring (plain hexagon) bearing a CH2CH=CH2 group: allylcyclohexane, not aromatic.\"",
+   "new": "alt=\"A six-carbon ring drawn as a plain hexagon (no double bonds), bearing a CH2CH=CH2 group.\"",
+   "count": 1,
+   "note": "Question alt text must not give the name or class"
+  },
+  {
+   "id": "CH-A-036",
+   "page": "597094",
+   "old": "alt=\"CH3CCH2CH3 with a CH3 above and an OH below the second carbon: 2-methyl-2-butanol, a tertiary alcohol.\"",
+   "new": "alt=\"CH3CCH2CH3 with a CH3 above and an OH below the second carbon.\"",
+   "count": 1,
+   "note": "Question alt text must not give the name or class"
+  },
+  {
+   "id": "CH-A-036",
+   "page": "597094",
+   "old": "alt=\"CH3CHCH2CH2CH2CH3 with an OH below the second carbon: 2-hexanol, a secondary alcohol.\"",
+   "new": "alt=\"CH3CHCH2CH2CH2CH3 with an OH below the second carbon.\"",
+   "count": 1,
+   "note": "Question alt text must not give the name or class"
+  },
+  {
+   "id": "CH-A-036",
+   "page": "597097",
+   "old": "alt=\"CH3CHOCH3 with a CH3 below the CH: isopropyl methyl ether, an oxygen bonded to an isopropyl group and a methyl group.\"",
+   "new": "alt=\"CH3CHOCH3 with a CH3 below the CH: an oxygen bonded on one side to a CH that carries two CH3 groups and on the other side to a CH3 group.\"",
+   "count": 1,
+   "note": "Question alt text must not give the name or class"
+  },
+  {
+   "id": "CH-A-036",
+   "page": "597102",
+   "old": "alt=\"CH3CH2CH2-C(=O)-H: butanal, an aldehyde with a three-carbon chain on the carbonyl carbon.\"",
+   "new": "alt=\"CH3CH2CH2-C(=O)-H: a three-carbon chain bonded to a carbonyl carbon that also holds an H.\"",
+   "count": 1,
+   "note": "Question alt text must not give the name or class"
+  },
+  {
+   "id": "CH-A-036",
+   "page": "597102",
+   "old": "alt=\"CH3CH2CH2-C(=O)-CH2CH2CH3: 4-heptanone, a carbonyl carbon bonded to two propyl groups.\"",
+   "new": "alt=\"CH3CH2CH2-C(=O)-CH2CH2CH3: a carbonyl carbon bonded to two three-carbon chains.\"",
+   "count": 1,
+   "note": "Question alt text must not give the name or class"
+  },
+  {
+   "id": "CH-A-036",
+   "page": "597102",
+   "old": "alt=\"CH3-C(=O)-CHCH3 with a CH3 above the CH: 3-methyl-2-butanone, a carbonyl bonded to a methyl and an isopropyl group.\"",
+   "new": "alt=\"CH3-C(=O)-CHCH3 with a CH3 above the CH: a carbonyl carbon bonded to a CH3 and to a CH that carries two CH3 groups.\"",
+   "count": 1,
+   "note": "Question alt text must not give the name or class"
+  },
+  {
+   "id": "CH-A-036",
+   "page": "597102",
+   "old": "alt=\"CH3CH2CH2CH-C(=O)-H with a CH3 above the CH: 2-methylpentanal.\"",
+   "new": "alt=\"CH3CH2CH2CH-C(=O)-H with a CH3 above the CH.\"",
+   "count": 1,
+   "note": "Question alt text must not give the name or class"
+  },
+  {
+   "id": "CH-A-036",
+   "page": "597102",
+   "old": "alt=\"CH3CH-C(=O)-CHCH3 with a CH3 above each CH: 2,4-dimethyl-3-pentanone.\"",
+   "new": "alt=\"CH3CH-C(=O)-CHCH3 with a CH3 above each CH.\"",
+   "count": 1,
+   "note": "Question alt text must not give the name or class"
+  },
+  {
+   "id": "CH-A-036",
+   "page": "597102",
+   "old": "alt=\"A hexagon with a C=O on one corner: cyclohexanone.\"",
+   "new": "alt=\"A six-carbon ring drawn as a hexagon with a C=O on one corner.\"",
+   "count": 1,
+   "note": "Question alt text must not give the name or class"
+  },
+  {
+   "id": "CH-A-036",
+   "page": "597107",
+   "old": "alt=\"Skeletal structure of 4-hydroxy-2-pentanone: a five-carbon chain with a ketone on C2 and a hydroxyl group on C4\"",
+   "new": "alt=\"Skeletal structure: a five-carbon chain with a C=O on the second carbon and an OH on the fourth carbon\"",
+   "count": 1,
+   "note": "Question alt text must not give the name or class"
+  },
+  {
+   "id": "CH-A-036",
+   "page": "597107",
+   "old": "alt=\"Skeletal structure of 3-oxobutanal: a four-carbon chain with an aldehyde at C1 and a ketone on C3\"",
+   "new": "alt=\"Skeletal structure: a four-carbon chain with a CHO at one end and a C=O on the third carbon\"",
+   "count": 1,
+   "note": "Question alt text must not give the name or class"
+  },
+  {
+   "id": "CH-A-037",
+   "page": "597104",
+   "old": "aria-label=\"Scroll sideways: Hemiacetal formation: ethanal (acetaldehyde) + methanol gives 1-methoxyethanol\"><img class=\"fig-w660 internal\" alt=\"Hemiacetal formation: ethanal (acetaldehyde) + methanol gives 1-methoxyethanol\"",
+   "new": "aria-label=\"Scroll sideways: Hemiacetal formation: ethanal (acetaldehyde) + methanol gives 1-methoxyethanol, CH3CH(OH)OCH3, whose end carbon holds an H, a CH3, an OH and an OCH3\"><img class=\"fig-w660 internal\" alt=\"Hemiacetal formation: ethanal (acetaldehyde) + methanol gives 1-methoxyethanol, CH3CH(OH)OCH3, whose end carbon holds an H, a CH3, an OH and an OCH3\"",
+   "count": 1,
+   "note": "Describe the hemiacetal carbon (alt + scroll label)"
+  },
+  {
+   "id": "CH-A-037",
+   "page": "597104",
+   "old": "aria-label=\"Scroll sideways: Acetal formation: ethanal (acetaldehyde) + methanol gives 1,1-dimethoxyethane\"><img class=\"fig-w780 internal\" alt=\"Acetal formation: ethanal (acetaldehyde) + methanol gives 1,1-dimethoxyethane\"",
+   "new": "aria-label=\"Scroll sideways: Acetal formation: ethanal + 2 methanol gives 1,1-dimethoxyethane, CH3CH(OCH3)2, whose end carbon holds an H, a CH3 and two OCH3 groups, plus water\"><img class=\"fig-w780 internal\" alt=\"Acetal formation: ethanal + 2 methanol gives 1,1-dimethoxyethane, CH3CH(OCH3)2, whose end carbon holds an H, a CH3 and two OCH3 groups, plus water\"",
+   "count": 1,
+   "note": "Add the 2 methanols and describe the acetal carbon (alt + scroll label)"
+  },
+  {
+   "id": "CL-A-004",
+   "page": "597059",
+   "old": "Since the early 1900s, the US Department of Agriculture has been providing science-based dietary guidelines for the public.",
+   "new": "Since the late 1800s (W. O. Atwater&rsquo;s food tables and dietary standards of 1894), the US Department of Agriculture has been providing science-based dietary guidance for the public (Source: Jahns et al., <a style=\"text-decoration:underline\" href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC5916427/\" rel=\"noopener\" target=\"_blank\">The History and Future of Dietary Guidance in America</a>, <em>Advances in Nutrition</em>, 2018).",
+   "count": 1,
+   "note": "USDA guidance dates from 1894; add source"
+  },
+  {
+   "id": "CL-A-007",
+   "page": "597061",
+   "old": "by changing the angle between their spatulae and the surface.",
+   "new": "by changing the angle of their setae, the tiny hairs that branch into spatulae, relative to the surface (Source: AIP Publishing, <a style=\"text-decoration:underline\" href=\"https://publishing.aip.org/publications/latest-content/geckos-use-toe-hairs-to-turn-stickiness-on-off/\" rel=\"noopener\" target=\"_blank\">Geckos Use Toe Hairs to Turn Stickiness On/Off</a>, on Hu and Greaney, <em>Journal of Applied Physics</em>, 2014).",
+   "count": 1,
+   "note": "Model concerns seta angle, not spatulae; add source"
+  },
+  {
+   "id": "CL-A-010",
+   "page": "597070",
+   "old": "is painted on the lips and sometimes the gingiva (gum tissue) before in-office bleaching.",
+   "new": "is often painted on the lips before in-office bleaching, while the gingiva (gum tissue) is covered with a light-cured resin barrier (Source: Santana et al., <a style=\"text-decoration:underline\" href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC10822166/\" rel=\"noopener\" target=\"_blank\">Effect of gingival barrier brands on operator perception, cervical adaptation, and patient comfort during in-office tooth bleaching</a>, <em>BMC Oral Health</em>, 2024).",
+   "count": 1,
+   "note": "Gingiva is protected by a resin barrier, not petroleum jelly; add source"
+  },
+  {
+   "id": "CL-A-010",
+   "page": "597070",
+   "old": "the gel beads up on the barrier instead of reaching tissue",
+   "new": "the gel beads up on the petroleum jelly instead of reaching the lips",
+   "count": 1,
+   "note": "Keep the next sentence about the petroleum jelly film, now that 'barrier' would mean the resin"
+  },
+  {
+   "id": "CL-A-014",
+   "page": "597071",
+   "old": "give bronchodilator treatments, check oxygen levels, and teach patients to use their inhalers and check the daily air-quality forecast.</p>",
+   "new": "give breathing treatments and medications, check oxygen levels, and teach patients how to use their medications and equipment.<sup>6</sup></p>",
+   "count": 1,
+   "note": "Match what BLS supports; cite as source 6"
+  },
+  {
+   "id": "CL-A-014",
+   "page": "597071",
+   "old": "Health Effects of Ozone Pollution</a>.</p>",
+   "new": "Health Effects of Ozone Pollution</a>. 6. U.S. Bureau of Labor Statistics, <a style=\"text-decoration:underline\" href=\"https://www.bls.gov/ooh/healthcare/respiratory-therapists.htm\" rel=\"noopener\" target=\"_blank\">Occupational Outlook Handbook: Respiratory Therapists</a>.</p>",
+   "count": 1,
+   "note": "Add source 6 to the Valley Connection source list"
+  },
+  {
+   "id": "CL-A-022",
+   "page": "597086",
+   "old": "That is why DEHP-free tubing is specified for neonatal units and for infusions of fat emulsions.",
+   "new": "That is why lipid-emulsion labels say not to use DEHP-containing tubing, and why the FDA recommends considering DEHP-free devices for high-exposure procedures in newborns (Sources: DailyMed, <a style=\"text-decoration:underline\" href=\"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=193290b1-a0a1-4054-a22a-de5c9e7a8b73\" rel=\"noopener\" target=\"_blank\">Nutrilipid I.V. Fat Emulsion label</a>; U.S. FDA, <a style=\"text-decoration:underline\" href=\"https://webharvest.gov/peth04/20041015194019/http://www.fda.gov/cdrh/safety/dehp.pdf\" rel=\"noopener\" target=\"_blank\">PVC Devices Containing the Plasticizer DEHP</a>, 2002).",
+   "count": 1,
+   "note": "Neonatal use is a recommendation, not a requirement; add sources"
+  },
+  {
+   "id": "CL-A-023",
+   "page": "597042",
+   "old": "Infection preventionists, often registered nurses, choose the disinfectants",
+   "new": "Infection preventionists, many of whom have a nursing background, help choose the disinfectants",
+   "count": 1,
+   "note": "IPs advise on, not solely choose, products (no source added: spotlight boxes carry none)"
+  },
+  {
+   "id": "CL-A-026",
+   "page": "597093",
+   "old": "The rapid ingestion of 1 pt (about 500 mL) of pure ethanol would kill most people, and acute alcohol poisoning still causes deaths in the United States every year, often after binge drinking.",
+   "new": "Drinking a large amount of ethanol quickly can be fatal, and alcohol poisoning kills more than 2,000 people in the United States each year, usually after high-intensity binge drinking (Source: Kanny et al., <a style=\"text-decoration:underline\" href=\"https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6353a2.htm\" rel=\"noopener\" target=\"_blank\">Vital Signs: Alcohol Poisoning Deaths</a>, <em>MMWR</em>, 2015).",
+   "count": 1,
+   "note": "Unsourced 1 pt figure replaced with CDC data"
+  },
+  {
+   "id": "CL-A-027",
+   "page": "597093",
+   "old": "pure isopropyl alcohol evaporates before it can do the job.",
+   "new": "pure isopropyl alcohol works less well, because proteins are denatured more quickly when water is present (Source: CDC, <a style=\"text-decoration:underline\" href=\"https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/chemical-disinfectants.html\" rel=\"noopener\" target=\"_blank\">Chemical Disinfectants</a>).",
+   "count": 1,
+   "note": "CDC: water, not evaporation, is the reason"
+  },
+  {
+   "id": "CL-A-027",
+   "page": "597093",
+   "old": "More alcohol is not always better: pure alcohol evaporates before it can do its job, which is why swabs are 70%, not 100%.",
+   "new": "More alcohol is not always better: pure alcohol denatures proteins more slowly than alcohol with some water in it, which is why swabs are 70%, not 100%.",
+   "count": 1,
+   "note": "Same claim repeated in the Lecture Connection Check"
+  },
+  {
+   "id": "CL-A-032",
+   "page": "597096",
+   "old": "it has since been removed from most U.S. toothpastes.",
+   "new": "it was removed in 2019 from Colgate Total, the main U.S. toothpaste that contained it (Source: Colgate-Palmolive, <a style=\"text-decoration:underline\" href=\"https://www.colgatepalmolive.com/en-us/core-values/our-policies/ingredient-safety\" rel=\"noopener\" target=\"_blank\">Ingredient Safety</a>).",
+   "count": 1,
+   "note": "'Most' implied many toothpastes had it; add source"
+  },
+  {
+   "id": "CL-A-035",
+   "page": "597098",
+   "old": "Zinc-containing rinses work by binding the thiol sulfur as a nonvolatile zinc salt;",
+   "new": "Zinc-containing rinses work partly by binding the sulfur as a nonvolatile zinc compound and partly by slowing the growth of the bacteria that make these gases (Source: Suzuki et al., <a style=\"text-decoration:underline\" href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC5777415/\" rel=\"noopener\" target=\"_blank\">Two mechanisms of oral malodor inhibition by zinc ions</a>, <em>J Appl Oral Sci</em>, 2018);",
+   "count": 1,
+   "note": "Binding is one of two mechanisms; add source"
+  },
+  {
+   "id": "CL-A-036",
+   "page": "597099",
+   "old": "often cannot tolerate an alcohol-based phenolic rinse.",
+   "new": "are usually advised to use an alcohol-free rinse, because alcohol can be drying (Source: American Dental Association, <a style=\"text-decoration:underline\" href=\"https://www.ada.org/resources/ada-library/oral-health-topics/mouthrinse-mouthwash\" rel=\"noopener\" target=\"_blank\">Mouthrinse (Mouthwash)</a>).",
+   "count": 1,
+   "note": "Match ADA guidance; add source"
+  },
+  {
+   "id": "CL-A-038",
+   "page": "597043",
+   "old": "Sterile processing technicians clean and disinfect reusable instruments.",
+   "new": "Sterile processing technicians clean, disinfect and sterilize reusable instruments.",
+   "count": 1,
+   "note": "Sterilization is the core of the job"
+  },
+  {
+   "id": "CL-A-041",
+   "page": "597105",
+   "old": "Unpleasant effects of drinking alcohol, i.e., flushing, nausea, dizziness, sweating, headache, and low blood pressure, are caused by ethanal (acetaldehyde).",
+   "new": "When ethanal (acetaldehyde) builds up in the blood, it causes unpleasant effects such as flushing, nausea, dizziness, sweating, headache, and low blood pressure (Source: DailyMed, <a style=\"text-decoration:underline\" href=\"https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=40f5497f-fe84-43b2-8ff4-32d59edf3917\" rel=\"noopener\" target=\"_blank\">Disulfiram tablets label</a>).",
+   "count": 1,
+   "note": "Acetaldehyde buildup, not all effects of drinking; add source"
+  },
+  {
+   "id": "CL-A-043",
+   "page": "597106",
+   "old": "its enantiomer (mirror image) smells musty and barely cools.",
+   "new": "its enantiomer (mirror image) smells mustier and less minty and cools only about a quarter as strongly (Source: Cotton, University of Bristol, <a style=\"text-decoration:underline\" href=\"https://www.chm.bris.ac.uk/motm/menthol/mentholh.htm\" rel=\"noopener\" target=\"_blank\">Menthol</a>, Molecule of the Month, 2007).",
+   "count": 1,
+   "note": "'Barely cools' overstated; add source"
+  }
+ ],
+ "already_fixed": [
+  {
+   "id": "CL-A-031",
+   "why": "Same sentence as CH-A-022 (597095); the 'cannot ferment' wording is already gone from the live page and the remaining 'noncariogenic (do not cause)' overstatement is fixed by edit CH-A-022."
+  },
+  {
+   "id": "CL-A-042",
+   "why": "597105 already reads 'urine glucose dipsticks use the enzyme glucose oxidase ...' and the meter sentence already explains GDH meters that read maltose, galactose or xylose."
+  }
+ ],
+ "skipped": [
+  {
+   "id": "CH-A-006",
+   "why": "Needs a text alternative for 100+ MathJax \\overset structures (markup approach, e.g. role=img wrappers, is a design call); not a text edit."
+  },
+  {
+   "id": "CH-A-009",
+   "why": "The tip reflects the instructor's exam policy ('exam questions in Chapter 1 already ask you to circle and name the groups'); the proposed text contradicts it. Author's call."
+  },
+  {
+   "id": "CH-A-010",
+   "why": "Renaming Lecture Connection examples touches ~18 pages plus in-text, answer-key and cross-page references, and the author must pick the scheme (Lecture Example vs continuous numbering)."
+  },
+  {
+   "id": "CH-A-015",
+   "why": "Needs the slide image cropped (Figure 3.2.5)."
+  },
+  {
+   "id": "CH-A-018",
+   "why": "Needs the slide image relabeled; changing only the alt would no longer describe the image, which still says 'phenyl alcohol'."
+  },
+  {
+   "id": "CH-A-034",
+   "why": "Needs the slide image cropped (Figure 5.5.8); the alt sentence should go with the crop."
+  }
+ ]
+}
