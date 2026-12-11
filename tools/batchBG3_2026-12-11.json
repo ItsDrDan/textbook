@@ -1,0 +1,23 @@
+{
+ "batch": "BG3",
+ "date": "2026-12-11",
+ "uploads": [],
+ "edits": {
+  "597173": [
+   {
+    "old": "As a rule, a &quot;synthase&quot; (no ATP) is a lyase and a &quot;synthetase&quot; (ATP) is a ligase; the one exception is citrate synthase (Chapter 14), a transferase: it moves the acetyl group of acetyl CoA onto oxaloacetate and spends no ATP.",
+    "new": "Do not classify a &quot;synthase&quot; by its name: citrate synthase (Chapter 14), glycogen synthase (Chapter 13) and the condensing step of fatty acid synthase (Chapter 15) each move a group onto another molecule without ATP, so they are transferases; a &quot;synthetase&quot; spends ATP to join two molecules and is a ligase.",
+    "count": 1,
+    "note": "BG3 CH-C-002 echo"
+   }
+  ],
+  "597095": [
+   {
+    "old": "They taste sweet, yet plaque bacteria cannot ferment them to acid, so they are <em>noncariogenic</em>",
+    "new": "They taste sweet, yet plaque bacteria ferment them to acid slowly or not at all (sorbitol slowly, xylitol hardly at all), so they are <em>noncariogenic</em>",
+    "count": 1,
+    "note": "BG3 CL-A-031 / CH-B-301 echo"
+   }
+  ]
+ }
+}

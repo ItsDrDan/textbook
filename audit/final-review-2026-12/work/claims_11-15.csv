@@ -1,0 +1,132 @@
+claim_id,page_id,section,quote,type
+CL-C-001,597049,"Ch 11 opener, Rosa",low dose of doxycycline ... At that dose it does not act as an antibiotic; instead it slows the collagen-destroying enzymes (collagenases) ... need a zinc ion,drug/dose
+CL-C-002,597049,"Ch 11 opener, Rosa","Before starting the statin, her nurse practitioner also checked her ALT",clinical/health claim
+CL-C-003,597049,Career Spotlight: Pharmacist,Many of the most-prescribed drugs are enzyme inhibitors ... Pharmacists explain these mechanisms to patients every day.,professional role
+CL-C-004,597166,11.1,"today's HIV drugs ... let people with HIV live long, healthy lives",clinical/health claim
+CL-C-005,597166,11.1,sucrose is the most cariogenic (cavity-causing) sugar,clinical/health claim
+CL-C-006,597166,11.1,One molecule of carbonic anhydrase can hydrate about a million CO2 molecules per second,clinical/health claim
+CL-C-007,597168,11.3,A fever of 39 °C does not denature human enzymes; above about 41–42 °C,clinical/health claim
+CL-C-008,597168,11.3,donor kidney or heart is packed in ice-cold solution ... lasts hours instead of minutes,clinical/health claim
+CL-C-009,597168,11.3,critical pH about 5.5,clinical/health claim
+CL-C-010,597168,11.3,troponin ... the most specific cardiac marker,clinical/health claim
+CL-C-011,597168,11.3,"For many proteins, denaturation occurs between 45°C and 55°C",clinical/health claim
+CL-C-012,597169,11.4,"chlorpyrifos ... sales ended Feb 6, 2020 ... use ended after Dec 31, 2020",regional statistic
+CL-C-013,597169,11.4,SLUDGE signs ... Most deaths come from respiratory failure,clinical/health claim
+CL-C-014,597169,11.4,California medical supervision: more than six days in any 30-day period ... 70% ... 60% ... 80%,regional statistic
+CL-C-015,597169,11.4,"about 10% of U.S. patients report a penicillin allergy, and fewer than 1% of them are truly allergic when evaluated",clinical/health claim
+CL-C-016,597169,11.4,methicillin ... no longer used in the US,drug/dose
+CL-C-017,597169,11.4,Amoxicillin ... first-choice antibiotic for a dental infection,drug/dose
+CL-C-018,597169,11.4,"lead in imported candies, spices, greta and azarcón (CDPH)",regional statistic
+CL-C-019,597169,11.4,warfarin monitoring before dental procedures,drug/dose
+CL-C-020,597170,11.5,giving IV glucose without thiamine can precipitate Wernicke,drug/dose
+CL-C-021,597170,11.5,long-term metformin linked to B12 deficiency,drug/dose
+CL-C-022,597170,11.5,about 73% of the world's almonds; 7.3 mg ... roughly half of the 15 mg,regional statistic
+CL-C-023,597170,11.5,"CDC: Hispanic/Latina NTD risk; FDA 2016 masa approval; AB 1830 (0.7 mg/lb, Jan 1, 2026; wet masa 0.4 mg/lb)",regional statistic
+CL-C-024,597170,11.5,vitamin E supplements and bleeding,drug/dose
+CL-C-025,597170,11.5,newborns receive a vitamin K injection,drug/dose
+CL-C-026,597172,11.7,blood glucose 4–6 mmol/L (about 70–110 mg/dL),clinical/health claim
+CL-C-027,597172,11.7,lactase decline in about two-thirds of all people,clinical/health claim
+CL-C-028,597172,11.7,"rifampin, St. John's wort and grapefruit (enzyme induction/inhibition)",drug/dose
+CL-C-029,597172,11.7,epinephrine in anesthetic limited in diabetes and heart disease,drug/dose
+CL-C-030,597172,11.7,amide anesthetics cleared faster in heavy drinkers,drug/dose
+CL-C-031,597174,11.9 Problem 11.61,vitamin C deficiency develops within months,clinical/health claim
+CL-C-032,597174,11.9 Problem 11.64,aspirin's effect on platelets lasts 7–10 days,drug/dose
+CL-C-033,597174,11.9,ADAPT counts (50 of 76 questions),clinical/health claim
+CL-C-034,597050,"Ch 12 opener, Rosa",A1c 8.1% ... glargine ... insulin is made by microorganisms,drug/dose
+CL-C-035,597050,Career Spotlight: Genetic counselor,[genetic counselor role description],professional role
+CL-C-036,597176,12.2-12.3,"about 6 billion base pairs; more than 2 m of DNA; error rate 1 in 10 billion; about 20,000 protein-coding genes",clinical/health claim
+CL-C-037,597181,12.8 / 12.4,"hepatitis B vaccine since the 1980s; flu genome about 13,500 bases; flu error rate one per 10,000 to 100,000; SARS-CoV-2 proofreading",clinical/health claim
+CL-C-038,597183,12.5,mRNA vaccine hydrolyzed within days ... never enters the nucleus,drug/dose
+CL-C-039,597183,12.5,ribosome about 80 proteins ... 65% rRNA; RNA share percentages,clinical/health claim
+CL-C-040,597180,12.7,"PKU about 1 in 25,000 newborns",regional statistic
+CL-C-041,597180,12.7,heel stick 12 to 48 hours; more than 80 conditions; 1 in every 600; parents may decline only for religious reasons,regional statistic
+CL-C-042,597180,12.7,Tay-Sachs death usually occurring by about age four,clinical/health claim
+CL-C-043,597180,12.7,elexacaftor/tezacaftor/ivacaftor (CF),drug/dose
+CL-C-044,597180,12.7,ALARA for dental X-rays,clinical/health claim
+CL-C-045,597180,12.7,aflatoxin screening of almonds and pistachios,regional statistic
+CL-C-046,597181,12.8,"AZT 1987, first approved AIDS drug; raltegravir first integrase inhibitor; integrase inhibitors core of most treatment; U=U; PrEP",drug/dose
+CL-C-047,597181,12.8,HPV 60% to 70% of oropharyngeal cancers; HBV infectious at least 7 days on surfaces; defer elective treatment with an active cold sore,clinical/health claim
+CL-C-048,597182,12.9,"chymosin in most cheese in the US; Casgevy approved Dec 8, 2023; recombinant flu vaccine",drug/dose
+CL-C-049,597182,12.9,Human Genome Project 1990–2003 and 2022; about 1.5% of genome is protein-coding,clinical/health claim
+CL-C-050,597182,12.9 Valley,"valley fever nearly 12,500 cases in 2024 ... rising in 2025; FDA-approved PCR test; 5 to 10% chronic; outdoor workers at risk",regional statistic
+CL-C-051,597051,"Ch 13 opener, Rosa","62 mg/dL, below 70; 15 g / four glucose tablets / recheck in 15 min; 104 mg/dL",drug/dose
+CL-C-052,597051,Career Spotlight: Diabetes care and education specialist,[role description],professional role
+CL-C-053,597188,13.1,ATP pool roughly 50–250 g; body makes about its own mass of ATP per day,clinical/health claim
+CL-C-054,597188,13.1,thiamine before IV dextrose,drug/dose
+CL-C-055,597189,13.2,"CK-MB, troponin and rhabdomyolysis; heat stroke in farmworkers",regional statistic
+CL-C-056,597191,13.3,lactase decline about 65%; lactose-free formula after gastroenteritis,clinical/health claim
+CL-C-057,597192,13.4,"CDC diabetes complications (amputation, blindness, kidney failure, 'doubles the risk of heart disease')",clinical/health claim
+CL-C-058,597192,13.4,"90–95% of diabetes is type 2; 40.1 million Americans, 12.0% ... in 2023",regional statistic
+CL-C-059,597192,13.4,"metformin, sulfonylureas, semaglutide, SGLT2 inhibitors mechanisms",drug/dose
+CL-C-060,597192,13.4,fasting glucose 70–99; car efficiency 12%–30%; lactate >2 mmol/L; Lactated Ringer's converted to bicarbonate by the liver,clinical/health claim
+CL-C-061,597193,13.5,Stephan curve 2–5 minutes ... 20–40 minutes; fluoride inhibits enolase; xerostomia from drugs,clinical/health claim
+CL-C-062,597194,13.6,G6PD ancestry and triggers; galactosemia on every state panel; fructose raises triglycerides,clinical/health claim
+CL-C-063,597196,13.7,liver glycogen about 100 g ... gone after 12 to 24 hours; muscle 300–400 g,clinical/health claim
+CL-C-064,597196,13.7,hitting the wall 30–35 km; glucagon fails in alcohol use or fasting; cornstarch in von Gierke disease; sports drinks pH often 3–4,clinical/health claim
+CL-C-065,597197,13.8,Your brain burns about 120 g of glucose a day,clinical/health claim
+CL-C-066,597197,13.8,"In prolonged fasting the kidney cortex takes on a growing share, up to about 40% after several days",clinical/health claim
+CL-C-067,597197,13.8 Clinical Connection: Nursing,Metformin ... lowers blood glucose mainly by reducing hepatic gluconeogenesis ... a rare but serious adverse effect is lactic acidosis,drug/dose
+CL-C-068,597197,13.8 Clinical Connection: Nursing,"neonatal hypoglycemia is common in the first hours of life ... PEP carboxykinase, are still being switched on",clinical/health claim
+CL-C-069,597197,13.8 Clinical Connection: Dental Hygiene,Someone taking metformin alone rarely becomes hypoglycemic,drug/dose
+CL-C-070,597197,13.8 Molecule in the Clinic,"Metformin is the first-line drug for type 2 diabetes ... the kidneys excrete it unchanged, which is why kidney function is checked",drug/dose
+CL-C-071,597195,13.9,fasting 70–99 mg/dL (3.9–5.5 mmol/L); 100–125 prediabetes; 126 or higher on two occasions; below 70 hypoglycemia,clinical/health claim
+CL-C-072,597195,13.9,"reabsorption limit (roughly 180 mg/dL); HbA1c normal below 5.7%, diabetes 6.5%; red cell lives about 4 months",clinical/health claim
+CL-C-073,597195,13.9,stress hyperglycemia: a blood glucose of 140–200 mg/dL or more in a patient who has never had diabetes,clinical/health claim
+CL-C-074,597195,13.9,Fever raises the basal metabolic rate by roughly 10% per degree Celsius,clinical/health claim
+CL-C-075,597195,13.9 diabetes table,Type 1 about 5–10%; type 2 about 90–95%; HHS glucose can climb above 600 mg/dL,clinical/health claim
+CL-C-076,597195,13.9,American Diabetes Association's 15-15 rule: 15 g of fast-acting carbohydrate ... recheck in 15 minutes,drug/dose
+CL-C-077,597195,13.9 Clinical Connection: Nursing,SGLT2 inhibitors ... glucose in the urine is expected; glucagon kit fails when glycogen is depleted; D5W alongside insulin when NPO,drug/dose
+CL-C-078,597195,13.9 Clinical Connection: Dental Hygiene,"epinephrine in anesthetic cartridges (typically 1:100,000); periodontal treatment lowers HbA1c by about 0.4 percentage points (Cochrane 2022)",drug/dose
+CL-C-079,597195,13.9 Valley Connection,"diagnosed diabetes about 12.4% of adults in Fresno County, 13.1% in Tulare, 13.3% in Kern and Merced, 12.9% in Kings and 12.8% in Madera, compared with 7.5% in Marin and 9.3% in San Francisco",regional statistic
+CL-C-080,597195,13.9 Valley Connection,"diabetes was the sixth leading cause of death in the county in 2023, with 288 deaths",regional statistic
+CL-C-081,597195,13.9 Valley Connection,Glucose oxidase meters can read falsely low in a patient breathing a lot of supplemental oxygen,clinical/health claim
+CL-C-082,597195,13.9 Valley Connection,Nurses check it before meals and at bedtime ... a reading under 70 mg/dL counts as hypoglycemia,professional role
+CL-C-083,597052,"Ch 14 opener, Rosa","a rare but serious side effect of metformin: lactic acidosis ... higher ... in severe infection, heart failure or dehydration, or when the kidneys cannot clear metformin",drug/dose
+CL-C-084,597052,Career Spotlight: Respiratory Therapist,Respiratory therapists treat hypoxia and carbon monoxide or cyanide exposure,professional role
+CL-C-085,597200,14.1 Clinical Connection,"thiamine deficiency ... alcohol use disorder, after bariatric surgery, or with prolonged vomiting (including severe morning sickness) ... thiamine is given with, or before, IV dextrose",drug/dose
+CL-C-086,597201,14.2,"A cell may contain 100–5,000 mitochondria",clinical/health claim
+CL-C-087,597203,14.4,"2,4-dinitrophenol and dicumarol ... uncouplers; salicylic acid in extreme excess acts as an uncoupler",drug/dose
+CL-C-088,597203,14.4 Valley Connection,"CO poisoning not linked to fires kills more than 400 people a year and sends over 100,000 to emergency departments",regional statistic
+CL-C-089,597203,14.4 Valley Connection,"In California it causes more than 600 ED visits a year, with the highest rates in people 65 and older",regional statistic
+CL-C-090,597203,14.4 Valley Connection,CO binds the iron in hemoglobin's heme about 200–250 times more tightly than O2,clinical/health claim
+CL-C-091,597203,14.4 Valley Connection,"Patients get 100% oxygen, usually for about 4–5 hours ... hyperbaric oxygen ... preferred in pregnancy",drug/dose
+CL-C-092,597203,14.4 Valley Connection,"SB 183 requires CO alarms ... single-family homes by July 1, 2011, and other dwellings by January 1, 2013",regional statistic
+CL-C-093,597203,14.4 Valley Connection,OSHA lists warehouses and forklift operators ... Iowa investigators traced a series of poisonings to propane-powered forklifts,regional statistic
+CL-C-094,597203,14.4 Valley Connection,"EMTs, ER nurses and respiratory therapists can't trust a regular pulse oximeter here",professional role
+CL-C-095,597203,14.4 Molecule in the Clinic,"hydroxocobalamin ... binds cyanide to form cyanocobalamin, which the kidneys excrete (turning the urine red)",drug/dose
+CL-C-096,597203,14.4 inhibitor table,DNP ... Once sold as a diet drug; fatal overheating led to its ban,drug/dose
+CL-C-097,597203,14.4 Clinical Connection: Nursing,Every rise of 1 °C in body temperature raises oxygen demand by roughly 10%; therapeutic hypothermia after cardiac arrest,clinical/health claim
+CL-C-098,597203,14.4 Clinical Connection: Dental Hygiene,Osteonecrosis of the jaw ... complication of some bone-active drugs and of radiation; Chlorhexidine rinses work by disrupting bacterial membranes,drug/dose
+CL-C-099,597204,14.5,brain ... uses about 20% of the body's energy,clinical/health claim
+CL-C-100,597204,14.5 Example 4,"brisk walking (3.5 mph) burns about 140 Calories per 30 minutes, the CDC estimate for a 154-lb person",clinical/health claim
+CL-C-101,597204,14.5 Clinical Connection: Dental Hygiene,"Porphyromonas gingivalis and other obligate anaerobes ... smoker's gingiva, an irradiated jaw heal slowly",clinical/health claim
+CL-C-102,597053,"Ch 15 opener, Rosa",ketone strip ... moderate ketones ... blood pH is normal: ketosis from not eating; A1c 7.0%; treating gum disease can modestly improve blood glucose control (Cochrane 2022),clinical/health claim
+CL-C-103,597053,Career Spotlight: Dialysis Nurse,"Dialysis nurses care for patients whose kidneys can no longer clear urea ... BUN, ketones and electrolytes are numbers they watch every treatment",professional role
+CL-C-104,597211,15.1,About 95% of dietary lipids are triacylglycerols; only about 10% are hydrolyzed by gastric lipase,clinical/health claim
+CL-C-105,597211,15.1 Note To Your Health,total blood cholesterol under 200 mg/dL is generally considered desirable ... clinicians set each patient's LDL goal from that person's overall risk,clinical/health claim
+CL-C-106,597211,15.1 Clinical Connection,Statins lower LDL by inhibiting the liver's cholesterol synthesis; omega-3 fatty acids mainly lower triglycerides,drug/dose
+CL-C-107,597212,15.2,"400 to 500 g of glycogen ... 11 to 12 kg of TAG, close to 100,000 kcal; glycogen carries about 2 to 3 g of water per gram",clinical/health claim
+CL-C-108,597212,15.2 Example 2,"Adipose tissue is about 87% triacylglycerol ... 7,700 kcal, the figure dietitians use",clinical/health claim
+CL-C-109,597212,15.2 Clinical Connection: Nursing,propofol (about 1.1 kcal/mL); most routine lipid panels can now be drawn without fasting,drug/dose
+CL-C-110,597212,15.2 Exercise 6,commercial emulsions list about 2 kcal/mL,drug/dose
+CL-C-111,597207,15.3 Clinical Connection,MCT oil ... 8- and 10-carbon fatty acids ... enter the matrix without the shuttle; used in tube-feeding and ketogenic formulas,drug/dose
+CL-C-112,597209,15.4,about 36% of the food calories eaten in the United States come from fat (USDA WWEIA 2017–2018),regional statistic
+CL-C-113,597209,15.4,nearly 3 out of 4 adults aged 20 or above in the US are overweight or obese (NIDDK),regional statistic
+CL-C-114,597209,15.4,BMI 18.5–24.9 normal; 25.0–29.9 overweight; 30 or higher obese,clinical/health claim
+CL-C-115,597213,15.5,during prolonged starvation ketone bodies supply about 70% of [the brain's] energy; normal blood ketones 0.1 to 0.25 mmol/L,clinical/health claim
+CL-C-116,597213,15.5,"blood pH below 7.3, and in severe cases below 7.0 (Umpierrez 2024)",clinical/health claim
+CL-C-117,597213,15.5 Valley Connection,"diagnosed diabetes at roughly 1 in 8 adults in Fresno, Tulare, Kern, and Madera counties",regional statistic
+CL-C-118,597213,15.5 Valley Connection,"IV fluids ... isotonic saline or lactated Ringer's, followed by a continuous IV infusion of small doses of regular insulin. Low potassium must be ruled out (or corrected) before insulin is started",drug/dose
+CL-C-119,597213,15.5 Clinical Connection: Nursing,"SGLT2 inhibitor ... euglycemic DKA; urine strips detect acetoacetate, not β-hydroxybutyrate",drug/dose
+CL-C-120,597213,15.5 Example,DKA is diagnosed with a gap above about 10 to 12,clinical/health claim
+CL-C-121,597215,15.7,Proteins supply only about 10% of the body's energy; freshly secreted gastric juice pH about 1.0,clinical/health claim
+CL-C-122,597215,15.7 Clinical Connection: Nursing,A 24-hour urine urea nitrogen is one way to measure how negative the balance is; TPN,clinical/health claim
+CL-C-123,597215,15.7 Valley Connection,Corn protein is low in lysine and tryptophan; bean protein ... low in ... methionine (FAO 1992),regional statistic
+CL-C-124,597208,15.8 Career Focus,Most exercise physiologists need at least a bachelor's degree ... some jobs require a master's degree (BLS),professional role
+CL-C-125,597208,15.8 Clinical Connection,a B6-deficient patient can have a falsely low ALT; isoniazid treatment for tuberculosis when B6 is not also given,drug/dose
+CL-C-126,597216,15.9,ornithine transcarbamoylase deficiency is the most common [urea cycle disorder] (Batshaw 2014),clinical/health claim
+CL-C-127,597216,15.9,"sodium phenylbutyrate ... converted to phenylacetate, which joins with glutamine ... excreted",drug/dose
+CL-C-128,597216,15.9 Gout,limit purine-rich foods ... alcohol and drinks sweetened with fructose; methylxanthines ... not turned into uric acid,clinical/health claim
+CL-C-129,597216,15.9 Clinical Connection: Nursing,in dehydration [BUN] rises before creatinine; lactulose lowers ammonia,drug/dose
+CL-C-130,597216,15.9 Clinical Connection: Dental Hygiene,"patients on dialysis often have more calculus but, paradoxically, fewer caries; liver disease ... clear lidocaine or articaine more slowly",drug/dose
+CL-C-131,597217,15.11 Health Career Connection,Phenylketonurics: contains phenylalanine warning; xylitol-sweetened products are the alternative,clinical/health claim
