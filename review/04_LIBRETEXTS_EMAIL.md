@@ -1,4 +1,4 @@
-# Draft email to LibreTexts (not sent)
+# Email to LibreTexts (sent 2026-12-11, 9:24 PM, from the author's FCC Outlook; his Outlook signature replaced the name block below)
 
 **To:** info@libretexts.org
 **Subject:** CHEM 3B book (page 488223): author record for the PDF cover, and moving to the Bookshelf

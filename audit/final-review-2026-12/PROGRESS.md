@@ -60,5 +60,5 @@ Resume from here. Local branch: `review/2026-12-final-publication` in `github.no
 - **BO (live, PR #139):** four looping GIFs redrawn as animations with a Pause button; 31 inline drawings turned into pictures with descriptions; mixed-license note for the PDF; accessibility report corrected (40 Supports, 6 Partially, 4 N/A).
 - **BP (live):** the first PDF after BO printed QR boxes instead of the animation stills; fixed on 9.3, 10.7 and 14.4. Figures 9.3.3 and 10.10.2 had been printing without their pictures; fixed.
 - **Full PDF (job a44c49fa, 1,396 pages):** 1,363 figures, 0 without a description (was 29), 0 with a dropped picture (was 5); checked with `tools/check_pdf_figures.py`. All 17 chapter PDFs re-cut and verified, 0 problems.
-- **Open:** LibreTexts email to send; four videos on other channels have automatic captions only; no screen-reader listening test yet.
+- **Open:** LibreTexts email sent 2026-12-11, awaiting a reply; four videos on other channels have automatic captions only; no screen-reader listening test yet.
 - **Captions (2026-12-11):** corrected English captions published on xMjXa2mliZA and ckrRl0L3sr4; 598376 updated to 71 of 75 (after SHA 7bad29e8).

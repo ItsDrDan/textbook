@@ -39,4 +39,4 @@ Reviewer work ends at local patches and these documents. Nothing was pushed, pub
 19. **SLO 5 evidence** comes from the lab manual and lab reports, not the book. Keep that evidence for program review.
 20. **Comparison follow-ups** (`work/comparison.md`): reorder 13.4/13.5 and remove the repeated ten-step glycolysis figures; answer every practice prompt on the page (e.g., two reactions in 9.2 figures); merge the two rule lists in 2.5; fix the 6.8 attribution, which says Ball's text is "reproduced unchanged" though it was edited.
 21. **146 S3 findings** in the reviewer CSVs; start with the 28 minor confirmed errors.
-22. **Author record**: the LibreTexts author field (PDF cover "Unknown"). **Email to LibreTexts drafted 2026-12-11: `review/04_LIBRETEXTS_EMAIL.md`.**
+22. **Author record**: the LibreTexts author field (PDF cover "Unknown"). **Email to LibreTexts sent 2026-12-11: `review/04_LIBRETEXTS_EMAIL.md`.**
