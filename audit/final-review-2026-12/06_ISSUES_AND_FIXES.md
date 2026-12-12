@@ -88,7 +88,8 @@ S3 rows (bank 29, chapters 117) stay in the reviewer CSVs and are not repeated h
 - **Pages:** batch BI, 313 edits on 115 pages (edit sets `patches/s3_edits_ch01-05.json`, `s3_edits_ch06-10.json`, `s3_edits_ch11-15.json`, `s3_edits_extra.json`). Saved after a before/after SHA dry run, read back 115/115. New sources were opened and checked before they were cited. Already fixed before BI: CL-A-031, CL-A-042, CL-C-015.
 - **Bank (Try It):** `patches/bank_patch_2026-12-11_s3.py`, 19 edits on 14 items. The same 14 items went to ADAPT (3 with redrawn images: fb-3B-0681, 0682, 0692 now show [H]) and 12 to Final Boss (finalexam a52a1a4).
 - **Left for the author (needs a drawing, a source or a decision):**
-  - Images: CH-A-018 (relabel "phenyl alcohol" on the slide) is still open. **The rest were done 2026-12-11 (batch BL, PR #134):**
+  - Images: **all done 2026-12-11 (batch BL, PR #134; batch BM, PR #136):**
+    - CH-A-018 (4.2): Figure 4.2.2 and its alt now say "carbolic acid", not "phenyl alcohol" (`figures/Slide9-phenol.png`).
     - CH-A-015 (3.2): Figure 3.2.5 cropped to its top row (`figures/Slide1-top.png`). Its alt and caption no longer mention the lower drawing-practice structures.
     - CH-A-034 (5.5): methanol removed from Figure 5.5.8 (`figures/Slide35-no-methanol.png`), along with its alt sentence.
     - CH-B-506 (10.4): the alt text of file 25914 was rewritten from the image itself. Both amino acids are drawn as zwitterions; the first one's COO⁻ and the second one's H₃N⁺ are red; the new C–N bond is circled in green and labeled "Peptide bond"; H₂O is red. The bond is green, not tan, and the first amino acid is H₃N⁺, not H₂N.
