@@ -157,3 +157,9 @@ When the answer choices are drawn structures, the A–D grid is shuffled for eac
 - fb-3B-0764 (355005) is now triolein, with three 18:1 cis-9 chains. fb-3B-0854 (355013) is now stearoyl (left), oleoyl (top) and linoleoyl (bottom), so it still takes 3 mol H₂.
 - New images (`adapt/images-2026-12-11b/`) were uploaded, and each stem's image src and alt text replaced. The alt text comes from `tools/struct_alt.py` (C₅₇H₁₀₄O₆ for both). The stems, choices, keys and feedback are unchanged.
 - Saved with the same method as above: the editor's save body was recorded again on 355005 with the PATCH blocked. Read back: both images load, the keys are unchanged, both are CC BY and public, Chapter 9 still has 75 questions, and none has a revision pending.
+
+## Update of 2026-12-11: export files synced with the bank
+
+- The QTI zips and `CHEM3B_ADAPT_question_list.csv` had missed fixes already in the bank. The most important: `CHEM3B_Ch14_nov5_QTI.zip` still keyed citrate synthase (fb-3B-2030) as a ligase; it is now transferase. Anyone who imported an older copy of that file should re-import it.
+- 17 zips updated: 16 with `tools/adapt_sync_exports.py`, and one sentence of fb-3B-0659 by hand in `CHEM3B_Ch03_extra_QTI.zip`. Images replaced: fb-3B-0681, 0682, 0692, 0764 and 0854. `LICENSE.txt` restored in the 15 main chapter zips: `adapt_export.py` and `adapt_nov5.py` do not write it, so use the sync script instead of copying their output over.
+- Checked: all 1,235 exported questions match the bank's answer and explanation. Live ADAPT was not touched.
