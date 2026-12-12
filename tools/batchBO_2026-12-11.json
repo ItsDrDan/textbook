@@ -1,0 +1,385 @@
+{
+ "batch": "BO",
+ "date": "2026-12-11",
+ "uploads": [],
+ "edits": {
+  "597146": [
+   {
+    "old": "<img style=\"max-width:100%;height:auto;\" src=\"https://upload.wikimedia.org/wikipedia/commons/f/f0/Lipid_bilayer_section.gif\" alt=\"Animated cross-section of a lipid bilayer: two layers of phospholipids with their heads facing outward and tails inward, the molecules jostling as they move within the membrane.\" />",
+    "new": "<div class=\"hideprint\"><iframe src=\"https://itsdrdan.github.io/textbook/anim.html?a=bilayer\" title=\"Animation with a Pause button: lipid bilayer\" loading=\"lazy\" style=\"display:block;border:0;width:100%;max-width:500px;aspect-ratio:500/432;margin:0 auto\"></iframe></div><div class=\"showprint\"><img src=\"https://itsdrdan.github.io/textbook/figures/anim/bilayer.png\" alt=\"Cross-section of a lipid bilayer, one moment from the animation in the online book. Two layers of phospholipids lie between water above and below; the round polar heads face the water and the nonpolar tails point inward.\" width=\"500\" style=\"max-width:100%;height:auto\" /></div>",
+    "count": 1,
+    "note": "BO ACC-03 Lipid_bilayer_section.gif"
+   },
+   {
+    "old": "<img src=\"https://upload.wikimedia.org/wikipedia/commons/0/02/Biology_of_ventilation.gif\" alt=\"Animation of lung ventilation: the diaphragm moves down and the rib cage expands to draw air into the alveoli, then relaxes to push air out.\" />",
+    "new": "<div class=\"hideprint\"><iframe src=\"https://itsdrdan.github.io/textbook/anim.html?a=ventilation\" title=\"Animation with a Pause button: a ventilator fills the lungs\" loading=\"lazy\" style=\"display:block;border:0;width:100%;max-width:600px;aspect-ratio:600/452;margin:0 auto\"></iframe></div><div class=\"showprint\"><img src=\"https://itsdrdan.github.io/textbook/figures/anim/ventilation.png\" alt=\"A breath given by a ventilator, one moment from the animation in the online book. The ventilator pushes air through a tube into the lungs. A close-up shows an alveolus filled with air: oxygen passes from the alveolus into the blood and carbon dioxide passes from the blood into the alveolus.\" width=\"600\" style=\"max-width:100%;height:auto\" /></div>",
+    "count": 1,
+    "note": "BO ACC-03 Biology_of_ventilation.gif"
+   },
+   {
+    "old": "simulation of fluid nature of the lipid bilayer (middle, Bensaccount, Public domain, via Wikimedia Commons)",
+    "new": "animation of the fluid nature of the lipid bilayer (middle, drawn by Daniel Kwasniewski, CC BY 4.0, after a public-domain animation by Bensaccount)",
+    "count": 1,
+    "note": "BO ACC-03 credit"
+   },
+   {
+    "old": "(<span style=\"font-size:1.1rem;\">Eleanor Lutz, CC0, via <a title=\"https://commons.wikimedia.org/wiki/File:Biology_of_ventilation.gif\" href=\"https://commons.wikimedia.org/wiki/File:Biology_of_ventilation.gif\" target=\"_blank\" rel=\"external noopener nofollow\" class=\"link-https\">Wikimedia Commons</a></span>)",
+    "new": "(Drawn by Daniel Kwasniewski, CC BY 4.0, after a CC0 animation by Eleanor Lutz, <a style=\"text-decoration:underline\" href=\"https://commons.wikimedia.org/wiki/File:Biology_of_ventilation.gif\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>.)",
+    "count": 1,
+    "note": "BO ACC-03 credit"
+   }
+  ],
+  "597160": [
+   {
+    "old": "<img alt=\"Rotating cartoon animation of the human insulin monomer showing alpha helices as coiled ribbons, beta strands as arrows and random coils as thin tubes.\" class=\"internal\" src=\"/@api/deki/files/512792/fig-p597160-insulin.gif\" fileid=\"512792\" />",
+    "new": "<div class=\"hideprint\"><iframe src=\"https://itsdrdan.github.io/textbook/anim.html?a=insulin\" title=\"Animation with a Pause button: rotating insulin model\" loading=\"lazy\" style=\"display:block;border:0;width:100%;max-width:480px;aspect-ratio:480/412;margin:0 auto\"></iframe></div><div class=\"showprint\"><img src=\"https://itsdrdan.github.io/textbook/figures/anim/insulin.png\" alt=\"Ribbon model of a human insulin monomer: three alpha helices as red coiled ribbons, one beta strand as a yellow arrow, and random coils as thin white tubes joining them.\" width=\"480\" style=\"max-width:100%;height:auto\" /></div>",
+    "count": 1,
+    "note": "BO ACC-03 fig-p597160-insulin.gif"
+   },
+   {
+    "old": "\\(\\beta\\)-pleated sheet portion as yellow ribbon, and random coil portions as white tubes. (Ayacop, Public domain, via Wikimedia Commons.)",
+    "new": "\\(\\beta\\)-pleated sheet portion as a yellow arrow, and random coil portions as white tubes. (Drawn by Daniel Kwasniewski, CC BY 4.0, from the atom positions in <a style=\"text-decoration:underline\" href=\"https://www.rcsb.org/structure/3I40\" target=\"_blank\" rel=\"noopener\">Protein Data Bank entry 3I40</a>.)",
+    "count": 1,
+    "note": "BO ACC-03 credit"
+   }
+  ],
+  "597203": [
+   {
+    "old": "<img src=\"https://upload.wikimedia.org/wikipedia/commons/6/62/ATPsyn.gif\" alt=\"Animation of ATP synthase turning as protons flow through it and ATP is released from the head.\" />",
+    "new": "<div class=\"hideprint\"><iframe src=\"https://itsdrdan.github.io/textbook/anim.html?a=atp\" title=\"Animation with a Pause button: how the F1 head of ATP synthase makes ATP\" loading=\"lazy\" style=\"display:block;border:0;width:100%;max-width:500px;aspect-ratio:500/502;margin:0 auto\"></iframe></div><div class=\"showprint\"><img src=\"https://itsdrdan.github.io/textbook/figures/anim/atp.png\" alt=\"The F1 head of ATP synthase seen end on, one moment from the animation in the online book: a circle with three sites around a central stalk labeled gamma. The sites are named open, loose and tight. The loose site holds ADP and Pi, the tight site holds ATP, and the open site, where the stalk points, is letting go of its ATP.\" width=\"500\" style=\"max-width:100%;height:auto\" /></div>",
+    "count": 1,
+    "note": "BO ACC-03 ATPsyn.gif"
+   },
+   {
+    "old": "<strong>c)</strong> Mechanism of \\(\\ce{ATP}\\) production in F<sub>1</sub>\\(\\beta\\) subunits of \\(\\ce{ATP}\\) synthase. \\(\\ce{ATP}\\) is shown in red, \\(\\ce{ADP}\\) and phosphate in pink and the rotating \\(\\gamma\\) subunit in black (Diagram: US government, public domain, <a style=\"text-decoration:underline\" href=\"https://commons.wikimedia.org/w/index.php?curid=3588598\" target=\"_blank\" rel=\"noopener\">via Wikimedia Commons</a>)",
+    "new": "<strong>c)</strong> how the three \\(\\beta\\) sites of the F<sub>1</sub> head make \\(\\ce{ATP}\\). As the black \\(\\gamma\\) stalk turns, each site goes from open to loose to tight and back to open: \\(\\ce{ADP}\\) and P<sub>i</sub> join to make \\(\\ce{ATP}\\) in the tight site, and the open site lets go of it (Drawn by Daniel Kwasniewski, CC BY 4.0, after a public-domain <a style=\"text-decoration:underline\" href=\"https://commons.wikimedia.org/w/index.php?curid=3588598\" target=\"_blank\" rel=\"noopener\">US government animation</a>)",
+    "count": 1,
+    "note": "BO ACC-03 caption"
+   }
+  ],
+  "597060": [
+   {
+    "old": "<svg style=\"max-width:100%;height:auto\" class=\"mol\" viewbox=\"-36 -50 254 101\" width=\"216\" height=\"86\" role=\"img\" aria-label=\"Line structure of 3-methylheptane: a seven-carbon zigzag with a methyl branch on the third carbon\"><line x1=\"0.0\" y1=\"-7.6\" x2=\"29.4\" y2=\"-28.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"29.4\" y1=\"-28.4\" x2=\"58.8\" y2=\"-7.6\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"58.8\" y1=\"-7.6\" x2=\"58.8\" y2=\"28.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"58.8\" y1=\"-7.6\" x2=\"88.2\" y2=\"-28.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"88.2\" y1=\"-28.4\" x2=\"117.6\" y2=\"-7.6\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"117.6\" y1=\"-7.6\" x2=\"147.0\" y2=\"-28.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"147.0\" y1=\"-28.4\" x2=\"176.4\" y2=\"-7.6\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line></svg>",
+    "new": "<img src=\"https://itsdrdan.github.io/textbook/figures/inline/3-methylheptane.svg\" alt=\"Line structure of 3-methylheptane: a seven-carbon zigzag with a methyl branch on the third carbon\" width=\"216\" style=\"max-width:100%;height:auto\" />",
+    "count": 1,
+    "note": "BO ACC-01"
+   }
+  ],
+  "597062": [
+   {
+    "old": "<svg style=\"max-width:100%;height:auto\" class=\"mol\" viewbox=\"-36 -50 166 101\" width=\"141\" height=\"86\" role=\"img\" aria-label=\"Line structure of 2-methylbutane: a four-carbon zigzag with a methyl branch on the second carbon\"><line x1=\"0.0\" y1=\"28.4\" x2=\"29.4\" y2=\"7.6\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"29.4\" y1=\"7.6\" x2=\"29.4\" y2=\"-28.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"29.4\" y1=\"7.6\" x2=\"58.8\" y2=\"28.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"58.8\" y1=\"28.4\" x2=\"88.2\" y2=\"7.6\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line></svg>",
+    "new": "<img src=\"https://itsdrdan.github.io/textbook/figures/inline/2-methylbutane.svg\" alt=\"Line structure of 2-methylbutane: a four-carbon zigzag with a methyl branch on the second carbon\" width=\"141\" style=\"max-width:100%;height:auto\" />",
+    "count": 1,
+    "note": "BO ACC-01"
+   }
+  ],
+  "597067": [
+   {
+    "old": "<svg style=\"height:80px;width:auto;display:block;margin:0 auto\" class=\"mol\" viewbox=\"-36 -32 196 65\" role=\"img\" aria-label=\"Skeletal structure of pentane\"><line x1=\"0.0\" y1=\"10.4\" x2=\"29.4\" y2=\"-10.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"29.4\" y1=\"-10.4\" x2=\"58.8\" y2=\"10.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"58.8\" y1=\"10.4\" x2=\"88.2\" y2=\"-10.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"88.2\" y1=\"-10.4\" x2=\"117.6\" y2=\"10.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line></svg>",
+    "new": "<img src=\"https://itsdrdan.github.io/textbook/figures/inline/pentane.svg\" alt=\"Skeletal structure of pentane\" width=\"241\" style=\"max-width:100%;height:auto;display:block;margin:0 auto\" />",
+    "count": 1,
+    "note": "BO ACC-01"
+   },
+   {
+    "old": "<svg style=\"height:80px;width:auto;display:block;margin:0 auto\" class=\"mol\" viewbox=\"-36 -50 166 101\" role=\"img\" aria-label=\"Skeletal structure of 2-methylbutane\"><line x1=\"0.0\" y1=\"28.4\" x2=\"29.4\" y2=\"7.6\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"29.4\" y1=\"7.6\" x2=\"29.4\" y2=\"-28.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"29.4\" y1=\"7.6\" x2=\"58.8\" y2=\"28.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"58.8\" y1=\"28.4\" x2=\"88.2\" y2=\"7.6\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line></svg>",
+    "new": "<img src=\"https://itsdrdan.github.io/textbook/figures/inline/2-methylbutane-d989.svg\" alt=\"Skeletal structure of 2-methylbutane\" width=\"131\" style=\"max-width:100%;height:auto;display:block;margin:0 auto\" />",
+    "count": 1,
+    "note": "BO ACC-01"
+   },
+   {
+    "old": "<svg style=\"height:80px;width:auto;display:block;margin:0 auto\" class=\"mol\" viewbox=\"-36 -46 137 92\" role=\"img\" aria-label=\"Skeletal structure of 2,2-dimethylpropane\"><line x1=\"0.0\" y1=\"24.2\" x2=\"29.4\" y2=\"3.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"29.4\" y1=\"3.4\" x2=\"58.8\" y2=\"24.2\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"29.4\" y1=\"3.4\" x2=\"6.3\" y2=\"-24.2\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"29.4\" y1=\"3.4\" x2=\"52.5\" y2=\"-24.2\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line></svg>",
+    "new": "<img src=\"https://itsdrdan.github.io/textbook/figures/inline/2-2-dimethylpropane.svg\" alt=\"Skeletal structure of 2,2-dimethylpropane\" width=\"119\" style=\"max-width:100%;height:auto;display:block;margin:0 auto\" />",
+    "count": 1,
+    "note": "BO ACC-01"
+   },
+   {
+    "old": "<svg style=\"max-width:100%;height:auto\" class=\"mol\" viewbox=\"-36 -32 225 65\" width=\"191\" height=\"55\" role=\"img\" aria-label=\"Skeletal structure of hexane: a six-carbon zigzag\"><line x1=\"0.0\" y1=\"10.4\" x2=\"29.4\" y2=\"-10.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"29.4\" y1=\"-10.4\" x2=\"58.8\" y2=\"10.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"58.8\" y1=\"10.4\" x2=\"88.2\" y2=\"-10.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"88.2\" y1=\"-10.4\" x2=\"117.6\" y2=\"10.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"117.6\" y1=\"10.4\" x2=\"147.0\" y2=\"-10.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line></svg>",
+    "new": "<img src=\"https://itsdrdan.github.io/textbook/figures/inline/hexane.svg\" alt=\"Skeletal structure of hexane: a six-carbon zigzag\" width=\"191\" style=\"max-width:100%;height:auto\" />",
+    "count": 1,
+    "note": "BO ACC-01"
+   },
+   {
+    "old": "<svg style=\"max-width:100%;height:auto\" class=\"mol\" viewbox=\"-36 -50 196 101\" width=\"166\" height=\"86\" role=\"img\" aria-label=\"Skeletal structure of 2-methylpentane: a five-carbon zigzag with a methyl on carbon 2\"><line x1=\"0.0\" y1=\"28.4\" x2=\"29.4\" y2=\"7.6\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"29.4\" y1=\"7.6\" x2=\"29.4\" y2=\"-28.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"29.4\" y1=\"7.6\" x2=\"58.8\" y2=\"28.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"58.8\" y1=\"28.4\" x2=\"88.2\" y2=\"7.6\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"88.2\" y1=\"7.6\" x2=\"117.6\" y2=\"28.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line></svg>",
+    "new": "<img src=\"https://itsdrdan.github.io/textbook/figures/inline/2-methylpentane.svg\" alt=\"Skeletal structure of 2-methylpentane: a five-carbon zigzag with a methyl on carbon 2\" width=\"166\" style=\"max-width:100%;height:auto\" />",
+    "count": 1,
+    "note": "BO ACC-01"
+   },
+   {
+    "old": "<svg style=\"max-width:100%;height:auto\" class=\"mol\" viewbox=\"-36 -50 196 101\" width=\"166\" height=\"86\" role=\"img\" aria-label=\"Skeletal structure of 3-methylpentane: a five-carbon zigzag with a methyl on carbon 3\"><line x1=\"0.0\" y1=\"-7.6\" x2=\"29.4\" y2=\"-28.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"29.4\" y1=\"-28.4\" x2=\"58.8\" y2=\"-7.6\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"58.8\" y1=\"-7.6\" x2=\"58.8\" y2=\"28.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"58.8\" y1=\"-7.6\" x2=\"88.2\" y2=\"-28.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"88.2\" y1=\"-28.4\" x2=\"117.6\" y2=\"-7.6\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line></svg>",
+    "new": "<img src=\"https://itsdrdan.github.io/textbook/figures/inline/3-methylpentane.svg\" alt=\"Skeletal structure of 3-methylpentane: a five-carbon zigzag with a methyl on carbon 3\" width=\"166\" style=\"max-width:100%;height:auto\" />",
+    "count": 1,
+    "note": "BO ACC-01"
+   },
+   {
+    "old": "<svg style=\"max-width:100%;height:auto\" class=\"mol\" viewbox=\"-36 -46 166 92\" width=\"141\" height=\"79\" role=\"img\" aria-label=\"Skeletal structure of 2,2-dimethylbutane: a four-carbon chain with two methyls on carbon 2\"><line x1=\"0.0\" y1=\"24.2\" x2=\"29.4\" y2=\"3.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"29.4\" y1=\"3.4\" x2=\"6.3\" y2=\"-24.2\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"29.4\" y1=\"3.4\" x2=\"52.5\" y2=\"-24.2\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"29.4\" y1=\"3.4\" x2=\"58.8\" y2=\"24.2\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"58.8\" y1=\"24.2\" x2=\"88.2\" y2=\"3.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line></svg>",
+    "new": "<img src=\"https://itsdrdan.github.io/textbook/figures/inline/2-2-dimethylbutane.svg\" alt=\"Skeletal structure of 2,2-dimethylbutane: a four-carbon chain with two methyls on carbon 2\" width=\"141\" style=\"max-width:100%;height:auto\" />",
+    "count": 1,
+    "note": "BO ACC-01"
+   },
+   {
+    "old": "<svg style=\"max-width:100%;height:auto\" class=\"mol\" viewbox=\"-36 -68 166 137\" width=\"141\" height=\"116\" role=\"img\" aria-label=\"Skeletal structure of 2,3-dimethylbutane: a four-carbon chain with one methyl on carbon 2 and one on carbon 3\"><line x1=\"0.0\" y1=\"10.4\" x2=\"29.4\" y2=\"-10.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"29.4\" y1=\"-10.4\" x2=\"29.4\" y2=\"-46.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"29.4\" y1=\"-10.4\" x2=\"58.8\" y2=\"10.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"58.8\" y1=\"10.4\" x2=\"88.2\" y2=\"-10.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"58.8\" y1=\"10.4\" x2=\"58.8\" y2=\"46.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line></svg>",
+    "new": "<img src=\"https://itsdrdan.github.io/textbook/figures/inline/2-3-dimethylbutane.svg\" alt=\"Skeletal structure of 2,3-dimethylbutane: a four-carbon chain with one methyl on carbon 2 and one on carbon 3\" width=\"141\" style=\"max-width:100%;height:auto\" />",
+    "count": 1,
+    "note": "BO ACC-01"
+   }
+  ],
+  "597081": [
+   {
+    "old": "<svg style=\"max-width:100%;height:auto\" class=\"mol\" viewbox=\"-36 -52 168 103\" width=\"143\" height=\"88\" role=\"img\" aria-label=\"Line structure of 1-butene: a four-carbon zigzag with a double bond at one end\"><line x1=\"-1.5\" y1=\"-8.8\" x2=\"29.7\" y2=\"-26.8\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"1.5\" y1=\"-3.6\" x2=\"32.7\" y2=\"-21.6\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"31.2\" y1=\"-24.2\" x2=\"62.4\" y2=\"-6.2\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"62.4\" y1=\"-6.2\" x2=\"89.7\" y2=\"-29.6\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line></svg>",
+    "new": "<img src=\"https://itsdrdan.github.io/textbook/figures/inline/1-butene.svg\" alt=\"Line structure of 1-butene: a four-carbon zigzag with a double bond at one end\" width=\"143\" style=\"max-width:100%;height:auto\" />",
+    "count": 1,
+    "note": "BO ACC-01"
+   }
+  ],
+  "597084": [
+   {
+    "old": "<svg style=\"height:90px;width:auto;display:block;margin:0 auto\" class=\"mol\" viewbox=\"0 0 80 80\" width=\"80\" height=\"80\" role=\"img\" aria-label=\"Benzene drawn with double bonds on alternate edges, one Kekule form\"><line x1=\"40.0\" y1=\"14.0\" x2=\"62.5\" y2=\"27.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"40.9\" y1=\"20.8\" x2=\"56.2\" y2=\"29.7\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"62.5\" y1=\"27.0\" x2=\"62.5\" y2=\"53.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"62.5\" y1=\"53.0\" x2=\"40.0\" y2=\"66.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"56.2\" y1=\"50.3\" x2=\"40.9\" y2=\"59.2\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"40.0\" y1=\"66.0\" x2=\"17.5\" y2=\"53.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"17.5\" y1=\"53.0\" x2=\"17.5\" y2=\"27.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"23.0\" y1=\"48.8\" x2=\"23.0\" y2=\"31.2\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"17.5\" y1=\"27.0\" x2=\"40.0\" y2=\"14.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line></svg>",
+    "new": "<img src=\"https://itsdrdan.github.io/textbook/figures/inline/benzene-drawn-with-double-bonds-on-alternate-edg.svg\" alt=\"Benzene drawn with double bonds on alternate edges, one Kekule form\" width=\"80\" style=\"max-width:100%;height:auto;display:block;margin:0 auto\" />",
+    "count": 1,
+    "note": "BO ACC-01"
+   },
+   {
+    "old": "<svg style=\"height:90px;width:auto;display:block;margin:0 auto\" class=\"mol\" viewbox=\"0 0 80 80\" width=\"80\" height=\"80\" role=\"img\" aria-label=\"Benzene drawn with the three double bonds shifted to the other alternate edges, the second Kekule form\"><line x1=\"40.0\" y1=\"14.0\" x2=\"62.5\" y2=\"27.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"62.5\" y1=\"27.0\" x2=\"62.5\" y2=\"53.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"57.0\" y1=\"31.2\" x2=\"57.0\" y2=\"48.8\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"62.5\" y1=\"53.0\" x2=\"40.0\" y2=\"66.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"40.0\" y1=\"66.0\" x2=\"17.5\" y2=\"53.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"39.1\" y1=\"59.2\" x2=\"23.8\" y2=\"50.3\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"17.5\" y1=\"53.0\" x2=\"17.5\" y2=\"27.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"17.5\" y1=\"27.0\" x2=\"40.0\" y2=\"14.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"23.8\" y1=\"29.7\" x2=\"39.1\" y2=\"20.8\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line></svg>",
+    "new": "<img src=\"https://itsdrdan.github.io/textbook/figures/inline/benzene-drawn-with-the-three-double-bonds-shifte.svg\" alt=\"Benzene drawn with the three double bonds shifted to the other alternate edges, the second Kekule form\" width=\"80\" style=\"max-width:100%;height:auto;display:block;margin:0 auto\" />",
+    "count": 1,
+    "note": "BO ACC-01"
+   },
+   {
+    "old": "<svg style=\"height:90px;width:auto;display:block;margin:0 auto\" class=\"mol\" viewbox=\"0 0 80 80\" width=\"80\" height=\"80\" role=\"img\" aria-label=\"Benzene drawn as a hexagon with a circle inside, showing the six shared electrons spread evenly around the ring\"><line x1=\"40.0\" y1=\"14.0\" x2=\"62.5\" y2=\"27.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"62.5\" y1=\"27.0\" x2=\"62.5\" y2=\"53.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"62.5\" y1=\"53.0\" x2=\"40.0\" y2=\"66.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"40.0\" y1=\"66.0\" x2=\"17.5\" y2=\"53.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"17.5\" y1=\"53.0\" x2=\"17.5\" y2=\"27.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"17.5\" y1=\"27.0\" x2=\"40.0\" y2=\"14.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><circle cx=\"40\" cy=\"40\" r=\"16.1\" fill=\"none\" stroke=\"#2d3f4b\" stroke-width=\"2\"></circle></svg>",
+    "new": "<img src=\"https://itsdrdan.github.io/textbook/figures/inline/benzene-drawn-as-a-hexagon-with-a-circle-inside-.svg\" alt=\"Benzene drawn as a hexagon with a circle inside, showing the six shared electrons spread evenly around the ring\" width=\"80\" style=\"max-width:100%;height:auto;display:block;margin:0 auto\" />",
+    "count": 1,
+    "note": "BO ACC-01"
+   },
+   {
+    "old": "obenzene\"><div style=\"white-space:nowrap\"><div style=\"display:inline-block;vertical-align:top;width:110px;margin:4px 4px;text-align:center\"><svg style=\"height:95px;width:auto;display:block;margin:0 auto\" class=\"mol\" viewbox=\"-36 -58 140 116\" width=\"119\" height=\"99\" role=\"img\" aria-label=\"Skeletal structure of benzene\"><line x1=\"32.7\" y1=\"-38.6\" x2=\"63.9\" y2=\"-20.6\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"29.7\" y1=\"-33.4\" x2=\"60.9\" y2=\"-15.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"62.4\" y1=\"-18.0\" x2=\"62.4\" y2=\"18.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"63.9\" y1=\"20.6\" x2=\"32.7\" y2=\"38.6\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"60.9\" y1=\"15.4\" x2=\"29.7\" y2=\"33.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"31.2\" y1=\"36.0\" x2=\"0.0\" y2=\"18.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"-3.0\" y1=\"18.0\" x2=\"-3.0\" y2=\"-18.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"3.0\" y1=\"18.0\" x2=\"3.0\" y2=\"-18.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"31.2\" y1=\"-36.0\" x2=\"0.0\" y2=\"-18.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line></svg>",
+    "new": "obenzene\"><div style=\"white-space:nowrap\"><div style=\"display:inline-block;vertical-align:top;width:110px;margin:4px 4px;text-align:center\"><img src=\"https://itsdrdan.github.io/textbook/figures/inline/benzene.svg\" alt=\"Skeletal structure of benzene\" width=\"119\" style=\"max-width:100%;height:auto;display:block;margin:0 auto\" />",
+    "count": 1,
+    "note": "BO ACC-01"
+   },
+   {
+    "old": "m\">+ HBr</div></div><div style=\"white-space:nowrap\"><div style=\"display:inline-block;vertical-align:top;width:110px;margin:4px 4px;text-align:center\"><svg style=\"height:95px;width:auto;display:block;margin:0 auto\" class=\"mol\" viewbox=\"-36 -58 140 116\" width=\"119\" height=\"99\" role=\"img\" aria-label=\"Skeletal structure of benzene\"><line x1=\"32.7\" y1=\"-38.6\" x2=\"63.9\" y2=\"-20.6\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"29.7\" y1=\"-33.4\" x2=\"60.9\" y2=\"-15.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"62.4\" y1=\"-18.0\" x2=\"62.4\" y2=\"18.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"63.9\" y1=\"20.6\" x2=\"32.7\" y2=\"38.6\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"60.9\" y1=\"15.4\" x2=\"29.7\" y2=\"33.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"31.2\" y1=\"36.0\" x2=\"0.0\" y2=\"18.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"-3.0\" y1=\"18.0\" x2=\"-3.0\" y2=\"-18.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"3.0\" y1=\"18.0\" x2=\"3.0\" y2=\"-18.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"31.2\" y1=\"-36.0\" x2=\"0.0\" y2=\"-18.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line></svg>",
+    "new": "m\">+ HBr</div></div><div style=\"white-space:nowrap\"><div style=\"display:inline-block;vertical-align:top;width:110px;margin:4px 4px;text-align:center\"><img src=\"https://itsdrdan.github.io/textbook/figures/inline/benzene.svg\" alt=\"Skeletal structure of benzene\" width=\"119\" style=\"max-width:100%;height:auto;display:block;margin:0 auto\" />",
+    "count": 1,
+    "note": "BO ACC-01"
+   },
+   {
+    "old": "<svg style=\"height:95px;width:auto;display:block;margin:0 auto\" class=\"mol\" viewbox=\"-36 -58 140 116\" width=\"119\" height=\"99\" role=\"img\" aria-label=\"Skeletal structure of benzene\"><line x1=\"32.7\" y1=\"-38.6\" x2=\"63.9\" y2=\"-20.6\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"29.7\" y1=\"-33.4\" x2=\"60.9\" y2=\"-15.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"62.4\" y1=\"-18.0\" x2=\"62.4\" y2=\"18.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"63.9\" y1=\"20.6\" x2=\"32.7\" y2=\"38.6\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"60.9\" y1=\"15.4\" x2=\"29.7\" y2=\"33.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"31.2\" y1=\"36.0\" x2=\"0.0\" y2=\"18.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"-3.0\" y1=\"18.0\" x2=\"-3.0\" y2=\"-18.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"3.0\" y1=\"18.0\" x2=\"3.0\" y2=\"-18.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"31.2\" y1=\"-36.0\" x2=\"0.0\" y2=\"-18.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line></svg>",
+    "new": "<img src=\"https://itsdrdan.github.io/textbook/figures/inline/benzene.svg\" alt=\"Skeletal structure of benzene\" width=\"119\" style=\"max-width:100%;height:auto;display:block;margin:0 auto\" />",
+    "count": 1,
+    "note": "BO ACC-01"
+   }
+  ],
+  "597085": [
+   {
+    "old": "<svg style=\"height:110px;width:auto;display:block;margin:0 auto\" class=\"mol\" viewbox=\"-36 -103 140 205\" width=\"119\" height=\"175\" role=\"img\" aria-label=\"Skeletal structure of 2-phenylbutane: a four-carbon chain with a benzene ring attached to carbon 2\"><line x1=\"6.6\" y1=\"-80.7\" x2=\"0.0\" y2=\"-45.3\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"0.0\" y1=\"-45.3\" x2=\"31.2\" y2=\"-27.3\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"31.2\" y1=\"-27.3\" x2=\"62.4\" y2=\"-45.3\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"31.2\" y1=\"-27.3\" x2=\"31.2\" y2=\"8.7\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"32.7\" y1=\"6.1\" x2=\"63.9\" y2=\"24.1\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"29.7\" y1=\"11.3\" x2=\"60.9\" y2=\"29.3\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"62.4\" y1=\"26.7\" x2=\"62.4\" y2=\"62.7\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"63.9\" y1=\"65.3\" x2=\"32.7\" y2=\"83.3\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"60.9\" y1=\"60.1\" x2=\"29.7\" y2=\"78.1\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"31.2\" y1=\"80.7\" x2=\"0.0\" y2=\"62.7\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"-3.0\" y1=\"62.7\" x2=\"-3.0\" y2=\"26.7\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"3.0\" y1=\"62.7\" x2=\"3.0\" y2=\"26.7\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"31.2\" y1=\"8.7\" x2=\"0.0\" y2=\"26.7\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line></svg>",
+    "new": "<img src=\"https://itsdrdan.github.io/textbook/figures/inline/2-phenylbutane.svg\" alt=\"Skeletal structure of 2-phenylbutane: a four-carbon chain with a benzene ring attached to carbon 2\" width=\"119\" style=\"max-width:100%;height:auto;display:block;margin:0 auto\" />",
+    "count": 1,
+    "note": "BO ACC-01"
+   },
+   {
+    "old": "<svg style=\"height:95px;width:auto;display:block;margin:0 auto\" class=\"mol\" viewbox=\"0 0 135 90\" width=\"135\" height=\"90\" role=\"img\" aria-label=\"Skeletal structure of naphthalene: two benzene rings fused along a shared edge\"><line x1=\"45.0\" y1=\"19.0\" x2=\"67.5\" y2=\"32.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"45.9\" y1=\"25.8\" x2=\"61.2\" y2=\"34.7\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"67.5\" y1=\"32.0\" x2=\"67.5\" y2=\"58.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"67.5\" y1=\"58.0\" x2=\"45.0\" y2=\"71.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"61.2\" y1=\"55.3\" x2=\"45.9\" y2=\"64.2\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"45.0\" y1=\"71.0\" x2=\"22.5\" y2=\"58.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"22.5\" y1=\"58.0\" x2=\"22.5\" y2=\"32.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"28.0\" y1=\"53.8\" x2=\"28.0\" y2=\"36.2\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"22.5\" y1=\"32.0\" x2=\"45.0\" y2=\"19.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"90.0\" y1=\"19.0\" x2=\"112.5\" y2=\"32.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"90.9\" y1=\"25.8\" x2=\"106.2\" y2=\"34.7\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"112.5\" y1=\"32.0\" x2=\"112.5\" y2=\"58.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"112.5\" y1=\"58.0\" x2=\"90.0\" y2=\"71.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"106.2\" y1=\"55.3\" x2=\"90.9\" y2=\"64.2\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"90.0\" y1=\"71.0\" x2=\"67.5\" y2=\"58.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"67.5\" y1=\"32.0\" x2=\"90.0\" y2=\"19.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line></svg>",
+    "new": "<img src=\"https://itsdrdan.github.io/textbook/figures/inline/naphthalene.svg\" alt=\"Skeletal structure of naphthalene: two benzene rings fused along a shared edge\" width=\"135\" style=\"max-width:100%;height:auto;display:block;margin:0 auto\" />",
+    "count": 1,
+    "note": "BO ACC-01"
+   },
+   {
+    "old": "<svg style=\"height:95px;width:auto;display:block;margin:0 auto\" class=\"mol\" viewbox=\"0 0 180 90\" width=\"180\" height=\"90\" role=\"img\" aria-label=\"Skeletal structure of anthracene: three benzene rings fused in a straight row\"><line x1=\"45.0\" y1=\"19.0\" x2=\"67.5\" y2=\"32.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"45.9\" y1=\"25.8\" x2=\"61.2\" y2=\"34.7\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"67.5\" y1=\"32.0\" x2=\"67.5\" y2=\"58.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"67.5\" y1=\"58.0\" x2=\"45.0\" y2=\"71.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"61.2\" y1=\"55.3\" x2=\"45.9\" y2=\"64.2\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"45.0\" y1=\"71.0\" x2=\"22.5\" y2=\"58.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"22.5\" y1=\"58.0\" x2=\"22.5\" y2=\"32.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"28.0\" y1=\"53.8\" x2=\"28.0\" y2=\"36.2\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"22.5\" y1=\"32.0\" x2=\"45.0\" y2=\"19.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"90.0\" y1=\"19.0\" x2=\"112.5\" y2=\"32.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"90.9\" y1=\"25.8\" x2=\"106.2\" y2=\"34.7\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"112.5\" y1=\"32.0\" x2=\"112.5\" y2=\"58.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"112.5\" y1=\"58.0\" x2=\"90.0\" y2=\"71.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"106.2\" y1=\"55.3\" x2=\"90.9\" y2=\"64.2\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"90.0\" y1=\"71.0\" x2=\"67.5\" y2=\"58.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"67.5\" y1=\"32.0\" x2=\"90.0\" y2=\"19.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"135.1\" y1=\"19.0\" x2=\"157.6\" y2=\"32.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"135.9\" y1=\"25.8\" x2=\"151.2\" y2=\"34.7\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"157.6\" y1=\"32.0\" x2=\"157.6\" y2=\"58.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"157.6\" y1=\"58.0\" x2=\"135.1\" y2=\"71.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"151.2\" y1=\"55.3\" x2=\"135.9\" y2=\"64.2\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"135.1\" y1=\"71.0\" x2=\"112.5\" y2=\"58.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"112.5\" y1=\"32.0\" x2=\"135.1\" y2=\"19.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line></svg>",
+    "new": "<img src=\"https://itsdrdan.github.io/textbook/figures/inline/anthracene.svg\" alt=\"Skeletal structure of anthracene: three benzene rings fused in a straight row\" width=\"180\" style=\"max-width:100%;height:auto;display:block;margin:0 auto\" />",
+    "count": 1,
+    "note": "BO ACC-01"
+   }
+  ],
+  "597087": [
+   {
+    "old": "ry><div><figure class=\"figure\"><div style=\"text-align:center\"><div style=\"display:inline-block;vertical-align:top;width:200px;margin:4px 4px;text-align:center\"><svg style=\"max-width:100%;height:auto\" class=\"mol\" viewbox=\"-32 -40 220 62\" width=\"187\" height=\"53\" role=\"img\" aria-label=\"Skeletal structure of trans-3-hexene: a six-carbon zigzag with the double bond between carbons 3 and 4 and the two ethyl ends on opposite sides of it\"><line x1=\"0.0\" y1=\"0.0\" x2=\"31.2\" y2=\"-18.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"31.2\" y1=\"-18.0\" x2=\"62.4\" y2=\"0.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"62.4\" y1=\"0.0\" x2=\"93.6\" y2=\"-18.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"69.5\" y1=\"2.2\" x2=\"92.0\" y2=\"-10.7\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"93.6\" y1=\"-18.0\" x2=\"124.8\" y2=\"0.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"124.8\" y1=\"0.0\" x2=\"156.0\" y2=\"-18.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line></svg>",
+    "new": "ry><div><figure class=\"figure\"><div style=\"text-align:center\"><div style=\"display:inline-block;vertical-align:top;width:200px;margin:4px 4px;text-align:center\"><img src=\"https://itsdrdan.github.io/textbook/figures/inline/trans-3-hexene.svg\" alt=\"Skeletal structure of trans-3-hexene: a six-carbon zigzag with the double bond between carbons 3 and 4 and the two ethyl ends on opposite sides of it\" width=\"187\" style=\"max-width:100%;height:auto\" />",
+    "count": 1,
+    "note": "BO ACC-01"
+   },
+   {
+    "old": ":auto\" /><div style=\"font-size:0.9em;margin-top:2px\">(a) <em>trans</em>-3-hexene</div></div><div style=\"display:inline-block;vertical-align:top;width:200px;margin:4px 4px;text-align:center\"><svg style=\"max-width:100%;height:auto\" class=\"mol\" viewbox=\"-50 -22 167 75\" width=\"142\" height=\"64\" role=\"img\" aria-label=\"Skeletal structure of cis-2-pentene: a horizontal double bond between carbons 2 and 3 with the methyl group and the ethyl group both hanging down on the same side\"><line x1=\"-18.0\" y1=\"31.2\" x2=\"0.0\" y2=\"0.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"0.0\" y1=\"0.0\" x2=\"36.0\" y2=\"0.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"5.0\" y1=\"-5.5\" x2=\"31.0\" y2=\"-5.5\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"36.0\" y1=\"0.0\" x2=\"54.0\" y2=\"31.2\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"54.0\" y1=\"31.2\" x2=\"85.2\" y2=\"13.2\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line></svg>",
+    "new": ":auto\" /><div style=\"font-size:0.9em;margin-top:2px\">(a) <em>trans</em>-3-hexene</div></div><div style=\"display:inline-block;vertical-align:top;width:200px;margin:4px 4px;text-align:center\"><img src=\"https://itsdrdan.github.io/textbook/figures/inline/cis-2-pentene.svg\" alt=\"Skeletal structure of cis-2-pentene: a horizontal double bond between carbons 2 and 3 with the methyl group and the ethyl group both hanging down on the same side\" width=\"142\" style=\"max-width:100%;height:auto\" />",
+    "count": 1,
+    "note": "BO ACC-01"
+   },
+   {
+    "old": "<svg style=\"max-width:100%;height:auto\" class=\"mol\" viewbox=\"-36 -74 141 147\" width=\"120\" height=\"125\" role=\"img\" aria-label=\"Line structure of a cyclopentene ring with an ethyl group on the ring carbon next to one of the double-bond carbons\"><line x1=\"63.1\" y1=\"-51.7\" x2=\"29.1\" y2=\"-39.7\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"29.1\" y1=\"-39.7\" x2=\"29.1\" y2=\"-3.7\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"29.1\" y1=\"-3.7\" x2=\"58.2\" y2=\"17.5\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"58.2\" y1=\"17.5\" x2=\"47.1\" y2=\"51.7\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"47.1\" y1=\"51.7\" x2=\"11.1\" y2=\"51.7\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"8.3\" y1=\"52.6\" x2=\"-2.9\" y2=\"18.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"14.0\" y1=\"50.8\" x2=\"2.9\" y2=\"16.5\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"29.1\" y1=\"-3.7\" x2=\"0.0\" y2=\"17.5\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line></svg>",
+    "new": "<img src=\"https://itsdrdan.github.io/textbook/figures/inline/a-cyclopentene-ring-with-an-ethyl-group-on-the-r.svg\" alt=\"Line structure of a cyclopentene ring with an ethyl group on the ring carbon next to one of the double-bond carbons\" width=\"120\" style=\"max-width:100%;height:auto\" />",
+    "count": 1,
+    "note": "BO ACC-01"
+   },
+   {
+    "old": "<svg style=\"max-width:100%;height:auto\" class=\"mol\" viewbox=\"-32 -40 220 62\" width=\"187\" height=\"53\" role=\"img\" aria-label=\"Skeletal structure of trans-3-hexene: a six-carbon zigzag with the double bond between carbons 3 and 4 and the two ethyl ends on opposite sides of it\"><line x1=\"0.0\" y1=\"0.0\" x2=\"31.2\" y2=\"-18.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"31.2\" y1=\"-18.0\" x2=\"62.4\" y2=\"0.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"62.4\" y1=\"0.0\" x2=\"93.6\" y2=\"-18.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"69.5\" y1=\"2.2\" x2=\"92.0\" y2=\"-10.7\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"93.6\" y1=\"-18.0\" x2=\"124.8\" y2=\"0.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"124.8\" y1=\"0.0\" x2=\"156.0\" y2=\"-18.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line></svg>",
+    "new": "<img src=\"https://itsdrdan.github.io/textbook/figures/inline/trans-3-hexene.svg\" alt=\"Skeletal structure of trans-3-hexene: a six-carbon zigzag with the double bond between carbons 3 and 4 and the two ethyl ends on opposite sides of it\" width=\"187\" style=\"max-width:100%;height:auto\" />",
+    "count": 1,
+    "note": "BO ACC-01"
+   },
+   {
+    "old": "<svg style=\"max-width:100%;height:auto\" class=\"mol\" viewbox=\"-50 -22 167 75\" width=\"142\" height=\"64\" role=\"img\" aria-label=\"Skeletal structure of cis-2-pentene: a horizontal double bond between carbons 2 and 3 with the methyl group and the ethyl group both hanging down on the same side\"><line x1=\"-18.0\" y1=\"31.2\" x2=\"0.0\" y2=\"0.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"0.0\" y1=\"0.0\" x2=\"36.0\" y2=\"0.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"5.0\" y1=\"-5.5\" x2=\"31.0\" y2=\"-5.5\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"36.0\" y1=\"0.0\" x2=\"54.0\" y2=\"31.2\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"54.0\" y1=\"31.2\" x2=\"85.2\" y2=\"13.2\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line></svg>",
+    "new": "<img src=\"https://itsdrdan.github.io/textbook/figures/inline/cis-2-pentene.svg\" alt=\"Skeletal structure of cis-2-pentene: a horizontal double bond between carbons 2 and 3 with the methyl group and the ethyl group both hanging down on the same side\" width=\"142\" style=\"max-width:100%;height:auto\" />",
+    "count": 1,
+    "note": "BO ACC-01"
+   }
+  ],
+  "597091": [
+   {
+    "old": "<svg style=\"max-width:100%;height:auto\" viewbox=\"-36 -46 166 92\" width=\"166\" height=\"92\" role=\"img\" aria-label=\"Skeletal structure of 2-methylbutan-2-ol\"><line x1=\"0.0\" y1=\"24.2\" x2=\"29.4\" y2=\"3.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"29.4\" y1=\"3.4\" x2=\"6.3\" y2=\"-24.2\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"29.4\" y1=\"3.4\" x2=\"45.5\" y2=\"-15.8\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"29.4\" y1=\"3.4\" x2=\"58.8\" y2=\"24.2\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"58.8\" y1=\"24.2\" x2=\"88.2\" y2=\"3.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><text x=\"52.5\" y=\"-17.7\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" aria-hidden=\"true\">O</text><text x=\"52.5\" y=\"-17.7\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#c0392b\">O</text><text x=\"60.5\" y=\"-17.7\" text-anchor=\"start\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" aria-hidden=\"true\">H</text><text x=\"60.5\" y=\"-17.7\" text-anchor=\"start\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#c0392b\">H</text></svg>",
+    "new": "<img src=\"https://itsdrdan.github.io/textbook/figures/inline/2-methylbutan-2-ol.svg\" alt=\"Skeletal structure of 2-methylbutan-2-ol\" width=\"166\" style=\"max-width:100%;height:auto\" />",
+    "count": 1,
+    "note": "BO ACC-01"
+   },
+   {
+    "old": "<svg style=\"max-width:100%;height:auto\" viewbox=\"-36 -50 254 101\" width=\"254\" height=\"101\" role=\"img\" aria-label=\"Skeletal structure of 3,5-dimethylhexan-1-ol\"><line x1=\"167.4\" y1=\"22.0\" x2=\"147.0\" y2=\"7.6\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"147.0\" y1=\"7.6\" x2=\"117.6\" y2=\"28.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"117.6\" y1=\"28.4\" x2=\"88.2\" y2=\"7.6\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"88.2\" y1=\"7.6\" x2=\"88.2\" y2=\"-28.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"88.2\" y1=\"7.6\" x2=\"58.8\" y2=\"28.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"58.8\" y1=\"28.4\" x2=\"29.4\" y2=\"7.6\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"29.4\" y1=\"7.6\" x2=\"0.0\" y2=\"28.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"29.4\" y1=\"7.6\" x2=\"29.4\" y2=\"-28.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><text x=\"176.4\" y=\"34.9\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" aria-hidden=\"true\">O</text><text x=\"176.4\" y=\"34.9\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#c0392b\">O</text><text x=\"184.4\" y=\"34.9\" text-anchor=\"start\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" aria-hidden=\"true\">H</text><text x=\"184.4\" y=\"34.9\" text-anchor=\"start\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#c0392b\">H</text></svg>",
+    "new": "<img src=\"https://itsdrdan.github.io/textbook/figures/inline/3-5-dimethylhexan-1-ol.svg\" alt=\"Skeletal structure of 3,5-dimethylhexan-1-ol\" width=\"254\" style=\"max-width:100%;height:auto\" />",
+    "count": 1,
+    "note": "BO ACC-01"
+   },
+   {
+    "old": "<svg style=\"max-width:100%;height:auto\" viewbox=\"-36 -68 254 137\" width=\"254\" height=\"137\" role=\"img\" aria-label=\"Skeletal structure of 6-methylheptan-3-ol\"><line x1=\"0.0\" y1=\"10.4\" x2=\"29.4\" y2=\"-10.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"29.4\" y1=\"-10.4\" x2=\"58.8\" y2=\"10.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"58.8\" y1=\"10.4\" x2=\"58.8\" y2=\"35.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"58.8\" y1=\"10.4\" x2=\"88.2\" y2=\"-10.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"88.2\" y1=\"-10.4\" x2=\"117.6\" y2=\"10.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"117.6\" y1=\"10.4\" x2=\"147.0\" y2=\"-10.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"147.0\" y1=\"-10.4\" x2=\"176.4\" y2=\"10.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"147.0\" y1=\"-10.4\" x2=\"147.0\" y2=\"-46.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><text x=\"58.8\" y=\"52.9\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" aria-hidden=\"true\">O</text><text x=\"58.8\" y=\"52.9\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#c0392b\">O</text><text x=\"66.8\" y=\"52.9\" text-anchor=\"start\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" aria-hidden=\"true\">H</text><text x=\"66.8\" y=\"52.9\" text-anchor=\"start\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#c0392b\">H</text></svg>",
+    "new": "<img src=\"https://itsdrdan.github.io/textbook/figures/inline/6-methylheptan-3-ol.svg\" alt=\"Skeletal structure of 6-methylheptan-3-ol\" width=\"254\" style=\"max-width:100%;height:auto\" />",
+    "count": 1,
+    "note": "BO ACC-01"
+   },
+   {
+    "old": "<svg style=\"max-width:100%;height:auto\" viewbox=\"-36 -68 205 135\" width=\"205\" height=\"135\" role=\"img\" aria-label=\"Skeletal structure of 2-bromo-5-chlorocyclopentanol\"><line x1=\"63.4\" y1=\"-34.7\" x2=\"63.4\" y2=\"-9.7\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"63.4\" y1=\"-9.7\" x2=\"92.5\" y2=\"11.5\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"92.5\" y1=\"11.5\" x2=\"116.3\" y2=\"3.7\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"92.5\" y1=\"11.5\" x2=\"81.4\" y2=\"45.7\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"81.4\" y1=\"45.7\" x2=\"45.4\" y2=\"45.7\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"45.4\" y1=\"45.7\" x2=\"34.2\" y2=\"11.5\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"63.4\" y1=\"-9.7\" x2=\"34.2\" y2=\"11.5\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"34.2\" y1=\"11.5\" x2=\"10.5\" y2=\"3.7\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><text x=\"63.4\" y=\"-39.2\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" aria-hidden=\"true\">O</text><text x=\"63.4\" y=\"-39.2\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#c0392b\">O</text><text x=\"71.4\" y=\"-39.2\" text-anchor=\"start\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" aria-hidden=\"true\">H</text><text x=\"71.4\" y=\"-39.2\" text-anchor=\"start\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#c0392b\">H</text><text x=\"126.7\" y=\"6.8\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" aria-hidden=\"true\">Br</text><text x=\"126.7\" y=\"6.8\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#8a5a1c\">Br</text><text x=\"0.0\" y=\"6.8\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" aria-hidden=\"true\">Cl</text><text x=\"0.0\" y=\"6.8\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#2e8b57\">Cl</text></svg>",
+    "new": "<img src=\"https://itsdrdan.github.io/textbook/figures/inline/2-bromo-5-chlorocyclopentanol.svg\" alt=\"Skeletal structure of 2-bromo-5-chlorocyclopentanol\" width=\"205\" style=\"max-width:100%;height:auto\" />",
+    "count": 1,
+    "note": "BO ACC-01"
+   },
+   {
+    "old": "<svg style=\"max-width:100%;height:auto\" viewbox=\"-36 -32 166 65\" width=\"166\" height=\"65\" role=\"img\" aria-label=\"Skeletal structure of ethane-1,2-diol (ethylene glycol)\"><line x1=\"9.0\" y1=\"4.0\" x2=\"29.4\" y2=\"-10.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"29.4\" y1=\"-10.4\" x2=\"58.8\" y2=\"10.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"58.8\" y1=\"10.4\" x2=\"79.2\" y2=\"-4.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><text x=\"0.0\" y=\"16.9\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" aria-hidden=\"true\">O</text><text x=\"0.0\" y=\"16.9\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#c0392b\">O</text><text x=\"-8.0\" y=\"16.9\" text-anchor=\"end\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" aria-hidden=\"true\">H</text><text x=\"-8.0\" y=\"16.9\" text-anchor=\"end\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#c0392b\">H</text><text x=\"88.2\" y=\"-3.9\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" aria-hidden=\"true\">O</text><text x=\"88.2\" y=\"-3.9\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#c0392b\">O</text><text x=\"96.2\" y=\"-3.9\" text-anchor=\"start\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" aria-hidden=\"true\">H</text><text x=\"96.2\" y=\"-3.9\" text-anchor=\"start\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#c0392b\">H</text></svg>",
+    "new": "<img src=\"https://itsdrdan.github.io/textbook/figures/inline/ethane-1-2-diol-ethylene-glycol.svg\" alt=\"Skeletal structure of ethane-1,2-diol (ethylene glycol)\" width=\"166\" style=\"max-width:100%;height:auto\" />",
+    "count": 1,
+    "note": "BO ACC-01"
+   },
+   {
+    "old": "<svg style=\"max-width:100%;height:auto\" viewbox=\"-36 -50 196 101\" width=\"196\" height=\"101\" role=\"img\" aria-label=\"Skeletal structure of propane-1,2,3-triol (glycerol)\"><line x1=\"9.0\" y1=\"-14.0\" x2=\"29.4\" y2=\"-28.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"29.4\" y1=\"-28.4\" x2=\"58.8\" y2=\"-7.6\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"58.8\" y1=\"-7.6\" x2=\"58.8\" y2=\"17.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"58.8\" y1=\"-7.6\" x2=\"88.2\" y2=\"-28.4\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><line x1=\"88.2\" y1=\"-28.4\" x2=\"108.6\" y2=\"-14.0\" stroke=\"#2d3f4b\" stroke-width=\"2.4\" stroke-linecap=\"round\"></line><text x=\"0.0\" y=\"-1.1\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" aria-hidden=\"true\">O</text><text x=\"0.0\" y=\"-1.1\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#c0392b\">O</text><text x=\"-8.0\" y=\"-1.1\" text-anchor=\"end\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" aria-hidden=\"true\">H</text><text x=\"-8.0\" y=\"-1.1\" text-anchor=\"end\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#c0392b\">H</text><text x=\"58.8\" y=\"34.9\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" aria-hidden=\"true\">O</text><text x=\"58.8\" y=\"34.9\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#c0392b\">O</text><text x=\"66.8\" y=\"34.9\" text-anchor=\"start\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" aria-hidden=\"true\">H</text><text x=\"66.8\" y=\"34.9\" text-anchor=\"start\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#c0392b\">H</text><text x=\"117.6\" y=\"-1.1\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" aria-hidden=\"true\">O</text><text x=\"117.6\" y=\"-1.1\" text-anchor=\"middle\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#c0392b\">O</text><text x=\"125.6\" y=\"-1.1\" text-anchor=\"start\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#fff\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"round\" aria-hidden=\"true\">H</text><text x=\"125.6\" y=\"-1.1\" text-anchor=\"start\" font-size=\"19\" font-weight=\"800\" font-family=\"Inter,Helvetica,Arial,sans-serif\" fill=\"#c0392b\">H</text></svg>",
+    "new": "<img src=\"https://itsdrdan.github.io/textbook/figures/inline/propane-1-2-3-triol-glycerol.svg\" alt=\"Skeletal structure of propane-1,2,3-triol (glycerol)\" width=\"196\" style=\"max-width:100%;height:auto\" />",
+    "count": 1,
+    "note": "BO ACC-01"
+   }
+  ],
+  "488223": [
+   {
+    "old": "with its applicable license and attribution information provided where it appears.</p>",
+    "new": "with its applicable license and attribution information provided where it appears. <strong>The PDF is a mix of licenses.</strong> The 95 pages adapted from CC BY-NC-SA books stay CC BY-NC-SA 4.0 (noncommercial, share alike); the other pages are CC BY 4.0. If you copy or share a chapter or the whole PDF, follow the license shown on each page.</p>",
+    "count": 1,
+    "note": "BO RTS-03 PDF note"
+   }
+  ],
+  "597270": [
+   {
+    "old": "with its applicable license and attribution information provided where it appears.</p>",
+    "new": "with its applicable license and attribution information provided where it appears. <strong>The PDF is a mix of licenses.</strong> The 95 pages adapted from CC BY-NC-SA books stay CC BY-NC-SA 4.0 (noncommercial, share alike); the other pages are CC BY 4.0. If you copy or share a chapter or the whole PDF, follow the license shown on each page.</p>",
+    "count": 1,
+    "note": "BO RTS-03 PDF note"
+   }
+  ],
+  "598377": [
+   {
+    "old": " While the book is in the LibreTexts Workbench, the Previous and Next arrows at the top of a page can point to another college&rsquo;s book if you are not signed in.",
+    "new": " or with the Previous and Next arrows at the top of a page.",
+    "count": 1,
+    "note": "BO ACC-05 arrows"
+   },
+   {
+    "old": "Move between sections with the table of contents. or with",
+    "new": "Move between sections with the table of contents or with",
+    "count": 1,
+    "note": "BO ACC-05 arrows"
+   }
+  ],
+  "598376": [
+   {
+    "old": "supports 39 of the 50 WCAG 2.1 Level A and AA criteria and partially supports 7;",
+    "new": "supports 40 of the 50 WCAG 2.1 Level A and AA criteria and partially supports 6;",
+    "count": 1,
+    "note": "BO ACC-05"
+   },
+   {
+    "old": "The partial ratings come from four sources:",
+    "new": "The partial ratings come from three sources:",
+    "count": 1,
+    "note": "BO ACC-05"
+   },
+   {
+    "old": " a few animated figures that cannot be paused;",
+    "new": "",
+    "count": 1,
+    "note": "BO ACC-05"
+   },
+   {
+    "old": "The few animated figures (for example the rotating insulin model in 10.7) have no sound",
+    "new": "The four animated figures (for example the rotating insulin model in 10.7) have no sound",
+    "count": 1,
+    "note": "BO ACC-05"
+   },
+   {
+    "old": "<td>Partially supports</td><td>Text and practice boxes never move on their own, and videos play only when started. A few figures are animated pictures that loop with no pause control: the lipid bilayer and lung ventilation animations in 9.3, the rotating insulin model in 10.7 and the ATP synthase animation in 14.4. Each has a written description and caption.",
+    "new": "<td>Supports</td><td>Text and practice boxes never move on their own, and videos play only when started. The four animated figures (two in 9.3, one each in 10.7 and 14.4) were redrawn in December 2026. Each has a Pause button that works from the keyboard, and each starts paused for readers whose device asks for reduced motion.",
+    "count": 1,
+    "note": "BO ACC-05 2.2.2"
+   },
+   {
+    "old": " While the book is in the LibreTexts Workbench, the Previous/Next arrows can point to another book for signed-out readers (see Known Issues).",
+    "new": "",
+    "count": 1,
+    "note": "BO ACC-05 arrows"
+   },
+   {
+    "old": "<li>Previous/Next arrows (LibreTexts platform): while the book is in the LibreTexts Workbench, signed-out readers can see arrows that point to another college&rsquo;s book. Use the table of contents to move between sections. This will be checked again after the book moves to the LibreTexts Bookshelf.</li>\n",
+    "new": "",
+    "count": 1,
+    "note": "BO ACC-05 arrows"
+   },
+   {
+    "old": "<li>The four animated figures (two in 9.3, one each in 10.7 and 14.4) have no pause control yet.</li>",
+    "new": "",
+    "count": 1,
+    "note": "BO ACC-05"
+   },
+   {
+    "old": "A listening test with a screen reader (VoiceOver) on pages with math, practice boxes, and figures is planned.",
+    "new": "A listening test with a screen reader (VoiceOver) on pages with math, practice boxes, and figures is planned but has not been done.",
+    "count": 1,
+    "note": "BO ACC-05"
+   },
+   {
+    "old": "whose first strip carries the description. The 875",
+    "new": "whose first strip carries the description. Lewis structures typeset as math in 1.7 and four other sections carry a written description of the structure. The 875",
+    "count": 1,
+    "note": "BO ACC-05 1.1.1"
+   },
+   {
+    "old": "All 1,264 images have alternative text.",
+    "new": "All 1,407 images have alternative text, counting pictures that appear only in print.",
+    "count": 1,
+    "note": "BO ACC-05 count"
+   },
+   {
+    "old": "alternative text on every image (1,264)",
+    "new": "alternative text on every image (1,407)",
+    "count": 1,
+    "note": "BO ACC-05 count"
+   },
+   {
+    "old": "a title on every embedded frame (262)",
+    "new": "a title on every embedded frame (274)",
+    "count": 1,
+    "note": "BO ACC-05 count"
+   },
+   {
+    "old": "All 262 embedded frames have titles.",
+    "new": "All 274 embedded frames have titles.",
+    "count": 1,
+    "note": "BO ACC-05 count"
+   },
+   {
+    "old": "no problems in the book&rsquo;s own content.</p>",
+    "new": "no problems in the book&rsquo;s own content. The image and frame counts and the animations were checked again on December 11, 2026; the full automated scan was not repeated.</p>",
+    "count": 1,
+    "note": "BO ACC-05 date"
+   }
+  ]
+ }
+}

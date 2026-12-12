@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Animation</title>
+<!-- Four animations for the CHEM 3B textbook, each with a Pause button (WCAG 2.2.2).
+     anim.html?a=bilayer | ventilation | insulin | atp     &still=0.3 draws one still frame (used to make the print pictures).
+     Drawn by Daniel Kwasniewski, CC BY 4.0. Insulin coordinates: PDB 3I40 (CC0). -->
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#fff;font-family:Inter,Helvetica,Arial,sans-serif;color:#1d2b36}
+body{display:flex;flex-direction:column}
+#stage{flex:1;min-height:0;display:flex;align-items:center;justify-content:center}
+canvas{display:block}
+#bar{flex:0 0 52px;display:flex;align-items:center;justify-content:center}
+button{min-width:124px;height:44px;border:0;border-radius:10px;background:#1b5fa8;color:#fff;font:600 16px Inter,Helvetica,Arial,sans-serif;cursor:pointer;touch-action:manipulation}
+button:hover{background:#154c88}
+button:focus-visible{outline:3px solid #1d2b36;outline-offset:2px}
+body.still #bar{display:none}
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="c" role="img"></canvas></div>
+<div id="bar"><button id="b" type="button">Pause</button></div>
+<script src="js/anim.js"></script>
+</body>
+</html>
