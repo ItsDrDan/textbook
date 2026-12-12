@@ -1,4 +1,5 @@
 """Batch BO (2026-12-11): animations with a Pause button, PDF descriptions, license note, accessibility report.
+- (The frame width was corrected after the first save: width:Npx;max-width:100%. Rerunning this script on the original pages gives the live text.)
 - ACC-03: the four looping GIFs (9.3 twice, 10.7, 14.4) are replaced by anim.html (js/anim.js), redrawn for this book, each with a
   Pause/Play button; readers who ask for reduced motion get them paused. Print gets a still (tools/anim_stills.js, figures/anim).
 - ACC-01: inline <svg> structures become <img alt> files in figures/inline, because the PDF maker drops the aria-label of an inline SVG.
@@ -18,7 +19,7 @@ def e(p, old, nw, note):
 W = {'bilayer': (500, 380), 'ventilation': (600, 400), 'insulin': (480, 360), 'atp': (500, 450)}
 def box(a, title, still_alt):
     w, h = W[a]
-    return ('<div class="hideprint"><iframe src="%sanim.html?a=%s" title="%s" loading="lazy" style="display:block;border:0;width:100%%;max-width:%dpx;aspect-ratio:%d/%d;margin:0 auto"></iframe></div>'
+    return ('<div class="hideprint"><iframe src="%sanim.html?a=%s" title="%s" loading="lazy" style="display:block;border:0;width:%dpx;max-width:100%%;aspect-ratio:%d/%d;margin:0 auto"></iframe></div>'
             '<div class="showprint"><img src="%sfigures/anim/%s.png" alt="%s" width="%d" style="max-width:100%%;height:auto" /></div>') % (SITE, a, title, w, w, h + 52, SITE, a, still_alt, w)
 def swap(p, src, new_html, tail=''):
     m = [x for x in re.findall(r'<img[^>]*>', rd(p)) if src in x]; assert len(m) == 1, (p, src, len(m)); e(p, m[0], new_html, 'ACC-03 ' + src)

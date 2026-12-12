@@ -32,8 +32,11 @@ Corrections made on 2026-11-11 (same file names, so the book updates automatical
 
 The alt text on LibreTexts for Slide15, Slide42 and Slide49 was updated the same day to match.
 
-## Other images used by pages but not stored here
-These images are hotlinked from Wikimedia in adapted pages. Fix them on LibreTexts:
-- `Lipid_bilayer_section.gif` (section 9.x, from `src_597146`): no credit.
-- The ethane-conformation image (`src_597106`): the URL is truncated (".gi"), so the image is probably broken.
-- `All_atp_9_steps.gif` (`src_597203`): CC BY-SA 2.5. This is ShareAlike, so either credit it as CC BY-SA with an exception note, or replace it as was done for the other CC BY-SA figures.
+## Animations (`anim.html`, `js/anim.js`; print stills in `figures/anim/`)
+Drawn by Daniel Kwasniewski, CC BY 4.0, 2026-12-11. They replace four looping GIFs that could not be paused.
+- `bilayer` (9.3): after `Lipid_bilayer_section.gif` (Bensaccount, public domain).
+- `ventilation` (9.3): after `Biology_of_ventilation.gif` (Eleanor Lutz, CC0).
+- `insulin` (10.7): computed from the atom positions in PDB entry 3I40 (PDB data are CC0).
+- `atp` (14.4): after `ATPsyn.gif` (US government, public domain).
+
+`figures/inline/` holds 27 line structures that used to be inline SVG in the pages (drawn with the Bond Voyage! engine).

@@ -220,7 +220,7 @@ function size() {
   cv.style.width = S.w * k + 'px'; cv.style.height = S.h * k + 'px'; cv.width = Math.round(S.w * k * d); cv.height = Math.round(S.h * k * d); paint();
 }
 function tick(t) { if (!playing) return; if (last) u = (u + Math.min(0.1, (t - last) / 1000) / S.secs) % 1; last = t; paint(); raf = requestAnimationFrame(tick); }
-function set(p) { playing = p; last = 0; cancelAnimationFrame(raf); b.textContent = p ? '❚❚ Pause' : '▶ Play'; b.setAttribute('aria-label', p ? 'Pause animation' : 'Play animation'); if (p) raf = requestAnimationFrame(tick); }
+function set(p) { playing = p; last = 0; cancelAnimationFrame(raf); b.textContent = p ? '❚❚ Pause' : '\u25B6\uFE0E Play'; b.setAttribute('aria-label', p ? 'Pause animation' : 'Play animation'); if (p) raf = requestAnimationFrame(tick); }
 b.addEventListener('click', function () { set(!playing); });
 window.addEventListener('resize', size); size();
 if (!still) set(!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches));
