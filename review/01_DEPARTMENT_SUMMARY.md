@@ -23,7 +23,7 @@
 | ADAPT homework | one auto-graded assignment per chapter from a public CC BY 4.0 question bank (1,109 questions in ADAPT, counted live on November 29), opened from Canvas |
 | Lecture Connection blocks | on every adapted section page: the course's emphasis, worked examples, Professor Tips |
 | Clinical and local context | about 100 clinical-connection boxes; 25 Valley Connection boxes (San Joaquin Valley chemistry, each with cited sources and a "Think about it" question); the Rosa patient case in every chapter |
-| Lab tie-ins | 30 "In the Lab" boxes linking the 15 experiments and 2 workshops of the free CHEM 3B Laboratory Manual (CC BY 4.0); 28 of them also link that experiment's interactive simulation in the CHEM 3B Virtual Lab Hub (17 simulations, CC BY 4.0) |
+| Lab tie-ins | 30 "In the Lab" boxes linking the 15 experiments and 2 workshops of the free CHEM 3B Laboratory Manual (CC BY 4.0); 28 of them also link that experiment's interactive simulation in the CHEM 3B Virtual Lab Hub (20 simulations, CC BY 4.0) |
 | Media | 78 embedded video lessons (71 of the 75 distinct videos have uploaded captions; the other 4 have YouTube's automatic captions only), 11 embedded Hands-on Labs, 162 QR codes so print readers can open each practice set, lab and simulation |
 | Front and back matter | About This Book (with version history and an accessibility statement), For Instructors, Course Outline Alignment, Glossary (329 terms, each with a Spanish equivalent), Index, Source Attributions; How to Use This Book (for students) and an Accessibility Conformance Report (WCAG 2.1 A/AA, criterion by criterion). Every Chapter Guide ends with a Key Terms table (term, meaning, Spanish equivalent, section) |
 
