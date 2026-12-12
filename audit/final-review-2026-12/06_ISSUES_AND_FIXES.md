@@ -35,7 +35,7 @@ No answer key in the book or the bank marks a wrong choice as correct. The S1 it
 | CLM-01 | S2 | 4.10 (597099) mouth rinse pH; 12.7 (597180) thyroid collars (03, contradicted) | "formulated near neutral pH"; ALARA list includes thyroid collars | Wrong clinical facts in health-career boxes | See 03 | Re-read | **Fixed live 2026-12-11** (batch BG, read back) |
 | RTS-01 | S2 | 1.8 (597061) gecko feet figure (04 R-02) | Credited to Ball; it is an OpenStax *Chemistry* figure built on a Flickr photo | Wrong attribution on a redistributed image | Credit: "Figure from OpenStax *Chemistry 2e*, CC BY 4.0 (photo: modification of work by 'JC*+A!'/Flickr)", or replace the figure | Check credit line | **Fixed live 2026-12-11** (batch BG) |
 | RTS-02 | S3 | Malik pages (R-01) | "CC0" wording; the source pages are tagged public domain | Inaccurate license statement | "Adapted from Malik, *Introduction to Organic and Biochemistry* (public domain)" | Grep | **Fixed live 2026-12-11** (batch BG, every variant) |
-| RTS-03 | S3 | Adapted pages with two license statements (CH-C-034, R-05) | "CC BY-NC-SA 4.0 …" and "… CC BY 4.0; the adapted text keeps its source license" on the same page | A reuser cannot tell which license governs | One statement per page (draft in 04); add a mixed-license notice on the PDF download page | Re-read | Open — license changes stay with the author |
+| RTS-03 | S3 | Adapted pages with two license statements (CH-C-034, R-05) | "CC BY-NC-SA 4.0 …" and "… CC BY 4.0; the adapted text keeps its source license" on the same page | A reuser cannot tell which license governs | One statement per page (draft in 04); add a mixed-license notice on the PDF download page | Re-read | On-page statements done 2026-12-11 (batch BN, author approved). PDF download-page notice still open, with the author |
 | RTS-04 | S3 | Code (R-06), CREDITS.md (R-07), courtesy credits (R-04) | See 04 | Minor | See 04 | — | Open |
 
 ## B. Chemistry, key and feedback findings, S1 and S2 (28)
@@ -89,12 +89,17 @@ S3 rows (bank 29, chapters 117) stay in the reviewer CSVs and are not repeated h
 - **Bank (Try It):** `patches/bank_patch_2026-12-11_s3.py`, 19 edits on 14 items. The same 14 items went to ADAPT (3 with redrawn images: fb-3B-0681, 0682, 0692 now show [H]) and 12 to Final Boss (finalexam a52a1a4).
 - **Left for the author (needs a drawing, a source or a decision):**
   - Images: **all done 2026-12-11 (batch BL, PR #134; batch BM, PR #136):**
-    - CH-A-018 (4.2): Figure 4.2.2 and its alt now say "carbolic acid", not "phenyl alcohol" (`figures/Slide9-phenol.png`).
+    - CH-A-018 (4.2): Figure 4.2.2 and its alt say just "Phenol", the author's choice (`figures/Slide9-phenol-only.png`, batch BN; BM had "carbolic acid" earlier the same day).
     - CH-A-015 (3.2): Figure 3.2.5 cropped to its top row (`figures/Slide1-top.png`). Its alt and caption no longer mention the lower drawing-practice structures.
     - CH-A-034 (5.5): methanol removed from Figure 5.5.8 (`figures/Slide35-no-methanol.png`), along with its alt sentence.
     - CH-B-506 (10.4): the alt text of file 25914 was rewritten from the image itself. Both amino acids are drawn as zwitterions; the first one's COO⁻ and the second one's H₃N⁺ are red; the new C–N bond is circled in green and labeled "Peptide bond"; H₂O is red. The bond is green, not tan, and the first amino acid is H₃N⁺, not H₂N.
     - BANK-C-001/002: fb-3B-0764 redrawn as triolein (three 18:1 cis-9 chains). fb-3B-0854 redrawn as stearoyl (left), oleoyl (top) and linoleoyl (bottom), so it still takes 0 + 1 + 2 = 3 mol H₂, as its explanation says. Synced to ADAPT (355005, 355013: new image and alt) and Final Boss (finalexam 96a72fe).
-  - Decisions: CH-A-006 (text alternative for the MathJax structures), CH-A-009 (tip matches the instructor's exam policy), CH-A-010 (Lecture Connection example numbering, about 18 pages), CH-C-025 (heading structure in "Fats versus carbs"), CH-C-034 (license statement; see RTS-03).
+  - Decisions, made by the author 2026-12-11 and applied in batch BN:
+    - CH-A-006: done. 46 typeset structures on 597060, 597104, 597118, 597188 and 597202 have a text alternative (`role="img"` + `aria-label`). Checked in the browser's accessibility tree, not with a screen reader.
+    - CH-A-009: kept as is.
+    - CH-A-010: kept as is. Adapted examples show as "Example 7.1.1" and the lecture ones as "Example 1". The second "Example 3" in 7.3 is its answer-key entry, not a duplicate.
+    - CH-C-025: done. The repeated heading in 15.4 is gone; the Example 2 title stays.
+    - CH-C-034 / RTS-03: done. On the 59 pages that state CC BY-NC-SA 4.0, "; the adapted text keeps its source license" is cut and the CC BY 4.0 line for original material stays. The 9 public-domain-source pages are unchanged.
   - Sources (CLM-7-18, 7-38, 8-38, 9-21, 10-34): **all five opened and settled 2026-12-11, batch BK.**
     - CLM-7-18 (7.3): this is the dental anesthetic cartridge pH, not saliva. DailyMed labels give 3.3–5.5 (mepivacaine 2% with levonordefrin; prilocaine 4% with epinephrine) and 4.5–6.8 (mepivacaine 3% plain). Text, figure alt and the figure itself now say about 3.3–6.8, lowest with a vasoconstrictor such as epinephrine; sources linked.
     - CLM-7-38 (7.11): source added, DPR "SprayDays California: Community Health Tips" (work clothing, washing work clothes apart, showering before family contact, closing windows during nearby applications). Wording unchanged.
