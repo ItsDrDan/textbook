@@ -38,6 +38,11 @@
       "what": "\"Tell Dr. Dan\" page feedback form: posts {type:report, game:textbook-3b} to the shared stats script's Question reports tab",
       "where": "report.html",
       "use": "link each page to report.html?p=<LibreTexts page id>; section titles in its SECTIONS map"
+    },
+    {
+      "what": "Animation player with a Pause/Play button (canvas; keyboard, reduced motion, print stills): lipid bilayer, ventilation/alveolus, rotating insulin, ATP synthase F1",
+      "where": "anim.html, js/anim.js, figures/anim/",
+      "use": "iframe anim.html?a=bilayer|ventilation|insulin|atp; add a scene in js/anim.js"
     }
   ]
 }

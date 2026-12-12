@@ -38,7 +38,7 @@ organic chemistry; biochemistry; GOB chemistry; CHEM 102; C-ID CHEM 102; allied 
 
 | Where | How | Notes |
 |---|---|---|
-| LibreTexts Bookshelf / Commons catalog | Ask LibreTexts to move the book from the Workbench to the Bookshelf, then fill the Conductor project's summary, subjects and license and request catalog listing | The move should also fix the Previous/Next arrows for signed-out readers; recheck them afterwards. |
+| LibreTexts Bookshelf / Commons catalog | Ask LibreTexts to move the book from the Workbench to the Bookshelf, then fill the Conductor project's summary, subjects and license and request catalog listing | Request drafted in 04_LIBRETEXTS_EMAIL.md. Signed-out Previous/Next arrows already work (2026-12-11). |
 | FCC schedule (ZTC marking) | Tell the department scheduler that CHEM 3B sections using the book have no required textbook cost | ADAPT is free to students. |
 | ASCCC OERI (California community colleges) | Submit through the OERI's resource and course listings | Few open texts map to C-ID CHEM 102. |
 | OER Commons | Add as a resource (open textbook), link the LibreTexts book | Free account. |

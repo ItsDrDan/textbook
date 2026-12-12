@@ -15,14 +15,14 @@ Reviewer work ends at local patches and these documents. Nothing was pushed, pub
 ## Accessibility (owner: author with the FCC DSPS/Alternate Media office)
 
 6. **District size and Title II date.** Confirm whether SCCCD counts as a public entity of 50,000 or more (deadline April 26, 2027) or under (April 26, 2028). Plan to the earlier date until told otherwise.
-7. **PDF alt text** for 29 figures (ACC-01); **animations** with no pause (ACC-03); **six videos** with auto captions only (ACC-04).
+7. **PDF alt text** for 29 figures (ACC-01); **animations** with no pause (ACC-03); **six videos** with auto captions only (ACC-04). **Update 2026-12-11: alt text and animations done; captions: two of the six are the author's, corrections drafted.**
 8. **Listening test** (AT-01): VoiceOver in Safari and NVDA in Firefox on 3 pages (one with math, one with Try It, one with answer toggles) and one chapter PDF. Record the date, tester and results in 05. This review did not do it and does not claim it.
-9. **Revise the ACR** (ACC-05) so it matches 05.
+9. **Revise the ACR** (ACC-05) so it matches 05. **Done 2026-12-11.**
 
 ## Rights and attribution (owner: author; license changes are the author's decision)
 
 10. **Gecko figure** in 1.8 (RTS-01): fix the credit or replace the image.
-11. **Malik license wording** (RTS-02) and **one license statement per adapted page** (RTS-03); add a mixed-license note (CC BY 4.0 + CC BY-NC-SA 4.0) on the PDF download page.
+11. **Malik license wording** (RTS-02) and **one license statement per adapted page** (RTS-03); add a mixed-license note (CC BY 4.0 + CC BY-NC-SA 4.0) on the PDF download page. **Done 2026-12-11.**
 12. **Malik photo provenance**: the Silvering photo and other Malik images carry their own licenses; confirm each before a print run.
 13. **Code license** (R-06): decide whether widget/embed code gets an open license (e.g., MIT) or stays "free for educational use".
 14. **SCCCD AR/BP 3710** (intellectual property) and the **FCC OER Award** terms: confirm ownership and any required license or acknowledgment wording. The award document is not in the repository, so the review could not check it.
@@ -39,4 +39,4 @@ Reviewer work ends at local patches and these documents. Nothing was pushed, pub
 19. **SLO 5 evidence** comes from the lab manual and lab reports, not the book. Keep that evidence for program review.
 20. **Comparison follow-ups** (`work/comparison.md`): reorder 13.4/13.5 and remove the repeated ten-step glycolysis figures; answer every practice prompt on the page (e.g., two reactions in 9.2 figures); merge the two rule lists in 2.5; fix the 6.8 attribution, which says Ball's text is "reproduced unchanged" though it was edited.
 21. **146 S3 findings** in the reviewer CSVs; start with the 28 minor confirmed errors.
-22. **Author record**: the LibreTexts author field (PDF cover "Unknown").
+22. **Author record**: the LibreTexts author field (PDF cover "Unknown"). **Email to LibreTexts drafted 2026-12-11: `review/04_LIBRETEXTS_EMAIL.md`.**

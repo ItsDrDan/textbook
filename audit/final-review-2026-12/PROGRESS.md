@@ -55,3 +55,9 @@ Resume from here. Local branch: `review/2026-12-final-publication` in `github.no
 | ADAPT export files | 17 QTI zips and the CSV synced with the bank (including the fb-3B-2030 key); LICENSE.txt restored in 15 zips; 1,235 questions checked. |
 | PDF | Full compile 836bd096 after BM (1,395 pp; ~/Downloads/CHEM3B-Full-2026-12-11-BM.pdf): Figure 4.2.2 prints "carbolic acid". Chapter PDFs re-cut into pdf/ (17 files), 0 problems. |
 | Batch BN (tools/batchBN_2026-12-11.json) | Author decisions: Figure 4.2.2 "Phenol"; CH-A-006 (46 structures, 5 pages); CH-C-025 (597209); CH-C-034 (59 pages). Figure on Pages first (PR #138), then SHA check, save and read-back 66/66. On 597209 LibreTexts merged the emptied section wrapper and renumbered the later ones (text identical); pages/live matches the live page. iPhone Air: Figure 4.2.2 checked. |
+
+## 2026-12-11, batches BO and BP
+- **BO (live, PR #139):** four looping GIFs redrawn as animations with a Pause button; 31 inline drawings turned into pictures with descriptions; mixed-license note for the PDF; accessibility report corrected (40 Supports, 6 Partially, 4 N/A).
+- **BP (live):** the first PDF after BO printed QR boxes instead of the animation stills; fixed on 9.3, 10.7 and 14.4. Figures 9.3.3 and 10.10.2 had been printing without their pictures; fixed.
+- **Full PDF (job a44c49fa, 1,396 pages):** 1,363 figures, 0 without a description (was 29), 0 with a dropped picture (was 5); checked with `tools/check_pdf_figures.py`. All 17 chapter PDFs re-cut and verified, 0 problems.
+- **Open:** LibreTexts email to send; captions for the author's two Haworth videos await his OK; four videos on other channels have automatic captions only; no screen-reader listening test yet.
