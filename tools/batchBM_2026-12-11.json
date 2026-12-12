@@ -1,0 +1,21 @@
+{
+ "batch": "BM",
+ "date": "2026-12-11",
+ "uploads": [],
+ "edits": {
+  "597091": [
+   {
+    "old": "textbook/figures/Slide9.png",
+    "new": "textbook/figures/Slide9-phenol.png",
+    "count": 1,
+    "note": "BM CH-A-018"
+   },
+   {
+    "old": "phenol (phenyl alcohol), a benzene ring",
+    "new": "phenol (carbolic acid), a benzene ring",
+    "count": 1,
+    "note": "BM CH-A-018"
+   }
+  ]
+ }
+}
