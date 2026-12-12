@@ -1,6 +1,6 @@
-# Caption corrections for the two Haworth videos (proposed, not published)
+# Caption corrections for the two Haworth videos (published 2026-12-11)
 
-Source: YouTube's automatic English captions, read in YouTube Studio on 2026-12-11. Only wrong words, doubled words and "uh"/"um" change; the timing stays. I read the transcripts and did not listen to the audio, so the lines marked "listen" need a check.
+Source: YouTube's automatic English captions, read in YouTube Studio on 2026-12-11. Published on the author's OK on 2026-12-11; both videos now list an uploaded English (United States) track. Only wrong words, doubled words and "uh"/"um" change; the timing stays. I read the transcripts and did not listen to the audio, so the lines marked "listen" need a check.
 
 ## How to Draw a Haworth Projection (Ketose Edition), xMjXa2mliZA
 | Auto caption | Correction |

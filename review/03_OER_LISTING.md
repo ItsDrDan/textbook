@@ -17,7 +17,7 @@ Use after the department approves the book and it moves from the Workbench to th
 | Subjects | Chemistry; Organic Chemistry; Biochemistry; Allied Health preparation |
 | Language | English (glossary with Spanish equivalents) |
 | Formats | Online (phone-ready) and PDF |
-| Accessibility | WCAG 2.1 AA target; automated WCAG 2.1/2.2 AA scan of every page clean (2026-11-20); every image described; captioned videos (69 of 75 with uploaded captions); Accessibility Conformance Report in the Front Matter; math is MathJax text with speech; tagged PDF |
+| Accessibility | WCAG 2.1 AA target; automated WCAG 2.1/2.2 AA scan of every page clean (2026-11-20); every image described; captioned videos (71 of 75 with uploaded captions); Accessibility Conformance Report in the Front Matter; math is MathJax text with speech; tagged PDF |
 | Ancillaries | ADAPT homework (15 assignments, public CC BY 4.0 question bank), about 120 Try It boxes, 1,640 exercises and practice problems with worked answers, Chapter Guides, For Instructors page, Course Outline Alignment, companion CHEM 3B Laboratory Manual (CC BY 4.0), CHEM 3B Virtual Lab Hub (17 lab simulations, CC BY 4.0), ItsDrDan study games |
 
 ## Short description (about 50 words)
