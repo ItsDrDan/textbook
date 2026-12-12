@@ -15,7 +15,7 @@ Reviewer work ends at local patches and these documents. Nothing was pushed, pub
 ## Accessibility (owner: author with the FCC DSPS/Alternate Media office)
 
 6. **District size and Title II date.** Confirm whether SCCCD counts as a public entity of 50,000 or more (deadline April 26, 2027) or under (April 26, 2028). Plan to the earlier date until told otherwise.
-7. **PDF alt text** for 29 figures (ACC-01); **animations** with no pause (ACC-03); **six videos** with auto captions only (ACC-04). **Update 2026-12-11: alt text and animations done; captions: two of the six are the author's, corrections drafted.**
+7. **PDF alt text** for 29 figures (ACC-01); **animations** with no pause (ACC-03); **six videos** with auto captions only (ACC-04). **Update 2026-12-11: alt text and animations done; the author's two videos now have corrected captions; four on other channels remain.**
 8. **Listening test** (AT-01): VoiceOver in Safari and NVDA in Firefox on 3 pages (one with math, one with Try It, one with answer toggles) and one chapter PDF. Record the date, tester and results in 05. This review did not do it and does not claim it.
 9. **Revise the ACR** (ACC-05) so it matches 05. **Done 2026-12-11.**
 
