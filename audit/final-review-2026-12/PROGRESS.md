@@ -69,4 +69,4 @@ Resume from here. Local branch: `review/2026-12-final-publication` in `github.no
 
 ## 2026-12-13, batch BR
 - **Screen links (live):** the new virtual labs are linked from the In the Lab boxes: soap 9.2, digestion 13.3, urinalysis 13.9, 15.5 and 15.7; 598377 now says all 30 boxes link a simulation. Saved and read back 6/6; pages/live synced.
-- **Print QR blocks (not saved yet):** the `print` edits in `tools/batchBR_2026-12-13.json`. Save them only after `t/vl{soap,digest,urine}.html` and `qr/vl{soap,digest,urine}.svg` are live on GitHub Pages. The QR images were decoded and point to the right short links.
+- **Print QR blocks (live):** after PR #144 put the short links and QR images on GitHub Pages, the `print` edits in `tools/batchBR_2026-12-13.json` were saved to 597145, 597191, 597195, 597213 and 597215 and read back 5/5; pages/live synced. The QR images were decoded and point to the right short links. LibreTexts' page-PDF service refused requests (429), so the boxes were checked in a local print-width layout only: **check these five boxes in the next full PDF** (13.3 has three QR codes side by side).
