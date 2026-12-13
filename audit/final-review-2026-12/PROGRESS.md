@@ -66,3 +66,7 @@ Resume from here. Local branch: `review/2026-12-final-publication` in `github.no
 ## 2026-12-12, batch BQ
 - **BQ (live):** virtual-lab wording on 597396, 598377, 597272 and 598376 (`tools/batchBQ_2026-12-12.json`): printed reports need a make-up link; the three new labs (soap, digestion of foods, urinalysis) are named; the accessibility report now says 20 simulations. The hub's `tools/check.js` passed for all 20 on 2026-12-12 (axe WCAG 2.1 A/AA on the opening screen, 375 px width). Saved and read back 4/4; pages/live synced. Not in the PDF yet.
 - **Canvas Sandbox 154647:** 185 book links match the live titles; 36 hidden lab items published; three lab pages, three book links and the make-up link wording added; Start Here and Instructor Guide updated.
+
+## 2026-12-13, batch BR
+- **Screen links (live):** the new virtual labs are linked from the In the Lab boxes: soap 9.2, digestion 13.3, urinalysis 13.9, 15.5 and 15.7; 598377 now says all 30 boxes link a simulation. Saved and read back 6/6; pages/live synced.
+- **Print QR blocks (not saved yet):** the `print` edits in `tools/batchBR_2026-12-13.json`. Save them only after `t/vl{soap,digest,urine}.html` and `qr/vl{soap,digest,urine}.svg` are live on GitHub Pages. The QR images were decoded and point to the right short links.
