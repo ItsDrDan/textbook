@@ -62,3 +62,7 @@ Resume from here. Local branch: `review/2026-12-final-publication` in `github.no
 - **Full PDF (job a44c49fa, 1,396 pages):** 1,363 figures, 0 without a description (was 29), 0 with a dropped picture (was 5); checked with `tools/check_pdf_figures.py`. All 17 chapter PDFs re-cut and verified, 0 problems.
 - **Open:** LibreTexts email sent 2026-12-11, awaiting a reply; four videos on other channels have automatic captions only; no screen-reader listening test yet.
 - **Captions (2026-12-11):** corrected English captions published on xMjXa2mliZA and ckrRl0L3sr4; 598376 updated to 71 of 75 (after SHA 7bad29e8).
+
+## 2026-12-12, batch BQ
+- **BQ (live):** virtual-lab wording on 597396, 598377, 597272 and 598376 (`tools/batchBQ_2026-12-12.json`): printed reports need a make-up link; the three new labs (soap, digestion of foods, urinalysis) are named; the accessibility report now says 20 simulations. The hub's `tools/check.js` passed for all 20 on 2026-12-12 (axe WCAG 2.1 A/AA on the opening screen, 375 px width). Saved and read back 4/4; pages/live synced. Not in the PDF yet.
+- **Canvas Sandbox 154647:** 185 book links match the live titles; 36 hidden lab items published; three lab pages, three book links and the make-up link wording added; Start Here and Instructor Guide updated.

@@ -1,0 +1,54 @@
+{
+ "597396": {
+  "before": "7038a29ca500c02926203e45e9a1adec4033431f022795049f2d04c830574d6b",
+  "after": "7eb7c76ababa719b1e6e88f80cc82906323b1584f1301800273605a8509bb747",
+  "edits": [
+   [
+    "simulated-urine analysis is not yet in the manual.</li>",
+    "simulated-urine analysis is not yet in the manual. Both topics have a virtual lab (next item).</li>"
+   ],
+   [
+    "has an interactive simulation of every experiment and workshop in the manual. Students run",
+    "has 20 interactive simulations: every experiment and workshop in the manual, plus three new labs that are not in the manual yet (<a href=\"https://itsdrdan.github.io/chem3blabs/labs/soap/\" target=\"_blank\" rel=\"noopener\">Making and Testing Soap</a>, <a href=\"https://itsdrdan.github.io/chem3blabs/labs/digest/\" target=\"_blank\" rel=\"noopener\">Digestion of Foods</a> and <a href=\"https://itsdrdan.github.io/chem3blabs/labs/urine/\" target=\"_blank\" rel=\"noopener\">Urinalysis</a>, which uses simulated urine). Students run"
+   ],
+   [
+    "answer the manual&rsquo;s questions and print the report sheet. Use it for",
+    "and answer the lab&rsquo;s questions. Every station is open for practice, but the report PDFs open only with a <strong>make-up link</strong>, a signed link that names the student, the lab and the last day it works. Dr. Dan makes these links for FCC CHEM 3B students; the instructor guide explains what instructors at other schools can do. A virtual lab does not count as one of the hands-on experiments. Use it for"
+   ]
+  ]
+ },
+ "598377": {
+  "before": "0c76fb5887a4b60cbcb67e99813aa5f40c48d2e88ca53deb57702b9958d056a3",
+  "after": "14ce759d6474436b8c7e654ce6e8ae3d1cc32f728567a17782aa512a44d166c0",
+  "edits": [
+   [
+    "answer the manual&rsquo;s questions. Use it to prepare before lab, to review for a lab practical, or for a make-up your instructor approves.",
+    "answer the lab&rsquo;s questions. Every station is open for practice, so use it to prepare before lab or to review for a lab practical. You can also use it for a make-up your instructor approves: to print the report for credit, you need a make-up link from your instructor, and you can get it before or after you do the lab."
+   ]
+  ]
+ },
+ "597272": {
+  "before": "88a8efc42abf1abc0985e6433c3739626b9f72d724dbe6e83a05532d72810831",
+  "after": "25db11fb03f707e017be81bba5e9f2c2894e2be5127c086a3a3a4a8ef076fd5d",
+  "edits": [
+   [
+    "describe it for courses that run it).</p>",
+    "describe it for courses that run it). The Virtual Lab Hub has a simulation for each of these topics: <a href=\"https://itsdrdan.github.io/chem3blabs/labs/digest/\" target=\"_blank\" rel=\"noopener\">Digestion of Foods</a> and <a href=\"https://itsdrdan.github.io/chem3blabs/labs/urine/\" target=\"_blank\" rel=\"noopener\">Urinalysis</a>, which uses simulated urine.</p>"
+   ]
+  ]
+ },
+ "598376": {
+  "before": "7bad29e8fe5cad091d72c3f38f3d2dc982076a5292f1628ebf08d7d37f449f2a",
+  "after": "3e77042b53988cb3561ab3faab1cc7b7b8e4025edab9c21f1577bde6ef426473",
+  "edits": [
+   [
+    "each of its 17 simulations passes",
+    "each of its 20 simulations passes"
+   ],
+   [
+    "375-pixel phone screen. (last full run of all 17: November 29, 2026).",
+    "375-pixel phone screen (last full run of all 20: December 12, 2026)."
+   ]
+  ]
+ }
+}
