@@ -1,4 +1,4 @@
-"""Batch RG (2026-12-15; links made bigger and bold, and each card kept on one printed page, in later saves the same day): a "Review Games" section on each chapter's Practice Games page, with cards for
+"""Batch RG (2026-12-15; links made bigger and bold, and each card kept on one printed page, in later saves the same day; the intro line and the first card are wrapped in div.rg-keep so the heading never prints alone at the bottom of a page (the PDF printer ignores break-after:avoid)): a "Review Games" section on each chapter's Practice Games page, with cards for
 Carbon Cosmos! (a planet of that chapter) and Trail Mixture! (the CHEM 3B Day Hike of that chapter).
 Link cards, not frames (the pages already hold 4 to 7 game frames). Each card prints as a QR block (same as batch AK/BA).
 Carbon Cosmos! numbers its planets by the 17 course units (games/data/chapters.js), Trail Mixture! by the 15 book chapters.
@@ -66,8 +66,8 @@ for n, (page, title, planets, stop) in CH.items():
               f'the Day Hike to {stop} (Chapter {n}, {title}).', A(tmu, f'Start the {stop} Day Hike in a new tab'),
               f'rg{nn}t', f'This game runs online (the {stop} Day Hike).')
     OUT[page] = ('<div class="mt-section"><h2 class="editable">Review Games</h2>\n'
-                 '<p>Two story games that review this chapter. Each link opens this chapter&rsquo;s part of the game in a new tab. '
-                 'Play them after the games above, or when you review for an exam.</p>\n' + c1 + c2 + '</div>')
+                 '<div class="rg-keep" style="page-break-inside:avoid;break-inside:avoid;"><p>Two story games that review this chapter. Each link opens this chapter&rsquo;s part of the game in a new tab. '
+                 'Play them after the games above, or when you review for an exam.</p>\n' + c1 + '</div>' + c2 + '</div>')
     FWD[f'rg{nn}c'] = qr_p[2].replace('&amp;', '&'); FWD[f'rg{nn}t'] = tmu.replace('&amp;', '&')
 tpl = '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Open the game</title><meta http-equiv="refresh" content="0; url={a}"><script>location.replace("{u}")</script></head><body style="font-family:system-ui,sans-serif;padding:24px"><p><a href="{a}">Open the game</a></p></body></html>\n'
 for code, u in FWD.items():
