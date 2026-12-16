@@ -1,4 +1,4 @@
-"""Batch RG (2026-12-15; links made bigger and bold in a second save the same day): a "Review Games" section on each chapter's Practice Games page, with cards for
+"""Batch RG (2026-12-15; links made bigger and bold, and each card kept on one printed page, in later saves the same day): a "Review Games" section on each chapter's Practice Games page, with cards for
 Carbon Cosmos! (a planet of that chapter) and Trail Mixture! (the CHEM 3B Day Hike of that chapter).
 Link cards, not frames (the pages already hold 4 to 7 game frames). Each card prints as a QR block (same as batch AK/BA).
 Carbon Cosmos! numbers its planets by the 17 course units (games/data/chapters.js), Trail Mixture! by the 15 book chapters.
@@ -39,7 +39,7 @@ def qrblock(code, lead):
             f'alt="QR code for {T}{code}" width="96" height="96" style="float:right;width:96px;height:96px;margin:0 0 6px 12px;" />'
             f'<p>{lead} Scan the QR code or go to <strong>{T}{code}</strong>.</p></div>')
 def card(icon, color, title, about, forch, links, code, lead):
-    return (f'<div class="box-note" style="border-left:6px solid {color};overflow:hidden;">\n'
+    return (f'<div class="box-note" style="border-left:6px solid {color};overflow:hidden;page-break-inside:avoid;break-inside:avoid;">\n'
             f'<img src="{ICON}{icon}.svg" alt="" width="56" height="56" style="float:left;width:56px;height:56px;margin:2px 12px 6px 0;" />\n'
             f'<p class="boxtitle">{title}</p>\n<p>{about}</p>\n<p><strong>For this chapter:</strong> {forch}</p>\n'
             f'<div class="hideprint dd-noprint">\n<p style="font-size:1.05em;">{links}</p>\n</div>\n{qrblock(code, lead)}\n</div>\n')
