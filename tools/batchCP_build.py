@@ -1,7 +1,7 @@
 """Batch CP (2026-12-16): Chirality Pilot! hands-on lab boxes, the same pattern as batch AJ (frame in ?view=lab) with the
 batch AK/AL print block (QR code + short address; the "Not loading?" line in div.hideprint.dd-noprint).
 5.5 (597106): Flight School from lesson 1 (chiral carbons, then mirror pairs, diastereomers, Fischer D/L), before "Try It: Chirality".
-7.2 (597135): the Polarized light lesson (polarimeter: + or −, racemic mixtures), after the Looking Closer: Polarized Light text.
+8.2 (597135): the Polarized light lesson (polarimeter: + or −, racemic mixtures), after the Looking Closer: Polarized Light text.
 Writes t/597106lab.html, t/597135lab.html, qr/597106lab.svg, qr/597135lab.svg, tools/batchCP_2026-12-16.json and audit/preview/<id>.html.
 Before publishing: re-pull both pages from LibreTexts (pages/live may be older than the live page) and re-run.
 Run from the repo root with segno (a venv)."""
@@ -29,7 +29,7 @@ PLAN = [
   '(enantiomers, diastereomers or the same molecule) and dock on the carbon that sets D or L in a Fischer view. '
   'Start with lesson 1; the Map button lists every lesson. Your progress is saved in this browser.',
   G + '?mode=learn&level=1&view=lab', 640),
- ('597135', '7.2', '597135lab', 'after the dextrorotatory/levorotatory paragraph (end of Looking Closer: Polarized Light), before the Summary',
+ ('597135', '8.2', '597135lab', 'after the dextrorotatory/levorotatory paragraph (end of Looking Closer: Polarized Light), before the Summary',
   '\n\n<span id="Summary"></span>', 'before',
   'Hands-on Lab: The polarimeter',
   'Predict what a tube does to plane-polarized light: turn it right (+), turn it left (&minus;), or not at all. '
