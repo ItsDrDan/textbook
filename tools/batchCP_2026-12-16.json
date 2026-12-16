@@ -1,0 +1,23 @@
+{
+ "uploads": [],
+ "edits": {
+  "597106": [
+   {
+    "old": "<div class=\"box-note\" style=\"border-left:6px solid #86509b;\">\n<p class=\"boxtitle\">Try It: Chirality</p>",
+    "new": "<div class=\"box-note\" style=\"border-left:6px solid #1f8a70;\">\n<p class=\"boxtitle\">Hands-on Lab: Chirality Pilot!</p>\n<p>Turn real molecules in 3-D. Fly your ship to each carbon and star the chiral ones, then sort mirror-image pairs (enantiomers, diastereomers or the same molecule) and dock on the carbon that sets D or L in a Fischer view. Start with lesson 1; the Map button lists every lesson. Your progress is saved in this browser.</p>\n<p class=\"hideprint\"><iframe src=\"https://itsdrdan.github.io/chiralitypilot/?mode=learn&amp;level=1&amp;view=lab\" width=\"100%\" height=\"640\" style=\"border:0;border-radius:12px;background:#f5f6fb;\" title=\"Hands-on Lab: Chirality Pilot!\" loading=\"lazy\"></iframe></p>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>\n<div class=\"hideprint dd-noprint\">\n<p style=\"font-size:0.9em;\">Not loading? <a style=\"text-decoration:underline\" target=\"_blank\" rel=\"noopener\" href=\"https://itsdrdan.github.io/chiralitypilot/?mode=learn&amp;level=1&amp;view=lab\">Open this lab in a new tab</a>.</p>\n</div>\n<div class=\"showprint\" style=\"font-size:0.9em;overflow:hidden;\"><img src=\"https://itsdrdan.github.io/textbook/qr/597106lab.svg\" alt=\"QR code for itsdrdan.github.io/textbook/t/597106lab\" width=\"96\" height=\"96\" style=\"float:right;width:96px;height:96px;margin:0 0 6px 12px;\" /><p>This lab runs online in <em>Chirality Pilot!</em>. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597106lab</strong>.</p></div>\n</div>\n\n<div class=\"box-note\" style=\"border-left:6px solid #86509b;\">\n<p class=\"boxtitle\">Try It: Chirality</p>",
+    "count": 1,
+    "note": "5.5: before \"Try It: Chirality\"",
+    "why": "Author request 2026-12-16 (\"Work on 1-4, 6-7\": item 4, the CHEM 3B textbook box)"
+   }
+  ],
+  "597135": [
+   {
+    "old": "\n\n<span id=\"Summary\"></span>",
+    "new": "\n<div class=\"box-note\" style=\"border-left:6px solid #1f8a70;\">\n<p class=\"boxtitle\">Hands-on Lab: The polarimeter</p>\n<p>Predict what a tube does to plane-polarized light: turn it right (+), turn it left (&minus;), or not at all. You will meet mirror images (equal and opposite turns), 50:50 mixtures of mirror images, and D sugars that turn light to the left. Your progress is saved in this browser.</p>\n<p class=\"hideprint\"><iframe src=\"https://itsdrdan.github.io/chiralitypilot/?mode=learn&amp;level=11&amp;view=lab\" width=\"100%\" height=\"600\" style=\"border:0;border-radius:12px;background:#f5f6fb;\" title=\"Hands-on Lab: The polarimeter\" loading=\"lazy\"></iframe></p>\n<style type=\"text/css\">/*<![CDATA[*/@media print { .mt-content-container div.hideprint.dd-noprint, div.hideprint.dd-noprint { display: none !important; visibility: hidden !important; } }/*]]>*/</style>\n<div class=\"hideprint dd-noprint\">\n<p style=\"font-size:0.9em;\">Not loading? <a style=\"text-decoration:underline\" target=\"_blank\" rel=\"noopener\" href=\"https://itsdrdan.github.io/chiralitypilot/?mode=learn&amp;level=11&amp;view=lab\">Open this lab in a new tab</a>.</p>\n</div>\n<div class=\"showprint\" style=\"font-size:0.9em;overflow:hidden;\"><img src=\"https://itsdrdan.github.io/textbook/qr/597135lab.svg\" alt=\"QR code for itsdrdan.github.io/textbook/t/597135lab\" width=\"96\" height=\"96\" style=\"float:right;width:96px;height:96px;margin:0 0 6px 12px;\" /><p>This lab runs online in <em>Chirality Pilot!</em>. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597135lab</strong>.</p></div>\n</div>\n<span id=\"Summary\"></span>",
+    "count": 1,
+    "note": "7.2: after the dextrorotatory/levorotatory paragraph (end of Looking Closer: Polarized Light), before the Summary",
+    "why": "Author request 2026-12-16 (\"Work on 1-4, 6-7\": item 4, the CHEM 3B textbook box)"
+   }
+  ]
+ }
+}
