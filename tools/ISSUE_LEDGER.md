@@ -785,3 +785,10 @@ Published on LibreTexts (18 pages, 117 replacements; `tools/pka_removal_fixes_20
   - All 41 pages were saved and read back byte-identical to the planned text. 40 matched their `before` hash. **3.2 (597079)** differed from the repo copy only in LibreTexts wrapper tags (same text, images and links), so its one edit was applied to the live text. Its repo copy has the same edit in the older wrapper format; both hashes are in `batchFC_sha_2026-12-23.json` (`repo_copy`, `after`).
   - Do not tag a question from Chapter 4 or later as `aromatic`: the 3.8 set loads that whole topic.
   - Next full PDF: check the new Practice boxes, their answer keys and the 24 new QR blocks.
+
+- **2026-12-23 Batch FD published (instructor: "Publish batch 4"):** the five author decisions from the final review, 12 edits on 7 pages. All 7 pages matched their `before` hashes and read back identical to `after`.
+  - **6.65(e)** (597120): 2- and 3-methylbutanoic acid are **skeletal** isomers, as in 2.3 and 5.5 (a moved methyl branch changes the skeleton).
+  - **3° amines and amides** (7.2, 7.5, 7.68b): no longer said to dissolve less well than 1° and 2°; small ones dissolve because they accept hydrogen bonds from water.
+  - **4.8** (597097): dimethyl ether is very soluble in water, not miscible; only ethanol mixes in any proportion.
+  - **1.8** (597061): three OpenStax *Chemistry 2e* figures relabeled CC BY-NC-SA 4.0.
+  - **Credits page** (597270): Malik's text is "Public domain"; the CC0 label and deed link were removed.
