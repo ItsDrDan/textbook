@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" role="img" aria-label="Four Fischer projections of 2,3,4-trihydroxybutanal, labeled W to Z, each with CHO at the top, two chiral carbons, and CH2OH at the bottom. W: OH on the right at both C2 and C3. X: OH on the left at both carbons. Y: OH on the left at C2 and on the right at C3. Z: OH on the right at C2 and on the left at C3.">
+<rect width="100%" height="100%" rx="14" fill="#ffffff" stroke="#e2dccd" stroke-width="2" stroke-dasharray="6 4"/>
+<g font-family="Lato,Helvetica,Arial,sans-serif" font-size="17" fill="#2d3f4b" text-anchor="middle">
+<g transform="translate(92,0)">
+<text text-anchor="start" x="-6.1" y="42" font-weight="700">CHO</text>
+<line x1="0" y1="50" x2="0" y2="92" stroke="#2d3f4b" stroke-width="2.4"/>
+<line x1="-52" y1="104" x2="52" y2="104" stroke="#2d3f4b" stroke-width="2.4"/>
+<text x="-68" y="110">H</text><text x="74" y="110" fill="#c0392b" font-weight="700">OH</text>
+<circle cx="0" cy="104" r="4.5" fill="#2d3f4b"/>
+<line x1="-52" y1="170" x2="52" y2="170" stroke="#2d3f4b" stroke-width="2.4"/>
+<text x="-68" y="176">H</text><text x="74" y="176" fill="#c0392b" font-weight="700">OH</text>
+<circle cx="0" cy="170" r="4.5" fill="#2d3f4b"/>
+<line x1="0" y1="104" x2="0" y2="170" stroke="#2d3f4b" stroke-width="2.4"/>
+<line x1="0" y1="170" x2="0" y2="212" stroke="#2d3f4b" stroke-width="2.4"/>
+<text text-anchor="start" x="-6.1" y="236" font-weight="700">CH<tspan baseline-shift="sub" font-size="12">2</tspan>OH</text>
+<text x="0" y="268" font-size="17" fill="#1f4e79" font-weight="800">W</text>
+<text x="0" y="288" font-size="13" fill="#6b7a85">D</text>
+</g>
+<g transform="translate(305,0)">
+<text text-anchor="start" x="-6.1" y="42" font-weight="700">CHO</text>
+<line x1="0" y1="50" x2="0" y2="92" stroke="#2d3f4b" stroke-width="2.4"/>
+<line x1="-52" y1="104" x2="52" y2="104" stroke="#2d3f4b" stroke-width="2.4"/>
+<text x="-74" y="110" fill="#c0392b" font-weight="700">HO</text><text x="68" y="110">H</text>
+<circle cx="0" cy="104" r="4.5" fill="#2d3f4b"/>
+<line x1="-52" y1="170" x2="52" y2="170" stroke="#2d3f4b" stroke-width="2.4"/>
+<text x="-74" y="176" fill="#c0392b" font-weight="700">HO</text><text x="68" y="176">H</text>
+<circle cx="0" cy="170" r="4.5" fill="#2d3f4b"/>
+<line x1="0" y1="104" x2="0" y2="170" stroke="#2d3f4b" stroke-width="2.4"/>
+<line x1="0" y1="170" x2="0" y2="212" stroke="#2d3f4b" stroke-width="2.4"/>
+<text text-anchor="start" x="-6.1" y="236" font-weight="700">CH<tspan baseline-shift="sub" font-size="12">2</tspan>OH</text>
+<text x="0" y="268" font-size="17" fill="#1f4e79" font-weight="800">X</text>
+<text x="0" y="288" font-size="13" fill="#6b7a85">L (mirror of W)</text>
+</g>
+<g transform="translate(510,0)">
+<text text-anchor="start" x="-6.1" y="42" font-weight="700">CHO</text>
+<line x1="0" y1="50" x2="0" y2="92" stroke="#2d3f4b" stroke-width="2.4"/>
+<line x1="-52" y1="104" x2="52" y2="104" stroke="#2d3f4b" stroke-width="2.4"/>
+<text x="-74" y="110" fill="#c0392b" font-weight="700">HO</text><text x="68" y="110">H</text>
+<circle cx="0" cy="104" r="4.5" fill="#2d3f4b"/>
+<line x1="-52" y1="170" x2="52" y2="170" stroke="#2d3f4b" stroke-width="2.4"/>
+<text x="-68" y="176">H</text><text x="74" y="176" fill="#c0392b" font-weight="700">OH</text>
+<circle cx="0" cy="170" r="4.5" fill="#2d3f4b"/>
+<line x1="0" y1="104" x2="0" y2="170" stroke="#2d3f4b" stroke-width="2.4"/>
+<line x1="0" y1="170" x2="0" y2="212" stroke="#2d3f4b" stroke-width="2.4"/>
+<text text-anchor="start" x="-6.1" y="236" font-weight="700">CH<tspan baseline-shift="sub" font-size="12">2</tspan>OH</text>
+<text x="0" y="268" font-size="17" fill="#1f4e79" font-weight="800">Y</text>
+<text x="0" y="288" font-size="13" fill="#6b7a85">D</text>
+</g>
+<g transform="translate(725,0)">
+<text text-anchor="start" x="-6.1" y="42" font-weight="700">CHO</text>
+<line x1="0" y1="50" x2="0" y2="92" stroke="#2d3f4b" stroke-width="2.4"/>
+<line x1="-52" y1="104" x2="52" y2="104" stroke="#2d3f4b" stroke-width="2.4"/>
+<text x="-68" y="110">H</text><text x="74" y="110" fill="#c0392b" font-weight="700">OH</text>
+<circle cx="0" cy="104" r="4.5" fill="#2d3f4b"/>
+<line x1="-52" y1="170" x2="52" y2="170" stroke="#2d3f4b" stroke-width="2.4"/>
+<text x="-74" y="176" fill="#c0392b" font-weight="700">HO</text><text x="68" y="176">H</text>
+<circle cx="0" cy="170" r="4.5" fill="#2d3f4b"/>
+<line x1="0" y1="104" x2="0" y2="170" stroke="#2d3f4b" stroke-width="2.4"/>
+<line x1="0" y1="170" x2="0" y2="212" stroke="#2d3f4b" stroke-width="2.4"/>
+<text text-anchor="start" x="-6.1" y="236" font-weight="700">CH<tspan baseline-shift="sub" font-size="12">2</tspan>OH</text>
+<text x="0" y="268" font-size="17" fill="#1f4e79" font-weight="800">Z</text>
+<text x="0" y="288" font-size="13" fill="#6b7a85">L</text>
+</g>
+<line x1="199" y1="30" x2="199" y2="250" stroke="#9aa5ad" stroke-width="2" stroke-dasharray="8 6"/><text x="199" y="20" font-size="12" fill="#6b7a85">mirror</text>
+
+</g></svg>
