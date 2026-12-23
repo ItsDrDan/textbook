@@ -817,3 +817,5 @@ Published on LibreTexts (18 pages, 117 replacements; `tools/pka_removal_fixes_20
   - Also fixed: 15 review Example 4 called thiolysis the first step of beta-oxidation (it is step 4); 10.2 Example 1 part (b) had fallen out of its box; 7.1's aniline question gave away the numbering; six "Practice (lecture style)" questions in Chapters 4 and 5 now have an Answer button.
   - Beta-hydroxybutyrate is drawn in the D form (OH on the right), the one the body makes. Beta-hydroxyacyl CoA in beta-oxidation is L (OH on the left).
   - `tools/sidebyside.py` now also keeps "+" signs and arrows in the row.
+
+- **2026-12-23 Batch FO (instructor: "Publish the two Answer buttons"):** the last two paragraphs outside Chapters 4 to 6 that showed a question with its answer (2.5 alkane naming, 597069; 14.1 carbon count, 597200) now have an Answer button. The answers still print.
