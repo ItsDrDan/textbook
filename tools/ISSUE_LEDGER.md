@@ -794,3 +794,5 @@ Published on LibreTexts (18 pages, 117 replacements; `tools/pka_removal_fixes_20
   - **Credits page** (597270): Malik's text is "Public domain"; the CC0 label and deed link were removed.
 
 - **2026-12-23 Section 11.4 citation fixed (instructor: "Publish it"):** the penicillin allergy sentence (597169) cited CDC for "fewer than 1% of the whole population" and "more than 9 in 10", but the CDC page says less than 1% of patients who reported an allergy and has no 9-in-10 figure. The 1% figure was removed. CDC now supports the 10%, and AAAAI supports "more than 9 in 10". Saved and read back identical (sha256 19232e7a…9bd9).
+
+- **2026-12-23 Batch FF (instructor: "Publish the fix"):** the shared Answer-button style block was missing from the 19 pages where batch FC added a page's first answer drop-down, so "Answer" showed as plain text. The same block used on 133 other pages is now at the top of each. No wording changed. Found in the iPhone simulator. **Rule:** a page's first `<details>` answer needs this style block.
