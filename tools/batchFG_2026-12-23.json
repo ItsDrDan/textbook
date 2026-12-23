@@ -63,7 +63,10 @@
   "597079": {
    "before": "c13c112a443e84ec9114c0a6e130ee6a2b800e1ef9c2deee02b8064b1ea85480",
    "after": "6a659d48618e531f5ad7efb4412565da0e85bd7c6fce5fdc4eec251dbe441851",
-   "answers": 1
+   "answers": 1,
+   "live_before": "cc20083cc4e91949768483698a9dcbc92defe9ca76a01e547eaccdf4d79cf040",
+   "live_after": "f4d2b0fcab23f08510c91cd9cc09e3dfe79f1867c3fbfbeaa3c97b2589be7081",
+   "note": "live copy has LibreTexts wrapper tags; same edit applied to the live text"
   },
   "597080": {
    "before": "9eaf5d08130fdccf0cf59e544e38563a663e2af50d81edddfd7afdde7c2fe383",
