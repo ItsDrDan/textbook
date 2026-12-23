@@ -91,44 +91,46 @@ function glucoseRing() {
 /* ---------------- 3. Partial hydrogenation of an oil (5.4) ---------------- */
 /* skeletal fatty-acid chain: n carbons after the carbonyl carbon; db = list of {pos, cis} (bond between C pos and pos+1, C1 = carbonyl) */
 function fattyChain(x, y, n, dbs, hlDb = []) {
-  // n carbons drawn after the carbonyl C (C1); bond k joins C(k+1)–C(k+2). cis C=C at positions in dbs bends the chain by 60°.
-  const L = 21; let pts = [[x, y]], D = 0, kinkSign = -1, o = "";
-  for (let k = 0; k < n - 1; k++) { const pos = k + 2; const hd = D + (k % 2 === 0 ? -30 : 30); const [px, py] = pts[k];
-    pts.push([px + L * Math.cos(rad(hd)), py + L * Math.sin(rad(hd))]);
-    if (dbs.includes(pos)) { D += 22 * kinkSign; kinkSign = -kinkSign; } }
-  for (let k = 0; k < n - 1; k++) { const pos = k + 2, isDb = dbs.includes(pos); const [x1, y1] = pts[k], [x2, y2] = pts[k + 1];
+  // n carbons including C1 (the carbonyl C already labeled "C", where the chain starts); bond k joins C(k+1)-C(k+2).
+  // Every C=C is cis: the chain turns the same way before and after it (both neighbors on one side), so the chain bends.
+  const L = 21; const pts = [[x, y]]; let h = -30, turn = 60;
+  for (let k = 0; k < n - 1; k++) { const pos = k + 1; const [px, py] = pts[k];
+    pts.push([px + L * Math.cos(rad(h)), py + L * Math.sin(rad(h))]);
+    if (dbs.includes(pos + 1)) { h -= 45; turn = -45; }        // turn into the C=C
+    else if (dbs.includes(pos)) { h -= 45; turn = 60; }        // same turn out of it
+    else { h += turn; turn = -turn; } }
+  let o = '';
+  for (let k = 0; k < n - 1; k++) { const pos = k + 1, isDb = dbs.includes(pos); const [x1, y1] = pts[k], [x2, y2] = pts[k + 1];
     if (isDb && hlDb.includes(pos)) o += `<circle cx="${r1((x1 + x2) / 2)}" cy="${r1((y1 + y2) / 2)}" r="15" fill="#fff0a8" stroke="#e8c547" stroke-width="1.2"/>`;
     o += line(x1, y1, x2, y2, 2.2);
-    if (isDb) { // second line on the side toward the neighbours (inside of the kink)
-      const nb = pts[k + 2] || pts[k - 1]; const dx = x2 - x1, dy = y2 - y1, Ln = Math.hypot(dx, dy); let nx = -dy / Ln * 5, ny = dx / Ln * 5;
+    if (isDb) { const nb = pts[k + 2]; const dx = x2 - x1, dy = y2 - y1, Ln = Math.hypot(dx, dy); let nx = -dy / Ln * 5, ny = dx / Ln * 5;
       const mx = (x1 + x2) / 2, my = (y1 + y2) / 2; if ((nb[0] - mx) * nx + (nb[1] - my) * ny < 0) { nx = -nx; ny = -ny; }
       o += line(x1 + dx * .18 + nx, y1 + dy * .18 + ny, x2 - dx * .18 + nx, y2 - dy * .18 + ny, 2.2); } }
-  const end = pts.reduce((m, p) => p[0] > m[0] ? p : m, pts[0]);
-  return { svg: o, end: [end[0], y] };
+  return { svg: o, end: pts[pts.length - 1] };
 }
-function triglyceride(x, y, chains, title, hl = [[], [], []]) {
+function triglyceride(x, y, chains, title, hl = [[], [], []], o_top = 0) {
   let o = ''; const rows = [0, 84, 168];
   o += label(x, y + rows[0], 'CH_2', 16).svg + label(x + 4, y + rows[1], 'CH', 16).svg + label(x, y + rows[2], 'CH_2', 16).svg;
   o += line(x + 14, y + 13, x + 14, y + rows[1] - 13) + line(x + 14, y + rows[1] + 13, x + 14, y + rows[2] - 13);
   rows.forEach((ry, i) => { const yy = y + ry; o += line(x + 40, yy, x + 56, yy) + label(x + 60, yy, 'O', 16, { color: RED }).svg + line(x + 74, yy, x + 90, yy);
     o += label(x + 94, yy, 'C', 16).svg + dbl(x + 99, yy - 11, x + 99, yy - 28, 3) + label(x + 99, yy - 36, 'O', 15, { anchor: 'middle', color: RED }).svg;
-    const ch = chains[i]; const f = fattyChain(x + 112, yy, 17, ch.db, hl[i] || []); o += f.svg;
-    o += label(f.end[0] + 14, yy, ch.name, 13.5, { weight: 800, color: ch.color || '#3b4a63' }).svg; });
-  o += label(x - 6, y - 96, title, 15, { weight: 900, color: '#3b4a63' }).svg;
+    const ch = chains[i]; const f = fattyChain(x + 112, yy, 18, ch.db, hl[i] || []); o += f.svg;
+    o += label(f.end[0] + 14, f.end[1], ch.name, 13.5, { weight: 800, color: ch.color || '#3b4a63' }).svg; });
+  o += label(x - 6, y - (o_top || 96), title, 15, { weight: 900, color: '#3b4a63' }).svg;
   return o;
 }
 function hydrogenation() {
   const W = 760; let o = TITLE(18, 30, 'Partial hydrogenation of a vegetable oil');
   const LIN = { name: 'linoleate (2 C=C)', db: [9, 12], color: '#2c5f9c' }, OLE = { name: 'oleate (1 C=C)', db: [9], color: '#23704f' }, STE = { name: 'stearate (0 C=C)', db: [], color: '#9c3346' };
-  o += triglyceride(30, 170, [LIN, LIN, OLE], 'Vegetable oil (liquid): a triglyceride with unsaturated chains', [[12], [12], [9]]);
-  const ay = 410; o += line(240, ay, 240, ay + 70, 3.4) + head(240, ay + 76, 90, INK, 14);
+  o += triglyceride(30, 220, [LIN, LIN, OLE], 'Vegetable oil (liquid): a triglyceride with unsaturated (cis) chains', [[12], [12], [9]], 156);
+  const ay = 440; o += line(240, ay, 240, ay + 70, 3.4) + head(240, ay + 76, 90, INK, 14);
   o += label(256, ay + 22, '+ 3 H_2', 16, { weight: 800, color: '#1f6f8b' }).svg + label(256, ay + 46, 'Ni catalyst, heat', 14, { color: MUTED, weight: 700, italic: true }).svg;
   o += label(256, ay + 68, 'H_2 adds across some C=C bonds', 13.5, { color: MUTED, weight: 700 }).svg;
-  o += triglyceride(30, 640, [OLE, OLE, STE], 'Partially hydrogenated oil (soft solid, e.g. margarine)');
-  const H = 900; o += note(18, H - 58, 'Fewer C=C double bonds = straighter chains that pack together, so the fat is more solid.');
+  o += triglyceride(30, 680, [OLE, OLE, STE], 'Partially hydrogenated oil (soft solid, e.g. margarine)', [[], [], []], 116);
+  const H = 940; o += note(18, H - 58, 'Fewer C=C double bonds = straighter chains that pack together, so the fat is more solid.');
   o += note(18, H - 40, 'The highlighted C=C bonds are the ones that react. Partial hydrogenation can also flip some');
   o += note(18, H - 22, 'cis C=C bonds to trans, which is where trans fats come from.');
-  return svgWrap(W, H, o, 'Partial hydrogenation of a vegetable oil. Top: a liquid triglyceride, a glycerol backbone with three ester-linked 18-carbon chains: two linoleate chains with two C=C double bonds each and one oleate chain with one C=C. Adding 3 H2 with a nickel catalyst and heat saturates some of the double bonds. Bottom: a partially hydrogenated, soft solid fat with two oleate chains and one fully saturated stearate chain. Fewer double bonds make straighter chains that pack together; partial hydrogenation can also convert some cis double bonds to trans.');
+  return svgWrap(W, H, o, 'Partial hydrogenation of a vegetable oil. Top: a liquid triglyceride, a glycerol backbone with three ester-linked 18-carbon chains: two linoleate chains with two C=C double bonds each and one oleate chain with one C=C. Every C=C is cis, so each unsaturated chain bends. Adding 3 H2 with a nickel catalyst and heat saturates some of the double bonds. Bottom: a partially hydrogenated, soft solid fat with two oleate chains and one fully saturated stearate chain. Fewer double bonds make straighter chains that pack together; partial hydrogenation can also convert some cis double bonds to trans.');
 }
 
 /* ---------------- 4. Sphingolipid general structure (9.4) ---------------- */
