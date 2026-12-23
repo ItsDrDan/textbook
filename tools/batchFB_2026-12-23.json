@@ -1,0 +1,1129 @@
+{
+ "batch": "FB",
+ "date": "2026-12-23",
+ "uploads": [],
+ "edits": {
+  "597054": [
+   {
+    "old": "<img alt=\"Outline of the periodic table with the main-group columns on the right filled in. For groups 14 through 17 the number of covalent bonds normally formed is listed (4, 3, 2 and 1) and hydrogen at top left forms 1; the Lewis symbols C, N, O and F appear above their columns.\" class=\"internal\" src=\"/@api/deki/files/240216/Number.jpg\" fileid=\"240216\" />",
+    "new": "<img alt=\"Outline of the periodic table with the main-group columns on the right filled in. For groups 14 through 17 the number of covalent bonds normally formed is listed (4, 3, 2 and 1) and hydrogen at top left forms 1; the Lewis symbols C, N, O and F appear above their columns. In the third row, phosphorus is listed as 3 or 5 and sulfur as 2 or 6.\" class=\"internal\" src=\"/@api/deki/files/240216/Number.jpg\" fileid=\"240216\" />",
+    "count": 1,
+    "note": "FB 1.1: The table prints these numbers. The description left them out."
+   }
+  ],
+  "597056": [
+   {
+    "old": "<img alt=\"Formaldehyde, CH2O, drawn as a Lewis dot structure with a C double-bonded to O (two shared pairs) and bonded to two H, and as the line structure with C double bond O and two lone pairs on O.\" class=\"internal\" src=\"/@api/deki/files/201731/imageedit_51_4537477660.png\" fileid=\"201731\" />",
+    "new": "<img alt=\"Formaldehyde, CH2O, drawn two ways. Left, a Lewis dot structure: C and O share two pairs of electrons, C shares one pair with each H, and O has two lone pairs. Right, the line structure: C double bond O, two lone pairs on O, and a single bond from C to each H.\" width=\"420\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/formaldehyde.svg\" />",
+    "count": 1,
+    "note": "FB 1.3: O was drawn with one pair and two single dots. It now has two clear lone pairs."
+   },
+   {
+    "old": "<img alt=\"Lewis structure of acetylene, C2H2, shown as H:C:::C:H with three shared pairs between the carbons, or as H dash C triple-bond C dash H.\" class=\"internal\" src=\"/@api/deki/files/201733/imageedit_43_5196429528.jpg\" fileid=\"201733\" />",
+    "new": "<img alt=\"Lewis structure of acetylene, C2H2, shown as H:C:::C:H with three shared pairs between the carbons, or as H dash C triple-bond C dash H.\" width=\"440\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/acetylene.svg\" />",
+    "count": 1,
+    "note": "FB 1.3: The second drawing mixed dots and lines. It is now H–C≡C–H."
+   }
+  ],
+  "597058": [
+   {
+    "old": "<img alt=\"Ammonia drawn with wedge-and-dash bonds: N at the top with a lone pair above it, bonded to three H atoms below in a pyramid.\" class=\"internal\" src=\"/@api/deki/files/201758/imageedit_73_4726698555.jpg\" fileid=\"201758\" />",
+    "new": "<img alt=\"Ammonia drawn with wedge-and-dash bonds: N with a lone pair above it, bonded to three H atoms below in a pyramid. The lone pair is two dots with no line to it.\" width=\"160\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/ammonia-wedge.svg\" />",
+    "count": 1,
+    "note": "FB 1.5: The lone pair sat at the end of a line, like a bonded atom, so N seemed to have four bonds."
+   },
+   {
+    "old": "<img alt=\"Water drawn with wedge-and-dash bonds: O with two lone pairs at the top, bonded to two H atoms that make a bent shape.\" class=\"internal\" src=\"/@api/deki/files/201757/imageedit_76_3022246848.jpg\" fileid=\"201757\" />",
+    "new": "<img alt=\"Water drawn in three dimensions: O with one lone pair above it and one at its left, bonded to two H atoms, one by a plain line and one by a solid wedge, in a bent shape. The lone pairs are dots with no line to them.\" width=\"160\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/water-wedge.svg\" />",
+    "count": 1,
+    "note": "FB 1.5: The lone pairs sat at the ends of lines, like bonded atoms."
+   },
+   {
+    "old": "<img alt=\"Space-filling model of ammonia: a large blue nitrogen sphere with three white hydrogen spheres attached below it, forming a trigonal pyramid.\" style=\"width: 151px; height: 121px;\" class=\"internal\" src=\"/@api/deki/files/294831/clipboard_ed79bd66cb66ca157536990b08a8ee10b.png\" fileid=\"294831\" width=\"151px\" height=\"121px\" />",
+    "new": "<img alt=\"Ball-and-stick model of ammonia: a large blue nitrogen sphere with three white hydrogen spheres attached below it, forming a trigonal pyramid.\" style=\"width: 151px; height: 121px;\" class=\"internal\" src=\"/@api/deki/files/294831/clipboard_ed79bd66cb66ca157536990b08a8ee10b.png\" fileid=\"294831\" width=\"151px\" height=\"121px\" />",
+    "count": 1,
+    "note": "FB 1.5: The picture is a ball-and-stick model."
+   },
+   {
+    "old": "<img alt=\"Ball-and-stick comparison. Non-polar: BF3, a trigonal planar molecule whose three bond dipoles (arrows toward F) cancel. Polar: NH3, a trigonal pyramid with a lone pair whose three bond dipoles point toward N and do not cancel.\" style=\"width: 580.9926147460938px; height: 243.9889678955078px;\" class=\"internal\" src=\"/@api/deki/files/240942/BF3NH3.jpg\" fileid=\"240942\" width=\"580.9926147460938px\" height=\"243.9889678955078px\" />",
+    "new": "<img alt=\"Two molecules compared. Nonpolar: BF3, a trigonal planar molecule whose three bond dipoles (red arrows toward F) cancel. Polar: NH3, a trigonal pyramid with a lone pair on N, whose three bond dipoles (red arrows toward N) do not cancel; a blue net dipole arrow points up, toward the lone pair.\" width=\"630\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/bf3-nh3.svg\" />",
+    "count": 1,
+    "note": "FB 1.5: NH3 looked as flat as BF3 and had no lone pair, so the figure could not show why its dipoles add up."
+   },
+   {
+    "old": "anic, and Biological Chemistry</em> by Ball, Hill and Scott, CC BY-NC-SA 3.0.)</figcaption>\n</figure>\n\n<p>Some oth",
+    "new": "anic, and Biological Chemistry</em> by Ball, Hill and Scott, CC BY-NC-SA 3.0; redrawn.)</figcaption>\n</figure>\n\n<p>Some oth",
+    "count": 1,
+    "note": "FB 1.5: The license asks us to say what was changed."
+   },
+   {
+    "old": "<img alt=\"Six molecules drawn with bond-dipole arrows pointing toward the more electronegative atom: HCl, BCl3, CH2O, NH3, CHCl3 and CCl4. Partial charges (delta plus and delta minus) are marked on the atoms.\" class=\"internal\" src=\"/@api/deki/files/294090/clipboard_e80d7bad788f32a4782350dbb9b3e2844.png\" fileid=\"294090\" />",
+    "new": "<img alt=\"Six molecules drawn with bond-dipole arrows pointing toward the more electronegative atom: HCl, BCl3, CH2O, NH3, CHCl3 and CCl4. Bond dipoles are red arrows; a blue arrow shows the net dipole for HCl, CH2O, NH3 and CHCl3. BCl3 and CCl4 have no net dipole.\" class=\"internal\" src=\"/@api/deki/files/294090/clipboard_e80d7bad788f32a4782350dbb9b3e2844.png\" fileid=\"294090\" />",
+    "count": 1,
+    "note": "FB 1.5: No partial charges appear in the picture. The description now matches the picture."
+   }
+  ],
+  "597059": [
+   {
+    "old": "<img alt=\"Structure (c): a five-carbon chain CH3-CH2-CH-CH2-CH3 with an OH group on the middle carbon.\" class=\"internal\" src=\"/@api/deki/files/201773/imageedit_128_9898825570.png\" fileid=\"201773\" />",
+    "new": "<img alt=\"Structure (c): a six-carbon chain CH3-CH2-CH2-CH-CH2-CH3 with an OH group on the CH carbon, the third carbon from the right end.\" class=\"internal\" src=\"/@api/deki/files/201773/imageedit_128_9898825570.png\" fileid=\"201773\" />",
+    "count": 1,
+    "note": "FB 1.6: The old description was a different molecule with five carbons."
+   }
+  ],
+  "597060": [
+   {
+    "old": "The plane defined by \\(\\ce{C}\\), \\(\\ce{H}\\) on the top, and \\(\\ce{H}\\) on the right is in the plane of the paper in this perspective drawing (Figure \\(\\PageIndex{1}\\)a). The \\(\\ce{H}\\) on the hashed wedge is going below, and the \\(\\ce{H}\\) on the solid wedge is coming above the plane of the paper. The plane of the paper cuts through the middle of two \\(\\ce{H's}\\) on the left of the drawing. The point of view is slightly above \\(\\ce{C}\\) towards the top-right corner.",
+    "new": "\\(\\ce{C}\\), the \\(\\ce{H}\\) at the top and the \\(\\ce{H}\\) at the left lie in the plane of the paper in this perspective drawing (Figure \\(\\PageIndex{1}\\)a). The \\(\\ce{H}\\) on the solid wedge (right) points toward you, and the \\(\\ce{H}\\) on the hashed wedge (right) points away from you.",
+    "count": 1,
+    "note": "FB 1.7: Left and right were swapped in the text."
+   },
+   {
+    "old": "The plane of the paper (or the screen) is along the plane of \\(\\ce{C}\\) and two \\(\\ce{H's}\\) to the right and cuts through the middle of the two \\(\\ce{H's}\\) on the left (angle of view is slightly above \\(\\ce{C}\\), toward the top-right corner) b)",
+    "new": "The plane of the paper (or the screen) contains \\(\\ce{C}\\) and the two \\(\\ce{H's}\\) drawn with plain lines (top and left). Of the two \\(\\ce{H's}\\) on the right, the solid wedge comes toward you and the hashed wedge goes behind. b)",
+    "count": 1,
+    "note": "FB 1.7: Left and right were swapped in the caption."
+   },
+   {
+    "old": "<img alt=\"Methane drawn with a faint tetrahedron around it: C at the center bonded to four H atoms at the corners, with wedge and dash bonds.\" class=\"internal\" src=\"/@api/deki/files/414733/clipboard_e84edcc86580a72387ee137e6e28c79c2.png\" fileid=\"414733\" />",
+    "new": "<img alt=\"Methane drawn with a faint tetrahedron around it: C at the center bonded to four H atoms at the corners. The H at the top and the H at the left are on plain lines; the two H at the right are on a solid wedge and a hashed wedge.\" class=\"internal\" src=\"/@api/deki/files/414733/clipboard_e84edcc86580a72387ee137e6e28c79c2.png\" fileid=\"414733\" />",
+    "count": 1,
+    "note": "FB 1.7: Says which bonds are where."
+   },
+   {
+    "old": "<img alt=\"Space-filling model of methane: a large gray carbon sphere with four smaller white hydrogen spheres on its surface.\" class=\"internal\" src=\"/@api/deki/files/414715/clipboard_ea6a73c96fa7c27ea5cde95d3bb2f19c1.png\" fileid=\"414715\" />",
+    "new": "<img alt=\"Ball-and-stick model of methane: a large gray carbon sphere with four smaller white hydrogen spheres on its surface.\" class=\"internal\" src=\"/@api/deki/files/414715/clipboard_ea6a73c96fa7c27ea5cde95d3bb2f19c1.png\" fileid=\"414715\" />",
+    "count": 1,
+    "note": "FB 1.7: The picture shows sticks between the atoms."
+   },
+   {
+    "old": "<img alt=\"Space-filling model of methane: a large gray carbon sphere with four white hydrogen spheres on its surface.\" style=\"width: 89px; height: 71px;\" class=\"internal\" src=\"/@api/deki/files/414715/clipboard_ea6a73c96fa7c27ea5cde95d3bb2f19c1.png\" fileid=\"414715\" width=\"89px\" height=\"71px\" />",
+    "new": "<img alt=\"Ball-and-stick model of methane: a large gray carbon sphere with four white hydrogen spheres on its surface.\" style=\"width: 89px; height: 71px;\" class=\"internal\" src=\"/@api/deki/files/414715/clipboard_ea6a73c96fa7c27ea5cde95d3bb2f19c1.png\" fileid=\"414715\" width=\"89px\" height=\"71px\" />",
+    "count": 1,
+    "note": "FB 1.7: The picture shows sticks between the atoms."
+   },
+   {
+    "old": "<img alt=\"Four-step figure for drawing butane. Step 1: draw the carbon chain C-C-C-C. Step 2: give each carbon four bonds by adding H atoms (the Lewis or expanded formula). Step 3: condense the H atoms onto each carbon with subscripts, CH3CH2CH2CH3 (the condensed formula). Step 4: draw a zigzag line with carbons at the ends and corners (the skeletal formula); H atoms on each carbon equal 4 minus the number of bonds shown. Red arrows connect the steps.\" class=\"internal\" src=\"/@api/deki/files/512734/fig-p597060-steps-butane.png\" fileid=\"512734\" />",
+    "new": "<img alt=\"Four-step figure for drawing butane. Step 1: draw the carbon chain C-C-C-C. Step 2: give each carbon four bonds by adding H atoms (the Lewis or expanded formula). Step 3: condense the H atoms onto each carbon with subscripts, CH3CH2CH2CH3 (the condensed formula). Step 4: draw a zigzag line with carbons at the ends and corners (the skeletal formula); H atoms on each carbon equal 4 minus the number of bonds shown. Red arrows connect the steps.\" width=\"702\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/steps-butane.png\" />",
+    "count": 1,
+    "note": "FB 1.7: Step 3 told students to write H to the left of C, but the formula beside it has H on the right."
+   },
+   {
+    "old": "<img alt=\"Four-step figure for drawing an amine, CH3CH2NHCH3. Step 1: draw the chain with the heteroatom in it, C-C-N-C. Step 2: carbon gets four bonds and nitrogen three; add the missing H atoms (expanded formula). Step 3: condense to CH3CH2NHCH3. Step 4: draw the zigzag skeletal formula with the N shown in blue together with its H.\" class=\"internal\" src=\"/@api/deki/files/512735/fig-p597060-steps-amine.png\" fileid=\"512735\" />",
+    "new": "<img alt=\"Four-step figure for drawing an amine, CH3CH2NHCH3. Step 1: draw the chain with the heteroatom in it, C-C-N-C. Step 2: carbon gets four bonds and nitrogen three; add the missing H atoms (expanded formula). Step 3: condense to CH3CH2NHCH3. Step 4: draw the zigzag skeletal formula with the N shown in blue together with its H.\" width=\"702\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/steps-amine.png\" />",
+    "count": 1,
+    "note": "FB 1.7: Step 3 told students to write H to the left of C, but the formula beside it has H on the right."
+   },
+   {
+    "old": "<img alt=\"Four-step figure for drawing 1-chlorobutane. Step 1: draw the chain C-C-C-C. Step 2: give each carbon four bonds, adding a Cl on the end carbon and H atoms elsewhere (expanded formula). Step 3: condense to CH3CH2CH2CH2Cl. Step 4: draw the zigzag skeletal formula ending in Cl, shown in green.\" class=\"internal\" src=\"/@api/deki/files/512736/fig-p597060-steps-chlorobutane.png\" fileid=\"512736\" />",
+    "new": "<img alt=\"Four-step figure for drawing 1-chlorobutane. Step 1: draw the chain C-C-C-C. Step 2: give each carbon four bonds, adding a Cl on the end carbon and H atoms elsewhere (expanded formula). Step 3: condense to CH3CH2CH2CH2Cl. Step 4: draw the zigzag skeletal formula ending in Cl, shown in green.\" width=\"706\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/steps-chlorobutane.png\" />",
+    "count": 1,
+    "note": "FB 1.7: Step 3 told students to write H to the left of C, but the formula beside it has H on the right."
+   }
+  ],
+  "597061": [
+   {
+    "old": "<img alt=\"H-F with a partial positive charge (delta plus) over H, a partial negative charge (delta minus) over F, and a crossed arrow pointing from H toward F, the more electronegative atom.\" class=\"internal\" style=\"width: 535.994px; height: 53.9915px;\" src=\"/@api/deki/files/27612/8.4.jpg\" fileid=\"27612\" width=\"535.994px\" height=\"53.9915px\" />",
+    "new": "<img alt=\"H-F with a plain bond, a partial positive charge (delta plus) over H, a partial negative charge (delta minus) over F, and a crossed arrow pointing from H toward F, the more electronegative atom.\" width=\"180\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/hf-dipole.svg\" />",
+    "count": 1,
+    "note": "FB 1.8: A solid wedge was used as the dipole arrow. In this chapter a wedge means “toward you.”"
+   },
+   {
+    "old": "anic, and Biological Chemistry</em> by Ball, Hill and Scott, CC BY-NC-SA 3.0.)</figcaption>\n</figure>\n\n<p>The char",
+    "new": "anic, and Biological Chemistry</em> by Ball, Hill and Scott, CC BY-NC-SA 3.0; redrawn.)</figcaption>\n</figure>\n\n<p>The char",
+    "count": 1,
+    "note": "FB 1.8: The license asks us to say what was changed."
+   },
+   {
+    "old": "<img alt=\"Five water molecules drawn as red oxygen and white hydrogen spheres; dotted lines from each hydrogen to the oxygen of a neighboring molecule show hydrogen bonds linking the molecules in a network.\" class=\"internal\" style=\"width: 380px; height: 186px;\" src=\"/@api/deki/files/137588/CNX_Chem_10_01_HBonding.jpg\" fileid=\"137588\" width=\"380px\" height=\"186px\" />",
+    "new": "<img alt=\"Five water molecules drawn as red oxygen and white hydrogen spheres; dotted lines from each hydrogen to the oxygen of a neighboring molecule show hydrogen bonds linking the molecules in a network.\" width=\"380\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/water-network.jpg\" />",
+    "count": 1,
+    "note": "FB 1.8: At the lower right, both H atoms of one water pointed to the same O. Each now has its own neighbor."
+   },
+   {
+    "old": "anic, and Biological Chemistry</em> by Ball, Hill and Scott, CC BY-NC-SA 3.0.)</figcaption>\n</figure>\n\n<p>A <b>hyd",
+    "new": "anic, and Biological Chemistry</em> by Ball, Hill and Scott, CC BY-NC-SA 3.0; hydrogen bonds at the lower right corrected.)</figcaption>\n</figure>\n\n<p>A <b>hyd",
+    "count": 1,
+    "note": "FB 1.8: The license asks us to say what was changed."
+   },
+   {
+    "old": "<img alt=\"Line graph titled 'Carbon Family' of boiling point (temperature in degrees Celsius, from minus 200 to minus 40) versus period (2 to 5). Four points rise steadily: CH4 at about minus 160, SiH4 at about minus 110, GeH4 at about minus 90 and SnH4 at about minus 50.\" class=\"internal\" height=\"379\" width=\"587\" src=\"/@api/deki/files/137592/150471966947410.png\" fileid=\"137592\" />",
+    "new": "<img alt=\"Line graph of boiling point in degrees Celsius versus period for the hydrides of the carbon family. The points rise steadily: CH4 at about minus 162, SiH4 at about minus 112, GeH4 at about minus 88 and SnH4 at about minus 52.\" width=\"650\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/carbon-family-bp.svg\" />",
+    "count": 1,
+    "note": "FB 1.8: SiH4 was plotted near −120 °C. The measured value is −112 °C."
+   },
+   {
+    "old": "anic, and Biological Chemistry</em> by Ball, Hill and Scott, CC BY-NC-SA 3.0.)</figcaption>\n</figure>\n</div></div>",
+    "new": "anic, and Biological Chemistry</em> by Ball, Hill and Scott, CC BY-NC-SA 3.0; redrawn with SiH<sub>4</sub> at &minus;112 &deg;C.)</figcaption>\n</figure>\n</div></div>",
+    "count": 1,
+    "note": "FB 1.8: The license asks us to say what was changed."
+   }
+  ],
+  "597069": [
+   {
+    "old": "<img alt=\"A carbon skeleton drawn in red: C-C-C-C with the chain turning down after the third carbon to a fifth carbon, showing that the longest continuous chain need not be written in a straight line.\" height=\"72\" width=\"610\" class=\"internal\" src=\"/@api/deki/files/27438/LCC.jpg\" fileid=\"27438\" />",
+    "new": "<img alt=\"Carbon skeleton: three red carbons across, then down one and across one more, making a five-carbon red chain. A black carbon to the right of the third carbon is a branch. The longest continuous chain need not be written in a straight line.\" height=\"72\" width=\"610\" class=\"internal\" src=\"/@api/deki/files/27438/LCC.jpg\" fileid=\"27438\" />",
+    "count": 1,
+    "note": "FB 2.5: The description now matches the picture."
+   }
+  ],
+  "597072": [
+   {
+    "old": "<img alt=\"Three condensed formulas of halogenated alkanes: CH3CH2Cl with the Cl in green, CH3CHBrCH2Br with the Br atoms in orange, and CH3CHClCH3 with the Cl in green.\" style=\"width: 600px; height: 45px;\" class=\"internal\" src=\"/@api/deki/files/27512/halogenated_hydrocarbons.jpg\" fileid=\"27512\" width=\"600px\" height=\"45px\" />",
+    "new": "<img alt=\"Three condensed formulas of halogenated alkanes: CH3CH2Cl with the Cl in green, CH3CHBrCH2Br with the first Br in orange, and CH3CHICH2Cl with the I in purple and the Cl in green.\" style=\"width: 600px; height: 45px;\" class=\"internal\" src=\"/@api/deki/files/27512/halogenated_hydrocarbons.jpg\" fileid=\"27512\" width=\"600px\" height=\"45px\" />",
+    "count": 1,
+    "note": "FB 2.8: The old description named a different third compound."
+   }
+  ],
+  "597073": [
+   {
+    "old": "<img alt=\"Ball-and-spring model of cyclopropane: three red carbon spheres joined in a triangle by bent springs, each carbon carrying two light-blue hydrogen spheres.\" style=\"width: 216px; height: 183px;max-width:100%;height:auto;\" class=\"internal\" height=\"183px\" src=\"/@api/deki/files/73279/%253DFig1a2.6.jpg\" fileid=\"73279\" width=\"216px\" />",
+    "new": "<img alt=\"Ball-and-spring model of cyclopropane: three red carbon spheres joined in a triangle by bent springs, each carbon carrying two light-blue hydrogen spheres (one hydrogen on the top carbon is hidden behind it).\" style=\"width: 216px; height: 183px;max-width:100%;height:auto;\" class=\"internal\" height=\"183px\" src=\"/@api/deki/files/73279/%253DFig1a2.6.jpg\" fileid=\"73279\" width=\"216px\" />",
+    "count": 1,
+    "note": "FB 2.9: Only five hydrogens can be seen."
+   }
+  ],
+  "597074": [
+   {
+    "old": "<img class=\"internal\" alt=\"Halogenation (substitution): ethane gives chloroethane\" width=\"605\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512434/fig-p597074-2.svg\" fileid=\"512434\" />",
+    "new": "<img class=\"internal\" alt=\"Halogenation (substitution): ethane plus Cl2, with light, gives chloroethane plus HCl.\" width=\"605\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512434/fig-p597074-2.svg\" fileid=\"512434\" />",
+    "count": 1,
+    "note": "FB 2.10: The description left out the reagents or a product that the picture shows."
+   },
+   {
+    "old": "<img class=\"internal\" alt=\"Halogenation (substitution): ethane gives chloroethane\" width=\"605\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512436/fig-p597074-4.svg\" fileid=\"512436\" />",
+    "new": "<img class=\"internal\" alt=\"Halogenation (substitution): ethane plus Cl2, with light, gives chloroethane plus HCl.\" width=\"605\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512436/fig-p597074-4.svg\" fileid=\"512436\" />",
+    "count": 1,
+    "note": "FB 2.10: The description left out the reagents or a product that the picture shows."
+   }
+  ],
+  "597082": [
+   {
+    "old": "<strike> [ </strike>CH<sub>2</sub>CH<sub>2</sub><strike> ] </strike><em><sub>n</sub></em>",
+    "new": "&ndash;(CH<sub>2</sub>&ndash;CH<sub>2</sub>)<em><sub>n</sub></em>&ndash;",
+    "count": 1,
+    "note": "FB 3.5: The brackets were crossed out to look like bonds. A screen reader can announce that as deleted text."
+   },
+   {
+    "old": "<img alt=\"Two drawings of a hip joint: a natural ball-and-socket joint, and the same joint replaced with a metal ball and stem fitted into a polymer socket.\" class=\"internal\" src=\"/@api/deki/files/128167/clipboard_e427f5a9db38a54013935029191a32f40.png\" fileid=\"128167\" />",
+    "new": "<img alt=\"Two drawings of a hip joint: a natural ball-and-socket joint, and the same joint replaced with a metal ball and stem fitted into a cup. The polymer liner of the cup is not labeled in the drawing.\" class=\"internal\" src=\"/@api/deki/files/128167/clipboard_e427f5a9db38a54013935029191a32f40.png\" fileid=\"128167\" />",
+    "count": 1,
+    "note": "FB 3.5: No polymer part can be seen in the drawing."
+   }
+  ],
+  "597086": [
+   {
+    "old": "<img class=\"internal\" alt=\"Hydrogenation: propene gives propane\" width=\"511\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512448/fig-p597086-1.svg\" fileid=\"512448\" />",
+    "new": "<img class=\"internal\" alt=\"Hydrogenation: propene plus H2, with Pt or Ni over the arrow, gives propane.\" width=\"511\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512448/fig-p597086-1.svg\" fileid=\"512448\" />",
+    "count": 1,
+    "note": "FB 3.9: The description left out the reagents or a product that the picture shows."
+   },
+   {
+    "old": "<img class=\"internal\" alt=\"Halogenation (addition): ethene (ethylene) gives 1,2-dibromoethane\" width=\"535\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512449/fig-p597086-2.svg\" fileid=\"512449\" />",
+    "new": "<img class=\"internal\" alt=\"Halogenation (addition): ethene (ethylene) plus Br2 gives 1,2-dibromoethane.\" width=\"535\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512449/fig-p597086-2.svg\" fileid=\"512449\" />",
+    "count": 1,
+    "note": "FB 3.9: The description left out the reagents or a product that the picture shows."
+   },
+   {
+    "old": "<img class=\"internal\" alt=\"Hydrohalogenation: propene gives 2-chloropropane\" width=\"524\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512450/fig-p597086-3.svg\" fileid=\"512450\" />",
+    "new": "<img class=\"internal\" alt=\"Hydrohalogenation: propene plus HCl gives 2-chloropropane.\" width=\"524\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512450/fig-p597086-3.svg\" fileid=\"512450\" />",
+    "count": 1,
+    "note": "FB 3.9: The description left out the reagents or a product that the picture shows."
+   },
+   {
+    "old": "<img class=\"internal\" alt=\"Hydration: 1-butene gives 2-butanol\" width=\"591\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512451/fig-p597086-4.svg\" fileid=\"512451\" />",
+    "new": "<img class=\"internal\" alt=\"Hydration: 1-butene plus H2O, with H+ (H2SO4) over the arrow, gives 2-butanol.\" width=\"591\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512451/fig-p597086-4.svg\" fileid=\"512451\" />",
+    "count": 1,
+    "note": "FB 3.9: The description left out the reagents or a product that the picture shows."
+   },
+   {
+    "old": "<img class=\"internal\" alt=\"Hydrogenation: propene gives propane\" width=\"511\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512452/fig-p597086-5.svg\" fileid=\"512452\" />",
+    "new": "<img class=\"internal\" alt=\"Hydrogenation: propene plus H2, with Pt or Ni over the arrow, gives propane.\" width=\"511\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512452/fig-p597086-5.svg\" fileid=\"512452\" />",
+    "count": 1,
+    "note": "FB 3.9: The description left out the reagents or a product that the picture shows."
+   },
+   {
+    "old": "<img class=\"internal\" alt=\"Halogenation (addition): ethene (ethylene) gives 1,2-dibromoethane\" width=\"535\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512453/fig-p597086-6.svg\" fileid=\"512453\" />",
+    "new": "<img class=\"internal\" alt=\"Halogenation (addition): ethene (ethylene) plus Br2 gives 1,2-dibromoethane.\" width=\"535\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512453/fig-p597086-6.svg\" fileid=\"512453\" />",
+    "count": 1,
+    "note": "FB 3.9: The description left out the reagents or a product that the picture shows."
+   },
+   {
+    "old": "<img class=\"internal\" alt=\"Hydrohalogenation: propene gives 2-chloropropane\" width=\"524\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512454/fig-p597086-7.svg\" fileid=\"512454\" />",
+    "new": "<img class=\"internal\" alt=\"Hydrohalogenation: propene plus HCl gives 2-chloropropane.\" width=\"524\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512454/fig-p597086-7.svg\" fileid=\"512454\" />",
+    "count": 1,
+    "note": "FB 3.9: The description left out the reagents or a product that the picture shows."
+   },
+   {
+    "old": "<img class=\"internal\" alt=\"Hydration: 1-butene gives 2-butanol\" width=\"591\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512455/fig-p597086-8.svg\" fileid=\"512455\" />",
+    "new": "<img class=\"internal\" alt=\"Hydration: 1-butene plus H2O, with H+ (H2SO4) over the arrow, gives 2-butanol.\" width=\"591\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512455/fig-p597086-8.svg\" fileid=\"512455\" />",
+    "count": 1,
+    "note": "FB 3.9: The description left out the reagents or a product that the picture shows."
+   }
+  ],
+  "597094": [
+   {
+    "old": "<img class=\"internal\" alt=\"Isocitrate, a 2-degree alcohol with three COOH groups, is oxidized by an enzyme to oxalosuccinate: the carbon bearing the OH becomes a C=O, and all three COOH groups remain.\" width=\"548\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512724/fig-p597094-isocitrate.svg\" fileid=\"512724\" />",
+    "new": "<img alt=\"Isocitric acid, a 2-degree alcohol with three COOH groups, is oxidized by an enzyme to oxalosuccinic acid: the carbon bearing the OH becomes a C=O, and all three COOH groups remain.\" width=\"548\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/isocitric-acid.svg\" />",
+    "count": 1,
+    "note": "FB 4.5: The drawing shows neutral acids, so they are now named isocitric acid and oxalosuccinic acid."
+   },
+   {
+    "old": "<img src=\"https://itsdrdan.github.io/textbook/figures/Slide12.png\" alt=\"Three reactions stacked top to bottom, each starting with an expanded alcohol structure plus orange chromate ion, CrO4 2-, with [O] written over the arrow. Top: ethanol, labeled primary (1 degree) alcohol, gives CH3-CHO, labeled aldehyde, plus green Cr3+. Middle: 2-propanol, labeled secondary (2 degree) alcohol, gives CH3-CO-CH3, labeled ketone, plus green Cr3+. Bottom: 2-methyl-2-propanol, labeled tertiary (3 degree) alcohol, gives no reaction and the orange color remains.\" style=\"max-width:100%;\" />",
+    "new": "<div class=\"fig-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Scroll sideways: Chromate test on three alcohols\"><img class=\"fig-w780\" alt=\"Chromate test on three alcohols, each mixed with orange dichromate ion, Cr2O7 2-, in acid, with [O] over the arrow. A primary alcohol, CH3CH2OH, gives an aldehyde, CH3CHO, plus green Cr3+. A secondary alcohol, CH3CH(OH)CH3, gives a ketone, CH3COCH3, plus green Cr3+. A tertiary alcohol, (CH3)3COH, gives no reaction and the orange color stays.\" width=\"750\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/chromate-test.svg\" /></div>",
+    "count": 1,
+    "note": "FB 4.5: The picture paired CrO4 2− with orange. The orange ion is dichromate, Cr2O7 2−."
+   },
+   {
+    "old": "alcohols oxidize (orange chromium(VI), which in the acidic test solution is mainly dichromate, Cr<sub>2</sub>O<sub>7</sub><sup>2&minus;</sup>, turns to green Cr<sup>3+</sup>); 3&deg; alcohols do not.",
+    "new": "alcohols oxidize, and orange dichromate, Cr<sub>2</sub>O<sub>7</sub><sup>2&minus;</sup>, turns to green Cr<sup>3+</sup>; 3&deg; alcohols do not.",
+    "count": 1,
+    "note": "FB 4.5: The caption no longer has to correct the picture."
+   }
+  ],
+  "597096": [
+   {
+    "old": "<img src=\"https://itsdrdan.github.io/textbook/figures/Slide11.png\" alt=\"Two reactions. Top: the word equation phenol (colorless) plus Fe3+ (yellow) with an arrow to an Fe3+-phenol complex (purple), the ferric chloride test. Bottom: phenol, drawn as a benzene ring with OH, reacts with H2O over the arrow to give the phenoxide ion, the same ring with O minus, plus H+.\" style=\"max-width:100%;\" />",
+    "new": "<img alt=\"Two reactions. Top, the ferric chloride test: phenol (colorless) plus Fe3+ (yellow) gives an Fe3+-phenol complex (purple). Bottom, phenol as a weak acid: phenol, a benzene ring with OH, in water over a double equilibrium arrow gives the phenoxide ion, the same ring with O minus, plus H+.\" width=\"650\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/phenol-acid.svg\" />",
+    "count": 1,
+    "note": "FB 4.7: A one-way arrow means a strong acid. Phenol is weak, so the arrow is now an equilibrium."
+   }
+  ],
+  "597097": [
+   {
+    "old": "<img alt=\"Painting of the first public demonstration of ether anesthesia (1846): a dentist leans over a patient reclining in a chair, holding an inhaler to the patient's face while onlookers watch.\" style=\"width: 531px; height: 345px;\" class=\"internal\" src=\"/@api/deki/files/51611/800px-Morton_Ether_1846.jpg\" fileid=\"51611\" width=\"531px\" height=\"345px\" />",
+    "new": "<img alt=\"Painting of the first public demonstration of ether anesthesia (1846): a dentist leans over a patient reclining in a chair, holding a white cloth over the patient's mouth and nose while onlookers watch.\" style=\"width: 531px; height: 345px;\" class=\"internal\" src=\"/@api/deki/files/51611/800px-Morton_Ether_1846.jpg\" fileid=\"51611\" width=\"531px\" height=\"345px\" />",
+    "count": 1,
+    "note": "FB 4.8: The painting shows a cloth, not an inhaler."
+   }
+  ],
+  "597100": [
+   {
+    "old": "<img class=\"internal\" alt=\"Dehydration: cyclohexanol gives cyclohexene\" width=\"527\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512465/fig-p597100-1.svg\" fileid=\"512465\" />",
+    "new": "<img class=\"internal\" alt=\"Dehydration: cyclohexanol, with H2SO4 and heat at the arrow, gives cyclohexene plus H2O.\" width=\"527\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512465/fig-p597100-1.svg\" fileid=\"512465\" />",
+    "count": 1,
+    "note": "FB 4.11: The description left out the reagents or a product that the picture shows."
+   },
+   {
+    "old": "<img class=\"internal\" alt=\"Oxidation: ethanol gives ethanal (acetaldehyde)\" width=\"455\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512466/fig-p597100-2.svg\" fileid=\"512466\" />",
+    "new": "<img class=\"internal\" alt=\"Oxidation: ethanol, with mild [O] over the arrow, gives ethanal (acetaldehyde).\" width=\"455\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512466/fig-p597100-2.svg\" fileid=\"512466\" />",
+    "count": 1,
+    "note": "FB 4.11: The description left out the reagents or a product that the picture shows."
+   },
+   {
+    "old": "<img class=\"internal\" alt=\"Oxidation: ethanol gives ethanoic acid (acetic acid)\" width=\"528\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512467/fig-p597100-3.svg\" fileid=\"512467\" />",
+    "new": "<img class=\"internal\" alt=\"Oxidation: ethanol, with excess [O] (K2Cr2O7) over the arrow, gives ethanoic acid (acetic acid).\" width=\"528\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512467/fig-p597100-3.svg\" fileid=\"512467\" />",
+    "count": 1,
+    "note": "FB 4.11: The description left out the reagents or a product that the picture shows."
+   },
+   {
+    "old": "<img class=\"internal\" alt=\"Oxidation: 2-propanol (isopropyl alcohol) gives propanone (acetone)\" width=\"438\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512468/fig-p597100-4.svg\" fileid=\"512468\" />",
+    "new": "<img class=\"internal\" alt=\"Oxidation: 2-propanol (isopropyl alcohol), with [O] over the arrow, gives propanone (acetone).\" width=\"438\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512468/fig-p597100-4.svg\" fileid=\"512468\" />",
+    "count": 1,
+    "note": "FB 4.11: The description left out the reagents or a product that the picture shows."
+   },
+   {
+    "old": "<img class=\"internal\" alt=\"Dehydration: cyclohexanol gives cyclohexene\" width=\"527\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512469/fig-p597100-5.svg\" fileid=\"512469\" />",
+    "new": "<img class=\"internal\" alt=\"Dehydration: cyclohexanol, with H2SO4 and heat at the arrow, gives cyclohexene plus H2O.\" width=\"527\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512469/fig-p597100-5.svg\" fileid=\"512469\" />",
+    "count": 1,
+    "note": "FB 4.11: The description left out the reagents or a product that the picture shows."
+   },
+   {
+    "old": "<img class=\"internal\" alt=\"Oxidation: ethanol gives ethanal (acetaldehyde)\" width=\"455\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512470/fig-p597100-6.svg\" fileid=\"512470\" />",
+    "new": "<img class=\"internal\" alt=\"Oxidation: ethanol, with mild [O] over the arrow, gives ethanal (acetaldehyde).\" width=\"455\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512470/fig-p597100-6.svg\" fileid=\"512470\" />",
+    "count": 1,
+    "note": "FB 4.11: The description left out the reagents or a product that the picture shows."
+   },
+   {
+    "old": "<img class=\"internal\" alt=\"Oxidation: ethanol gives ethanoic acid (acetic acid)\" width=\"528\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512471/fig-p597100-7.svg\" fileid=\"512471\" />",
+    "new": "<img class=\"internal\" alt=\"Oxidation: ethanol, with excess [O] (K2Cr2O7) over the arrow, gives ethanoic acid (acetic acid).\" width=\"528\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512471/fig-p597100-7.svg\" fileid=\"512471\" />",
+    "count": 1,
+    "note": "FB 4.11: The description left out the reagents or a product that the picture shows."
+   },
+   {
+    "old": "<img class=\"internal\" alt=\"Oxidation: 2-propanol (isopropyl alcohol) gives propanone (acetone)\" width=\"438\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512472/fig-p597100-8.svg\" fileid=\"512472\" />",
+    "new": "<img class=\"internal\" alt=\"Oxidation: 2-propanol (isopropyl alcohol), with [O] over the arrow, gives propanone (acetone).\" width=\"438\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512472/fig-p597100-8.svg\" fileid=\"512472\" />",
+    "count": 1,
+    "note": "FB 4.11: The description left out the reagents or a product that the picture shows."
+   }
+  ],
+  "597104": [
+   {
+    "old": "<img class=\"fig-w660 internal\" alt=\"Hemiacetal formation: ethanal (acetaldehyde) + methanol gives 1-methoxyethanol, CH3CH(OH)OCH3, whose end carbon holds an H, a CH3, an OH and an OCH3\" width=\"644\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512474/fig-p597104-1.svg\" fileid=\"512474\" />",
+    "new": "<img class=\"fig-w660\" alt=\"Hemiacetal formation: ethanal (acetaldehyde) plus methanol, with H+ over a double equilibrium arrow, gives 1-methoxyethanol, CH3CH(OH)OCH3, whose end carbon holds an H, a CH3, an OH and an OCH3\" width=\"644\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/hemiacetal-eq.svg\" />",
+    "count": 1,
+    "note": "FB 5.3: The page says every arrow is reversible, but the picture had a one-way arrow."
+   },
+   {
+    "old": "<img class=\"fig-w780 internal\" alt=\"Acetal formation: ethanal + 2 methanol gives 1,1-dimethoxyethane, CH3CH(OCH3)2, whose end carbon holds an H, a CH3 and two OCH3 groups, plus water\" width=\"760\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512475/fig-p597104-2.svg\" fileid=\"512475\" />",
+    "new": "<img class=\"fig-w780\" alt=\"Acetal formation: ethanal plus 2 methanol, with H+ over a double equilibrium arrow, gives 1,1-dimethoxyethane, CH3CH(OCH3)2, whose end carbon holds an H, a CH3 and two OCH3 groups, plus water\" width=\"760\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/acetal-eq.svg\" />",
+    "count": 1,
+    "note": "FB 5.3: The page says every arrow is reversible, but the picture had a one-way arrow."
+   },
+   {
+    "old": "&rarr; 1-methoxyethanol",
+    "new": "\\(\\rightleftharpoons\\) 1-methoxyethanol",
+    "count": 1,
+    "note": "FB 5.3: Matches the new arrow."
+   },
+   {
+    "old": "&rarr; 1,1-dimethoxyethane",
+    "new": "\\(\\rightleftharpoons\\) 1,1-dimethoxyethane",
+    "count": 1,
+    "note": "FB 5.3: Matches the new arrow."
+   },
+   {
+    "old": "make sure you can spot the hemiacetal carbon in a ring.</p>",
+    "new": "make sure you can spot the hemiacetal carbon in a ring.</p>\n\n<figure class=\"figure\"><div class=\"fig-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Scroll sideways: From an open chain to a cyclic acetal\"><img class=\"fig-w840\" alt=\"From an open chain to a cyclic acetal, with C1 marked by a blue dot in every structure. 5-Hydroxypentanal, a five-carbon chain with an aldehyde at C1 and an OH on C5, closes with H+ in an equilibrium to a six-membered ring containing one O; C1 now carries the ring O and an OH, a cyclic hemiacetal. The hemiacetal plus CH3OH, with H+ in an equilibrium, gives the cyclic acetal, in which C1 carries the ring O and an OCH3, plus H2O.\" width=\"840\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/cyclic-acetal.svg\" /></div><figcaption>From an open chain to a cyclic acetal. The blue dot marks C1 in every structure. With an &ndash;OH, C1 is a hemiacetal carbon; with an &ndash;OCH<sub>3</sub>, it is an acetal carbon. (Diagram: Daniel Kwasniewski, CC BY 4.0.)</figcaption></figure>",
+    "count": 1,
+    "note": "FB 5.3: The course outline lists cyclic acetals. The page described a simple one but never drew it."
+   }
+  ],
+  "597105": [
+   {
+    "old": "<img alt=\"2-Butenal, CH3CH=CHCH=O, plus 2 H-H, with Ni over the arrow, gives 1-butanol, CH3CH2CH2CH2OH; both the C=C and the C=O are reduced.\" class=\"internal\" src=\"/@api/deki/files/428488/clipboard_ea243d00295eb768969dfc09185467b5e.png\" fileid=\"428488\" />",
+    "new": "<img alt=\"3-Pentenal, CH3CH=CHCH2CH=O, plus 2 H-H, with Ni over the arrow, gives 1-pentanol, CH3CH2CH2CH2CH2OH; both the C=C and the C=O are reduced.\" class=\"internal\" src=\"/@api/deki/files/428488/clipboard_ea243d00295eb768969dfc09185467b5e.png\" fileid=\"428488\" />",
+    "count": 1,
+    "note": "FB 5.4: The old description was a different, four-carbon reaction."
+   },
+   {
+    "old": "<img alt=\"Structures of NADH (left) and NAD plus (right): a nicotinamide ring (highlighted in yellow) attached through a ribose and two phosphates to an adenosine; in NADH the nicotinamide ring has an extra hydrogen and no positive charge.\" class=\"internal\" src=\"/@api/deki/files/512723/clipboard_e088725e6d635758cd3fd48997501f928.png\" fileid=\"512723\" />",
+    "new": "<img alt=\"Structures of NADH (left) and NAD plus (right): a nicotinamide ring (the hydrogens on its reacting carbon are highlighted in yellow) attached through a ribose and two phosphates to an adenosine; in NADH the nicotinamide ring has an extra hydrogen and no positive charge.\" class=\"internal\" src=\"/@api/deki/files/512723/clipboard_e088725e6d635758cd3fd48997501f928.png\" fileid=\"512723\" />",
+    "count": 1,
+    "note": "FB 5.4: Only the hydrogens are highlighted, not the ring."
+   }
+  ],
+  "597106": [
+   {
+    "old": "<img class=\"internal\" alt=\"Two wedge-and-dash drawings of 2-chlorobutane, one on each side of a dashed vertical mirror line. In each, the central carbon has CH3 pointing up and CH2CH3 pointing down in the plane of the page. In the left drawing the Cl is on a solid wedge toward the viewer at the lower left and the H is on a dashed bond going away at the upper right; the right drawing is its exact mirror image, with Cl on a wedge at the lower right and H on dashes at the upper left. The two cannot be rotated to match, so they are enantiomers.\" width=\"520\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512481/fig-p597106-2.svg\" fileid=\"512481\" />",
+    "new": "<img alt=\"Two wedge-and-dash drawings of 2-chlorobutane, one on each side of a dashed vertical mirror line. In each, the central carbon has CH3 pointing up and CH2CH3 pointing down and to the side, both in the plane of the page. On the other side of the carbon, next to each other, Cl is on a solid wedge toward the viewer and H is on a hashed bond going away. In the left drawing the ethyl group is at the right and Cl and H are at the left; in the right drawing the sides are reversed. The two cannot be superimposed: they are enantiomers.\" width=\"600\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/chlorobutane-mirror.svg\" />",
+    "count": 1,
+    "note": "FB 5.5: The dashed H was drawn between the two flat bonds, which is not how a tetrahedral carbon looks."
+   },
+   {
+    "old": "<img class=\"fig-w660 internal\" alt=\"Four Fischer projections of 2,3,4-trihydroxybutanal, labeled A to D, each with CHO at the top, two chiral carbons, and CH2OH at the bottom. A: OH on the right at both C2 and C3. B: OH on the left at both carbons; B is the mirror image of A, so A and B are enantiomers. C: OH on the left at C2 and on the right at C3. D: OH on the right at C2 and on the left at C3; C and D are enantiomers. A and C differ at only one carbon and are not mirror images, so they are diastereomers, as are A and D, B and C, and B and D.\" width=\"760\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512482/fig-p597106-3.svg\" fileid=\"512482\" />",
+    "new": "<img class=\"fig-w660\" alt=\"Four Fischer projections of 2,3,4-trihydroxybutanal, labeled W to Z, each with CHO at the top, two chiral carbons, and CH2OH at the bottom. W: OH on the right at both C2 and C3. X: OH on the left at both carbons; X is the mirror image of W, so W and X are enantiomers. Y: OH on the left at C2 and on the right at C3. Z: OH on the right at C2 and on the left at C3; Y and Z are enantiomers. W and Y differ at only one carbon and are not mirror images, so they are diastereomers, as are W and Z, X and Y, and X and Z.\" width=\"760\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/four-stereoisomers.svg\" />",
+    "count": 1,
+    "note": "FB 5.5: The figure used A, B, C and D as names next to D and L labels, so “structure D” was an L compound. The names are now W, X, Y and Z."
+   },
+   {
+    "old": "labeled A to D,&hellip;",
+    "new": "labeled W to Z,&hellip;",
+    "count": 1,
+    "note": "FB 5.5: The figure used A, B, C and D as names next to D and L labels, so “structure D” was an L compound. The names are now W, X, Y and Z."
+   },
+   {
+    "old": "A and B are mirror images (enantiomers), as are C and D. A and C differ at only one chiral carbon, so they are diastereomers; so are A and D, B and C, and B and D.",
+    "new": "W and X are mirror images (enantiomers), as are Y and Z. W and Y differ at only one chiral carbon, so they are diastereomers; so are W and Z, X and Y, and X and Z.",
+    "count": 1,
+    "note": "FB 5.5: The figure used A, B, C and D as names next to D and L labels, so “structure D” was an L compound. The names are now W, X, Y and Z."
+   },
+   {
+    "old": "<strong>A and B:</strong> every horizontal group is swapped, so B is the exact mirror image of A: <strong>enantiomers</strong>. The same is true of C and D.",
+    "new": "<strong>W and X:</strong> every horizontal group is swapped, so X is the exact mirror image of W: <strong>enantiomers</strong>. The same is true of Y and Z.",
+    "count": 1,
+    "note": "FB 5.5: The figure used A, B, C and D as names next to D and L labels, so “structure D” was an L compound. The names are now W, X, Y and Z."
+   },
+   {
+    "old": "<strong>A and C:</strong> only the C2 groups",
+    "new": "<strong>W and Y:</strong> only the C2 groups",
+    "count": 1,
+    "note": "FB 5.5: The figure used A, B, C and D as names next to D and L labels, so “structure D” was an L compound. The names are now W, X, Y and Z."
+   },
+   {
+    "old": "(A/C, A/D, B/C, B/D)",
+    "new": "(W/Y, W/Z, X/Y, X/Z)",
+    "count": 1,
+    "note": "FB 5.5: The figure used A, B, C and D as names next to D and L labels, so “structure D” was an L compound. The names are now W, X, Y and Z."
+   },
+   {
+    "old": "A and C have the OH on the right, so both are D; B and D are L. Notice that two D compounds (A and C)",
+    "new": "W and Y have the OH on the right, so both are D; X and Z are L. Notice that two D compounds (W and Y)",
+    "count": 1,
+    "note": "FB 5.5: The figure used A, B, C and D as names next to D and L labels, so “structure D” was an L compound. The names are now W, X, Y and Z."
+   },
+   {
+    "old": "Use the four Fischer projections A&ndash;D above. Classify each pair as enantiomers, diastereomers or identical: (a) A and B; (b) B and C; (c) A and a projection",
+    "new": "Use the four Fischer projections W&ndash;Z above. Classify each pair as enantiomers, diastereomers or identical: (a) W and X; (b) X and Y; (c) W and a projection",
+    "count": 1,
+    "note": "FB 5.5: The figure used A, B, C and D as names next to D and L labels, so “structure D” was an L compound. The names are now W, X, Y and Z."
+   },
+   {
+    "old": "(a) Compare carbon by carbon. At C2, A has OH right and B has OH left; at C3, A has OH right and B has OH left. <em>Every</em> horizontal group is swapped, so B is the mirror image of A: <strong>enantiomers</strong>. (b) At C2, B has OH left and C has OH left (same); at C3, B has OH left and C has OH right (different).",
+    "new": "(a) Compare carbon by carbon. At C2, W has OH right and X has OH left; at C3, W has OH right and X has OH left. <em>Every</em> horizontal group is swapped, so X is the mirror image of W: <strong>enantiomers</strong>. (b) At C2, X has OH left and Y has OH left (same); at C3, X has OH left and Y has OH right (different).",
+    "count": 1,
+    "note": "FB 5.5: The figure used A, B, C and D as names next to D and L labels, so “structure D” was an L compound. The names are now W, X, Y and Z."
+   },
+   {
+    "old": "The description matches A exactly",
+    "new": "The description matches W exactly",
+    "count": 1,
+    "note": "FB 5.5: The figure used A, B, C and D as names next to D and L labels, so “structure D” was an L compound. The names are now W, X, Y and Z."
+   }
+  ],
+  "597111": [
+   {
+    "old": "<img alt=\"Ball-and-stick drawing of an acetic acid molecule (purple carbons, orange oxygens) surrounded by four water molecules; green dotted lines mark hydrogen bonds between the acid's carboxyl group and the water molecules.\" style=\"width: 500px; height: 314px;\" class=\"internal\" src=\"/@api/deki/files/26836/15.3.jpg\" fileid=\"26836\" width=\"500px\" height=\"314px\" />",
+    "new": "<img alt=\"Ball-and-stick drawing of an acetic acid molecule (purple carbons, orange oxygens) surrounded by five water molecules; green dotted lines mark hydrogen bonds between the acid's carboxyl group and the water molecules.\" style=\"width: 500px; height: 314px;\" class=\"internal\" src=\"/@api/deki/files/26836/15.3.jpg\" fileid=\"26836\" width=\"500px\" height=\"314px\" />",
+    "count": 1,
+    "note": "FB 6.3: The picture shows five."
+   },
+   {
+    "old": "<img class=\"fig-phone\" alt=\"Two side-by-side comparisons of hydrogen bonding. Left: two acetic acid molecules, CH3COOH, face each other head to head. The O-H hydrogen of each acid is joined by a dotted hydrogen bond to the C=O oxygen of the other acid, closing a ring, so the pair is held by two hydrogen bonds. Right: two ethanol molecules, CH3CH2OH; the O-H hydrogen of one is joined by a single dotted hydrogen bond to the oxygen of the other, so the pair is held by one hydrogen bond. Lone pairs are not shown.\" width=\"440\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/phone/fig-p597111-acid-dimer-phone.svg?v=20261113x\" />",
+    "new": "<img class=\"fig-phone\" alt=\"Two stacked comparisons of hydrogen bonding. Top: two acetic acid molecules, CH3COOH, face each other head to head. The O-H hydrogen of each acid is joined by a dotted hydrogen bond to the C=O oxygen of the other acid, closing a ring, so the pair is held by two hydrogen bonds. Bottom: two ethanol molecules, CH3CH2OH; the O-H hydrogen of one is joined by a single dotted hydrogen bond to the oxygen of the other, so the pair is held by one hydrogen bond. Lone pairs are not shown.\" width=\"440\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/phone/fig-p597111-acid-dimer-phone.svg?v=20261113x\" />",
+    "count": 1,
+    "note": "FB 6.3: On phones the two parts are stacked, so “left” and “right” were wrong."
+   }
+  ],
+  "597115": [
+   {
+    "old": "<img alt=\"Esterification: R-C(=O)-OH plus R prime-OH (blue), with H plus over a double arrow, gives the ester R-C(=O)-OR prime plus H2O (blue).\" height=\"92\" width=\"794\" class=\"internal\" src=\"/@api/deki/files/51933/esterification.jpg\" fileid=\"51933\" />",
+    "new": "<img alt=\"Esterification: R-C(=O)-OH plus R prime-OH, with H plus over a double arrow, gives the ester R-C(=O)-OR prime plus H2O. The OR prime group from the alcohol is green; the OH and H that leave as water are blue.\" width=\"546\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/esterification.svg\" />",
+    "count": 1,
+    "note": "FB 6.7: The two R groups looked identical, and the description named colors that are not there. The groups are now R and R′."
+   },
+   {
+    "old": "<img alt=\"Acetic acid, CH3-C(=O)-OH, plus 1-butanol, CH3CH2CH2CH2OH (blue), with H plus over a double arrow, gives butyl acetate, CH3-C(=O)-OCH2CH2CH2CH3, plus H2O.\" height=\"99\" width=\"604\" class=\"internal\" src=\"/@api/deki/files/51931/butyl_acetate.jpg\" fileid=\"51931\" />",
+    "new": "<img alt=\"Acetic acid, CH3-C(=O)-OH, plus 1-butanol, CH3CH2CH2CH2OH (green), with H plus over a double arrow, gives butyl acetate, CH3-C(=O)-OCH2CH2CH2CH3, plus H2O.\" height=\"99\" width=\"604\" class=\"internal\" src=\"/@api/deki/files/51931/butyl_acetate.jpg\" fileid=\"51931\" />",
+    "count": 1,
+    "note": "FB 6.7: The alcohol is green in the picture, not blue."
+   },
+   {
+    "old": "<img class=\"fig-w780 internal\" alt=\"Esterification: acetic acid (ethanoic acid), CH3C(=O)OH, plus ethanol, CH3CH2OH, with H+ and heat over the arrow, gives ethyl ethanoate, CH3C(=O)OCH2CH3, plus H2O. The reaction is reversible.\" width=\"760\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512504/fig-p597115-1.svg\" fileid=\"512504\" />",
+    "new": "<img class=\"fig-w780\" alt=\"Esterification: acetic acid (ethanoic acid), CH3C(=O)OH, plus ethanol, CH3CH2OH, with H+ and heat over the arrow, gives ethyl ethanoate, CH3C(=O)OCH2CH3, plus H2O. The reaction is reversible.\" width=\"760\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/ethyl-ethanoate-eq.svg\" />",
+    "count": 1,
+    "note": "FB 6.7: The reaction is reversible, but the picture had a one-way arrow."
+   }
+  ],
+  "597116": [
+   {
+    "old": "<img alt=\"Acid hydrolysis: an ester, R-C(=O)-OR prime, plus water, with H plus over a double arrow, gives a carboxylic acid, R-C(=O)-OH, plus an alcohol, R prime-OH (blue).\" height=\"103\" width=\"681\" class=\"internal\" src=\"/@api/deki/files/26866/acid_hydrolysis.jpg\" fileid=\"26866\" />",
+    "new": "<img alt=\"Acid hydrolysis: an ester, R-C(=O)-OR prime (OR prime in green), plus water, with H plus over a double arrow, gives a carboxylic acid, R-C(=O)-OH, plus an alcohol, R prime-OH.\" width=\"582\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/acid-hydrolysis.svg\" />",
+    "count": 1,
+    "note": "FB 6.8: The two R groups looked identical, and the description named colors that are not there. The groups are now R and R′."
+   },
+   {
+    "old": "<p class=\"mt-align-center\"><img alt=\"Butyl acetate plus water, with H plus over a double arrow, gives acetic acid, CH3-C(=O)-OH, plus 1-butanol (butyl alcohol), CH3CH2CH2CH2OH (blue).\" height=\"132\" width=\"701\" class=\"internal\" src=\"/@api/deki/files/26865/butyl_acetate.jpg\" fileid=\"26865\" /></p>",
+    "new": "<div class=\"fig-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Scroll sideways: Acid hydrolysis of butyl acetate\"><img class=\"fig-w900\" alt=\"Butyl acetate, CH3-C(=O)-OCH2CH2CH2CH3, plus water, with H plus over a double arrow, gives acetic acid, CH3-C(=O)-OH, plus 1-butanol (butyl alcohol), CH3CH2CH2CH2OH.\" width=\"845\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/butyl-acetate.svg\" /></div>",
+    "count": 1,
+    "note": "FB 6.8: New error found while drafting: the ester was drawn as –OCH2CH3CH3, which is not butyl acetate (and has an impossible carbon). It is now –OCH2CH2CH2CH3."
+   },
+   {
+    "old": "<img alt=\"CH3CH2CH2COOCH2CH3 plus H2O, with H plus over a double arrow, gives CH3CH2CH2-C(=O)-OH plus CH3CH2OH (blue).\" style=\"width: 600px; height: 68px;\" class=\"internal\" src=\"/@api/deki/files/26867/imageedit_43_9460860529.png\" fileid=\"26867\" width=\"600px\" height=\"68px\" />",
+    "new": "<img alt=\"CH3CH2CH2COOCH2CH3 plus H2O, with H plus over a double arrow, gives CH3CH2CH2-C(=O)-OH plus CH3CH2OH (green).\" style=\"width: 600px; height: 68px;\" class=\"internal\" src=\"/@api/deki/files/26867/imageedit_43_9460860529.png\" fileid=\"26867\" width=\"600px\" height=\"68px\" />",
+    "count": 1,
+    "note": "FB 6.8: The alcohol is green in the picture, not blue."
+   },
+   {
+    "old": "<p class=\"mt-align-center\"><img alt=\"Saponification: an ester, R-C(=O)-OR prime, plus NaOH(aq), with an arrow, gives a carboxylate salt, R-C(=O)-ONa(aq), plus an alcohol, R prime-OH (blue).\" height=\"105\" width=\"652\" class=\"internal\" src=\"/@api/deki/files/26869/saponification.jpg\" fileid=\"26869\" /></p>",
+    "new": "<div class=\"fig-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Scroll sideways: Saponification of an ester\"><img class=\"fig-w720\" alt=\"Saponification: an ester, R-C(=O)-OR prime, plus NaOH(aq), with a one-way arrow, gives a carboxylate salt, R-C(=O)-O minus with Na plus (aq), plus an alcohol, R prime-OH.\" width=\"711\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/saponification.svg\" /></div>",
+    "count": 1,
+    "note": "FB 6.8: The salt was drawn with a covalent O–Na bond. It is now O− and Na+."
+   },
+   {
+    "old": "<p class=\"mt-align-center\"><img alt=\"Ethyl acetate, CH3COOCH2CH3, plus sodium hydroxide, NaOH(aq), with an arrow, gives sodium acetate, CH3-C(=O)-ONa(aq), plus ethanol (ethyl alcohol), CH3CH2OH (blue).\" height=\"134\" width=\"701\" class=\"internal\" src=\"/@api/deki/files/26868/ethyl_acetate.jpg\" fileid=\"26868\" /></p>",
+    "new": "<div class=\"fig-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Scroll sideways: Saponification of ethyl acetate\"><img class=\"fig-w840\" alt=\"Ethyl acetate, CH3-C(=O)-OCH2CH3, plus sodium hydroxide, NaOH(aq), with a one-way arrow, gives sodium acetate, CH3-C(=O)-O minus with Na plus (aq), plus ethanol (ethyl alcohol), CH3CH2OH.\" width=\"828\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/ethyl-acetate-naoh.svg\" /></div>",
+    "count": 1,
+    "note": "FB 6.8: The salt was drawn with a covalent O–Na bond. It is now O− and Na+."
+   },
+   {
+    "old": "<img alt=\"Methyl benzoate (a benzene ring attached to C(=O)-OCH3) plus KOH(aq), with an arrow, gives potassium benzoate (ring with C(=O)-OK) plus CH3OH (blue).\" style=\"width: 600px; height: 184px;\" class=\"internal\" src=\"/@api/deki/files/26870/imageedit_45_7033382411.png\" fileid=\"26870\" width=\"600px\" height=\"184px\" />",
+    "new": "<img alt=\"Methyl benzoate (a benzene ring attached to C(=O)-OCH3) plus KOH(aq), with an arrow, gives potassium benzoate (ring with C(=O)-OK) plus CH3OH (green).\" style=\"width: 600px; height: 184px;\" class=\"internal\" src=\"/@api/deki/files/26870/imageedit_45_7033382411.png\" fileid=\"26870\" width=\"600px\" height=\"184px\" />",
+    "count": 1,
+    "note": "FB 6.8: The alcohol is green in the picture, not blue."
+   },
+   {
+    "old": "<img class=\"fig-w780 internal\" alt=\"Acid hydrolysis: ethyl butanoate, CH3CH2CH2C(=O)OCH2CH3, plus H2O, with H+ and heat over the arrow, gives butanoic acid, CH3CH2CH2C(=O)OH, plus ethanol, CH3CH2OH. The H+ is a catalyst and the reaction is reversible.\" width=\"760\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512506/fig-p597116-2.svg\" fileid=\"512506\" />",
+    "new": "<img class=\"fig-w780\" alt=\"Acid hydrolysis: ethyl butanoate, CH3CH2CH2C(=O)OCH2CH3, plus H2O, with H+ and heat over the arrow, gives butanoic acid, CH3CH2CH2C(=O)OH, plus ethanol, CH3CH2OH. The H+ is a catalyst and the reaction is reversible.\" width=\"760\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/ethyl-butanoate-eq.svg\" />",
+    "count": 1,
+    "note": "FB 6.8: This figure compares reversible and irreversible hydrolysis, but both parts had the same one-way arrow."
+   }
+  ],
+  "597119": [
+   {
+    "old": "<img class=\"fig-w780 internal\" alt=\"Esterification: acetic acid (ethanoic acid), CH3C(=O)OH, plus ethanol, CH3CH2OH, with H+ and heat over the arrow, gives ethyl ethanoate, CH3C(=O)OCH2CH3, plus H2O. The reaction is reversible.\" width=\"760\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512513/fig-p597119-2.svg\" fileid=\"512513\" />",
+    "new": "<img class=\"fig-w780\" alt=\"Esterification: acetic acid (ethanoic acid), CH3C(=O)OH, plus ethanol, CH3CH2OH, with H+ and heat over the arrow, gives ethyl ethanoate, CH3C(=O)OCH2CH3, plus H2O. The reaction is reversible.\" width=\"760\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/ethyl-ethanoate-eq.svg\" />",
+    "count": 1,
+    "note": "FB 6.11: The reaction is reversible, but the picture had a one-way arrow."
+   },
+   {
+    "old": "<img class=\"fig-w780 internal\" alt=\"Esterification: acetic acid (ethanoic acid), CH3C(=O)OH, plus ethanol, CH3CH2OH, with H+ and heat over the arrow, gives ethyl ethanoate, CH3C(=O)OCH2CH3, plus H2O. The reaction is reversible.\" width=\"760\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512515/fig-p597119-4.svg\" fileid=\"512515\" />",
+    "new": "<img class=\"fig-w780\" alt=\"Esterification: acetic acid (ethanoic acid), CH3C(=O)OH, plus ethanol, CH3CH2OH, with H+ and heat over the arrow, gives ethyl ethanoate, CH3C(=O)OCH2CH3, plus H2O. The reaction is reversible.\" width=\"760\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/ethyl-ethanoate-eq.svg\" />",
+    "count": 1,
+    "note": "FB 6.11: The reaction is reversible, but the picture had a one-way arrow."
+   },
+   {
+    "old": "<img class=\"fig-w780 internal\" alt=\"Acid hydrolysis: ethyl ethanoate, CH3C(=O)OCH2CH3, plus H2O, with H+ and heat over the arrow, gives ethanoic acid (acetic acid), CH3C(=O)OH, plus ethanol, CH3CH2OH. The H+ is a catalyst and the reaction is reversible.\" width=\"760\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512516/fig-p597119-5.svg\" fileid=\"512516\" />",
+    "new": "<img class=\"fig-w780\" alt=\"Acid hydrolysis: ethyl ethanoate, CH3C(=O)OCH2CH3, plus H2O, with H+ and heat over the arrow, gives ethanoic acid (acetic acid), CH3C(=O)OH, plus ethanol, CH3CH2OH. The H+ is a catalyst and the reaction is reversible.\" width=\"760\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/ethyl-ethanoate-hydrolysis-eq.svg\" />",
+    "count": 1,
+    "note": "FB 6.11: The reaction is reversible, but the picture had a one-way arrow."
+   }
+  ],
+  "597121": [
+   {
+    "old": "<img alt=\"CH3CH2NCH3 with a CH3 below the N: a tertiary amine (ethyldimethylamine).\" height=\"93\" width=\"665\" class=\"internal\" src=\"/@api/deki/files/26888/Ex_9_2.jpg\" fileid=\"26888\" />",
+    "new": "<img alt=\"CH3CH2NCH3 with a CH3 below the N.\" height=\"93\" width=\"665\" class=\"internal\" src=\"/@api/deki/files/26888/Ex_9_2.jpg\" fileid=\"26888\" />",
+    "count": 1,
+    "note": "FB 7.1: The description gave away the answer to a naming problem."
+   }
+  ],
+  "597124": [
+   {
+    "old": "<img alt=\"Acetamide: CH3-C(=O)-NH2.\" class=\"internal\" src=\"/@api/deki/files/128174/clipboard_e058ba88ac7fd31b4c53e349c494beba8.png\" fileid=\"128174\" />",
+    "new": "<img alt=\"CH3-C(=O)-NH2.\" class=\"internal\" src=\"/@api/deki/files/128174/clipboard_e058ba88ac7fd31b4c53e349c494beba8.png\" fileid=\"128174\" />",
+    "count": 1,
+    "note": "FB 7.4: The description gave away the answer to a naming problem."
+   },
+   {
+    "old": "<img alt=\"Benzamide: a benzene ring attached to C(=O)-NH2.\" class=\"internal\" src=\"/@api/deki/files/128175/clipboard_e4e581677a80df0618d1b7ec3c5482b2a.png\" fileid=\"128175\" />",
+    "new": "<img alt=\"A benzene ring attached to C(=O)-NH2.\" class=\"internal\" src=\"/@api/deki/files/128175/clipboard_e4e581677a80df0618d1b7ec3c5482b2a.png\" fileid=\"128175\" />",
+    "count": 1,
+    "note": "FB 7.4: The description gave away the answer to a naming problem."
+   }
+  ],
+  "597127": [
+   {
+    "old": "<img alt=\"Acetamide, CH3-C(=O)-NH2, plus H2O, with 'enzymes' over the arrow, gives acetic acid, CH3-C(=O)-OH, plus NH3.\" style=\"width: 646px; height: 83px;\" class=\"internal\" src=\"/@api/deki/files/128181/clipboard_e69269df5e39caed767729fe18f975623.png\" fileid=\"128181\" width=\"646px\" height=\"83px\" />",
+    "new": "<img alt=\"Acetamide, CH3-C(=O)-NH2, plus H2O, with 'enzymes' over the arrow, gives acetic acid, CH3-C(=O)-OH, plus NH3.\" width=\"604\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/acetamide-hydrolysis.svg\" />",
+    "count": 1,
+    "note": "FB 7.7: The picture showed propanamide. The text and description are about acetamide."
+   }
+  ],
+  "597129": [
+   {
+    "old": "<img alt=\"Line-angle structures of four alkaloids: nicotine (pyridine ring plus N-methylpyrrolidine), morphine (a five-ring fused system with two OH groups and an N-CH3), codeine (the same skeleton with one OH replaced by OCH3) and heroin (the same skeleton with both OH groups converted to acetate esters), each labeled.\" height=\"461\" width=\"628\" class=\"internal\" src=\"/@api/deki/files/65888/CNX_Chem_20_04_alkaloids_img.jpg\" fileid=\"65888\" />",
+    "new": "<img alt=\"Line-angle structures of three plant alkaloids and heroin, which is made from morphine: nicotine (pyridine ring plus N-methylpyrrolidine), morphine (a five-ring fused system with two OH groups and an N-CH3), codeine (the same skeleton with one OH replaced by OCH3) and heroin (the same skeleton with both OH groups converted to acetate esters), each labeled.\" height=\"461\" width=\"628\" class=\"internal\" src=\"/@api/deki/files/65888/CNX_Chem_20_04_alkaloids_img.jpg\" fileid=\"65888\" />",
+    "count": 1,
+    "note": "FB 7.9: The caption says heroin is made from morphine."
+   }
+  ],
+  "597131": [
+   {
+    "old": "and a primary amine. (Structures",
+    "new": "and a primary amine. At body pH all three carry &ndash;NH<sub>3</sub><sup>+</sup> and &ndash;COO<sup>&minus;</sup>; the drawings show the neutral amine so you can see the functional group. (Structures",
+    "count": 1,
+    "note": "FB 7.11: The drawings show a form that is not the one in the body."
+   }
+  ],
+  "597132": [
+   {
+    "old": "<img class=\"internal\" alt=\"Neutralization: ethylamine gives ethylammonium ion\" width=\"618\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512557/fig-p597132-1.svg\" fileid=\"512557\" />",
+    "new": "<img class=\"internal\" alt=\"Neutralization: ethylamine, CH3CH2NH2, plus HCl gives the ethylammonium ion, CH3CH2NH3+, plus Cl minus.\" width=\"618\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512557/fig-p597132-1.svg\" fileid=\"512557\" />",
+    "count": 1,
+    "note": "FB 7.12: The description left out the reagents or a product that the picture shows."
+   },
+   {
+    "old": "<img class=\"fig-w780 internal\" alt=\"Amidation: ethanoic acid (acetic acid) + methylamine gives N-methylethanamide\" width=\"734\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512558/fig-p597132-2.svg\" fileid=\"512558\" />",
+    "new": "<img class=\"fig-w780 internal\" alt=\"Amidation: ethanoic acid (acetic acid) plus methylamine, CH3NH2, with heat over the arrow, gives N-methylethanamide plus H2O.\" width=\"734\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512558/fig-p597132-2.svg\" fileid=\"512558\" />",
+    "count": 1,
+    "note": "FB 7.12: The description left out the reagents or a product that the picture shows."
+   },
+   {
+    "old": "<img class=\"fig-w780 internal\" alt=\"Hydrolysis: ethanamide (acetamide) gives ethanoic acid (acetic acid)\" width=\"751\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512559/fig-p597132-3.svg\" fileid=\"512559\" />",
+    "new": "<img class=\"fig-w780 internal\" alt=\"Acid hydrolysis: ethanamide (acetamide) plus H2O plus H+, with heat over the arrow, gives ethanoic acid (acetic acid) plus the ammonium ion, NH4+.\" width=\"751\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512559/fig-p597132-3.svg\" fileid=\"512559\" />",
+    "count": 1,
+    "note": "FB 7.12: The description left out the reagents or a product that the picture shows."
+   },
+   {
+    "old": "<img class=\"internal\" alt=\"Neutralization: ethylamine gives ethylammonium ion\" width=\"618\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512560/fig-p597132-4.svg\" fileid=\"512560\" />",
+    "new": "<img class=\"internal\" alt=\"Neutralization: ethylamine, CH3CH2NH2, plus HCl gives the ethylammonium ion, CH3CH2NH3+, plus Cl minus.\" width=\"618\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512560/fig-p597132-4.svg\" fileid=\"512560\" />",
+    "count": 1,
+    "note": "FB 7.12: The description left out the reagents or a product that the picture shows."
+   },
+   {
+    "old": "<img class=\"fig-w780 internal\" alt=\"Amidation: ethanoic acid (acetic acid) + methylamine gives N-methylethanamide\" width=\"734\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512561/fig-p597132-5.svg\" fileid=\"512561\" />",
+    "new": "<img class=\"fig-w780 internal\" alt=\"Amidation: ethanoic acid (acetic acid) plus methylamine, CH3NH2, with heat over the arrow, gives N-methylethanamide plus H2O.\" width=\"734\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512561/fig-p597132-5.svg\" fileid=\"512561\" />",
+    "count": 1,
+    "note": "FB 7.12: The description left out the reagents or a product that the picture shows."
+   },
+   {
+    "old": "<img class=\"fig-w780 internal\" alt=\"Hydrolysis: ethanamide (acetamide) gives ethanoic acid (acetic acid)\" width=\"751\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512562/fig-p597132-6.svg\" fileid=\"512562\" />",
+    "new": "<img class=\"fig-w780 internal\" alt=\"Acid hydrolysis: ethanamide (acetamide) plus H2O plus H+, with heat over the arrow, gives ethanoic acid (acetic acid) plus the ammonium ion, NH4+.\" width=\"751\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512562/fig-p597132-6.svg\" fileid=\"512562\" />",
+    "count": 1,
+    "note": "FB 7.12: The description left out the reagents or a product that the picture shows."
+   },
+   {
+    "old": "<img class=\"fig-w780 internal\" alt=\"Hydrolysis: N-methylbutanamide gives butanoate ion + methylamine\" width=\"760\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512563/fig-p597132-7.svg\" fileid=\"512563\" />",
+    "new": "<img class=\"fig-w780 internal\" alt=\"Base hydrolysis: N-methylbutanamide plus NaOH, with heat over the arrow, gives the butanoate ion with Na+, plus methylamine, CH3NH2.\" width=\"760\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512563/fig-p597132-7.svg\" fileid=\"512563\" />",
+    "count": 1,
+    "note": "FB 7.12: The description left out the reagents or a product that the picture shows."
+   },
+   {
+    "old": "<img class=\"fig-w780\" src=\"https://itsdrdan.github.io/textbook/figures/conceptmaps/ch07.svg?v=20261113u\" alt=\"Concept map for Chapter 7, Amines and amides. Center: Organic nitrogen. Branches: Amines (R&ndash;NH2; classified 1&deg;, 2&deg;, 3&deg;, quaternary; are weak bases); Ammonium salts (+ acid; soluble drug hydrochlorides); Amides (&ndash;C(=O)N&ndash;; not bases); Amidation (acid + amine; condensation loses H2O); Amide hydrolysis (split by water; acid acid + NH4+ salt; base carboxylate + amine); Heterocycles, neurotransmitters (in rings / body).\" width=\"1266\" height=\"378\" style=\"max-width:100%;height:auto;\" />",
+    "new": "<img class=\"fig-w780\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/concept-map-ch07.svg\" alt=\"Concept map for Chapter 7, Amines and amides. Center: Organic nitrogen. Branches: Amines (R–NH2; classified 1°, 2°, 3°, quaternary; are weak bases); Ammonium salts (+ acid; soluble drug hydrochlorides); Amides (–C(=O)N–; not bases); Amidation (acid + amine; condensation loses H2O); Amide hydrolysis (split by water; acid acid + NH4+ salt; base carboxylate + amine); Heterocycles, neurotransmitters (in rings / body).\" width=\"1200\" height=\"372\" style=\"max-width:100%;height:auto;\" />",
+    "count": 1,
+    "note": "FB 7.12: Two arrow labels ran into each other."
+   },
+   {
+    "old": "https://itsdrdan.github.io/textbook/figures/conceptmaps/ch07.svg?v=20261113u",
+    "new": "https://itsdrdan.github.io/textbook/figures/batchFB/concept-map-ch07.svg",
+    "count": 1,
+    "note": "FB 7.12: The “full size” link opens the new map."
+   }
+  ],
+  "597135": [
+   {
+    "old": "<img alt=\"(a) Fischer projections of the trioses: D-(+)-glyceraldehyde (CHO at the top, OH on the right of the middle carbon in red, CH2OH at the bottom), L-(-)-glyceraldehyde (the same with OH on the left) and dihydroxyacetone (CH2OH, C=O, CH2OH). (b) Photograph of ball-and-stick models of the two glyceraldehyde enantiomers beside a mirror.\" class=\"internal\" src=\"/@api/deki/files/128196/clipboard_edd552cd5a97510d8b8f73fbdf3ad1528.png\" fileid=\"128196\" />",
+    "new": "<img alt=\"(a) Fischer projections of the trioses: D-(+)-glyceraldehyde (CHO at the top, OH on the right of the middle carbon in red, CH2OH at the bottom), L-(-)-glyceraldehyde (the same with OH on the left) and dihydroxyacetone (CH2OH, C=O, CH2OH). (b) Photograph of ball-and-stick models of the two glyceraldehyde enantiomers beside a mirror.\" width=\"587\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/trioses.png\" />",
+    "count": 1,
+    "note": "FB 8.2: A label was misspelled “Dihydoxyacetone.”"
+   },
+   {
+    "old": "anic, and Biological Chemistry</em> by Ball, Hill and Scott, CC BY-NC-SA 3.0.)</figcaption>\n</figure>\n\n<p>A key ch",
+    "new": "anic, and Biological Chemistry</em> by Ball, Hill and Scott, CC BY-NC-SA 3.0; spelling of a label corrected.)</figcaption>\n</figure>\n\n<p>A key ch",
+    "count": 1,
+    "note": "FB 8.2: The license asks us to say what was changed."
+   }
+  ],
+  "597137": [
+   {
+    "old": "<img alt=\"Equilibrium mixtures of two monosaccharides as Haworth projections. (a) alpha-D-(+)-glucose (OH on carbon 1 pointing down) in equilibrium with the open-chain D-(+)-glucose aldehyde, in equilibrium with beta-D-(+)-glucose (OH on carbon 1 pointing up). (b) alpha-D-(-)-fructose and beta-D-(-)-fructose, each a five-membered ring, in equilibrium with the open-chain ketone D-(-)-fructose between them.\" class=\"internal\" src=\"/@api/deki/files/128186/clipboard_ef1a46f1972f89d4df57ea99af6059c73.png\" fileid=\"128186\" />",
+    "new": "<div class=\"fig-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Scroll sideways: Forms of glucose and fructose in water\"><img class=\"fig-w900\" alt=\"Equilibrium mixtures of two monosaccharides, with the carbons numbered. (a) alpha-D-(+)-glucose, a six-membered Haworth ring with the OH on carbon 1 pointing down, in equilibrium with open-chain D-(+)-glucose, a Fischer projection with CHO at the top, in equilibrium with beta-D-(+)-glucose, the same ring with the OH on carbon 1 pointing up. (b) alpha-D-(-)-fructose, a five-membered Haworth ring with the OH on carbon 2 pointing down and CH2OH (carbon 1) up, in equilibrium with open-chain D-(-)-fructose, a Fischer projection with C=O at carbon 2, in equilibrium with beta-D-(-)-fructose, the same ring with the OH on carbon 2 up and CH2OH down.\" width=\"850\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/mutarotation.svg\" /></div>",
+    "count": 1,
+    "note": "FB 8.4: In the fructose row, the open chain had no C=O bond, an OH floated free and a carbon number was on the wrong group."
+   },
+   {
+    "old": "anic, and Biological Chemistry</em> by Ball, Hill and Scott, CC BY-NC-SA 3.0.)</figcaption>\n</figure>\n\n<p>Even tho",
+    "new": "anic, and Biological Chemistry</em> by Ball, Hill and Scott, CC BY-NC-SA 3.0; redrawn.)</figcaption>\n</figure>\n\n<p>Even tho",
+    "count": 1,
+    "note": "FB 8.4: The license asks us to say what was changed."
+   }
+  ],
+  "597138": [
+   {
+    "old": "<img class=\"fig-w600 internal\" alt=\"Concept map of the oxidation and reduction products of D-glucose. Oxidizing C1 gives gluconic acid, an aldonic acid; oxidizing C6 gives glucuronic acid, an alduronic acid; oxidizing both ends gives glucaric acid, an aldaric acid; reducing the C1 aldehyde gives sorbitol, a sugar alcohol.\" width=\"760\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512566/fig-p597138-1.svg\" fileid=\"512566\" />",
+    "new": "<img class=\"fig-w600\" alt=\"Concept map of the oxidation and reduction products of D-glucose. Oxidizing C1 gives gluconic acid, an aldonic acid; oxidizing C6 gives glucuronic acid, an alduronic acid; oxidizing both ends gives glucaric acid, an aldaric acid; reducing the C1 aldehyde gives sorbitol, a sugar alcohol.\" width=\"760\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/glucose-redox.svg\" />",
+    "count": 1,
+    "note": "FB 8.5: Two boxes were cut off at the edges, and the reduction label did not use [H] as the text does."
+   }
+  ],
+  "597139": [
+   {
+    "old": "<img alt=\"Formation of maltose: two alpha-D-(+)-glucose rings (monosaccharides), with the anomeric carbon and the alcohol OH labeled, plus H plus over the arrow, join through an alpha-1,4-glycosidic linkage (circled in red) to give alpha-maltose (a disaccharide) plus H2O; a note says the orientation of the OH on the anomeric carbon identifies the disaccharide as alpha-maltose.\" class=\"internal\" src=\"/@api/deki/files/128190/clipboard_e59adac2eba78e674c1b814824f4c5950.png\" fileid=\"128190\" />",
+    "new": "<img alt=\"Formation of maltose: two alpha-D-(+)-glucose rings (monosaccharides), with the anomeric carbon and the alcohol OH labeled, plus H plus over the arrow, join through an alpha-1,4-glycosidic linkage (marked with a bracket) to give alpha-maltose (a disaccharide) plus H2O; a note says the orientation of the OH on the anomeric carbon identifies the disaccharide as alpha-maltose.\" class=\"internal\" src=\"/@api/deki/files/128190/clipboard_e59adac2eba78e674c1b814824f4c5950.png\" fileid=\"128190\" />",
+    "count": 1,
+    "note": "FB 8.6: The picture has a black bracket, not a red circle."
+   }
+  ],
+  "597140": [
+   {
+    "old": "<img alt=\"Amylopectin: a branched tree of glucose chains; a circular inset magnifies a branch point showing alpha-1,4 linkages along a chain and an alpha-1,6 linkage joining a side chain.\" style=\"width: 749px; height: 455px;\" class=\"internal\" src=\"/@api/deki/files/26102/16.10.jpg\" fileid=\"26102\" width=\"749px\" height=\"455px\" />",
+    "new": "<img alt=\"Amylopectin: a branched tree of glucose chains; a circular inset magnifies a branch point showing alpha-1,4 linkages along a chain and an alpha-1,6 linkage joining a side chain.\" width=\"749\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/amylopectin.jpg\" />",
+    "count": 1,
+    "note": "FB 8.7: At each branch, C6 was still labeled CH2OH. Its OH became the link, so it is CH2."
+   },
+   {
+    "old": "anic, and Biological Chemistry</em> by Ball, Hill and Scott, CC BY-NC-SA 3.0.)</figcaption>\n</figure>\n\n<p>Dextrins",
+    "new": "anic, and Biological Chemistry</em> by Ball, Hill and Scott, CC BY-NC-SA 3.0; labels at the branch points corrected.)</figcaption>\n</figure>\n\n<p>Dextrins",
+    "count": 1,
+    "note": "FB 8.7: The license asks us to say what was changed."
+   },
+   {
+    "old": "<img alt=\"Cellulose: (a) two parallel chains of beta-linked glucose units with dotted lines showing hydrogen bonds between the chains; (b) a micrograph of cellulose fibers.\" style=\"width: 611px; height: 482px;\" class=\"internal\" src=\"/@api/deki/files/26104/16.11.jpg\" fileid=\"26104\" width=\"611px\" height=\"482px\" />",
+    "new": "<img alt=\"Cellulose: (a) two parallel chains of beta-linked glucose units with dotted lines showing hydrogen bonds between neighboring glucose units within each chain; (b) a micrograph of cellulose fibers.\" style=\"width: 611px; height: 482px;\" class=\"internal\" src=\"/@api/deki/files/26104/16.11.jpg\" fileid=\"26104\" width=\"611px\" height=\"482px\" />",
+    "count": 1,
+    "note": "FB 8.7: In the picture no dotted line joins the two chains."
+   }
+  ],
+  "597144": [
+   {
+    "old": "<img class=\"fig-w540 internal\" alt=\"Oleic acid, 18:1 cis-9, a chain with a bend at the cis double bond\" width=\"515\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512573/fig-p597144-3.svg\" fileid=\"512573\" />",
+    "new": "<img class=\"fig-w540\" alt=\"Oleic acid, 18:1 cis-9: a zigzag chain from COOH at C1 to CH3 at C18 (omega). At the C9=C10 double bond both chain pieces are on the same side (cis), so the chain bends there.\" width=\"501\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/oleic-acid.svg\" />",
+    "count": 1,
+    "note": "FB 9.1: This is the figure that teaches the cis bend, but the chain was drawn straight there."
+   },
+   {
+    "old": "<img class=\"internal\" alt=\"Skeletal structure of prostaglandin E2: a 20-carbon chain folded so that five carbons form a cyclopentane ring with a C=O and an OH on it; one side chain ends in COOH, the other carries a C=C and an OH\" width=\"284\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512574/fig-p597144-4.svg\" fileid=\"512574\" />",
+    "new": "<img alt=\"Skeletal structure of prostaglandin E2: a 20-carbon chain folded so that five carbons form a cyclopentane ring with a C=O and an OH on it; one side chain has a cis C=C and ends in COOH, the other has a trans C=C and an OH.\" width=\"300\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/pge2.svg\" />",
+    "count": 1,
+    "note": "FB 9.1: One double bond was drawn trans. In prostaglandin E2 it is cis."
+   }
+  ],
+  "597145": [
+   {
+    "old": "<img alt=\"The readily oxidized unit in polyunsaturated fatty acids: ~CH=CH-CH2-CH=CH~, a CH2 between two double bonds, with the two carbons that are attacked shown in red.\" class=\"internal\" src=\"/@api/deki/files/125336/Figure_7.jpg\" fileid=\"125336\" />",
+    "new": "<img alt=\"The readily oxidized unit in polyunsaturated fatty acids: ~CH=CH-CH2-CH=CH~, a CH2 between two double bonds, with two of the double-bond carbons shown in red.\" class=\"internal\" src=\"/@api/deki/files/125336/Figure_7.jpg\" fileid=\"125336\" />",
+    "count": 1,
+    "note": "FB 9.2: The text says oxygen attacks the CH2. The red carbons are not that CH2."
+   }
+  ],
+  "597146": [
+   {
+    "old": "<img style=\"max-width:100%;height:auto;\" alt=\"Cross-section of a lipid bilayer with dimensions: the hydrated head-group region is 0.7 to 1.0 nm thick, an intermediate zone about 0.3 nm, and the dehydrated tail region 2.5 to 3.5 nm; a color key marks fully hydrated (blue), intermediate (light green), fully dehydrated (dark green), lipid head and lipid tail.\" class=\"internal\" src=\"/@api/deki/files/435606/clipboard_ec86e6142b5ba061476ae0e0becf1c418.png\" fileid=\"435606\" />",
+    "new": "<img alt=\"Cross-section of a lipid bilayer with dimensions: the hydrated head-group region is 0.7 to 1.0 nm thick, an intermediate zone about 0.3 nm, and the dehydrated tail region 2.5 to 3.5 nm; a color key marks fully hydrated (blue), intermediate (light green), fully dehydrated (dark green), lipid head and lipid tail.\" width=\"304\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/bilayer-dimensions.png\" />",
+    "count": 1,
+    "note": "FB 9.3: Black text on dark swatches was hard to read. The labels are now beside the colors."
+   }
+  ],
+  "597148": [
+   {
+    "old": "<img alt=\"Schematic cell membrane: a phospholipid bilayer (orange heads, yellow tails) with embedded integral proteins, a protein channel, peripheral proteins, cholesterol molecules, glycolipids and glycoproteins with carbohydrate chains on the extracellular side; labels mark the extracellular fluid, cytoplasm, hydrophilic heads and hydrophobic tails.\" class=\"internal\" src=\"/@api/deki/files/125338/Figure_17.3.3.jpg\" fileid=\"125338\" />",
+    "new": "<img alt=\"Schematic cell membrane: a phospholipid bilayer (orange heads, yellow tails) with embedded integral proteins, a protein channel, peripheral proteins, cholesterol molecules, glycolipids and glycoproteins with carbohydrate chains on the extracellular side; labels mark the extracellular fluid, cytoplasm, hydrophilic heads and hydrophobic tails.\" width=\"847\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/membrane.jpg\" />",
+    "count": 1,
+    "note": "FB 9.5: Glycolipids were drawn and labeled on the inside of the cell; they belong only on the outside. “Peripheral” was misspelled."
+   },
+   {
+    "old": "anic, and Biological Chemistry</em> by Ball, Hill and Scott, CC BY-NC-SA 3.0.)</figcaption>\n</figure>\n\n<p>In the b",
+    "new": "anic, and Biological Chemistry</em> by Ball, Hill and Scott, CC BY-NC-SA 3.0; glycolipids removed from the inner side and a label corrected.)</figcaption>\n</figure>\n\n<p>In the b",
+    "count": 1,
+    "note": "FB 9.5: The license asks us to say what was changed."
+   }
+  ],
+  "597149": [
+   {
+    "old": "<img alt=\"Cutaway drawing of a lipoprotein particle: a core of triacylglycerols and cholesteryl esters surrounded by a shell of phospholipids and cholesterol (red and yellow heads), with apolipoproteins (blue) wrapped around the surface.\" class=\"internal\" src=\"/@api/deki/files/128216/clipboard_e805ee5fcc3f97bb234217ef684e849a7.png\" fileid=\"128216\" />",
+    "new": "<img alt=\"Cutaway drawing of a lipoprotein particle: a core of triacylglycerols and cholesteryl esters surrounded by a single layer of phospholipids (blue heads, yellow tails) and cholesterol (green), with apolipoproteins (white) on the surface.\" width=\"490\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/lipoprotein.png\" />",
+    "count": 1,
+    "note": "FB 9.6: The label said “Photopholipids,” and the description had the wrong colors."
+   }
+  ],
+  "597159": [
+   {
+    "old": "<img alt=\"Aspartylphenylalanine (Asp-Phe, DF), a dipeptide with the N-terminus (red), the peptide bond (boxed in brown) and the C-terminus (blue) labeled, beside aspartame, the same dipeptide with the C-terminal carboxyl converted to a methyl ester (OCH3 highlighted in yellow).\" class=\"internal\" src=\"/@api/deki/files/512742/fig-p597159-aspartame.png\" fileid=\"512742\" />",
+    "new": "<img alt=\"Aspartylphenylalanine (Asp-Phe, DF), a dipeptide with the N-terminus (red), the peptide bond (boxed in brown) and the C-terminus (blue) labeled, beside aspartame, the same dipeptide with the C-terminal carboxyl converted to a methyl ester (OCH3 highlighted in yellow).\" width=\"813\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/aspartame.png\" />",
+    "count": 1,
+    "note": "FB 10.6: The side-chain carboxylate had neither an H nor a minus sign."
+   }
+  ],
+  "597160": [
+   {
+    "old": "<img style=\"float:left;max-width:45%;height:auto;margin:0 16px 8px 0;\" alt=\"An alpha-helix model: a ball-and-stick backbone spiraling up through a translucent cylinder, with a bracket marking that one turn contains 3.6 amino acids.\" class=\"internal wrap-left\" src=\"/@api/deki/files/432363/clipboard_e6600704cd47e4e62def80f4ff677d503.png\" fileid=\"432363\" />",
+    "new": "<img alt=\"An alpha-helix model: a ball-and-stick backbone spiraling up through a translucent cylinder, with a bracket marking that one turn contains 3.6 amino acids.\" width=\"194\" style=\"float:left;max-width:45%;height:auto;margin:0 16px 8px 0;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/alpha-helix.png\" />",
+    "count": 1,
+    "note": "FB 10.7: The picture said 3.5 amino acids per turn. The text says 3.6."
+   },
+   {
+    "old": "<img style=\"float:left;max-width:45%;height:auto;margin:0 16px 8px 0;\" alt=\"An antiparallel beta-pleated sheet: two peptide chains running in opposite directions with red dotted hydrogen bonds between N-H and C=O groups directly across from each other.\" class=\"internal wrap-left\" src=\"/@api/deki/files/500382/clipboard_e8f266aa9875573bf320be5da9dfd0002.png\" fileid=\"500382\" />",
+    "new": "<span style=\"float:left;width:45%;margin:0 16px 8px 0;text-align:center;\"><img style=\"max-width:100%;height:auto;\" alt=\"A parallel beta-pleated sheet: two peptide chains running in the same direction, with slanted dashed hydrogen bonds between N-H and C=O groups.\" class=\"internal\" src=\"/@api/deki/files/500382/clipboard_e8f266aa9875573bf320be5da9dfd0002.png\" fileid=\"500382\" /><br /><strong>Parallel</strong></span>",
+    "count": 1,
+    "note": "FB 10.7: The two descriptions were swapped, and nothing on the page said which drawing was which."
+   },
+   {
+    "old": "<img style=\"float:right;max-width:45%;height:auto;margin:0 0 8px 16px;\" alt=\"A parallel beta-pleated sheet: two peptide chains running in the same direction with red dotted hydrogen bonds between N-H and C=O groups that are slightly offset.\" class=\"internal wrap-right\" src=\"/@api/deki/files/500380/clipboard_e151210fe4dee7a56fcd28a29082cb2fc.png\" fileid=\"500380\" />",
+    "new": "<span style=\"float:right;width:45%;margin:0 0 8px 16px;text-align:center;\"><img style=\"max-width:100%;height:auto;\" alt=\"An antiparallel beta-pleated sheet: two peptide chains running in opposite directions, with dashed hydrogen bonds between N-H and C=O groups directly across from each other.\" class=\"internal\" src=\"/@api/deki/files/500380/clipboard_e151210fe4dee7a56fcd28a29082cb2fc.png\" fileid=\"500380\" /><br /><strong>Antiparallel</strong></span>",
+    "count": 1,
+    "note": "FB 10.7: The two descriptions were swapped, and nothing on the page said which drawing was which."
+   }
+  ],
+  "597161": [
+   {
+    "old": "<img alt=\"A valine side chain (branched, shaded blue) next to a phenylalanine side chain (benzene ring, shaded blue) on a protein backbone, labeled 'Hydrophobic interaction between Val and Phe side chains shown in blue color'.\" class=\"internal\" src=\"/@api/deki/files/512744/fig-p597161-val-phe.png\" fileid=\"512744\" />",
+    "new": "<img alt=\"A valine side chain, CH(CH3)2, and a phenylalanine side chain, a benzene ring on CH2, face each other from two parts of a protein backbone. There is a clear gap between them. Dotted lines on light blue shading in the gap show the hydrophobic interaction, an attraction and not a bond.\" width=\"440\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/val-phe.svg\" />",
+    "count": 1,
+    "note": "FB 10.8: The shading joined the two side chains, so they looked like one molecule."
+   }
+  ],
+  "597168": [
+   {
+    "old": "<img alt=\"Two graphs of reaction rate. (a) Rate versus temperature in degrees Celsius is a hump that peaks near 40 degrees and drops to zero above about 50 degrees. (b) Rate versus pH is a narrow peak with a dashed line marking the optimum pH.\" style=\"width: 784px; height: 400px;\" class=\"internal\" src=\"/@api/deki/files/51947/18.7.2.jpg\" fileid=\"51947\" width=\"784px\" height=\"400px\" />",
+    "new": "<img alt=\"Two graphs of reaction rate. (a) Rate versus temperature in degrees Celsius is a hump that peaks near 37 degrees and then falls steeply, nearly reaching zero just below 60 degrees. (b) Rate versus pH is a narrow peak with a dashed line marking the optimum pH.\" style=\"width: 784px; height: 400px;\" class=\"internal\" src=\"/@api/deki/files/51947/18.7.2.jpg\" fileid=\"51947\" width=\"784px\" height=\"400px\" />",
+    "count": 1,
+    "note": "FB 11.3: The description now matches the picture."
+   }
+  ],
+  "597170": [
+   {
+    "old": "The key vitamins and their functions are listed in the tables in the Lecture Connection below.</p>",
+    "new": "The key vitamins and their functions are listed in the tables in the Lecture Connection below.</p>\n\n<figure class=\"figure\"><style type=\"text/css\">/*<![CDATA[*/.fig-scroll-hint { display: none !important; } @media screen and (max-width: 600px) { figure > * { min-width: 0; max-width: 100%; } .fig-scroll { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; width: 100%; max-width: min(100%, calc(100vw - 20px)); min-width: 0; } .fig-scroll img { max-width: none !important; } .fig-scroll img.fig-w480 { width: 480px !important; } .fig-scroll img.fig-w540 { width: 540px !important; } .fig-scroll img.fig-w600 { width: 600px !important; } .fig-scroll img.fig-w660 { width: 660px !important; } .fig-scroll img.fig-w720 { width: 720px !important; } .fig-scroll img.fig-w780 { width: 780px !important; } .fig-scroll img.fig-w840 { width: 840px !important; } .fig-scroll img.fig-w900 { width: 900px !important; } .fig-scroll img.fig-w960 { width: 960px !important; } .fig-scroll img.fig-w1020 { width: 1020px !important; } .fig-scroll-hint { display: block !important; font-size: 0.8em; color: #5a6478; margin: 0 0 4px; } }/*]]>*/</style><span class=\"fig-scroll-hint\" style=\"display:none\">Swipe sideways to see the whole figure.</span><div class=\"fig-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Scroll sideways: Structures of vitamin A, niacin and vitamin C\"><img class=\"fig-w900\" alt=\"Skeletal structures of three vitamins, with nonpolar hydrocarbon parts shaded yellow and polar O or N groups shaded blue. Vitamin A (retinol): a six-membered ring with three methyl groups and a long chain with alternating double bonds, ending in a single OH; almost all of it is yellow, so it is fat-soluble. Niacin (vitamin B3): a small pyridine ring with a COOH group, so it is water-soluble. Vitamin C (ascorbic acid): a small five-membered ring with an O, a C=O and two OH groups, and a two-carbon side chain with two more OH groups, so it is water-soluble.\" width=\"900\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/vitamins.svg\" /></div><figcaption>Structure predicts solubility. Vitamin A is almost all hydrocarbon (yellow), so it is fat-soluble. Niacin and vitamin C are small and have polar O and N groups (blue) that can hydrogen bond with water, so they are water-soluble. (Diagram: Daniel Kwasniewski, CC BY 4.0.)</figcaption></figure>",
+    "count": 1,
+    "note": "FB 11.5: The page explained solubility only in words. A cumulative problem asks students to explain it from a structure."
+   },
+   {
+    "old": "Which one is more likely to build up to a toxic level? Explain.</li></ol>",
+    "new": "Which one is more likely to build up to a toxic level? Explain.</li><li>Vitamin K<sub>1</sub> has a small two-ring part with two C=O groups, joined to a hydrocarbon chain of 20 carbons. It has no &ndash;OH groups. Classify it as water-soluble or fat-soluble, and give the reason from its structure.</li></ol>",
+    "count": 1,
+    "note": "FB 11.5: One new question that uses the new figure."
+   },
+   {
+    "old": " molecules.</li><li>NAD<sup>+</sup> comes from niacin (B<sub>3</sub>). FAD comes from riboflavin (B<sub>2</sub>). Coenzyme A comes from pantothenic acid (B<sub>5</sub>).</li><li>Vitamin A. It is fat-soluble, so the excess is stored in the liver and in fat tissue. Vitamin C is water-soluble, so the excess leaves quickly in the urine.</li></ol><p><strong>Check.</strong> Two cofactors plus three coenzymes accounts for all five helpers. Every cofactor on the list is a metal ion with a charge and no carbon. Every coenzyme traces back to a B vitamin, and the B vitamins are water-soluble.</p></div></details>",
+    "new": " molecules.</li><li>NAD<sup>+</sup> comes from niacin (B<sub>3</sub>). FAD comes from riboflavin (B<sub>2</sub>). Coenzyme A comes from pantothenic acid (B<sub>5</sub>).</li><li>Vitamin A. It is fat-soluble, so the excess is stored in the liver and in fat tissue. Vitamin C is water-soluble, so the excess leaves quickly in the urine.</li><li>Fat-soluble. The two C=O groups are its only polar groups, and the long hydrocarbon chain is far larger. As a whole the molecule is nonpolar, like vitamin A in the figure above.</li></ol><p><strong>Check.</strong> Two cofactors plus three coenzymes accounts for all five helpers. Every cofactor on the list is a metal ion with a charge and no carbon. Every coenzyme traces back to a B vitamin, and the B vitamins are water-soluble.</p></div></details>",
+    "count": 1,
+    "note": "FB 11.5: Answer to the new question (online)."
+   },
+   {
+    "old": "Vitamin C is water-soluble, so the excess leaves quickly in the urine.</li></ol>",
+    "new": "Vitamin C is water-soluble, so the excess leaves quickly in the urine.</li><li>Fat-soluble. The two C=O groups are its only polar groups, and the long hydrocarbon chain is far larger. As a whole the molecule is nonpolar, like vitamin A in the figure above.</li></ol>",
+    "count": 1,
+    "note": "FB 11.5: Answer to the new question (print answer key)."
+   }
+  ],
+  "597172": [
+   {
+    "old": "<img class=\"fig-w780 internal\" alt=\"Hormonal control of glycogen metabolism by covalent modification. Glucagon or epinephrine binds a receptor on the cell surface and raises cyclic AMP, which activates protein kinase A. Protein kinase A uses ATP to phosphorylate glycogen phosphorylase, turning it on so glycogen is broken down to glucose, and to phosphorylate glycogen synthase, turning it off. Insulin activates phosphatases that remove the phosphates, so phosphorylase turns off and synthase turns on.\" width=\"760\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512594/fig-p597172-2.svg\" fileid=\"512594\" />",
+    "new": "<img class=\"fig-w780\" alt=\"Hormonal control of glycogen metabolism by covalent modification. Glucagon or epinephrine binds a receptor on the cell surface and raises cyclic AMP, which activates protein kinase A. Protein kinase A uses ATP to phosphorylate glycogen phosphorylase, turning it on so glycogen is broken down to glucose, and to phosphorylate glycogen synthase, turning it off. Insulin activates phosphatases that remove the phosphates, so phosphorylase turns off and synthase turns on.\" width=\"760\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/glycogen-control.svg\" />",
+    "count": 1,
+    "note": "FB 11.7: Four labels sat on top of boxes and arrows."
+   }
+  ],
+  "597173": [
+   {
+    "old": "<img class=\"fig-w780\" src=\"https://itsdrdan.github.io/textbook/figures/conceptmaps/ch11.svg?v=20261113u\" alt=\"Concept map for Chapter 11, Enzymes and vitamins. Center: Enzymes (protein catalysts). Branches: Active site (bind substrate at; models lock-and-key, induced fit); Six classes (sorted into; e.g. oxidoreductase, hydrolase); Conditions (activity depends on; optimum 37 &deg;C, pH); Inhibitors (slowed by; types competitive, noncompetitive, irreversible); Cofactors / coenzymes (need; from B vitamins); Control (regulated by; fast allosteric, feedback; slow zymogens, genes).\" width=\"1266\" height=\"378\" style=\"max-width:100%;height:auto;\" />",
+    "new": "<img class=\"fig-w780\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/concept-map-ch11.svg\" alt=\"Concept map for Chapter 11, Enzymes and vitamins. Center: Enzymes (protein catalysts). Branches: Active site (bind substrate at; models lock-and-key, induced fit); Six classes (sorted into; e.g. oxidoreductase, hydrolase); Conditions (activity depends on; optimum 37 °C, pH); Inhibitors (slowed by; types competitive, noncompetitive, irreversible); Cofactors / coenzymes (need; from B vitamins); Control (regulated by; fast allosteric, feedback, covalent modification; fast, one-way zymogen activation; slow genes).\" width=\"1200\" height=\"414\" style=\"max-width:100%;height:auto;\" />",
+    "count": 1,
+    "note": "FB 11.8: Zymogen activation was listed as slow; the chapter teaches it as fast. Covalent modification was missing. One label was cut off."
+   },
+   {
+    "old": "https://itsdrdan.github.io/textbook/figures/conceptmaps/ch11.svg?v=20261113u",
+    "new": "https://itsdrdan.github.io/textbook/figures/batchFB/concept-map-ch11.svg",
+    "count": 1,
+    "note": "FB 11.8: The “full size” link opens the new map."
+   }
+  ],
+  "597178": [
+   {
+    "old": "<p class=\"mt-align-center\"><img alt=\"tRNA-3 prime-OH plus an amino acid (H3N plus-CH(R)-COO minus, in blue) plus ATP, with 'aminoacyl-tRNA synthetase' over the arrow, give tRNA-3 prime-O-C(=O)-CH(R)-NH3 plus (the amino acid esterified to the tRNA) plus AMP plus pyrophosphate.\" class=\"internal\" src=\"/@api/deki/files/434628/clipboard_ed8133897403a841525821631113f2c20.png\" fileid=\"434628\" /></p>",
+    "new": "<div class=\"fig-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Scroll sideways: Activation of a tRNA by its amino acid\"><img class=\"fig-w960\" alt=\"tRNA-3 prime-OH plus an amino acid (H3N plus-CH(R)-COO minus) plus ATP, with 'aminoacyl-tRNA synthetase' at the arrow, give tRNA-3 prime-O-C(=O)-CH(R)-NH3 plus (the amino acid joined to the tRNA as an ester) plus AMP plus PPi (pyrophosphate).\" width=\"955\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/trna-activation.svg\" /></div>",
+    "count": 1,
+    "note": "FB 12.4: The picture showed uncharged groups. The figures around it, the description and Chapter 10 use the charged form."
+   },
+   {
+    "old": "<img alt=\"Common ways of depicting transfer RNA: on the left a three-dimensional L-shaped tRNA with the amino acid alanine attached at the top and the anticodon CGU at the bottom; on the right the cloverleaf diagram with the amino acid attachment site at the 3 prime end, the D loop, T loop and anticodon loop labeled.\" class=\"internal\" src=\"/@api/deki/files/434625/clipboard_eecfdd2a8111409c793600c309e8ab677.png\" fileid=\"434625\" />",
+    "new": "<img alt=\"Common ways of depicting transfer RNA: on the left a three-dimensional L-shaped tRNA with the amino acid alanine attached at the top and the anticodon UGC (5 prime to 3 prime, left to right) at the bottom; on the right the cloverleaf diagram with the amino acid attachment site at the 3 prime end, the D loop, T loop and anticodon loop labeled.\" width=\"406\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/trna.png\" />",
+    "count": 1,
+    "note": "FB 12.4: The anticodon was printed CGU from left to right, which would pair with a threonine codon. It is now UGC, which matches alanine."
+   },
+   {
+    "old": "on the tRNA shown in Figure \\(\\PageIndex{2}\\) that specifies amino acid alanine in the protein.",
+    "new": "on the tRNA shown in Figure \\(\\PageIndex{2}\\) that specifies amino acid alanine in the protein. In the figure the same anticodon is read from its 5&prime; end, left to right: 5&prime;&#8209;UGC&#8209;3&prime;.",
+    "count": 1,
+    "note": "FB 12.4: Ties the sentence to the corrected picture."
+   },
+   {
+    "old": "National Human Genome Research Institute</a>, Public domain; bottom:",
+    "new": "National Human Genome Research Institute</a>, Public domain, anticodon letters corrected; bottom:",
+    "count": 1,
+    "note": "FB 12.4: Says what was changed."
+   }
+  ],
+  "597179": [
+   {
+    "old": "<img style=\"width: 658px; height: 198px;\" class=\"internal\" alt=\"An amino acid, H3N plus-CH(R)-COO minus (red), plus a tRNA (cloverleaf with a 3 prime OH), with 'aminoacyl-tRNA synthetase' over the arrow, gives the tRNA with the bound amino acid attached as an ester at its 3 prime end. The drawing shows H2O as the other product; in the cell the energy comes from ATP, which is converted to AMP and pyrophosphate.\" src=\"/@api/deki/files/512702/19.12.jpg\" fileid=\"512702\" width=\"658px\" height=\"198px\" />",
+    "new": "<img style=\"width: 658px; height: 198px;\" class=\"internal\" alt=\"An amino acid, H3N plus-CH(R)-COO minus (red), plus a tRNA (cloverleaf with a 3 prime OH), with 'aminoacyl-tRNA synthetase' over the arrow, gives the tRNA with the bound amino acid attached as an ester at its 3 prime end. Under the arrow, ATP is converted to AMP and pyrophosphate (PPi).\" src=\"/@api/deki/files/512702/19.12.jpg\" fileid=\"512702\" width=\"658px\" height=\"198px\" />",
+    "count": 1,
+    "note": "FB 12.6: The picture was redrawn earlier and no longer shows H2O."
+   },
+   {
+    "old": "(in this illustration, Cys).",
+    "new": "(in this illustration, Cys). Anticodons are printed 3&prime;&rarr;5&prime; so they line up with the codons.",
+    "count": 1,
+    "note": "FB 12.6: The chapter tells students to label the ends, but the figure gave no direction."
+   },
+   {
+    "old": "is back in the P site.",
+    "new": "is back in the P site. Anticodons are printed 3&prime;&rarr;5&prime; so they line up with the codons.",
+    "count": 1,
+    "note": "FB 12.6: The chapter tells students to label the ends, but the figure gave no direction."
+   }
+  ],
+  "597180": [
+   {
+    "old": "<img alt=\"Three types of mutations shown with DNA, mRNA and amino acid rows. Normal: the sequence codes for Phe-Tyr-Glu-Glu. Substitution: one base change gives Phe-Tyr-Lys-Glu. Insertion: an added base shifts the reading frame so later amino acids become Gln-Arg. Deletion: a removed base shifts the frame so later amino acids become Thr-Lys-Arg.\" height=\"614\" width=\"529\" class=\"internal\" src=\"/@api/deki/files/41176/19.15a.jpg\" fileid=\"41176\" />",
+    "new": "<img alt=\"Three types of mutations shown with DNA, mRNA and amino acid rows. Normal: the sequence codes for Phe-Tyr-Glu-Glu. Substitution: one base change gives Phe-Tyr-Lys-Glu. Insertion: an added base shifts the reading frame so later amino acids become Gly-Arg. Deletion: a removed base shifts the frame so later amino acids become Thr-Lys-Arg.\" width=\"529\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/mutations.jpg\" />",
+    "count": 1,
+    "note": "FB 12.7: “Substitution” was cut off at the edge, and the description said Gln where the figure shows Gly."
+   },
+   {
+    "old": "insertion and deletion. (",
+    "new": "insertion and deletion. The DNA shown is the template strand, read 3&prime;&rarr;5&prime;, so the mRNA below it is its complement. (",
+    "count": 1,
+    "note": "FB 12.7: The worked examples use the coding strand, so a student could copy the wrong mRNA."
+   },
+   {
+    "old": "anic, and Biological Chemistry</em> by Ball, Hill and Scott, CC BY-NC-SA 3.0.)</figcaption>\n</figure>\n\n<p>The chem",
+    "new": "anic, and Biological Chemistry</em> by Ball, Hill and Scott, CC BY-NC-SA 3.0; cut-off label completed.)</figcaption>\n</figure>\n\n<p>The chem",
+    "count": 1,
+    "note": "FB 12.7: The license asks us to say what was changed."
+   },
+   {
+    "old": "<img alt=\"Phenylalanine (a benzene ring on CH2-CH(NH3 plus)-COO minus) plus O2, with 'phenylalanine hydroxylase' over the arrow, gives tyrosine (the same molecule with an HO on the ring).\" style=\"width: 918.991px; height: 141.989px;\" class=\"internal\" src=\"/@api/deki/files/26481/phenylalanine_hydroxylase.jpg\" fileid=\"26481\" width=\"918.991px\" height=\"141.989px\" />",
+    "new": "<img alt=\"Phenylalanine (a benzene ring on CH2-CH(NH3 plus)-COO minus) plus one-half O2, with 'phenylalanine hydroxylase' over the arrow, gives tyrosine (the same molecule with an HO on the ring).\" style=\"width: 918.991px; height: 141.989px;\" class=\"internal\" src=\"/@api/deki/files/26481/phenylalanine_hydroxylase.jpg\" fileid=\"26481\" width=\"918.991px\" height=\"141.989px\" />",
+    "count": 1,
+    "note": "FB 12.7: The picture shows ½ O2."
+   }
+  ],
+  "597182": [
+   {
+    "old": "<img alt=\"Illustration of the polymerase chain reaction: a target DNA is denatured and annealed to primers, DNA polymerase copies each strand in the first cycle, the copies double again in the second and third cycles, and after 25 to 30 cycles millions of copies are shown as a stack of identical DNA fragments.\" class=\"internal\" src=\"/@api/deki/files/435060/clipboard_edf5f96153d5d81a38dee34f2786fba5b.png\" fileid=\"435060\" />",
+    "new": "<img alt=\"Illustration of the polymerase chain reaction: a target DNA is denatured and annealed to primers, DNA polymerase copies each strand in the first cycle, the copies double again in the second and third cycles, and after 20 to 30 cycles millions of copies are shown as a stack of identical DNA fragments.\" class=\"internal\" src=\"/@api/deki/files/435060/clipboard_edf5f96153d5d81a38dee34f2786fba5b.png\" fileid=\"435060\" />",
+    "count": 1,
+    "note": "FB 12.9: The figure says 20 to 30."
+   }
+  ],
+  "597184": [
+   {
+    "old": "<img class=\"fig-w780\" src=\"https://itsdrdan.github.io/textbook/figures/conceptmaps/ch12.svg?v=20261113u\" alt=\"Concept map for Chapter 12, Nucleic acids. Center: DNA and RNA. Branches: Nucleotides (made of; parts base + sugar + phosphate); Double helix (DNA; pairs A=T, G&equiv;C); Replication (copied by; result semiconservative); Transcription (DNA &rarr; mRNA); Translation (mRNA &rarr; protein; read as codons); Mutations (changed by; types point, insertion, deletion).\" width=\"1266\" height=\"378\" style=\"max-width:100%;height:auto;\" />",
+    "new": "<img class=\"fig-w780\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/concept-map-ch12.svg\" alt=\"Concept map for Chapter 12, Nucleic acids. Center: DNA and RNA. Branches: Nucleotides (made of; parts base + sugar + phosphate); Double helix (DNA; pairs A=T, G≡C); Replication (copied by; result semiconservative); Transcription (DNA → mRNA; builds mRNA, tRNA, rRNA (U in place of T)); Translation (mRNA → protein; read as codons); Mutations (changed by; types point, insertion, deletion); Viruses, recombinant DNA (used in).\" width=\"1396\" height=\"351\" style=\"max-width:100%;height:auto;\" />",
+    "count": 1,
+    "note": "FB 12.10: Two labels overlapped. Added the RNA types, viruses and recombinant DNA."
+   },
+   {
+    "old": "https://itsdrdan.github.io/textbook/figures/conceptmaps/ch12.svg?v=20261113u",
+    "new": "https://itsdrdan.github.io/textbook/figures/batchFB/concept-map-ch12.svg",
+    "count": 1,
+    "note": "FB 12.10: The “full size” link opens the new map."
+   }
+  ],
+  "597189": [
+   {
+    "old": "<img alt=\"A sugar phosphate: R-O-PO3 2 minus, with the O-P ester bond drawn as a red wavy line (a lower-energy phosphate bond).\" height=\"115\" width=\"359\" class=\"internal\" src=\"/@api/deki/files/25825/f59ceb2aea5b678e834caf8dc94a71a7.jpg\" fileid=\"25825\" />",
+    "new": "<img alt=\"A sugar phosphate: R-O-PO3 2 minus, with an ordinary O-P ester bond (a low-energy phosphate).\" width=\"214\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/sugar-phosphate.svg\" />",
+    "count": 1,
+    "note": "FB 13.2: A red wavy bond means high energy in this table. The sugar phosphate is the low-energy one."
+   }
+  ],
+  "597191": [
+   {
+    "old": "<img alt=\"The principal events and sites of carbohydrate digestion: in the mouth, salivary alpha-amylase begins breaking dietary carbohydrates into polysaccharides, dextrins and disaccharides; in the stomach nothing further happens; in the small intestine pancreatic alpha-amylase and intestinal enzymes give monosaccharides (glucose, galactose, fructose), which are absorbed by active transport through the intestinal lining into the bloodstream.\" style=\"width: 508px; height: 603px;\" class=\"internal\" src=\"/@api/deki/files/25813/37c9abefb172b2bf45f1be8f837a6f6f.jpg\" fileid=\"25813\" width=\"508px\" height=\"603px\" />",
+    "new": "<img alt=\"The principal events and sites of carbohydrate digestion. In the mouth, salivary alpha-amylase breaks dietary carbohydrates into polysaccharides, dextrins and disaccharides (sucrose, lactose, maltose). No carbohydrate digestion happens in the stomach. In the small intestine, pancreatic alpha-amylase and then maltase, sucrase and lactase give the monosaccharides glucose, galactose and fructose. At the intestinal lining, glucose and galactose are absorbed by active transport and fructose by facilitated diffusion, and all three enter the blood.\" width=\"610\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/carb-digestion.svg\" />",
+    "count": 1,
+    "note": "FB 13.3: It left out maltase, sucrase and lactase, and showed fructose using active transport."
+   },
+   {
+    "old": "anic, and Biological Chemistry</em> by Ball, Hill and Scott, CC BY-NC-SA 3.0.)</figcaption>\n</figure>\n\n<p>The prim",
+    "new": "anic, and Biological Chemistry</em> by Ball, Hill and Scott, CC BY-NC-SA 3.0; redrawn with the disaccharidases and the two kinds of absorption added.)</figcaption>\n</figure>\n\n<p>The prim",
+    "count": 1,
+    "note": "FB 13.3: The license asks us to say what was changed."
+   }
+  ],
+  "597192": [
+   {
+    "old": "<img class=\"fig-w780 internal\" alt=\"The three fates of pyruvate. With oxygen, in mitochondria, the pyruvate dehydrogenase complex oxidizes pyruvate to acetyl CoA, releasing carbon dioxide and reducing NAD+ to NADH; acetyl CoA enters the citric acid cycle. Without oxygen in muscle and in red blood cells, lactate dehydrogenase reduces pyruvate to lactate, converting NADH back to NAD+ so glycolysis can continue. In yeast, pyruvate decarboxylase removes carbon dioxide to give acetaldehyde, which alcohol dehydrogenase reduces to ethanol, again regenerating NAD+.\" width=\"760\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512606/fig-p597192-1.svg\" fileid=\"512606\" />",
+    "new": "<img class=\"fig-w780\" alt=\"The three fates of pyruvate. With oxygen, in mitochondria, the pyruvate dehydrogenase complex oxidizes pyruvate to acetyl CoA, releasing carbon dioxide and reducing NAD+ to NADH; acetyl CoA enters the citric acid cycle. Without oxygen in muscle and in red blood cells, lactate dehydrogenase reduces pyruvate to lactate, converting NADH back to NAD+ so glycolysis can continue. In yeast, pyruvate decarboxylase removes carbon dioxide to give acetaldehyde, which alcohol dehydrogenase reduces to ethanol, again regenerating NAD+.\" width=\"760\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/pyruvate-fates.svg\" />",
+    "count": 1,
+    "note": "FB 13.4: Labels overlapped."
+   }
+  ],
+  "597193": [
+   {
+    "old": "<img src=\"https://itsdrdan.github.io/textbook/figures/print/full-payoff-v2-1.svg\" alt=\"Glycolysis part 2, steps 6 to 10 with structures, each happening twice per glucose: glyceraldehyde 3-phosphate is oxidized by NAD+ and gains a phosphate, the phosphate is passed to ADP to make ATP, the phosphate moves from carbon 3 to carbon 2, water is removed to make phosphoenolpyruvate, and its phosphate goes to ADP to make ATP and pyruvate.\" width=\"600\" style=\"display:block;max-width:100%;height:auto;margin:0\" />",
+    "new": "<img src=\"https://itsdrdan.github.io/textbook/figures/batchFB/full-payoff-v3-1.svg\" alt=\"Glycolysis part 2, steps 6 to 10 with structures, each happening twice per glucose: glyceraldehyde 3-phosphate is oxidized by NAD+ and gains a phosphate, the phosphate is passed to ADP to make ATP, the phosphate moves from carbon 3 to carbon 2, water is removed to make phosphoenolpyruvate, and its phosphate goes to ADP to make ATP and pyruvate.\" width=\"600\" style=\"display:block;max-width:100%;height:auto;margin:0\" />",
+    "count": 1,
+    "note": "FB 13.5: Step 6 made “2 NADH + H+.” It is 2 NADH + 2 H+. (The figure is stored as seven strips.)"
+   },
+   {
+    "old": "<img src=\"https://itsdrdan.github.io/textbook/figures/print/full-payoff-v2-2.svg\" alt=\"\" width=\"600\" style=\"display:block;max-width:100%;height:auto;margin:0\" />",
+    "new": "<img src=\"https://itsdrdan.github.io/textbook/figures/batchFB/full-payoff-v3-2.svg\" alt=\"\" width=\"600\" style=\"display:block;max-width:100%;height:auto;margin:0\" />",
+    "count": 1,
+    "note": "FB 13.5: Step 6 made “2 NADH + H+.” It is 2 NADH + 2 H+. (The figure is stored as seven strips.)"
+   },
+   {
+    "old": "<img src=\"https://itsdrdan.github.io/textbook/figures/print/full-payoff-v2-3.svg\" alt=\"\" width=\"600\" style=\"display:block;max-width:100%;height:auto;margin:0\" />",
+    "new": "<img src=\"https://itsdrdan.github.io/textbook/figures/batchFB/full-payoff-v3-3.svg\" alt=\"\" width=\"600\" style=\"display:block;max-width:100%;height:auto;margin:0\" />",
+    "count": 1,
+    "note": "FB 13.5: Step 6 made “2 NADH + H+.” It is 2 NADH + 2 H+. (The figure is stored as seven strips.)"
+   },
+   {
+    "old": "<img src=\"https://itsdrdan.github.io/textbook/figures/print/full-payoff-v2-4.svg\" alt=\"\" width=\"600\" style=\"display:block;max-width:100%;height:auto;margin:0\" />",
+    "new": "<img src=\"https://itsdrdan.github.io/textbook/figures/batchFB/full-payoff-v3-4.svg\" alt=\"\" width=\"600\" style=\"display:block;max-width:100%;height:auto;margin:0\" />",
+    "count": 1,
+    "note": "FB 13.5: Step 6 made “2 NADH + H+.” It is 2 NADH + 2 H+. (The figure is stored as seven strips.)"
+   },
+   {
+    "old": "<img src=\"https://itsdrdan.github.io/textbook/figures/print/full-payoff-v2-5.svg\" alt=\"\" width=\"600\" style=\"display:block;max-width:100%;height:auto;margin:0\" />",
+    "new": "<img src=\"https://itsdrdan.github.io/textbook/figures/batchFB/full-payoff-v3-5.svg\" alt=\"\" width=\"600\" style=\"display:block;max-width:100%;height:auto;margin:0\" />",
+    "count": 1,
+    "note": "FB 13.5: Step 6 made “2 NADH + H+.” It is 2 NADH + 2 H+. (The figure is stored as seven strips.)"
+   },
+   {
+    "old": "<img src=\"https://itsdrdan.github.io/textbook/figures/print/full-payoff-v2-6.svg\" alt=\"\" width=\"600\" style=\"display:block;max-width:100%;height:auto;margin:0\" />",
+    "new": "<img src=\"https://itsdrdan.github.io/textbook/figures/batchFB/full-payoff-v3-6.svg\" alt=\"\" width=\"600\" style=\"display:block;max-width:100%;height:auto;margin:0\" />",
+    "count": 1,
+    "note": "FB 13.5: Step 6 made “2 NADH + H+.” It is 2 NADH + 2 H+. (The figure is stored as seven strips.)"
+   },
+   {
+    "old": "<img src=\"https://itsdrdan.github.io/textbook/figures/print/full-payoff-v2-7.svg\" alt=\"\" width=\"600\" style=\"display:block;max-width:100%;height:auto;margin:0\" />",
+    "new": "<img src=\"https://itsdrdan.github.io/textbook/figures/batchFB/full-payoff-v3-7.svg\" alt=\"\" width=\"600\" style=\"display:block;max-width:100%;height:auto;margin:0\" />",
+    "count": 1,
+    "note": "FB 13.5: Step 6 made “2 NADH + H+.” It is 2 NADH + 2 H+. (The figure is stored as seven strips.)"
+   }
+  ],
+  "597197": [
+   {
+    "old": "<img class=\"internal\" alt=\"Skeletal structure of metformin: a dimethylamino group, N(CH3)2, attached to two linked C(=NH)&ndash;NH units ending in NH2; a molecule with five nitrogen atoms.\" width=\"191\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512619/fig-p597197-6.svg\" fileid=\"512619\" />",
+    "new": "<img class=\"internal\" alt=\"Skeletal structure of metformin: a dimethylamino group, N(CH3)2, then C(=NH), NH, C(=NH) and a final NH2; five nitrogen atoms in all.\" width=\"191\" style=\"max-width:100%;height:auto;\" src=\"/@api/deki/files/512619/fig-p597197-6.svg\" fileid=\"512619\" />",
+    "count": 1,
+    "note": "FB 13.8: Read literally, the old description had six nitrogens."
+   }
+  ],
+  "597198": [
+   {
+    "old": "<img class=\"fig-w780\" src=\"https://itsdrdan.github.io/textbook/figures/conceptmaps/ch13.svg?v=20261113u\" alt=\"Concept map for Chapter 13, Carbohydrate metabolism. Center: Glucose. Branches: Starch, sugars (digested from); Glycolysis (broken down by; gives 2 pyruvate, 2 ATP, 2 NADH); Acetyl CoA or lactate (pyruvate goes to; with O2 acetyl CoA; without O2 lactate); Glycogen (stored as; made by glycogenesis; broken by glycogenolysis); Gluconeogenesis (made by; from lactate, amino acids, glycerol); Hormones (controlled by; lower insulin; raise glucagon, epinephrine).\" width=\"1266\" height=\"378\" style=\"max-width:100%;height:auto;\" />",
+    "new": "<img class=\"fig-w780\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/concept-map-ch13.svg\" alt=\"Concept map for Chapter 13, Carbohydrate metabolism. Center: Glucose. Branches: Starch, sugars (digested from); Glycolysis (broken down by; gives 2 pyruvate, 2 ATP, 2 NADH); Acetyl CoA or lactate (pyruvate goes to; with O2 acetyl CoA; without O2 lactate); Glycogen (stored as; made by glycogenesis; broken by glycogenolysis); Gluconeogenesis (made by; from lactate, amino acids, glycerol); Hormones (controlled by; lower insulin; raise glucagon, epinephrine).\" width=\"1200\" height=\"372\" style=\"max-width:100%;height:auto;\" />",
+    "count": 1,
+    "note": "FB 13.10: Labels overlapped."
+   },
+   {
+    "old": "https://itsdrdan.github.io/textbook/figures/conceptmaps/ch13.svg?v=20261113u",
+    "new": "https://itsdrdan.github.io/textbook/figures/batchFB/concept-map-ch13.svg",
+    "count": 1,
+    "note": "FB 13.10: The “full size” link opens the new map."
+   }
+  ],
+  "597203": [
+   {
+    "old": "<img alt=\"Three colored panels summarizing glucose catabolism: glycolysis (yellow) converts glucose to 2 pyruvate, making 2 NADH and 2 ATP; oxidative decarboxylation (gray) converts 2 pyruvate to 2 acetyl-CoA plus 2 CO2, making 2 NADH; the citric acid cycle (blue, two turns) converts 2 acetyl-CoA to 4 CO2, making 6 NADH, 2 FADH2 and 2 GTP.\" class=\"internal\" src=\"/@api/deki/files/512752/fig-p597203-summary.png\" fileid=\"512752\" />",
+    "new": "<div class=\"fig-scroll\" tabindex=\"0\" role=\"region\" aria-label=\"Scroll sideways: Summary of glucose catabolism\"><img class=\"fig-w1020\" alt=\"Three colored panels summarizing glucose catabolism: glycolysis (yellow) converts glucose to 2 pyruvate, making 2 NADH, 2 H+ and 2 ATP; oxidative decarboxylation (gray) converts 2 pyruvate to 2 acetyl-CoA plus 2 CO2, making 2 NADH; the citric acid cycle (blue, two turns) converts 2 acetyl-CoA to 4 CO2, making 6 NADH, 2 FADH2 and 2 GTP.\" width=\"975\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/glucose-summary.png\" /></div>",
+    "count": 1,
+    "note": "FB 14.4: Pyruvate was missing its minus charge and 2 H+ was left out, so H did not balance. It is also sharper."
+   },
+   {
+    "old": "<img style=\"float:right;clear:both;max-width:45%;height:auto;margin:0 0 8px 16px;\" alt=\"The heme of cytochrome c: an iron atom at the center of a porphyrin ring with methyl, propionic acid (CH2CH2COOH) and thioether (CH(CH3)-SH) side chains that attach it to the protein.\" class=\"internal wrap-right\" src=\"/@api/deki/files/436647/clipboard_eab68baf68b504d6b7141d441446c1ffa.png\" fileid=\"436647\" />",
+    "new": "<img style=\"float:right;clear:both;max-width:45%;height:auto;margin:0 0 8px 16px;\" alt=\"The heme of cytochrome c: an iron atom at the center of a porphyrin ring with methyl, propionic acid (CH2CH2COOH) and two CH(CH3)-SH side chains, drawn here as thiols; in cytochrome c each S is bonded to the protein as a thioether.\" class=\"internal wrap-right\" src=\"/@api/deki/files/436647/clipboard_eab68baf68b504d6b7141d441446c1ffa.png\" fileid=\"436647\" />",
+    "count": 1,
+    "note": "FB 14.4: The drawing shows SH, which is a thiol."
+   }
+  ],
+  "597205": [
+   {
+    "old": "<img class=\"fig-w540\" src=\"https://itsdrdan.github.io/textbook/figures/conceptmaps/ch14.svg?v=20261113u\" alt=\"Concept map for Chapter 14, Metabolism and energy. Center: Acetyl CoA. Branches: Citric acid cycle (enters; per turn 3 NADH, 1 FADH2, 1 GTP, 2 CO2); Electron transport (NADH, FADH2 go to; ends at O2 &rarr; H2O; pumps H+ out of the matrix); ATP synthase (H+ flows back through; process oxidative phosphorylation); ATP per glucose (total; liver 32; muscle, brain 30).\" width=\"856\" height=\"378\" style=\"max-width:100%;height:auto;\" />",
+    "new": "<img class=\"fig-w540\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/concept-map-ch14.svg\" alt=\"Concept map for Chapter 14, Metabolism and energy. Center: Acetyl CoA. Branches: Citric acid cycle (enters; per turn 3 NADH, 1 FADH2, 1 GTP, 2 CO2); Electron transport (NADH, FADH2 go to; ends at O2 → H2O; pumps H+ out of the matrix); ATP synthase (H+ flows back through; process oxidative phosphorylation); ATP per glucose (total; liver 32; muscle, brain 30).\" width=\"808\" height=\"349\" style=\"max-width:100%;height:auto;\" />",
+    "count": 1,
+    "note": "FB 14.6: Labels overlapped."
+   },
+   {
+    "old": "https://itsdrdan.github.io/textbook/figures/conceptmaps/ch14.svg?v=20261113u",
+    "new": "https://itsdrdan.github.io/textbook/figures/batchFB/concept-map-ch14.svg",
+    "count": 1,
+    "note": "FB 14.6: The “full size” link opens the new map."
+   }
+  ],
+  "597207": [
+   {
+    "old": "<img style=\"width: 570.994px; height: 78.9915px;\" class=\"internal\" alt=\"Fatty acid activation: a fatty acid, R-C(=O)-OH, plus HS-CoA (coenzyme A), with 'acyl-CoA synthetase' over the arrow and ATP converted to AMP plus PPi, gives a fatty acyl-CoA, R-C(=O)-S-CoA, plus H2O.\" src=\"/@api/deki/files/86872/da550bb9286afbf50859498a5965bda0.jpg\" fileid=\"86872\" width=\"570.994px\" height=\"78.9915px\" />",
+    "new": "<img alt=\"Fatty acid activation: a fatty acid, R-C(=O)-OH, plus HS-CoA (coenzyme A), with 'acyl-CoA synthetase' over the arrow and ATP converted to AMP plus PPi, gives a fatty acyl-CoA, R-C(=O)-S-CoA.\" width=\"676\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/fatty-acid-activation.svg\" />",
+    "count": 1,
+    "note": "FB 15.3: The picture showed H2O as a product. None forms, because ATP is split to AMP + PPi."
+   }
+  ],
+  "597209": [
+   {
+    "old": "<img alt=\"Beta-oxidation of stearic acid shown as a grid of colored panels: the activation step to stearoyl-CoA at the top (yellow), then eight successive cycles, each panel showing the four reactions (dehydrogenation, hydration, dehydrogenation, thiolysis) that remove one acetyl-CoA, until the final cycle leaves two acetyl-CoA; labeled 'beta-Oxidation of stearic acid'.\" class=\"internal\" src=\"/@api/deki/files/512753/fig-p597209-beta-oxidation.png\" fileid=\"512753\" />",
+    "new": "<img alt=\"Beta-oxidation of stearic acid shown as a grid of colored panels: the activation step to stearoyl-CoA (tan), the first cycle drawn as four separate reactions (yellow: dehydrogenation, hydration, dehydrogenation, thiolysis), then cycles 2 to 8, each drawn as one arrow with FAD, NAD+, H2O and HS-CoA in and FADH2, NADH and acetyl-CoA out, until the last cycle leaves two acetyl-CoA; labeled 'beta-Oxidation of stearic acid'.\" class=\"internal\" src=\"/@api/deki/files/512753/fig-p597209-beta-oxidation.png\" fileid=\"512753\" />",
+    "count": 1,
+    "note": "FB 15.4: The description now matches the picture."
+   }
+  ],
+  "597210": [
+   {
+    "old": "<img alt=\"Where amino acid carbon skeletons enter metabolism, drawn around the citric acid cycle with a color legend (glucogenic in purple, ketogenic in green, both in red): alanine, glycine, threonine, cysteine, serine and tryptophan enter as pyruvate; tryptophan, tyrosine, phenylalanine, threonine, isoleucine, lysine and leucine as acetyl-CoA; arginine, proline, histidine and glutamine via glutamate to alpha-ketoglutarate; threonine, methionine, isoleucine and valine as succinyl-CoA; tyrosine, phenylalanine and aspartate as fumarate; aspartate and asparagine as oxaloacetate, which leads through phosphoenolpyruvate to glucose.\" class=\"internal\" src=\"/@api/deki/files/436920/clipboard_ec62911aa5953ce1bb43b8c98e83b602d.png\" fileid=\"436920\" />",
+    "new": "<img alt=\"Where amino acid carbon skeletons enter metabolism, drawn around the citric acid cycle with a color legend (glucogenic in red, ketogenic in green, both in purple). Purely ketogenic: leucine and lysine. Both: isoleucine, phenylalanine, tyrosine, tryptophan and threonine. All the others are glucogenic. Entry points: alanine, glycine, threonine, cysteine, serine and tryptophan enter as pyruvate; tryptophan, tyrosine, phenylalanine, threonine, isoleucine, lysine and leucine as acetyl-CoA; arginine, proline, histidine and glutamine via glutamate to alpha-ketoglutarate; threonine, methionine, isoleucine and valine as succinyl-CoA; tyrosine, phenylalanine and aspartate as fumarate; aspartate and asparagine as oxaloacetate, which leads through phosphoenolpyruvate to glucose.\" class=\"internal\" src=\"/@api/deki/files/436920/clipboard_ec62911aa5953ce1bb43b8c98e83b602d.png\" fileid=\"436920\" />",
+    "count": 1,
+    "note": "FB 15.10: The colors were swapped, and the groups were shown only by color."
+   }
+  ],
+  "597218": [
+   {
+    "old": "<img class=\"fig-w780\" src=\"https://itsdrdan.github.io/textbook/figures/conceptmaps/ch15.svg?v=20261113u\" alt=\"Concept map for Chapter 15, Lipid and protein metabolism. Center: Fats and proteins as fuel. Branches: &beta;-Oxidation (fatty acids; per cycle 1 FADH2, 1 NADH, 1 acetyl CoA; palmitate 106 ATP); Ketone bodies (excess acetyl CoA; too many ketoacidosis); Lipogenesis (reverse, in cytosol); Transamination (amino acids; then oxidative deamination); Urea cycle (NH4+ removed by); Pyruvate, acetyl CoA, cycle (carbon skeletons become; sorted as glucogenic or ketogenic).\" width=\"1266\" height=\"378\" style=\"max-width:100%;height:auto;\" />",
+    "new": "<img class=\"fig-w780\" src=\"https://itsdrdan.github.io/textbook/figures/batchFB/concept-map-ch15.svg\" alt=\"Concept map for Chapter 15, Lipid and protein metabolism. Center: Fats and proteins as fuel. Branches: β-Oxidation (fatty acids; per cycle 1 FADH2, 1 NADH, 1 acetyl CoA; palmitate 106 ATP); Ketone bodies (excess acetyl CoA; too many ketoacidosis); Lipogenesis (reverse, in cytosol); Transamination (amino acids; then oxidative deamination); Urea cycle (NH4+ removed by); Pyruvate, acetyl CoA, cycle (carbon skeletons become; sorted as glucogenic or ketogenic).\" width=\"1200\" height=\"392\" style=\"max-width:100%;height:auto;\" />",
+    "count": 1,
+    "note": "FB 15.12: Three of the six labels were cut off."
+   },
+   {
+    "old": "https://itsdrdan.github.io/textbook/figures/conceptmaps/ch15.svg?v=20261113u",
+    "new": "https://itsdrdan.github.io/textbook/figures/batchFB/concept-map-ch15.svg",
+    "count": 1,
+    "note": "FB 15.12: The “full size” link opens the new map."
+   }
+  ]
+ }
+}

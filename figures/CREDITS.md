@@ -45,3 +45,12 @@ Batch FA (2026-12-23):
 
 - `alcohol-reactions.jpg` (4.5): Ball, Hill and Scott, CC BY-NC-SA 3.0; only change: K2CrO7 corrected to K2Cr2O7.
 - `structures/disaccharides.svg` (5.3), `structures/hexanamide.svg` (7.4), `print/hydrogenation-v2-*.svg` (5.4): Daniel Kwasniewski, CC BY 4.0.
+
+## figures/batchFB (2026-12-23 corrections)
+
+- Edited copies of figures from *The Basics of General, Organic, and Biological Chemistry* (Ball, Hill and Scott), CC BY-NC-SA 3.0; these copies keep that license: `amylopectin.jpg`, `membrane.jpg`, `mutations.jpg`, `trioses.png`, `water-network.jpg`. Redrawn from the same source, credited on the page: `bf3-nh3.svg`, `hf-dipole.svg`, `carbon-family-bp.svg`, `mutarotation.svg`, `carb-digestion.svg`.
+- `trna.png`: National Human Genome Research Institute, public domain; anticodon letters corrected.
+- `alpha-helix.png`: National Institutes of Health, public domain, via Wikimedia Commons; one number corrected.
+- `glucose-summary.png`: *Introduction to Organic and Biochemistry* (Malik), public domain; charges and 2 H+ added.
+- `lipoprotein.png`, `bilayer-dimensions.png`: edited copies of the images already on pages 597149 and 597146 (one spelling; the color key). Same source and license as the originals.
+- All other files: Daniel Kwasniewski, CC BY 4.0.
