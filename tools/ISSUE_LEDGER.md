@@ -819,3 +819,5 @@ Published on LibreTexts (18 pages, 117 replacements; `tools/pka_removal_fixes_20
   - `tools/sidebyside.py` now also keeps "+" signs and arrows in the row.
 
 - **2026-12-23 Batch FO (instructor: "Publish the two Answer buttons"):** the last two paragraphs outside Chapters 4 to 6 that showed a question with its answer (2.5 alkane naming, 597069; 14.1 carbon count, 597200) now have an Answer button. The answers still print.
+
+- **2026-12-23 Batch FP (instructor: "Publish the print fix"):** print-only rule `details > summary { break-after: avoid }` on the 112 pages that print Solution/Answer labels, so a label stays with its answer (77 were alone at a page bottom in the 1,608-page PDF). 8.8 (597141) went first with a one-page compile: 5 of its 5 labels were stranded before. Figure 14.5.2 (malate-aspartate shuttle): the matrix panel was drawn past the picture's edge; now `figures/batchFP/malate-aspartate-shuttle.svg`.
