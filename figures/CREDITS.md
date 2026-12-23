@@ -40,3 +40,8 @@ Drawn by Daniel Kwasniewski, CC BY 4.0, 2026-12-11. They replace four looping GI
 - `atp` (14.4): after `ATPsyn.gif` (US government, public domain).
 
 `figures/inline/` holds 27 line structures that used to be inline SVG in the pages (drawn with the Bond Voyage! engine).
+
+Batch FA (2026-12-23):
+
+- `alcohol-reactions.jpg` (4.5): Ball, Hill and Scott, CC BY-NC-SA 3.0; only change: K2CrO7 corrected to K2Cr2O7.
+- `structures/disaccharides.svg` (5.3), `structures/hexanamide.svg` (7.4), `print/hydrogenation-v2-*.svg` (5.4): Daniel Kwasniewski, CC BY 4.0.

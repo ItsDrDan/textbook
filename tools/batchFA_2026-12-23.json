@@ -1,0 +1,159 @@
+{
+ "batch": "FA",
+ "date": "2026-12-23",
+ "uploads": [],
+ "edits": {
+  "597063": [
+   {
+    "old": "(d) Sodium fluoride varnish, by contrast, dissolves easily in saliva.",
+    "new": "(d) Sodium fluoride (NaF), the active ingredient in fluoride varnish, is different: it is soluble in water.",
+    "count": 1,
+    "note": "FA 1.10: The varnish is a sticky resin that sets on contact with saliva. NaF itself is soluble, so the question and answer still work."
+   }
+  ],
+  "597075": [
+   {
+    "old": "coats the patient's lips and gingiva (gum tissue) with petroleum jelly, a semisolid mixture of long-chain alkanes.",
+    "new": "coats the patient's lips with petroleum jelly, a semisolid mixture of long-chain alkanes. (The gums are protected separately, with a light-cured resin barrier.)",
+    "count": 1,
+    "note": "FA 2.11: Matches Section 2.6. Problem 2.66."
+   },
+   {
+    "old": "cannot soak through the petroleum jelly to reach the tissue.",
+    "new": "cannot soak through the petroleum jelly to reach the lips.",
+    "count": 1,
+    "note": "FA 2.11: Matches the change above. The answer needs no edit."
+   }
+  ],
+  "597094": [
+   {
+    "old": "<img alt=\"Flowchart of alcohol reactions. From 'an alcohol' three branches lead to oxidation, dehydration, and esterification. Oxidation (K2Cr2O7, acid): a primary alcohol gives an aldehyde, which oxidizes further to a carboxylic acid; a secondary alcohol gives a ketone; a tertiary alcohol gives no reaction. A dehydration branch (concentrated H2SO4, heat) gives an alkene (excess acid, 180 degrees C) or an ether (excess alcohol, 140 degrees C). An esterification branch (carboxylic acid, acid catalyst) gives an ester.\" class=\"internal\" src=\"/@api/deki/files/27096/14.4.jpg\" fileid=\"27096\" />",
+    "new": "<img alt=\"Flowchart of alcohol reactions. From 'an alcohol' three branches lead to oxidation, dehydration, and esterification. Oxidation (K2Cr2O7, acid): a primary alcohol gives an aldehyde, which oxidizes further to a carboxylic acid; a secondary alcohol gives a ketone; a tertiary alcohol gives no reaction. A dehydration branch (concentrated H2SO4, heat) gives an alkene (excess acid, 180 degrees C) or an ether (excess alcohol, 140 degrees C). An esterification branch (carboxylic acid, acid catalyst) gives an ester.\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/alcohol-reactions.jpg\" />",
+    "count": 1,
+    "note": "FA 4.5: The purple box printed K2CrO7, which does not exist. It now reads K2Cr2O7. The description was already right."
+   },
+   {
+    "old": "by Ball, Hill and Scott, CC BY-NC-SA 3.0.)</figcaption>\n</figure>\n\n<span id=\"Dehydration\">",
+    "new": "by Ball, Hill and Scott, CC BY-NC-SA 3.0; formula of potassium dichromate corrected.)</figcaption>\n</figure>\n\n<span id=\"Dehydration\">",
+    "count": 1,
+    "note": "FA 4.5: The license asks us to say what was changed."
+   }
+  ],
+  "597103": [
+   {
+    "old": "used for removing nail polish and in some denture and appliance cleaning; it dissolves both polar and nonpolar residues because the C=O is polar while the two methyl groups are not.",
+    "new": "used for removing nail polish and sticky residues; it dissolves both polar and nonpolar residues because the C=O is polar while the two methyl groups are not. Never use it on acrylic dentures or appliances: it softens and dissolves the plastic.",
+    "count": 1,
+    "note": "FA 5.2: Acetone attacks acrylic (PMMA), the usual denture-base plastic."
+   }
+  ],
+  "597104": [
+   {
+    "old": "<img alt=\"Ring structures of three disaccharides with the acetal linkage between the two sugar rings circled in yellow: lactose (glucose plus galactose), maltose (glucose plus glucose) and sucrose (glucose plus fructose).\" class=\"internal\" src=\"/@api/deki/files/427989/clipboard_e5d7cfd452b1a4df3b614aa954243164a.png\" fileid=\"427989\" />",
+    "new": "<img alt=\"Ring structures of three disaccharides, with the O that links the two sugar rings highlighted in yellow. Lactose: galactose joined to glucose by a beta-1,4 linkage; the bond from C1 of galactose points up. Maltose: glucose joined to glucose by an alpha-1,4 linkage; the bond from C1 of the left ring points down. Sucrose: glucose joined to fructose by an alpha-1,beta-2 linkage between their two anomeric carbons.\" width=\"560\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/structures/disaccharides.svg\" />",
+    "count": 1,
+    "note": "FA 5.3: Lactose was drawn with the same alpha link as maltose. All three are redrawn as Haworth rings, the style Chapter 8 uses."
+   },
+   {
+    "old": "(SrKellyOP, CC0, via Wikimedia Commons)</figcaption>",
+    "new": "(Diagram: Daniel Kwasniewski, CC BY 4.0.)</figcaption>",
+    "count": 1,
+    "note": "FA 5.3: New drawing, so the credit changes."
+   }
+  ],
+  "597105": [
+   {
+    "old": "figures/print/hydrogenation-1.svg",
+    "new": "figures/print/hydrogenation-v2-1.svg",
+    "count": 1,
+    "note": "FA 5.4: Every C=C is now cis and every chain has 18 carbons, with the C=C bonds at C9 (and C12)."
+   },
+   {
+    "old": "figures/print/hydrogenation-2.svg",
+    "new": "figures/print/hydrogenation-v2-2.svg",
+    "count": 1,
+    "note": "FA 5.4: Every C=C is now cis and every chain has 18 carbons, with the C=C bonds at C9 (and C12)."
+   },
+   {
+    "old": "figures/print/hydrogenation-3.svg",
+    "new": "figures/print/hydrogenation-v2-3.svg",
+    "count": 1,
+    "note": "FA 5.4: Every C=C is now cis and every chain has 18 carbons, with the C=C bonds at C9 (and C12)."
+   },
+   {
+    "old": "figures/print/hydrogenation-4.svg",
+    "new": "figures/print/hydrogenation-v2-4.svg",
+    "count": 1,
+    "note": "FA 5.4: Every C=C is now cis and every chain has 18 carbons, with the C=C bonds at C9 (and C12)."
+   },
+   {
+    "old": "one oleate chain with one C=C. Adding",
+    "new": "one oleate chain with one C=C. Every C=C is cis, so each unsaturated chain bends. Adding",
+    "count": 1,
+    "note": "FA 5.4: Image description matches the new drawing."
+   }
+  ],
+  "597109": [
+   {
+    "old": "(c) vitamin C is ascorbic acid,",
+    "new": "(c) vitamin C is ascorbic acid (an acid, but not a carboxylic acid: it has no &ndash;COOH group),",
+    "count": 1,
+    "note": "FA 6.1: Keeps the photo and turns it into a teaching point."
+   }
+  ],
+  "597124": [
+   {
+    "old": "<img alt=\"CH3CH2CH2CH2CH2-C(=O)-NH2.\" class=\"internal\" src=\"/@api/deki/files/128177/clipboard_ea72761843b67752dc441426669d9cc0b.png\" fileid=\"128177\" />",
+    "new": "<img alt=\"CH3CH2CH2CH2CH2-C(=O)-NH2.\" width=\"280\" style=\"max-width:100%;height:auto;\" src=\"https://itsdrdan.github.io/textbook/figures/structures/hexanamide.svg\" />",
+    "count": 1,
+    "note": "FA 7.4: The picture had 7 carbons. The answer, hexanamide, has 6."
+   }
+  ],
+  "597128": [
+   {
+    "old": "Nicotine shows both kinds at once.",
+    "new": "Nicotine has two different ring nitrogens: one in a pyridine ring (weakly basic) and one in a saturated five-membered ring. The second is an ordinary 3&deg; amine, not the pyrrole type, and it is the more basic of the two.",
+    "count": 1,
+    "note": "FA 7.8: Nicotine has no pyrrole-type nitrogen."
+   }
+  ],
+  "597139": [
+   {
+    "old": "Both conditions are, chemically, a missing hydrolysis step.",
+    "new": "Lactose intolerance is a missing hydrolysis step. In galactosemia the hydrolysis works, but the enzyme that processes the released galactose is missing.",
+    "count": 1,
+    "note": "FA 8.6: In galactosemia lactose is still hydrolyzed normally."
+   },
+   {
+    "old": "Cooking or fermenting milk causes at least partial hydrolysis of the lactose, so some people with lactose intolerance are still able to enjoy cheese, yogurt, or cooked foods containing milk.",
+    "new": "Fermenting milk uses up part of the lactose, and aged cheese contains very little, so some people with lactose intolerance can still enjoy yogurt and aged cheese. Cooking milk does not break down the lactose to any useful degree.",
+    "count": 1,
+    "note": "FA 8.6: A glycosidic bond needs acid or an enzyme, as this page teaches."
+   }
+  ],
+  "597160": [
+   {
+    "old": "shows up first in the mouth as bleeding, swollen gums and loose teeth, because gingival collagen turns over quickly.",
+    "new": "causes bleeding, swollen gums and, later, loose teeth, because gingival collagen turns over quickly. Tiredness and aching usually come first.",
+    "count": 1,
+    "note": "FA 10.7: Early scurvy is tiredness and aching; gum signs follow."
+   }
+  ],
+  "597197": [
+   {
+    "old": "read it as a pair of opposing columns, with the fed/high-energy signals pushing glycolysis and the fasting/low-energy signals pushing gluconeogenesis.",
+    "new": "read it as a pair of opposing columns. <strong>Hormone signals:</strong> the fed state (insulin, fructose 2,6-bisphosphate) pushes glycolysis; fasting (glucagon) pushes gluconeogenesis. <strong>Energy signals:</strong> low energy (AMP) pushes glycolysis; plenty of energy (ATP, citrate, acetyl-CoA) pushes gluconeogenesis.",
+    "count": 1,
+    "note": "FA 13.8: The old sentence had the energy signals backward and disagreed with the table below it."
+   }
+  ],
+  "597218": [
+   {
+    "old": "in <strong>DKA</strong> insulin does not work and ketogenesis runs unchecked.",
+    "new": "in <strong>DKA</strong> there is too little insulin, so fat breakdown and ketogenesis run unchecked.",
+    "count": 1,
+    "note": "FA 15.12: Insulin works in DKA; it is the treatment. Matches Section 15.5."
+   }
+  ]
+ }
+}
