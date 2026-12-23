@@ -1,0 +1,46 @@
+{
+ "pages": {
+  "597134": {
+   "before": "b6eacf4a65025017c362e81798eb40a4c7bd41945999571dcc624824a47fb437",
+   "after": "1fa71c79cb315ce67ad7c6d3095000897bc0b14a06bfbfc7b55f52bc7d2a3d74",
+   "solutions": 1,
+   "figures": 0
+  },
+  "597135": {
+   "before": "f17961ac719aaae0b0a688e23ee65214c97f6c3c3f743e7a6164731bbd265c9c",
+   "after": "ee1c3c307060a1b82dffaf3e2aa59bb709832a1f4d8c273e4c4b13c894844556",
+   "solutions": 3,
+   "figures": 6
+  },
+  "597137": {
+   "before": "705811bacf3825b4a3ebfdbd6888842d6cc0f704051bf7be4b1f5a49c3ebd8a0",
+   "after": "57786e7c36b9a4bb04688bd09f80ba50c6534f50b214a580fd685f59ede3fb98",
+   "solutions": 3,
+   "figures": 8
+  },
+  "597138": {
+   "before": "a5d3ce42383c4ade292336433f60e056c462fe2c48335bfba8bf49d9df1d623f",
+   "after": "d1477a89f27f80889ce6eed6794f8626030309434f7d158fb9f6fec33848173a",
+   "solutions": 1,
+   "figures": 8
+  },
+  "597139": {
+   "before": "3cc6c5fbf470f833fe916988d648af3ea3a2efa9218cb5ab4f6b12a33b6c6e82",
+   "after": "7e59e212bcb0ae58dca5cca34945391ea13f9bbb80955f712672e9f49a16dbbb",
+   "solutions": 2,
+   "figures": 0
+  },
+  "597141": {
+   "before": "40ba42131f3a7588c6d3d4ee0cd41e11d3c441f5c7e4f6d4e851d7686118952e",
+   "after": "62052f396743b6e3cb10b972e88beffb8faecedd3af3ed313f10fcca3fdb2584",
+   "solutions": 5,
+   "figures": 15
+  },
+  "597142": {
+   "before": "c13092b4220784b604d0cde42fab28a0f46a3b595d10563559d52ae6b94205bf",
+   "after": "9321f42ef4c0a46c13486437933c4e1f8c2bdde972f01d84f5ed1e3f02389c2f",
+   "solutions": 0,
+   "figures": 8
+  }
+ }
+}

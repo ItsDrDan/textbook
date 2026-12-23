@@ -800,3 +800,7 @@ Published on LibreTexts (18 pages, 117 replacements; `tools/pka_removal_fixes_20
 - **2026-12-23 Batch FG (instructor: "Yes publish these"):** 138 answers on 90 pages printed under the question and again in the key. In the full-book compile the `.hideprint` rule does not catch them, but `div.hideprint.dd-noprint` does, so their `answer-inline` wrapper now has the `dd-noprint` class. The 13.8 (597197) practice set moved out of the Attribution box (batch FC mistake).
   - Published 3 pages first (597197, 597130, 597071), compiled the book, confirmed each answer printed once, then saved the other 87. All 90 read back identical. 3.2 (597079) was edited on the live text because of LibreTexts wrapper tags; both hashes are in `batchFG_2026-12-23.json`.
   - **Rule:** a new inline answer with a printed key needs `class="hideprint answer-inline dd-noprint"`.
+
+- **2026-12-23 Batch FH (instructor: "Publish Chapter 8"):** the Chapter 8 worked examples show their structures instead of describing them, and each solution opens with a Solution button (15 examples on 597134, 597135, 597137, 597138, 597139, 597141). Problems 8.69 to 8.72 (597142) say "Draw" and their answers show the Fischer or Haworth structure. Figures: `figures/batchFH/` from `tools/batchFH_draw.py`.
+  - **Rule (instructor):** examples show structures, never only words; the solution is `<details><summary>Solution</summary><div>...</div></details>` (not hideprint, so it prints), and the page needs the shared summary style block.
+  - **Next:** the same change in every other chapter.
