@@ -811,3 +811,4 @@ Published on LibreTexts (18 pages, 117 replacements; `tools/pka_removal_fixes_20
 
 - **2026-12-23 Batch FN (instructor: "Publish side by side"):** the 66 example figures with two or more drawings in Chapters 1 to 3 and 8 (26 pages) now sit side by side when there is room, on screen and in the PDF, and still stack on a phone. LibreTexts forces `display:block` on every image, so each drawing is in its own fixed-width inline-block box. No wording or drawing changed. 3.2 (597079) is edited on the live text (live sha 34c1226e... to 6e151af4...).
   - **Rule:** run `tools/sidebyside.py` on any new multi-drawing figure.
+  - **Correction the same day (FN2):** the first version still stacked on LibreTexts, because the site makes every `<figure>` a flex column. The boxes now sit in one wrapper div. **Test layouts with `figure{display:flex;flex-direction:column}` and `img{display:block}`,** as the site has.
