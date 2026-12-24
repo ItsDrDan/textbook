@@ -1,0 +1,21 @@
+{
+ "batch": "FR",
+ "pages": {
+  "597176": {
+   "before": "ac89c2bcde94eb77b0cab07de8f43614d358ab385bc25010ab69662a1b3867e9",
+   "after": "329e1515380a6bb65fae8ab303cd7a84cd48b7a3764e705ab0bc40ddbfb65a90"
+  },
+  "597161": {
+   "before": "886351b3d0131a8cb7410aefaeab373c5f9fcd2a107b762b429b409cc473660f",
+   "after": "fcaddd1bd57f001420186926a0073d7d9d4f297ce98aa8a3c97c2362a556d2b5"
+  },
+  "597196": {
+   "before": "89441505d4239fc64d37bb1994e967f60c7f2b42903c87451b7014b22e2a790b",
+   "after": "d441ef54137bc338a89da10a1ac56e590e149a90da5524d4a65ac5ee102ba333"
+  },
+  "597217": {
+   "before": "82226fa5f21255e3ec95c91daf4f26fba3c05d3b943396f13db8036556af30f2",
+   "after": "b87aa723c1c5528eedfc55f8457e3ba79dd575c94c5d10d6bfb4cb71471101df"
+  }
+ }
+}
