@@ -1,0 +1,63 @@
+{
+ "changes": {
+  "p597078-268": [
+   [
+    " (4-methyl-2-pentene)",
+    ""
+   ]
+  ],
+  "p597078-269": [
+   [
+    " (3-methyl-2-pentene)",
+    ""
+   ]
+  ],
+  "p597059-106": [
+   [
+    " (2-butenoic acid)",
+    ""
+   ]
+  ],
+  "p597059-107": [
+   [
+    " (an amine and an alcohol)",
+    ""
+   ]
+  ],
+  "p597113-547": [
+   [
+    ": an ester with an ethyl group on the carbonyl side and a four-carbon butyl group on the oxygen side",
+    ""
+   ]
+  ],
+  "p597113-548": [
+   [
+    ": an ester with an isopropyl group on the oxygen",
+    ""
+   ]
+  ],
+  "p597121-593": [
+   [
+    " (meta)",
+    ""
+   ]
+  ],
+  "p597124-618": [
+   [
+    "CH3-C(=O)-NH2",
+    "Condensed formula CH3-C(=O)-NH2"
+   ]
+  ],
+  "p597113-552": [
+   [
+    "CH3CH2COOCH2CH2CH3",
+    "Condensed formula CH3CH2COOCH2CH2CH3"
+   ]
+  ]
+ },
+ "alcohol-oxidation": "Oxidation of alcohols. [O], such as K2Cr2O7 in acid, takes away two H atoms: the one on the O and one on the carbon that holds the OH. A primary alcohol, RCH2OH, gives an aldehyde, RCHO, which oxidizes again to a carboxylic acid, RCOOH. A secondary alcohol, with two R groups on that carbon, gives a ketone and stops there. A tertiary alcohol, with three R groups, does not react because that carbon has no H.",
+ "alcohol-dehydration": "Dehydration of alcohols with concentrated H2SO4 and heat. At 140 degrees C with excess alcohol, two ethanol molecules lose one water and give an ether, CH3CH2OCH2CH3. At 180 degrees C with excess acid, one ethanol molecule loses H and OH from neighboring carbons and gives an alkene, H2C=CH2, plus water. The H and OH that leave are shaded.",
+ "alcohol-ester": "Ester formation. With an acid catalyst, a carboxylic acid, RCOOH, and an alcohol give an ester and water in a reversible reaction. The OH of the acid and the H of the alcohol leave as water and are shaded.",
+ "nadh-whole": "The whole NADH molecule: a nicotinamide ring with two H atoms on the ring carbon across from the nitrogen, on a ribose; two phosphates; and a second ribose carrying adenine. The nicotinamide ring is shaded.",
+ "nadh-change": "The part of NADH that changes. NADH, the reduced form, has two H atoms on the ring carbon across from the nitrogen. It takes up one H plus and gives up two H atoms. It becomes NAD plus, the oxidized form, which has one fewer H on that ring carbon and a positive nitrogen in the ring."
+}
