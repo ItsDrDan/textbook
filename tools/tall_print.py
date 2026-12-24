@@ -2,7 +2,7 @@
 Marks the pictures that would print word labels under 6 pt (class dd-tall) and adds one print rule to the page's LAST style block.
 python3 tools/tall_print.py <in.html> <out.html>   (run from the repo root; prints what it marked)"""
 import re,sys,os
-RULE='@media print { img.dd-tall { width: auto !important; height: auto !important; max-width: 100% !important; max-height: 8.2in !important; } }'
+RULE='@media print { img.dd-tall { width: auto !important; height: auto !important; max-width: 6.8in !important; max-height: 8.2in !important; } }'
 def info(f):
     s=open(f,encoding='utf-8').read(); v=[float(x) for x in re.search(r'viewBox="([^"]+)',s).group(1).replace(',',' ').split()]; z=[]
     for m in re.finditer(r'<text([^>]*)>(.*?)</text>',s,re.S):
