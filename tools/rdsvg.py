@@ -97,6 +97,7 @@ class Mol:
     def _build(self):
         m, P = self.m, self.p
         self.lab = {at.GetIdx(): self._label(at) for at in m.GetAtoms()}
+        Chem.Kekulize(m, clearAromaticFlags=True)   # alternating double bonds; aromatic order 1.5 drew an inner line on all six sides
         ring = m.GetRingInfo()
         els = []
         for b in m.GetBonds():
@@ -105,7 +106,7 @@ class Mol:
             dx, dy = x2 - x1, y2 - y1; Lb = math.hypot(dx, dy); ux, uy = dx / Lb, dy / Lb
             s1 = 12 if self.lab[i] else 0; s2 = 12 if self.lab[j] else 0
             ax, ay, bx, by = x1 + ux * s1, y1 + uy * s1, x2 - ux * s2, y2 - uy * s2
-            order = 1.5 if b.GetIsAromatic() else b.GetBondTypeAsDouble()
+            order = b.GetBondTypeAsDouble()
             nx, ny = -uy, ux
             if order == 1:
                 els.append(line(ax, ay, bx, by))
