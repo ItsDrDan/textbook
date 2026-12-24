@@ -4,32 +4,39 @@
  "pages": {
   "597158": {
    "before": "3e277fcdbf7f2cd3ad0ee456b68fea7420cb5254265727739bc6ed422a985322",
-   "after": "62bbe24c0dd3416cc0c8b2d29c9edadc9f5e0f6848573beb47c04d0eb2cf9b92"
+   "after": "62bbe24c0dd3416cc0c8b2d29c9edadc9f5e0f6848573beb47c04d0eb2cf9b92",
+   "live": "f07ef5882127e241e3c6154a40da8b2e49766940dea43be910f8c55dce83749d"
   },
   "597159": {
    "before": "ceb1c67848cd48ee32dae80047defda574784083dbbbb14a179b0305e8aac23e",
-   "after": "c3733cca280860eeda0c4f245c6b6407b37c12f2a0a75e807767f15304c0f46c"
+   "after": "c3733cca280860eeda0c4f245c6b6407b37c12f2a0a75e807767f15304c0f46c",
+   "live": "aaba46cdaaa5df486b97ca06c9ba4d2c6d4016e2fbb30ae147a1d0aee28d6027"
   },
   "597161": {
    "before": "b18c2bed16dae5afedd3933a6eeb7dcb1c2e6d0d458c3b5324d0c3006681cda8",
-   "after": "ed6ab996970c74bf2d71dfe0af2c9b57cf493fc110bd6edf85722a48c0e872eb"
+   "after": "ed6ab996970c74bf2d71dfe0af2c9b57cf493fc110bd6edf85722a48c0e872eb",
+   "live": "9ff6412c1e339e7af547c56f1c482e18b2f575428a2d3208df859d4e0e38caf1"
   },
   "597168": {
    "before": "17a88a475d351784a47e956d0ecf0a04d71ae208a0042876653fe8f7213aac68",
-   "after": "7b5be198d25539c97835bd80e6588a0e9751f9ecc280e3b062f7b9e1fdb1fec0"
+   "after": "7b5be198d25539c97835bd80e6588a0e9751f9ecc280e3b062f7b9e1fdb1fec0",
+   "live": "ebba844f2435bea14f81166b0f525d8ed9b040f51cf9a3300c412de9f3eea36e"
   },
   "597169": {
    "before": "ae9ef89ca2670ee71fe39ecb351b44a45caf30bbf616a31ec4062a03adc19c06",
-   "after": "5621fa81c0ee69dbe30973eaccc42ccdc5424dd49487fbcb5bfd90b67de03467"
+   "after": "5621fa81c0ee69dbe30973eaccc42ccdc5424dd49487fbcb5bfd90b67de03467",
+   "live": "e207e47e2d5498e6d23c56d284e0d1e2602e4f610cba716d914fd9d7bc6fc2a3"
   },
   "597171": {
    "before": "cd94db0465fd06325bda65ec2a7c60905ca128f729c5bd60dcef43b2948afce8",
-   "after": "a934ce42c67eb233abfab047e7965a251ec3d16327477a2f58fc822bdcebfcc5"
+   "after": "a934ce42c67eb233abfab047e7965a251ec3d16327477a2f58fc822bdcebfcc5",
+   "live": "f896409972d9838d0b10d1101b2b29b3a4863bfe824bfea8ca8ef1d6c07e1ef7"
   },
   "597202": {
    "before": "eeebd5e6b0f92623e794b06dc711e0d53330cafc61f82a3cc7b8423ceab24a77",
    "after": "d602717cd24e77c65912805184395f1b7e77570867df77eecaecdefc23fc7998",
-   "status": "saved to LibreTexts 2026-12-24 14:19, print rule only"
+   "status": "saved to LibreTexts 2026-12-24 14:19, print rule only",
+   "live": "baf8b752066ea29bd682cb3d311fd4d7d69c248bc714c535c0a9a94687879692"
   }
  }
 }
