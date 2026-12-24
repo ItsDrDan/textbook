@@ -188,6 +188,9 @@ fig('amino-acids-from-keto-acids', 900, 690, 'Building amino acids by changing o
     + t(94, 215, 'glycolysis', 14, { anchor: 'end', color: MUTED, weight: 700, italic: true }) + t(94, 233, '(10 steps)', 14, { anchor: 'end', color: MUTED, weight: 700, italic: true }) + t(424, 314, 'pyruvate', 14, { color: MUTED, weight: 700, italic: true }) + t(424, 332, 'dehydrogenase', 14, { color: MUTED, weight: 700, italic: true });
   out['atp-yield-flow'] = PF.fixSvg(svgWrap(W, H, s, ALT['atp-yield-flow'])); }
 
+module.exports = { M, t, deg, curve, sweep, bilayer, vessel, fig, out, ALT, sw };
+if (require.main === module) {
 const dir = process.argv[2] || path.join(__dirname, '..', 'figures', 'batchFZ'); fs.mkdirSync(dir, { recursive: true });
 for (const [k, v] of Object.entries(out)) fs.writeFileSync(path.join(dir, k + '.svg'), v);
 fs.writeFileSync(path.join(dir, 'alts.json'), JSON.stringify(ALT, null, 1)); console.log(Object.keys(out).length, 'figures');
+}
