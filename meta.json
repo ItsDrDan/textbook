@@ -43,6 +43,11 @@
       "what": "Animation player with a Pause/Play button (canvas; keyboard, reduced motion, print stills): lipid bilayer, ventilation/alveolus, rotating insulin, ATP synthase F1",
       "where": "anim.html, js/anim.js, figures/anim/",
       "use": "iframe anim.html?a=bilayer|ventilation|insulin|atp; add a scene in js/anim.js"
+    },
+    {
+      "what": "\"Listen to this section\" audio player: jump list, speeds, words page (Kokoro Heart recordings; Chapter 10 so far)",
+      "where": "listen.html, audio/<section>.m4a + .json",
+      "use": "iframe listen.html?s=10.2 (height 212); the .json holds dur, marks [[seconds, heading]] and text"
     }
   ]
 }

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Listen to this section</title>
+<style>
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0}*{box-sizing:border-box}body{margin:0;font:16px/1.45 -apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#1c2733;background:#fff}
+#player{padding:10px 12px}audio{display:block;width:100%;height:48px}
+.row{display:flex;flex-wrap:wrap;gap:8px 12px;margin-top:10px;align-items:end}
+label{font-size:14px;font-weight:600;color:#1d4f7a}.jump{flex:1 1 190px;min-width:0}.speed{flex:0 0 96px}
+select{display:block;width:100%;min-height:44px;margin-top:2px;font:16px inherit;font-family:inherit;font-size:16px;color:#1c2733;background:#fff;border:1.5px solid #2f6f9f;border-radius:8px;padding:0 8px}
+select:focus-visible,a:focus-visible,audio:focus-visible{outline:3px solid #1d4f7a;outline-offset:2px}
+a{color:#1d4f7a}#hint{margin:8px 0 0;font-size:15px;font-weight:600;color:#1d4f7a}#hint:empty{display:none}#note{margin:10px 0 0;font-size:14px;color:#3b4a59}
+#words{max-width:42em;margin:0 auto;padding:8px 16px 40px}#words h2{font-size:1.15em;margin:1.4em 0 .3em;color:#1d4f7a}
+</style></head><body>
+<main><h1 id="t" class="vh">Listen to this section</h1><div id="player"><audio id="a" controls preload="none"></audio>
+<div class="row"><div class="jump"><label for="j">Jump to</label><select id="j"></select></div><div class="speed"><label for="r">Speed</label><select id="r"><option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option></select></div></div>
+<p id="hint" role="status"></p><p id="note"></p></div><div id="words" hidden></div></main>
+<script>
+(async()=>{const q=new URLSearchParams(location.search),s=q.get('s')||'',$=i=>document.getElementById(i),a=$('a');
+if(!/^\d+\.\d+$/.test(s)){$('note').textContent='Section not found.';return}
+let d;try{d=await(await fetch('audio/'+s+'.json')).json()}catch(e){$('note').textContent='The recording did not load. Check your connection and reload the page.';return}
+document.title=$('t').textContent='Listen to Section '+s;a.setAttribute('aria-label','Section '+s+' recording');a.src='audio/'+s+'.m4a';
+const mm=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
+d.marks.forEach(([t,h],i)=>$('j').add(new Option((i?h:'Start')+' ('+mm(t)+')',t)));
+let want=null;const say=t=>{$('hint').textContent=t};
+const start=()=>{if(want!==null){a.currentTime=want;want=null}};
+a.addEventListener('loadedmetadata',start);a.onplaying=()=>say('');
+const go=()=>{want=+$('j').value;if(a.readyState)start();else{a.preload='metadata';a.load()}const p=a.play();if(p)p.catch(()=>{if(a.paused)say('Press play to start here.')})};
+let busy=0;for(const e of ['pointerdown','keydown','focus'])$('j').addEventListener(e,()=>{busy=Date.now()+15000});$('j').onchange=()=>{busy=0;go()};$('r').onchange=()=>{a.defaultPlaybackRate=a.playbackRate=+$('r').value};
+a.ontimeupdate=()=>{if(want!==null)return;let k=0;d.marks.forEach((m,i)=>{if(m[0]<=a.currentTime+.2)k=i});if(Date.now()>busy)$('j').selectedIndex=k};
+a.onerror=()=>{$('note').textContent='The recording did not load. Check your connection and reload the page.'};
+const n=$('note');n.textContent=Math.round(d.dur/60)+' minutes, computer voice. ';
+if(q.get('words')){$('t').className='';$('t').style.cssText='max-width:42em;margin:0 auto;padding:16px 16px 0;font-size:1.5em';document.querySelector('main').insertBefore($('t'),$('player'));const w=$('words');w.hidden=false;d.text.filter(x=>x[0]!==1).forEach(([h,t])=>{const e=document.createElement(h?'h2':'p');e.textContent=t;w.append(e)})}
+else{const l=document.createElement('a');l.href='?s='+s+'&words=1';l.target='_blank';l.rel='noopener';l.textContent='Read the words';n.append(l)}
+})();
+</script></body></html>
