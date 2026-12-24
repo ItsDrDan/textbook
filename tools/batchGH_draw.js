@@ -103,5 +103,7 @@ const dash = s => s.replace('/>', ' stroke-dasharray="7 6"/>');
   s += nm(790, 844, 'β-oxidation') + arrow(730, 872, 560, 896) + place('acoa', [], 470, 890, .8) + nm(470, 958, 'Acetyl CoA') + arrow(400, 890, 300, 890) + nm(210, 882, 'ATP, or|ketone bodies');
   save('fat-build-or-burn', W, H, s + key(28, 1060)); }
 
+module.exports = { it, sym, wire, ctl, enz, nm, key, dash, ON, OFF };
+if (require.main !== module) return;
 const dir = process.argv[2] || path.join(__dirname, '..', 'figures', 'batchGH'); fs.mkdirSync(dir, { recursive: true });
 for (const [k, v] of Object.entries(OUT)) fs.writeFileSync(path.join(dir, k + '.svg'), v); console.log(Object.keys(OUT).length, 'figures');

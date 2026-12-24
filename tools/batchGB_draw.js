@@ -134,6 +134,8 @@ card('atp-synthase', 'V', 'ATP synthase', 250, `<path d="M286 112V240Q286 262 31
   s += arrow(320, 186, 436, 186, { w: 4 }) + sweep([376, 186], [1, 0], [0, 1], { in: '2 H^+ + 2 e^−', d: 20, h: 34 }) + L(18, 286, 'The tail holds 10 five-carbon units and keeps Q in the membrane.', 14, { color: MUTED });
   save('coenzyme-q', W, H, s); }
 
+module.exports = { L, title, rect, arrow, bend, place, mito, hmem, prot, el, ov, pill, Hp };
+if (require.main !== module) return;
 const dir = process.argv[2] || path.join(__dirname, '..', 'figures', 'batchGB'); fs.mkdirSync(dir, { recursive: true });
 for (const k of ['pyruvate-fates', 'acetyl-coa-roles']) if (Z.out[k]) OUT[k] = Z.out[k];
 for (const [k, v] of Object.entries(OUT)) fs.writeFileSync(path.join(dir, k + '.svg'), v); console.log(Object.keys(OUT).length, 'figures');
