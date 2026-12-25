@@ -1,0 +1,19 @@
+{
+ "packet": "ch12-b",
+ "pages_reviewed": [
+  "597183",
+  "597179",
+  "597180",
+  "597181"
+ ],
+ "images_viewed": 19,
+ "images_total": 19,
+ "assessment_items": 34,
+ "not_reviewed": [
+  "Embedded YouTube videos (4 Amoeba Sisters, 1 NDSU) were not played: content accuracy and presence of captions not checked.",
+  "Read-aloud audio players (listen.html?s=12.5 to 12.8) were not played: not checked against the page text.",
+  "QR code images (print only) were not scanned."
+ ],
+ "limits": "19 image markers = 18 distinct files (the Exercise 5 hairpin appears twice: inline answer and print key); all 18 opened. The eLife article (Pauly 2017) blocked automated access, so the influenza mutation rate was checked from memory of the paper, not from the page. The CDC Pink Book and CDC hepatitis B pages were not opened (link check shows 200). I could not open the original Ball figures to confirm whether Figure 12.6.1 was edited. Heading order and table header checks were made on the raw HTML, not with a screen reader. Dental aerosol finding rests on a position paper found by search, not on a CDC page.",
+ "summary": "No Critical or Major findings. Every codon, anticodon and sequence on the four pages was translated by hand and by script against the standard code: all worked examples, exercises and practice answers (34 items) are correct, the HTML codon table and the picture codon table are both correct in all 64 cells, and all drawn structures (Gly-Glu-Lys, Glu, Val, dTTP, AZT, raltegravir, thymine dimer, phenylpyruvate) are right. Nine Moderate findings: 12.7 says most mutations are detrimental (most have little or no effect); 12.7 table lists gout as a single-enzyme genetic disease; 12.7 says unrepaired thymine dimers 'cause skin cancer'; 12.8 says the host cell copies viral RNA (contradicts its own Lecture Connection and 12.5) and compares RNA viruses to DNA viruses before DNA viruses are described; 12.8 says HIV 'gradually destroys the immune system (AIDS)' with no 'without treatment'; 12.8 folic acid should be 'before and during early pregnancy'; 12.5 states dental aerosol spread of influenza and SARS-CoV-2 as fact; Learning Objectives of 12.7 and 12.8 are one line each and miss the skills the pages test. Minor items are wording and small precision fixes (aminoacyl ester 'hydrolysis', 'thousands of times', mRNA vaccine = spike only, code cracked '1961 to 1964' by 'geneticists', stale Figure 12.6.1 caption, 'normal individuals' in the xeroderma pigmentosum sentence, an underline-only cue in 12.5 Exercise 5, an h3-to-h5 heading skip in 12.6, two unnumbered figures in 12.8). Clinical content is otherwise current and well qualified: mRNA vaccine statements, U=U and PrEP, HPV and hepatitis B figures, PKU incidence and California newborn screening numbers all match their cited sources (checked today). No disease is tied to race or ancestry anywhere in the packet. Third-party figures carry source and license; one (12.6.1) should probably say 'adapted from'."
+}

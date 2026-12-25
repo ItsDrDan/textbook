@@ -1,0 +1,22 @@
+{
+ "packet": "front-a",
+ "pages_reviewed": [
+  "488223",
+  "488225",
+  "488226",
+  "488227",
+  "488228",
+  "488229",
+  "597270",
+  "598377",
+  "597272",
+  "597396",
+  "598376"
+ ],
+ "images_viewed": 18,
+ "images_total": 18,
+ "assessment_items": 0,
+ "not_reviewed": [],
+ "limits": "No worked examples, exercises or questions exist in this packet, so the assessment file is an empty list. The 18 images (17 home-page thumbnails and the LibreTexts owl) were viewed on three contact sheets at about 750 px wide, not one by one at full size. Pages 488225, 488227, 488228 and 488229 are LibreTexts templates (listing, InfoPage, table of contents, licensing pointer); the Table of Contents page renders empty in the signed-out fetch and was not tested in a browser. Not tested: any outside link (GitHub issues, lab manual, Virtual Lab Hub, games, ADAPT), the PDF download, Previous/Next arrows, keyboard or screen-reader behavior, Do Not Track handling, caption quality, and every accessibility claim in the report (they are listed in the claims file for the lead to test). Book-wide counts (frames, tables, images, Try It, Hands-on Lab, In the Lab, videos, QR codes, problems, glossary terms, captions) were made by script on the review text and the live fetch of 2026-12-25; treat them as close, not exact. Web checks made: LibreTexts license statements for the three source books and the text of Education Code 66406.9 (third-party mirror, not leginfo). Award terms for the FCC OER Award Program were not available. The repository copy of 598377 is older than the live page, so old/new strings for that page were checked against the repository copy and by eye against the live text.",
+ "summary": "40 findings: 0 Critical, 3 Major, 13 Moderate, 24 Minor. No chemistry in this packet. Major 1: the Accessibility Conformance Report says the book has no audio-only media, but all 125 section pages now have a Listen recording. Major 2: the report describes tests from November 20-December 11, before version 1.4 and the December 24-25 releases; its page, frame, table and image counts no longer match the live book (201 pages, 426 frames, 214 tables). Major 3: About This Book says the games work from the keyboard; the report says the games were never tested that way. Licensing is consistent across home page, title page, About This Book, For Instructors and sample page footers (CC BY 4.0 default; 95 adapted pages CC BY-NC-SA 4.0; Malik public domain; games and Try It code all rights reserved), and the source licenses were confirmed on LibreTexts. Open licensing questions for the librarian: figures redrawn from source figures, the OER award terms, and the over-broad \"all examples are original\" sentence. The AI statement is transparent and assigns responsibility to the author; it omits the computer-voice narration. Course Outline Alignment: all 227 section links are right and every outline item is covered; gaps are the soap lab (a second outline lab topic not in the manual), Section 13.9 missing from two rows, Section 10.5 unmapped, and one outline term never used. Version 1.4 is stated consistently, but \"last updated December 23\" is stale, and several counts in How to Use This Book are out of date (17 Hands-on Labs, 144 Try It boxes). The ZTC statement is worded as a guarantee and needs a qualifier. The repository copy of How to Use This Book is missing a live section. The book address is under /Workbench/ and the title-page QR code is tied to it."
+}

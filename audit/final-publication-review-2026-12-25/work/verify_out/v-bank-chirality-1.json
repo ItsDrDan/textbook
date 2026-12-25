@@ -1,0 +1,243 @@
+{
+ "batch": "v-bank-chirality-1",
+ "results": [
+  {
+   "id": "bank-chirality-1-F001",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Rebuilt each drawing from its stored atoms and wedge bonds and ran RDKit on it. Stored coordinates: s[1] is s[0] with every x and y negated, and each atom of s[1] lands exactly on a like atom of s[0] (C on C, wedge Br on wedge Br). Opened the card picture fb-3B-0780.png: drawings I and II are the same. RDKit gives C[C@@H](Br)[C@@H](C)Br, (R,R), for both, so the key \"identical\" is correct. Tested the proposed change (atom index 4, Br to Cl, in both s[0] and s[1]): I has Br at (1.5, 1.299) and Cl at (−1.5, −1.299); II has Br at (−1.5, −1.299) and Cl at (1.5, 1.299). II is then exactly I turned 180° on the page, both wedges stay wedges, and RDKit gives the same stereoisomer for both (C[C@@H](Cl)[C@@H](C)Br). The stem, hint, w and x lines never name the compound, so they still read correctly.",
+   "reason": "Confirmed: the two drawings are the same picture, so the feedback about groups that \"look like they are on opposite sides\" describes nothing the student can see. The proposed data change is chemically right and keeps the key. It changes a drawn structure (the compound becomes 2-bromo-3-chlorobutane), so the author should approve it. Moderate is right: the key is correct, the item is just pointless as drawn.",
+   "audio": false
+  },
+  {
+   "id": "bank-chirality-1-F002",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched 5.5 (page 597106) for polarized, polarimeter, optical, rotate: no mention of light at all. Its only line on properties is \"Enantiomers have identical melting points, boiling points and solubilities and differ only in how they interact with other chiral things\". Polarized light is first taught in 8.2 (page 597135). The 5.5 Try It frame is practice.html?t=chirality&n=10, which draws from the whole chirality topic (61 items), so this item is served in 5.5. The item is not listed by id on any page. One correction to the reviewer: 8.2 does give the equal and opposite rule by example. It says \"Except for the direction in which each enantiomer rotates plane-polarized light, these two molecules have identical physical properties. One enantiomer has a specific rotation of +8.7°, while the other has a specific rotation of −8.7°.\"",
+   "reason": "Confirmed for 5.5: fb-3B-0815 needs a rule that 5.5 never states, and its distractors cannot be ruled out from 5.5 alone. The rule is in 8.2, so the reviewer's note that no page states it is wrong. The author must choose: add one sentence on polarized light to 5.5, or keep these items out of the 5.5 set. A retag of sec to 8.2 would be accurate today but would not take the item out of the 5.5 frame, which draws by topic, so I did not add it.",
+   "audio": false
+  },
+  {
+   "id": "bank-chirality-1-F003",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched 5.5 (page 597106) for polarized, polarimeter, optical, rotate: no mention of light at all. Its only line on properties is \"Enantiomers have identical melting points, boiling points and solubilities and differ only in how they interact with other chiral things\". Polarized light is first taught in 8.2 (page 597135). The 5.5 Try It frame is practice.html?t=chirality&n=10, which draws from the whole chirality topic (61 items), so this item is served in 5.5. The item is not listed by id on any page. Read fb-3B-0062: the key is the direction of rotation of plane-polarized light; the other three choices can be ruled out from 5.5.",
+   "reason": "Confirmed: the keyed idea is not in 5.5 and is first taught in 8.2 (which does state it, with +8.7° and −8.7°). A student in 5.5 can reach the key only by ruling out the rest. The author must choose: add one sentence on polarized light to 5.5, or keep these items out of the 5.5 set. A retag of sec to 8.2 would be accurate today but would not take the item out of the 5.5 frame, which draws by topic, so I did not add it.",
+   "audio": false
+  },
+  {
+   "id": "bank-chirality-1-F004",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched 5.5 (page 597106) for polarized, polarimeter, optical, rotate: no mention of light at all. Its only line on properties is \"Enantiomers have identical melting points, boiling points and solubilities and differ only in how they interact with other chiral things\". Polarized light is first taught in 8.2 (page 597135). The 5.5 Try It frame is practice.html?t=chirality&n=10, which draws from the whole chirality topic (61 items), so this item is served in 5.5. The item is not listed by id on any page. Read fb-3B-0814: the key is the direction of rotation of plane-polarized light; the other three choices can be ruled out from 5.5.",
+   "reason": "Confirmed: the keyed idea is not in 5.5 and is first taught in 8.2 (which does state it, with +8.7° and −8.7°). A student in 5.5 can reach the key only by ruling out the rest. The author must choose: add one sentence on polarized light to 5.5, or keep these items out of the 5.5 set. A retag of sec to 8.2 would be accurate today but would not take the item out of the 5.5 frame, which draws by topic, so I did not add it.",
+   "audio": false
+  },
+  {
+   "id": "bank-chirality-1-F005",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched 5.5 (page 597106) for polarized, polarimeter, optical, rotate: no mention of light at all. Its only line on properties is \"Enantiomers have identical melting points, boiling points and solubilities and differ only in how they interact with other chiral things\". Polarized light is first taught in 8.2 (page 597135). The 5.5 Try It frame is practice.html?t=chirality&n=10, which draws from the whole chirality topic (61 items), so this item is served in 5.5. The item is not listed by id on any page. Read fb-3B-0818: the key is the direction of rotation of plane-polarized light; the other three choices can be ruled out from 5.5.",
+   "reason": "Confirmed: the keyed idea is not in 5.5 and is first taught in 8.2 (which does state it, with +8.7° and −8.7°). A student in 5.5 can reach the key only by ruling out the rest. The author must choose: add one sentence on polarized light to 5.5, or keep these items out of the 5.5 set. A retag of sec to 8.2 would be accurate today but would not take the item out of the 5.5 frame, which draws by topic, so I did not add it.",
+   "audio": false
+  },
+  {
+   "id": "bank-chirality-1-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched all page text for meso, \"mirror plane\", \"plane of symmetry\" and \"internal mirror\": no hits anywhere in the book. 5.5 teaches the routine \"rotate and flip the second drawing to match\" and the rule \"Two chiral carbons, both flipped = enantiomers; one flipped = diastereomers; none flipped = the same molecule.\" Rebuilt each drawing from its stored atoms and wedge bonds and ran RDKit on it. fb-3B-0777: I is (R,R) and II is (S,S), so the key (enantiomers) follows from the first two sentences of the hint. old occurs once in h.",
+   "reason": "The last sentence of the hint points to a test the book never teaches, so a student cannot use it. Dropping it leaves a complete hint that matches the book's rule. If the author would rather teach the mirror-plane idea in 5.5, that is his choice, but the hint is right without it.",
+   "audio": false
+  },
+  {
+   "id": "bank-chirality-1-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched all page text for meso, \"mirror plane\", \"plane of symmetry\" and \"internal mirror\": no hits anywhere in the book. 5.5 teaches the routine \"rotate and flip the second drawing to match\" and the rule \"Two chiral carbons, both flipped = enantiomers; one flipped = diastereomers; none flipped = the same molecule.\" Rebuilt each drawing from its stored atoms and wedge bonds and ran RDKit on it. fb-3B-0786: I is (S,S) and II is (R,R), both trans, so comparing the two carbons one at a time gives the key. old occurs once in h.",
+   "reason": "Same problem as F006. The new hint keeps the cis/trans question and swaps the untaught mirror-plane question for the book's carbon-by-carbon comparison.",
+   "audio": false
+  },
+  {
+   "id": "bank-chirality-1-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched all page text for meso, \"mirror plane\", \"plane of symmetry\" and \"internal mirror\": no hits anywhere in the book. 5.5 teaches the routine \"rotate and flip the second drawing to match\" and the rule \"Two chiral carbons, both flipped = enantiomers; one flipped = diastereomers; none flipped = the same molecule.\" Rebuilt each drawing from its stored atoms and wedge bonds and ran RDKit on it. fb-3B-0777: I (R,R), II (S,S): true enantiomers, so no turn or flip can make II match I and the new sentence is correct. x[2] of the same item uses the same untaught term and is not in the reviewer's edit list, so I added it.",
+   "reason": "The explanation rests on a term the book never defines. The new wording gives the same reason in the book's own words (turn and flip). I added the matching x[2] change so the item is not left half changed.",
+   "extra_edits": [
+    {
+     "file": "bank/chirality.json",
+     "item": "fb-3B-0777",
+     "field": "x[2]",
+     "old": "Ask whether this form of 2,3-butanediol has an internal mirror plane.",
+     "new": "Try turning II on the page and flipping it over: neither makes it match I."
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "bank-chirality-1-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched all page text for meso, \"mirror plane\", \"plane of symmetry\" and \"internal mirror\": no hits anywhere in the book. 5.5 teaches the routine \"rotate and flip the second drawing to match\" and the rule \"Two chiral carbons, both flipped = enantiomers; one flipped = diastereomers; none flipped = the same molecule.\" Rebuilt each drawing from its stored atoms and wedge bonds and ran RDKit on it. fb-3B-0781: I (R,R), II (S,S): enantiomers, so the new sentence is correct. x[2] has the same term; added.",
+   "reason": "Same as F008. Reworded w is correct and uses the book's routine. x[2] added so the term is gone from the whole item.",
+   "extra_edits": [
+    {
+     "file": "bank/chirality.json",
+     "item": "fb-3B-0781",
+     "field": "x[2]",
+     "old": "This form of 2,3-dibromobutane has no internal mirror plane, so check whether the reflection can be superimposed.",
+     "new": "Try turning II on the page and flipping it over: neither makes it match I, so they are not the same compound."
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "bank-chirality-1-F010",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched all page text for meso, \"mirror plane\", \"plane of symmetry\" and \"internal mirror\": no hits anywhere in the book. 5.5 teaches the routine \"rotate and flip the second drawing to match\" and the rule \"Two chiral carbons, both flipped = enantiomers; one flipped = diastereomers; none flipped = the same molecule.\" Rebuilt each drawing from its stored atoms and wedge bonds and ran RDKit on it. fb-3B-0786: I (S,S), II (R,R), both trans: enantiomers, so \"no turn or flip makes the two trans drawings match\" is correct. x[2] has the same term; added.",
+   "reason": "Same as F008. Reworded w is correct. x[2] added.",
+   "extra_edits": [
+    {
+     "file": "bank/chirality.json",
+     "item": "fb-3B-0786",
+     "field": "x[2]",
+     "old": "This trans compound has no internal mirror plane, so switching both chiral carbons gives a different 3-D arrangement, not the same molecule.",
+     "new": "Switching both chiral carbons of this trans compound gives its mirror image, and no turn or flip makes that match the original, so it is not the same molecule."
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "bank-chirality-1-F011",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched all page text for meso, \"mirror plane\", \"plane of symmetry\" and \"internal mirror\": no hits anywhere in the book. 5.5 teaches the routine \"rotate and flip the second drawing to match\" and the rule \"Two chiral carbons, both flipped = enantiomers; one flipped = diastereomers; none flipped = the same molecule.\" Rebuilt each drawing from its stored atoms and wedge bonds and ran RDKit on it. fb-3B-0791: I (S,S), II (R,R), both trans: enantiomers, so the new sentence is correct. x[2] has the same term; added.",
+   "reason": "Same as F008. Reworded w is correct. x[2] added.",
+   "extra_edits": [
+    {
+     "file": "bank/chirality.json",
+     "item": "fb-3B-0791",
+     "field": "x[2]",
+     "old": "Both are trans, and trans-1,2-cyclopentanediol has no internal mirror plane. After lining them up, every wedge/dash is opposite, so they are not superimposable.",
+     "new": "Both are trans. After lining them up, every wedge/dash is opposite, so they are mirror images that cannot be superimposed."
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "bank-chirality-1-F012",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the item and the widget code. The reviewer's main point is that a student who answers wrong never sees the note in w. That is not so: finish() in js/fbx.js shows w in all three endings (right first time, right on the second try, and answer revealed after two misses). So every student sees \"In the body the two forms interconvert, so even the pure 'safe' form is not safe.\" Thalidomide is not mentioned anywhere in the book text. I did not look up an outside source; from my own knowledge the stem is the usual textbook account and the interconversion note in w is correct.",
+   "reason": "The stem gives the usual account and the explanation every student sees adds the correction, so the item as a whole does not teach a false idea. The edit would also leave the word \"safe\" in w with nothing to refer to. If the author wants the stem itself qualified, the reviewer's wording is accurate, but that is his call on a clinical history line.",
+   "audio": false
+  },
+  {
+   "id": "bank-chirality-1-F013",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": false,
+   "severity": "Major",
+   "check": "Read js/fbx.js (skelSVG, molDesc, fPath, fPlot, structBlock, qHTML) and ran the widget code under Node on this item to capture the exact aria-label. Label I got for fb-3B-0646: \"skeletal structure, 13 carbons, benzene ring, O double-bonded to an end carbon, OH on an end carbon, two ring substituents on opposite ring atoms\". No a, b, c or d. Same cause as the nucleic items: molDesc reads atom fields 0 to 4 and the letter tag is field 5.",
+   "reason": "Confirmed: the question asks which labeled carbon is chiral and the labels are never spoken. Needs the molDesc code change, so it is the author's. This is the same defect the nucleic packet rated Major (fb-3B-0844 to 0846), and the item cannot be answered by a screen-reader user, so it should be Major here too.",
+   "audio": false
+  },
+  {
+   "id": "bank-chirality-1-F014",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": false,
+   "severity": "Major",
+   "check": "Read js/fbx.js (skelSVG, molDesc, fPath, fPlot, structBlock, qHTML) and ran the widget code under Node on this item to capture the exact aria-label. Label I got for fb-3B-0647: \"skeletal structure, 10 carbons, 6-membered ring, O double-bonded to a ring carbon, carbon–carbon double bond in the ring, carbon–carbon double bond with 1 and 9 carbons on its two sides, 3 ring substituents, spaced 1-2-3 around the ring\". No labels.",
+   "reason": "Confirmed, same cause as F013. Needs the molDesc code change. Should be Major, to match the same defect in the nucleic packet.",
+   "audio": false
+  },
+  {
+   "id": "bank-chirality-1-F015",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read js/fbx.js (skelSVG, molDesc, fPath, fPlot, structBlock, qHTML) and ran the widget code under Node on this item to capture the exact aria-label. Label I got for fb-3B-0649: \"skeletal structure, 6 carbons, 2 × OH on an end carbon, O double-bonded to a chain carbon (1 and 4 carbons on its sides), 2 × OH on a chain carbon (2 and 3 carbons on its sides), OH on a chain carbon (1 and 4 carbons on its sides)\". The \"2 ×\" comes from the last lines of molDesc, which count repeated phrases.",
+   "reason": "Confirmed: \"2 × OH on an end carbon\" can be heard as two OH groups on one carbon. The fix is a wording change inside molDesc, so it is the author's code change. Moderate is right.",
+   "audio": false
+  },
+  {
+   "id": "bank-chirality-1-F016",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read js/fbx.js (skelSVG, molDesc, fPath, fPlot, structBlock, qHTML) and ran the widget code under Node on this item to capture the exact aria-label. Label I got for fb-3B-0530 (menthol): \"skeletal structure, 10 carbons, 6-membered ring, OH on a ring carbon, 3 ring substituents, spaced 1-2-3 around the ring\". The methyl and isopropyl groups are not described. For fb-3B-0652 (thalidomide) the label ends \"5 ring substituents, spaced 1-1-1-1-1 around the ring, 3 ring substituents, spaced 1-2-3 around the ring, two ring substituents on neighboring ring atoms\".",
+   "reason": "Confirmed: carbon substituents are never named, so the chiral carbons cannot be counted from the description. Hand-written descriptions or a molDesc change are both the author's work. Moderate is right.",
+   "audio": false
+  },
+  {
+   "id": "bank-chirality-1-F017",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the item. The hint states the rule; the student still has to apply it to +61°. Also checked 5.5: it does not teach this rule (see F002), so in 5.5 this hint is the only place the student is given it.",
+   "reason": "The hint is correct, and how much a hint gives is a style choice. Turning it into questions would take away the one statement of the rule a 5.5 student has.",
+   "audio": false
+  },
+  {
+   "id": "bank-chirality-1-F018",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the item and 5.5, which says \"Ibuprofen is sold as a 50:50 mixture of its two enantiomers, called a racemic mixture\". The hint defines racemic without the word enantiomers; the student must still name the pair.",
+   "reason": "The hint is correct and leaves one step to the student. Hint strength is a style choice on an easy recall item.",
+   "audio": false
+  },
+  {
+   "id": "bank-chirality-1-F019",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the item and searched the book for \"bow tie\": not used. 5.5 says horizontal lines are bonds that come forward. The hint is a picture aid, not the answer in words.",
+   "reason": "The bow tie picture is a common, correct memory aid and the hint does not state the answer. Style preference.",
+   "audio": false
+  },
+  {
+   "id": "bank-chirality-1-F020",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the item and searched 5.5 (page 597106) for tetrose, erythrose and threose: no hits; \"aldotetrose\" is a Chapter 8 word. More important, the stem never says how many chiral carbons the sugars have, and a 5.5 student cannot know. If carbon 2 were the only chiral carbon the answer would be enantiomers, so the stem as written does not fix the key. Checked the chemistry of the new stem: D-erythrose is (2R,3R) and D-threose is (2S,3R), same bonding, two chiral carbons, different at C2 only: diastereomers. The new wording matches fb-3B-0399 and the item's own w and x lines. old occurs once in q.",
+   "reason": "The stem needs the fact that there are two chiral carbons, and it uses a word from a later chapter. The replacement supplies the missing fact, is correct, and matches the sister item.",
+   "audio": false
+  },
+  {
+   "id": "bank-chirality-1-F021",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the item. The sentence is compressed but true: 1-bromopropane's carbons have two or three H atoms, and the C–Br carbon of (CH3)2CBrCH3 has three CH3 groups. Checked the widget: when the item ends it lists every wrong choice with its own x line (\"Why the other choices are wrong\"), and those three lines already give each reason clearly. The proposed names (3-bromopentane, 1-bromopropane) and formula are correct.",
+   "reason": "The sentence could be clearer but it is not wrong, and the clear reason for each choice is shown right under it. Below the bar for a publication fix. The proposed text is correct if the author wants it.",
+   "audio": false
+  },
+  {
+   "id": "bank-chirality-1-F022",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Rebuilt each drawing from its stored atoms and wedge bonds and ran RDKit on it. fb-3B-0788: I is cis (R,S), II is trans (S,S): diastereomers, key correct. The line says enantiomers \"would both have to be cis or both trans with every chiral carbon switched\". That is a necessary condition and it is true. It does not say that switching both carbons of the cis form gives an enantiomer.",
+   "reason": "The sentence is true as written and agrees with the book's rule (all chiral carbons flipped). The reviewer reads into it a claim it does not make.",
+   "audio": false
+  }
+ ],
+ "new_findings": [],
+ "not_checked": []
+}

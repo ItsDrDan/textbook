@@ -1,0 +1,164 @@
+[
+ {
+  "page": "597133",
+  "section": "7.13",
+  "kind": "claim",
+  "text": "ADAPT homework: each student gets 40 questions drawn from a bank of 57, 100 points, three attempts, a hint after a wrong answer; all questions public under CC BY 4.0",
+  "source_given": "the page itself (ADAPT set \"CHEM 3B Chapter 7: Amines and Amides\")",
+  "status": "sourced",
+  "note": "Bank size confirmed from the local export: adapt/CHEM3B_Ch07_Amines_and_Amides_QTI.zip (27 items) + CHEM3B_Ch07_more_QTI.zip (30 items) = 57. The 40-question draw, points, attempts and hints were not checked inside ADAPT."
+ },
+ {
+  "page": "597133",
+  "section": "7.13",
+  "kind": "claim",
+  "text": "Amine drugs are sold as hydrochloride salts because the salt is more water soluble, more stable and odorless (Problems 7.13, 7.55, Cumulative 7.2, 7.6)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard chemistry; Section 7.3 gives a DailyMed source for the lidocaine case."
+ },
+ {
+  "page": "597133",
+  "section": "7.13",
+  "kind": "claim",
+  "text": "Boiling points used as data: butylamine 78, N,N-dimethylethylamine 37, N-methylacetamide 206, pentane 36 °C (Problem 7.53); propylamine 48, trimethylamine 3, 1-propanol 97, butane -1 °C (7.51, Cumulative 7.1); diethyl ether 35, 1-butanamine 78, 1-butanol 118 °C (7.69); ethyl acetate 77 °C, propanamide above 200 °C (7.70)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "All agree with standard handbook values to within 1 to 2 °C. Reference data; a general source line (for example CRC Handbook or PubChem) would cover them."
+ },
+ {
+  "page": "597133",
+  "section": "7.13",
+  "kind": "claim",
+  "text": "Local anesthetics: lidocaine is broken down mainly in the liver, procaine and benzocaine in blood plasma; PABA from ester anesthetics is a known allergen, one reason ester anesthetics fell out of use for injection (Problem 7.54)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard pharmacology, also stated in Section 7.7. No source on either page for the allergy statement."
+ },
+ {
+  "page": "597133",
+  "section": "7.13",
+  "kind": "claim",
+  "text": "Benzocaine cannot be made into a water-soluble ammonium salt (Problem 7.54 d)",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Benzocaine hydrochloride exists (CAS 23239-88-5); it is just not a useful injectable salt. See finding."
+ },
+ {
+  "page": "597133",
+  "section": "7.13",
+  "kind": "claim",
+  "text": "Dopamine hydrochloride vial, 40 mg/mL, for IV infusion after dilution (Problem 7.55)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "40 mg/mL is a marketed strength; reads as a label paraphrase. A DailyMed link would support it."
+ },
+ {
+  "page": "597133",
+  "section": "7.13",
+  "kind": "claim",
+  "text": "Infected, inflamed tissue has a lower pH, which keeps a 3° amine anesthetic in its charged form so the block is weaker (Problem 7.56, Cumulative 7.6)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard dental pharmacology teaching; Section 7.3 cites DailyMed for the salt form. Not medical advice."
+ },
+ {
+  "page": "597133",
+  "section": "7.13",
+  "kind": "claim",
+  "text": "Old aspirin tablets smell of vinegar because the ester hydrolyzes; acetaminophen tablets do not change (Problem 7.58)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard."
+ },
+ {
+  "page": "597133",
+  "section": "7.13",
+  "kind": "claim",
+  "text": "Urease is a bacterial enzyme that hydrolyzes urea to CO2 and 2 NH3; the liver makes urea; elevated BUN with normal liver function most likely points to the kidneys (Problem 7.60)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard clinical chemistry. Dehydration and high protein intake also raise BUN; the stem says \"most likely\"."
+ },
+ {
+  "page": "597133",
+  "section": "7.13",
+  "kind": "claim",
+  "text": "The rescue inhaler \"solution\" contains albuterol sulfate (Problem 7.74)",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Metered-dose inhalers hold a suspension (FDA label wording: \"microcrystalline suspension of albuterol sulfate in propellant HFA-134a\"); the nebulizer product is the solution. See finding."
+ },
+ {
+  "page": "597133",
+  "section": "7.13",
+  "kind": "claim",
+  "text": "Trimethylamine is the compound responsible for the smell of fish (Cumulative 7.4)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard."
+ },
+ {
+  "page": "597133",
+  "section": "7.13",
+  "kind": "claim",
+  "text": "PABA \"was the original sunscreen\" and is a building block of folic acid in bacteria; sulfa antibiotics work because they look like PABA (Cumulative 7.5)",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Folate and sulfa statements are standard. \"The original sunscreen\" is too strong: first commercial chemical sunscreen (1928) used benzyl salicylate and benzyl cinnamate; PABA came in the 1940s. See finding."
+ },
+ {
+  "page": "597133",
+  "section": "7.13",
+  "kind": "claim",
+  "text": "Acetaminophen is mostly cleared by attaching glucuronic acid or sulfate to its phenol; an oxidation product damages the liver in overdose (Cumulative 7.6)",
+  "source_given": "cross-reference to Section 8.5",
+  "status": "unsourced",
+  "note": "Standard pharmacology; Section 8.5 does cover glucuronic acid. The overdose sentence needs \"a small part of each dose\". See finding."
+ },
+ {
+  "page": "597133",
+  "section": "7.13",
+  "kind": "claim",
+  "text": "Adenine and guanine are purines; indole is in tryptophan and serotonin; pyrrole rings make up heme (Problem 7.49)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Basic biochemistry; no source needed."
+ },
+ {
+  "page": "597133",
+  "section": "7.13",
+  "kind": "credit",
+  "text": "45 different structure drawings (105 image places), all from figures/batchFK",
+  "source_given": "\"Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.\"",
+  "status": "credit complete",
+  "note": "All are the author's own drawings; none is third-party."
+ },
+ {
+  "page": "597133",
+  "section": "7.13",
+  "kind": "credit",
+  "text": "ADAPT question bank for Chapter 7",
+  "source_given": "\"every question is public in ADAPT under CC BY 4.0 (author Daniel Kwasniewski)\"",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597237",
+  "section": "7.14",
+  "kind": "credit",
+  "text": "Embedded games and practice sets (Bond Voyage!, Organic Origins, Proton Patrol, Sticky Molecules, Final Boss, Carbon Cosmos!, Trail Mixture!, Periodic Pursuit!, two Try It sets)",
+  "source_given": "\"Games and practice sets by ItsDrDan (Daniel Kwasniewski, Fresno City College): Dr. Dan's Chemistry Study Hub (https://itsdrdan.github.io/games/). Game design and chemistry by ItsDrDan; code written with AI assistance and checked by the author.\"",
+  "status": "credit incomplete",
+  "note": "Author named; no license stated for the games. See finding."
+ },
+ {
+  "page": "597237",
+  "section": "7.14",
+  "kind": "credit",
+  "text": "Three card icons (carboncosmos.svg, trailmixture.svg, periodicpursuit.svg) from textbook/figures/cards",
+  "source_given": "",
+  "status": "credit complete",
+  "note": "Uncaptioned decorative icons with empty alt text, made for the book; no third-party source apparent."
+ }
+]

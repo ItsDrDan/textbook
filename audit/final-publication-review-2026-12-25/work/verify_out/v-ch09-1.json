@@ -1,0 +1,827 @@
+{
+ "batch": "v-ch09-1",
+ "results": [
+  {
+   "id": "ch09-a-F001",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the cited PDF (realfood.gov/documents/DGA.pdf, 10 pages, title 'Dietary Guidelines for Americans, 2025-2030') and pulled its text. The words 'trans', 'unsaturated' and 'replace' do not occur anywhere in it. Its fat advice is: healthy fats in whole foods, 'prioritize oils with essential fatty acids, such as olive oil. Other options can include butter or beef tallow', and 'saturated fat consumption should not exceed 10% of total daily calories'. So only the 10% limit is in the source. Checked the new citation through Europe PMC (PMID 28620111): Sacks FM et al., Circulation 2017;136:e1-e23, DOI 10.1161/CIR.0000000000000510, title as given. Its stated conclusion is to lower saturated fat and replace it with unsaturated fats. The abstract does not make the claim about trans fats.",
+   "reason": "The finding is right: the Guidelines do not say to replace saturated and trans fats with unsaturated oils. I kept the reviewer's fix but took 'and trans' out of the American Heart Association clause, because the advisory I checked concludes this for saturated fat only, and I made the first clause read 'say to keep'. The AHA 'Fats in Foods' web page does word it as saturated and trans fats, if the author would rather cite that.",
+   "new": [
+    "Current advice focuses on the type of fat. The Dietary Guidelines for Americans say to keep saturated fat at or below 10% of daily calories (Source: USDA and HHS, <a style=\"text-decoration:underline\" href=\"https://www.realfood.gov/documents/DGA.pdf\" rel=\"noopener\" target=\"_blank\">Dietary Guidelines for Americans, 2025&ndash;2030</a>), and the American Heart Association advises replacing saturated fats with unsaturated fats (Source: F. M. Sacks et al., <a style=\"text-decoration:underline\" href=\"https://doi.org/10.1161/CIR.0000000000000510\" rel=\"noopener\" target=\"_blank\">Dietary Fats and Cardiovascular Disease: A Presidential Advisory From the American Heart Association</a>, <em>Circulation</em> 136:e1&ndash;e23, 2017)."
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch09-a-F002",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence in the page. Looked up the American Heart Association science advisory on dietary cholesterol (Carson et al., Circulation 2020): it says observational studies have not generally supported a link between dietary cholesterol and cardiovascular risk, and that the foods concerned are high in saturated fat, which raises LDL. The page's own Nursing box already says saturated and trans fats raise LDL cholesterol.",
+   "reason": "The old sentence blames cholesterol eaten in food, which current guidance no longer does. The new sentence is correct and matches the Nursing box on the same page.",
+   "audio": true
+  },
+  {
+   "id": "ch09-a-F003",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read both paragraphs. The page describes partial hydrogenation of oils into margarine in the present tense, then says these oils left U.S. foods by 2018 to 2021. I did not look up how margarine is made today, so I cannot confirm the new sentence about blending with fully hydrogenated oils or palm oil.",
+   "reason": "The mismatch is real, but the fix adds a new statement about how margarine is made now, with no source, and the rest of the paragraph would need the same change of tense. The author should decide how to rewrite the paragraph.",
+   "audio": true
+  },
+  {
+   "id": "ch09-a-F004",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the bullet. The American Heart Association states that trans fats raise LDL and lower HDL, so the proposed wording is accurate. The current wording (trans fats act like saturated fats in the body, both raise the LDL to HDL ratio and heart risk) is the usual statement at this course level and is not false.",
+   "reason": "This is the author's lecture wording and it is not wrong. The author should decide whether to add that trans fats also lower HDL. Decide it together with ch09-d-F006, which is the same sentence in Cumulative Problem 9.2.",
+   "audio": true
+  },
+  {
+   "id": "ch09-a-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Slide48.png. The three chains in the practice reaction are drawn as C(=O)(CH2)7CH=CH(CH2)7CH3, C(=O)(CH2)12CH3 and C(=O)(CH2)7CH=CHCH2CH=CH(CH2)4CH3, with 3 KOH and Heat under the arrow. No cis or trans shape is drawn. The answer under the figure names potassium oleate and potassium myristate, so the old alt text gives away two of the three products.",
+   "reason": "The alt text names two chains that the student is asked to work out, and gives no formula for the third. The new text matches the picture exactly. Note for the audio team: the 9.2 recording also names the chains as oleate and myristate before it asks for the products.",
+   "audio": false
+  },
+  {
+   "id": "ch09-a-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Slide49.png. The practice chains are C(=O)(CH2)7CH=CH(CH2)7CH3, C(=O)(CH2)10CH3 and C(=O)(CH2)7CH=CHCH2CH=CH(CH2)4CH3, plus 3 NaOH. There is no arrow and no cis or trans shape.",
+   "reason": "Same problem as Figure 9.2.3. The new alt text matches the picture and no longer names the oleate chain.",
+   "audio": false
+  },
+  {
+   "id": "ch09-a-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted the third chain in both pictures: 1 + 7 + 2 + 1 + 2 + 4 + 1 = 18 carbons with C=C at C9 and C12. That is linoleate, which Table 9.1.1 teaches by name. My answers: glycerol + potassium oleate + potassium myristate + potassium linoleate (9.2.3), and glycerol + sodium oleate + sodium laurate + sodium linoleate (9.2.4). Found four copies of the old wording in the page: two inline answers and two in the print answer key.",
+   "reason": "The answer names two salts and leaves the third unnamed, and it says cis, which the picture does not show. The reviewer listed only one of the four copies. I added the other three so the inline answers and the print key stay the same.",
+   "extra_edits": [
+    {
+     "file": "pages/live/597145.html",
+     "old": "<strong>Figure 9.2.3 practice</strong></p><div>Glycerol + potassium oleate + potassium myristate + the potassium salt of the chain with two <em>cis</em> C=C (three soap molecules).",
+     "new": "<strong>Figure 9.2.3 practice</strong></p><div>Glycerol + potassium oleate + potassium myristate + potassium linoleate, the 18:2 chain (three soap molecules)."
+    },
+    {
+     "file": "pages/live/597145.html",
+     "old": "<summary>Answer</summary><div>Glycerol + sodium oleate + sodium laurate, CH<sub>3</sub>(CH<sub>2</sub>)<sub>10</sub>COO<sup>&minus;</sup>Na<sup>+</sup> + the sodium salt of the chain with two <em>cis</em> C=C. Three NaOH are used.",
+     "new": "<summary>Answer</summary><div>Glycerol + sodium oleate + sodium laurate, CH<sub>3</sub>(CH<sub>2</sub>)<sub>10</sub>COO<sup>&minus;</sup>Na<sup>+</sup> + sodium linoleate (the 18:2 chain). Three NaOH are used."
+    },
+    {
+     "file": "pages/live/597145.html",
+     "old": "<strong>Figure 9.2.4 practice</strong></p><div>Glycerol + sodium oleate + sodium laurate, CH<sub>3</sub>(CH<sub>2</sub>)<sub>10</sub>COO<sup>&minus;</sup>Na<sup>+</sup> + the sodium salt of the chain with two <em>cis</em> C=C. Three NaOH are used.",
+     "new": "<strong>Figure 9.2.4 practice</strong></p><div>Glycerol + sodium oleate + sodium laurate, CH<sub>3</sub>(CH<sub>2</sub>)<sub>10</sub>COO<sup>&minus;</sup>Na<sup>+</sup> + sodium linoleate (the 18:2 chain). Three NaOH are used."
+    }
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch09-a-F009",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the table markup. The fat and oil names are plain td cells, the 'Fats' and 'Oils' rows are td cells, the top-left cell is empty, and the two footnotes are th cells with scope colgroup inside tfoot.",
+   "reason": "The table has no row headers and the footnotes are marked as headers. No edit text was supplied. This needs a rebuild of the table markup, not a wording choice.",
+   "audio": false
+  },
+  {
+   "id": "ch09-a-F010",
+   "verdict": "AUTHOR",
+   "valid": "could not check",
+   "severity_ok": true,
+   "check": "Read the Nursing box. I did not look up a current source for how saturated fat raises LDL, so I cannot confirm either wording today.",
+   "reason": "This is a change to the clinical reason given in the author's own box, and I could not confirm it from a current source. The author should decide.",
+   "audio": true
+  },
+  {
+   "id": "ch09-a-F011",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence and the trans fat bullet above it. The page itself says partially hydrogenated fats were used for texture and shelf life, so slower rancidity was one reason, not the original one.",
+   "reason": "The page gives two reasons elsewhere, so 'the original reason' overstates it. 'One reason' is safe and small.",
+   "audio": false
+  },
+  {
+   "id": "ch09-a-F013",
+   "verdict": "AUTHOR",
+   "valid": "could not check",
+   "severity_ok": true,
+   "check": "The county's 2023 report and news coverage of the 2024 report agree that almonds were second in 2022 and 2023 and first again in 2024, so 'back on top' is accurate. The coverage gives the 2024 almond value as $1.45 billion; the page says about $1.46 billion. I could not open the 2024 report itself (the PDF is over the size limit) to check the figure.",
+   "reason": "'Again' is not wrong, and the box is the author's own. The open item is the dollar figure, which the author should check against pages 2 and 3 of the report.",
+   "audio": false
+  },
+  {
+   "id": "ch09-a-F014",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the three objectives and the Lecture Connection. The page does ask students to draw and predict products, which the objectives do not mention.",
+   "reason": "Adding learning objectives is the author's decision.",
+   "audio": true
+  },
+  {
+   "id": "ch09-a-F015",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence. It comes from the 2011 source. Most shampoos today are synthetic detergents, but potassium soaps are still used in some liquid soaps and shaving creams. I did not look up a source.",
+   "reason": "The sentence is dated but not false. The author can decide whether to drop 'shampoos'.",
+   "audio": true
+  },
+  {
+   "id": "ch09-a-F016",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the Lecture Connection. The opening names four reactions. Condensation has its own heading ('Drawing a triacylglycerol'). The heading 'The three reactions' covers the other three: hydrogenation, hydrolysis and saponification. The fourth bullet is a note on trans fats.",
+   "reason": "The heading agrees with the opening paragraph. A fourth bullet that is a health note is not an error. This is below the bar for a publication fix.",
+   "audio": false
+  },
+  {
+   "id": "ch09-a-F021",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the single objective and the page. The page teaches and tests much more than the objective says.",
+   "reason": "Rewriting learning objectives is the author's decision.",
+   "audio": true
+  },
+  {
+   "id": "ch09-a-F022",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the bullet. Checked MedlinePlus: montelukast is a leukotriene receptor antagonist and zileuton is a leukotriene synthesis inhibitor; both are used to prevent asthma symptoms and neither is for an attack that has started. Both drugs date from the 1990s, so 'newer' is out of date.",
+   "reason": "'Newer' and 'treat the cause' both overstate. The new sentence is accurate and names the two drug types correctly.",
+   "audio": true
+  },
+  {
+   "id": "ch09-a-F023",
+   "verdict": "AUTHOR",
+   "valid": "could not check",
+   "severity_ok": true,
+   "check": "Read the two sentences. I did not look up the corticosteroid sources the reviewer cites. The caution that aspirin and other NSAIDs can trigger attacks in some people with asthma is well known, but it is new clinical content for this page.",
+   "reason": "The fix softens a lecture statement and adds a patient-safety sentence. Both are the author's call. Decide it together with ch09-d-F001.",
+   "audio": true
+  },
+  {
+   "id": "ch09-a-F024",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence and the figure text in the same box ('PGE2, used to induce labor'). Checked the drug labels: dinoprostone is prostaglandin E2 itself, and MedlinePlus says it is used to prepare the cervix for the induction of labor.",
+   "reason": "The text says 'derivatives of PGE2' while the figure and the drug labels say PGE2 itself. The new sentence is correct and agrees with the figure.",
+   "audio": true
+  },
+  {
+   "id": "ch09-a-F025",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the caption and the alt text of the same figure. Cis and trans are defined by the double bond, and the rest of the page says 'same side of the double bond'.",
+   "reason": "'The plane of the fatty acid' is not a meaningful reference. The new sentence is correct and matches the page. The credit that follows is untouched.",
+   "audio": false
+  },
+  {
+   "id": "ch09-a-F026",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the stearic acid picture. It shows the title 'stearic acid 18:0, saturated, straight chain, mp 69 C', HOOC at the left, CH3 at the right, and the labels C2 (alpha), C3 (beta) and C18 (omega). The alt text says only 'Stearic acid, 18:0, a straight zigzag chain'. The alt occurs twice in the page: in the img tag and in the scroll wrapper's aria-label.",
+   "reason": "The alt text leaves out the labels the caption tells students to use. The reviewer gave the wording but no edit, so I wrote the two edits.",
+   "extra_edits": [
+    {
+     "file": "pages/live/597144.html",
+     "old": "aria-label=\"Scroll sideways: Stearic acid, 18:0, a straight zigzag chain\"",
+     "new": "aria-label=\"Scroll sideways: Stearic acid, 18:0, saturated, melts at 69 &deg;C: a straight zigzag chain from HOOC at C1 to CH3 at C18. C2 is labeled alpha, C3 beta and C18 omega.\""
+    },
+    {
+     "file": "pages/live/597144.html",
+     "old": "alt=\"Stearic acid, 18:0, a straight zigzag chain\"",
+     "new": "alt=\"Stearic acid, 18:0, saturated, melts at 69 &deg;C: a straight zigzag chain from HOOC at C1 to CH3 at C18. C2 is labeled alpha, C3 beta and C18 omega.\""
+    }
+   ],
+   "audio": false,
+   "new": []
+  },
+  {
+   "id": "ch09-a-F028",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "69 - 13 = 56. Example 1 on the same page says 56.",
+   "reason": "The caption says about 55 and the example says 56 for the same two numbers. The change makes the page agree with itself.",
+   "audio": false
+  },
+  {
+   "id": "ch09-a-F029",
+   "verdict": "AUTHOR",
+   "valid": "could not check",
+   "severity_ok": true,
+   "check": "Read the box. I did not look up the dental wax specification, so I cannot confirm either wording.",
+   "reason": "This is clinical wording with no source that I could not confirm. The author should decide or add a dental materials source.",
+   "audio": true
+  },
+  {
+   "id": "ch09-a-F030",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read both pages. 9.1 lists coconut oil with butter and lard as a solid fat. 9.2 lists it under oils and says it melts near 24 C.",
+   "reason": "The two pages treat coconut oil differently. How to word it in the lecture list is the author's choice.",
+   "audio": true
+  },
+  {
+   "id": "ch09-a-F033",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the summary lines under 9.2 and 9.3 in the chapter page text. They say what the finding quotes. They are not in the page source; they come from each section's summary property.",
+   "reason": "The 9.2 summary is dated and the 9.3 summary is not a sentence. New summaries need the author's wording, and they are set in the page properties, not in the page text.",
+   "audio": false
+  },
+  {
+   "id": "ch09-a-F034",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the page: the questions are numbered 1, 2, 3 and the print key says (a), (b), (c). Counted the same label on all 15 chapter opening pages. tools/answerkey.js adds the letters when one box has several answers (line 51).",
+   "reason": "The mismatch is real but it is on every chapter opening page and comes from the key generator. A hand edit on this page alone would be undone the next time the key is rebuilt. Fix it once in the tool.",
+   "audio": false
+  },
+  {
+   "id": "ch09-b-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence in 9.3 and the transport table and osmosis paragraph in 9.5. 9.5 says water crosses slowly and through aquaporins.",
+   "reason": "9.3 calls the bilayer a barrier to water while 9.5 teaches that water crosses. The new wording is correct and points to 9.5.",
+   "audio": true
+  },
+  {
+   "id": "ch09-b-F002",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the markup. 'Snake venom' is h4 and 'Infant respiratory distress syndrome (IRDS)' is h5. They are sibling boxes under the h3 'Lipid bilayer'.",
+   "reason": "The two boxes are at the same level, so both should be h4. The edit changes the opening and closing tag together.",
+   "audio": false
+  },
+  {
+   "id": "ch09-b-F003",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the markup of Figure 9.3.1. The top row holds two pictures, the skeletal formula and the space-filling model, and the condensed formula is below. So the model is on the right, not in the middle.",
+   "reason": "'Middle' is wrong for a row of two. I kept only the change to 'right'. The added words about white hydrogens are not needed and made the list read badly ('and P orange and H's white').",
+   "new": [
+    "\\(\\ce{P}\\) orange (right)"
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch09-b-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Compared the alt text and the figcaption in the markup: they are the same sentence. Checked the name: a phenol with an isopropyl group on each carbon next to the OH is 2,6-diisopropylphenol.",
+   "reason": "A screen reader reads the same sentence twice. The new caption is short and correct. Six other 'Molecule in the Clinic' boxes have the same doubled caption (pages 597061, 597072, 597082, 597096, 597103, 597216).",
+   "audio": false
+  },
+  {
+   "id": "ch09-b-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence. Phosphatidyl is the name of a group, as in phosphatidylcholine. The compound is phosphatidic acid, which the page shows later.",
+   "reason": "The old sentence calls a compound 'phosphatidyl'. The new sentence is correct and the next sentence still follows from it.",
+   "audio": true
+  },
+  {
+   "id": "ch09-b-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the photo. It shows a handler holding a snake so its fangs pierce a film over a glass. It is venom collection, as the alt text says, not a snake biting prey.",
+   "reason": "The text points to the photo for something it does not show. The new sentence says what the photo shows and drops 'on the right', which is not true on a phone.",
+   "audio": false
+  },
+  {
+   "id": "ch09-b-F011",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the composition of myelin lipid: cholesterol is the largest share, then galactocerebroside and ethanolamine phospholipids. One comparison table gives sphingomyelin about 6% of the lipid in central myelin and about 13% in peripheral myelin. So sphingomyelin is abundant in myelin but is not its main lipid. The page says 'especially abundant' in the section text and 'a major lipid' in its Summary, and bank item fb-3B-0110 says 'abundant'.",
+   "reason": "'The main lipid' is false and disagrees with the rest of the page. 'Abundant in' is correct.",
+   "audio": true
+  },
+  {
+   "id": "ch09-b-F012",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the composition of myelin lipid: cholesterol is the largest share, then galactocerebroside and ethanolamine phospholipids. One comparison table gives sphingomyelin about 6% of the lipid in central myelin and about 13% in peripheral myelin. So sphingomyelin is abundant in myelin but is not its main lipid. The page says 'especially abundant' in the section text and 'a major lipid' in its Summary, and bank item fb-3B-0110 says 'abundant'. The question asks where the lipid is most abundant, and the new answer still answers it.",
+   "reason": "Same overstatement in the inline answer. The new wording is correct.",
+   "audio": true
+  },
+  {
+   "id": "ch09-b-F013",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the composition of myelin lipid: cholesterol is the largest share, then galactocerebroside and ethanolamine phospholipids. One comparison table gives sphingomyelin about 6% of the lipid in central myelin and about 13% in peripheral myelin. So sphingomyelin is abundant in myelin but is not its main lipid. The page says 'especially abundant' in the section text and 'a major lipid' in its Summary, and bank item fb-3B-0110 says 'abundant'.",
+   "reason": "Same overstatement in the print answer key. This keeps it the same as the inline answer.",
+   "audio": false
+  },
+  {
+   "id": "ch09-b-F014",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence, the box above it and the caption of Figure 9.4.3. Checked MedlinePlus (Multiple sclerosis): 'MS is caused by damage to the myelin sheath', 'the nerve damage is caused by inflammation', and inflammation occurs when the body's immune cells attack the nervous system.",
+   "reason": "The old sentence makes loss of one lipid sound like the start of the disease. The reviewer's sentence is right, but it drops sphingomyelin, and the Professor Tip on this page tells students to link sphingomyelin with multiple sclerosis. I kept the fix and put the word back.",
+   "audio": true,
+   "new": [
+    "In <em>multiple sclerosis</em> the immune system damages the myelin sheath: myelin, with its sphingomyelin, is lost, scar tissue forms, and nerve signals slow down or stop."
+   ]
+  },
+  {
+   "id": "ch09-b-F015",
+   "verdict": "AUTHOR",
+   "valid": "could not check",
+   "severity_ok": true,
+   "check": "Read the sentence. It has no source. MedlinePlus lists vitamin D only as a supplement to discuss with a provider. I did not open the trials the reviewer cites.",
+   "reason": "This is a clinical claim with no source, and the evidence is mixed. The author should decide the wording or add a source.",
+   "audio": true
+  },
+  {
+   "id": "ch09-b-F016",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Worked the problem. Lipid Y gives sphingosine, one fatty acid and galactose, so it is a cerebroside. It is both a sphingolipid and a glycolipid, and Figure 9.5.4 in the next section says so. The key accepts only glycolipid.",
+   "reason": "The question has two right answers and the key gives one. The new wording asks for the group the sugar head decides, which is the keyed answer. The answers need no change.",
+   "audio": true
+  },
+  {
+   "id": "ch09-b-F017",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the objective and the page.",
+   "reason": "The point is fair, but rewording a learning objective is the author's decision.",
+   "audio": true
+  },
+  {
+   "id": "ch09-b-F018",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence. Checked the American Diabetes Association position statements on exercise: muscle contraction raises glucose uptake by a route that does not depend on insulin. So GLUT4 does not move to the surface only when insulin signals.",
+   "reason": "'Only' is false. The new wording is correct and small.",
+   "audio": true
+  },
+  {
+   "id": "ch09-b-F019",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the two objectives and the Lecture Connection. Transport and tonicity are taught and tested but are not in the objectives.",
+   "reason": "Adding learning objectives is the author's decision.",
+   "audio": true
+  },
+  {
+   "id": "ch09-b-F020",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the table. The facilitated transport row says down the gradient and no ATP, which is passive transport. Bank item fb-3B-0189 already calls facilitated transport passive. Only the first row carries the label.",
+   "reason": "Putting 'passive transport' on the simple diffusion row alone teaches that the two terms mean the same thing. Apply this together with ch09-b-F021.",
+   "audio": false
+  },
+  {
+   "id": "ch09-b-F021",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as ch09-b-F020. Facilitated diffusion uses no energy and goes down the gradient, so it is passive.",
+   "reason": "This is the second half of the same fix. Apply both or neither.",
+   "audio": false
+  },
+  {
+   "id": "ch09-b-F022",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the alt text, the caption ('Polar Lipid Structures') and the 9.3 text, which says two-tailed phospholipids pack into a sheet instead of a ball.",
+   "reason": "The alt text says phospholipids form a micelle, which 9.3 says they do not. 'Polar lipids' is the caption's own term.",
+   "audio": false
+  },
+  {
+   "id": "ch09-b-F023",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the figure. It does carry the labels 'Surface protein' and 'Globular protein', and the carbohydrate chains are on the outer side only.",
+   "reason": "Nothing in the figure or caption is wrong. A figure may carry labels the text does not use. Adding a sentence to explain one label is an extra, not a fix.",
+   "audio": false
+  },
+  {
+   "id": "ch09-b-F027",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the page's own source, MedlinePlus 'Cholesterol Levels: What You Need to Know'. For HDL it says 'Greater than or equal to 60 mg/dL is best' and that levels under 40 (men) or 50 (women) are low. It does not say 'protective' and does not say that higher HDL lowers risk. Checked the NHLBI 2022 news release on the REGARDS study: higher HDL was not associated with lower cardiovascular risk. A niacin trial stopped by NIH and a 2012 Lancet genetics study found that raising HDL did not cut heart attacks.",
+   "reason": "'Reduce' states cause and effect that current evidence does not support. 'Linked to' is accurate and small.",
+   "audio": true
+  },
+  {
+   "id": "ch09-b-F028",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the page's own source, MedlinePlus 'Cholesterol Levels: What You Need to Know'. For HDL it says 'Greater than or equal to 60 mg/dL is best' and that levels under 40 (men) or 50 (women) are low. It does not say 'protective' and does not say that higher HDL lowers risk. Checked the NHLBI 2022 news release on the REGARDS study: higher HDL was not associated with lower cardiovascular risk. A niacin trial stopped by NIH and a 2012 Lancet genetics study found that raising HDL did not cut heart attacks.",
+   "reason": "The question repeats the causal claim. I kept the reworded question and removed the added clause about drugs that raise HDL, which is a new claim with no source on the page.",
+   "new": [
+    "Why is higher HDL linked to a lower risk of heart disease? No one knows for sure, but one role"
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch09-b-F029",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the page's own source, MedlinePlus 'Cholesterol Levels: What You Need to Know'. For HDL it says 'Greater than or equal to 60 mg/dL is best' and that levels under 40 (men) or 50 (women) are low. It does not say 'protective' and does not say that higher HDL lowers risk. Checked the NHLBI 2022 news release on the REGARDS study: higher HDL was not associated with lower cardiovascular risk. A niacin trial stopped by NIH and a 2012 Lancet genetics study found that raising HDL did not cut heart attacks.",
+   "reason": "The page cites MedlinePlus, and MedlinePlus says 'best', not 'protective'. The same phrase is in the Problem 9.55 table; see ch09-d-F004.",
+   "audio": true
+  },
+  {
+   "id": "ch09-b-F030",
+   "verdict": "AUTHOR",
+   "valid": "could not check",
+   "severity_ok": true,
+   "check": "Read the paragraph. With about 35 g in the body and about 1 g made a day (the page's own numbers), 'much of the rest is converted to cholic acid' cannot describe where the other half is. I did not look up a source for the true shares.",
+   "reason": "The source sentence mixes up where cholesterol is with what happens to it. The fix adds new claims ('most', 'the body's main way to dispose of cholesterol') that need a source. The author should decide the wording.",
+   "audio": true
+  },
+  {
+   "id": "ch09-b-F031",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence and the To Your Health box, which says elevated cholesterol and other factors 'are associated with an increased risk of heart disease', and the line that LDL cholesterol is the main number used to guide treatment.",
+   "reason": "'Leads to' states a certainty the page itself does not claim. The new wording agrees with the section text.",
+   "audio": false
+  },
+  {
+   "id": "ch09-b-F032",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the cortisol picture and enlarged it. It is low resolution and jagged, and one bond of the five-membered ring stops short of the ring corner, leaving a gap. I did not open the other four pictures.",
+   "reason": "The drawings need to be redrawn. That is a figure job for the author.",
+   "audio": false
+  },
+  {
+   "id": "ch09-b-F033",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the markup. The lipoprotein picture is a bare img in a paragraph with no caption, no number and no credit.",
+   "reason": "The picture has no credit and its origin is not proven. Credit wording for a figure of uncertain origin is the author's call.",
+   "audio": false
+  },
+  {
+   "id": "ch09-b-F034",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the single objective and the page headings.",
+   "reason": "Rewriting learning objectives is the author's decision.",
+   "audio": true
+  },
+  {
+   "id": "ch09-b-F035",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the heading and the tables. Section 9.1 and the table at the end of this page list eicosanoids as non-hydrolyzable too, so there are more than two such families. No link on any page points to this heading.",
+   "reason": "'The other' says there are only two non-hydrolyzable families. 'Another' is correct.",
+   "audio": true
+  },
+  {
+   "id": "ch09-b-F036",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence and the Nursing box below it. Checked the NIH Office of Dietary Supplements vitamin B6 fact sheet: high doses for a year or more can cause severe nerve damage, and there is an upper limit of 100 mg a day. So a water-soluble vitamin can also be toxic.",
+   "reason": "'The ones with real toxicity' is too absolute. The new sentence is correct and matches the Nursing box, which names A and D.",
+   "audio": true
+  },
+  {
+   "id": "ch09-b-F037",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the paragraph.",
+   "reason": "This is a choice of clinical and inclusive wording in the source text. The author should decide it.",
+   "audio": true
+  },
+  {
+   "id": "ch09-b-F038",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the table and the section text above it, which says the sex hormones are made by the gonads, the placenta and the adrenal glands, and that both males and females make androgens and estrogens.",
+   "reason": "The table says 'testes' with no qualifier, which the page's own text contradicts. 'Mainly the testes' is correct.",
+   "audio": true
+  },
+  {
+   "id": "ch09-b-F039",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as ch09-b-F038: the section text says the gonads, the placenta and the adrenal glands all make sex hormones.",
+   "reason": "Same point for estradiol. 'Mainly the ovaries' is correct.",
+   "audio": true
+  },
+  {
+   "id": "ch09-b-F040",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence. From my own knowledge, a few groups of bacteria do make sterols (for example Methylococcus and some myxobacteria). I did not look the paper up today.",
+   "reason": "'Not in bacteria' is too absolute. 'Only rarely' is correct and small.",
+   "audio": true
+  },
+  {
+   "id": "ch09-b-F041",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence. A physiology text passage I found quoted online says that without bile salts up to 40 percent of the fat eaten is lost in the feces. I could not confirm which textbook it comes from. On that figure most fat is still absorbed, so 'most fat passes through unabsorbed' overstates it.",
+   "reason": "The overstatement is real. I kept 'much of the fat' and removed the new words 'most of' before the vitamins, which I could not confirm.",
+   "new": [
+    "Without bile, much of the fat (and the fat-soluble vitamins dissolved in it) passes through unabsorbed."
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch09-b-F042",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence and the section text, which says excess cholesterol is secreted into bile to be eliminated. Steroid hormones are also cleared quickly. So 'stored, not excreted' is not a property of steroids.",
+   "reason": "The old sentence gives steroids a property they do not have. The new sentence gives the real shared property, being nonpolar.",
+   "audio": false
+  },
+  {
+   "id": "ch09-b-F043",
+   "verdict": "REJECT",
+   "valid": "could not check",
+   "severity_ok": true,
+   "check": "Read the sentence. 'Varies with sex' and 'men and women did not differ overall' can both be true, since the pattern by age differs. I did not open the CDC brief.",
+   "reason": "The sentence is accurate as it stands. The fix adds a new statistic, and the reviewer's own numbers for women (15.2% and 16.4%) are too close to call one age group the highest.",
+   "audio": false
+  },
+  {
+   "id": "ch09-b-F045",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the paragraph. 'Thus' follows a point about cholesterol in food with advice about fats, so the step is missing.",
+   "reason": "The gap is real, but the fix adds a new claim with no source on the page. The author should decide.",
+   "audio": true
+  },
+  {
+   "id": "ch09-c-F001",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Rebuilt the drawn molecule from the item's atoms and bonds with RDKit: CCCCCC(=O)OC(COC(=O)CCC)COC(=O)CCC. Glycerol C1 and C3 carry 4-carbon chains and C2 carries a 6-carbon chain. The book says pancreatic lipase removes only the two outer fatty acids (9.2 Lecture Connection, 9.7 Example 5, Cumulative Problem 9.1). For this molecule that gives a monoacylglycerol plus two butanoic acids, which is choice D, marked wrong. The key (choice 1) is right only if every ester is broken. The book says lipases in fat cells do that.",
+   "reason": "The stem names the one lipase the book says does not finish the job, so the book's own answer is marked wrong. The reviewer gave the wording but no edit, so I wrote the two bank edits. The key, the explanation and the feedback stay. Any copy of this item in ADAPT or Final Boss needs the same change.",
+   "extra_edits": [
+    {
+     "file": "bank/lipids.json",
+     "item": "fb-3B-0853",
+     "field": "q",
+     "old": "Pancreatic lipase breaks every ester bond",
+     "new": "A lipase in a fat cell breaks every ester bond"
+    },
+    {
+     "file": "bank/lipids.json",
+     "item": "fb-3B-0853",
+     "field": "h",
+     "old": "Lipase hydrolyzes every ester bond.",
+     "new": "Here every ester bond is hydrolyzed."
+    }
+   ],
+   "audio": false,
+   "new": []
+  },
+  {
+   "id": "ch09-c-F002",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Example 5 and CONVENTIONS.md, which says that at body pH a COOH group becomes COO minus. So 'body pH' cannot be the reason no salts form. The course rule (acid or enzyme gives the free acids, base gives salts) is in Common Mistakes on the same page.",
+   "reason": "The reason given contradicts a settled convention. I kept the first half of the reviewer's fix, which gives the real reason, and left out the new teaching point that the acids are in fact ionized. The author can add that if he wants it.",
+   "new": [
+    "(no NaOH or KOH is used, so the products are written as fatty acids, not as sodium or potassium salts)"
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch09-c-F003",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the box and Section 9.2, which says prescription omega-3 lowers triglycerides. An NIH Bookshelf chapter confirms the FDA-approved use of prescription omega-3 products is high triglycerides, and notes some can raise LDL.",
+   "reason": "'Omega-3 oils help', right after 'raise LDL', reads as if they lower LDL. The new wording says what 9.2 says.",
+   "audio": false
+  },
+  {
+   "id": "ch09-c-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the page's own source, MedlinePlus 'Cholesterol Levels: What You Need to Know'. For HDL it says 'Greater than or equal to 60 mg/dL is best' and that levels under 40 (men) or 50 (women) are low. It does not say 'protective' and does not say that higher HDL lowers risk. Checked the NHLBI 2022 news release on the REGARDS study: higher HDL was not associated with lower cardiovascular risk. A niacin trial stopped by NIH and a 2012 Lancet genetics study found that raising HDL did not cut heart attacks. Section 9.6 itself says of HDL 'No one knows for sure'.",
+   "reason": "Same causal wording as in 9.6. 'Linked to lower risk' is accurate. Apply with ch09-b-F027 to F029 so the chapter says one thing.",
+   "audio": false
+  },
+  {
+   "id": "ch09-c-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the page's own source, MedlinePlus 'Cholesterol Levels: What You Need to Know'. For HDL it says 'Greater than or equal to 60 mg/dL is best' and that levels under 40 (men) or 50 (women) are low. It does not say 'protective' and does not say that higher HDL lowers risk. Checked the NHLBI 2022 news release on the REGARDS study: higher HDL was not associated with lower cardiovascular risk. A niacin trial stopped by NIH and a 2012 Lancet genetics study found that raising HDL did not cut heart attacks.",
+   "reason": "This is the print copy of the same answer. It must match the inline answer.",
+   "audio": false
+  },
+  {
+   "id": "ch09-c-F006",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the 33 rows of the Key Terms table. There is no row for hydrolyzable lipid, sphingomyelin, cerebroside, cephalin, thromboxane, leukotriene or fat-soluble vitamin.",
+   "reason": "Which terms go in the Glossary is the author's decision, and the table is built from the Glossary.",
+   "audio": false
+  },
+  {
+   "id": "ch09-c-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Section 9.1 says a trans fatty acid packs and melts 'almost like' a saturated one and gives elaidic acid at about 45 C against stearic acid at 69 C.",
+   "reason": "A 24 degree gap is not 'melts like'. The new wording matches Section 9.1.",
+   "audio": false
+  },
+  {
+   "id": "ch09-c-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as ch09-c-F007: Section 9.1 gives elaidic acid about 45 C and stearic acid 69 C.",
+   "reason": "Same overstatement in Common Mistakes. The new wording matches Section 9.1.",
+   "audio": false
+  },
+  {
+   "id": "ch09-c-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence. The two terms are used in the first paragraph of Section 9.6.",
+   "reason": "'The textbook's' reads as if this page were not the textbook. Naming Section 9.6 is correct.",
+   "audio": false
+  },
+  {
+   "id": "ch09-c-F010",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the page headings: there is no 'Key Idea' heading. Searched all pages: the phrase is only in this guide and the Chapter 8 guide (597141).",
+   "reason": "The phrase is a leftover name for the Chapter Summary paragraphs. The new wording uses the page's own name. The Chapter 8 guide has the same leftover.",
+   "audio": false
+  },
+  {
+   "id": "ch09-c-F011",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence. The same sentence is in all 15 chapter guides. I did not open the map.",
+   "reason": "The instruction names boxes by color only. It is the same in every chapter, so the author should decide the wording once for the whole book.",
+   "audio": false
+  },
+  {
+   "id": "ch09-c-F013",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the alt text in the markup. It carries '3 FA', 'lower mp' and 'TAG reactions'.",
+   "reason": "A screen reader cannot make sense of these short forms. The new alt text spells them out and changes nothing else.",
+   "audio": false
+  },
+  {
+   "id": "ch09-c-F014",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "The first sentence of Section 9.1 defines 'lipid'. Section 9.2 uses the word without defining it. The Key Terms row and the Glossary both point to 9.2.",
+   "reason": "The link is wrong, but the table is built from the Glossary and sorted by section. A hand edit here would leave a 9.1 row in the 9.2 group and would be undone at the next build. Fix it in the Glossary and move the index tag.",
+   "audio": false
+  },
+  {
+   "id": "ch09-c-F015",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the rows. They are grouped by section, 9.1 to 9.6, and A to Z inside each group. The same sentence is in all 15 chapter guides.",
+   "reason": "The terms are in section order, so the sentence is close enough. If it is changed it should be changed in every chapter, not on this page alone.",
+   "audio": false
+  },
+  {
+   "id": "ch09-c-F016",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Example 4. The cortisol picture just above shows three OH groups and two C=O groups, and its alt text says most of the molecule is hydrocarbon.",
+   "reason": "'Nonpolar' sits badly beside a structure with five polar groups. 'Mostly nonpolar (lipid-soluble)' is correct and keeps the answer.",
+   "audio": false
+  },
+  {
+   "id": "ch09-c-F017",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Worked the problem: 22 - 13 = 9, omega-9. With a cis double bond it is erucic acid, which melts near 33 C, above oleic acid. The key is right, but it uses 'cis', which the question does not give.",
+   "reason": "The answer depends on a fact the question leaves out. Adding 'cis' fixes it.",
+   "audio": false
+  },
+  {
+   "id": "ch09-c-F018",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the 11 bullets. Bullets 3 and 10 do make the same point.",
+   "reason": "Saying a common mistake twice is not an error. Deleting a bullet is a style choice.",
+   "audio": false
+  },
+  {
+   "id": "ch09-c-F019",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the alt text in the markup. It says 'a 18-carbon chain'. '18' is read as 'eighteen', so the article should be 'an'.",
+   "reason": "A plain grammar slip that a screen reader says aloud. The same slip is still in alt text on 9.1 (5 times), 9.2 (2) and 9.8 (2), which no finding in my batches covers.",
+   "audio": false
+  },
+  {
+   "id": "ch09-c-F020",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the alt text in the markup. It says 'a 18-carbon chain'. '18' is read as 'eighteen', so the article should be 'an'.",
+   "reason": "Same slip as ch09-c-F019.",
+   "audio": false
+  },
+  {
+   "id": "ch09-c-F021",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the alt text in the markup. It says 'a 18-carbon chain'. '18' is read as 'eighteen', so the article should be 'an'.",
+   "reason": "Same slip as ch09-c-F019.",
+   "audio": false
+  },
+  {
+   "id": "ch09-c-F022",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the alt text in the markup. It says 'a 18-carbon chain'. '18' is read as 'eighteen', so the article should be 'an'.",
+   "reason": "Same slip as ch09-c-F019.",
+   "audio": false
+  }
+ ],
+ "new_findings": [
+  {
+   "id": "v-ch09-1-N001",
+   "severity": "Minor",
+   "category": "ALT",
+   "issue": "The alt text slip 'a 18-carbon chain' (should be 'an 18-carbon chain') is fixed by ch09-c-F019 to F022 only on page 597150. It is also in alt text on 597144 (5 times), 597145 (2 times) and 597151 (2 times). Some of those strings repeat, so each edit needs the image file name in its old string.",
+   "edits": []
+  }
+ ],
+ "not_checked": []
+}

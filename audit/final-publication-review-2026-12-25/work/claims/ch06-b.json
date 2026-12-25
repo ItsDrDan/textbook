@@ -1,0 +1,200 @@
+[
+ {
+  "page": "597113",
+  "section": "6.5",
+  "kind": "claim",
+  "text": "Selma calls itself the 'Raisin Capital of the World'",
+  "source_given": "1. City of Selma, Economic Profile, https://cityofselma.com/departments/economic_development/economic_profile.php, accessed 2026",
+  "status": "sourced",
+  "note": "Motto also confirmed by a web search (Wikipedia, Selma, California). Source page itself not opened."
+ },
+ {
+  "page": "597113",
+  "section": "6.5",
+  "kind": "claim",
+  "text": "California raisins come from Fresno, Madera, Tulare, Kern and Kings Counties; about 1,500 growers; roughly 86% of raisins sold in the US are California raisins",
+  "source_given": "2. M. Schutz, Raisin Administrative Committee, USDA AMS 2024 raisin hearing, Exhibit 7, https://www.ams.usda.gov/sites/default/files/media/2024RaisinHearing_Exhibit7.pdf, pp. 1-2",
+  "status": "sourced",
+  "note": "Not re-checked against the PDF. A web search did not turn up the 86% figure elsewhere."
+ },
+ {
+  "page": "597113",
+  "section": "6.5",
+  "kind": "claim",
+  "text": "Tartaric acid is the main acid in grapes, barely broken down in ripening, stored as a potassium salt; 4 to 8 g/L in juice at harvest; juice pH about 2.9 to 3.8",
+  "source_given": "3. Burbidge et al., Frontiers in Plant Science 12, 2021, https://www.frontiersin.org/articles/10.3389/fpls.2021.643024/full",
+  "status": "sourced",
+  "note": "Not re-checked against the article. 'Stored as a potassium salt' needs 'partly' (see findings)."
+ },
+ {
+  "page": "597113",
+  "section": "6.5",
+  "kind": "claim",
+  "text": "Peaches were Fresno County's eighth crop in 2024, worth about $423 million",
+  "source_given": "7. Fresno County Department of Agriculture, 2024 Annual Crop & Livestock Report, 2025, p. 3 (PDF link on page)",
+  "status": "sourced",
+  "note": "Not re-checked against the PDF. News coverage found by web search lists peaches in the 2024 top ten; 2023 was $365 million, ranked eighth."
+ },
+ {
+  "page": "597113",
+  "section": "6.5",
+  "kind": "claim",
+  "text": "In 2023 Fresno County grew 47% of California's peaches by value",
+  "source_given": "4. CDFA, California Agricultural Statistics Review 2023-2024, 2025, pp. 23 and 27",
+  "status": "sourced",
+  "note": "Not re-checked against the PDF."
+ },
+ {
+  "page": "597113",
+  "section": "6.5",
+  "kind": "claim",
+  "text": "Peach aroma: butyl acetate, hexyl acetate, cis-3-hexenyl acetate found in all eight varieties; gamma-decalactone a top contributor; lactones are the classic peach compounds",
+  "source_given": "5. Wang et al., Horticulturae 9(3):382, 2023, https://doi.org/10.3390/horticulturae9030382; 6. Sánchez et al., PLoS ONE 7(6): e38992, 2012",
+  "status": "sourced",
+  "note": "Not re-checked against the articles; consistent with general flavor chemistry."
+ },
+ {
+  "page": "597113",
+  "section": "6.5",
+  "kind": "claim",
+  "text": "Dental box: composites are methacrylate esters such as bis-GMA cured by blue light; denture bases are PMMA; residual methyl methacrylate causes burning or contact sensitivity; a one-day water soak leaches it out; 37% phosphoric acid etch removes about 10 micrometers of enamel; benzocaine is the ethyl ester of PABA; methyl salicylate flavors mouthwashes",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Chemistry is right. The two clinical statements about residual monomer are stated too absolutely (see findings). Needs one dental materials reference."
+ },
+ {
+  "page": "597113",
+  "section": "6.5",
+  "kind": "claim",
+  "text": "Pentyl acetate smells of pears; ethyl butanoate is pineapple-scented; methyl salicylate is oil of wintergreen",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard flavor facts, consistent with Table 6.6.1 and the lab manual."
+ },
+ {
+  "page": "597113",
+  "section": "6.5",
+  "kind": "credit",
+  "text": "Figure 6.5.1, ball-and-stick models (15.4.jpg)",
+  "source_given": "Caption: 'Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0.'",
+  "status": "credit complete",
+  "note": "Title, authors and license are in the caption; the source link is in the page's adaptation note, not in the caption."
+ },
+ {
+  "page": "597113",
+  "section": "6.5",
+  "kind": "credit",
+  "text": "Ethyl benzoate structure in Table 6.5.1 (Table_15.3.jpg)",
+  "source_given": "Page adaptation note (Ball, Hill and Scott, CC BY-NC-SA 3.0, with link)",
+  "status": "credit complete",
+  "note": "Uncaptioned source image, covered by the page-level note."
+ },
+ {
+  "page": "597113",
+  "section": "6.5",
+  "kind": "credit",
+  "text": "Adapted text (Ball, Hill and Scott 15.5)",
+  "source_given": "'Adapted from 15.5: Esters - Structures and Names in The Basics of General, Organic, and Biological Chemistry (Ball, Hill and Scott), CC BY-NC-SA 3.0 ... This page is licensed CC BY-NC-SA 4.0'",
+  "status": "credit complete",
+  "note": "Authors, source link and license present. The words 'reproduced unchanged' are not accurate (see findings). The page also says its original material is CC BY 4.0 while the page as a whole is CC BY-NC-SA 4.0; this two-license wording is a book-wide choice for the licensing reviewer."
+ },
+ {
+  "page": "597114",
+  "section": "6.6",
+  "kind": "claim",
+  "text": "Table 6.6.1 molar masses, melting points, boiling points and aromas of eleven esters",
+  "source_given": "Only one value is sourced on the page: ethyl butyrate mp −97 °C, PubChem compound 7762 (CRC Handbook value)",
+  "status": "sourced",
+  "note": "I checked every row against standard reference values from memory; all agree within 1 to 2 °C. The −97 °C value was confirmed on PubChem (CRC Handbook, 95th ed.) on 2026-12-25. The other values come from the adapted source text."
+ },
+ {
+  "page": "597114",
+  "section": "6.6",
+  "kind": "claim",
+  "text": "Ethyl acetate is used to decaffeinate coffee, remove nail polish and paint, and dissolve cellulose nitrate for lacquers; high-boiling esters are plasticizers",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "From the adapted source text; all are well known uses."
+ },
+ {
+  "page": "597114",
+  "section": "6.6",
+  "kind": "claim",
+  "text": "Boiling points in the bar chart and text: hexane 69, ethyl acetate 77, 2-pentanone 102, 1-pentanol 138, butanoic acid 163 °C; pentane 36, methyl acetate 57, 1-butanol 117, propanoic acid 141 °C",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "All agree with standard reference values. Molar masses in the chart (86, 88, 86, 88, 88) are right."
+ },
+ {
+  "page": "597114",
+  "section": "6.6",
+  "kind": "claim",
+  "text": "Experiment 6 makes propyl acetate, pentyl acetate, octyl acetate, benzyl acetate and methyl salicylate",
+  "source_given": "Link to the lab manual PDF on the page",
+  "status": "sourced",
+  "note": "Confirmed against the lab manual source (Exp 6 procedure table B.2) in the local lab manual repository."
+ },
+ {
+  "page": "597114",
+  "section": "6.6",
+  "kind": "credit",
+  "text": "Adapted text (Ball, Hill and Scott 15.6)",
+  "source_given": "'Adapted from 15.6: Physical Properties of Esters ... CC BY-NC-SA 3.0. The text was edited for CHEM 3B by Daniel Kwasniewski ... This page is licensed CC BY-NC-SA 4.0'",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597115",
+  "section": "6.7",
+  "kind": "claim",
+  "text": "PET is the most important polyester; used for fibers, bottles, Mylar film (food packaging, emergency blankets, balloons); knitted polyester tubes and PTFE are used for synthetic blood vessels",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "From the adapted source text; well established uses."
+ },
+ {
+  "page": "597115",
+  "section": "6.7",
+  "kind": "claim",
+  "text": "Experiment 6 uses 3 mL of alcohol to 1 mL of acid with phosphoric acid as catalyst; Experiment 10 makes aspirin from salicylic acid and acetic anhydride, tests with FeCl3, and runs TLC against aspirin, acetaminophen, ibuprofen, naproxen and caffeine",
+  "source_given": "Links to the two lab manual PDFs on the page",
+  "status": "sourced",
+  "note": "Confirmed against the lab manual source files (Exp 6 and Exp 10) in the local lab manual repository."
+ },
+ {
+  "page": "597115",
+  "section": "6.7",
+  "kind": "claim",
+  "text": "At equilibrium a Fischer esterification mixture holds large amounts of unreacted acid and alcohol",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Basic chemistry (equilibrium constant near 4 for simple acids and primary alcohols); correct."
+ },
+ {
+  "page": "597115",
+  "section": "6.7",
+  "kind": "credit",
+  "text": "Video 'How to Make Esters through Esterification' (YouTube 2pwJ5G0uOtA)",
+  "source_given": "'Video by Daniel Kwasniewski on the ItsDrDan YouTube channel.'",
+  "status": "credit complete",
+  "note": "Author's own video. The page tells readers to turn on captions; I did not open the video to confirm captions exist."
+ },
+ {
+  "page": "597115",
+  "section": "6.7",
+  "kind": "credit",
+  "text": "Figure 6.7.3, aspirin synthesis (Slide60.png)",
+  "source_given": "Page-bottom line: 'Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.'",
+  "status": "credit complete",
+  "note": "A lecture slide image; taken to be the author's own. No third-party marks visible in the picture."
+ },
+ {
+  "page": "597115",
+  "section": "6.7",
+  "kind": "credit",
+  "text": "Adapted text (Ball, Hill and Scott 15.7)",
+  "source_given": "'Adapted from 15.7: Preparation of Esters ... CC BY-NC-SA 3.0. The text was edited for CHEM 3B by Daniel Kwasniewski (corrections, course conventions and scope, and wording) ... This page is licensed CC BY-NC-SA 4.0'",
+  "status": "credit complete",
+  "note": ""
+ }
+]

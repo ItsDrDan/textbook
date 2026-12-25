@@ -1,0 +1,92 @@
+[
+ {
+  "page": "597060",
+  "section": "1.7",
+  "kind": "credit",
+  "text": "Adapted section text (everything above \"Lecture Connection\")",
+  "source_given": "Adapted from 1.4: Representing organic compounds in Introduction to Organic and Biochemistry (Malik), public domain (link to /Bookshelves/Introductory_Chemistry/Introduction_to_Organic_and_Biochemistry_(Malik)/01:_Bonding_in_organic_compounds/1.04:_Representing_organic_compounds and to https://creativecommons.org/publicdomain/mark/1.0/). Edited for CHEM 3B by Daniel Kwasniewski, Fresno City College.",
+  "status": "credit complete",
+  "note": "Names source section, book, author surname, license and what was changed. The public-domain status of the Malik book was taken from the page; it was not re-checked at the source in this packet. Malik's first name (Muhammad Arif Malik) is not given."
+ },
+ {
+  "page": "597060",
+  "section": "1.7",
+  "kind": "credit",
+  "text": "Figures 1.7.1, 1.7.2 and 1.7.3 (methane views, hexane conformations, 4-ethyloctane)",
+  "source_given": "Each caption ends \"(Figure from Introduction to Organic and Biochemistry (Malik), public domain.)\"",
+  "status": "credit complete",
+  "note": "Source and license are in the caption as the book rule requires; the link is in the adaptation line at the end of the section."
+ },
+ {
+  "page": "597060",
+  "section": "1.7",
+  "kind": "credit",
+  "text": "Images inside Tables 1.7.1 to 1.7.4 (26 ball-and-stick models, skeletal drawings) and the two inline acetone drawings",
+  "source_given": "No per-image credit; covered by the \"Adapted from ... (Malik), public domain\" line",
+  "status": "credit complete",
+  "note": "These are table and inline images, not captioned figures. The three alkyne skeletal drawings (figures/batchGG/p597060-157, -159, -161.svg) are the author's redraws."
+ },
+ {
+  "page": "597060",
+  "section": "1.7",
+  "kind": "credit",
+  "text": "Step figures in Examples 1.7.1 to 1.7.3 (figures/batchFB/steps-butane.png, steps-amine.png, steps-chlorobutane.png)",
+  "source_given": "No per-image credit; inside the adapted section",
+  "status": "credit complete",
+  "note": "Uncaptioned; they follow the layout of the Malik originals with edited text, so the Malik public-domain line covers them."
+ },
+ {
+  "page": "597060",
+  "section": "1.7",
+  "kind": "credit",
+  "text": "Lecture Connection table \"Four ways to draw the same molecule\" (three structure drawings of propan-1-ol)",
+  "source_given": "\"structures drawn by Daniel Kwasniewski with the Bond Voyage! engine; CC BY 4.0\" in the sentence above the table",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597060",
+  "section": "1.7",
+  "kind": "credit",
+  "text": "Figure 1.7.4 (figures/Slide32.png, complete and condensed structural formulas)",
+  "source_given": "No source in the caption; covered by \"Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.\"",
+  "status": "credit complete",
+  "note": "figures/CREDITS.md records that the author confirmed on 2026-11-11 that he drew all Slide*.png lecture-slide figures. The serif label style differs from his other drawings, but nothing on the image points to another source."
+ },
+ {
+  "page": "597060",
+  "section": "1.7",
+  "kind": "credit",
+  "text": "Figure 1.7.5 and the two Practice 1.7 answer drawings (3-methylheptane, cyclopentanol, 2-pentanol, 2-methylbutane SVGs)",
+  "source_given": "Covered by \"Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.\"",
+  "status": "credit complete",
+  "note": "Same drawing style as the author's other structure renders."
+ },
+ {
+  "page": "597060",
+  "section": "1.7",
+  "kind": "credit",
+  "text": "Lecture Connection text",
+  "source_given": "\"Lecture Connection by Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.\"",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597060",
+  "section": "1.7",
+  "kind": "claim",
+  "text": "3-Methylheptane is a component of gasoline (Lecture Connection Example 1)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Low-stakes and consistent with general knowledge (gasoline is rich in branched C7 to C9 alkanes, including methylheptanes). No source needed unless the author wants one."
+ },
+ {
+  "page": "597060",
+  "section": "1.7",
+  "kind": "claim",
+  "text": "The name \"isopropane\" seen online is an error; CH3CH(CH3)CH3 is 2-methylpropane (isobutane)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct by IUPAC naming: a three-carbon alkane cannot be branched, so \"isopropane\" names nothing. No source needed."
+ }
+]

@@ -1,0 +1,17 @@
+{
+ "packet": "ch10-d",
+ "pages_reviewed": [
+  "597165",
+  "597240"
+ ],
+ "images_viewed": 49,
+ "images_total": 49,
+ "assessment_items": 131,
+ "not_reviewed": [
+  "The questions served inside the three Try It iframes (random draws from the question bank) were not solved here; they belong to the bank packets. I checked only that the ids exist, which sections they come from, and that the set descriptions fit.",
+  "The eight embedded games were not played. I checked that each URL loads (HTTP 200) and that the mode, topic and planet names quoted on the page exist in the live game code.",
+  "The ADAPT assignment was not opened (login needed)."
+ ],
+ "limits": "The raw HTML saved for page 597240 does not contain the 'Review Games' section (Carbon Cosmos!, Trail Mixture!, Periodic Pursuit! cards) that the rendered review text shows, so its heading level and markup could not be checked and no exact old/new strings are given for it. Every answer on page 597165 appears twice in the raw HTML (the tap-to-open answer and the print answer key), so each text fix to an answer carries two strings: 'old'/'new' for the inline copy and 'old_printkey'/'new_printkey' for the print key copy (two findings also carry 'old_2'/'new_2' for a second place). Each of these strings was counted and occurs exactly once. The 49 image markers are 26 different files; each file was opened once. Reference values and clinical statements were checked against my own knowledge and the sources cited in the chapter's sections, not re-fetched from the web.",
+ "summary": "Page 10.12 holds 81 problems, a 3-question case set, a find-the-error item and 6 cumulative problems (128 assessed parts). I solved every part before reading the key. No answer key is wrong and no Critical finding was made. Two answers are partly correct: 10.62 treats hair keratin as fully denatured at 90 °C like a small enzyme, and 10.65(c) says 'the valines pack together'. One answer is ambiguous: 10.68(b) keys the collagen triple helix as secondary structure without the 'some textbooks say quaternary' note that Section 10.7 gives. The one Major finding is accessibility: the alt text of question figure 10.2 (Problem 10.77) names the alpha carbon, the side chain and 'an amide', which answers part (a) and hints at (b) and (c). The alt text of question figure 10.1 (Problem 10.60) has the same problem to a lesser degree (Moderate). All 23 structure figures are chemically correct and match their captions. The rest are Minor: an absolute health statement ('any protein drug'), 'hair relaxer' without naming thioglycolate, two chapter tags that do not match their answers, a table caption that points the wrong way, notation and wording consistency, and bare-number link text. Page 10.13: all links load and the game mode names are right. Minor items: one Try It description is narrower than the set it draws, a bank item gives Asp pI 2.8 while the book says 3.0, two links share the same text, and the credit line does not state the games' license. No equity problems found: the sickle cell items do not tie the disease to race, and the clinical items use person-first wording. No source is cited on page 10.12 for its clinical values; all were found accurate and most are sourced in the chapter's sections."
+}

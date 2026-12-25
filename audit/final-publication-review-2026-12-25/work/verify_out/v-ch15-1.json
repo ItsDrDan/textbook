@@ -1,0 +1,693 @@
+{
+ "batch": "v-ch15-1",
+ "results": [
+  {
+   "id": "ch15-a-F001",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the rendered chapter page text (review_v3/ch15/597053.txt): the blurb under 15.1 says the page 'recommends omega-3 fatty acids for better LDL and HDL balance'. Read Section 15.1 (597211): it says twice that omega-3 fatty acids mainly lower triglycerides, and it never recommends them for LDL and HDL. Searched pages/live/597053.html and 597211.html: the blurb text is not in either body, so it comes from a page property that is not in this snapshot.",
+   "reason": "The blurb is wrong and reads as health advice. It is not in the page HTML, so there is no edit to apply here. The summary field of page 597211 has to be replaced on LibreTexts. The reviewer's proposed sentence is accurate and matches the section.",
+   "audio": false
+  },
+  {
+   "id": "ch15-a-F002",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read each blurb in the rendered chapter page against its section. 15.3 blurb describes beta-oxidation, CO2 and ketone bodies, but page 597207 covers only activation and the carnitine shuttle. 15.7 blurb says 'pepsin activates specific peptide linkages' (pepsin hydrolyzes them). 15.10 blurb says 'oxidative amination' (should be oxidative deamination). 15.8 blurb ends with a sentence on exercise physiologists. 15.4 blurb is not a clean sentence. None of this text is in the raw HTML of 597053.",
+   "reason": "All five problems are real. The blurbs are stored as summary fields of the subpages, not in page HTML, so there is nothing to apply from this file. The author should approve one plain sentence per section and set the summary fields on LibreTexts.",
+   "audio": false
+  },
+  {
+   "id": "ch15-a-F003",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened pages/live/597053.html: questions are in an ordered list (1 to 3) and the key says (a), (b), (c). Then searched all chapter pages: all 15 chapter pages use the same pattern, 'Your Route Through Chapter N (a)/(b)/(c)', with numbered questions (checked 597039, 597051, 597052).",
+   "reason": "The mismatch is real but it is the same on every chapter page, and the key labels are built by a tool. Changing Chapter 15 alone would make it differ from the other 14 chapters. Fix all 15 at once in the key builder, or leave it.",
+   "audio": false
+  },
+  {
+   "id": "ch15-a-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Chemistry check: cysteine and methionine contain sulfur, and carbohydrates and fats contain only C, H and O, so sulfur is a second defensible answer. Nitrogen is in every amino acid. The old string occurs once in 597053.html. The keyed answer (Nitrogen) and its print copy stay correct.",
+   "reason": "One added word ('every') removes the second answer. Nothing else changes.",
+   "audio": false
+  },
+  {
+   "id": "ch15-a-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the page: the first paragraph says chylomicrons carry lipids 'into the blood and eventually to the liver', while the Professor Tip, Figure 15.1.2 part 3 and 'Delivery and storage' say lipoprotein lipase unloads them at muscle and adipose tissue. MSD Manual Professional, Overview of Lipid Metabolism (fetched 2026-12-25): lipoprotein lipase converts about 90% of chylomicron triglyceride to fatty acids and glycerol, taken up by adipose and muscle cells; the cholesterol-rich remnants return to the liver.",
+   "reason": "The current sentence hides the main job of chylomicrons and disagrees with the rest of the page. The new wording is correct, matches the page's own Professor Tip, and reads cleanly in the paragraph.",
+   "audio": true
+  },
+  {
+   "id": "ch15-a-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "MSD Manual Professional, Overview of Lipid Metabolism (fetched 2026-12-25): the liver exports VLDL triglycerides 'derived from plasma free fatty acids and chylomicron remnants'. Human tracer studies (Donnelly et al., J Clin Invest 2005 and J Lipid Res 2006, found by search) show plasma fatty acids are the largest source of VLDL fat and newly made fat is a small share (about 3% in healthy controls). So 'mostly from excess carbohydrate' is not true for people.",
+   "reason": "The word 'mostly' is factually wrong. The replacement keeps excess carbohydrate in the sentence and adds the main source, so it does not break the lecture's story. The similar phrase in Section 15.2 ('fat the liver has made from excess carbohydrate') has no 'mostly' and is left for the author.",
+   "audio": true
+  },
+  {
+   "id": "ch15-a-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "MSD Manual Professional, Overview of Lipid Metabolism (fetched 2026-12-25): 'IDL are cholesterol-rich VLDL remnants that are either cleared by the liver or metabolized by hepatic lipase into LDL.' The VLDL bullet just above on the page already says VLDL becomes IDL as triglyceride is removed. The current bullet calls IDL a carrier 'from the tissues to the liver', which is not what IDL is.",
+   "reason": "The replacement says the same thing as the MSD Manual in plain words and agrees with the VLDL bullet. HTML is unchanged around it.",
+   "audio": true
+  },
+  {
+   "id": "ch15-a-F009",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "MSD Manual Professional, Overview of Lipid Metabolism (fetched 2026-12-25): plaque forms when macrophages under the artery lining take up LDL and become foam cells; it does not form from cholesterol released inside ordinary cells. The page's own Note box says 'when there is too much LDL, cholesterol can build up in artery walls'. So the last clause of the bullet is wrong. The first sentence ('are comprised of', 'over 50 percent') is only style and the figure is close to right, so I left it as it is.",
+   "reason": "Real problem, but the reviewer rewrote both sentences and changed 'over 50 percent' to 'about half', which is not needed. My text keeps the first sentence word for word and changes only the plaque clause, using the wording of the Note box.",
+   "new": [
+    "LDLs are comprised of very small amounts of triglycerides, and house over 50 percent cholesterol and cholesterol esters. Once inside the cell, the LDL is taken apart and its cholesterol is released and used for membrane formation and steroid synthesis. When there is too much LDL in the blood, it can enter artery walls and help form plaques."
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch15-a-F010",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "MSD Manual Professional, Overview of Lipid Metabolism (fetched 2026-12-25): HDL obtains cholesterol from peripheral tissues and other lipoproteins and carries it to the liver. The current bullet says HDL carries cholesterol 'out of the bloodstream and into the liver'. That is incomplete but not false. Bank item fb-3B-2045 keys 'HDL carries cholesterol back to the liver', which the bullet supports.",
+   "reason": "The current wording is correct enough and the Professor Tip says this detail is not assessed. This is a wording preference.",
+   "audio": false
+  },
+  {
+   "id": "ch15-a-F011",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the page: bullet 1 says micelles 'carry them to the intestinal cell', the Figure 15.1.2 caption says 'micelles deliver the pieces to the intestinal cell', and the part 2 alt text says the fatty acids and the monoacylglycerol cross into the cell. The 'Repackaging' bullet says the micelles themselves pass through the membranes. Standard physiology: micelles do not cross; their contents do, and bile salts stay in the gut to be reabsorbed later.",
+   "reason": "A false statement that the page contradicts. The new sentences are correct and lead cleanly into 'Inside, the fatty acids recombine'.",
+   "audio": true
+  },
+  {
+   "id": "ch15-a-F012",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "The first sentence overstates one cause: VLDL fat comes mainly from plasma fatty acids (MSD Manual Professional, Overview of Lipid Metabolism (fetched 2026-12-25)), and newly made fat from carbohydrate is a small share in most people. Low insulin lowers lipoprotein lipase activity; 'switched off' is too strong. I did not check the reviewer's new list of causes at the source.",
+   "reason": "Real, but the replacement adds a list of clinical causes that would need a source, in a box about lipid panels and diabetes. The author should choose the wording. A smaller option: change 'often mean' to 'can mean' and 'switched off' to 'less active'.",
+   "audio": true
+  },
+  {
+   "id": "ch15-a-F013",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence in the Nursing box. It is loose (high LDL is itself a kind of hyperlipidemia) but it states nothing false, and a student would not get a question wrong from it.",
+   "reason": "Wording preference. The current sentence is clear enough.",
+   "audio": false
+  },
+  {
+   "id": "ch15-a-F014",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "The current sentence is true as an association. I did not re-check the trial evidence the reviewer cites for HDL-raising medicines.",
+   "reason": "Nothing on the page is wrong. The reviewer wants to add a new clinical claim about treatment. Whether to add it, and with which source, is the author's choice.",
+   "audio": true
+  },
+  {
+   "id": "ch15-a-F015",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Compared the second objective with the Lecture Connection ('not a list to memorize for the exam') and the Professor Tip ('density ranges, IDL ... are not assessed'). They do not match.",
+   "reason": "Rewriting a learning objective changes what is taught and tested. The author decides.",
+   "audio": true
+  },
+  {
+   "id": "ch15-a-F016",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Checked Chapter 9: page 597145 teaches 'Triacylglycerols (triglycerides)' and 597149 calls triglycerides 'the lab name for triacylglycerols', so the term is not new here. Checked the other sections of Chapter 15: each one puts the adapted text first and the Lecture Connection after it, so the page order is the book's design.",
+   "reason": "The proposed gloss is not needed, and reordering the page is a layout preference, not an error.",
+   "audio": false
+  },
+  {
+   "id": "ch15-a-F017",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence in the raw HTML. 'fasting' hangs loose between commas and 'stored adipose tissue' is not what is mobilized (the fat is). The new sentence says the same thing correctly. Old string occurs once.",
+   "reason": "A broken sentence. The fix is small and changes no science. The recording already says it in other words, so it does not need to change.",
+   "audio": false
+  },
+  {
+   "id": "ch15-a-F018",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched the whole book: 'monoglycerides' appears only in this Summary bullet and once on page 597191. The page, the figure and bank item fb-3B-2371 all say 'monoacylglycerol'.",
+   "reason": "The Summary uses a name the page never taught for a tested term. One word fixes it.",
+   "audio": true
+  },
+  {
+   "id": "ch15-a-F022",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched the literature: Gravholt et al. 2001 (microdialysis) and a 1991 clamp study found little or no effect of physiological glucagon on human adipose lipolysis; a 2019 Frontiers review says glucagon receptors on human fat cells have not been shown. One older test-tube study found an effect. So the reviewer's point is supported for people, but not fully settled.",
+   "reason": "The glucagon step is the classic textbook account and is in the objectives, the table, Figure 15.2.2, the exercises and bank item fb-3B-2044. Adding a caveat changes what is taught. The author decides.",
+   "audio": true
+  },
+  {
+   "id": "ch15-a-F023",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "From the literature I know (Zimmermann et al., Science 2004): adipose triglyceride lipase removes the first fatty acid, hormone-sensitive lipase the second, monoacylglycerol lipase the third. I did not fetch the paper again. The page's third figure caption already says 'lipases'.",
+   "reason": "True, but 'hormone-sensitive lipase does it all' is the simplified model used across the section, the Summary, Exercise 4 and Section 15.1. Changing one sentence would leave the others. How far to simplify is the author's call.",
+   "audio": true
+  },
+  {
+   "id": "ch15-a-F024",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Rothman et al., Science 1991 (abstract found by search): liver glycogen breakdown still supplied about a third of glucose output over the first 22 hours of a fast, so it is not 'largely gone' overnight. A 13C MRS abstract found 77% left after 12 h and 50% after 24 h. StatPearls gives about 24 hours for depletion. Then checked the rest of the book: 597195 and 597197 say liver glycogen 'is largely used up within about 12 to 24 hours' and 597196 says it 'is gone after about 24 hours of starvation'.",
+   "reason": "The cell is wrong and also disagrees with Chapter 13. But the reviewer's 'a day or two' would disagree with Chapter 13 too. My text uses the book's own phrase from Sections 13.x so the book says one thing everywhere.",
+   "new": [
+    "Hours; liver glycogen is largely used up within about 12 to 24 hours of fasting"
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch15-a-F025",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Chemistry check: glycerol 3-phosphate has two free OH groups; the third oxygen carries the phosphate. So three acyl groups cannot go on before the phosphate comes off. The real order is two acyl groups, phosphate removed, then the third acyl group. Figure 15.2.1 part 2 shows only the net change, so it still agrees.",
+   "reason": "The step as written cannot happen. The new wording is correct and no longer than it needs to be.",
+   "audio": true
+  },
+  {
+   "id": "ch15-a-F026",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Tracer studies found by search (Donnelly 2006) put newly made fat at a few percent of VLDL fat in healthy people, so the tip overstates the pathway. The tip does say 'extra glucose', so it is not flatly wrong.",
+   "reason": "This is how the book talks about sugar and body weight, and the tip is the lecture's own story. The added sentences bring new claims. The author decides.",
+   "audio": true
+  },
+  {
+   "id": "ch15-a-F027",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": false,
+   "severity": "Minor",
+   "check": "Read the exercise and its answer. The question says 'can still increase body fat' and the answer starts with 'Extra glucose', so neither is false. The condition (more calories than the body uses) is implied but not stated.",
+   "reason": "The question is not wrong, so this is not a key error. Adding the condition is a sensible choice about how the book talks about body weight, and that is the author's call.",
+   "audio": true
+  },
+  {
+   "id": "ch15-a-F028",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": false,
+   "severity": "Minor",
+   "check": "Recomputed: 7,700 kcal / 500 kcal per day = 15.4 days, so 'roughly 1 kg every two weeks' is right arithmetic for a deficit that is truly sustained. I did not re-check the weight-loss papers the reviewer cites.",
+   "reason": "The sentence is correct as written. The added caveat is a new claim about real weight loss. Wording on body weight is the author's decision.",
+   "audio": true
+  },
+  {
+   "id": "ch15-a-F029",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Recomputed: 870 g x 9 kcal/g = 7,830 kcal, which rounds to 7,800, not 7,700. And 3,500 kcal/lb x 2.2046 lb/kg = 7,716 kcal/kg. So 7,700 is a separate figure, not a rounding of this answer.",
+   "reason": "Real but small. The reviewer's text drops 'dietitians' and adds a new statement about where 7,700 comes from. My text changes only 'commonly rounded to' to 'close to' and keeps the rest.",
+   "new": [
+    "(close to the 7,700 kcal that dietitians use for &quot;one kilogram of body fat&quot;)"
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch15-a-F030",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence. It is true as energy accounting. CDC and NIDDK pages (found by search) describe obesity as having many causes; I did not fetch the WHO page the reviewer quotes.",
+   "reason": "The current sentence is not factually wrong. How the book describes obesity is the author's decision.",
+   "audio": true
+  },
+  {
+   "id": "ch15-a-F031",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched the CDC page on diabetic ketoacidosis: 'Go to the emergency room or call 911 right away if ... Your breath smells fruity.' The chapter opener says the same ('get care right away'), and the Dental Hygiene box in Section 15.5 says fruity breath with thirst, frequent urination, deep breathing or confusion 'needs urgent referral'. The 15.2 box only says a referral for a blood glucose test is appropriate.",
+   "reason": "The current sentence is not false, but it is weaker than the CDC and than the book's own Section 15.5. This is safety wording about diabetes for dental hygiene students, so the author should set it. Suggested: 'A prompt referral for a blood glucose test is appropriate, and fruity breath with thirst, frequent urination, deep breathing or confusion needs urgent care (Section 15.5).' I recommend he does change it.",
+   "audio": true
+  },
+  {
+   "id": "ch15-a-F032",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read Example 3 and the Nursing box. The example asks the student to explain the findings 'using this section', and the fat-loss explanation it gives is correct. The Nursing box on the same page already adds the loss of glucose and water in the urine.",
+   "reason": "The solution is correct for what it asks. The extra clause is an addition, not a correction.",
+   "audio": false
+  },
+  {
+   "id": "ch15-a-F033",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Checked Section 15.4 (597209): it teaches 'Activation of fatty acids' under the heading 'beta-Oxidation of fatty acids', and Section 15.1 has already pointed students to beta-oxidation in Section 15.4. So 'exactly as in beta-oxidation' agrees with how the book presents it.",
+   "reason": "Not an error. A forward pointer would be nice to have but the sentence is correct as the book uses the term.",
+   "audio": false
+  },
+  {
+   "id": "ch15-a-F034",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the bullet: 'this acetyl CoA' points to nothing, because acetyl CoA has not been named in the section's own text before this sentence. The sentence before it names beta-oxidation, so 'the acetyl CoA from beta-oxidation' is correct and clear.",
+   "reason": "A dangling reference. The fix is five words and adds no new claim. The recording already says it clearly, so it does not need to change.",
+   "audio": false
+  },
+  {
+   "id": "ch15-a-F035",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Recomputed: 100,000 kcal / 4 kcal/g = 25 kg glycogen; with 2 g water per gram that is 75 kg, with 3 g it is 100 kg. So 75 kg is the low end of the stated range. But the sentence before it says fat stores 'roughly six to seven times more energy' gram for gram, and 75 kg against 12 kg is 6.3 times, which fits. 100 kg against 12 kg is 8.3 times, which would not fit.",
+   "reason": "'About 75 kg' is a fair round figure and agrees with the 'six to seven times' line beside it. Changing it to a range would create a new mismatch with that line.",
+   "audio": false
+  },
+  {
+   "id": "ch15-a-F036",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the regulation table on the same page: in the fasted state lipoprotein lipase is 'Decreased in adipose tissue (increased in heart and muscle)' while hormone-sensitive lipase is on. So the Check sentence is only true inside adipose tissue.",
+   "reason": "Three added words make the Check agree with the table on the same page.",
+   "audio": true
+  },
+  {
+   "id": "ch15-a-F038",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Listed every figcaption on the Chapter 15 section pages. Many small structure figures are captioned without a number by design (for example 'Activation, part 1', 'The same turn with structures', 'How the liver makes ketone bodies', 'The first turn with structures').",
+   "reason": "Leaving the extra structure figure unnumbered is the book's pattern. Numbering this one alone would make it the odd one out.",
+   "audio": false
+  },
+  {
+   "id": "ch15-a-F040",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Search excerpt of GeneReviews, Carnitine Palmitoyltransferase II Deficiency: the mainstay is a high-carbohydrate diet 'with restriction of long-chain dietary fat', and attacks are triggered by fasting or illness. So 'not the fat itself' is not right for these patients. I could not open the full GeneReviews page (the site blocked automated access), and I did not check the carnitine supplement dose.",
+   "reason": "The last clause tells students dietary fat is not a concern, which is wrong for carnitine shuttle defects. The reviewer's sentence adds two new clinical claims. My text only removes the wrong clause and keeps the point the box already made (these patients must not fast).",
+   "new": [
+    "A nurse who knows where the shuttle sits can explain why these patients must not skip meals."
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch15-a-F041",
+   "verdict": "AUTHOR",
+   "valid": "could not check",
+   "severity_ok": true,
+   "check": "I did not check the tube-feeding review the reviewer cites. From general knowledge, medium-chain triglycerides are absorbed without bile salts or chylomicrons, which is the usual reason for their use in malabsorption.",
+   "reason": "Plausibly right, but the new sentence brings two clinical claims with no source on the page. The author should decide the wording or drop 'tube-feeding' from the sentence.",
+   "audio": true
+  },
+  {
+   "id": "ch15-a-F042",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the location: StatPearls and a PMC review (found by search) put carnitine acyltransferase I on the outer mitochondrial membrane; acyl-carnitine then crosses the inner membrane and the second enzyme sits on the matrix side. So the acyl CoA does not travel to the inner membrane and combine with carnitine there. The page's Lecture Connection says acyl CoA cannot pass the inner membrane and the first transfer is 'on the outside'.",
+   "reason": "The adapted sentence is out of date and the new one matches the Lecture Connection on the same page. It also gives the reason a carrier is needed. HTML after it is untouched.",
+   "audio": true
+  },
+  {
+   "id": "ch15-a-F043",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence: '... derivative of coenzyme A called fatty acyl-coenzyme A (CoA)'. The bracket sits right after the words 'coenzyme A' and introduces the short form that the next sentence uses ('acyl-CoA synthetase').",
+   "reason": "The abbreviation is in a normal place. This is a style preference.",
+   "audio": false
+  },
+  {
+   "id": "ch15-a-F044",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read page 597207: one image (activation). The shuttle is described only in words, in one long sentence, and Practice 15.3 b asks students to order its steps.",
+   "reason": "A shuttle figure would help, but it needs a new drawing. The author decides whether to add one.",
+   "audio": false
+  },
+  {
+   "id": "ch15-a-F048",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence. It is wordy but true. The proposed replacement makes a different claim (products pass 'straight to the next' pathway) that the source sentence did not make.",
+   "reason": "Style only, and the new sentence changes the meaning.",
+   "audio": false
+  },
+  {
+   "id": "ch15-b-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the raw HTML: '(\\((0.5\\times{n}-1)\\times{14}))~\\ce{ATP}\\)' has two opening and three closing parentheses. The new string renders as ((0.5 x n - 1) x 14) ATP, balanced, in the same form as the full formula two lines below. Checked the numbers stay right: (n/2 - 1) x 14 + 10 - 2 = 7n - 6, giving 106 for palmitate and 120 for stearate.",
+   "reason": "A typo in a formula. The fix keeps the MathJax delimiters paired.",
+   "audio": false
+  },
+  {
+   "id": "ch15-b-F002",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the raw HTML heading for Reaction 1: it has a stray space and hyphen. Checked that no page in the book links to the heading anchor (searched all pages for 'Reaction_'). The h3 tags are kept.",
+   "reason": "A leftover dash from the source. A colon reads correctly and the name of the reaction type is unchanged.",
+   "audio": false
+  },
+  {
+   "id": "ch15-b-F003",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the raw HTML heading for Reaction 2: it has a stray space and hyphen. Checked that no page in the book links to the heading anchor (searched all pages for 'Reaction_'). The h3 tags are kept.",
+   "reason": "A leftover dash from the source. A colon reads correctly and the name of the reaction type is unchanged.",
+   "audio": false
+  },
+  {
+   "id": "ch15-b-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the raw HTML heading for Reaction 3: it has a stray space and hyphen. Checked that no page in the book links to the heading anchor (searched all pages for 'Reaction_'). The h3 tags are kept.",
+   "reason": "A leftover dash from the source. A colon reads correctly and the name of the reaction type is unchanged.",
+   "audio": false
+  },
+  {
+   "id": "ch15-b-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the raw HTML heading for Reaction 4: it has a stray space and hyphen. Checked that no page in the book links to the heading anchor (searched all pages for 'Reaction_'). The h3 tags are kept.",
+   "reason": "A leftover dash from the source. A colon reads correctly and the name of the reaction type is unchanged.",
+   "audio": false
+  },
+  {
+   "id": "ch15-b-F006",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the objectives box: the second objective carries the note '(obesity and BMI are background; ketone bodies are in Section 15.5)'. It is the only objective in the book with such a note (searched all pages). The Professor Tip repeats it.",
+   "reason": "The note looks deliberate, and changing a learning objective is the author's call. He can keep it or move it out of the objective.",
+   "audio": true
+  },
+  {
+   "id": "ch15-b-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the figure above the equation (activation-1.svg): pyrophosphate is drawn with four negative charges. P2O7(4-) + H2O -> 2 HPO4(2-) balances in atoms and charge with no H+. Two H+ appear only if phosphate is written as PO4(3-), which is not its form at body pH. Section 15.3 writes the same step as 'hydrolyzed to two phosphates' with no H+.",
+   "reason": "The 2 H+ cannot be accounted for by a student and does not match the figure. Dropping it gives the standard form. The MathJax stays well formed.",
+   "audio": false
+  },
+  {
+   "id": "ch15-b-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the paragraph and the two figures under it: step 2 is glycerol 3-phosphate to dihydroxyacetone phosphate (glycerol 3-phosphate dehydrogenase). The text says the secondary alcohol 'of glycerol' is oxidized.",
+   "reason": "The substrate named is the wrong one for this step. The fix names the right one and changes nothing else.",
+   "audio": false
+  },
+  {
+   "id": "ch15-b-F010",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted against Figure 15.4.3 on the same page: C1 is the thioester (carbonyl) carbon, C2 is alpha, C3 is beta. 'The second carbon from the carboxyl end' can be read as C2, which is the alpha carbon.",
+   "reason": "This is the definition of the key term of the section and it allows a wrong reading. 'After the carbonyl carbon' matches the figure.",
+   "audio": false
+  },
+  {
+   "id": "ch15-b-F011",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read Section 15.3 (597207): the Lecture Connection there says 'The lecture treats fatty acid breakdown as three stages ... Stages 1 and 2 are here; the four reactions of stage 3 ... are in Section 15.4.' So 'stage 3' here is the lecture's own term and matches 15.3. The next sentence explains that all three belong to Stage II of catabolism.",
+   "reason": "Changing it to 'third part' would break the match with Section 15.3, and the page already explains the two uses of the word.",
+   "audio": false
+  },
+  {
+   "id": "ch15-b-F012",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence in the Fat and obesity box. It is adapted source text. It is not false, but it gives no other cause. I did not fetch the NIDDK page the reviewer names.",
+   "reason": "How the book talks about obesity is the author's decision. The proposed sentence also adds new claims.",
+   "audio": true
+  },
+  {
+   "id": "ch15-b-F013",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "CDC (found by search): BMI 'is a screening measure and is not intended to diagnose disease or illness' and 'does not distinguish between fat, muscle, and bone mass'. So the reviewer's added sentence is accurate.",
+   "reason": "The current text is not false, and the box is marked as background. Adding a caveat about BMI is wording on body weight, so the author decides. The proposed sentence is safe if he wants it.",
+   "audio": true
+  },
+  {
+   "id": "ch15-b-F014",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "CDC adult BMI categories (found by search) are underweight, healthy weight, overweight and obesity. The text and the labels in Figure 15.4.2 say 'normal' and 'obese'.",
+   "reason": "A wording choice on body weight that also needs the figure labels redrawn to match. The author decides.",
+   "audio": true
+  },
+  {
+   "id": "ch15-b-F015",
+   "verdict": "AUTHOR",
+   "valid": "could not check",
+   "severity_ok": true,
+   "check": "Read the leptin paragraph: no source, and the last sentence is vague. I did not check the leptin resistance statement at a source.",
+   "reason": "The replacement adds a new claim that needs a source. The author decides.",
+   "audio": true
+  },
+  {
+   "id": "ch15-b-F017",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the step 2 image: 'enoyl CoA hydratase' is printed under the arrow, and the product shows CH2 on the alpha carbon and HO-C-H on the beta carbon. The paragraph above the image does not name the enzyme. The old alt text occurs once (the aria-label next to it is a shortened copy and is not touched).",
+   "reason": "The picture shows the enzyme name and the alt text leaves it out. The new alt text is accurate to the picture.",
+   "audio": false
+  },
+  {
+   "id": "ch15-b-F018",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the step 3 image: 'beta-hydroxyacyl CoA dehydrogenase' is under the arrow and 'NAD+ -> NADH + H+' is above it. The paragraph above names NAD+ but not the enzyme.",
+   "reason": "The new alt text adds only what the picture prints.",
+   "audio": false
+  },
+  {
+   "id": "ch15-b-F019",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the step 4 image: 'thiolase' is printed under the arrow. The paragraph above does not name it.",
+   "reason": "The new alt text adds only what the picture prints.",
+   "audio": false
+  },
+  {
+   "id": "ch15-b-F022",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Compared the one objective with the page: the ketogenesis table, the ketosis and ketoacidosis tip, the anion gap example and the Summary are not covered by it.",
+   "reason": "Adding learning objectives is the author's decision.",
+   "audio": true
+  },
+  {
+   "id": "ch15-b-F023",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "MSD Manual Professional, Diabetic Ketoacidosis (fetched): 'Hyperglycemia causes an osmotic diuresis with significant fluid and electrolyte loss' and 'Urinary excretion of ketones obligates additional losses of sodium and potassium.' The Nursing box on the same page says 'glucose and ketone bodies pull water into the urine'. The main text gives a different reason (the kidneys eliminate water to get rid of acids).",
+   "reason": "The mechanism in the main text is wrong and the page gives two different reasons. The new clause matches the Nursing box and the MSD Manual.",
+   "audio": true
+  },
+  {
+   "id": "ch15-b-F024",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched the CDC page: 'Sometimes DKA is the first noticeable sign of diabetes in people who haven't yet been diagnosed.' MSD Manual: DKA is the first sign of type 1 diabetes in about one third of patients. I did not find a source for 'often because insulin is hard to get or afford' in what I opened.",
+   "reason": "The current list is not wrong. Adding new triggers, a cost statement and a changed citation is wording about diabetes that the author should approve. The 'first sign' part is confirmed and could be added with source 1 alone.",
+   "audio": true
+  },
+  {
+   "id": "ch15-b-F026",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Balanced the step: acetoacetyl CoA + acetyl CoA + H2O -> HMG-CoA + CoA-SH (two thioesters go in, HMG-CoA keeps one). The figure's alt text for step 2a says 'CoA-SH leaves'. The table row leaves it out.",
+   "reason": "The row does not balance and disagrees with the figure. The fix adds the missing product and keeps the td tags and entities.",
+   "audio": false
+  },
+  {
+   "id": "ch15-b-F027",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched both sources cited under the example. MSD Manual, Acid-Base Disorders: 'the typical anion gap is ... 12 mEq/L', and 'normal, 10 to 12' in its worked case. MSD Manual, Diabetic Ketoacidosis: 'Anion gap > 10 to 12 mEq/L'. So the current sentence repeats its sources. The reviewer's '8 to 12' and 'above 12' are not what these two pages say.",
+   "reason": "The sentence does blur normal and raised values, so the problem is real. But it matches its cited sources, and the proposed numbers do not, so they cannot go in under those citations. If the author wants a cleaner line he must pick the numbers and the source.",
+   "audio": true
+  },
+  {
+   "id": "ch15-b-F028",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the image: three line structures, drawn as the neutral acids, labeled acetoacetate, beta-hydroxybutyrate and acetone. Checked each formula in the new alt text against the drawing: CH3-C(=O)-CH2-COOH, CH3-CH(OH)-CH2-COOH, CH3-C(=O)-CH3. All correct. The caption already states which is a keto acid, a hydroxy acid and a ketone, so the alt text gives nothing away.",
+   "reason": "The current alt text names the molecules but not the structures, which are the point of the figure.",
+   "audio": false
+  },
+  {
+   "id": "ch15-b-F029",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the raw HTML: the Lecture Connection is an h2 on the same page, and it says 'The section above tells the story; this page turns it into the table'.",
+   "reason": "A leftover from when this was a separate page. One word fixes it. The recording does not read this sentence.",
+   "audio": false
+  },
+  {
+   "id": "ch15-b-F030",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the Nursing box, the Dental Hygiene box and the bullets: none has a citation, while the main text, the Valley Connection and the example do.",
+   "reason": "Real gap. Which sources to cite is the author's choice.",
+   "audio": false
+  },
+  {
+   "id": "ch15-b-F031",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Searched the lecture slide text (Chapter 23 slides): steps 2 and 4 of fatty acid synthesis are titled 'Hydrogenation'. The Chapter Guide (597218) and Practice Problem 15.63 (597219) also say 'hydrogenation (reduction)' for these steps. In this table the word mirrors 'dehydrogenation' in the next column.",
+   "reason": "The reviewer's claim that the book keeps 'hydrogenation' for H2 with a metal is not right. It is the lecture's word for these steps, so changing it here would go against the author's usage.",
+   "audio": false
+  },
+  {
+   "id": "ch15-b-F032",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched the page: 'D-configuration' appears only in this tip, and the list has no 'and' before its last item. Chemistry check: fatty acid synthesis makes the D-3-hydroxyacyl intermediate and beta-oxidation the L form (Section 15.4 says L), so naming it the '3-hydroxy intermediate' is correct.",
+   "reason": "Real: the tip sets aside something the page never names, and the list is not grammatical. The reviewer's bracket about beta-oxidation adds teaching that a 'background' list does not need. My text names the intermediate and adds 'and' only.",
+   "new": [
+    "the D-configuration of the 3-hydroxy intermediate, elongases and desaturases are background"
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch15-b-F033",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the paragraph under 'Desaturation of Fatty Acids'. 'Desaturated fatty acids' means the fatty acids that desaturases make, which is correct in this paragraph.",
+   "reason": "A synonym, not an error.",
+   "audio": false
+  },
+  {
+   "id": "ch15-b-F034",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence. It is clumsy but its meaning is clear and correct.",
+   "reason": "Style only.",
+   "audio": false
+  },
+  {
+   "id": "ch15-b-F035",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Compared the one objective with the page: the amino acid pool, nitrogen balance, zymogens and enzyme specificity are taught and practiced but are not in the objective.",
+   "reason": "Adding learning objectives is the author's decision.",
+   "audio": true
+  },
+  {
+   "id": "ch15-b-F036",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the page: the Summary says 'most are secreted as inactive zymogens' and Figure 15.7.2 shows inactive forms only for pepsin, trypsin, chymotrypsin and carboxypeptidase. Aminopeptidase, which is in the tip's list, is an intestinal enzyme that is not made as a zymogen. The tip says all of them are.",
+   "reason": "The tip overstates and disagrees with the Summary. The new wording is correct and the sentence still reads as one list.",
+   "audio": true
+  },
+  {
+   "id": "ch15-b-F037",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "National Kidney Foundation (found by search): protein in the urine can be temporary after dehydration, hard exercise or fever, and the test is repeated before kidney disease is diagnosed. So 'is a sign of kidney damage' is too absolute for one positive test.",
+   "reason": "Real but small. The reviewer's sentence adds new clinical detail to a box with no sources. Changing 'is a sign' to 'can be a sign' fixes the overstatement and adds nothing new.",
+   "new": [
+    "A positive result (<em>proteinuria</em>) can be a sign of kidney damage, a common complication of diabetes and high blood pressure."
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch15-b-F038",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the section numbers on the chapter page: 15.8 is transamination and oxidative deamination, 15.9 is the urea cycle. 'Transamination' is first used on this page in this solution, with no pointer. The old string occurs once.",
+   "reason": "A small forward pointer with the right section numbers, in the form the page already uses elsewhere ('Sections 15.8 and 15.10').",
+   "audio": false
+  },
+  {
+   "id": "ch15-b-F039",
+   "verdict": "AUTHOR",
+   "valid": "could not check",
+   "severity_ok": true,
+   "check": "Searched for the Academy of Nutrition and Dietetics position paper. The search confirmed the paper but did not return the sentence on complementary proteins, so I could not check the wording at the source.",
+   "reason": "'Eaten together' is not wrong. Adding 'over the same day' is a new nutrition claim under a citation that does not cover it. The author decides.",
+   "audio": true
+  },
+  {
+   "id": "ch15-b-F040",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the Nursing, Dental Hygiene and In the Lab boxes: no citation in any of them. The Valley Connection and the opening of the Lecture Connection are sourced.",
+   "reason": "Real gap. Which sources to cite is the author's choice.",
+   "audio": false
+  }
+ ],
+ "new_findings": [],
+ "not_checked": []
+}

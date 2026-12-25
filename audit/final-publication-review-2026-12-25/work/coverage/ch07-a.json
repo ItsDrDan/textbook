@@ -1,0 +1,20 @@
+{
+ "packet": "ch07-a",
+ "pages_reviewed": [
+  "597045",
+  "597121",
+  "597122",
+  "597123"
+ ],
+ "images_viewed": 67,
+ "images_total": 67,
+ "assessment_items": 41,
+ "not_reviewed": [
+  "Try It question-bank items embedded on 7.1 (20 ids) and 7.2 (11 ids): not solved here; they belong to the question-bank packets.",
+  "Try It 'Amine neutralization' widget on 7.3: the generator's data were read and checked in js/engine.js, but the widget was not run in a browser.",
+  "Read-aloud recordings (Listen to this section) for 7.1-7.3 and the YouTube video on 7.3: not played; caption availability not verified.",
+  "External PDFs/pages behind the Valley Connection sources 3-4 (SJVAPCD 2019) and the DailyMed labels: links are live per the link check, content not re-read line by line."
+ ],
+ "limits": "Figures were inspected as PNG renders of the live images (63 unique files; 67 placements). The review text file omitted the Learning Objectives boxes of 7.1 and 7.3 and the video box of 7.3; those were read from the raw HTML instead. Print layout, glossary pop-ups and the LibreTexts page chrome were not tested. Boiling-point and solubility values were checked against standard reference values from memory, with one web check (triethylamine solubility, PubChem). The CARB ammonia document and the NIDA cocaine page were fetched and checked.",
+ "summary": "No Critical or Major findings. Of 41 assessed items, 38 keys were checked and all are correct; 2 are question-bank sets not solved here and 1 practice prompt has no key; every structure, name, formula and reaction in the three sections checked out, including the caffeine, nicotine, cocaine, procaine, lidocaine and diphenhydramine drawings.\nModerate (5): 7.1's naming paragraph contradicts the page's own IUPAC rule (amino- vs -amine suffix); two 7.1 drawings (ethylmethylamine in Fig 7.1.2, N-methylaniline in Fig 7.1.4) show the methyl bond leaving the H of 'NH'; 7.3's learning objectives do not match what the page teaches; the cocaine 'dopamine is depleted in less than an hour' claim is unsourced and uses 'the user'; the three 'which N is basic' checks in 7.3 leave out pyridine-type ring nitrogens (nicotine is on the same page).\nMinor (38): missing IUPAC names in some keys, a lidocaine answer sentence about a ring NH2 that lidocaine lacks, 'Lewis bases' used once and never defined, dated 'probably mimics acetylcholine', 'Most' vs 'Many' hydrochloride salts, triethylamine solubility value (14 vs about 7 g/100 g), stale NIDA link title, skipped heading levels (h3 to h5), an unclosed div in the 7.3 print key, cosmetic drawing flaws, and machine-written section summaries on the chapter page.\nValley Connection numbers (325/187/111 tons per day, two-thirds dairy, 40% of PM2.5) were confirmed in the cited CARB document. Credits are complete on all four pages; 7.2 has two differently worded credit lines.\nGeneral state: scientifically sound and close to ready; the fixes are small text edits plus two redrawn panels."
+}

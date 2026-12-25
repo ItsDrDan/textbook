@@ -1,0 +1,18 @@
+{
+ "packet": "ch11-c",
+ "pages_reviewed": [
+  "597174",
+  "597241"
+ ],
+ "images_viewed": 9,
+ "images_total": 9,
+ "assessment_items": 156,
+ "not_reviewed": [
+  "Try It: Cumulative mix, Chapters 1-11 (597174): random draw of 12 from a pool of 957 bank questions; individual questions not checked here (bank packets cover them). I checked the URL, the topic count (14) and how the widget draws the set.",
+  "Try It: Enzymes and vitamins (597241): random 14 from 84 enzyme-bank questions; only the 41 that are also in the hand-picked 'Enzyme activity and inhibition' set were solved here.",
+  "Game content inside the five embedded games (Enzyme Engine, Final Boss, Daily 5, Carbon Cosmos, Trail Mixture): not played; only names, links and menu labels were checked.",
+  "ADAPT homework set (50 of 82 questions, points, attempts): not opened."
+ ],
+ "limits": "The raw HTML file for 597241 does not contain the 'Review Games' section (Carbon Cosmos, Trail Mixture boxes) that the review text shows, so it is added some other way; I could give no exact old string for that section. For the 24 figure-based embedded questions I checked the plot data and panel lists in bank/enzymes.json, not the drawn cards. Phone layout, keyboard use and screen-reader behaviour of the embedded games and Try It widgets were not tested. Every 'Answer' button on 597174 has the same name ('Answer'); this is the book-wide pattern and was not raised as a finding. Most answer text occurs twice in the raw HTML (inline answer and print answer key), so each such fix is entered as two findings, one per copy, each with an old string that occurs once.",
+ "summary": "11.9 Practice Problems is in good shape: all 77 problems, 3 case-set questions, the find-the-error item and 6 cumulative problems were solved independently (115 rows with lettered parts) and no keyed answer is wrong. One Major issue: the alt text of Problem figure 11.1 states the answers to Problem 11.52(a) and (b) and describes something the picture does not show. Four Moderate issues: Problem 11.53(c) claims pepsin is permanently denatured at pH 7.5, which published data do not support (irreversible at about pH 8; fix by asking about the pH 9.0 sample); Cumulative 11.3(c) says cyanide binds 'somewhere else', against Section 11.4; Cumulative 11.5(c) says fat-soluble vitamins can be 'taken in excess'; Problem 11.58 calls two unrelated reactions 'almost mirror images'. Minor items: vitamin K 'activate' vs 'make', a redundant stem (11.69), an unclear stem (11.52c), 'consumed' coenzyme (11.63), fluoride emphasis and a chapter label (Cumulative 11.6), a table row header, and the Try It description (12 questions cannot cover 14 topics). 11.10 Practice Games: links work; the Enzyme Engine menu names on the page do not match the live game; 'Unit 12' for Chapter 11 is unexplained. The 41 hand-picked embedded questions were all solved and are keyed correctly. All 9 images were opened (3 graphs, 2 decorative icons, with repeats). No equity, licensing or heading-order problems found; cross-references to Sections 7.11, 11.4, 11.5 and 15.8 are right. No sources are cited on the problems page; clinical statements match the sourced section text except as noted."
+}

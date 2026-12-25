@@ -1,0 +1,17 @@
+{
+ "packet": "ch14-c",
+ "pages_reviewed": [
+  "597205",
+  "597206",
+  "597244"
+ ],
+ "images_viewed": 29,
+ "images_total": 29,
+ "assessment_items": 124,
+ "not_reviewed": [
+  "The questions inside the embedded Try It sets (question-bank ids) and inside the embedded games were not solved; they are question-bank and game content, recorded as 'not checkable' in the assessment file.",
+  "The print-only QR code images were not checked (brief says to ignore them)."
+ ],
+ "limits": "29 image placements = 23 different picture files; every file was opened and compared with its alt text and caption. The 'Review Games' cards on 14.8 (Carbon Cosmos, Trail Mixture, Periodic Pursuit) appear in the review text but not in the saved raw HTML for page 597244, so no exact old/new strings could be given for that part. The ADAPT homework numbers (25 of 51 questions, 100 points) could not be verified. Metabolic Marathon topic names were checked against the live game page; the other games were checked only against the local game files (planet and trail-stop names). Summary statements in 14.6 were compared with the full review texts of Sections 14.1-14.5; the pictures in those sections were not opened (other packets). Answers on 14.6 and 14.7 are stored twice in the page HTML (tap-to-open and print answer key); where a fix changes an answer, the findings file has one entry for each copy, so 33 entries describe 27 different issues (22 Minor, 5 Moderate).",
+ "summary": "All 124 items were worked independently. No answer key is wrong: every ATP count (2.5/1.5, 10 per acetyl CoA, 12.5 per pyruvate, 32 or 30 per glucose), every kcal sum and every multiple-choice key checks out, and all 23 pictures are chemically correct with accurate alt text that does not leak answers. No Critical or Major findings. Five Moderate issues: (1) Problem 14.52 (smoke inhalation) has findings that fit carbon monoxide as taught in 14.4 just as well as cyanide; (2) Cumulative 14.4(c) asks for the Chapter 11 inhibitor class but never says cyanide is noncompetitive (as 11.4 files it), and says the blood is 'full of oxygen' for CO too; (3) Cumulative 14.6(a) explains DNP's membrane crossing by calling it 'a large, nonpolar aromatic ring' and uses the untaught term 'electron-withdrawing'; (4) Problem 14.54(c) rests on an unsourced plaque-ecology claim that does not match what 14.4 and 14.5 teach; (5) the Chapter 14 concept map hangs all four branches from acetyl CoA, so three link phrases are not true statements. Minor items: 'the acetyl carbons are gone as CO2' in the summary contradicts the careful statement in 14.3; summary paragraph 4 lacks its section pointer; a 'Key Idea 3' cross-reference to a label the page does not use; two thin or oddly worded answers (Case Question 14.1, Problem 14.12); 'cytoplasm' as a distractor; D is never the keyed choice in 18 multiple-choice items and all three case-set keys are A; one data table without header scope; and on 14.8 two Metabolic Marathon topic names that do not match the game's labels. The Chapter Guide summary otherwise agrees with Sections 14.1-14.5 (enzyme classes, regulation points, shuttle tissues, inhibitors, 35% efficiency). No equity problems found; language is person-first."
+}

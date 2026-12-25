@@ -1,0 +1,227 @@
+[
+ {
+  "page": "597058",
+  "section": "1.5",
+  "kind": "credit",
+  "text": "Section text adapted from 4.5: Characteristics of Molecules (Ball, Hill and Scott)",
+  "source_given": "Adapted from 4.5: Characteristics of Molecules in The Basics of General, Organic, and Biological Chemistry (Ball, Hill and Scott), CC BY-NC-SA 3.0; link /Bookshelves/Introductory_Chemistry/The_Basics_of_General_Organic_and_Biological_Chemistry_(Ball_et_al.)/04.../4.05%3A_Characteristics_of_Molecules; page licensed CC BY-NC-SA 4.0",
+  "status": "credit complete",
+  "note": "Title, authors, source link and license are all present. The polarity and physical-properties parts of the source page were added by LibreTexts editors ('Staff via source content'); the source page names no further sources."
+ },
+ {
+  "page": "597058",
+  "section": "1.5",
+  "kind": "credit",
+  "text": "Figure 1.5.2 (BF3 vs NH3), redrawn",
+  "source_given": "Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0; redrawn.",
+  "status": "credit complete",
+  "note": "Redrawn by the author; arrows checked and correct."
+ },
+ {
+  "page": "597058",
+  "section": "1.5",
+  "kind": "credit",
+  "text": "Figure 1.5.3 (CCl4.jpg, CCl4 vs CH3Cl)",
+  "source_given": "Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0.",
+  "status": "credit incomplete",
+  "note": "Third-party raster image. Not in the original Ball text for this section; original creator not confirmed. No source link in the caption. See finding."
+ },
+ {
+  "page": "597058",
+  "section": "1.5",
+  "kind": "credit",
+  "text": "Figure 1.5.4 (Molecules with Polar Bonds, six molecules)",
+  "source_given": "Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0.",
+  "status": "credit incomplete",
+  "note": "Same figure and caption appear on many LibreTexts general/organic pages; likely from Averill and Eldredge (also CC BY-NC-SA 3.0), not Ball. Needs librarian check or a redraw."
+ },
+ {
+  "page": "597058",
+  "section": "1.5",
+  "kind": "credit",
+  "text": "Two embedded YouTube videos (VSEPR; Polarity Part 2)",
+  "source_given": "Video by Daniel Kwasniewski on the ItsDrDan YouTube channel.",
+  "status": "credit complete",
+  "note": "Author's own. Captions are said to be available ('Turn on captions with the CC button'); not verified."
+ },
+ {
+  "page": "597058",
+  "section": "1.5",
+  "kind": "credit",
+  "text": "Captioned figures by the author (Figure 1.5.1, Table 1.5.1 image, Lecture Connection figures)",
+  "source_given": "Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597058",
+  "section": "1.5",
+  "kind": "claim",
+  "text": "Nitrosyl chloride is 'a highly corrosive, reddish-orange gas'",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Acceptable. Reference works describe NOCl as a yellow to yellowish-red, corrosive gas."
+ },
+ {
+  "page": "597058",
+  "section": "1.5",
+  "kind": "claim",
+  "text": "Water bond angle about 105°; ammonia/amine about 107°",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard values (104.5°, 107°); matches CONVENTIONS.md."
+ },
+ {
+  "page": "597058",
+  "section": "1.5",
+  "kind": "claim",
+  "text": "O of an alcohol or ether has a bond angle of about 105°",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Methanol C–O–H about 109°, dimethyl ether C–O–C about 112°. See finding."
+ },
+ {
+  "page": "597058",
+  "section": "1.5",
+  "kind": "claim",
+  "text": "Small molecules with dipole-dipole forces are generally water soluble",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Contradicts Chapter 2 (haloalkanes insoluble). See finding."
+ },
+ {
+  "page": "597058",
+  "section": "1.5",
+  "kind": "claim",
+  "text": "One O–H or N–H carries about four carbons into water; –COOH about five",
+  "source_given": "Cross-reference to Chapters 4 and 6",
+  "status": "doubtful",
+  "note": "N–H part conflicts with Section 7.2 and CONVENTIONS.md (amines about five or six carbons)."
+ },
+ {
+  "page": "597058",
+  "section": "1.5",
+  "kind": "claim",
+  "text": "Model-kit colour key (black C, white H, red O, blue N, green halogen, yellow S, purple P)",
+  "source_given": "the lab manual's color key (Experiment 1 PDF linked)",
+  "status": "sourced",
+  "note": "Lab manual link returns HTTP 200; I did not open the PDF to compare the key."
+ },
+ {
+  "page": "597059",
+  "section": "1.6",
+  "kind": "credit",
+  "text": "Section text adapted from 4.6: Organic Chemistry (Ball, Hill and Scott)",
+  "source_given": "Adapted from 4.6: Organic Chemistry in The Basics of General, Organic, and Biological Chemistry (Ball, Hill and Scott), CC BY-NC-SA 3.0, with source link; page licensed CC BY-NC-SA 4.0",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597059",
+  "section": "1.6",
+  "kind": "credit",
+  "text": "Figure 1.6.1 (Alkanes.jpg)",
+  "source_given": "Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0.",
+  "status": "credit complete",
+  "note": "Third-party raster image, visibly edited (highlighting, added row). Source and license named; no link in the caption (the page-level note has the link)."
+ },
+ {
+  "page": "597059",
+  "section": "1.6",
+  "kind": "credit",
+  "text": "Figures 1.6.2 to 1.6.7 and unnumbered example structures",
+  "source_given": "Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.",
+  "status": "credit complete",
+  "note": "Author's own drawings."
+ },
+ {
+  "page": "597059",
+  "section": "1.6",
+  "kind": "claim",
+  "text": "Carbon is not among the most common elements in Earth's crust",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (about 0.02% by mass). The sentence refers to a 'list' that is not in this book."
+ },
+ {
+  "page": "597059",
+  "section": "1.6",
+  "kind": "claim",
+  "text": "Saturated fats are linked to heart disease and high cholesterol; unsaturated fats to lower incidence of certain diseases",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Mainstream position (AHA 2017 advisory; Dietary Guidelines). Add a citation."
+ },
+ {
+  "page": "597059",
+  "section": "1.6",
+  "kind": "claim",
+  "text": "Trans fats raise LDL and lower HDL; small amounts occur naturally in meat and dairy; US labels list trans fat; FDA removed partially hydrogenated oils from the food supply",
+  "source_given": "U.S. FDA, Trans Fat, https://www.fda.gov/food/food-additives-petitions/trans-fat",
+  "status": "sourced",
+  "note": "Link returns HTTP 200. Statements agree with FDA's position (PHOs no longer GRAS, 2015; compliance completed 2021)."
+ },
+ {
+  "page": "597059",
+  "section": "1.6",
+  "kind": "claim",
+  "text": "USDA dietary guidance since W. O. Atwater's food tables and dietary standards of 1894",
+  "source_given": "Jahns et al., The History and Future of Dietary Guidance in America, Advances in Nutrition, 2018, https://pmc.ncbi.nlm.nih.gov/articles/PMC5916427/",
+  "status": "sourced",
+  "note": "Link returns HTTP 200; article is the right one."
+ },
+ {
+  "page": "597059",
+  "section": "1.6",
+  "kind": "claim",
+  "text": "MyPlate introduced in 2011",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (USDA, June 2011)."
+ },
+ {
+  "page": "597059",
+  "section": "1.6",
+  "kind": "claim",
+  "text": "2025–2030 Dietary Guidelines released January 2026 with a new food pyramid graphic; saturated fat not above 10% of daily calories; advise against added sugars; sodium below 2,300 mg a day for people 14 and older; favor oils with essential fatty acids such as olive oil",
+  "source_given": "realfood.gov; USDA and HHS, Dietary Guidelines for Americans, 2025–2030, https://realfood.gov/documents/DGA.pdf",
+  "status": "sourced",
+  "note": "Verified against the PDF text on 2026-12-25: 'saturated fat consumption should not exceed 10% of total daily calories'; 'no amount of added sugars ... is recommended'; 'ages 14 and above, should consume less than 2,300 mg per day of sodium'; 'prioritize oils with essential fatty acids, such as olive oil. Other options can include butter or beef tallow.' The realfood.gov page shows the new pyramid. The release month was not stated on the pages I read."
+ },
+ {
+  "page": "597059",
+  "section": "1.6",
+  "kind": "claim",
+  "text": "Methanol and isopropyl alcohol are toxic even in small quantities and should not be ingested",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard toxicology; fine as a general safety statement."
+ },
+ {
+  "page": "597059",
+  "section": "1.6",
+  "kind": "claim",
+  "text": "Formic acid is found in the stingers of ants",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Formic acid is the venom of formicine ants, which spray or bite and have no stinger. See finding."
+ },
+ {
+  "page": "597059",
+  "section": "1.6",
+  "kind": "claim",
+  "text": "Clinical laboratory scientist needs a bachelor's degree; medical laboratory technician usually an associate degree",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (U.S. Bureau of Labor Statistics occupational outlook)."
+ },
+ {
+  "page": "597059",
+  "section": "1.6",
+  "kind": "claim",
+  "text": "Health-care examples in the functional-group table: ethinyl estradiol has an alkyne; ethyl chloride vapocoolant spray; sevoflurane; eugenol in temporary dental cements; methanethiol in halitosis; acetone on the breath in DKA; lactic acid from plaque bacteria; ester anesthetics benzocaine and procaine; amide anesthetics lidocaine and articaine; epinephrine in dental cartridges; acetaminophen, eugenol and morphine contain a phenol",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "I checked each against the known structures and uses: all correct. 'inhaled anesthetics are halogenated ethers' needs 'most modern' (see finding)."
+ }
+]

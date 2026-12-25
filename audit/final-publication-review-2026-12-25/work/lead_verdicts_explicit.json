@@ -1,0 +1,1643 @@
+{
+ "ch03-d-F001": {
+  "lead": "ok",
+  "note": "Lead worked the chemistry: benzocaine's NH2 group activates the ring, so Br2 substitutes without FeBr3 and the color is used up. The old key is wrong. The reworded part (c) keeps the lesson (an aromatic ring does not add Br2) and the figure. Author may later prefer to swap the molecule instead."
+ },
+ "ch03-d-F002": {
+  "lead": "ok",
+  "note": "Companion answer, second checker's wording. Four ring hydrogens remain on benzocaine: checked."
+ },
+ "ch03-d-F003": {
+  "lead": "ok",
+  "note": "Print key copy of the same answer."
+ },
+ "ch03-d-F004": {
+  "lead": "ok",
+  "note": "Lead counted: cyclopentene is C5H8 (one ring, one C=C); 1-pentene is C5H10."
+ },
+ "ch03-d-F005": {
+  "lead": "ok",
+  "note": "Lead worked it: 2-methyl-1-propanol can lose water only toward its one neighboring carbon, giving 2-methylpropene. A second correct answer."
+ },
+ "ch03-d-F006": {
+  "lead": "ok",
+  "note": "Print key copy."
+ },
+ "ch03-d-F007": {
+  "lead": "ok",
+  "note": "Alt text named most of the answer; new text describes the drawing only."
+ },
+ "ch03-d-F008": {
+  "lead": "ok",
+  "note": "Alt text said 'benzene ring' on a question that asks whether the ring is aromatic."
+ },
+ "ch03-b-F012": {
+  "lead": "ok",
+  "note": "Alt text answered the question; new text matches the neutral wording of the example above it."
+ },
+ "ch03-b-F013": {
+  "lead": "ok",
+  "note": "Same as picture 1."
+ },
+ "bank-enzymes-1-F001": {
+  "lead": "ok",
+  "note": "Two panels fit the old stem. New stem leaves one. The Final Boss and ADAPT copies of fb-3B-0881 need the same stem."
+ },
+ "ch06-e-F004": {
+  "lead": "ok",
+  "note": "Lead checked against Section 6.7: the ester's single-bonded oxygen comes from the alcohol."
+ },
+ "ch06-e-F005": {
+  "lead": "ok",
+  "note": "Print key copy."
+ },
+ "ch06-e-F001": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "note": "Lead ruling. The key is wrong by the book's own definitions: both acids have the same carbon skeleton (2-methylbutane), so they are not skeletal isomers. A known wrong key cannot stay. Of the two correct fixes, the lead applied the one the second checker verified as safe: the pair becomes 2-hydroxybutanoic acid and 3-hydroxybutanoic acid, keyed Positional. AUTHOR PLEASE LOOK: you may prefer to keep the old pair and key it Positional."
+ },
+ "ch06-e-F002": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "note": "Answer for the new pair (e). See ch06-e-F001."
+ },
+ "ch06-e-F003": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "note": "Print key copy. See ch06-e-F001."
+ },
+ "ch07-d-F001": {
+  "lead": "ok",
+  "note": "Seven rows copied word for word from the Chapter 3, 4 and 5 guides. Also update sections/reactions/roadmap_table.html in the repo or a rebuild will undo it."
+ },
+ "ch15-c-F008": {
+  "lead": "ok",
+  "note": "Confirmed against the AASLD/EASL guideline text quoted by the second checker: protein should not be restricted in cirrhosis with encephalopathy. Section 15.9 read-aloud needs re-recording."
+ },
+ "ch03-a-F020": {
+  "verdict": "REJECT",
+  "lead": "measured",
+  "note": "Lead measured the live page in a browser: links are rgb(3,114,166) on the box background #eef7ee, a contrast of 4.84 to 1, which passes the 4.5 to 1 minimum. The 4.1 figure used an older link colour. The live accessibility scan of all pages reported no contrast failure."
+ },
+ "ch03-a-F026": {
+  "verdict": "REJECT",
+  "lead": "measured",
+  "note": "Same measurement as ch03-a-F020: 4.84 to 1 on the live page. Passes."
+ },
+ "ch08-b-F010": {
+  "verdict": "REJECT",
+  "lead": "measured",
+  "note": "Same measurement as ch03-a-F020: 4.84 to 1 on the live page. Passes."
+ },
+ "back-b-F002": {
+  "lead": "ok",
+  "note": "Source, authors and licence line read on the OpenStax page by the second checker. LIBRARIAN PLEASE CONFIRM the licence version to quote: OpenStax states CC BY-NC-SA 4.0 today; earlier releases of Chemistry 2e were CC BY 4.0. The credit itself is owed either way. This also answers finding ch01-d-F001."
+ },
+ "back-b-F003": {
+  "lead": "ok",
+  "note": "Same as back-b-F002, for Section 7.9. After this edit the two figure captions in 7.9 still credit only the LibreTexts book (see ch07-b-F029, author list)."
+ },
+ "back-b-F005": {
+  "lead": "ok",
+  "note": "Wikimedia Commons record read by two second checkers: CC BY 3.0, author Krebs Glas Lauscha, file renamed. Note for the author: the Commons page asks that a copy of any publication be sent to the glass maker."
+ },
+ "ch05-a-F011": {
+  "verdict": "MERGED",
+  "into": "back-b-F005",
+  "note": "Same caption. One wording kept (back-b-F005, which has the current file name and link)."
+ },
+ "ch01-a-F024": {
+  "lead": "ok",
+  "note": "File name CNX_Chem_07_02 and the OpenStax Section 7.2 page (Figure 7.6) confirm the origin. LIBRARIAN PLEASE CONFIRM the licence version, as for back-b-F002. figures/CREDITS.md needs the same correction."
+ },
+ "ch01-a-F025": {
+  "lead": "ok",
+  "note": "Same as ch01-a-F024 (OpenStax Figure 7.8)."
+ },
+ "ch01-d-F027": {
+  "lead": "ok",
+  "note": "Alt text named the three groups the question asks for. New text describes the drawing atom by atom."
+ },
+ "ch02-b-F001": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/engine.js, combustion template: added excl:['Oxidation']. Second checker ran the question builder 20,000 times: Oxidation offered 0 times, four choices, key unchanged.",
+  "note": "Fixed in the widget code on the audit branch. The Bond Voyage game may share this template; outside this book."
+ },
+ "ch05-b-F002": {
+  "lead": "ok",
+  "note": "Alt text named four of the five practice structures. New text gives the formulas only, as the picture does."
+ },
+ "ch05-c-F019": {
+  "lead": "ok",
+  "note": "Alt text said 'a chiral carbon' twice on a question that asks how many chiral carbons there are."
+ },
+ "ch06-b-F015": {
+  "lead": "ok",
+  "note": "Lead checked the page's own tables: pentyl acetate 148, octyl acetate 210 and benzyl acetate 215 all boil above acetic acid at 118. The rule holds for an acid of about the same molar mass. Section 6.6 read-aloud needs re-recording."
+ },
+ "ch08-a-F004": {
+  "lead": "ok",
+  "note": "Alt text said 'sugar' on a question that asks which compounds are carbohydrates."
+ },
+ "ch08-b-F006": {
+  "lead": "ok",
+  "note": "Alt text named glucose on a question that asks for the two monosaccharides."
+ },
+ "ch08-c-F001": {
+  "lead": "ok",
+  "note": "Alt text named the glucose and fructose rings on a question that asks for them."
+ },
+ "ch08-c-F007": {
+  "lead": "ok",
+  "note": "Alt text said 'aldohexose', the answer to part (a)."
+ },
+ "ch08-c-F008": {
+  "lead": "ok",
+  "note": "Alt text named glucose and numbered the CH2 carbon, the answers to parts (a) and (b)."
+ },
+ "ch09-a-F001": {
+  "lead": "ok",
+  "note": "Second checker opened the cited Dietary Guidelines PDF: it has the 10% limit but not the 'replace' advice. The added source (Sacks et al., Circulation 2017;136:e1 to e23, DOI 10.1161/CIR.0000000000000510) was checked in Europe PMC. Section 9.2 read-aloud needs re-recording."
+ },
+ "ch09-c-F001": {
+  "verdict": "MERGED",
+  "into": "bank-lipids-1-F001",
+  "note": "Same bank question (fb-3B-0853). One wording kept: complete hydrolysis with water and an acid catalyst, with matching hint and feedback (bank-lipids-1-F001 to F003)."
+ },
+ "bank-lipids-1-F001": {
+  "lead": "ok",
+  "note": "Lead read Sections 9.2 and 15.1: pancreatic lipase leaves a monoacylglycerol, so the old stem made a wrong choice the true answer. New stem (complete hydrolysis) leaves one right answer. ADAPT and Final Boss copies need the same stem."
+ },
+ "bank-lipids-1-F004": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "edits": [
+   {
+    "item": "fb-3B-0764",
+    "field": "s",
+    "path": [
+     0,
+     "a",
+     0
+    ],
+    "value": [
+     "C",
+     0.5,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "item": "fb-3B-0764",
+    "field": "s",
+    "path": [
+     0,
+     "a",
+     2
+    ],
+    "value": [
+     "C",
+     0.5,
+     -1,
+     0,
+     0
+    ]
+   }
+  ],
+  "note": "Lead checked the geometry: the two outer glycerol carbons move half a unit right, so each shows as a corner (127 degrees at the middle carbon). The second checker drew it with the widget code: no overlap, chains unchanged. Key unchanged."
+ },
+ "bank-lipids-1-F005": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "edits": [
+   {
+    "item": "fb-3B-0854",
+    "field": "s",
+    "path": [
+     0,
+     "a",
+     0
+    ],
+    "value": [
+     "C",
+     0.5,
+     1,
+     0,
+     0
+    ]
+   },
+   {
+    "item": "fb-3B-0854",
+    "field": "s",
+    "path": [
+     0,
+     "a",
+     2
+    ],
+    "value": [
+     "C",
+     0.5,
+     -1,
+     0,
+     0
+    ]
+   }
+  ],
+  "note": "Same drawing fix as fb-3B-0764. Key (3 mol) and explanation still fit."
+ },
+ "bank-carbonyls-1-F014": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "edits": [
+   {
+    "item": "fb-3B-0370",
+    "field": "f",
+    "path": [
+     0,
+     "rows",
+     0,
+     2
+    ],
+    "value": "49"
+   }
+  ],
+  "note": "Table cell changed from 48 to 49 to match Table 5.2.1 and the text of 5.2."
+ },
+ "ch10-d-F001": {
+  "lead": "ok",
+  "note": "Alt text named the alpha carbon, the side chain and 'an amide', the answers to parts (a) to (c)."
+ },
+ "ch11-c-F001": {
+  "lead": "ok",
+  "note": "Alt text said curve B 'eventually reaches the same maximum rate' and C 'never catches up', the answers to (a) and (b). New text describes only what the graph shows."
+ },
+ "ch12-a-F006": {
+  "lead": "ok",
+  "note": "Second checker found this exact figure on the Ball, Hill and Scott 19.2 page (CC BY-NC-SA 3.0)."
+ },
+ "ch13-a-F040": {
+  "lead": "ok",
+  "note": "The old answer said the energy is in the bond, against the book's own ATP rule (CONVENTIONS.md and the Lecture Connection on the same page). New wording uses the page's own sentence. Section 13.2 read-aloud needs re-recording."
+ },
+ "ch13-a-F054": {
+  "verdict": "MODIFY",
+  "lead": "ok",
+  "edits": [
+   {
+    "file": "pages/live/597191.html",
+    "old": "and none of the enzymes in the table above can hydrolyze a &beta; link, so cellulose",
+    "new": "and no human enzyme can hydrolyze them (lactase does cut a &beta; link, but only the one in lactose), so cellulose"
+   }
+  ],
+  "note": "The old sentence is false because lactase is in that table. Lead shortened the second checker's text to the book's own rule from Chapter 8 (no human enzyme breaks the beta(1 to 4) links of cellulose), which avoids a wider claim about every beta glucose link."
+ },
+ "ch11-b-F025": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "edits": [
+   {
+    "file": "pages/live/597173.html",
+    "old": "Vitamin C and the B vitamins: not stored, excreted in urine, needed regularly;",
+    "new": "Vitamin C and the B vitamins: mostly not stored (vitamin B<sub>12</sub> is the main exception), with the excess excreted in urine, so they are needed regularly;"
+   }
+  ],
+  "note": "Key Terms entry given the same words as the Glossary entry (back-a-F001) so the two copies match."
+ },
+ "lead-templates-F001": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "note": "Lead finding. One sentence for all 15 Chapter Guides in place of seven different rewordings."
+ },
+ "lead-templates-F002": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "note": "Lead finding. Mechanical removal of empty list tags."
+ },
+ "lead-secondcheck-F002": {
+  "lead": "ok",
+  "note": "Raised by the second checker of Chapter 1. Lead read the edit: removes a wrong abbreviation tag.",
+  "verdict": "APPLY"
+ },
+ "lead-secondcheck-F003": {
+  "lead": "ok",
+  "note": "Raised by the second checker of Chapter 1. The tag gave the answer on hover.",
+  "verdict": "APPLY"
+ },
+ "lead-secondcheck-F004": {
+  "lead": "ok",
+  "note": "Raised by the second checker of Chapter 2. Fixes at its source the phrase corrected in Problem 2.69. Section 2.7 read-aloud needs re-recording.",
+  "verdict": "APPLY"
+ },
+ "lead-secondcheck-F005": {
+  "lead": "ok",
+  "note": "Raised by the second checker of Chapter 2. Matches Chapter 4 and the fix to Problem 2.65. Section 2.8 read-aloud needs re-recording.",
+  "verdict": "APPLY"
+ },
+ "lead-secondcheck-F006": {
+  "lead": "ok",
+  "note": "Raised by the second checker of Chapter 6. Empty list tags.",
+  "verdict": "APPLY"
+ },
+ "lead-secondcheck-F008": {
+  "lead": "ok",
+  "note": "Raised by the second checker of Chapter 7. Same overstatement as ch07-a-F035.",
+  "verdict": "APPLY"
+ },
+ "lead-secondcheck-F001": {
+  "verdict": "AUTHOR",
+  "note": "ADAPT export files. Needs the export script changed and the live ADAPT sets rebuilt."
+ },
+ "lead-secondcheck-F007": {
+  "verdict": "MERGED",
+  "into": "lead-templates-F003",
+  "note": "One wording for all 15 openers."
+ },
+ "lead-secondcheck-F009": {
+  "verdict": "AUTHOR",
+  "note": "Adds a clinical statement about articaine. Correct as far as the second checker could tell; author to approve."
+ },
+ "lead-secondcheck-F011": {
+  "verdict": "AUTHOR",
+  "note": "Part of the one pI rule decision (ch10-a-F018, ch10-c-F022)."
+ },
+ "lead-global-F003": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "LICENSE.md line 5 on the audit branch",
+  "note": "Lead finding, repo file."
+ },
+ "lead-global-F004": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "README.md on the audit branch",
+  "note": "Lead finding, repo file."
+ },
+ "lead-global-F014": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "print key sync step of work/tools/build_corrections.py (see print_key_sync in corrections/manifest.json)",
+  "note": "Lead finding."
+ },
+ "lead-global-F012": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "commit fece02b on the audit branch (31 snapshots synced with the live book)",
+  "note": "Lead finding."
+ },
+ "lead-global-F001": {
+  "verdict": "AUTHOR",
+  "note": "Lead finding. Needs a rebuild, a platform change or the author's choice; see the report."
+ },
+ "lead-global-F002": {
+  "verdict": "AUTHOR",
+  "note": "Lead finding. Needs a rebuild, a platform change or the author's choice; see the report."
+ },
+ "lead-global-F005": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "book-wide heading pass in work/tools/build_corrections.py",
+  "note": "One rule for the whole book: a box title sits one level below the section heading above it. Lead measured the live theme: the text size changes from 19 to 21 pixels and the title turns from black to the theme blue that Example titles already use."
+ },
+ "lead-global-F006": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "book-wide figure role pass in work/tools/build_corrections.py",
+  "note": "Removes a role that is not allowed on a figure element. Nothing visible changes."
+ },
+ "lead-global-F008": {
+  "verdict": "AUTHOR",
+  "note": "Lead finding. Needs a rebuild, a platform change or the author's choice; see the report."
+ },
+ "lead-global-F009": {
+  "verdict": "AUTHOR",
+  "note": "Lead finding. Needs a rebuild, a platform change or the author's choice; see the report."
+ },
+ "lead-global-F010": {
+  "verdict": "AUTHOR",
+  "note": "Lead finding. Needs a rebuild, a platform change or the author's choice; see the report."
+ },
+ "lead-global-F011": {
+  "verdict": "AUTHOR",
+  "note": "New summaries for all 170 section pages are drafted in corrections/page_summaries.json. They are page settings on LibreTexts, so they are saved there one page at a time after approval."
+ },
+ "lead-global-F013": {
+  "verdict": "AUTHOR",
+  "note": "Lead finding. Needs a rebuild, a platform change or the author's choice; see the report."
+ },
+ "lead-global-F007": {
+  "verdict": "MERGED",
+  "into": "ch07-b-F022",
+  "note": "Same empty header cell."
+ },
+ "lead-templates-F003": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "note": "Lead finding. One label for all 15 chapter openers."
+ },
+ "lead-templates-F004": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "note": "Lead finding. One word on 14 pages."
+ },
+ "ch01-d-F032": {
+  "verdict": "MERGED",
+  "into": "lead-templates-F001",
+  "note": "One wording for all 15 guides."
+ },
+ "ch02-b-F040": {
+  "verdict": "MERGED",
+  "into": "lead-templates-F001",
+  "note": "One wording for all 15 guides."
+ },
+ "ch03-c-F012": {
+  "verdict": "MERGED",
+  "into": "lead-templates-F001",
+  "note": "One wording for all 15 guides."
+ },
+ "ch04-d-F010": {
+  "verdict": "MERGED",
+  "into": "lead-templates-F001",
+  "note": "One wording for all 15 guides."
+ },
+ "ch05-c-F016": {
+  "verdict": "MERGED",
+  "into": "lead-templates-F001",
+  "note": "One wording for all 15 guides."
+ },
+ "ch06-d-F019": {
+  "verdict": "MERGED",
+  "into": "lead-templates-F001",
+  "note": "One wording for all 15 guides."
+ },
+ "ch07-d-F019": {
+  "verdict": "MERGED",
+  "into": "lead-templates-F001",
+  "note": "One wording for all 15 guides."
+ },
+ "ch09-c-F011": {
+  "verdict": "MERGED",
+  "into": "lead-templates-F001",
+  "note": "One wording for all 15 guides."
+ },
+ "ch11-b-F032": {
+  "verdict": "MERGED",
+  "into": "lead-templates-F001",
+  "note": "One wording for all 15 guides."
+ },
+ "ch12-c-F040": {
+  "verdict": "MERGED",
+  "into": "lead-templates-F001",
+  "note": "One wording for all 15 guides."
+ },
+ "ch13-d-F031": {
+  "verdict": "MERGED",
+  "into": "lead-templates-F001",
+  "note": "One wording for all 15 guides."
+ },
+ "ch15-c-F027": {
+  "verdict": "MERGED",
+  "into": "lead-templates-F001",
+  "note": "One wording for all 15 guides."
+ },
+ "ch02-a-F001": {
+  "verdict": "MERGED",
+  "into": "lead-templates-F003",
+  "note": "One wording for all 15 openers."
+ },
+ "ch03-a-F001": {
+  "verdict": "MERGED",
+  "into": "lead-templates-F003",
+  "note": "One wording for all 15 openers."
+ },
+ "ch04-a-F003": {
+  "verdict": "MERGED",
+  "into": "lead-templates-F003",
+  "note": "One wording for all 15 openers."
+ },
+ "ch05-a-F003": {
+  "verdict": "MERGED",
+  "into": "lead-templates-F003",
+  "note": "One wording for all 15 openers."
+ },
+ "ch06-a-F005": {
+  "verdict": "MERGED",
+  "into": "lead-templates-F003",
+  "note": "One wording for all 15 openers."
+ },
+ "ch07-a-F001": {
+  "verdict": "MERGED",
+  "into": "lead-templates-F003",
+  "note": "One wording for all 15 openers."
+ },
+ "ch07-a-F002": {
+  "verdict": "MERGED",
+  "into": "lead-templates-F003",
+  "note": "One wording for all 15 openers."
+ },
+ "ch07-a-F003": {
+  "verdict": "MERGED",
+  "into": "lead-templates-F003",
+  "note": "One wording for all 15 openers."
+ },
+ "ch08-a-F001": {
+  "verdict": "MERGED",
+  "into": "lead-templates-F003",
+  "note": "One wording for all 15 openers."
+ },
+ "ch09-a-F034": {
+  "verdict": "MERGED",
+  "into": "lead-templates-F003",
+  "note": "One wording for all 15 openers."
+ },
+ "ch10-a-F004": {
+  "verdict": "MERGED",
+  "into": "lead-templates-F003",
+  "note": "One wording for all 15 openers."
+ },
+ "ch11-a-F001": {
+  "verdict": "MERGED",
+  "into": "lead-templates-F003",
+  "note": "One wording for all 15 openers."
+ },
+ "ch12-a-F001": {
+  "verdict": "MERGED",
+  "into": "lead-templates-F003",
+  "note": "One wording for all 15 openers."
+ },
+ "ch13-a-F004": {
+  "verdict": "MERGED",
+  "into": "lead-templates-F003",
+  "note": "One wording for all 15 openers."
+ },
+ "ch14-a-F005": {
+  "verdict": "MERGED",
+  "into": "lead-templates-F003",
+  "note": "One wording for all 15 openers."
+ },
+ "ch15-a-F003": {
+  "verdict": "MERGED",
+  "into": "lead-templates-F003",
+  "note": "One wording for all 15 openers."
+ },
+ "ch02-c-F018": {
+  "verdict": "MERGED",
+  "into": "lead-templates-F004",
+  "note": "One wording for all 14 pages."
+ },
+ "ch03-d-F018": {
+  "verdict": "MERGED",
+  "into": "lead-templates-F004",
+  "note": "One wording for all 14 pages."
+ },
+ "ch04-e-F008": {
+  "verdict": "MERGED",
+  "into": "lead-templates-F004",
+  "note": "One wording for all 14 pages."
+ },
+ "ch07-e-F022": {
+  "verdict": "MERGED",
+  "into": "lead-templates-F004",
+  "note": "One wording for all 14 pages."
+ },
+ "ch09-d-F014": {
+  "verdict": "MERGED",
+  "into": "lead-templates-F004",
+  "note": "One wording for all 14 pages."
+ },
+ "ch12-d-F011": {
+  "verdict": "MERGED",
+  "into": "lead-templates-F004",
+  "note": "One wording for all 14 pages."
+ },
+ "ch01-a-F010": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "book-wide heading pass in work/tools/build_corrections.py",
+  "note": "One rule for the whole book: a box title sits one level below the section heading above it. Lead measured the live theme: the text size changes from 19 to 21 pixels and the title turns from black to the theme blue that Example titles already use."
+ },
+ "ch01-b-F013": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "book-wide heading pass in work/tools/build_corrections.py",
+  "note": "One rule for the whole book: a box title sits one level below the section heading above it. Lead measured the live theme: the text size changes from 19 to 21 pixels and the title turns from black to the theme blue that Example titles already use."
+ },
+ "ch04-a-F012": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "book-wide heading pass in work/tools/build_corrections.py",
+  "note": "One rule for the whole book: a box title sits one level below the section heading above it. Lead measured the live theme: the text size changes from 19 to 21 pixels and the title turns from black to the theme blue that Example titles already use."
+ },
+ "ch04-a-F028": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "book-wide heading pass in work/tools/build_corrections.py",
+  "note": "One rule for the whole book: a box title sits one level below the section heading above it. Lead measured the live theme: the text size changes from 19 to 21 pixels and the title turns from black to the theme blue that Example titles already use."
+ },
+ "ch04-b-F007": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "book-wide heading pass in work/tools/build_corrections.py",
+  "note": "One rule for the whole book: a box title sits one level below the section heading above it. Lead measured the live theme: the text size changes from 19 to 21 pixels and the title turns from black to the theme blue that Example titles already use."
+ },
+ "ch04-b-F029": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "book-wide heading pass in work/tools/build_corrections.py",
+  "note": "One rule for the whole book: a box title sits one level below the section heading above it. Lead measured the live theme: the text size changes from 19 to 21 pixels and the title turns from black to the theme blue that Example titles already use."
+ },
+ "ch05-a-F005": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "book-wide heading pass in work/tools/build_corrections.py",
+  "note": "One rule for the whole book: a box title sits one level below the section heading above it. Lead measured the live theme: the text size changes from 19 to 21 pixels and the title turns from black to the theme blue that Example titles already use."
+ },
+ "ch07-a-F016": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "book-wide heading pass in work/tools/build_corrections.py",
+  "note": "One rule for the whole book: a box title sits one level below the section heading above it. Lead measured the live theme: the text size changes from 19 to 21 pixels and the title turns from black to the theme blue that Example titles already use."
+ },
+ "ch07-a-F040": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "book-wide heading pass in work/tools/build_corrections.py",
+  "note": "One rule for the whole book: a box title sits one level below the section heading above it. Lead measured the live theme: the text size changes from 19 to 21 pixels and the title turns from black to the theme blue that Example titles already use."
+ },
+ "ch07-b-F006": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "book-wide heading pass in work/tools/build_corrections.py",
+  "note": "One rule for the whole book: a box title sits one level below the section heading above it. Lead measured the live theme: the text size changes from 19 to 21 pixels and the title turns from black to the theme blue that Example titles already use."
+ },
+ "ch07-b-F023": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "book-wide heading pass in work/tools/build_corrections.py",
+  "note": "One rule for the whole book: a box title sits one level below the section heading above it. Lead measured the live theme: the text size changes from 19 to 21 pixels and the title turns from black to the theme blue that Example titles already use."
+ },
+ "ch08-a-F009": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "book-wide heading pass in work/tools/build_corrections.py",
+  "note": "One rule for the whole book: a box title sits one level below the section heading above it. Lead measured the live theme: the text size changes from 19 to 21 pixels and the title turns from black to the theme blue that Example titles already use."
+ },
+ "ch08-b-F013": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "book-wide heading pass in work/tools/build_corrections.py",
+  "note": "One rule for the whole book: a box title sits one level below the section heading above it. Lead measured the live theme: the text size changes from 19 to 21 pixels and the title turns from black to the theme blue that Example titles already use."
+ },
+ "ch08-b-F014": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "book-wide heading pass in work/tools/build_corrections.py",
+  "note": "One rule for the whole book: a box title sits one level below the section heading above it. Lead measured the live theme: the text size changes from 19 to 21 pixels and the title turns from black to the theme blue that Example titles already use."
+ },
+ "ch10-a-F024": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "book-wide heading pass in work/tools/build_corrections.py",
+  "note": "One rule for the whole book: a box title sits one level below the section heading above it. Lead measured the live theme: the text size changes from 19 to 21 pixels and the title turns from black to the theme blue that Example titles already use."
+ },
+ "ch11-a-F009": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "book-wide heading pass in work/tools/build_corrections.py",
+  "note": "One rule for the whole book: a box title sits one level below the section heading above it. Lead measured the live theme: the text size changes from 19 to 21 pixels and the title turns from black to the theme blue that Example titles already use."
+ },
+ "ch12-a-F021": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "book-wide heading pass in work/tools/build_corrections.py",
+  "note": "One rule for the whole book: a box title sits one level below the section heading above it. Lead measured the live theme: the text size changes from 19 to 21 pixels and the title turns from black to the theme blue that Example titles already use."
+ },
+ "ch12-b-F016": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "book-wide heading pass in work/tools/build_corrections.py",
+  "note": "One rule for the whole book: a box title sits one level below the section heading above it. Lead measured the live theme: the text size changes from 19 to 21 pixels and the title turns from black to the theme blue that Example titles already use."
+ },
+ "ch02-b-F043": {
+  "verdict": "AUTHOR",
+  "note": "The same credit is on six Chapter Guides. One decision for all six (see front-a-F011 and ch06-d-F022)."
+ },
+ "lead-templates-F005": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "note": "Lead finding."
+ },
+ "lead-templates-F006": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "note": "Lead finding."
+ },
+ "cur-a-F001": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F002": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F003": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F004": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F005": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F006": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F007": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F008": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F009": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F010": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F011": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F012": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F013": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F014": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F015": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F016": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F017": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F018": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F019": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F020": {
+  "verdict": "REJECT",
+  "note": "Lead read the page code: the questions and answers are ordered lists with the same number of items and the same start, so the labels match on the live page. The odd label was only in the plain-text copy used for review."
+ },
+ "cur-a-F021": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F022": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F023": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F024": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F025": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F026": {
+  "verdict": "REJECT",
+  "note": "Lead read the page code: the questions and answers are ordered lists with the same number of items and the same start, so the labels match on the live page. The odd label was only in the plain-text copy used for review."
+ },
+ "cur-a-F027": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F028": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F029": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F030": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F031": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F032": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F033": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F034": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F035": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F036": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F037": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F038": {
+  "verdict": "MERGED",
+  "into": "lead-global-F011",
+  "note": "New one-line summaries are drafted for every section."
+ },
+ "cur-a-F039": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F040": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F041": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F042": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F043": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F044": {
+  "verdict": "MERGED",
+  "into": "lead-global-F011",
+  "note": "New one-line summaries are drafted for every section."
+ },
+ "cur-a-F045": {
+  "verdict": "MERGED",
+  "into": "lead-global-F011",
+  "note": "New one-line summaries are drafted for every section."
+ },
+ "cur-a-F046": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F047": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-a-F048": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F001": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F002": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F003": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F004": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F005": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F006": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F007": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F008": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F009": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F010": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F011": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F012": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F013": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F014": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F015": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F016": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F017": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F018": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F019": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F020": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F021": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F022": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F023": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F024": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F025": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F026": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F027": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F028": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F029": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F030": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F031": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F032": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F033": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F034": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F035": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F036": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F037": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F038": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F039": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F040": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F041": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F042": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F043": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F044": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F045": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F046": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-b-F047": {
+  "verdict": "REJECT",
+  "note": "About an audit work file, not the book. The curriculum reviewers read the objectives from the pages."
+ },
+ "cur-c-F001": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F002": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F003": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F004": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F005": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F006": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F007": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F008": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F009": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F010": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F011": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F012": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F013": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F014": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F015": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F016": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F017": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F018": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F019": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F020": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F021": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F022": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F023": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F024": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F025": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F026": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F027": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F028": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F029": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F030": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F031": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F032": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F033": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F034": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F035": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F036": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F037": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F038": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F039": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F040": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F041": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F042": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F043": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F044": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F045": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F046": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F047": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F048": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "edits": [
+   {
+    "file": "pages/live/597203.html",
+    "old": "as explained in the next section.</p>",
+    "new": "as explained earlier in this section.</p>"
+   }
+  ],
+  "note": "Lead read the page: the electron transport chain and ATP synthase come before this paragraph."
+ },
+ "cur-c-F049": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F050": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F051": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F052": {
+  "verdict": "REJECT",
+  "note": "About an audit work file, not the book. The curriculum reviewers read the objectives from the pages."
+ },
+ "cur-c-F053": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F054": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F055": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "cur-c-F056": {
+  "verdict": "REJECT",
+  "note": "About an audit work file, not the book. The curriculum reviewers read the objectives from the pages."
+ },
+ "cur-c-F057": {
+  "verdict": "AUTHOR",
+  "note": "Curriculum finding. Objectives, scope and lab coverage are the author's and the department's decision. See CURRICULUM_ALIGNMENT.md."
+ },
+ "bank-lipids-1-F006": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, molTags: every letter tag in a drawing is now spoken with what the atom is bonded to.",
+  "note": "tools/check-fbx-a11y-stem.js finds all 58 letter tags spoken. A listening test with a real screen reader is still needed."
+ },
+ "bank-lipids-1-F007": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, molTags: every letter tag in a drawing is now spoken with what the atom is bonded to.",
+  "note": "tools/check-fbx-a11y-stem.js finds all 58 letter tags spoken. A listening test with a real screen reader is still needed."
+ },
+ "bank-lipids-1-F008": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, molTags: every letter tag in a drawing is now spoken with what the atom is bonded to.",
+  "note": "tools/check-fbx-a11y-stem.js finds all 58 letter tags spoken. A listening test with a real screen reader is still needed."
+ },
+ "bank-chirality-1-F013": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, molTags: every letter tag in a drawing is now spoken with what the atom is bonded to.",
+  "note": "tools/check-fbx-a11y-stem.js finds all 58 letter tags spoken. A listening test with a real screen reader is still needed."
+ },
+ "bank-chirality-1-F014": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, molTags: every letter tag in a drawing is now spoken with what the atom is bonded to.",
+  "note": "tools/check-fbx-a11y-stem.js finds all 58 letter tags spoken. A listening test with a real screen reader is still needed."
+ },
+ "bank-nucleic-1-F001": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, molTags: every letter tag in a drawing is now spoken with what the atom is bonded to.",
+  "note": "tools/check-fbx-a11y-stem.js finds all 58 letter tags spoken. A listening test with a real screen reader is still needed."
+ },
+ "bank-nucleic-1-F002": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, molTags: every letter tag in a drawing is now spoken with what the atom is bonded to.",
+  "note": "tools/check-fbx-a11y-stem.js finds all 58 letter tags spoken. A listening test with a real screen reader is still needed."
+ },
+ "bank-nucleic-1-F003": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, molTags: every letter tag in a drawing is now spoken with what the atom is bonded to.",
+  "note": "tools/check-fbx-a11y-stem.js finds all 58 letter tags spoken. A listening test with a real screen reader is still needed."
+ },
+ "bank-properties-1-F002": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, molTags: every letter tag in a drawing is now spoken with what the atom is bonded to.",
+  "note": "tools/check-fbx-a11y-stem.js finds all 58 letter tags spoken. A listening test with a real screen reader is still needed."
+ },
+ "bank-proteins-1-F002": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, molTags: every letter tag in a drawing is now spoken with what the atom is bonded to.",
+  "note": "tools/check-fbx-a11y-stem.js finds all 58 letter tags spoken. A listening test with a real screen reader is still needed."
+ },
+ "bank-structure-1-F002": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, molTags: every letter tag in a drawing is now spoken with what the atom is bonded to.",
+  "note": "tools/check-fbx-a11y-stem.js finds all 58 letter tags spoken. A listening test with a real screen reader is still needed."
+ },
+ "bank-structure-1-F003": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, molTags: every letter tag in a drawing is now spoken with what the atom is bonded to.",
+  "note": "tools/check-fbx-a11y-stem.js finds all 58 letter tags spoken. A listening test with a real screen reader is still needed."
+ },
+ "bank-structure-1-F004": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, molTags: every letter tag in a drawing is now spoken with what the atom is bonded to.",
+  "note": "tools/check-fbx-a11y-stem.js finds all 58 letter tags spoken. A listening test with a real screen reader is still needed."
+ },
+ "bank-structure-1-F005": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, molTags: every letter tag in a drawing is now spoken with what the atom is bonded to.",
+  "note": "tools/check-fbx-a11y-stem.js finds all 58 letter tags spoken. A listening test with a real screen reader is still needed."
+ },
+ "bank-structure-1-F006": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, molTags: every letter tag in a drawing is now spoken with what the atom is bonded to.",
+  "note": "tools/check-fbx-a11y-stem.js finds all 58 letter tags spoken. A listening test with a real screen reader is still needed."
+ },
+ "bank-amines-1-F010": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, molTags: every letter tag in a drawing is now spoken with what the atom is bonded to.",
+  "note": "tools/check-fbx-a11y-stem.js finds all 58 letter tags spoken. A listening test with a real screen reader is still needed."
+ },
+ "bank-nucleic-1-F004": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js: graphs, flow charts, cycles and enzyme cartoons now read out their labels, steps and data points.",
+  "note": "The words say what is drawn, not what it means. A listening test with a real screen reader is still needed."
+ },
+ "bank-nucleic-1-F005": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js: graphs, flow charts, cycles and enzyme cartoons now read out their labels, steps and data points.",
+  "note": "The words say what is drawn, not what it means. A listening test with a real screen reader is still needed."
+ },
+ "bank-nucleic-1-F006": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js: graphs, flow charts, cycles and enzyme cartoons now read out their labels, steps and data points.",
+  "note": "The words say what is drawn, not what it means. A listening test with a real screen reader is still needed."
+ },
+ "bank-enzymes-1-F016": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js: graphs, flow charts, cycles and enzyme cartoons now read out their labels, steps and data points.",
+  "note": "The words say what is drawn, not what it means. A listening test with a real screen reader is still needed."
+ },
+ "bank-metabolism-1-F009": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js: graphs, flow charts, cycles and enzyme cartoons now read out their labels, steps and data points.",
+  "note": "The words say what is drawn, not what it means. A listening test with a real screen reader is still needed."
+ },
+ "bank-metabolism-2-F012": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js: graphs, flow charts, cycles and enzyme cartoons now read out their labels, steps and data points.",
+  "note": "The words say what is drawn, not what it means. A listening test with a real screen reader is still needed."
+ },
+ "bank-proteins-1-F003": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js: graphs, flow charts, cycles and enzyme cartoons now read out their labels, steps and data points.",
+  "note": "The words say what is drawn, not what it means. A listening test with a real screen reader is still needed."
+ },
+ "bank-proteins-1-F004": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js: graphs, flow charts, cycles and enzyme cartoons now read out their labels, steps and data points.",
+  "note": "The words say what is drawn, not what it means. A listening test with a real screen reader is still needed."
+ },
+ "bank-nucleic-1-F007": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, stemDesc and molDesc: a drawing in a question now ends with a walk along its atoms, so branches, order and ring C=N bonds are heard. Hydrogens are left out when counting them is the task.",
+  "note": "tools/check-fbx-a11y-stem.js and tools/check_struct_labels.js pass. A listening test with a real screen reader is still needed."
+ },
+ "bank-acids_esters-1-F004": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, stemDesc and molDesc: a drawing in a question now ends with a walk along its atoms, so branches, order and ring C=N bonds are heard. Hydrogens are left out when counting them is the task.",
+  "note": "tools/check-fbx-a11y-stem.js and tools/check_struct_labels.js pass. A listening test with a real screen reader is still needed."
+ },
+ "bank-acids_esters-1-F005": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, stemDesc and molDesc: a drawing in a question now ends with a walk along its atoms, so branches, order and ring C=N bonds are heard. Hydrogens are left out when counting them is the task.",
+  "note": "tools/check-fbx-a11y-stem.js and tools/check_struct_labels.js pass. A listening test with a real screen reader is still needed."
+ },
+ "bank-alcohols-1-F001": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, stemDesc and molDesc: a drawing in a question now ends with a walk along its atoms, so branches, order and ring C=N bonds are heard. Hydrogens are left out when counting them is the task.",
+  "note": "tools/check-fbx-a11y-stem.js and tools/check_struct_labels.js pass. A listening test with a real screen reader is still needed."
+ },
+ "bank-hydrocarbons-1-F005": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, stemDesc and molDesc: a drawing in a question now ends with a walk along its atoms, so branches, order and ring C=N bonds are heard. Hydrogens are left out when counting them is the task.",
+  "note": "tools/check-fbx-a11y-stem.js and tools/check_struct_labels.js pass. A listening test with a real screen reader is still needed."
+ },
+ "bank-isomers-1-F011": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, stemDesc and molDesc: a drawing in a question now ends with a walk along its atoms, so branches, order and ring C=N bonds are heard. Hydrogens are left out when counting them is the task.",
+  "note": "tools/check-fbx-a11y-stem.js and tools/check_struct_labels.js pass. A listening test with a real screen reader is still needed."
+ },
+ "bank-lipids-1-F010": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, stemDesc and molDesc: a drawing in a question now ends with a walk along its atoms, so branches, order and ring C=N bonds are heard. Hydrogens are left out when counting them is the task.",
+  "note": "tools/check-fbx-a11y-stem.js and tools/check_struct_labels.js pass. A listening test with a real screen reader is still needed."
+ },
+ "bank-lipids-1-F011": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, stemDesc and molDesc: a drawing in a question now ends with a walk along its atoms, so branches, order and ring C=N bonds are heard. Hydrogens are left out when counting them is the task.",
+  "note": "tools/check-fbx-a11y-stem.js and tools/check_struct_labels.js pass. A listening test with a real screen reader is still needed."
+ },
+ "bank-lipids-1-F012": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, stemDesc and molDesc: a drawing in a question now ends with a walk along its atoms, so branches, order and ring C=N bonds are heard. Hydrogens are left out when counting them is the task.",
+  "note": "tools/check-fbx-a11y-stem.js and tools/check_struct_labels.js pass. A listening test with a real screen reader is still needed."
+ },
+ "bank-lipids-1-F013": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, stemDesc and molDesc: a drawing in a question now ends with a walk along its atoms, so branches, order and ring C=N bonds are heard. Hydrogens are left out when counting them is the task.",
+  "note": "tools/check-fbx-a11y-stem.js and tools/check_struct_labels.js pass. A listening test with a real screen reader is still needed."
+ },
+ "bank-proteins-1-F001": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, stemDesc and molDesc: a drawing in a question now ends with a walk along its atoms, so branches, order and ring C=N bonds are heard. Hydrogens are left out when counting them is the task.",
+  "note": "tools/check-fbx-a11y-stem.js and tools/check_struct_labels.js pass. A listening test with a real screen reader is still needed."
+ },
+ "bank-proteins-1-F005": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, stemDesc and molDesc: a drawing in a question now ends with a walk along its atoms, so branches, order and ring C=N bonds are heard. Hydrogens are left out when counting them is the task.",
+  "note": "tools/check-fbx-a11y-stem.js and tools/check_struct_labels.js pass. A listening test with a real screen reader is still needed."
+ },
+ "bank-amines-1-F009": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, stemDesc and molDesc: a drawing in a question now ends with a walk along its atoms, so branches, order and ring C=N bonds are heard. Hydrogens are left out when counting them is the task.",
+  "note": "tools/check-fbx-a11y-stem.js and tools/check_struct_labels.js pass. A listening test with a real screen reader is still needed."
+ },
+ "bank-chirality-1-F015": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, stemDesc and molDesc: a drawing in a question now ends with a walk along its atoms, so branches, order and ring C=N bonds are heard. Hydrogens are left out when counting them is the task.",
+  "note": "tools/check-fbx-a11y-stem.js and tools/check_struct_labels.js pass. A listening test with a real screen reader is still needed."
+ },
+ "bank-chirality-1-F016": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, stemDesc and molDesc: a drawing in a question now ends with a walk along its atoms, so branches, order and ring C=N bonds are heard. Hydrogens are left out when counting them is the task.",
+  "note": "tools/check-fbx-a11y-stem.js and tools/check_struct_labels.js pass. A listening test with a real screen reader is still needed."
+ },
+ "bank-carbs-1-F007": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, stemDesc and molDesc: a drawing in a question now ends with a walk along its atoms, so branches, order and ring C=N bonds are heard. Hydrogens are left out when counting them is the task.",
+  "note": "tools/check-fbx-a11y-stem.js and tools/check_struct_labels.js pass. A listening test with a real screen reader is still needed."
+ },
+ "bank-structure-1-F001": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, stemDesc and molDesc: a drawing in a question now ends with a walk along its atoms, so branches, order and ring C=N bonds are heard. Hydrogens are left out when counting them is the task.",
+  "note": "tools/check-fbx-a11y-stem.js and tools/check_struct_labels.js pass. A listening test with a real screen reader is still needed."
+ },
+ "bank-structure-1-F007": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, stemDesc and molDesc: a drawing in a question now ends with a walk along its atoms, so branches, order and ring C=N bonds are heard. Hydrogens are left out when counting them is the task.",
+  "note": "tools/check-fbx-a11y-stem.js and tools/check_struct_labels.js pass. A listening test with a real screen reader is still needed."
+ },
+ "bank-metabolism-1-F007": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, fCycle: side margins fit the longest label, and labels on the left half point the right way.",
+  "note": "Rendered and looked at: urea cycle, citric acid cycle and beta oxidation."
+ },
+ "bank-metabolism-1-F008": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, fCycle: side margins fit the longest label, and labels on the left half point the right way.",
+  "note": "Rendered and looked at: urea cycle, citric acid cycle and beta oxidation."
+ },
+ "bank-metabolism-2-F007": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, fCycle: side margins fit the longest label, and labels on the left half point the right way.",
+  "note": "Rendered and looked at: urea cycle, citric acid cycle and beta oxidation."
+ },
+ "bank-metabolism-2-F008": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, fCycle: side margins fit the longest label, and labels on the left half point the right way.",
+  "note": "Rendered and looked at: urea cycle, citric acid cycle and beta oxidation."
+ },
+ "bank-metabolism-2-F009": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "js/fbx.js, fCycle: side margins fit the longest label, and labels on the left half point the right way.",
+  "note": "Rendered and looked at: urea cycle, citric acid cycle and beta oxidation."
+ },
+ "ch12-d-F001": {
+  "verdict": "APPLY",
+  "lead": "ok",
+  "manual": "figures/batchFL/met-ser-asp.svg: the aspartate side chain now bends at its CH2, so it reads CH2 then COO−.",
+  "note": "Rendered and looked at. The alt text was already right."
+ }
+}

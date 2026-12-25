@@ -1,0 +1,19 @@
+{
+ "packet": "ch15-b",
+ "pages_reviewed": [
+  "597209",
+  "597213",
+  "597214",
+  "597215"
+ ],
+ "images_viewed": 40,
+ "images_total": 40,
+ "assessment_items": 68,
+ "not_reviewed": [
+  "Per-choice feedback text and drawn figures of the 41 embedded Try It bank items (bank/metabolism.json): I solved each item from its stem and choices and all keys are right, but the feedback text and the rendered spiral/table figures belong to the bank packets.",
+  "The two embedded YouTube videos on 15.4 and the read-aloud recordings: not played, so captions and audio accuracy are not checked.",
+  "Embedded games and labs (Proton Swap! Buffer Lab, Urinalysis and Experiment 12 simulations): links are live, content not opened."
+ ],
+ "limits": "County diabetes prevalence (CDC PLACES) was checked only for consistency with Section 13.9, not re-pulled from the dataset. Clinical statements were checked against my own knowledge of the cited sources (ADA 2024 consensus report, CDC, MSD Manual); the publisher pages were not re-read line by line. Carbon counts in the chain figures were verified from the SVG source (line segments), not only by eye. Photo licenses on Wikimedia Commons were not looked up because the page gives no file links.",
+ "summary": "No Critical or Major findings. 40 findings: 6 Moderate, 34 Minor.\nChemistry is sound throughout. Every ATP count was redone and is right: palmitate 106, stearate 120, oleate 118.5, palmitoleate 104.5, the 7n - 6 formula, ATP per gram and per carbon, and every numeric embedded bank item (C8 to C24). The four beta-oxidation steps, enzymes, enzyme classes and coenzymes are right in text, table and all figures (trans C=C, OH on the beta carbon drawn L, 3-ketoacyl, thiolysis between alpha and beta). Activation figures balance in atoms and charge. Ketone body structures, ketogenesis (HMG-CoA), fatty acid synthesis (acetyl CoA carboxylase/biotin/ATP, malonyl, ACP, NADPH, 7 rounds, 14 NADPH) and protein digestion (pepsin, trypsin, chymotrypsin, zymogens, cut sites) are all correct.\nModerate: (1) 15.4 calls obesity simply 'a preventable condition'; (2) 15.4 presents BMI as the measure of obesity with no limits stated; (3) and (4) the single learning objectives of 15.5 and 15.7 miss the main tested content (ketosis vs ketoacidosis; amino acid pool and nitrogen balance); (5) and (6) the Clinical Connection boxes in 15.5 and 15.7 have no sources.\nKetosis vs ketoacidosis and the DKA material are medically sound, current (2024 consensus criteria, SGLT2 euglycemic DKA) and mostly person-first. Small points: 'uncontrolled / poorly controlled diabetes' and 'alcoholism' wording, the trigger list omits new-onset diabetes, one sentence gives an incomplete reason for dehydration, and the anion-gap normal value is worded confusingly.\nOther Minor items: one unbalanced parenthesis, four malformed headings, an unbalanced step in the ketogenesis table (missing CoA-SH), 'hydrogenation' used once for the NADPH reductions, the PPi hydrolysis equation's 2 H+, alt texts that omit enzyme names, and the unsaturated-fatty-acid rule being exact only for one double bond (bank item fb-3B-2101 applies it to linoleic acid).\nAll 40 images were opened. All links on the four pages are live. All embedded bank item ids exist."
+}

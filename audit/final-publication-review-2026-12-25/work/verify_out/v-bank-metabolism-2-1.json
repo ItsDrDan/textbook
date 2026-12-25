@@ -1,0 +1,172 @@
+{
+ "batch": "v-bank-metabolism-2-1",
+ "results": [
+  {
+   "id": "bank-metabolism-2-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the Section 14.3 text (page 597202). The carbon balance paragraph says the two CO2 carbons in a turn are not the two that just came in as acetyl. Recounted the wheel in the item figure: 3 NADH and 2 CO2 per turn, so 12 and 8 for four turns. The old text occurs once in w.",
+   "reason": "The bank line says something the book itself corrects. The new text keeps the count and drops the false claim about which carbons leave. The item is also in the ADAPT question list and the Final Boss game, so those copies need the same edit.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-2-F002",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as F001. The old text occurs once in x[2]. The new line still tells the student that each turn gives 2 CO2, not 1.",
+   "reason": "Same false claim in the wrong-answer line. The replacement is correct and agrees with Section 14.3. The item is also in the ADAPT question list and the Final Boss game, so those copies need the same edit.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-2-F003",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 14.3 step 1 and the step table (page 597202): the thioester bond to CoA is hydrolyzed in the same step, and both cycle figures say water joins in. So the line 'No water splits a bond' is false by the book's own text. The transferase key is the author's settled convention and is not touched. The old text occurs once in w.",
+   "reason": "The false sentence should go. I changed one phrase of the reviewer's text: 'join the acetyl group to oxaloacetate' became 'move the acetyl group onto oxaloacetate', because this item's own ligase feedback defines a ligase as an enzyme that joins two molecules, and CONVENTIONS.md words the transferase reason as moving the acetyl group. The ADAPT Chapter 14 copy and the Final Boss copy of fb-3B-2030 need the same edit.",
+   "new": [
+    "Water does break the thioester bond to free CoA–SH, but the main job of the enzyme is to move the acetyl group onto oxaloacetate, so it is not classed as a hydrolase. No hydrogen is removed (not an oxidoreductase)."
+   ],
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-2-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the item data: the only figure is the cycle wheel with compound names, and there is no stem structure. Checked the chemistry in the new line: succinate is OOC–CH2–CH2–COO and fumarate is OOC–CH=CH–COO. The old text occurs once in x[1].",
+   "reason": "The feedback points to structures that are not on the card. The new line gives the same information in words and is correct.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-2-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as F004. The old text occurs once in x[2].",
+   "reason": "Same broken pointer to a drawing. The replacement is correct and short.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-2-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as F004. The old text occurs once in h. The rest of the hint is unchanged.",
+   "reason": "The hint opens by pointing to structures that are not shown. The new opening says the same thing in words.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-2-F007",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the card for fb-3B-0494: the right-hand label reads 'Carbamoyl phospha' and stops at the edge. Read fCycle in js/fbx.js: the viewBox runs from x = -50 to 490, the label starts near x = 305 and is about 200 px wide, so it is clipped inside the SVG.",
+   "reason": "Real defect, and it is in the live widget too. The fix is a change to the widget code (fCycle in js/fbx.js), which the author must make and test.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-2-F008",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "fb-3B-0495 uses the same figure data as fb-3B-0494 (r 90, same 'Carbamoyl phosphate' label), so the same code clips it. I viewed the 0494 card, not this one.",
+   "reason": "Same clipped label. Needs the same widget code change.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-2-F009",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "fb-3B-0496 uses the same figure data as fb-3B-0494 (r 90, same label). I viewed the 0494 card, not this one.",
+   "reason": "Same clipped label, and here carbamoyl phosphate is also an answer choice. Needs the same widget code change. fb-3B-0321 has the same figure.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-2-F011",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the card for fb-3B-0480: the subscript in '2 H2O' is cut by the box below it. Read fPath: with step 44 the label baseline sits 3 px above the next box. The same step value and label are in fb-3B-0312, 0481 and 0482.",
+   "reason": "Real but small. The edit cannot be applied as a text replacement: the value is a number in the figure data (f[0].step), not in a text field. It also changes the figure layout in four items and should be looked at after it is redrawn.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-2-F012",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read js/fbx.js: fCycle ends with aria-label=\"metabolic cycle\" and fPath with aria-label=\"metabolic pathway\", and qHTML adds no other text for figures. I counted 30 items in bank/metabolism.json with a cycle or pathway figure. I did not recount the reviewer's list of 22 in the packet or the six with a hidden label.",
+   "reason": "Real accessibility gap. It needs new widget code that builds a spoken description from the figure data, which is the author's change to make.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-2-F013",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 15.9 (page 597216): 'Urea is made in the liver and excreted in urine' and 'the kidneys excrete'. The old text occurs once in q.",
+   "reason": "The liver makes urea and the kidneys excrete it, so the stem verb is wrong. One word changes and the question is the same. Note: a stem change alters the item's wording fingerprint in the stats. The item is also in the ADAPT question list and the Final Boss game, so those copies need the same edit.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-2-F014",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Computed the three totals: course values 60 + 12.5 + 7.5 - 2 = 78. Old values with 12 per acetyl CoA: 72 + 15 + 10 - 2 = 95. Old NADH and FADH2 values with the table's 10 per acetyl CoA: 83. The Section 14.2 box says older sources give 12 ATP per acetyl CoA. The old text occurs once in w.",
+   "reason": "As written, a student who tries the stated mistake with the table gets 83, not 95. Naming all three old values makes the line reproducible, and the 12 is already in the book.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-2-F015",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same arithmetic as F014. The old text occurs once in x[3].",
+   "reason": "Same incomplete explanation in the wrong-answer line. The fix is correct.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-2-F016",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted both ways of writing the ion across the bank: the plain form NH4 then + appears 22 times and the stacked form 15 times. Both display correctly.",
+   "reason": "This is a style difference, not an error. Changing one line of 22 does not make the bank consistent.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-2-F017",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the item: the hint spells the keyed word in three parts (gluco, neo, genesis). Checked the new hint: lysis means splitting, genesis means making, neo means new are all correct and are used in the item's own explanation.",
+   "reason": "The hint gives the answer outright. The new hint gives the word parts shared by the four choices and leaves the last step to the student.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-2-F018",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched the Section 13.4 text (page 597192) for 'isomer': no match. Section 13.5 (page 597193) step 2 teaches the glucose 6-phosphate to fructose 6-phosphate isomerization. Then searched pages/live for the item id: it is listed by id in the Try It frame on the 13.4 page (597192) as well as on 13.5 and the Chapter 13 games page.",
+   "reason": "The idea is first taught in 13.5, so the tag is wrong. But the item is listed by id in the 13.4 Try It set, so a retag alone leaves it in front of 13.4 readers. The author must decide whether to take it out of that set.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-2-F020",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read both items: fb-3B-1001 and fb-3B-2012 are in Section 13.5, ask the enzyme class of hexokinase, and share the key and all three distractors. The 2012 stem says 'transfers'.",
+   "reason": "Real near-duplicate, and the stem verb points at the key. Whether to retire one item or reword it is the author's choice.",
+   "audio": false
+  }
+ ],
+ "new_findings": [],
+ "not_checked": []
+}

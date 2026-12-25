@@ -1,0 +1,385 @@
+{
+ "batch": "v-ch15-2",
+ "results": [
+  {
+   "id": "ch15-c-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the Nursing box in pages/live/597208.html. Healthy adults have a measurable ALT and AST (the lab reference range is not zero), so 'only when cells are damaged' is too strong. The new clause fits the sentence and agrees with bank item fb-3B-2052 ('a high level').",
+   "reason": "The claim is real and the fix is small and correct. The read-aloud for 15.8 says the old words, so it needs a re-record.",
+   "audio": true
+  },
+  {
+   "id": "ch15-c-F002",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the box. Transamination only moves an amino group, so a failed transamination does not raise blood ammonia, and high ammonia is not a sign of vitamin B6 deficiency. Section 15.9 ties high ammonia to the liver and the urea cycle only.",
+   "reason": "The problem is real. The reviewer's 'this nitrogen' has nothing to point back to (the sentence before is about the mouth), so I named the nitrogen. The read-aloud says the old sentence.",
+   "new": [
+    "When the liver fails, it can no longer turn the nitrogen from amino acids into urea, and blood ammonia rises (Section 15.9)."
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch15-c-F003",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the objectives box and the page. One broad objective; the page teaches transamination, oxidative deamination and ALT/AST.",
+   "reason": "Rewriting learning objectives is the author's call. The author must decide whether to replace the single objective with the three proposed ones (the read-aloud also speaks the objective).",
+   "audio": true
+  },
+  {
+   "id": "ch15-c-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the Example 1 pictures: alanine and glutamate are drawn with H3N+, while the Check says NH2. The caption of the same example already says 'amino group'.",
+   "reason": "A small mismatch between words and drawing; 'amino group' fits both drawing styles and changes nothing else. The read-aloud already says 'lost its amino group', so no re-record.",
+   "audio": false
+  },
+  {
+   "id": "ch15-c-F008",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched the AASLD/EASL 2014 hepatic encephalopathy guideline PDF (aasld.org) and read the nutrition part: recommendation 31, 'Daily protein intake should be 1.2-1.5 g/kg/day', and 'There is consensus that low-protein nutrition should be avoided for patients with HE'; it allows some restriction only in the first few days of an overt episode, not prolonged. Fetched the ACG summary of the 2026 ACG hepatic encephalopathy guideline (gi.org): protein restriction 'is explicitly discouraged', target 1.2 to 1.5 g/kg/day, and it notes restriction is 'still practiced in some centers'. For urea cycle disorders, a web search of the GeneReviews overview and a 2021 review confirmed that a protein-restricted diet (with supplements and nitrogen-scavenger drugs) is still standard, except citrin deficiency; 'partly' covers that. Searched all pages and the bank: no other place says to limit protein in liver disease.",
+   "reason": "The finding is right: the old sentence is out of date for hepatic encephalopathy and still true for urea cycle disorders. I changed 'protein is no longer restricted' to 'current guidelines advise against limiting protein', because some centers still restrict it and the guideline wording is what I could confirm. The author may want to add a Source link (the AASLD/EASL 2014 guideline) as the box does for its other facts. The read-aloud for 15.9 says the old sentence.",
+   "new": [
+    "Urea cycle disorders are managed partly by limiting dietary protein. In cirrhosis, current guidelines advise against limiting protein, because these patients need it to keep their muscle. Lactulose, a non-absorbed disaccharide, lowers ammonia"
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch15-c-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the box. The same paragraph says BUN rises in dehydration, so 'has a kidney problem' is stated too firmly. The new clause matches the hedged second half ('points to the liver') and bank item fb-3B-2315.",
+   "reason": "Real and small. The read-aloud says 'is a kidney problem', so it needs a re-record.",
+   "audio": true
+  },
+  {
+   "id": "ch15-c-F010",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Own biochemistry: most mammals have uricase and turn uric acid into allantoin; humans and other apes do not, so urate stays in the blood, where it is a main plasma antioxidant. The rest of the box is about humans.",
+   "reason": "The old sentence overstates ('mammals', 'in their cells'). The new one is correct and short. The read-aloud does not have this sentence.",
+   "audio": false
+  },
+  {
+   "id": "ch15-c-F011",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Compared alt and figcaption in the source: they are the same string. Opened the picture: benzene ring, then CH2, CH2, CH2, then the COOH carbon (4-phenylbutanoic acid).",
+   "reason": "The repeated caption makes a screen reader read the description twice; the short caption is enough. The reviewer also asked for a clearer carbon count in the alt but gave no edit, so I added one (three CH2 groups, then COOH).",
+   "extra_edits": [
+    {
+     "file": "pages/live/597216.html",
+     "old": "alt=\"Skeletal structure of phenylbutyric acid: a benzene ring attached to a three-carbon chain ending in a carboxylic acid group (COOH). The drug is its sodium salt.\"",
+     "new": "alt=\"Skeletal structure of phenylbutyric acid: a benzene ring attached to a chain of three CH2 groups that ends in a carboxylic acid group (COOH). The drug is its sodium salt.\""
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch15-c-F012",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the objectives box and the Lecture Connection. One objective; the Lecture Connection lists more (nitrogen sources, cost, locations, BUN and ammonia).",
+   "reason": "Rewriting learning objectives is the author's call. The author must decide whether to adopt the three proposed objectives (the read-aloud also speaks the objective).",
+   "audio": true
+  },
+  {
+   "id": "ch15-c-F013",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the paragraph, the Professor Tip and Figure 15.9.1. The figure shows five reactions (entry step plus four), so 'five steps ... as shown in Figure 15.9.1' is correct and the cross-reference works. The Professor Tip already explains the two ways of counting.",
+   "reason": "Nothing is wrong; the bridge sentence would only repeat the Professor Tip. Below the bar for a publication fix.",
+   "audio": false
+  },
+  {
+   "id": "ch15-c-F014",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Ran the widget's filter (js/widget.js) on bank/metabolism.json: the q= search matches 28 items, 13 of them the Section 15.9 set. Reproduced the stable 10-question sample with the widget's hash: fb-3B-0494, 0163, 0179, 0180, 2364, 2054, 0471, 2312, 0496, 2313. That is six urea-cycle items, two Cori-cycle items, one ketoacidosis item and one glucogenic/ketogenic item. Only four bank items are tagged 15.10.",
+   "reason": "Confirmed as the reviewer says. The author must choose the question list for this set (and whether to write a few more glucogenic/ketogenic items); the iframe, the 'open in a new tab' link and the t/597210a short link change together.",
+   "audio": false
+  },
+  {
+   "id": "ch15-c-F015",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Found the sentence twice in pages/live/597210.html and once in the Chapter Guide. Section 15.8 does teach that glutamate is oxidized by NAD+. The wording comes from the lecture slides (slides_text file 15, line 484: 'Human body cannot oxidized N-containing compounds, Therefore ... the N atoms must be removed').",
+   "reason": "The tension with 15.8 is real, but this is the lecture's own sentence. The author must decide whether to reword it; if so, change both places in 15.10, the Chapter Guide (ch15-c-F024) and the 15.10 read-aloud together.",
+   "audio": true
+  },
+  {
+   "id": "ch15-c-F016",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the paragraph in the source. The first sentence is ungrammatical ('are left as C skeleton of amino acid') and the paragraph spells the term two ways.",
+   "reason": "A plain grammar fix; MathJax is kept. I added the third sentence ('Ketoacids are either used') so the spelling matches through the paragraph, as the reviewer's fix note asks. The read-aloud already says 'an alpha-keto acid is left'.",
+   "extra_edits": [
+    {
+     "file": "pages/live/597210.html",
+     "old": "\\(\\alpha\\)-Ketoacids are either used",
+     "new": "\\(\\alpha\\)-Keto acids are either used"
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch15-c-F017",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the table, Figure 15.10.1 alt text, the 'seven products' list, the practice item and the summary: all say acetoacetyl CoA; only the table cell says acetoacetate. Chemistry: leucine gives acetyl CoA plus acetoacetate and lysine gives acetoacetyl CoA; acetoacetyl CoA is the name the book teaches as one of the seven products.",
+   "reason": "A real mismatch inside one page; the fix uses the name the page teaches. The read-aloud does not read this cell.",
+   "audio": false
+  },
+  {
+   "id": "ch15-c-F018",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the Lecture Connection: the next sentence names Sections 15.8 and 15.9, so the 'three pages' are book pages, not lecture pages.",
+   "reason": "A slip of one word; the fix is right. The read-aloud does not have this sentence.",
+   "audio": false
+  },
+  {
+   "id": "ch15-c-F020",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted in pages/live/597217.html: glutamine synthetase, S-adenosylmethionine, cystathionine and tetrahydrofolate each occur once, in this tip only.",
+   "reason": "The tip names four terms the page no longer has. The reviewer's list (how glutamine, proline, serine, glycine and cysteine are made) would newly say that what the Lecture Connection table shows for those amino acids is background, which is a scope call. I used the wording of the 15.11 read-aloud instead ('The finer details of the pathways are background'), which drops the missing terms and adds no new claim.",
+   "new": [
+    "The finer details of the pathways above are background."
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch15-c-F023",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Exercise 8 and its answer (inline and print key). All three fuels reach acetyl CoA; the key says 'Only glucose itself ... can be made into glucose', which is circular. Alanine does pass through pyruvate and is glucogenic, so the proposed swap is sound.",
+   "reason": "The weakness is real, but swapping the example molecule changes the problem. The author must decide whether to replace glucose with alanine (question, inline answer and print key together).",
+   "audio": false
+  },
+  {
+   "id": "ch15-c-F024",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Chapter Summary 9: the sentence is there, and two sentences later glutamate is oxidized with NAD+. The wording follows the lecture slide (slides_text file 15, line 484).",
+   "reason": "Same question as ch15-c-F015. The replacement text is fine, but it should go in only if the author also changes Section 15.10, so the guide and the section stay the same.",
+   "audio": false
+  },
+  {
+   "id": "ch15-c-F025",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Section 15.7 Lecture Connection says 'about 10 to 15%' (with a CDC source) and Section 15.10 says 'about 10 to 15%'; the guide says 'about 10%'. The lecture slide says 10%, but the author already chose 10 to 15% in both sections.",
+   "reason": "The guide should match the two sections it summarizes. The entity is kept.",
+   "audio": false
+  },
+  {
+   "id": "ch15-c-F026",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read Section 15.7: 'Nitrogen balance occurs when the amount of nitrogen taken in as protein equals the amount excreted', then negative and positive balance. The guide line lists the same three states in the same order.",
+   "reason": "The summary repeats what Section 15.7 teaches; it is short, not wrong. The Key Terms row on the same page gives the wider definition. Below the bar.",
+   "audio": false
+  },
+  {
+   "id": "ch15-c-F027",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the concept map picture and the SVG fills: the four detail boxes in the bottom row are tinted light purple; the pathway boxes are white.",
+   "reason": "Naming the position as well as the color is correct for this map. The same sentence is on all 15 Chapter Guide pages and other batches propose slightly different wordings; the lead should pick one wording for all.",
+   "audio": false
+  },
+  {
+   "id": "ch15-c-F028",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the step 2 picture: a curved arrow shows ATP going in and AMP + PPi coming out, with argininosuccinate synthetase under the arrow. The alt text does not mention the ATP. The step 1 alt already names what leaves (phosphate).",
+   "reason": "The ATP is part of the cost students must count, and sighted readers see it. The new alt is accurate and the attribute stays well formed.",
+   "audio": false
+  },
+  {
+   "id": "ch15-d-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "16 / 6 = 2.67, so no whole number of glucose has 16 carbons; 3 is the closest (18 C). 3 x 32 = 96 ATP; 96 / 18 = 5.3 and 106 / 16 = 6.6 per carbon. 32 per glucose and 106 per palmitate are the book's values (CONVENTIONS.md). The existing answer fits the reworded question without change.",
+   "reason": "Part (a) cannot be answered as asked and part (b) needs the 32. The rewording keeps the same problem and the same answer.",
+   "audio": false
+  },
+  {
+   "id": "ch15-d-F002",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Acetyl CoA is mainly oxidized in the citric acid cycle; Section 15.10's hub table lists 'CO2 + ATP (citric acid cycle), fatty acids, ketone bodies, cholesterol; not glucose'. So 'can only go to fatty acids or ketone bodies' is false.",
+   "reason": "A false statement in an answer; the fix agrees with Section 15.10. The print answer key has the same sentence and was not covered, so I added it.",
+   "extra_edits": [
+    {
+     "file": "pages/live/597219.html",
+     "old": "<strong>Problem 15.67</strong></p><div>(a) Pyruvate, acetyl CoA, acetoacetyl CoA, &alpha;-ketoglutarate, succinyl CoA, fumarate, oxaloacetate. (b) Glucogenic: pyruvate and the four citric acid cycle intermediates, because they can be made into glucose; ketogenic: acetyl CoA and acetoacetyl CoA, which can only go to fatty acids or ketone bodies.",
+     "new": "<strong>Problem 15.67</strong></p><div>(a) Pyruvate, acetyl CoA, acetoacetyl CoA, &alpha;-ketoglutarate, succinyl CoA, fumarate, oxaloacetate. (b) Glucogenic: pyruvate and the four citric acid cycle intermediates, because they can be made into glucose; ketogenic: acetyl CoA and acetoacetyl CoA, which cannot be made into glucose; they are burned in the citric acid cycle or made into fatty acids or ketone bodies."
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch15-d-F003",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Charge count: left, glutamate (1-) + NAD+ (1+) = 0; right without H+, alpha-ketoglutarate (2-) + NH4+ (1+) + NADH = 1-. One H+ is missing. Section 15.8 writes the same equation with '+ NADH + H+'. The table is not repeated in the print key.",
+   "reason": "The equation is unbalanced and differs from Section 15.8. The fix is right and the cell stays well formed.",
+   "audio": false
+  },
+  {
+   "id": "ch15-d-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Ammonia is the base; the ammonium ion is its conjugate acid. The question asks why NH4+ is unsafe, so the answer should still name ammonium, and the new text does.",
+   "reason": "Real and small. The print answer key has the same sentence and was not covered, so I added it.",
+   "extra_edits": [
+    {
+     "file": "pages/live/597219.html",
+     "old": "ammonia/ammonium is a base (Chapter 7) that disturbs the pH and the chemistry inside cells, especially brain cells. Packing two nitrogens into one harmless molecule also saves water during excretion. (c) The liver makes urea and the kidneys excrete it, so a <strong>high BUN</strong> usually means the <strong>kidneys</strong> are not clearing it (or protein breakdown is excessive), while a <strong>very low BUN</strong> can mean the <strong>liver</strong> is too damaged to make it.</div></div>",
+     "new": "ammonia is a base (Chapter 7), and ammonia with its ammonium ion disturbs the pH and the chemistry inside cells, especially brain cells. Packing two nitrogens into one harmless molecule also saves water during excretion. (c) The liver makes urea and the kidneys excrete it, so a <strong>high BUN</strong> usually means the <strong>kidneys</strong> are not clearing it (or protein breakdown is excessive), while a <strong>very low BUN</strong> can mean the <strong>liver</strong> is too damaged to make it.</div></div>"
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch15-d-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Problem 15.55. The three fuels are glycogen glucose, adipose palmitate and muscle alanine; lipoprotein lipase acts on none of them. A fasting patient has no chylomicrons, but the liver still releases VLDL, so 'none here, the patient is fasting' is not right for VLDL.",
+   "reason": "The fix answers the question that was asked and removes the wrong hint about VLDL. The print answer key copy was not covered, so I added it.",
+   "extra_edits": [
+    {
+     "file": "pages/live/597219.html",
+     "old": "(none here, the patient is fasting); hormone-sensitive lipase acts on the stored triacylglycerol that released the palmitate; the aminotransferase acts on alanine.</div></div>",
+     "new": "(so it acts on none of these three fuels; a fasting patient has no chylomicrons); hormone-sensitive lipase acts on the stored triacylglycerol that released the palmitate; the aminotransferase acts on alanine.</div></div>"
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch15-d-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the numbers: Y 20 - 31 = -11 g; Z 11 - 14 = -3 g. Negative nitrogen balance means protein breakdown is ahead of protein synthesis (Section 15.7); the urea cycle only disposes of the nitrogen.",
+   "reason": "The old clause compares the wrong two things. The new one agrees with Section 15.7. The print answer key copy was not covered, so I added it.",
+   "extra_edits": [
+    {
+     "file": "pages/live/597219.html",
+     "old": "so the urea cycle is running faster than protein synthesis in Y and Z.</div></div>",
+     "new": "so in Y and Z body protein is being broken down faster than it is rebuilt, and the urea cycle is clearing the extra nitrogen.</div></div>"
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch15-d-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Brain, red blood cells and liver take in glucose without insulin; muscle and fat cells need insulin to move GLUT4 to the surface. Section 15.2 teaches GLUT4 for the fat cell.",
+   "reason": "The old wording is too broad; the fix is three words and agrees with Section 15.2. The print answer key copy was not covered, so I added it.",
+   "extra_edits": [
+    {
+     "file": "pages/live/597219.html",
+     "old": "<strong>Problem 15.13</strong></p><div>Without insulin, cells cannot use glucose,",
+     "new": "<strong>Problem 15.13</strong></p><div>Without insulin, muscle and fat cells cannot take in glucose,"
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch15-d-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Course rule (Section 15.4: 'At the level of this course, count one fewer FADH2 per pre-existing double bond'): 9(10) + 8(2.5) + 6(1.5) - 2 = 117. The number stays. In the real pathway only the odd-carbon double bond skips the FAD step, so the label is honest.",
+   "reason": "The edit only labels the answer as the course rule, as Section 15.4 and the bank items do. It changes no number and nothing that is taught. The print answer key copy was not covered, so I added it.",
+   "extra_edits": [
+    {
+     "file": "pages/live/597219.html",
+     "old": "<strong>Problem 15.19</strong></p><div>8 cycles; 9 acetyl CoA; 8 NADH; 6 FADH<sub>2</sub> (one fewer per existing C=C)",
+     "new": "<strong>Problem 15.19</strong></p><div>8 cycles; 9 acetyl CoA; 8 NADH; 6 FADH<sub>2</sub> (one fewer per existing C=C, the rule used in this course)"
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch15-d-F010",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the six cumulative problem titles: 15.2 to 15.6 all list Chapter 15; 15.1 (beta-oxidation of stearic acid, a Chapter 15 topic) does not.",
+   "reason": "A plain omission. The print answer key repeats the title, so I added it.",
+   "extra_edits": [
+    {
+     "file": "pages/live/597219.html",
+     "old": "(Chapters 3, 4, 5, 9 and 14)</strong>",
+     "new": "(Chapters 3, 4, 5, 9, 14 and 15)</strong>"
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch15-d-F011",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Searched all pages: every chapter's Find the Error answer ends with a plain-text 'Review: Section X.Y' (15 pages, same form).",
+   "reason": "Plain text here is the book's pattern, not an error. Linking only Chapter 15 would make it the odd one out.",
+   "audio": false
+  },
+  {
+   "id": "ch15-d-F012",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the heading and its 13 problems; compared Chapters 13 and 14, which have the same heading and the same intro sentence.",
+   "reason": "The intro is a standing study prompt used in three chapters and is not wrong. This is a wording preference; if it changes, it should change in all three chapters together (another batch proposes a different wording for Chapter 13).",
+   "audio": false
+  },
+  {
+   "id": "ch15-d-F017",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the CATEGORIES and TOPICS lists in the game source (local clone of the metabolism game): categories Pathways, ATP Accounting, Reactions & Coenzymes, Fuel Fates & Health, Rosa's Case Files; topics include Put it in order, Coenzyme count, Fatty acid ATP, Name the reaction. 'Pathway Order' and 'Count the Coenzymes' do not occur. Checked the content: Put it in order has beta-oxidation, ketone bodies and 'What happens to an amino group'; Name the reaction has transamination and oxidative deamination. I read the local clone, not the live site.",
+   "reason": "The names in the book do not match the game menus; the new line uses the real names and the entities are well formed. Chapters 13 and 14 have the same kind of fix in other batches with a simpler style (topic names only); the lead may want one style for all three.",
+   "audio": false
+  }
+ ],
+ "new_findings": [],
+ "not_checked": []
+}

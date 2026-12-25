@@ -1,0 +1,17 @@
+{
+ "packet": "ch09-d",
+ "pages_reviewed": [
+  "597151",
+  "597239"
+ ],
+ "images_viewed": 53,
+ "images_total": 53,
+ "assessment_items": 85,
+ "not_reviewed": [
+  "The bank questions served inside the three Try It iframes (9.8 cumulative mix; 9.9 'Fatty acids and triacylglycerols' and 'Lipids'): only the embed settings were checked (ids exist, section tags, chapter filter). The questions belong to the bank packets.",
+  "Game play in Lipid Lab, Sticky Molecules, Final Boss, Daily 5, Carbon Cosmos, Trail Mixture and Periodic Pursuit: not played. I checked only that the mode names and deep links named on the page exist in the live game pages.",
+  "The live ADAPT assignment for Chapter 9 (question count, points, attempts): not opened."
+ ],
+ "limits": "The 53 image markers are 23 different files (each answer figure appears in the tap-to-open answer and again in the print key); all 23 were opened, and carbon counts of the 11 skeletal drawings were also checked from the SVG line data. The raw file pages/live/597239.html is older than the live page: it has no Review Games section, so that section was reviewed from the review text and no exact old strings could be given for it. Every answer on 9.8 appears twice in the raw HTML (inline and print key); my old/new strings target the inline copy, and the print key must be rebuilt with tools/answerkey.js after any answer edit. Reference melting points and clinical facts were checked from my own knowledge; one web check was made (NSAIDs and asthma). Print layout and screen-reader behavior were not tested on a device.",
+ "summary": "9.8 Practice Problems: all 73 problems, 3 case-set questions and 6 cumulative problems were solved independently, every lettered part. No answer key is wrong. Every formula, carbon count, omega class, hydrogenation count and the Friedewald arithmetic checks out, and all 20 answer structures are drawn correctly (carbon counts, cis C9=C10, sphingosine, beta-D-galactose).\nNo Critical or Major findings. Two Moderate: Problem 9.51 has a patient with asthma taking ibuprofen with no caution that NSAIDs can worsen asthma in some patients; Problem 9.64's note on trilaurin and coconut oil contradicts itself (46 °C vs 24 °C).\nTwenty Minor: pale stools credited to fat rather than missing bile pigment (Cumulative 9.6); HDL target without the women's cut-off (9.55); 'Sphingomyelin has no ester' (9.71); fish oil credited to alpha-linolenic acid (Cumulative 9.5); loose wording in Cumulative 9.2 and 9.3; 'several C=C' (9.69); a dated margarine label (9.48); 'Label' with nothing to label (9.24); two chapter tags missing Chapter 6; one alt-text typo and one thin alt text; bare-number link text.\nThe print answer key is out of step with the web answers for 12 problems (letter only, no explanation); re-running tools/answerkey.js fixes it.\n9.9 Practice Games: the Lipid Lab directions use four mode names that the live game no longer has (now Fatty Acids, Fat Reactions, Lipid Families, Membranes & Health). The four main games have no printed web address. The Try It embeds are set up correctly (all 40 listed ids exist and are Section 9.1 or 9.2; the Lipids filter leaves only Chapter 9 items; the cumulative mix is limited to Chapters 1 to 9).\nNo equity problems found; clinical scenarios are respectful and, apart from 9.51, properly qualified. Headings are in order (h2 only); both tables have captions and header cells."
+}

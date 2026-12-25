@@ -1,0 +1,335 @@
+[
+ {
+  "page": "597203",
+  "section": "14.4",
+  "kind": "claim",
+  "text": "U.S.: CO poisoning not linked to fires kills more than 400 people a year and sends over 100,000 to emergency departments",
+  "source_given": "CDC, About Carbon Monoxide Poisoning, 2024, https://www.cdc.gov/carbon-monoxide/about/index.html",
+  "status": "sourced",
+  "note": "Matches the standard CDC figures."
+ },
+ {
+  "page": "597203",
+  "section": "14.4",
+  "kind": "claim",
+  "text": "California: more than 600 ED visits a year; highest rates in people 65 and older",
+  "source_given": "Tracking California, Carbon Monoxide, https://www.trackingcalifornia.org/topics/carbon-monoxide",
+  "status": "sourced",
+  "note": "Checked on the source page 2026-12-25: 'over 600 ED visits annually' and 'Rates are highest in people age 65 and over.'"
+ },
+ {
+  "page": "597203",
+  "section": "14.4",
+  "kind": "claim",
+  "text": "Generators, grills and camp stoves should never be run inside a home, basement or garage",
+  "source_given": "CDC, Clinical Guidance for Carbon Monoxide (CO) Poisoning, 2024, https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/index.html",
+  "status": "sourced",
+  "note": "Checked: CDC says generators 'should never be used inside a home, basement, garage, or camper.' The fetched answer from the clinical page named generators only; grills and camp stoves were not confirmed there (they may be on the CDC 'About' page, source 1, which was not re-opened)."
+ },
+ {
+  "page": "597203",
+  "section": "14.4",
+  "kind": "claim",
+  "text": "CO binds hemoglobin about 200–250 times more tightly than O2; CO also binds cytochrome c oxidase",
+  "source_given": "Afzal M, et al., Diagnostics, 2025, https://pmc.ncbi.nlm.nih.gov/articles/PMC11899572/",
+  "status": "sourced",
+  "note": "Standard values."
+ },
+ {
+  "page": "597203",
+  "section": "14.4",
+  "kind": "claim",
+  "text": "CO disrupts oxygen use, not just oxygen delivery",
+  "source_given": "CDC, Clinical Guidance for Carbon Monoxide (CO) Poisoning, 2024, https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/index.html",
+  "status": "sourced",
+  "note": "Checked: CDC page describes 'disrupting oxygen utilization and respiration at the cellular level'."
+ },
+ {
+  "page": "597203",
+  "section": "14.4",
+  "kind": "claim",
+  "text": "Fire smoke (burning plastic, vinyl, wool, silk) releases hydrogen cyanide; fire victims often have both CO and cyanide; high lactate is a clue",
+  "source_given": "Lawson-Smith P, et al., Scand J Trauma Resusc Emerg Med, 2011, https://pmc.ncbi.nlm.nih.gov/articles/PMC3058018/",
+  "status": "sourced",
+  "note": ""
+ },
+ {
+  "page": "597203",
+  "section": "14.4",
+  "kind": "claim",
+  "text": "Standard pulse oximeter misreads carboxyhemoglobin as oxyhemoglobin",
+  "source_given": "CDC, Clinical Guidance for Carbon Monoxide (CO) Poisoning, 2024, https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/index.html; Afzal M, et al., Diagnostics, 2025, https://pmc.ncbi.nlm.nih.gov/articles/PMC11899572/",
+  "status": "sourced",
+  "note": "Checked: CDC says the two-wavelength pulse oximeter 'is not accurate when COHgb is present'."
+ },
+ {
+  "page": "597203",
+  "section": "14.4",
+  "kind": "claim",
+  "text": "100% oxygen, usually about 4–5 hours; hyperbaric oxygen considered for severe cases and preferred in pregnancy",
+  "source_given": "CDC, Clinical Guidance for Carbon Monoxide (CO) Poisoning, 2024, https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/index.html",
+  "status": "sourced",
+  "note": "Checked: 'usually about 4-5 hours'; 'Hyperbaric oxygen is the treatment of choice for pregnant women'."
+ },
+ {
+  "page": "597203",
+  "section": "14.4",
+  "kind": "claim",
+  "text": "California SB 183 (2010): CO alarms required; single-family homes by July 1, 2011, other dwellings by January 1, 2013",
+  "source_given": "California Health and Safety Code §17926, https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=17926",
+  "status": "sourced",
+  "note": "Dates match the statute as the reviewer knows it; not re-opened on the web."
+ },
+ {
+  "page": "597203",
+  "section": "14.4",
+  "kind": "claim",
+  "text": "OSHA lists warehouses and forklift operators among CO exposure risks",
+  "source_given": "OSHA Carbon Monoxide Poisoning fact sheet, https://www.osha.gov/sites/default/files/publications/CARBONMONOXIDE-FACTSHEET.pdf",
+  "status": "sourced",
+  "note": ""
+ },
+ {
+  "page": "597203",
+  "section": "14.4",
+  "kind": "claim",
+  "text": "Iowa poisonings traced to propane-powered forklifts in poorly ventilated workplaces",
+  "source_given": "CDC MMWR 1999, https://www.cdc.gov/mmwr/preview/mmwrhtml/mm4849a2.htm",
+  "status": "sourced",
+  "note": ""
+ },
+ {
+  "page": "597203",
+  "section": "14.4",
+  "kind": "claim",
+  "text": "DNP was once sold as a diet drug; fatal overheating led to its ban",
+  "source_given": "Grundlingh J, et al., J Med Toxicol, 2011, https://pmc.ncbi.nlm.nih.gov/articles/PMC3550200/",
+  "status": "sourced",
+  "note": ""
+ },
+ {
+  "page": "597203",
+  "section": "14.4",
+  "kind": "claim",
+  "text": "Hydroxocobalamin binds cyanide to form cyanocobalamin, excreted by the kidneys; urine turns red",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct as far as the reviewer knows (the red color is from the cobalamins themselves). A drug-label or toxicology source would help."
+ },
+ {
+  "page": "597203",
+  "section": "14.4",
+  "kind": "claim",
+  "text": "Dicumarol and 2,4-dinitrophenol are uncouplers; oligomycin A blocks the H+ channel of ATP synthase; salicylate in extreme excess uncouples",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard biochemistry (from the Malik source text)."
+ },
+ {
+  "page": "597203",
+  "section": "14.4",
+  "kind": "claim",
+  "text": "Redox potential difference NADH/O2 = 1.14 V, about −220 kJ/mol",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Recomputed: −2 × 96.485 × 1.14 = −220 kJ/mol. Standard textbook value."
+ },
+ {
+  "page": "597203",
+  "section": "14.4",
+  "kind": "claim",
+  "text": "Human ATP synthase rotor has 8 c subunits (8 H+ per turn, 3 ATP)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct for animal mitochondria (bovine structure, Watt et al. 2010). The page notes this was a correction to the source."
+ },
+ {
+  "page": "597203",
+  "section": "14.4",
+  "kind": "claim",
+  "text": "Newborns have brown fat around the neck, between the shoulder blades, and around the kidneys and spine; adults keep small deposits around the neck and shoulders",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard physiology; consistent with Section 15.2."
+ },
+ {
+  "page": "597203",
+  "section": "14.4",
+  "kind": "claim",
+  "text": "Sepsis: inflammatory signals appear to impair mitochondria; lactate can rise despite normal oxygen saturation",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Hedged ('appear to'); acceptable, but a source would help."
+ },
+ {
+  "page": "597203",
+  "section": "14.4",
+  "kind": "claim",
+  "text": "Each 1 °C rise in body temperature raises oxygen demand by roughly 10%; therapeutic hypothermia after cardiac arrest",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "10% is a common teaching value (10–13%). 'Therapeutic hypothermia' is stated as routine; current practice is targeted temperature management with fever prevention. See finding."
+ },
+ {
+  "page": "597203",
+  "section": "14.4",
+  "kind": "claim",
+  "text": "Osteonecrosis of the jaw linked to poor blood supply after radiation and, as one proposed cause, with bone-active drugs",
+  "source_given": "Omolehinwa and Akintoye, Chemical and Radiation Associated Jaw Lesions, https://pmc.ncbi.nlm.nih.gov/articles/PMC4762602/",
+  "status": "sourced",
+  "note": "Source has no year or journal in the citation text."
+ },
+ {
+  "page": "597203",
+  "section": "14.4",
+  "kind": "claim",
+  "text": "Enamel demineralizes below pH 5.5; caries streptococci make ATP by fermentation to lactic acid; chlorhexidine disrupts bacterial membranes",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard dental science."
+ },
+ {
+  "page": "597203",
+  "section": "14.4",
+  "kind": "claim",
+  "text": "Complex IV uses 'nearly all of the oxygen you breathe'; working skeletal muscle uses most of the body's oxygen (cross-reference to 14.2)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard; the 14.2 cross-reference is correct."
+ },
+ {
+  "page": "597203",
+  "section": "14.4",
+  "kind": "credit",
+  "text": "Section text adapted from Malik, Introduction to Organic and Biochemistry, 9.5 Oxidative Phosphorylation",
+  "source_given": "Adapted-from line with link to the Malik page and 'public domain' link (creativecommons.org/publicdomain/mark/1.0/), plus a description of the changes",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597203",
+  "section": "14.4",
+  "kind": "credit",
+  "text": "Five uncaptioned structure images kept from the source (heme of cytochrome c, 2,4-dinitrophenol, dicumarol, oligomycin A, salicylic acid)",
+  "source_given": "Covered only by the page-level Malik line ('public domain'); no credit beside the images",
+  "status": "credit complete",
+  "note": "They have a name label but no figcaption, so the 'Captioned figures: Daniel Kwasniewski' line does not claim them. Acceptable; a one-phrase note ('structure images from the source text, public domain') would remove doubt."
+ },
+ {
+  "page": "597203",
+  "section": "14.4",
+  "kind": "credit",
+  "text": "Figure 14.4.2 (ATP synthase a, b, c)",
+  "source_given": "'Drawn by Daniel Kwasniewski, CC BY 4.0, after a public-domain US government animation' with Wikimedia Commons link",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597203",
+  "section": "14.4",
+  "kind": "credit",
+  "text": "Lecture Connection",
+  "source_given": "'Lecture Connection by Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.'",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597204",
+  "section": "14.5",
+  "kind": "claim",
+  "text": "Burning one mole of glucose releases about 670 kcal (2,808 kJ)",
+  "source_given": "'the value used in Section 13.1'",
+  "status": "sourced",
+  "note": "2,808 kJ ÷ 4.184 = 671 kcal. Section 13.1 uses 2808 kJ/mol."
+ },
+ {
+  "page": "597204",
+  "section": "14.5",
+  "kind": "claim",
+  "text": "ATP hydrolysis releases about 7.3 kcal/mol under standard conditions",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Book convention (13.2)."
+ },
+ {
+  "page": "597204",
+  "section": "14.5",
+  "kind": "claim",
+  "text": "Carbohydrate and protein about 4 kcal/g, fat about 9 kcal/g; 1 Calorie = 1 kcal",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard Atwater values."
+ },
+ {
+  "page": "597204",
+  "section": "14.5",
+  "kind": "claim",
+  "text": "Brisk walking (3.5 mph) burns about 140 Calories per 30 minutes for a 154-lb person",
+  "source_given": "'the CDC estimate' (no link)",
+  "status": "sourced",
+  "note": "Checked 2026-12-25 at https://www.cdc.gov/healthy-weight-growth/physical-activity/index.html: Walking (3.5 mph), 140 per 30 min, 280 per hour. Add the link."
+ },
+ {
+  "page": "597204",
+  "section": "14.5",
+  "kind": "claim",
+  "text": "Malate–aspartate shuttle in heart, liver, kidney; glycerol-3-phosphate shuttle in skeletal muscle and brain",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard textbook assignment."
+ },
+ {
+  "page": "597204",
+  "section": "14.5",
+  "kind": "claim",
+  "text": "Older textbooks give 36–38 ATP (3 per NADH, 2 per FADH2); about 10 H+ per NADH and about 4 H+ per ATP",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard; arithmetic checked (38 and 36)."
+ },
+ {
+  "page": "597204",
+  "section": "14.5",
+  "kind": "claim",
+  "text": "A sprinting muscle uses up much of its glycogen within a minute",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Overstated; see finding."
+ },
+ {
+  "page": "597204",
+  "section": "14.5",
+  "kind": "claim",
+  "text": "Brain uses about 20% of the body's energy, stores neither glucose nor oxygen; a few minutes without flow kills neurons",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard physiology (20% of resting energy use)."
+ },
+ {
+  "page": "597204",
+  "section": "14.5",
+  "kind": "claim",
+  "text": "Shock: rising lactate and metabolic acidosis are early warning signs; falling lactate is one sign resuscitation is working",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Consistent with current sepsis and shock practice; a nursing source would help."
+ },
+ {
+  "page": "597204",
+  "section": "14.5",
+  "kind": "claim",
+  "text": "Porphyromonas gingivalis and other obligate anaerobes thrive in deep periodontal pockets; biofilm shifts from streptococci to anaerobes as the pocket deepens; smokers' gingiva and irradiated jaws heal slowly",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard periodontology."
+ },
+ {
+  "page": "597204",
+  "section": "14.5",
+  "kind": "credit",
+  "text": "Whole page and its captioned figures",
+  "source_given": "'Written by Daniel Kwasniewski, Fresno City College, for CHEM 3B, with AI assistance; reviewed by the author. Licensed CC BY 4.0. Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.'",
+  "status": "credit complete",
+  "note": "No third-party figures on this page."
+ }
+]

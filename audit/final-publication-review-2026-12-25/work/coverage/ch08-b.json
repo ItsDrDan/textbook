@@ -1,0 +1,19 @@
+{
+ "packet": "ch08-b",
+ "pages_reviewed": [
+  "597138",
+  "597139",
+  "597140"
+ ],
+ "images_viewed": 29,
+ "images_total": 29,
+ "assessment_items": 55,
+ "not_reviewed": [
+  "Audio read-aloud recordings (listen.html?s=8.5, 8.6, 8.7): links return 200, but the audio was not played or compared with the page text.",
+  "The two YouTube videos (pwyW-X99GI8, ALFE2tNIY5c): not watched; captions not verified.",
+  "Lab manual PDF and virtual lab for Experiment 8: links return 200; content not opened.",
+  "Print-only QR images: ignored, as the brief says."
+ ],
+ "limits": "The review text for 8.5 and 8.6 left out the Learning Objectives boxes; I read them from the raw HTML. The 45 Try It items were solved from the bank JSON and I viewed the card pictures for the five drawn disaccharide items (0737, 0738, 0739, 0740, 0742); the other figure items reuse those drawings or are tables read as data. I did not run the Try It widget in a browser. Color contrast was computed by formula and matches the audit's axe scan; I did not test with a screen reader. Outside sources fetched and checked: NIDDK (three pages) and USDA ERS. Other cited sources were taken as given (links return 200). Textile Exchange could not be opened.",
+ "summary": "All 29 pictures were opened and every Haworth drawing and glycosidic link was checked against the known structure. All are correct: maltose alpha(1->4), lactose beta(1->4) galactose-glucose, sucrose alpha-1,beta-2 (including the two turned-over fructose drawings), cellobiose beta(1->4), amylose, amylopectin and glycogen with alpha(1->6) branches from C1 to C6, cellulose beta(1->4). No wrong structure, reaction or answer key was found. All 55 assessed items are correct.\nOne Major finding: the alt text of the question picture in the 8.6 worked example (Disaccharide W) says 'glucose rings', which gives away part (a).\nModerate: 8.5 says C1 of glucuronic acid is 'protected in a ring' (a ring does not protect C1; a carrier bond does); the lactose figure alt text describes a wavy bond that is not in the picture; 8.6 treats low lactase and lactose intolerance as the same thing and calls lactase tablets 'the most common treatment' (NIDDK says otherwise); link text in the Valley Connection box is below AA contrast (4.1:1); the Learning Objectives of 8.5 and 8.6 leave out the skills the pages test; several clinical boxes have no source.\nMinor: heading levels skipped in 8.6 (h5 under h2), small wording and consistency fixes, a dated penicillin claim, 'three most abundant polysaccharides' (chitin), person-first wording, a not-to-scale glycogen drawing, and no worked example in 8.7.\nAudit tooling note (not a book defect): in the bank JSON the field k is the calculator flag and the correct answer is always choice 0. The bank packet text marks choice 1 as [KEYED] for the 63 items with k = 1 (for example fb-3B-0426), so bank reviewers may report false wrong-key findings for those items. The card images show the right key.\nOverall these three pages are in good shape scientifically; the fixes are small text edits."
+}

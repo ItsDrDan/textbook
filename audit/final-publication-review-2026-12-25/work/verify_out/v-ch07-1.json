@@ -1,0 +1,720 @@
+{
+ "batch": "v-ch07-1",
+ "results": [
+  {
+   "id": "ch07-a-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened pages/live/597045.html. The three readiness questions are in a plain <ol> (1, 2, 3) and the print key items are labeled (a), (b), (c). Also found the same labels on all 15 chapter landing pages (597039 to 597053) and saw that tools/answerkey.js adds the letters when a box title repeats.",
+   "reason": "The mismatch is real and the new label is correct for this page. The same label is on every chapter landing page and other reviewers proposed different wording (\"question 1\", \"Readiness check 1\"), so pick one wording for all 15 pages or fix it in tools/answerkey.js.",
+   "audio": false
+  },
+  {
+   "id": "ch07-a-F002",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened pages/live/597045.html. The three readiness questions are in a plain <ol> (1, 2, 3) and the print key items are labeled (a), (b), (c). Also found the same labels on all 15 chapter landing pages (597039 to 597053) and saw that tools/answerkey.js adds the letters when a box title repeats.",
+   "reason": "The mismatch is real and the new label is correct for this page. The same label is on every chapter landing page and other reviewers proposed different wording (\"question 1\", \"Readiness check 1\"), so pick one wording for all 15 pages or fix it in tools/answerkey.js.",
+   "audio": false
+  },
+  {
+   "id": "ch07-a-F003",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened pages/live/597045.html. The three readiness questions are in a plain <ol> (1, 2, 3) and the print key items are labeled (a), (b), (c). Also found the same labels on all 15 chapter landing pages (597039 to 597053) and saw that tools/answerkey.js adds the letters when a box title repeats.",
+   "reason": "The mismatch is real and the new label is correct for this page. The same label is on every chapter landing page and other reviewers proposed different wording (\"question 1\", \"Readiness check 1\"), so pick one wording for all 15 pages or fix it in tools/answerkey.js.",
+   "audio": false
+  },
+  {
+   "id": "ch07-a-F005",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the paragraph in the page source and compared it with Example 7.1.5 (3-methyl-2-pentanamine), Exercise 7.1.5, the IUPAC bullets and the Professor Tip (\"Use amino- only when an alcohol, ketone, aldehyde, or carboxylic acid outranks the amine\"). Checked the audio script for 7.1: it already leaves out the wrong clause.",
+   "reason": "The page does contradict itself: this paragraph says to use amino- when the alkyl groups are hard to name, and the rest of the page names those amines as alkanamines. The reviewer's first sentence says the IUPAC name is used only when the groups cannot be named simply, which clashes with the rule to use IUPAC names on exams, so I dropped that clause and kept the rest.",
+   "new": [
+    "In a systematic (IUPAC) name, the final -<em>e</em> of the alkane name is replaced by -<em>amine</em>, and a number gives the carbon that holds the nitrogen (for example, 2-pentanamine). The amino group (NH<sub>2</sub>) is named as a substituent (amino-) only when the molecule also has a higher-priority group, such as an alcohol or a carboxylic acid. The Lecture Connection below gives the full rules."
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch07-a-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Example 7.1.1 in the source. Solutions (b) and (d) give the IUPAC name and (a) and (c) do not. Checked the name: CH3CH2CH2NH2 is 1-propanamine, the same name the page uses under Figure 7.1.2.",
+   "reason": "Small, correct and consistent with the other two parts of the same solution and with the rule that exams use IUPAC names. The read-aloud for 7.1 says this solution, so it changes.",
+   "audio": true
+  },
+  {
+   "id": "ch07-a-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as F006. Diethylamine: the parent chain on N is ethane and the other group on N is ethyl, so N-ethylethanamine. The <em>N</em> matches how the page writes N locants.",
+   "reason": "Small, correct and consistent with parts (b) and (d). The read-aloud says this solution.",
+   "audio": true
+  },
+  {
+   "id": "ch07-a-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Worked both names. CH3CH2N(CH3)CH2CH3: parent ethanamine with ethyl and methyl on N, so N-ethyl-N-methylethanamine. (CH3CH2CH2)2NH: N-propyl-1-propanamine, in the same style as the page's N-methyl-1-propanamine. Confirmed the old string is the on-screen copy (it ends in </details>) and occurs once.",
+   "reason": "Answers (a) and (c) already give both names. A student who answers with the IUPAC name, as exams require, could not check it against the key. The read-aloud gives these answers.",
+   "audio": true
+  },
+  {
+   "id": "ch07-a-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same names as F008. Confirmed this old string is the print answer key copy (ends in </div></div>) and occurs once.",
+   "reason": "Keeps the print key in step with the on-screen answer.",
+   "audio": false
+  },
+  {
+   "id": "ch07-a-F010",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Found the space in the source: NHCH<sub>2</sub>CH<sub>2</sub> CH<sub>3</sub> in Exercise 7.1.1 (d). The string occurs once.",
+   "reason": "A plain typo. Removing the space changes nothing else.",
+   "audio": false
+  },
+  {
+   "id": "ch07-a-F011",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened both pictures. In the ethylmethylamine panel of Figure 7.1.2 and the N-methylaniline panel of Figure 7.1.4 the methyl bond ends at the H of the NH label, not at the N. The N-methylaniline picture also has a small stray tick above the H.",
+   "reason": "Real drawing fault that makes the methyl look bonded to hydrogen. Both pictures need to be redrawn, so this goes to the author.",
+   "audio": false
+  },
+  {
+   "id": "ch07-a-F014",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Slide21.png: the drug is labeled only Neo-Synephrine. The structure drawn (3-hydroxyphenyl, CH(OH)CH2NHCH3) is phenylephrine. Section 7.3 uses the name phenylephrine.",
+   "reason": "A brand name with no generic name is a real gap, and the added sentence is correct and short. It is a caption, so the recording does not change.",
+   "audio": false
+  },
+  {
+   "id": "ch07-a-F015",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the objectives and the page. Aniline names and ammonium ion names are taught and practiced but not named in the objective.",
+   "reason": "The mismatch is real but small. Rewriting a learning objective is the author's call.",
+   "audio": false
+  },
+  {
+   "id": "ch07-a-F018",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Looked up triethylamine on PubChem (CID 8471, Solubility section). It lists 6.86 x 10^4 mg/L at 25 C (Yalkowsky, Handbook of Aqueous Solubility Data, 2010), miscible below 18.7 C (Merck Index) and 17 g/100 mL at 20 C (ICSC). 68.6 g/L works out to about 7 g per 100 g of water. Checked that no bank item or other page uses the value 14.",
+   "reason": "The column is headed 25 C, and 14 fits a value near 20 C, not 25 C. Changing it to 7 is supported and does not change the teaching point. Note that published values scatter because the solubility drops fast just above 19 C; the author may want to know this value came from the Ball table.",
+   "audio": false
+  },
+  {
+   "id": "ch07-a-F019",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked boiling points: triethylamine 89 C against heptane 98 C; trimethylamine 3 C against butane -0.5 C (the page's own table). So the statement holds for the smallest case only.",
+   "reason": "The data point is right, but the author changed the source wording (\"comparable to alkanes\") to match the ranking he teaches on this page (3 degree amine about equal to ether, above alkane). Whether to soften it is his decision. If changed, the read-aloud says the same words.",
+   "audio": true
+  },
+  {
+   "id": "ch07-a-F020",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the first paragraph and the paragraph after the table (\"All three classes of amines can engage in hydrogen bonding with water\") and the Key Takeaway (\"cannot form hydrogen bonds with each other\").",
+   "reason": "The sentence is too broad and the page says the opposite two paragraphs later. The fix is small and matches the Key Takeaway. The read-aloud already says \"with each other\".",
+   "audio": false
+  },
+  {
+   "id": "ch07-a-F021",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the box. It says the diamines \"contribute to\" the odor, not that they cause it. Sections 4.9 and 4.11 say halitosis is largely sulfur compounds, which does not conflict with \"contribute\".",
+   "reason": "The current wording is correct. The added cross-reference is optional, not a fix.",
+   "audio": false
+  },
+  {
+   "id": "ch07-a-F022",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the figure. Atoms are told apart only by color and there are no labels. Confirmed the key: nitrogen purple (the atom with two H in methylamine), carbon dark pink, oxygen orange, hydrogen light blue, and green dotted lines for hydrogen bonds.",
+   "reason": "A sighted reader has no way to tell which sphere is which, and the key in the new caption is correct.",
+   "audio": false
+  },
+  {
+   "id": "ch07-a-F024",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the objectives and the page. The page teaches writing the amine reactions, naming the salt, and choosing the basic nitrogen; the first objective only says \"name the typical reactions\".",
+   "reason": "The mismatch is real. Rewriting and adding learning objectives is the author's call.",
+   "audio": false
+  },
+  {
+   "id": "ch07-a-F026",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the nicotine paragraph. Nicotine is a known agonist at nicotinic acetylcholine receptors (the receptors are named for it), so \"probably\" is out of date. The same paragraph already mentions e-cigarette liquid.",
+   "reason": "The hedge is wrong today and the new wording is accurate and plain. The read-aloud says \"Nicotine probably mimics\", so it changes.",
+   "audio": true
+  },
+  {
+   "id": "ch07-a-F027",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched the NIDA page the box cites (now nida.nih.gov/research-topics/cocaine). It gives the 5 to 10 and 15 to 30 minute figures and the injection comparison. It says nothing about dopamine being depleted within an hour.",
+   "reason": "The sentence has no support in the cited source and \"the binge\" has no lead-in. The proposed wording looks sound, but it is clinical wording about drug use, so the author should choose it. The read-aloud says the old sentence.",
+   "audio": true
+  },
+  {
+   "id": "ch07-a-F028",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Followed the link: it returns a 301 to /research-topics/cocaine. Fetched that page: its title is \"Cocaine\" and it has both cited facts (\"may last only 5 to 10 minutes\" and \"almost as rapid as by injection\").",
+   "reason": "The old title no longer exists and the new address and title are correct. Only the link changes.",
+   "audio": false
+  },
+  {
+   "id": "ch07-a-F029",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the paragraph. \"Such a compound\" follows \"Most of these compounds are basic\" and still reads as a basic heterocyclic amine from a plant.",
+   "reason": "A clarity preference. The sentence is correct and understandable as it stands.",
+   "audio": false
+  },
+  {
+   "id": "ch07-a-F030",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Searched the review text of the whole book: \"Lewis base\" appears only here. The statement itself is true.",
+   "reason": "A correct passing remark is not an error. Removing it is a style choice.",
+   "audio": false
+  },
+  {
+   "id": "ch07-a-F031",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the three checks. Check 3 covers only alkyl amines, so a pyridine type nitrogen (as in nicotine, drawn on this page) is not covered. The proposed sentence is right for this level: pyridine and similar ring nitrogens are weak bases and are mostly neutral at pH 7.4, which also fits the book's rule that histidine is mostly neutral.",
+   "reason": "The gap is real and the added sentence is accurate, but it adds a rule to what is taught, so the author should decide. I recommend adding it.",
+   "audio": false
+  },
+  {
+   "id": "ch07-a-F032",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the structure: lidocaine is 2-(diethylamino)-N-(2,6-dimethylphenyl)acetamide. It has two nitrogens, the amide N-H on the ring and the diethylamino N. It has no NH2 on the ring. Check 2 on the page covers an N bonded directly to a benzene ring, and the amide N is bonded to the ring. Confirmed the old string is the on-screen copy and occurs once.",
+   "reason": "The last sentence of the answer talks about a ring NH2 that lidocaine does not have. The replacement is correct and short. The read-aloud does not say this sentence.",
+   "audio": false
+  },
+  {
+   "id": "ch07-a-F033",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the structure: lidocaine is 2-(diethylamino)-N-(2,6-dimethylphenyl)acetamide. It has two nitrogens, the amide N-H on the ring and the diethylamino N. It has no NH2 on the ring. Check 2 on the page covers an N bonded directly to a benzene ring, and the amide N is bonded to the ring. Confirmed the old string is the print key copy and occurs once.",
+   "reason": "Keeps the print key in step with the on-screen answer.",
+   "audio": false
+  },
+  {
+   "id": "ch07-a-F034",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the Check. The statement is correct, and the same Lecture Connection already points to Section 7.6 a few lines above (\"see Section 7.6\" in the carboxylic acid bullet).",
+   "reason": "An optional forward pointer, not a fix.",
+   "audio": false
+  },
+  {
+   "id": "ch07-a-F035",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the box and the Lecture Connection (\"many drug labels say hydrochloride\"). Hydrochloride is the most common salt form, but many amine drugs are sulfates, citrates, tartrates or other salts (morphine sulfate and fentanyl citrate are named in Section 7.9), and some are not salts at all.",
+   "reason": "\"Most\" overstates it and the page says \"many\" elsewhere. One word, correct. The read-aloud says \"Most amine drugs\". The opening line of the same Lecture Connection says \"nearly every amine drug\", which is the same overstatement; see new_findings.",
+   "audio": true
+  },
+  {
+   "id": "ch07-a-F036",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence. \"Block histamine\" is the usual short way to say that the drug blocks histamine's action. Section 7.11 gives the exact version (\"shaped to occupy histamine receptors\").",
+   "reason": "Shorthand, not an error. The exact wording is already in Section 7.11.",
+   "audio": false
+  },
+  {
+   "id": "ch07-b-F001",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the two sentences. The sentence before names \"the nitrogen atom\", so \"the atom\" is clear.",
+   "reason": "A style preference.",
+   "audio": false
+  },
+  {
+   "id": "ch07-b-F002",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the first paragraph and the Lecture Connection (\"other than the carbonyl carbon\"). N-methylpropanamide in Figure 7.4.1 has two carbons on N (carbonyl and methyl) and is a 2 degree amide.",
+   "reason": "\"The same way as amines\" followed by \"one carbon group on the N\" invites a student to count the carbonyl carbon and call a 2 degree amide 3 degree. The added words are the page's own rule. The read-aloud already says \"besides the carbonyl carbon\" for this passage.",
+   "audio": false
+  },
+  {
+   "id": "ch07-b-F003",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Checked how the book says this elsewhere. Section 10.5 (page 597159) says the peptide bond \"is planar and does not rotate\".",
+   "reason": "The simple wording is the one the book uses for the peptide bond in Chapter 10 and is normal at this level. Changing it here only would make the two chapters disagree.",
+   "audio": false
+  },
+  {
+   "id": "ch07-b-F004",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the objectives and the page. Classifying amides and why amides are not basic are taught and practiced but have no objective.",
+   "reason": "Real but small. Adding a learning objective is the author's call.",
+   "audio": false
+  },
+  {
+   "id": "ch07-b-F006",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the headings in the source and counted across the book: 100 box titles are h5 in 39 pages and 71 are h3. This is the LibreTexts box template, not a slip on this page.",
+   "reason": "The skipped level is real, but it is a book-wide template pattern. Fixing one page would not help. The author should decide whether to change the template everywhere.",
+   "audio": false
+  },
+  {
+   "id": "ch07-b-F009",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Figure 7.5.1. In panel (a) the dotted line runs from the O of the upper water straight to the carbonyl O, with both water H atoms pointing away. The other hydrogen bonds in the figure are drawn correctly with an H between the two atoms.",
+   "reason": "A real error in a third-party figure. It needs a redraw and a \"redrawn from\" credit, so it goes to the author.",
+   "audio": false
+  },
+  {
+   "id": "ch07-b-F010",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the page. The only alcohol comparison is one Key Takeaway sentence; there are no alcohol or alkane data. The page ranks amides against amines, esters and alkanes.",
+   "reason": "The mismatch is real. Rewriting learning objectives is the author's call.",
+   "audio": false
+  },
+  {
+   "id": "ch07-b-F011",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same reading as F010. The page teaches the five-carbon guide and why small 3 degree amides dissolve; it does not compare solubility with alkanes and alcohols.",
+   "reason": "The mismatch is real. Rewriting learning objectives is the author's call.",
+   "audio": false
+  },
+  {
+   "id": "ch07-b-F012",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Example 1 and the paragraph above it (\"Between two amide molecules there are dispersion forces, dipole-dipole forces...\") and Section 7.2 (a 3 degree amine relies \"on dipole-dipole and dispersion forces\").",
+   "reason": "\"Only dipole-dipole\" leaves out dispersion forces, which the page says every molecule has. A student could copy the wrong list of forces. The read-aloud says \"only dipole-dipole attractions\", so it changes.",
+   "audio": true
+  },
+  {
+   "id": "ch07-b-F013",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the figure. Panel (b) shows the N-H of one acetamide hydrogen bonded to the C=O oxygen of a second acetamide.",
+   "reason": "The caption says amides with an N-H \"can also engage in hydrogen bonding\" right after saying all amides hydrogen bond with water, so the sentence does not say what panel (b) shows. Three added words fix it.",
+   "audio": false
+  },
+  {
+   "id": "ch07-b-F014",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Slide23.png. The bottom row shows acetic acid + methylamine, an arrow, and N-methyl acetamide only. No water and no heat are shown. The alt text says water was lost. Figure 7.6.2 and Example 1 on the same page do show water.",
+   "reason": "A real error: the equation in the figure is not balanced in a section about losing water. The slide image must be edited, so it goes to the author.",
+   "audio": false
+  },
+  {
+   "id": "ch07-b-F015",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": false,
+   "severity": "Minor",
+   "check": "Read the first paragraph, the Lecture Connection bullet (the acid and amine first form a salt; heat is needed) and the credit line (\"The text is reproduced unchanged\").",
+   "reason": "The opening sentence is loose, but the Lecture Connection already corrects it and says so. Changing the sentence also means changing the \"reproduced unchanged\" credit, which the proposed edit does not do. The author should decide both together.",
+   "audio": true
+  },
+  {
+   "id": "ch07-b-F016",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the course outline in the work folder (COR lines 278 to 279: \"Nucleophilic acyl Substitution\", \"Amidation\") and tools/COR_outline.md line 66. Searched the book text: \"nucleophilic\" appears only for nucleophilic addition in Chapter 5.",
+   "reason": "The outline does name the term and the book does not. Adding a new term changes what is taught, so the author should decide. Naming it would not break the no-mechanism rule.",
+   "audio": true
+  },
+  {
+   "id": "ch07-b-F017",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the objective and the page.",
+   "reason": "The objective is vague. Rewriting it is the author's call.",
+   "audio": false
+  },
+  {
+   "id": "ch07-b-F018",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the objective and the Professor Tip.",
+   "reason": "The objective is weaker than what the page tests. Rewriting it is the author's call.",
+   "audio": false
+  },
+  {
+   "id": "ch07-b-F019",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked against standard pharmacology: plasma butyrylcholinesterase handles the ester local anesthetics and succinylcholine, but many ester drugs (for example oseltamivir, clopidogrel, methylphenidate, enalapril) are hydrolyzed mainly by carboxylesterases in the liver or gut wall. I did not open a source for this; it is from my own knowledge.",
+   "reason": "The sentence is stated for all ester drugs and is too broad. The new wording is correct and just as short. The read-aloud says the old sentence, so it changes.",
+   "audio": true
+  },
+  {
+   "id": "ch07-b-F020",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the box. It is the Dental Hygiene box and the sentence already says \"mostly\". In dentistry the claim is right; in medicine chloroprocaine is the main injected ester still in use.",
+   "reason": "In its box, with \"mostly\", the sentence is correct enough. Adding \"in dentistry\" is optional.",
+   "audio": false
+  },
+  {
+   "id": "ch07-b-F021",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the Looking ahead lines. The sentence before is about enzymes cutting peptide bonds, so \"It is also why\" has nothing to point to. Fats are triesters (Chapter 9).",
+   "reason": "The sentence does not follow from the one before it. The new sentence states the real reason and is correct. The read-aloud already leaves out \"It is also why\".",
+   "audio": false
+  },
+  {
+   "id": "ch07-b-F022",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Found the empty <th></th> in the source. It is the only empty header cell in the whole book (1 hit in 1 file).",
+   "reason": "An empty header cell is a real accessibility fault and the label fits the rows. Marking the row labels as row headers is a separate, larger choice for the author.",
+   "audio": false
+  },
+  {
+   "id": "ch07-b-F023",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as ch07-b-F006: h5 box titles are the template on 39 pages.",
+   "reason": "Real, but a book-wide template pattern. The author should decide whether to change it everywhere.",
+   "audio": false
+  },
+  {
+   "id": "ch07-b-F025",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 7.9. The salts it names are morphine sulfate, hydromorphone hydrochloride, fentanyl citrate and nicotine polacrilex. It does not say caffeine or nicotine is sold as a hydrochloride. Of the three, only cocaine is used as the hydrochloride (Section 7.3). The new wording matches the 7.9 Summary (\"Many alkaloid drugs are given as salts\").",
+   "reason": "The sentence is false for caffeine and nicotine and promises something Section 7.9 does not say. The fix is short and correct. The read-aloud says the old sentence, so it changes.",
+   "audio": true
+  },
+  {
+   "id": "ch07-b-F026",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the purine drawing (fig-p597128-3.svg): three ring N atoms without H and one N-H in the five-membered ring. That N-H is the pyrrole kind and is not basic.",
+   "reason": "The caption lists purine only with the basic rings while the drawing above it shows an N-H, so a student could take that N-H as basic. The added words are correct and short.",
+   "audio": false
+  },
+  {
+   "id": "ch07-b-F027",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the 7.9 section text above the Lecture Connection: it never mentions cocaine. Section 7.3 describes cocaine hydrochloride and the free base (crack).",
+   "reason": "The cross-reference is wrong and should point to Section 7.3. The second change (\"watery lining of the nose\") is a rewording that is not needed, so I kept the original clause. The read-aloud does not say \"the text describes\".",
+   "new": [
+    "explains the two forms of cocaine described in Section 7.3: the hydrochloride salt dissolves in mucous membranes,"
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch07-b-F028",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the box and the page definition (\"produced by plants\"). Hydrocodone is made from codeine or thebaine and oxycodone from thebaine, both poppy alkaloids. Both keep the ring N-methyl 3 degree amine, so the rest of the sentence still holds.",
+   "reason": "The box calls semisynthetic drugs alkaloids and then says fentanyl is not one because it is made in a lab. The new wording is accurate and removes the clash. The read-aloud does not call them alkaloids.",
+   "audio": false
+  },
+  {
+   "id": "ch07-b-F029",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched OpenStax Chemistry 2e, Section 20.4. It has the box \"Addictive Alkaloids\" with the same opening sentences as this page, the same structure picture, and the poppy photo with \"(credit: Karen Roe)\" (Figure 20.19 there). So the origin is OpenStax. The same page today states a CC BY-NC-SA 4.0 licence, not CC BY 4.0 as the reviewer wrote; older releases were CC BY 4.0.",
+   "reason": "The missing OpenStax credit is real. The licence to quote is not settled (CC BY 4.0 for the older release that LibreTexts copied, CC BY-NC-SA 4.0 on the OpenStax site now), so the author or the OER librarian must confirm it and word the credit.",
+   "audio": false
+  },
+  {
+   "id": "ch07-b-F030",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence. It is loose (structures do not have effects) but the meaning is plain.",
+   "reason": "A wording preference on source text. Not an error.",
+   "audio": false
+  },
+  {
+   "id": "ch07-b-F031",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Searched the book: quinine appears only in this summary. Quinine is a true plant alkaloid.",
+   "reason": "The list is correct. Swapping one true example for another is a preference.",
+   "audio": false
+  },
+  {
+   "id": "ch07-b-F032",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched the cited LibreTexts source page (17.5 Polyamides and Polyesters). Source: \"Nylon-66 was first invented in 1935...\" and \"Its resistance to wrinkling comes from the cross-linking of the polymer strands.\" This page has the Carothers date with a source and a different wrinkle sentence. So the text was changed.",
+   "reason": "\"Reproduced unchanged\" is false and the licence asks that changes be shown. I replaced the reviewer's custom wording with the exact phrase the book uses on 92 other pages, so the credit lines stay the same across the book.",
+   "new": [
+    "The text was edited for CHEM 3B by Daniel Kwasniewski, Fresno City College (corrections, course conventions and scope, and wording); the figure descriptions"
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch07-b-F033",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted the forms in the page source: \"nylon-6,6\" eight times and \"nylon-66\" once, in this alt text. The visible label under the same picture says nylon-6,6.",
+   "reason": "The alt text fix is safe and matches the visible label. The labels drawn inside the two SVG figures (7.10.1 and the 7.6 nylon figure) still need an edit to the picture files, which is for the author.",
+   "audio": false
+  },
+  {
+   "id": "ch07-b-F034",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the objective, Practice 7.10 and the course outline item on recognizing functional groups in macromolecules.",
+   "reason": "Real but small. Adding a learning objective is the author's call.",
+   "audio": false
+  },
+  {
+   "id": "ch07-c-F001",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read Example 3, Exercise 7 and Section 7.3. The sentence says dopamine is \"a charged, very polar ion with no transporter\". That is true for dopamine and already names polarity and the missing transporter, not charge alone. The proposed text is also accurate (dopamine is almost fully protonated at pH 7.4 and its catechol OH groups keep even the neutral form polar).",
+   "reason": "The current sentence is correct. The extra detail about the two OH groups is an improvement the author may like, not a fix. The over-general rule the reviewer worries about is in the Summary bullet, which ch07-c-F002 corrects.",
+   "audio": false
+  },
+  {
+   "id": "ch07-c-F002",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": false,
+   "severity": "Minor",
+   "check": "Read the Summary bullet, Example 3 and Section 7.3 (\"the smaller share left as the neutral amine is the form that crosses cell membranes\"). Many amine drugs that are mostly ammonium ions at pH 7.4 do reach the brain (the SSRIs and diphenhydramine named on this page).",
+   "reason": "As a general rule the bullet leads to a false conclusion and clashes with Section 7.3. The new bullet says the same thing about dopamine only and matches Example 3. The read-aloud says the old bullet, so it changes.",
+   "audio": true
+  },
+  {
+   "id": "ch07-c-F003",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Followed the old link: 301 to the general Worker Health and Safety page. Fetched the new address: 200, titled \"California Medical Supervision Program\", and it says the program covers workers who regularly handle Type I and Type II organophosphate and carbamate pesticides and that a physician monitors blood cholinesterase levels.",
+   "reason": "The cited document can no longer be reached and the new page supports the sentence in the box.",
+   "audio": false
+  },
+  {
+   "id": "ch07-c-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Followed the old link: 301 to https://www.cdpr.ca.gov/active-ingredient/chlorpyrifos/, which returns 200.",
+   "reason": "The old link still works through a redirect, so this is upkeep, but the new address is verified and the change is safe.",
+   "audio": false
+  },
+  {
+   "id": "ch07-c-F005",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read both boxes in the source. Neither has a source line or link. I did not recheck each clinical statement.",
+   "reason": "Whether to add source lines to these two boxes, and which sources, is the author's choice.",
+   "audio": false
+  },
+  {
+   "id": "ch07-c-F006",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence. The delay of several weeks is well documented, and slow adaptation of receptors is the usual textbook explanation for it.",
+   "reason": "The sentence gives the standard simple explanation. Adding \"probably\" is a matter of taste, not a correction.",
+   "audio": false
+  },
+  {
+   "id": "ch07-c-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked against standard physiology: acetylcholinesterase clears acetylcholine from the cleft in about a millisecond, but a skeletal muscle twitch lasts tens of milliseconds or more because calcium must be pumped back. I did not open a source; this is from my own knowledge.",
+   "reason": "What ends within milliseconds is the signal, not the contraction. The new sentence is correct and just as short. The read-aloud says the old sentence, so it changes.",
+   "audio": true
+  },
+  {
+   "id": "ch07-c-F008",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the paragraph, the Figure 7.11.1 caption, the 7.12 glossary row and the Glossary page (488232): all define the synapse as \"the tiny gap\". Section 7.3 says \"a tiny gap (synapse)\" too.",
+   "reason": "Anatomy courses define the synapse as the whole junction, so the point is fair. The simple definition is used in four places, so changing it is a book-wide choice for the author.",
+   "audio": true
+  },
+  {
+   "id": "ch07-c-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Example 2 and the products drawn (acetic acid and choline, HO-CH2CH2-N+). The bond that breaks is the one between the C=O carbon and the single-bonded O. The O-CH2 bond stays. Section 7.7 uses the same words (\"the bond between the C=O carbon and the atom after it\").",
+   "reason": "\"The C-O bond to the alcohol oxygen\" fits two different bonds. The new wording names the right one and matches Section 7.7. The read-aloud does not say this sentence.",
+   "audio": false
+  },
+  {
+   "id": "ch07-c-F010",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the objective and the page. Example 1, the Professor Tip (step 2) and the Molecule in the Clinic answer all ask the student to find the secondary alcohol.",
+   "reason": "One word added to a list so the objective matches what the page tests. This touches a learning objective, so hold it for the author if all objective changes go to him. The read-aloud does not list the groups.",
+   "audio": false
+  },
+  {
+   "id": "ch07-c-F011",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the objective, the Example 3 Check and the Exercise 7 answer. Both say L-DOPA is not less polar and gets in on an amino acid transporter.",
+   "reason": "As written the objective points to the idea that Exercise 7 corrects. Adding \"transporters\" fixes that. This touches a learning objective, so hold it for the author if all objective changes go to him. The read-aloud says this objective.",
+   "audio": true
+  },
+  {
+   "id": "ch07-c-F013",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the solution. It names both phenols, and a phenol is by definition an OH on an aromatic ring.",
+   "reason": "An optional addition. The solution is correct as it stands.",
+   "audio": false
+  },
+  {
+   "id": "ch07-c-F015",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched the page: 1:100,000 is used three times and never defined. Checked the game source (local clone of the dosage game): the case says \"1 g in 100,000 mL\". 1 g in 100,000 mL is 0.01 mg/mL, so 1.70 mL holds 0.0170 mg.",
+   "reason": "A reader cannot start the question without knowing what the ratio means. The added words are correct and match the game.",
+   "audio": false
+  },
+  {
+   "id": "ch07-c-F016",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the local clone of the game: its page title is \"Convert It!\". \"Dose Right!\" survives only in a code comment. The name appears nowhere else in the book.",
+   "reason": "The print line names a title the reader will not find. The new name is correct.",
+   "audio": false
+  },
+  {
+   "id": "ch07-c-F017",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched the CalEPA press release the box cites. It says all sales to growers end Feb. 6, 2020, use ends after Dec. 31, 2020, and \"a few products that apply chlorpyrifos in granular form\", under one percent of agricultural use, stay on the market.",
+   "reason": "The small exception is real, but the reviewer's sentence says \"almost entirely\" and \"nearly all\" back to back. One short qualifier is enough. The read-aloud does not say \"taken off the state market\".",
+   "new": [
+    "was taken off the state market for nearly all uses; sales ended in February 2020"
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch07-c-F021",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the histamine paragraph. It gives the allergy and stomach acid roles and no role in the brain. The proposed sentence is accurate: histamine neurons promote wakefulness, and the older antihistamines that enter the brain cause drowsiness.",
+   "reason": "The gap is real, but the fix adds new content, so the author should decide. I recommend adding it.",
+   "audio": true
+  }
+ ],
+ "new_findings": [
+  {
+   "page": "597039 to 597053 (all 15 chapter landing pages)",
+   "severity": "Minor",
+   "category": "EDITORIAL",
+   "issue": "The print answer key on every chapter landing page labels the readiness answers (a), (b), (c) while the questions are numbered 1, 2, 3. The letters are added by tools/answerkey.js when a box title repeats. Reviewers flagged this chapter by chapter with different proposed wording (\"readiness check 1\", \"question 1\", \"Readiness check 1\", or a lettered question list).",
+   "fix": "Choose one label for all 15 pages, or change the label rule in tools/answerkey.js, so the chapters do not end up with different wording."
+  },
+  {
+   "page": "597123",
+   "section": "7.3",
+   "severity": "Minor",
+   "category": "SCIENCE",
+   "issue": "The first paragraph of the Lecture Connection says \"nearly every amine drug on a hospital shelf is sold as a hydrochloride\". This is the same overstatement as ch07-a-F035 (\"Most amine drugs\") and is stronger. Many amine drugs are sulfates, citrates, tartrates or other salts.",
+   "fix": "If F035 is applied, soften this line too.",
+   "edits": [
+    {
+     "file": "pages/live/597123.html",
+     "old": "explain why nearly every amine drug on a hospital shelf is sold as a",
+     "new": "explain why so many amine drugs on a hospital shelf are sold as a"
+    }
+   ],
+   "audio": false
+  }
+ ],
+ "not_checked": []
+}

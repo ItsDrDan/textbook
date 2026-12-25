@@ -1,0 +1,353 @@
+[
+ {
+  "page": "597209",
+  "section": "15.4",
+  "kind": "claim",
+  "text": "About 36% of food calories eaten in the United States come from fat",
+  "source_given": "USDA, What We Eat in America, NHANES 2017-2018, Table 5, https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/1718/Table_5_EIN_MaleFemale_17.pdf",
+  "status": "sourced",
+  "note": "Link live (200). Data are 2017-2018."
+ },
+ {
+  "page": "597209",
+  "section": "15.4",
+  "kind": "claim",
+  "text": "BMI categories: under 18.5 underweight, 18.5-24.9 normal, 25.0-29.9 overweight, 30 or higher obese",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Values match CDC/NIDDK adult categories; the NIDDK page cited later in the paragraph defines them. CDC now says 'healthy weight' and 'obesity'. No limits of BMI stated (finding)."
+ },
+ {
+  "page": "597209",
+  "section": "15.4",
+  "kind": "claim",
+  "text": "Obesity is associated with diabetes, high blood pressure, stroke, heart disease, gallstones, arthritis and some cancers",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct and standard (NIDDK 'Health Risks of Overweight & Obesity'); no citation on the sentence."
+ },
+ {
+  "page": "597209",
+  "section": "15.4",
+  "kind": "claim",
+  "text": "Nearly 3 out of 4 U.S. adults aged 20 or above are overweight or obese",
+  "source_given": "NIDDK, Overweight & Obesity Statistics, https://www.niddk.nih.gov/health-information/health-statistics/overweight-obesity",
+  "status": "sourced",
+  "note": "Link live. NIDDK figures are from NHANES 2017-2018 (30.7% overweight + 42.4% obesity = 73.1%); the page does not give the data years."
+ },
+ {
+  "page": "597209",
+  "section": "15.4",
+  "kind": "claim",
+  "text": "Obesity 'is a preventable condition'",
+  "source_given": "NHLBI video 'Obesity: The Little Things', https://youtu.be/D--AtATgfyM",
+  "status": "doubtful",
+  "note": "Oversimplified; obesity has many causes outside a person's control (finding, EQUITY)."
+ },
+ {
+  "page": "597209",
+  "section": "15.4",
+  "kind": "claim",
+  "text": "Leptin from adipose tissue governs long-term balance of food intake and energy use; obesity may involve leptin malfunction",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Broadly correct (leptin resistance); wording dated (finding)."
+ },
+ {
+  "page": "597209",
+  "section": "15.4",
+  "kind": "claim",
+  "text": "Bears, whales, penguins, camels and migratory birds store fat for energy and insulation",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "General biology; acceptable without a source."
+ },
+ {
+  "page": "597209",
+  "section": "15.4",
+  "kind": "claim",
+  "text": "Glycerol accounts for about 5% of the energy of a fat and about one-tenth of its mass",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Checked by calculation: glycerol 92 of tripalmitin 807 g/mol = 11%; ATP basis 18.5 of (318 + 18.5) = 5.5%; heat of combustion basis about 5%."
+ },
+ {
+  "page": "597209",
+  "section": "15.4",
+  "kind": "claim",
+  "text": "Older textbooks (3 ATP per NADH, 2 per FADH2) report 129 ATP for palmitate",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Arithmetic checked: 8 x 12 + 7 x 3 + 7 x 2 - 2 = 129."
+ },
+ {
+  "page": "597209",
+  "section": "15.4",
+  "kind": "claim",
+  "text": "Fat cells lack glycerol kinase, so glycerol goes to the liver; glycerol is the only part of a fat that can become glucose",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard biochemistry; true for the usual even-chain fats."
+ },
+ {
+  "page": "597209",
+  "section": "15.4",
+  "kind": "credit",
+  "text": "Adapted text: Malik, Introduction to Organic and Biochemistry, 9.6 Oxidation of fatty acids (and its first figure, 'terms used in fatty acid oxidation')",
+  "source_given": "Adapted from 9.6: Oxidation of fatty acids ... (Malik), public domain, https://creativecommons.org/publicdomain/mark/1.0/",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597209",
+  "section": "15.4",
+  "kind": "credit",
+  "text": "Four animal photos (polar bears, orcas, camels, snow geese)",
+  "source_given": "Photos: polar bears, U.S. Fish and Wildlife Service; orcas, Robert Pittman, NOAA; snow geese, N. Horne, U.S. Fish and Wildlife Service (all public domain); camels, Bgag, CC0. All via Wikimedia Commons.",
+  "status": "credit incomplete",
+  "note": "Author and license given; no link to each source file page (finding, LICENSE)."
+ },
+ {
+  "page": "597209",
+  "section": "15.4",
+  "kind": "credit",
+  "text": "Embedded YouTube video: Beta oxidation (Biotech Review)",
+  "source_given": "Video: Biotech Review on YouTube, embedded by link. https://youtu.be/2QllhjZWnnw",
+  "status": "credit complete",
+  "note": "Link live. Captions not checked (could not play video)."
+ },
+ {
+  "page": "597209",
+  "section": "15.4",
+  "kind": "credit",
+  "text": "Embedded YouTube video: Obesity: The Little Things (NHLBI)",
+  "source_given": "Video: NHLBI on YouTube, embedded by link. https://youtu.be/D--AtATgfyM",
+  "status": "credit complete",
+  "note": "Link live. Captions not checked."
+ },
+ {
+  "page": "597213",
+  "section": "15.5",
+  "kind": "claim",
+  "text": "During prolonged starvation ketone bodies supply about 60% (up to 70%) of the brain's energy",
+  "source_given": "Jensen and others, Effects of Ketone Bodies on Brain Metabolism and Function in Neurodegenerative Diseases, https://pmc.ncbi.nlm.nih.gov/articles/PMC7699472/",
+  "status": "sourced",
+  "note": "Link live."
+ },
+ {
+  "page": "597213",
+  "section": "15.5",
+  "kind": "claim",
+  "text": "Normal blood ketone bodies about 0.1 to 0.25 mmol/L (about 1 to 3 mg per 100 mL)",
+  "source_given": "Puchalska P, Crawford PA, Cell Metabolism 2017, https://pmc.ncbi.nlm.nih.gov/articles/PMC5313038/",
+  "status": "sourced",
+  "note": "Unit conversion checked."
+ },
+ {
+  "page": "597213",
+  "section": "15.5",
+  "kind": "claim",
+  "text": "In ketoacidosis blood pH falls below 7.3, in severe cases below 7.0",
+  "source_given": "Umpierrez GE, et al., Hyperglycemic Crises in Adult Patients With Diabetes: A Consensus Report, Diabetes Care 2024, https://doi.org/10.2337/dci24-0032",
+  "status": "sourced",
+  "note": "Matches the 2024 criteria (pH < 7.30; severe < 7.00). DOI resolves (publisher blocks automated checks)."
+ },
+ {
+  "page": "597213",
+  "section": "15.5",
+  "kind": "claim",
+  "text": "Kussmaul breathing, dehydration and central nervous system depression in acidosis",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct; the dehydration mechanism in the main text is incomplete (finding)."
+ },
+ {
+  "page": "597213",
+  "section": "15.5",
+  "kind": "claim",
+  "text": "Diagnosed diabetes is roughly 1 in 8 adults in Fresno, Tulare, Kern and Madera counties (2023 model-based estimates)",
+  "source_given": "CDC, PLACES: Local Data for Better Health, County Data, 2025 release, https://data.cdc.gov/d/swc5-untb",
+  "status": "sourced",
+  "note": "Consistent with Section 13.9 (Fresno County about 12.4%). County values not re-pulled from the dataset."
+ },
+ {
+  "page": "597213",
+  "section": "15.5",
+  "kind": "claim",
+  "text": "DKA cause, triggers (illness, missed insulin, clogged pump) and warning signs (thirst, urination, deep fast breathing, fruity breath)",
+  "source_given": "CDC, Diabetic Ketoacidosis, https://www.cdc.gov/diabetes/about/diabetic-ketoacidosis.html",
+  "status": "sourced",
+  "note": "New-onset diabetes as a cause is missing (finding)."
+ },
+ {
+  "page": "597213",
+  "section": "15.5",
+  "kind": "claim",
+  "text": "DKA treatment: IV fluids (0.9% saline or balanced solution), continuous IV regular insulin, potassium checked before insulin and replaced",
+  "source_given": "CDC; Chiasson JL, et al., CMAJ 2003, https://pmc.ncbi.nlm.nih.gov/articles/PMC151994/; Umpierrez et al. 2024",
+  "status": "sourced",
+  "note": "Agrees with the 2024 consensus. Described as what clinicians do, not as advice to the reader."
+ },
+ {
+  "page": "597213",
+  "section": "15.5",
+  "kind": "claim",
+  "text": "Urine ketone strips detect acetoacetate (weakly acetone), not β-hydroxybutyrate; strip can look worse during recovery",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (nitroprusside test). Stated in the Nursing box and In the Lab box without a source."
+ },
+ {
+  "page": "597213",
+  "section": "15.5",
+  "kind": "claim",
+  "text": "SGLT2 inhibitors can cause DKA with near-normal glucose (euglycemic DKA)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct; supported by Umpierrez et al. 2024, which is cited elsewhere on the page."
+ },
+ {
+  "page": "597213",
+  "section": "15.5",
+  "kind": "claim",
+  "text": "Typical anion gap about 12; in DKA usually above about 10 to 12; DKA now diagnosed mainly from ketones, pH and bicarbonate",
+  "source_given": "MSD Manual Professional Version, Acid-Base Disorders; Acute Complications of Diabetes Mellitus (accessed 2026)",
+  "status": "sourced",
+  "note": "Links live (first one redirects to the nephrology section). Wording of the normal value is confusing (finding)."
+ },
+ {
+  "page": "597213",
+  "section": "15.5",
+  "kind": "claim",
+  "text": "High HbA1c worsens periodontitis and slows healing; periodontal inflammation raises blood glucose",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Well-established two-way link; needs a source (finding, SOURCE)."
+ },
+ {
+  "page": "597213",
+  "section": "15.5",
+  "kind": "claim",
+  "text": "Brain begins using ketone bodies after two to three days of fasting and gets most of its energy from them after several weeks",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Consistent with the Jensen review cited in the main text."
+ },
+ {
+  "page": "597213",
+  "section": "15.5",
+  "kind": "credit",
+  "text": "Adapted text: Fundamentals of General, Organic, and Biological Chemistry (LibreTexts), 24.6 Ketone Bodies and Ketoacidosis",
+  "source_given": "Adapted from 24.6 ... CC BY-NC-SA 3.0; page licensed CC BY-NC-SA 4.0",
+  "status": "credit complete",
+  "note": "Footer also says the original material is CC BY 4.0; read together the two statements are consistent (ShareAlike for the adapted text, CC BY for the author's own parts)."
+ },
+ {
+  "page": "597214",
+  "section": "15.6",
+  "kind": "claim",
+  "text": "Acetyl CoA carboxylase: activated by insulin and citrate; turned off by glucagon, epinephrine (phosphorylation) and palmitoyl CoA",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard biochemistry; correct."
+ },
+ {
+  "page": "597214",
+  "section": "15.6",
+  "kind": "claim",
+  "text": "Humans cannot place double bonds beyond C9-C10, so linoleic and linolenic acids are essential",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard; correct."
+ },
+ {
+  "page": "597214",
+  "section": "15.6",
+  "kind": "claim",
+  "text": "NADPH for lipogenesis comes largely from the pentose phosphate pathway",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard; correct."
+ },
+ {
+  "page": "597214",
+  "section": "15.6",
+  "kind": "credit",
+  "text": "Adapted text: Fundamentals of General, Organic, and Biological Chemistry (LibreTexts), 24.7 Biosynthesis of Fatty Acids",
+  "source_given": "Adapted from 24.7 ... CC BY-NC-SA 3.0; page licensed CC BY-NC-SA 4.0",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597215",
+  "section": "15.7",
+  "kind": "claim",
+  "text": "Gastric juice hydrolyzes about 10% of peptide bonds; is more than 99% water; fresh gastric juice pH about 1.0, stomach contents 1.5 to 2.5",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "From the adapted source text; values are the usual textbook ones."
+ },
+ {
+  "page": "597215",
+  "section": "15.7",
+  "kind": "claim",
+  "text": "Protein supplies about 10 to 15% of the body's energy; U.S. adults get about 15% of Calories from protein",
+  "source_given": "CDC NCHS, Protein Consumption Among Youth and Adults: United States, August 2021-August 2023, https://www.cdc.gov/nchs/products/databriefs/db573.htm",
+  "status": "sourced",
+  "note": "Link live; title matches."
+ },
+ {
+  "page": "597215",
+  "section": "15.7",
+  "kind": "claim",
+  "text": "Causes of negative nitrogen balance (protein-poor diet, starvation, wasting illness, burns, sepsis, surgery, immobilization, corticosteroids) and positive balance (growth, pregnancy, convalescence)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard; correct."
+ },
+ {
+  "page": "597215",
+  "section": "15.7",
+  "kind": "claim",
+  "text": "TPN supplies amino acids, glucose and lipid by IV; 24-hour urine urea nitrogen measures nitrogen balance",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct; needs a source (finding, SOURCE)."
+ },
+ {
+  "page": "597215",
+  "section": "15.7",
+  "kind": "claim",
+  "text": "Vitamin B12 and folate deficiency show early as glossitis and angular cheilitis; protein malnutrition slows gingival healing",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct; needs a source (finding, SOURCE)."
+ },
+ {
+  "page": "597215",
+  "section": "15.7",
+  "kind": "claim",
+  "text": "Corn protein is low in lysine and tryptophan; bean protein supplies them but is low in methionine",
+  "source_given": "FAO, Maize in Human Nutrition, Chapter 8, 1992, https://www.fao.org/4/t0395e/T0395E0c.htm",
+  "status": "sourced",
+  "note": "Link live."
+ },
+ {
+  "page": "597215",
+  "section": "15.7",
+  "kind": "claim",
+  "text": "Proteinuria is a sign of kidney damage, a common complication of diabetes and high blood pressure",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Needs the qualifier 'persistent' (finding)."
+ },
+ {
+  "page": "597215",
+  "section": "15.7",
+  "kind": "credit",
+  "text": "Adapted text: Fundamentals of General, Organic, and Biological Chemistry (LibreTexts), 25.1 Digestion of Proteins",
+  "source_given": "Adapted from 25.1 ... CC BY-NC-SA 3.0; page licensed CC BY-NC-SA 4.0",
+  "status": "credit complete",
+  "note": "All three figures are the author's redraws (CC BY 4.0 by the page-bottom line)."
+ }
+]

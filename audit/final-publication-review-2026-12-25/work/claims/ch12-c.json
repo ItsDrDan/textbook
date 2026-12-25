@@ -1,0 +1,263 @@
+[
+ {
+  "page": "597182",
+  "section": "12.9",
+  "kind": "claim",
+  "text": "Most cheese made in the US today uses chymosin produced by genetically engineered microbes.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Agrees with secondary sources (about 80 to 90%; https://www.mcgill.ca/oss/article/technology/say-cheese). No primary dataset found."
+ },
+ {
+  "page": "597182",
+  "section": "12.9",
+  "kind": "claim",
+  "text": "Insulin is usually made by inserting the human insulin gene into E. coli or yeast; most insulin used today is recombinant.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard; correct."
+ },
+ {
+  "page": "597182",
+  "section": "12.9",
+  "kind": "claim",
+  "text": "Recombinant human growth hormone is commonly used for growth hormone deficiency.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct."
+ },
+ {
+  "page": "597182",
+  "section": "12.9",
+  "kind": "claim",
+  "text": "Clotting factor VIII for hemophilia is produced by recombinant DNA technology (and, in the Lecture Connection and Summary, by bacteria or yeast \"this way\").",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Recombinant, yes; but made in mammalian cell lines (CHO, BHK, human), not bacteria or yeast: https://pmc.ncbi.nlm.nih.gov/articles/PMC6278987. Also hemophilia A specifically. See findings."
+ },
+ {
+  "page": "597182",
+  "section": "12.9",
+  "kind": "claim",
+  "text": "Erythropoietin and the hepatitis B and HPV vaccine proteins are made by bacteria (or yeast).",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Hepatitis B and HPV (Gardasil) vaccine proteins are made in yeast; erythropoietin in CHO cells. See findings."
+ },
+ {
+  "page": "597182",
+  "section": "12.9",
+  "kind": "claim",
+  "text": "Recombinant HIV proteins are used in HIV antibody tests.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct."
+ },
+ {
+  "page": "597182",
+  "section": "12.9",
+  "kind": "claim",
+  "text": "Glyphosate-tolerant soy, corn, canola, alfalfa and cotton have been developed.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct; wording about \"genes resistant\" needs the fix in findings."
+ },
+ {
+  "page": "597182",
+  "section": "12.9",
+  "kind": "claim",
+  "text": "Bt crops grown since the 1990s (corn, cotton) make the Bt protein, so less sprayed insecticide is needed; Bt protein is toxic to certain insects but not to people.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Consistent with EPA and National Academies reviews; no source on the page."
+ },
+ {
+  "page": "597182",
+  "section": "12.9",
+  "kind": "claim",
+  "text": "Recombinant interferon has been used for some cancers, multiple sclerosis and viral hepatitis and has been replaced by newer drugs for many of these uses.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct and suitably qualified."
+ },
+ {
+  "page": "597182",
+  "section": "12.9",
+  "kind": "claim",
+  "text": "Most influenza vaccines are grown in eggs or cultured cells; one licensed flu vaccine is a recombinant protein made in insect cells.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (recombinant hemagglutinin vaccine, Flublok)."
+ },
+ {
+  "page": "597182",
+  "section": "12.9",
+  "kind": "claim",
+  "text": "In 2023 the FDA approved the first CRISPR-based therapy, Casgevy, for sickle cell disease; edited blood stem cells make fetal hemoglobin.",
+  "source_given": "FDA press release, December 8, 2023, https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease",
+  "status": "sourced",
+  "note": "Verified 2026-12-25 by web search; link returns 200. Still the first CRISPR/Cas9 therapy approved by FDA."
+ },
+ {
+  "page": "597182",
+  "section": "12.9",
+  "kind": "claim",
+  "text": "BRCA1 and BRCA2 are linked to breast cancer; tested from blood or saliva.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct; wording of the main-text paragraph needs the fix in findings."
+ },
+ {
+  "page": "597182",
+  "section": "12.9",
+  "kind": "claim",
+  "text": "DNA profiling uses PCR of short tandem repeats with fluorescent primers and electrophoresis.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct, current method."
+ },
+ {
+  "page": "597182",
+  "section": "12.9",
+  "kind": "claim",
+  "text": "Human Genome Project launched October 1990, completed April 2003; last gaps filled in 2022.",
+  "source_given": "NHGRI Human Genome Project Timeline https://www.genome.gov/human-genome-project/Timeline-of-Events and Completion FAQ https://www.genome.gov/human-genome-project/Completion-FAQ",
+  "status": "sourced",
+  "note": "Both links return 200. Dates are correct."
+ },
+ {
+  "page": "597182",
+  "section": "12.9",
+  "kind": "claim",
+  "text": "About 20,000 protein-coding genes, less than 2% of the human genome.",
+  "source_given": "(the NHGRI links come earlier in the same paragraph)",
+  "status": "sourced",
+  "note": "Correct; source placement is before the sentence."
+ },
+ {
+  "page": "597182",
+  "section": "12.9",
+  "kind": "claim",
+  "text": "Valley fever: Coccidioides common in the southern San Joaquin Valley; outdoor workers at extra risk; nearly 12,500 California cases in 2024, a record, and rising in 2025; symptoms lasting more than 7 to 10 days.",
+  "source_given": "CDPH News Release NR25-010, 2025, https://www.cdph.ca.gov/Programs/OPA/Pages/NR25-010.aspx; CDC Clinical Overview of Valley Fever",
+  "status": "sourced",
+  "note": "Release confirmed by search (nearly 12,500 in 2024; over 5,500 provisional in first half of 2025). The 2025 statement is now dated; full-year 2025 total is on the CDPH dashboard (not readable by my tools)."
+ },
+ {
+  "page": "597182",
+  "section": "12.9",
+  "kind": "claim",
+  "text": "Valley fever diagnosis: IgM/IgG serology most common; culture needs biosafety level 3; FDA-approved PCR for lower respiratory specimens; about 5 to 10% develop chronic disease.",
+  "source_given": "CDC, Clinical Overview of Valley Fever, https://www.cdc.gov/valley-fever/hcp/clinical-overview/index.html",
+  "status": "sourced",
+  "note": "Fetched 2026-12-25; all four statements match the CDC page."
+ },
+ {
+  "page": "597182",
+  "section": "12.9",
+  "kind": "claim",
+  "text": "PCR: primers flank the target; Taq polymerase; 30 to 40 cycles give more than a billion copies in a few hours.",
+  "source_given": "NHGRI PCR Fact Sheet https://www.genome.gov/about-genomics/fact-sheets/Polymerase-Chain-Reaction-Fact-Sheet; NHGRI Talking Glossary https://www.genome.gov/genetics-glossary/Polymerase-Chain-Reaction-PCR",
+  "status": "sourced",
+  "note": "Links return 200. 2^30 = 1.07 billion."
+ },
+ {
+  "page": "597182",
+  "section": "12.9",
+  "kind": "claim",
+  "text": "Chest imaging in Valley fever: consolidation and nodules early; lasting nodules or cavities in chronic disease.",
+  "source_given": "Jude CM, et al., RadioGraphics, 2014, https://doi.org/10.1148/rg.344130134; CDC",
+  "status": "sourced",
+  "note": "DOI link refused my automated check (HTTP 403, publisher bot block); not opened."
+ },
+ {
+  "page": "597182",
+  "section": "12.9",
+  "kind": "claim",
+  "text": "Pharmacogenomic testing can show slow or fast drug metabolism; SARS-CoV-2 and influenza swabs are read by RT-PCR.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct."
+ },
+ {
+  "page": "597182",
+  "section": "12.9",
+  "kind": "credit",
+  "text": "Adapted text: 8.8 Genetic engineering, Introduction to Organic and Biochemistry (Malik), public domain",
+  "source_given": "Adapted-from line with link to the LibreTexts page and to the Public Domain Mark",
+  "status": "credit complete",
+  "note": "Link returns 200. Author is given by surname only (Muhammad Arif Malik)."
+ },
+ {
+  "page": "597182",
+  "section": "12.9",
+  "kind": "credit",
+  "text": "Figure 12.9.1 recombinant-dna.svg and Figure 12.9.2 pcr.svg (author figures)",
+  "source_given": "Page line: \"Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.\"",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597182",
+  "section": "12.9",
+  "kind": "credit",
+  "text": "Figure 12.9.3 DNA fingerprint gel (NHGRI)",
+  "source_given": "Caption: National Human Genome Research Institute (link to genome.gov glossary), Public domain",
+  "status": "credit complete",
+  "note": "Source link returns 200. Public-domain status of this specific NHGRI illustration was not independently confirmed (the glossary page shows no per-image terms)."
+ },
+ {
+  "page": "597182",
+  "section": "12.9",
+  "kind": "credit",
+  "text": "Two embedded YouTube videos, Amoeba Sisters (Genetic Engineering; PCR)",
+  "source_given": "\"Video by the Amoeba Sisters on YouTube, embedded here. It is not covered by this book’s Creative Commons license.\"",
+  "status": "credit complete",
+  "note": "Titles and channel confirmed through YouTube oEmbed. Run times and captions not checked."
+ },
+ {
+  "page": "597184",
+  "section": "12.10",
+  "kind": "claim",
+  "text": "HPV (type 16 above all) is linked to about 60% to 70% of oropharyngeal cancers.",
+  "source_given": "none on this page; Section 12.8 cites CDC, Basic Information about HPV and Cancer",
+  "status": "sourced",
+  "note": "Sourced in Section 12.8, to which the bullet points."
+ },
+ {
+  "page": "597184",
+  "section": "12.10",
+  "kind": "claim",
+  "text": "An mRNA vaccine is translated for a few days and never enters the nucleus.",
+  "source_given": "none on this page (Section 12.8)",
+  "status": "unsourced",
+  "note": "Correct."
+ },
+ {
+  "page": "597184",
+  "section": "12.10",
+  "kind": "claim",
+  "text": "F508del in cystic fibrosis removes exactly one amino acid.",
+  "source_given": "none on this page (Section 12.7)",
+  "status": "unsourced",
+  "note": "Correct (three-base deletion, Phe508 lost)."
+ },
+ {
+  "page": "597184",
+  "section": "12.10",
+  "kind": "claim",
+  "text": "Insulin glargine: glycine replaces asparagine at the end of one chain; two arginines added to the other; made by bacteria or yeast.",
+  "source_given": "none on this page (Chapter 12 opening page)",
+  "status": "unsourced",
+  "note": "Correct: A21 Asn to Gly, Arg B31 and B32; products made in E. coli or yeast."
+ },
+ {
+  "page": "597184",
+  "section": "12.10",
+  "kind": "credit",
+  "text": "Concept map concept-map-ch12.svg (author figure)",
+  "source_given": "Page line: \"Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.\"",
+  "status": "credit complete",
+  "note": ""
+ }
+]

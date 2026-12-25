@@ -1,0 +1,15 @@
+{
+ "packet": "ch07-d",
+ "pages_reviewed": [
+  "597132"
+ ],
+ "images_viewed": 47,
+ "images_total": 47,
+ "assessment_items": 25,
+ "not_reviewed": [
+  "Try It iframe (practice.html?t=amines, pool of 59 bank questions): confirmed it loads, but the bank items were not solved here; they belong to the question-bank packets.",
+  "The 19-minute video named under Video Lessons (embedded on 7.7, not on this page) was not watched."
+ ],
+ "limits": "47 image markers are 39 different pictures (8 repeat in the print answer key and the drawn-examples box); every one was opened. The roadmap was also rendered at 2400 px from the live SVG and its source geometry read. Summary statements, key terms and reactions were checked against the full review texts of Sections 7.1–7.11 and the Chapter 7 opener, and the all-chapters reaction table against the 'reactions you are expected to write' tables of the Chapter 2–6 guides; the Chapter 2–6 section pages themselves were not re-read. The articaine point was checked with one web search (secondary sources, exact percentages vary), so confidence is medium. Print layout and phone layout were not viewed in a browser; the phone text size for the roadmap is a calculation.",
+ "summary": "The chemistry on this page is sound: all 10 worked-example parts, 3 case questions and 11 exercise parts were solved independently and the keys are right (one exercise, 6(b), has wording that also fits imidazole). All structures, names, formulas and reaction pictures are correct, and the summary and key terms agree with Sections 7.1–7.11. Main problem (Major): the table 'All reactions in Chapters 2 to 7' / 'Show every reaction in one table' omits 7 reactions that the Chapter 3, 4 and 5 guides say students must write (addition polymerization, three benzene substitutions, alcohol combustion, thiol oxidation, acetal hydrolysis); ready-to-paste rows are in the findings. Moderate: the Roadmap map claims 'every organic reaction' but has no amide hydrolysis (or X2 addition) and its acid→amide arrowhead is hidden under a label; the Chapter 7 'reactions you are expected to write' table lacks amine + water and base freeing the amine from its salt, although the page asks for the first in Exercise 2; articaine is a poor example for 'the link decides the metabolism'. Minor: no objective for neurotransmitters or alkaloids, 'quaternary ammonium ion' filed under 7.11 instead of 7.1, 'opioids are alkaloids', leftover boilerplate ('at the end of Chapter 7', plural video text), two alt-text fixes, a color-only instruction, and credit-line points that need the author. No equity problems found. Heading order and table headers are correct. 1 Major, 5 Moderate, 14 Minor; no Critical."
+}

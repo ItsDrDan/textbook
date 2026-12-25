@@ -1,0 +1,263 @@
+[
+ {
+  "page": "597195",
+  "section": "13.9",
+  "kind": "claim",
+  "text": "Fasting plasma glucose: 70–99 mg/dL normal, 100–125 prediabetes, 126 or higher diabetes; HbA1c below 5.7% normal, 6.5% or higher diabetes",
+  "source_given": "CDC, Diabetes Testing, https://www.cdc.gov/diabetes/diabetes-testing/index.html (given in the Valley Connection box, source 4; no source at first use in 'The set point')",
+  "status": "sourced",
+  "note": "Values agree with current ADA/CDC cut-offs. mg/dL to mmol/L conversion checked (70/18.0 = 3.9; 99/18.0 = 5.5)."
+ },
+ {
+  "page": "597195",
+  "section": "13.9",
+  "kind": "claim",
+  "text": "Blood glucose is 'the most frequently measured chemical in any hospital'",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Plausible (bedside glucose is the most common point-of-care test) but stated as fact with no source."
+ },
+ {
+  "page": "597195",
+  "section": "13.9",
+  "kind": "claim",
+  "text": "The brain uses about 120 g of glucose a day",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard textbook value; also used in 13.8."
+ },
+ {
+  "page": "597195",
+  "section": "13.9",
+  "kind": "claim",
+  "text": "Kidney reabsorption limit for glucose about 180 mg/dL",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard value; repeated in the In the Lab box."
+ },
+ {
+  "page": "597195",
+  "section": "13.9",
+  "kind": "claim",
+  "text": "HbA1c reflects the past 2–3 months; a red cell lives about 4 months",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard."
+ },
+ {
+  "page": "597195",
+  "section": "13.9",
+  "kind": "claim",
+  "text": "Adult liver holds about 100 g of glycogen, largely used up in 12 to 24 hours",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard; consistent with 13.7 and 13.8."
+ },
+ {
+  "page": "597195",
+  "section": "13.9",
+  "kind": "claim",
+  "text": "Stress hyperglycemia: blood glucose above 140 mg/dL in a hospitalized patient with no history of diabetes",
+  "source_given": "American Diabetes Association, Diabetes Care in the Hospital: Standards of Care in Diabetes—2026, https://doi.org/10.2337/dc26-S016",
+  "status": "sourced",
+  "note": "DOI resolves to Diabetes Care vol. 49, Suppl. 1, p. S339, '16. Diabetes Care in the Hospital' (redirect checked today). The article text could not be opened (site returned 403), so the 140 mg/dL wording was not re-read; it matches the ADA definition as the reviewer knows it."
+ },
+ {
+  "page": "597195",
+  "section": "13.9",
+  "kind": "claim",
+  "text": "Fever raises basal metabolic rate about 10% per degree Celsius",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Commonly quoted as 10–13% per °C. Appears in the text and the Summary."
+ },
+ {
+  "page": "597195",
+  "section": "13.9",
+  "kind": "claim",
+  "text": "Type 1 is about 5–10% of diabetes cases, type 2 about 90–95%",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "No source on this page; Section 13.4 gives the CDC source for the same figure."
+ },
+ {
+  "page": "597195",
+  "section": "13.9",
+  "kind": "claim",
+  "text": "In HHS glucose can climb above 600 mg/dL",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Matches the usual diagnostic line."
+ },
+ {
+  "page": "597195",
+  "section": "13.9",
+  "kind": "claim",
+  "text": "15-15 rule: 15 g fast-acting carbohydrate, recheck in 15 minutes, repeat if below 70 mg/dL",
+  "source_given": "American Diabetes Association, Hypoglycemia (Low Blood Glucose), https://diabetes.org/living-with-diabetes/hypoglycemia-low-blood-glucose",
+  "status": "sourced",
+  "note": ""
+ },
+ {
+  "page": "597195",
+  "section": "13.9",
+  "kind": "claim",
+  "text": "Hyperglycemia sustained in the ICU impairs white-cell function and wound healing; hospitals treat it",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Covered in substance by the ADA hospital chapter cited in the same section."
+ },
+ {
+  "page": "597195",
+  "section": "13.9",
+  "kind": "claim",
+  "text": "Epinephrine in dental anesthetic cartridges is typically 1:100,000 and can raise glucose slightly",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard dental pharmacology."
+ },
+ {
+  "page": "597195",
+  "section": "13.9",
+  "kind": "claim",
+  "text": "Periodontal treatment lowers HbA1c by about 0.4 percentage points on average",
+  "source_given": "Cochrane review, Treatment of periodontitis for glycaemic control in people with diabetes mellitus, https://doi.org/10.1002/14651858.CD004714.pub4, 2022",
+  "status": "sourced",
+  "note": "Agrees with the review's headline result as the reviewer knows it (0.43 percentage points at 3–4 months). Not re-fetched today."
+ },
+ {
+  "page": "597195",
+  "section": "13.9",
+  "kind": "claim",
+  "text": "'Diabetes is the chronic condition you will see most often in the chair'",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Hypertension is far more common in U.S. adults. See finding."
+ },
+ {
+  "page": "597195",
+  "section": "13.9",
+  "kind": "claim",
+  "text": "Diagnosed diabetes, adults, 2023: Fresno 12.4%, Tulare 13.1%, Kern 13.3%, Merced 13.3%, Kings 12.9%, Madera 12.8%, Marin 7.5%, San Francisco 9.3%",
+  "source_given": "CDC, PLACES: Local Data for Better Health, County Data, 2025 release, https://data.cdc.gov/500-Cities-Places/PLACES-Local-Data-for-Better-Health-County-Data-20/swc5-untb",
+  "status": "sourced",
+  "note": "All eight values checked today against the dataset (measure DIABETES, age-adjusted prevalence, year 2023) and match exactly."
+ },
+ {
+  "page": "597195",
+  "section": "13.9",
+  "kind": "claim",
+  "text": "Fresno County's health report lists diabetes among the county's most common chronic conditions",
+  "source_given": "Fresno County Department of Public Health, Fresno County Chronic Diseases Overview, 2024 (PDF on fresnocountyca.gov)",
+  "status": "sourced",
+  "note": "Document not opened in this review."
+ },
+ {
+  "page": "597195",
+  "section": "13.9",
+  "kind": "claim",
+  "text": "Diabetes was the sixth leading cause of death in Fresno County in 2023, with 288 deaths",
+  "source_given": "Fresno County Department of Public Health, Leading Causes of Death, Fresno County, 2023, https://www.fresnocountyca.gov/files/assets/county/v/1/public-health/epidemiology-surveillance-and-data-management/vital-statistics/2023-lcod-final.pdf",
+  "status": "sourced",
+  "note": "Checked today in the PDF, Table 3: Diabetes, 288, rank 6 (2023)."
+ },
+ {
+  "page": "597195",
+  "section": "13.9",
+  "kind": "claim",
+  "text": "Glucose strip chemistry: glucose oxidase (FAD) or glucose dehydrogenase (NAD+, FAD or PQQ), mediator such as ferricyanide, current read at an electrode",
+  "source_given": "Yoo EH, Lee SY, Glucose Biosensors: An Overview of Use in Clinical Practice, Sensors, 2010, https://pmc.ncbi.nlm.nih.gov/articles/PMC3292132/",
+  "status": "sourced",
+  "note": "Chemistry is correct."
+ },
+ {
+  "page": "597195",
+  "section": "13.9",
+  "kind": "claim",
+  "text": "Hospital fingerstick practice (before meals and at bedtime; under 70 mg/dL is hypoglycemia; confirm odd results on venous blood); glucose oxidase meters read falsely low with high oxygen",
+  "source_given": "Mathew TK, Zubair M, Blood Glucose Monitoring, StatPearls, 2026, https://www.ncbi.nlm.nih.gov/books/NBK555976/",
+  "status": "sourced",
+  "note": "Content is correct. The year (2026) and author list could not be confirmed: the NCBI page returned a browser check instead of the article. The reviewer recalls a third author (Tadi P) and an earlier 'last update' year; the author should confirm the citation line."
+ },
+ {
+  "page": "597195",
+  "section": "13.9",
+  "kind": "claim",
+  "text": "Urine strips use glucose oxidase; glucose appears in urine above about 180 mg/dL",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard."
+ },
+ {
+  "page": "597195",
+  "section": "13.9",
+  "kind": "credit",
+  "text": "Embedded video: Homeostasis and Negative/Positive Feedback (Amoeba Sisters, YouTube)",
+  "source_given": "'Video by the Amoeba Sisters on YouTube, embedded here. It is not covered by this book's Creative Commons license.' with YouTube link",
+  "status": "credit complete",
+  "note": "Embedded, not copied. Captions are mentioned."
+ },
+ {
+  "page": "597195",
+  "section": "13.9",
+  "kind": "credit",
+  "text": "Figures 13.9.1 and 13.9.2 (author's own)",
+  "source_given": "'Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.' in the Attribution box",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597195",
+  "section": "13.9",
+  "kind": "credit",
+  "text": "Page text",
+  "source_given": "'Written by Daniel Kwasniewski, Fresno City College, for CHEM 3B, with AI assistance; reviewed by the author. Licensed CC BY 4.0.'",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597198",
+  "section": "13.10",
+  "kind": "claim",
+  "text": "Plaque pH can fall below the critical pH of about 5.5 within minutes of a sugary snack; fluoride speeds remineralization and inhibits bacterial enolase",
+  "source_given": "none on this page; points to Section 13.5, which cites Dentalcare (Stephan curve) and Hurlbutt, Novy and Young, CDHA Journal 2010",
+  "status": "sourced",
+  "note": "Sourced in 13.5, not here."
+ },
+ {
+  "page": "597198",
+  "section": "13.10",
+  "kind": "claim",
+  "text": "Serum lactate is a standard marker of poor tissue perfusion",
+  "source_given": "none on this page; points to Section 13.4",
+  "status": "unsourced",
+  "note": "Standard clinical statement."
+ },
+ {
+  "page": "597198",
+  "section": "13.10",
+  "kind": "claim",
+  "text": "Metformin's main effect is to lower the liver's production of new glucose",
+  "source_given": "none on this page; taught in Section 13.8",
+  "status": "unsourced",
+  "note": "Agrees with 13.8 ('mainly by reducing hepatic gluconeogenesis')."
+ },
+ {
+  "page": "597198",
+  "section": "13.10",
+  "kind": "claim",
+  "text": "ATP hydrolysis releases about 7.3 kcal/mol",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Book convention (13.2); agrees with CONVENTIONS.md."
+ },
+ {
+  "page": "597198",
+  "section": "13.10",
+  "kind": "credit",
+  "text": "Concept map and the 13 structure drawings (author's own)",
+  "source_given": "'Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.' at the page bottom",
+  "status": "credit complete",
+  "note": "This page has no 'Written by' attribution box, unlike 13.9; only the figure line. Whether Chapter Guide pages should carry the full attribution box is the author's call."
+ }
+]

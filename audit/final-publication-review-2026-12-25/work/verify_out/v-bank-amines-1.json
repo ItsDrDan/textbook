@@ -1,0 +1,190 @@
+{
+ "batch": "v-bank-amines-1",
+ "results": [
+  {
+   "id": "bank-amines-1-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Worked the structure from the formula C6H5CH2CH(CH3)NHCH3. N is bonded to the chain CH and to a CH3 and has one H, so the amine is 2°. The carbon that holds N is bonded to two carbons (CH2 and CH3), so the alcohol rule also gives 2°, not 1°. The reason in the feedback is false. The new text agrees with Section 7.1, which classifies amines by the carbons bonded to N. The old text occurs once in x[1].",
+   "reason": "The feedback gives a false reason for the 1° choice. The replacement is correct and short.",
+   "audio": false
+  },
+  {
+   "id": "bank-amines-1-F002",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same working as F001: the alcohol rule gives 2° for this compound, so the last sentence of the right-answer text is false. The new sentence is correct. The old text occurs once in w.",
+   "reason": "Removes the same false reason from the right-answer text.",
+   "audio": false
+  },
+  {
+   "id": "bank-amines-1-F003",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the item data: the arrow over the reaction is HCl. Web search: Evekeo is amphetamine sulfate, and Adderall is a mix of sulfate, saccharate and aspartate salts. I know of no U.S. amphetamine hydrochloride product (the search did not settle that last point). The acid-base chemistry and the key do not change. The old text occurs once in q.",
+   "reason": "The stem says the drug is sold as the HCl salt, and it is not. The new stem drops that claim and keeps the question.",
+   "audio": false
+  },
+  {
+   "id": "bank-amines-1-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the choices: only the keyed drawing has NH3+, and the hint says –NH2 becomes –NH3+. The new hint asks about the lone pair and H+ and is correct. The old text has balanced span tags, and removing it leaves valid HTML. It occurs once in h.",
+   "reason": "The hint states the answer. The replacement asks instead and matches the style of the hints on sister items.",
+   "audio": false
+  },
+  {
+   "id": "bank-amines-1-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the item data: the arrow is NaOH, H2O with heat. Only the keyed choice shows a sodium carboxylate with NH3, and the hint names both. The new hint is correct chemistry: in NaOH neither the acid nor NH4+ keeps its H+. The old text occurs once in h.",
+   "reason": "The hint states the answer. The replacement is a question in the same form as the hints on fb-3B-0707 and fb-3B-0523.",
+   "audio": false
+  },
+  {
+   "id": "bank-amines-1-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the item data: the arrow is H2O, HCl with heat. Only the keyed choice shows a carboxylic acid with a protonated amine, and the hint says both. The new hint is word for word the author's hint on fb-3B-0707. The old text occurs once in h.",
+   "reason": "The hint states the answer. The replacement is the author's own wording from a sister item.",
+   "audio": false
+  },
+  {
+   "id": "bank-amines-1-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the item data: the arrow is NaOH, H2O with heat. Only the keyed choice shows the carboxylate salt with the neutral amine. The new question is correct: in NaOH the carboxylic acid gives up its H+. The old text occurs once in h.",
+   "reason": "The second sentence of the hint states the answer. The replacement asks instead.",
+   "audio": false
+  },
+  {
+   "id": "bank-amines-1-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the card picture and the s field. Only trimethylamine is drawn. There is no arrow and no HCl, unlike fb-3B-0710. The old text occurs once in q.",
+   "reason": "Nothing shows HCl, so 'as shown' is wrong. Deleting two words fixes it.",
+   "audio": false
+  },
+  {
+   "id": "bank-amines-1-F009",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Ran molDesc from js/fbx.js on the stem drawing. It says 'NH joining 3-carbon group and 3-carbon group that starts with a C=O' and does not say the group on N is branched. RDKit reads the drawing as CCC(=O)NC(C)C, so the name N-isopropylpropanamide is right.",
+   "reason": "The gap for screen-reader users is real. The proposed stem edit works, but it also gives every student the two pieces by name on a difficulty 3 item. The other route is to change the description code. The author should choose.",
+   "audio": false
+  },
+  {
+   "id": "bank-amines-1-F010",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read molDesc in js/fbx.js: it uses the atom symbol, position, lone pairs and charge, and never the label. Ran it on the stem: the output has no a or b. The data labels the N with two ethyl groups a and the NH b. Note: the keyed choice is still the only one that fits with either labeling, so a listener can reach it.",
+   "reason": "The labels a and b are not spoken. Fixing that means changing the description code, which is the author's job.",
+   "audio": false
+  },
+  {
+   "id": "bank-amines-1-F016",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Section 7.1 says to list alkyl groups in alphabetical order, and its table names CH3CH2CH2NHCH3 methylpropylamine. The choice text is not quoted in the other fields. The old text occurs once in c[3].",
+   "reason": "The distractor name breaks the book's naming rule. Safe one-word fix.",
+   "audio": false
+  },
+  {
+   "id": "bank-amines-1-F017",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Section 7.1 table: methylpropylamine (common) or N-methyl-1-propanamine (IUPAC). N-methylpropylamine mixes the two. The drawing for this choice is NH joining a 1-carbon and a 3-carbon group, so the name fits. The old text occurs once in x[2].",
+   "reason": "Uses the book's name for the compound. Safe.",
+   "audio": false
+  },
+  {
+   "id": "bank-amines-1-F018",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as F017. Choice C of this item is the same compound (NH joining a 1-carbon and a 3-carbon group). The old text occurs once in x[2].",
+   "reason": "Uses the book's name for the compound. Safe.",
+   "audio": false
+  },
+  {
+   "id": "bank-amines-1-F019",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Section 7.1 table: (CH3)2NCH2CH3 is ethyldimethylamine (common) or N,N-dimethylethanamine (IUPAC). The keyed drawing is N with two 1-carbon groups and one 2-carbon group. The old text occurs once in w, inside the bold tags, which stay balanced.",
+   "reason": "Replaces a mixed name with the IUPAC name from the book's table.",
+   "audio": false
+  },
+  {
+   "id": "bank-amines-1-F020",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Section 7.1 writes 1-propanamine and 1-butanamine with the number. The edit covers the choice only; the feedback x[3] also says Propanamine, so I added that edit. Each old text occurs once in its field.",
+   "reason": "Without a number the name fits two compounds. The extra edit keeps the feedback in step with the choice.",
+   "audio": false,
+   "extra_edits": [
+    {
+     "file": "bank/amines.json",
+     "item": "fb-3B-0387",
+     "field": "x[3]",
+     "old": "Propanamine has no C=O",
+     "new": "1-Propanamine has no C=O"
+    }
+   ]
+  },
+  {
+   "id": "bank-amines-1-F021",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the Central Valley box in Section 7.3: engines release nitrogen oxides, and NO2 then reacts in the air to form nitric acid. So exhaust does not carry nitric acid itself. The reviewer's wording reads 'which forms from ..., forming tiny particles', which repeats and is hard to follow. The old text occurs once in q.",
+   "reason": "The problem is real. My wording says the same thing in fewer words and keeps the sentence clear.",
+   "audio": false,
+   "new": [
+    "nitric acid (HNO<sub>3</sub>) made from the nitrogen oxides in vehicle exhaust"
+   ]
+  },
+  {
+   "id": "bank-amines-1-F022",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read Sections 7.3 and 7.9. Section 7.9 says alkaloids contain an amine functional group and that these amines are bases; its summary calls them nitrogen-containing bases made by plants, and says nearly all are amines. The caffeine exception is a side note in 7.3. The hint and two other feedback lines of this item say the same thing as w.",
+   "reason": "The feedback matches the book's own definition at this level. The edit would change one field and leave three that say the same thing.",
+   "audio": false
+  },
+  {
+   "id": "bank-amines-1-F023",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched the review text: Section 7.10 and the Chapter 7 practice pages write nylon-6,6 (one line has nylon-66). The only other use in the bank is also nylon-6,6. This stem is the only place with a space. The old text occurs once in q.",
+   "reason": "Makes the term match the book. Safe.",
+   "audio": false
+  },
+  {
+   "id": "bank-amines-1-F024",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the item. All four compounds have a primary amine, so –NH3+ is correct chemistry. The formula does point to the amine choice, and the sentence has two 'which' clauses. The reviewer's rewording is correct and agrees with the book's body pH rule.",
+   "reason": "The stem is not wrong. Dropping the formula makes the item harder, which is a choice about what the item tests. The author should decide; the reviewer's wording is ready to use.",
+   "audio": false
+  }
+ ],
+ "new_findings": [],
+ "not_checked": []
+}

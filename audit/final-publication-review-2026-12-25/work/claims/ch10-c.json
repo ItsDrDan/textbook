@@ -1,0 +1,272 @@
+[
+ {
+  "page": "597163",
+  "section": "10.10",
+  "kind": "claim",
+  "text": "Fresno: every year on record has had at least 15 days of 100 °F or hotter; 2021 had 69.",
+  "source_given": "National Weather Service Hanford, Number of Days (Temperature) at Fresno, https://www.weather.gov/media/hnx/Number%20of%20Days%20at%20FresnoTemps.pdf",
+  "status": "sourced",
+  "note": "Verified in the PDF: least 15 (1956), greatest 69 (2021). The PDF is dated May 2024, so 'every year' holds through 2023."
+ },
+ {
+  "page": "597163",
+  "section": "10.10",
+  "kind": "claim",
+  "text": "1992–2006: U.S. crop workers died from heat at 0.39 per 100,000 vs. 0.02 for all civilian workers, nearly 20 times higher.",
+  "source_given": "CDC, Heat-Related Deaths Among Crop Workers—United States, 1992–2006, MMWR 2008, https://www.cdc.gov/mmwr/preview/mmwrhtml/mm5724a1.htm",
+  "status": "sourced",
+  "note": "Verified: both rates and 'nearly 20 times greater' are in the report."
+ },
+ {
+  "page": "597163",
+  "section": "10.10",
+  "kind": "claim",
+  "text": "Heat stroke = core temperature above 40 °C with brain dysfunction; early protein denaturation and aggregation; heat shock proteins (HSP70) help refold; membranes leak; liver, kidney, brain can fail.",
+  "source_given": "Ferrer R, Iba T., Molecular Mechanisms of Heatstroke: Pathophysiology and Cell Death Pathways, Juntendo Medical Journal, 2025, https://pmc.ncbi.nlm.nih.gov/articles/PMC12620711/",
+  "status": "sourced",
+  "note": "Verified: article exists (Juntendo Med J 2025;71(5):308–312) and supports each point."
+ },
+ {
+  "page": "597163",
+  "section": "10.10",
+  "kind": "claim",
+  "text": "Cal/OSHA Title 8 §3395: one quart of water per worker per hour, free; shade above 80 °F; cool-down rest on request; high-heat procedures at 95 °F; farmworkers 10-minute rest every two hours at 95 °F; close observation for first 14 days; acclimatization takes 4 to 14 days.",
+  "source_given": "California Department of Industrial Relations (Cal/OSHA), Title 8, §3395, https://www.dir.ca.gov/title8/3395.html",
+  "status": "sourced",
+  "note": "Verified against the regulation text, point by point."
+ },
+ {
+  "page": "597163",
+  "section": "10.10",
+  "kind": "claim",
+  "text": "Heat stroke signs (confusion, slurred speech, hot dry skin or heavy sweating, seizures); temperature can reach 106 °F within 10 to 15 minutes; call 911 and cool quickly (cold water or ice bath, cold wet cloths, ice on head, neck, armpits, groin).",
+  "source_given": "CDC/NIOSH, Heat-Related Illnesses, https://www.cdc.gov/niosh/heat-stress/about/illnesses.html",
+  "status": "sourced",
+  "note": "Verified against the NIOSH page."
+ },
+ {
+  "page": "597163",
+  "section": "10.10",
+  "kind": "claim",
+  "text": "Many proteins unfold above about 50 °C; a core temperature above about 41–42 °C can be fatal; human enzymes begin to unfold above about 41 °C.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Reasonable as written in the section text; the Clinical Connection version needs 'some' (see findings)."
+ },
+ {
+  "page": "597163",
+  "section": "10.10",
+  "kind": "claim",
+  "text": "Autoclave: steam at 121 °C sterilizes instruments by denaturing proteins.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard and correct."
+ },
+ {
+  "page": "597163",
+  "section": "10.10",
+  "kind": "claim",
+  "text": "70% alcohol disinfects skin by denaturing and coagulating microbial proteins; it kills most microbes but does not sterilize.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (alcohols do not kill spores). A CDC disinfection guideline citation would support it."
+ },
+ {
+  "page": "597163",
+  "section": "10.10",
+  "kind": "claim",
+  "text": "Laser surgery heats a small spot, denatures its proteins and seals the cut.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "From the Malik source; acceptable."
+ },
+ {
+  "page": "597163",
+  "section": "10.10",
+  "kind": "claim",
+  "text": "Egg white or milk was once given after heavy-metal poisoning; today call Poison Control (1-800-222-1222) or 911; do not induce vomiting.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct and safely worded; 1-800-222-1222 is the national Poison Help line. Add a source."
+ },
+ {
+  "page": "597163",
+  "section": "10.10",
+  "kind": "claim",
+  "text": "Prions cause mad cow disease in cattle and Creutzfeldt–Jakob disease in humans; Alzheimer's, Parkinson's, Huntington's and familial amyloid cardiomyopathy or polyneuropathy also involve misfolded, clumped proteins but are not prion diseases.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct at this level."
+ },
+ {
+  "page": "597163",
+  "section": "10.10",
+  "kind": "claim",
+  "text": "Prion aggregates survive ordinary sterilization; a standard autoclave does not reliably destroy prions, so CJD instruments need special handling.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (CDC/WHO guidance). Add a source."
+ },
+ {
+  "page": "597163",
+  "section": "10.10",
+  "kind": "claim",
+  "text": "Thioglycolate is the reducing agent in hair perms and relaxers; an oxidizing neutralizer re-forms the disulfide bonds.",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Right for perms. Most relaxers are hydroxide products that work by a different reaction (see findings)."
+ },
+ {
+  "page": "597163",
+  "section": "10.10",
+  "kind": "claim",
+  "text": "Insulin is injected, not swallowed, because stomach acid denatures it and pepsin hydrolyzes it; protein drug vials are rolled, never shaken.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard and correct."
+ },
+ {
+  "page": "597163",
+  "section": "10.10",
+  "kind": "claim",
+  "text": "Ordinary cooking does not lower the nutritional value of a protein and usually makes it easier to digest.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Acceptable general statement."
+ },
+ {
+  "page": "597163",
+  "section": "10.10",
+  "kind": "claim",
+  "text": "Experiment 12 Part B: egg albumin with boiling water bath, 10% HNO3, 10% NaOH, 95% ethanol, 1% AgNO3; Parts C and D are casein isolation and biuret/ninhydrin tests (with Section 10.3).",
+  "source_given": "Lab manual link on the page",
+  "status": "sourced",
+  "note": "Verified against the lab manual source (chem3b-lab-manual, exp12_procedure) and against the Section 10.3 lab box."
+ },
+ {
+  "page": "597163",
+  "section": "10.10",
+  "kind": "credit",
+  "text": "Figure 10.10.1 protein folding picture (DrKjaergaard, public domain, via Wikimedia Commons).",
+  "source_given": "(DrKjaergaard, Public domain, via Wikimedia Commons)",
+  "status": "credit incomplete",
+  "note": "Creator and license are right (verified at https://commons.wikimedia.org/wiki/File:Protein_folding.png). No source link in the caption."
+ },
+ {
+  "page": "597163",
+  "section": "10.10",
+  "kind": "credit",
+  "text": "Figure 10.10.2 left panel, amyloid plaque formation (National Institute on Aging, public domain).",
+  "source_given": "(Left: National Institute on Aging, Public domain, via Wikimedia Commons ...)",
+  "status": "credit incomplete",
+  "note": "Creator and license are right (NIA panel; see https://commons.wikimedia.org/wiki/File:Amyloid-plaque_formation-big.jpg). No source link in the caption."
+ },
+ {
+  "page": "597163",
+  "section": "10.10",
+  "kind": "credit",
+  "text": "Figure 10.10.2 right panel, plaques between neurons (NIH Image Gallery, public domain).",
+  "source_given": "(... Right: NIH Image Gallery from Bethesda, Maryland, USA, Public domain, via Wikimedia Commons)",
+  "status": "credit incomplete",
+  "note": "License verified on the NIH Image Gallery Flickr page (Public Domain Mark 1.0; credit National Institute on Aging, NIH): https://www.flickr.com/photos/nihgov/38686503251. No source link in the caption."
+ },
+ {
+  "page": "597163",
+  "section": "10.10",
+  "kind": "credit",
+  "text": "Adapted text: 7.8 Protein misfolding and denaturation, Introduction to Organic and Biochemistry (Malik), public domain.",
+  "source_given": "Adapted from 7.8: Protein misfolding and denaturation in Introduction to Organic and Biochemistry (Malik), public domain (linked); end-of-page line names Muhammad Arif Malik",
+  "status": "credit complete",
+  "note": "Author, source link and license are all given. I did not re-open the Malik page to compare wording."
+ },
+ {
+  "page": "597163",
+  "section": "10.10",
+  "kind": "credit",
+  "text": "Isopropyl alcohol figures in Example 1 (author's own).",
+  "source_given": "Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597164",
+  "section": "10.11",
+  "kind": "claim",
+  "text": "Serum albumin: pI about 4.7; about 585 amino acids.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Both values are correct for human serum albumin."
+ },
+ {
+  "page": "597164",
+  "section": "10.11",
+  "kind": "claim",
+  "text": "The kidney filter holds albumin back by size and by negative charge; damage from high blood sugar and blood pressure widens openings and removes charge; a urine albumin test is an early warning.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard teaching model. (How much the charge barrier matters is debated in kidney research; fine at this level.) The opening page sources the uACR numbers."
+ },
+ {
+  "page": "597164",
+  "section": "10.11",
+  "kind": "claim",
+  "text": "In the A1c test, glucose is bonded to the amino group of the first amino acid of the hemoglobin chain.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (N-terminal valine of the beta chain); sourced in Section 8.4."
+ },
+ {
+  "page": "597164",
+  "section": "10.11",
+  "kind": "claim",
+  "text": "Sickle cell disease: Glu → Val at position 6 of the beta chain.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct; matches Section 10.6."
+ },
+ {
+  "page": "597164",
+  "section": "10.11",
+  "kind": "claim",
+  "text": "Insulin: 51 residues, two chains held by disulfide bonds; hydrolyzed if swallowed.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct; matches Sections 10.6 and 10.9."
+ },
+ {
+  "page": "597164",
+  "section": "10.11",
+  "kind": "claim",
+  "text": "Collagen is the most abundant protein in the body; its triple helix needs vitamin C; it builds the periodontal ligament and dentin matrix; salivary proteins form the pellicle that plaque attaches to.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct; matches Sections 10.5 and 10.7, where collagen abundance is sourced."
+ },
+ {
+  "page": "597164",
+  "section": "10.11",
+  "kind": "claim",
+  "text": "pI values: Asp 3.0, Glu 3.2, His 7.6, Lys 9.7, Arg 10.8; most others about 5–6; casein precipitates at pH 4.6.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard values; match Sections 10.2 and 10.3. One bullet in Common Mistakes says '10 to 11 for Lys and Arg' (see findings)."
+ },
+ {
+  "page": "597164",
+  "section": "10.11",
+  "kind": "claim",
+  "text": "Ten essential amino acids, arginine counted.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Book convention (CONVENTIONS.md); stated as 'this course counts'."
+ },
+ {
+  "page": "597164",
+  "section": "10.11",
+  "kind": "credit",
+  "text": "Concept map and all worked-example structure figures (author's own).",
+  "source_given": "Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.",
+  "status": "credit complete",
+  "note": "No third-party figures on this page."
+ }
+]

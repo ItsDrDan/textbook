@@ -1,0 +1,20 @@
+{
+ "packet": "ch06-a",
+ "pages_reviewed": [
+  "597044",
+  "597109",
+  "597110",
+  "597111",
+  "597112"
+ ],
+ "images_viewed": 50,
+ "images_total": 50,
+ "assessment_items": 52,
+ "not_reviewed": [
+  "Try It on 6.4 (generated reaction questions, rxn=neutralAcid): I read the generator code but did not run the widget, so individual questions were not seen.",
+  "Read-aloud recordings (listen.html?s=6.1 to 6.4): not played, so I could not check that the audio matches the current page text.",
+  "Linked lab manual PDF and virtual lab for Experiment 6, and the two ChemistryViews links: not opened."
+ ],
+ "limits": "Wikimedia Commons licenses for the six third-party photos were taken from the captions and not re-checked online. The 6.10 summary shown on the chapter page comes from page 597118's settings, which is outside this packet's HTML, so no old/new string could be given. The 20 Try It bank items were read from bank/*.json (question, key, feedback), not in the live widget. Page behavior on a phone and in print was not tested. Clinical statements were checked against my own knowledge; only the attribution of 6.2 and 6.4 was checked online against the source pages.",
+ "summary": "No Critical or Major findings. The chemistry on all five pages is sound: every name, formula, equation, table value and figure I checked is correct, and 50 of the 52 assessed items have the right answer (20 of them are Try It bank questions); one readiness question is ambiguous and the generated 6.4 Try It could not be checked item by item.\n3 Moderate: (1) chapter-page readiness question 'complete oxidation of ethanol' can mean CO2 + H2O; (2) the 6.10 summary shown on the chapter page talks about pKa and elementary reaction steps, which the book does not teach; (3) the 6.3 Professor Tip gives an unsupported 'saliva' explanation for lingering odors that contradicts the page's own table.\n38 Minor: skipped heading levels (h3 to h5) in 6.1 and 6.4 example and exercise boxes; no color key on the two Ball ball-and-stick figures, whose color schemes conflict; 'reproduced unchanged' attribution on 6.4 is not accurate; valeric/caproic acid in the 6.3 table are never tied to pentanoic/hexanoic acid; several small wording fixes (acid called its own derivative, enzymes 'doing the oxidizing', 'named a lot like an ester' before esters are taught, 'soaps elsewhere').\nAll 50 images were opened. Structures, carbon counts, charges and labels are right; alt texts are meaningful and none leaks an answer (one alt text misplaces the acyl group).\nWorked examples show structures and keep solutions behind a button, as the conventions require. No pKa, mechanisms or other excluded content appears in the page bodies.\nEquity: nothing to flag. Sources: clinical boxes are accurate; one sentence (sodium salicylate in IV preparations) is doubtful and unsourced.\nCOR 7.1 to 7.3 and the neutralization part of 7.4 are covered by these pages."
+}

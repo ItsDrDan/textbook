@@ -1,0 +1,18 @@
+{
+ "packet": "ch05-b",
+ "pages_reviewed": [
+  "597105",
+  "597106"
+ ],
+ "images_viewed": 63,
+ "images_total": 63,
+ "assessment_items": 17,
+ "not_reviewed": [
+  "Try It: Chirality question set on 5.5 (drawn from bank/chirality.json): belongs to the bank packet bank-chirality-1, not solved here.",
+  "Try It: Oxidation and reduction of carbonyls on 5.4: only the two generator templates in js/engine.js were read; the widget was not run.",
+  "Embedded game Chirality Pilot!, the two virtual labs, the two lab-manual PDFs and the read-aloud players: links seen, not opened or tested.",
+  "The four YouTube videos: not played; captions and timestamps not verified."
+ ],
+ "limits": "Wikimedia Commons file pages for the three third-party pictures were not opened; their author and license were checked only against the Malik source pages, which carry the same credits. Print layout was judged from the HTML classes (hideprint/showprint), not from the PDF. 63 image instances are 59 different files (4 are repeats); every file was opened. The hydrogenation figure's chain lengths and double-bond positions were counted from the SVG coordinates. Chiral-carbon counts were confirmed with RDKit.",
+ "summary": "Both pages are scientifically sound: no Critical finding and no wrong answer. Every reaction, equation (Tollens, dichromate, thiol) and bond count on 5.4 balances, and every structure drawn matches its name. On 5.5 every chiral-carbon count, D/L assignment and enantiomer/diastereomer call is right; the 2-chlorobutane pair and the Fischer pairs really are mirror images, and the menthol and carvone stars are on the right carbons. One Major finding: the alt text of Figure 5.4.4 names the compounds in a practice question and so gives the answer to screen-reader users. Three Moderate findings: 5.4 shows H2/Ni reducing a C=O right after saying H2/metal is for C=C and [H] is for C=O (breaks the book's own convention; author's call); 5.5 uses Fischer projections and D/L labels one subsection before defining them; and several clinical statements on 5.4, including the glucose-meter interference warning, have no source. The rest are Minor: thin or inaccurate alt text on four figures, sibling boxes with h3/h4/h5 headings, an undefined term (carbinol), two loose sentences on 5.5 (swap two groups = mirror image; configurational isomers split two ways), a dated margarine statement, a print-hidden answer, unnumbered examples, and three Wikimedia credits with no link. The two sourced claims on 5.5 (naproxen, menthol) were opened and support the text."
+}

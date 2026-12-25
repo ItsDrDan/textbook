@@ -1,0 +1,209 @@
+[
+ {
+  "page": "597205",
+  "section": "14.6",
+  "kind": "claim",
+  "text": "Health Career Connection: give thiamine with or before IV dextrose in at-risk patients (pyruvate dehydrogenase needs thiamine).",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Cross-reference to Section 14.1, whose Clinical Connection states the same rule without an outside source. Standard nursing teaching; a clinical reference would help."
+ },
+ {
+  "page": "597205",
+  "section": "14.6",
+  "kind": "claim",
+  "text": "CO binds hemoglobin so oxygen is not delivered; CO and cyanide block cytochrome oxidase; oxygen displaces CO from hemoglobin, but cyanide needs an antidote.",
+  "source_given": "Cross-reference only: (Section 14.4)",
+  "status": "sourced",
+  "note": "Section 14.4 cites CDC clinical guidance, Afzal 2025 and Lawson-Smith 2011 for these points. No citation on this page."
+ },
+ {
+  "page": "597205",
+  "section": "14.6",
+  "kind": "claim",
+  "text": "Brown fat uncouples electron transport from ATP synthesis and releases heat (newborn thermoregulation).",
+  "source_given": "Cross-reference only: (Section 14.4)",
+  "status": "unsourced",
+  "note": "Section 14.4 states it without an outside source. Standard physiology."
+ },
+ {
+  "page": "597205",
+  "section": "14.6",
+  "kind": "claim",
+  "text": "The 4-4-9 rule (4 kcal/g carbohydrate and protein, 9 kcal/g fat) is the basis of nutrition labels and of diet counseling for patients with diabetes, obesity, or malnutrition.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard Atwater values. Correct as general statement."
+ },
+ {
+  "page": "597205",
+  "section": "14.6",
+  "kind": "claim",
+  "text": "Cells are about 35% efficient at capturing glucose energy as ATP; the rest is heat.",
+  "source_given": "Cross-reference: Section 14.5",
+  "status": "sourced",
+  "note": "Internal calculation in 14.5: 32 x 7.3 = 234 kcal of 670 kcal. I repeated it: 34.9%."
+ },
+ {
+  "page": "597205",
+  "section": "14.6",
+  "kind": "claim",
+  "text": "Older books use 3 ATP per NADH and 2 per FADH2, giving 36-38 ATP per glucose.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct and standard; matches 14.5 (38 or 36)."
+ },
+ {
+  "page": "597205",
+  "section": "14.6",
+  "kind": "claim",
+  "text": "Rosa recap: metformin can rarely cause lactic acidosis, more likely when tissues get too little oxygen.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "The chapter opener (597052) makes the same statement without a source. Consistent with the FDA metformin label; a citation on the opener would cover both pages."
+ },
+ {
+  "page": "597205",
+  "section": "14.6",
+  "kind": "claim",
+  "text": "Example 4: in cyanide poisoning oxygen consumption falls and venous blood stays bright red even though blood oxygen is normal.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accepted clinical description; Section 14.4 cites Lawson-Smith 2011 for cyanide in smoke inhalation."
+ },
+ {
+  "page": "597205",
+  "section": "14.6",
+  "kind": "credit",
+  "text": "Concept map (batchFB/concept-map-ch14.svg) and the captioned structure figures (batchFM) in Examples 1, 3 and 5.",
+  "source_given": "Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.",
+  "status": "credit complete",
+  "note": "All are the author's own drawings; no third-party figure on the page."
+ },
+ {
+  "page": "597206",
+  "section": "14.7",
+  "kind": "claim",
+  "text": "ADAPT homework: each student gets 25 questions drawn from a bank of 51, 100 points, three attempts per question, a hint after a wrong answer; all questions public under CC BY 4.0.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Could not be checked from the page (ADAPT is outside the review files)."
+ },
+ {
+  "page": "597206",
+  "section": "14.7",
+  "kind": "claim",
+  "text": "Problem 14.52: house-fire smoke carries cyanide; hydroxocobalamin binds cyanide to form cyanocobalamin, which is excreted.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Supported by the sources in Section 14.4 (Lawson-Smith 2011) and its Molecule in the Clinic box; no citation here."
+ },
+ {
+  "page": "597206",
+  "section": "14.7",
+  "kind": "claim",
+  "text": "Problem 14.53: thiamine deficiency in alcohol use disorder blocks pyruvate dehydrogenase and alpha-ketoglutarate dehydrogenase; the brain fails first (Wernicke encephalopathy); thiamine is given with or before glucose.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard; same content as the 14.1 Clinical Connection, also unsourced."
+ },
+ {
+  "page": "597206",
+  "section": "14.7",
+  "kind": "claim",
+  "text": "Problem 14.54(b): below the critical pH of about 5.5, acid dissolves hydroxyapatite.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Sourced elsewhere in the book (Chapter 6 and 6.4 cite C. Dawes, J Can Dent Assoc); not cited here."
+ },
+ {
+  "page": "597206",
+  "section": "14.7",
+  "kind": "claim",
+  "text": "Problem 14.54(c): many of the most acid-tolerant plaque organisms are anaerobes; exposing plaque to oxygen lets aerobic species that make less acid compete.",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "No source. The caries streptococci are oxygen-tolerant fermenters that lack an electron transport chain (stated in 14.4); see findings."
+ },
+ {
+  "page": "597206",
+  "section": "14.7",
+  "kind": "claim",
+  "text": "Board-style case set intro: licensing exams such as the National Board Dental Hygiene Examination use case sets.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (the NBDHE has a case-based component). Low risk."
+ },
+ {
+  "page": "597206",
+  "section": "14.7",
+  "kind": "claim",
+  "text": "Cumulative 14.4(c): cyanide and CO bind the heme a3-CuB center of cytochrome c oxidase; cyanide is a reversible inhibitor that hydroxocobalamin can pull off.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Biochemistry is correct. Chapter 11 (11.4) files cyanide as noncompetitive; the answer should say so."
+ },
+ {
+  "page": "597206",
+  "section": "14.7",
+  "kind": "claim",
+  "text": "Cumulative 14.6: DNP was sold as a diet pill in the 1930s and killed several users.",
+  "source_given": "Grundlingh J, et al., 2,4-Dinitrophenol (DNP), J Med Toxicol, 2011. https://pmc.ncbi.nlm.nih.gov/articles/PMC3550200/",
+  "status": "sourced",
+  "note": "Link returned 200 in the audit link check. The article title is shortened on this page (full title is given in Section 14.4)."
+ },
+ {
+  "page": "597206",
+  "section": "14.7",
+  "kind": "claim",
+  "text": "Cumulative 14.6: a large aspirin overdose also uncouples oxidative phosphorylation.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Stated in Section 14.4 (salicylic acid as an uncoupler), also without an outside source. Correct."
+ },
+ {
+  "page": "597206",
+  "section": "14.7",
+  "kind": "claim",
+  "text": "Cumulative 14.6(c): newborns cannot shiver, and thermogenin in brown fat lets them turn fat into heat.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard neonatal physiology (non-shivering thermogenesis). 14.4 gives the surface-to-mass reason, not the shivering one."
+ },
+ {
+  "page": "597206",
+  "section": "14.7",
+  "kind": "credit",
+  "text": "Board-Style Case Set: A tired patient with anemia.",
+  "source_given": "Case set by Daniel Kwasniewski, Fresno City College, CC BY 4.0.",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597206",
+  "section": "14.7",
+  "kind": "credit",
+  "text": "Captioned figures in Problems 14.48, 14.60 and 14.66 (batchFM electron-transport, citrate, isocitrate, atp-synthase).",
+  "source_given": "Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.",
+  "status": "credit complete",
+  "note": "Author's own drawings."
+ },
+ {
+  "page": "597244",
+  "section": "14.8",
+  "kind": "credit",
+  "text": "Embedded games and practice sets (Metabolic Marathon, Final Boss, Daily 5, Carbon Cosmos, Trail Mixture, Periodic Pursuit, Try It sets).",
+  "source_given": "Games and practice sets by ItsDrDan (Daniel Kwasniewski, Fresno City College): Dr. Dan's Chemistry Study Hub, https://itsdrdan.github.io/games/. Game design and chemistry by ItsDrDan; code written with AI assistance and checked by the author.",
+  "status": "credit complete",
+  "note": "Author and source are given; no license is stated for the games on this page (they are the author's own, hosted outside the book)."
+ },
+ {
+  "page": "597244",
+  "section": "14.8",
+  "kind": "credit",
+  "text": "Three game card icons (cards/carboncosmos.svg, trailmixture.svg, periodicpursuit.svg).",
+  "source_given": "",
+  "status": "credit complete",
+  "note": "Uncaptioned decorative icons with empty alt text, from the author's own figures folder; no separate credit is needed under the book's rule for captioned figures."
+ }
+]

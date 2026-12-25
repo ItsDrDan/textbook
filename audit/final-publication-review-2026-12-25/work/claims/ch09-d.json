@@ -1,0 +1,209 @@
+[
+ {
+  "page": "597151",
+  "section": "9.8",
+  "kind": "claim",
+  "text": "ADAPT box: Chapter 9 homework draws 50 questions at random from a bank of 75, 100 points, three attempts, hint after a wrong answer",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Repo record adapt/README.md says Chapter 9 has 75 questions. The live ADAPT assignment settings were not opened."
+ },
+ {
+  "page": "597151",
+  "section": "9.8",
+  "kind": "claim",
+  "text": "Problem 9.54 table: melting points myristic 54 °C, palmitoleic 0 °C, erucic 33 °C, EPA −54 °C; C=C positions",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Agree with standard reference values (54.4, about 0 to 0.5, 33.8, −54). Table 9.1.1 lists palmitoleic acid as 0.5 °C."
+ },
+ {
+  "page": "597151",
+  "section": "9.8",
+  "kind": "claim",
+  "text": "Problem 9.55: lipid targets (total below 200, HDL 40 or higher / 60 protective, LDL below 100, triglycerides below 150 mg/dL)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Section 9.6 cites MedlinePlus for the same targets. HDL low cut-off differs by sex (40 men, 50 women); see finding."
+ },
+ {
+  "page": "597151",
+  "section": "9.8",
+  "kind": "claim",
+  "text": "Problem 9.55(b): LDL = total cholesterol − HDL − triglycerides/5 (Friedewald estimate)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard formula; also in Section 9.6. Not valid at very high triglycerides; the answer says it is less reliable when triglycerides are high."
+ },
+ {
+  "page": "597151",
+  "section": "9.8",
+  "kind": "claim",
+  "text": "Problem 9.55(d): many lipid panels are drawn non-fasting; fasting helps most when triglycerides are high",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Consistent with current U.S. cholesterol guidance and Section 9.6."
+ },
+ {
+  "page": "597151",
+  "section": "9.8",
+  "kind": "claim",
+  "text": "Problem 9.55(e): statins inhibit HMG-CoA reductase; the liver then removes more LDL from blood",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard pharmacology; correct."
+ },
+ {
+  "page": "597151",
+  "section": "9.8",
+  "kind": "claim",
+  "text": "Problem 9.51: ibuprofen relieves a sore knee but will not help wheezing in a patient with asthma (COX vs lipoxygenase)",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Mechanism is right, but the statement is incomplete for patient care: NSAIDs worsen asthma in about 7 to 9% of adults with asthma (https://pubmed.ncbi.nlm.nih.gov/25282015/). See finding."
+ },
+ {
+  "page": "597151",
+  "section": "9.8",
+  "kind": "claim",
+  "text": "Problem 9.48: nickel catalyst isomerizes some cis C=C to trans during partial hydrogenation; a margarine label lists partially hydrogenated soybean oil",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Chemistry correct. Label scenario is dated (Section 9.2 cites the FDA phase-out)."
+ },
+ {
+  "page": "597151",
+  "section": "9.8",
+  "kind": "claim",
+  "text": "Problem 9.56: vitamin K activates clotting factors II, VII, IX, X; warfarin blocks vitamin K recycling; leafy greens are rich in vitamin K1; advice is consistent intake, not avoidance",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct and appropriately qualified."
+ },
+ {
+  "page": "597151",
+  "section": "9.8",
+  "kind": "claim",
+  "text": "Problem 9.56(c): excess vitamin D is stored and repeated excess can cause hypercalcemia; excess vitamin C leaves in urine within hours",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct."
+ },
+ {
+  "page": "597151",
+  "section": "9.8",
+  "kind": "claim",
+  "text": "Problem 9.57: lidocaine crosses the membrane as the uncharged base; acidic abscess tissue weakens the block; IV lipid emulsion (soybean oil) acts as a 'lipid sink' in anesthetic toxicity",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct; lipid emulsion rescue is standard practice for local anesthetic systemic toxicity."
+ },
+ {
+  "page": "597151",
+  "section": "9.8",
+  "kind": "claim",
+  "text": "Problem 9.58: gallstones are most likely cholesterol; bile salts and lecithin keep cholesterol dissolved; blocked bile causes steatorrhea and loss of vitamins A, D, E, K; vitamin K loss shows first as bruising and bleeding",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct at this level."
+ },
+ {
+  "page": "597151",
+  "section": "9.8",
+  "kind": "claim",
+  "text": "Problem 9.59: cetyl palmitate is the main ester in spermaceti, once used in cosmetics",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct."
+ },
+ {
+  "page": "597151",
+  "section": "9.8",
+  "kind": "claim",
+  "text": "Problem 9.60: galactocerebroside is abundant in myelin and carries a 24-carbon fatty acid",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct."
+ },
+ {
+  "page": "597151",
+  "section": "9.8",
+  "kind": "claim",
+  "text": "Problem 9.64: trilaurin melts near 46 °C; coconut oil melts near 24 °C; trilaurin is 'the main fat of coconut oil'",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Melting points are right. 'Main fat' is loose: lauric acid is about half of coconut oil's fatty acids, but the oil is a mixture of many triacylglycerols. See finding."
+ },
+ {
+  "page": "597151",
+  "section": "9.8",
+  "kind": "claim",
+  "text": "Cumulative Problem 9.2: stearic 69 °C, oleic 13 °C, linoleic −5 °C, elaidic acid 45 °C; trans fats 'behave like saturated fats in the body'",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Melting points match Table 9.1.1 and reference data. The 'in the body' clause is a vague causal claim; see finding."
+ },
+ {
+  "page": "597151",
+  "section": "9.8",
+  "kind": "claim",
+  "text": "Cumulative Problem 9.4: in blood, most cholesterol travels as cholesterol esters",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (about two-thirds of plasma cholesterol is esterified)."
+ },
+ {
+  "page": "597151",
+  "section": "9.8",
+  "kind": "claim",
+  "text": "Cumulative Problem 9.5: α-linolenic acid is liquid well below freezing; fish and flaxseed oils stay fluid in cold water",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "ALA melts at −11 °C (correct), but fish oil is mainly EPA and DHA, not ALA. See finding."
+ },
+ {
+  "page": "597151",
+  "section": "9.8",
+  "kind": "claim",
+  "text": "Cumulative Problem 9.6 / Problem 9.58: blocked bile duct gives pale, greasy stools",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct observation; the pale color is mainly from missing bile pigments, which the answer does not say. See finding."
+ },
+ {
+  "page": "597151",
+  "section": "9.8",
+  "kind": "claim",
+  "text": "Case set intro: licensing exams such as the National Board Dental Hygiene Examination use case sets",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (the NBDHE has a case-based component)."
+ },
+ {
+  "page": "597151",
+  "section": "9.8",
+  "kind": "credit",
+  "text": "Board-Style Case Set: A patient on a statin",
+  "source_given": "Case set by Daniel Kwasniewski, Fresno City College, CC BY 4.0.",
+  "status": "credit complete",
+  "note": "Author's own."
+ },
+ {
+  "page": "597151",
+  "section": "9.8",
+  "kind": "credit",
+  "text": "All captioned answer figures on 9.8 (batchFK and batchFH SVGs)",
+  "source_given": "Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.",
+  "status": "credit complete",
+  "note": "All 20 structure drawings are the author's own style; none is third-party."
+ },
+ {
+  "page": "597239",
+  "section": "9.9",
+  "kind": "credit",
+  "text": "Games, Try It sets and the three Review Games card pictures on 9.9",
+  "source_given": "Games and practice sets by ItsDrDan (Daniel Kwasniewski, Fresno City College): Dr. Dan's Chemistry Study Hub (https://itsdrdan.github.io/games/). Game design and chemistry by ItsDrDan; code written with AI assistance and checked by the author.",
+  "status": "credit incomplete",
+  "note": "Author's own work, so no third-party issue, but the page states no license for the games or card art."
+ }
+]

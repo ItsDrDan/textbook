@@ -1,0 +1,19 @@
+{
+ "packet": "ch15-a",
+ "pages_reviewed": [
+  "597053",
+  "597211",
+  "597212",
+  "597207"
+ ],
+ "images_viewed": 11,
+ "images_total": 11,
+ "assessment_items": 40,
+ "not_reviewed": [
+  "Read-aloud audio (listen.html) for 15.1-15.3: not played, so I did not check that the recordings match the current text.",
+  "QR codes: ignored as the brief says.",
+  "Bank questions were checked only for the 17 ids embedded on these pages; the rest of the bank is in the bank packets."
+ ],
+ "limits": "Figure 15.1.1's numbers could not be compared with the cited IntechOpen source because the source shows them only inside an image; the Endotext reference table I used for comparison blocked automated reading, so the IDL and chylomicron diameters there are from memory (finding marked low confidence). GeneReviews pages (NCBI) also blocked reading; the carnitine management facts come from search-result summaries of those pages. The chapter-page section blurbs are not in the raw HTML (they come from each subpage's summary field), so those findings have no old/new strings. Cited sources already on the pages (Cochrane, Wang 2013, Pereyra) were not re-fetched.",
+ "summary": "Four pages, 11 images and 40 assessed items checked in full. No wrong answer keys: all worked examples, exercises, practice items and the 17 embedded bank questions key correctly; two items are only partly right (15.2 Example 3 and Exercise 7) and one readiness question allows a second answer. One Major finding: the chapter page's blurb for 15.1 says the section recommends omega-3 fatty acids for LDL/HDL balance, which is false and contradicts the section; several other blurbs are stale or wrong (15.3, 15.7, 15.10). 15.1's adapted opening text has four inaccurate lipoprotein statements (chylomicrons 'to the liver', IDL from the tissues, plaque formed inside cells, micelles crossing the membrane) that contradict the author's own correct Lecture Connection and figures. 15.2 is well built but has a wrong table value (liver glycogen 'largely gone' overnight), an impossible esterification order, the outdated single-lipase and glucagon-on-fat-cell account (author call), and overstated sugar-to-fat claims. Health framing needs three qualifications: the 7,700 kcal/kg linear weight-loss rule, the 'calories in minus calories out' sentence on obesity, and a dental referral line that understates the urgency of fruity breath. 15.3 is correct on activation (ATP to AMP + PPi, 2 ATP equivalents) and the shuttle, but has no shuttle figure, and its clinical box says fat is not the danger and omits carnitine supplements. Figures are chemically correct; Figure 15.2.2 is clipped at the right and bottom edges. Alt text is good throughout and leaks no answers. Fixes with exact old/new strings are given for 36 of 49 findings."
+}

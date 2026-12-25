@@ -1,0 +1,236 @@
+[
+ {
+  "page": "597105",
+  "section": "5.4",
+  "kind": "claim",
+  "text": "Lactate builds up in hard exercise but is no longer thought to be the main cause of muscle fatigue",
+  "source_given": "Allen, Lamb and Westerblad, Skeletal muscle fatigue: cellular mechanisms, Physiological Reviews, 2008, https://doi.org/10.1152/physrev.00015.2007",
+  "status": "sourced",
+  "note": "Citation details are consistent (Physiol Rev 2008); not opened."
+ },
+ {
+  "page": "597105",
+  "section": "5.4",
+  "kind": "claim",
+  "text": "Acetaldehyde build-up causes flushing, nausea, dizziness, sweating, headache, low blood pressure; disulfiram blocks aldehyde dehydrogenase",
+  "source_given": "DailyMed, Disulfiram tablets label, https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=40f5497f-fe84-43b2-8ff4-32d59edf3917",
+  "status": "sourced",
+  "note": "Not opened."
+ },
+ {
+  "page": "597105",
+  "section": "5.4",
+  "kind": "claim",
+  "text": "Methanol is oxidized to formaldehyde then formic acid; formate causes metabolic acidosis and optic nerve damage; fomepizole is the first-line antidote, ethanol the older one",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Believed correct. 'Excreted unchanged' needs the qualifier 'slowly, or by dialysis' (see findings)."
+ },
+ {
+  "page": "597105",
+  "section": "5.4",
+  "kind": "claim",
+  "text": "Methanol is added to solvent ethanol (denatured alcohol) to make it undrinkable",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard; low risk."
+ },
+ {
+  "page": "597105",
+  "section": "5.4",
+  "kind": "claim",
+  "text": "Older breath-alcohol testers used the dichromate color change; most police devices now use a fuel cell or infrared light",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Believed correct."
+ },
+ {
+  "page": "597105",
+  "section": "5.4",
+  "kind": "claim",
+  "text": "Partial hydrogenation turns a liquid oil into a semisolid fat such as margarine",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Dated as written: Section 3.2 (with an FDA source) says partially hydrogenated oils were removed from the U.S. food supply. See findings."
+ },
+ {
+  "page": "597105",
+  "section": "5.4",
+  "kind": "claim",
+  "text": "People with a common, less active ALDH2 variant accumulate acetaldehyde and flush after a small drink",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Believed correct; wording is neutral (no ethnicity named)."
+ },
+ {
+  "page": "597105",
+  "section": "5.4",
+  "kind": "claim",
+  "text": "Clinitest (copper-reduction tablets) detects any reducing sugar in urine, including galactose and lactose; urine dipsticks use glucose oxidase and respond to glucose only",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct chemistry. Section 8.5 calls Clinitest 'an older test'; here it is in the present tense."
+ },
+ {
+  "page": "597105",
+  "section": "5.4",
+  "kind": "claim",
+  "text": "Some glucose dehydrogenase blood glucose meters read maltose, galactose or xylose as glucose; matters for some peritoneal dialysis solutions and maltose-containing IV products",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Patient-safety statement; supported by a 2009 FDA public health notification on GDH-PQQ test strips, which the page should cite."
+ },
+ {
+  "page": "597105",
+  "section": "5.4",
+  "kind": "claim",
+  "text": "Disulfide bonds help make hair straight or curly; a permanent wave reduces then re-oxidizes them",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard textbook example."
+ },
+ {
+  "page": "597105",
+  "section": "5.4",
+  "kind": "claim",
+  "text": "Benedict's test is negative or weak for aromatic aldehydes such as benzaldehyde; fructose is positive in both tests because base rearranges it to an aldose",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard organic chemistry; correct."
+ },
+ {
+  "page": "597105",
+  "section": "5.4",
+  "kind": "credit",
+  "text": "Section text adapted from Malik, Introduction to Organic and Biochemistry, 4.9: Reduction and oxidation (redox) reactions",
+  "source_given": "Link to the Malik page; 'public domain' linked to https://creativecommons.org/publicdomain/mark/1.0/; edits described; edited by Daniel Kwasniewski",
+  "status": "credit complete",
+  "note": "Opened the source page: it is by Muhammad Arif Malik and 'shared under a Public Domain license'. The author's name (Malik) appears only as the book title in the credit line."
+ },
+ {
+  "page": "597105",
+  "section": "5.4",
+  "kind": "credit",
+  "text": "Figure 5.4.2 Tollens' test photograph",
+  "source_given": "(FK1954, Public domain, via Wikimedia Commons)",
+  "status": "credit incomplete",
+  "note": "Author and license given; no link to the Commons file page. Same wording as the Malik page."
+ },
+ {
+  "page": "597105",
+  "section": "5.4",
+  "kind": "credit",
+  "text": "Figure 5.4.3 Benedict's test picture",
+  "source_given": "(Thebiologyprimer, CC0, via Wikimedia Commons)",
+  "status": "credit incomplete",
+  "note": "Author and license given; no link to the Commons file page. Same wording as the Malik page."
+ },
+ {
+  "page": "597105",
+  "section": "5.4",
+  "kind": "credit",
+  "text": "Lecture Connection and captioned figures",
+  "source_given": "Lecture Connection by Daniel Kwasniewski, Fresno City College, CC BY 4.0; Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.",
+  "status": "credit complete",
+  "note": "Figures 5.4.1, 5.4.4 to 5.4.6 and the NADH figure are the author's; the two Wikimedia figures are noted in their captions."
+ },
+ {
+  "page": "597105",
+  "section": "5.4",
+  "kind": "credit",
+  "text": "Two embedded YouTube videos (K0oEXP7JBZU, IsypcIC7XqA)",
+  "source_given": "Video by Daniel Kwasniewski on the ItsDrDan YouTube channel. Turn on captions with the CC button.",
+  "status": "credit complete",
+  "note": "Videos not played; caption availability not verified."
+ },
+ {
+  "page": "597106",
+  "section": "5.5",
+  "kind": "claim",
+  "text": "Naproxen has a toxic enantiomer and is made as a single enantiomer",
+  "source_given": "Papp et al., Determination of Chiral Impurity of Naproxen, Molecules, 2022, https://pmc.ncbi.nlm.nih.gov/articles/PMC9101765/",
+  "status": "sourced",
+  "note": "Opened: 'R-naproxen is hepatotoxic'; 'Naproxen is used as a single enantiomer, in the form of S-naproxen'."
+ },
+ {
+  "page": "597106",
+  "section": "5.5",
+  "kind": "claim",
+  "text": "The enantiomer of natural menthol smells mustier and less minty and cools about a quarter as strongly",
+  "source_given": "Cotton, University of Bristol, Menthol, Molecule of the Month, 2007, https://www.chm.bris.ac.uk/motm/menthol/mentholh.htm",
+  "status": "sourced",
+  "note": "Opened: '(-) menthol has also got about four times the cooling power of the (+) isomer'; (+) is 'less minty, more herby' with 'musty' notes."
+ },
+ {
+  "page": "597106",
+  "section": "5.5",
+  "kind": "claim",
+  "text": "Ibuprofen is sold as a racemic mixture, but mainly one enantiomer relieves pain",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (S-ibuprofen is the active form)."
+ },
+ {
+  "page": "597106",
+  "section": "5.5",
+  "kind": "claim",
+  "text": "The two enantiomers of carvone smell of spearmint and of caraway",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard example; correct."
+ },
+ {
+  "page": "597106",
+  "section": "5.5",
+  "kind": "claim",
+  "text": "Levothyroxine is the single L enantiomer; only L-DOPA treats Parkinson's disease; esomeprazole is one enantiomer of omeprazole; levo- and es- are chirality labels",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct. Note that levo- strictly means levorotatory and es- means the S enantiomer; the box calls both 'a chirality label', which is accurate without teaching R/S."
+ },
+ {
+  "page": "597106",
+  "section": "5.5",
+  "kind": "claim",
+  "text": "Amino acids in proteins are L and the sugars the body metabolizes are D",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard biochemistry."
+ },
+ {
+  "page": "597106",
+  "section": "5.5",
+  "kind": "credit",
+  "text": "Section text adapted from Malik, Introduction to Organic and Biochemistry, 3.1: Introduction to stereochemistry",
+  "source_given": "Link to the Malik page; 'public domain' linked to https://creativecommons.org/publicdomain/mark/1.0/; page footer names Muhammad Arif Malik",
+  "status": "credit complete",
+  "note": "Opened the source page: by Muhammad Arif Malik, 'shared under a Public Domain license'."
+ },
+ {
+  "page": "597106",
+  "section": "5.5",
+  "kind": "credit",
+  "text": "Figure 5.5.3 hands and amino acid illustration",
+  "source_given": "(πϵρήλιο, Public domain, via Wikimedia Commons)",
+  "status": "credit incomplete",
+  "note": "Author and license given; no link to the Commons file page. Same wording as the Malik page."
+ },
+ {
+  "page": "597106",
+  "section": "5.5",
+  "kind": "credit",
+  "text": "Lecture Connection, captioned figures 5.5.4 to 5.5.9",
+  "source_given": "Written by Daniel Kwasniewski, Fresno City College ... The original material on this page, including the Lecture Connection, is CC BY 4.0 ... Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597106",
+  "section": "5.5",
+  "kind": "credit",
+  "text": "Two embedded YouTube videos (RudBXy5lTuU, 4Z7_TvNmeR4)",
+  "source_given": "Video by Daniel Kwasniewski on the ItsDrDan YouTube channel. Turn on captions with the CC button.",
+  "status": "credit complete",
+  "note": "Videos not played; caption availability not verified."
+ }
+]

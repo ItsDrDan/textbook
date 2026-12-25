@@ -1,0 +1,15 @@
+{
+ "packet": "ch07-c",
+ "pages_reviewed": [
+  "597131"
+ ],
+ "images_viewed": 29,
+ "images_total": 29,
+ "assessment_items": 19,
+ "not_reviewed": [
+  "The Section 7.11 read-aloud recording (iframe) was not listened to; only the link was confirmed live by the book's link check.",
+  "The linked dosage game was not played in a browser; its dental case was checked by reading the game source and the live page title."
+ ],
+ "limits": "Clinical statements were checked from my own knowledge plus targeted web checks (DPR, CalEPA, DailyMed, one review article); I did not open the CalEPA press release directly (redirect loop for automated fetch) or the full EpiPen label PDF. Structures were checked by eye, atom by atom, on the rendered PNGs; I did not parse the SVG sources. 29 image markers = 25 distinct files (acetic acid and choline drawings repeat in Exercise 3 and the print key); every distinct file was opened.",
+ "summary": "Section 7.11 is in good shape. No Critical or Major findings. All 23 structure drawings (acetylcholine x3, dopamine x4, norepinephrine, epinephrine x4, tyrosine, L-DOPA x3, serotonin, histamine, GABA, glutamate, glycine, acetic acid, choline) and the synapse diagram have the right atoms, bonds, charges and substituent positions, and match their names, captions and alt text. All 19 assessed items have correct keys; the acetylcholine hydrolysis equation balances; the linked dosage case (0.01 mg/mL x 1.70 mL = 0.0170 mg = 17.0 mcg) is right. Four Moderate findings: (1) Example 3 and (2) the last Summary bullet explain dopamine's exclusion from the brain by charge alone, which conflicts with Section 7.3 and with brain-active amine drugs named on the same page; (3) the DPR 'Medical Supervision Program' source link is dead (redirects to a landing page; replacement URL given); (4) the Nursing and Dental Hygiene clinical boxes carry about ten drug facts with no source. Minor items: SSRI delay stated as settled mechanism; 'muscle relaxes within milliseconds'; synapse defined as the gap; ambiguous 'C-O bond' wording in Example 2; two learning objectives that do not match the page; glutamate drawn in a mixed charge state; a duplicated question; the ratio 1:100,000 never defined; stale game name 'Dose Right!' in the print line; chlorpyrifos 'taken off the market' slightly too absolute; citation numbers out of order; small figure and structure-of-page items. Clinical statements are current and general, with no personal medical advice. Equity: the farmworker box is respectful and sourced; one suggestion to add an emergency pointer (911 / Poison Control). Note for the fix pass: answers appear twice in the HTML (inline and print key), and any change to page text means the Section 7.11 read-aloud recording should be re-recorded."
+}

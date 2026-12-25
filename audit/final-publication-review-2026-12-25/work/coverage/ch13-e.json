@@ -1,0 +1,18 @@
+{
+ "packet": "ch13-e",
+ "pages_reviewed": [
+  "597199",
+  "597243"
+ ],
+ "images_viewed": 5,
+ "images_total": 5,
+ "assessment_items": 175,
+ "not_reviewed": [
+  "597199 'Try It: Cumulative mix, Chapters 1–13' iframe: a random 12 of about 1,115 bank questions; not solved here (the bank has its own review packets). I did not run the widget.",
+  "597243 games (Metabolic Marathon, Final Boss, Daily 5, Carbon Cosmos!, Trail Mixture!, Periodic Pursuit!): not played; their questions are generated inside the games. Names and deep links were checked against the game source files only.",
+  "597243 Try It cards as rendered: I read all 73 bank items from bank/metabolism.json (stem, choices, explanations, figure and structure data) but did not open the widget or view rendered card images.",
+  "ADAPT assignment settings (25 of 58, attempts, hints, CC BY) were not checked inside ADAPT."
+ ],
+ "limits": "The raw snapshot pages/live/597243.html is older than the live page: it has no 'Review Games' section, so findings on that block have no old string; I read that block from the review text and from a fresh GET of the public page. For 597199 the raw snapshot text matches the live page (script comparison, ratio 0.9996, only difference a trailing script tag). Every answer sentence on 597199 occurs twice in the raw HTML (inline answer and print-only answer key); each old string was built to match the inline copy once, and tools/answerkey.js must be re-run to carry the change into the print key. Keyboard, screen-reader and phone behavior of the iframes was not tested. Clinical points were checked against two outside sources (URLs in the findings) and against the chapter's own sections; no other outside sources were consulted.",
+ "summary": "No Critical or Major findings. All 68 numbered problems (every lettered part), the 3 case-set questions, the Find the Error item and the 6 cumulative problems were solved independently; every keyed answer is right, and all ATP and NADH counts follow the book's conventions (net 2 ATP and 2 NADH per glucose; 6 ATP-equivalents for gluconeogenesis; about 2 per glucose stored as glycogen). Four answers are right in substance but need a wording fix (13.47b, 13.49, 13.51, 13.52). Moderate: (1) Problem 13.51 says a xylitol-sweetened drink keeps pH above 5.5 and never mentions that soda is acidic itself; (2) and (3) Problem 13.52 presents 'thiamine before dextrose' as a strict order, against the book's own 'before or with' and without the caution that glucose is not delayed in hypoglycemia; (4) the audit's raw snapshot of 13.12 lacks the live 'Review Games' section, so writing back an edited snapshot would delete it. Minor: pyruvate kinase 'activators' in 13.47(b); 'only defense' in 13.49; beer and wine aside; 'smaller fragments'; 'committed'; Problem 13.46 stem says one blank per row but there are two; a section intro that fits only 4 of its 13 problems; the print answer key is missing the explanations for 18 problems (needs a rebuild); repeated drill items; no structure-based item on the page. On 13.12 the Metabolic Marathon topic names do not match the game's buttons, 'Unit 14' on the Chapter 13 page is unexplained, and both Try It lists contain near-duplicate questions. All 73 bank items in the two Try It sets have a correct first-choice key. The plaque pH figure matches its caption, alt text and answer; the three game icons are decorative with empty alt text, which is appropriate. Headings are all level 2 with no skipped levels; both tables have captions and header cells; link text is descriptive. Equity: person-first wording ('a patient with alcohol use disorder'), neutral patient descriptions; nothing to flag."
+}

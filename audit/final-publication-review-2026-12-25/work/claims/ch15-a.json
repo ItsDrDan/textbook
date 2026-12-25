@@ -1,0 +1,335 @@
+[
+ {
+  "page": "597053",
+  "section": "15",
+  "kind": "claim",
+  "text": "Treating gum disease can modestly improve blood glucose control",
+  "source_given": "Cochrane review, Treatment of periodontitis for glycaemic control in people with diabetes mellitus, 2022, https://doi.org/10.1002/14651858.CD004714.pub4",
+  "status": "sourced",
+  "note": "Matches the review's finding (HbA1c lower by about 0.4 percentage points at 3-4 months). Not re-fetched."
+ },
+ {
+  "page": "597053",
+  "section": "15",
+  "kind": "claim",
+  "text": "Vomiting that will not stop, ketones and fruity breath are warning signs of DKA; get care right away",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Consistent with CDC: https://www.cdc.gov/diabetes/about/diabetic-ketoacidosis.html . Worth adding as the source."
+ },
+ {
+  "page": "597053",
+  "section": "15",
+  "kind": "claim",
+  "text": "Dialysis nurses review BUN and potassium before and after treatment",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "General practice statement; low risk."
+ },
+ {
+  "page": "597053",
+  "section": "15",
+  "kind": "credit",
+  "text": "Chapter photo: 'Fish Oil Capsules' by Oddman47, Wikimedia Commons, CC0 1.0",
+  "source_given": "Image: “Fish Oil Capsules” by Oddman47, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Fish_Oil_Capsules.jpg), CC0 1.0",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597053",
+  "section": "15",
+  "kind": "credit",
+  "text": "Rosa's Story illustration (rosa-15.jpg)",
+  "source_given": "Illustration created with ChatGPT (OpenAI); released under CC0",
+  "status": "credit complete",
+  "note": "AI-made image is disclosed."
+ },
+ {
+  "page": "597211",
+  "section": "15.1",
+  "kind": "claim",
+  "text": "Lipoprotein density ranges, percent lipid and protein, diameters (Figure 15.1.1)",
+  "source_given": "Jairam, Uchida and Narayanaswami, Pathophysiology of Lipoprotein Oxidation, IntechOpen 2012, https://www.intechopen.com/chapters/39567, CC BY 3.0",
+  "status": "sourced",
+  "note": "Numbers are inside the source's figure image and could not be read by machine. IDL 'about 40 nm' is above the usual 25-35 nm; see finding."
+ },
+ {
+  "page": "597211",
+  "section": "15.1",
+  "kind": "claim",
+  "text": "About 95% of dietary lipids are triacylglycerols",
+  "source_given": "Wang TY, et al., New insights into the molecular mechanism of intestinal fatty acid absorption, Eur J Clin Invest, 2013, https://pmc.ncbi.nlm.nih.gov/articles/PMC3996833/",
+  "status": "sourced",
+  "note": "Not re-fetched."
+ },
+ {
+  "page": "597211",
+  "section": "15.1",
+  "kind": "claim",
+  "text": "Only about 10% of triacylglycerols are hydrolyzed by gastric lipase in the stomach",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Literature range is about 10-30% in adults (search results: https://en.wikipedia.org/wiki/Gastric_lipase ; https://pmc.ncbi.nlm.nih.gov/articles/PMC3737390 gives 15-20%). 'About 10 to 30%' would be safer."
+ },
+ {
+  "page": "597211",
+  "section": "15.1",
+  "kind": "claim",
+  "text": "Total cholesterol under 200 mg/dL is desirable; LDL goals are set from each patient's overall risk",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Consistent with the 2018 AHA/ACC cholesterol guideline. Add a source."
+ },
+ {
+  "page": "597211",
+  "section": "15.1",
+  "kind": "claim",
+  "text": "Saturated and trans fats raise LDL; trans fats lower HDL; replacing saturated with unsaturated fat lowers LDL; omega-3 mainly lower triglycerides",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct and current. Add a source (AHA dietary guidance)."
+ },
+ {
+  "page": "597211",
+  "section": "15.1",
+  "kind": "claim",
+  "text": "Most routine lipid panels can be drawn without fasting; fasting sample when triglycerides are high",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Consistent with the 2018 AHA/ACC guideline (repeat fasting if non-fasting triglycerides are 400 mg/dL or more)."
+ },
+ {
+  "page": "597211",
+  "section": "15.1",
+  "kind": "claim",
+  "text": "High triglycerides often mean extra carbohydrate is being turned into fat by lipogenesis",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Overstated; many causes (https://www.nhlbi.nih.gov/health/high-blood-triglycerides). See finding."
+ },
+ {
+  "page": "597211",
+  "section": "15.1",
+  "kind": "claim",
+  "text": "VLDL triglyceride is built by the liver 'mostly from excess carbohydrate'",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "In humans de novo lipogenesis is a small share of VLDL fat (https://pmc.ncbi.nlm.nih.gov/articles/PMC295308). See finding."
+ },
+ {
+  "page": "597211",
+  "section": "15.1",
+  "kind": "claim",
+  "text": "Statins lower LDL by inhibiting the liver's cholesterol synthesis",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard pharmacology; fine."
+ },
+ {
+  "page": "597211",
+  "section": "15.1",
+  "kind": "credit",
+  "text": "Adapted text: 24.2 Lipoproteins for Lipid Transport, Fundamentals of GOB Chemistry (LibreTexts)",
+  "source_given": "Adapted from 24.2 ... (LibreTexts), CC BY-NC-SA 3.0; page licensed CC BY-NC-SA 4.0",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597211",
+  "section": "15.1",
+  "kind": "credit",
+  "text": "Figure 15.1.1 diagram (own drawing, data from Jairam et al.)",
+  "source_given": "Diagram: Daniel Kwasniewski, CC BY 4.0. Data from Jairam, Uchida and Narayanaswami ... IntechOpen, 2012, CC BY 3.0",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597212",
+  "section": "15.2",
+  "kind": "claim",
+  "text": "Glycogen stores about 400-500 g (liver about 100 g, muscle 300-400 g); fat about 11-12 kg, about 100,000 kcal, in a 70-kg adult",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard textbook values (Cahill; Stryer). Add a source."
+ },
+ {
+  "page": "597212",
+  "section": "15.2",
+  "kind": "claim",
+  "text": "Glycogen carries about 2 to 3 g of water per gram; fat stores six to seven times more energy per gram of tissue",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Textbooks give 2 g (Stryer) to 3-4 g (Olsson and Saltin)."
+ },
+ {
+  "page": "597212",
+  "section": "15.2",
+  "kind": "claim",
+  "text": "Liver glycogen is largely gone after an overnight fast",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "About 77% remains at 12 h and 50% at 24 h (https://cds.ismrm.org/protected/09MProceedings/PDFfiles/00208.pdf). See finding."
+ },
+ {
+  "page": "597212",
+  "section": "15.2",
+  "kind": "claim",
+  "text": "Adipose tissue is about 87% triacylglycerol; 7,700 kcal per kilogram of body fat",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Comes from Wishnofsky 1958 (3,500 kcal per pound)."
+ },
+ {
+  "page": "597212",
+  "section": "15.2",
+  "kind": "claim",
+  "text": "A 500 kcal/day deficit removes about 1 kg of fat every two weeks; deficit 'drawn at roughly 7,700 kcal per kilogram'",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Static rule overpredicts loss (https://pmc.ncbi.nlm.nih.gov/articles/PMC4024447 ; https://pubmed.ncbi.nlm.nih.gov/24699137/)."
+ },
+ {
+  "page": "597212",
+  "section": "15.2",
+  "kind": "claim",
+  "text": "Body fat is calories in minus calories out; obesity is this store grown large enough to harm health",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Needs the multifactorial framing (https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight). See finding."
+ },
+ {
+  "page": "597212",
+  "section": "15.2",
+  "kind": "claim",
+  "text": "Glucagon binds receptors on adipocytes and activates hormone-sensitive lipase",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Not supported at physiological levels in humans (https://pubmed.ncbi.nlm.nih.gov/11344211). See finding."
+ },
+ {
+  "page": "597212",
+  "section": "15.2",
+  "kind": "claim",
+  "text": "Adults keep small amounts of brown fat around the neck and shoulders; thermogenin (UCP1) uncouples",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct; standard."
+ },
+ {
+  "page": "597212",
+  "section": "15.2",
+  "kind": "claim",
+  "text": "In sepsis, burns and major trauma, epinephrine and cortisol keep lipolysis on for weeks; triglycerides and free fatty acids rise",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Plausible and consistent with critical-care literature; add a source."
+ },
+ {
+  "page": "597212",
+  "section": "15.2",
+  "kind": "claim",
+  "text": "Long-term corticosteroids move fat to the trunk and face while limbs thin",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard (Cushingoid pattern)."
+ },
+ {
+  "page": "597212",
+  "section": "15.2",
+  "kind": "claim",
+  "text": "Propofol lipid vehicle supplies about 1.1 kcal/mL; 20% lipid emulsion about 2 kcal/mL",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Both correct (10% and 20% lipid emulsions). Add product-label source."
+ },
+ {
+  "page": "597212",
+  "section": "15.2",
+  "kind": "claim",
+  "text": "Epinephrine in dental local anesthetic causes a small brief rise in lipolysis and glucose; keep it to a minimum in poorly controlled diabetes",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Reasonable; needs a dental pharmacology source."
+ },
+ {
+  "page": "597212",
+  "section": "15.2",
+  "kind": "claim",
+  "text": "Chronic stress raises cortisol and slows healing of periodontal tissues",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Plausible; no source given."
+ },
+ {
+  "page": "597212",
+  "section": "15.2",
+  "kind": "claim",
+  "text": "Unexplained weight loss with fruity breath: 'a referral for a blood glucose test is appropriate'",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Understates urgency; CDC says fruity breath means emergency care (https://www.cdc.gov/diabetes/about/diabetic-ketoacidosis.html)."
+ },
+ {
+  "page": "597212",
+  "section": "15.2",
+  "kind": "credit",
+  "text": "Page and figures: own work",
+  "source_given": "Written by Daniel Kwasniewski ... with AI assistance; reviewed by the author. CC BY 4.0. Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597207",
+  "section": "15.3",
+  "kind": "claim",
+  "text": "Inherited carnitine deficiency or carnitine acyltransferase defects cause fasting hypoglycemia and weakness; MCT oil is part of dietary management",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Broadly right, but leaves out carnitine supplements and long-chain fat restriction (https://www.ncbi.nlm.nih.gov/books/NBK1253/ ; https://pubmed.ncbi.nlm.nih.gov/22420015). See finding."
+ },
+ {
+  "page": "597207",
+  "section": "15.3",
+  "kind": "claim",
+  "text": "In the liver, 8- and 10-carbon fatty acids enter the matrix without the carnitine shuttle",
+  "source_given": "Pereyra and others, Medium-chain fatty acid oxidation is independent of l-carnitine in liver and kidney but not in heart and skeletal muscle, https://pmc.ncbi.nlm.nih.gov/articles/PMC10642992/",
+  "status": "sourced",
+  "note": "Claim is correctly limited to the liver, as the title says. Citation has no journal or year. Not re-fetched."
+ },
+ {
+  "page": "597207",
+  "section": "15.3",
+  "kind": "claim",
+  "text": "The carnitine-independent shortcut is why MCT oil is in some tube-feeding and ketogenic formulas",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Main reason in tube feeding is absorption without bile salts or chylomicrons (https://pmc.ncbi.nlm.nih.gov/articles/PMC8364971)."
+ },
+ {
+  "page": "597207",
+  "section": "15.3",
+  "kind": "claim",
+  "text": "Malonyl CoA blocks transport of acyl groups into the matrix",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct basic biochemistry (inhibits carnitine acyltransferase I)."
+ },
+ {
+  "page": "597207",
+  "section": "15.3",
+  "kind": "credit",
+  "text": "Adapted text: 20.6 Stage II of Lipid Catabolism, Ball, Hill and Scott",
+  "source_given": "Adapted from 20.6 ... The Basics of GOB Chemistry (Ball, Hill and Scott), CC BY-NC-SA 3.0; page CC BY-NC-SA 4.0",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597207",
+  "section": "15.3",
+  "kind": "credit",
+  "text": "Activation figure (fatty-acid-activation.svg), uncaptioned",
+  "source_given": "",
+  "status": "credit incomplete",
+  "note": "Author's own redraw (served from his figures folder) but not marked; page footer says only marked figures are CC BY 4.0, and this page has no 'Captioned figures' line."
+ }
+]

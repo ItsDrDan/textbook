@@ -1,0 +1,173 @@
+[
+ {
+  "page": "597150",
+  "section": "9.7",
+  "kind": "claim",
+  "text": "A recent fatty meal raises the triglyceride number on a lipid panel (intro; Health Career Connection: panel fasting or non-fasting)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "True and sourced where it is taught (9.6 Nursing box, MedlinePlus). A guide page that summarizes sourced sections does not need its own citation."
+ },
+ {
+  "page": "597150",
+  "section": "9.7",
+  "kind": "claim",
+  "text": "NSAIDs relieve pain by blocking COX; aspirin's thromboxane block is why patients on it bleed more",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard pharmacology; taught in 9.1 without a citation there either."
+ },
+ {
+  "page": "597150",
+  "section": "9.7",
+  "kind": "claim",
+  "text": "Corticosteroids block the release of arachidonic acid, so they lower prostaglandins, thromboxanes and leukotrienes; the leukotriene effect helps asthma (Summary 10, Exercise 8)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accepted simplified model (phospholipase A2 suppression); inhaled corticosteroids also act through other anti-inflammatory gene effects. Fine at this level."
+ },
+ {
+  "page": "597150",
+  "section": "9.7",
+  "kind": "claim",
+  "text": "Saturated and trans fats raise LDL; omega-3 oils help",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Omega-3 oils lower triglycerides, not LDL. 9.2 cites Dietary Guidelines 2025–2030 and Harvard Nutrition Source for the fat advice. See finding."
+ },
+ {
+  "page": "597150",
+  "section": "9.7",
+  "kind": "claim",
+  "text": "HDL carries cholesterol back to the liver, so higher HDL is protective (Case Question 9.3)",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Association, not proven cause; drug trials that raised HDL showed no benefit. 9.6 sources its HDL numbers to MedlinePlus. See finding."
+ },
+ {
+  "page": "597150",
+  "section": "9.7",
+  "kind": "claim",
+  "text": "High LDL is linked to plaque in arteries (Key Terms, Case Question 9.3)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Well established; 9.6 gives CDC and MedlinePlus sources."
+ },
+ {
+  "page": "597150",
+  "section": "9.7",
+  "kind": "claim",
+  "text": "Trans fats raise LDL cholesterol (Key Terms)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Well established; 9.2 cites the FDA determination on partially hydrogenated oils."
+ },
+ {
+  "page": "597150",
+  "section": "9.7",
+  "kind": "claim",
+  "text": "Fat-soluble vitamins A, D, E, K are stored in liver and fat, so deficiency is slow and excess is toxic (hypervitaminosis)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct as a class statement; toxicity is mainly A and D (9.6 table says K toxicity is rare)."
+ },
+ {
+  "page": "597150",
+  "section": "9.7",
+  "kind": "claim",
+  "text": "Vitamin D is made in the skin from 7-dehydrocholesterol by UV light",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct. Summary 7 also lists vitamin D among things made from cholesterol; both statements appear in 9.6."
+ },
+ {
+  "page": "597150",
+  "section": "9.7",
+  "kind": "claim",
+  "text": "EPA melts near −54 °C; α-linolenic −11, palmitoleic about 0, lauric 44, palmitic 63 °C; erucic acid about 33 °C; oleic acid 13 °C",
+  "source_given": "Section 9.1 table (for all but erucic acid)",
+  "status": "unsourced",
+  "note": "Values match standard handbook data (erucic acid 33 to 34 °C). No outside reference is named for the 9.1 table."
+ },
+ {
+  "page": "597150",
+  "section": "9.7",
+  "kind": "claim",
+  "text": "Fish that live in cold water need membrane lipids that stay fluid (Example 2)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Reasonable general statement."
+ },
+ {
+  "page": "597150",
+  "section": "9.7",
+  "kind": "claim",
+  "text": "GLUT4 is brought to the muscle cell surface by insulin (Example 4)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct; taught in 9.5."
+ },
+ {
+  "page": "597150",
+  "section": "9.7",
+  "kind": "claim",
+  "text": "Pancreatic lipase removes only the fatty acids on C1 and C3 and leaves a monoacylglycerol; fat-cell lipases hydrolyze completely (Example 5)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct; taught in 9.2 and 15.1. Bank item fb-3B-0853 contradicts it."
+ },
+ {
+  "page": "597150",
+  "section": "9.7",
+  "kind": "claim",
+  "text": "Chlorhexidine and essential-oil rinses attack bacterial membranes; only the uncharged form of a local anesthetic crosses the nerve membrane",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Taught in 9.5 with a further-reading link (ChemistryViews)."
+ },
+ {
+  "page": "597150",
+  "section": "9.7",
+  "kind": "claim",
+  "text": "Lung surfactant and IV lipid emulsions are phospholipid chemistry",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Sourced in 9.3 (DailyMed labels)."
+ },
+ {
+  "page": "597150",
+  "section": "9.7",
+  "kind": "claim",
+  "text": "Rosa's lipid panel: LDL 142, HDL 38, triglycerides 230 mg/dL; fish twice a week for omega-3",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Fictional case; values match the Chapter 9 opening page and 9.6 Example 1. Opening page states Rosa is fictional and not medical advice."
+ },
+ {
+  "page": "597150",
+  "section": "9.7",
+  "kind": "credit",
+  "text": "Concept map figure (figures/conceptmaps/ch09.svg)",
+  "source_given": "Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.",
+  "status": "credit complete",
+  "note": "Author's own; covered by the page-bottom line."
+ },
+ {
+  "page": "597150",
+  "section": "9.7",
+  "kind": "credit",
+  "text": "20 structure figures in Examples 1 to 5 and Exercise 2 (figures/batchFK, batchFH)",
+  "source_given": "Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.",
+  "status": "credit complete",
+  "note": "Author's own drawings. No third-party figure or adapted text on this page."
+ },
+ {
+  "page": "597150",
+  "section": "9.7",
+  "kind": "credit",
+  "text": "Page text (Chapter Guide)",
+  "source_given": "",
+  "status": "credit incomplete",
+  "note": "The page has no author or license line for its text, only the figure line. The chapter guides I checked (Chapters 1 to 11) follow the same pattern, and the LibreTexts page license tag may cover it; confirm that the book-level license statement covers guide pages."
+ }
+]

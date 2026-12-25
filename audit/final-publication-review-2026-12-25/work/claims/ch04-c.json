@@ -1,0 +1,191 @@
+[
+ {
+  "page": "597098",
+  "section": "4.9",
+  "kind": "claim",
+  "text": "2023 California garlic crop worth about $312 million; California's share of U.S. garlic sales 100%; California supplies 99% or more of U.S. garlic exports",
+  "source_given": "California Department of Food and Agriculture, California Agricultural Statistics Review 2023–2024, 2025, https://www.cdfa.ca.gov/Statistics/PDFs/2023-2024_california_agricultural_statistics_review.pdf, pp. 9 and 12",
+  "status": "sourced",
+  "note": "Could not open the PDF (too large to fetch). USDA NASS Vegetables 2024 Summary lists California as the only garlic state (fits 100%) and gives a revised 2023 value of $299.1 million; $312 million is probably the earlier figure. Author to recheck."
+ },
+ {
+  "page": "597098",
+  "section": "4.9",
+  "kind": "claim",
+  "text": "Fresno County grew about 63% of the state's garlic by value (2023 county commissioners' data)",
+  "source_given": "California Department of Food and Agriculture, California Agricultural Statistics Review 2023–2024, 2025, https://www.cdfa.ca.gov/Statistics/PDFs/2023-2024_california_agricultural_statistics_review.pdf, pp. 23 and 27",
+  "status": "sourced",
+  "note": "Not opened (PDF too large). County-report values are counted differently from the NASS state total; see finding."
+ },
+ {
+  "page": "597098",
+  "section": "4.9",
+  "kind": "claim",
+  "text": "Garlic was Fresno County's ninth highest-value crop in 2024, worth about $281 million",
+  "source_given": "Fresno County Department of Agriculture, 2024 Annual Crop & Livestock Report, 2025, p. 3, https://www.fresnocountyca.gov/files/sharedassets/county/v/1/agricultural-commissioner/ag-crop-reports/ag-crop-and-livestock-report_2024.pdf",
+  "status": "sourced",
+  "note": "PDF too large to fetch. Ninth place agrees with press coverage of the report (gvwire.com, 2025-11-04); the $281 million value was not confirmed by me. The 2023 county report listed garlic at $309.4 million."
+ },
+ {
+  "page": "597098",
+  "section": "4.9",
+  "kind": "claim",
+  "text": "Ethanethiol is the most common odorant for LP gas; methanethiol or ethanethiol is added to natural gas and LP gas",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Ethanethiol for propane is standard. For natural gas the usual odorants today are blends (tert-butyl thiol, other thiols, sulfides); 'a thiol is added' is safe, naming methanethiol/ethanethiol for natural gas is a common textbook simplification."
+ },
+ {
+  "page": "597098",
+  "section": "4.9",
+  "kind": "claim",
+  "text": "Dimethyl sulfide gives the odor of cooking cabbage",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard; from the adapted source text."
+ },
+ {
+  "page": "597098",
+  "section": "4.9",
+  "kind": "claim",
+  "text": "Cutting garlic or onion lets an enzyme turn odorless sulfur compounds into volatile ones, including small thiols",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct in outline (alliinase). The first products are mostly thiosulfinates and disulfides; 'including small thiols' is acceptable."
+ },
+ {
+  "page": "597098",
+  "section": "4.9",
+  "kind": "claim",
+  "text": "Boiling points: ethanethiol 35 °C (62 g/mol), ethanol 78 °C",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Checked: 35 °C and 78 °C; 62.1 and 46.1 g/mol. Basic reference data."
+ },
+ {
+  "page": "597098",
+  "section": "4.9",
+  "kind": "claim",
+  "text": "Hair perming: disulfide bonds reduced to thiols, then re-oxidized to new disulfides",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard chemistry; fine without a source."
+ },
+ {
+  "page": "597098",
+  "section": "4.9",
+  "kind": "claim",
+  "text": "Halitosis: oral anaerobes make methanethiol, H2S and dimethyl sulfide; zinc rinses bind sulfur and slow bacterial growth",
+  "source_given": "Suzuki et al., Two mechanisms of oral malodor inhibition by zinc ions, J Appl Oral Sci, 2018, https://pmc.ncbi.nlm.nih.gov/articles/PMC5777415/",
+  "status": "sourced",
+  "note": "Opened: citation is real (J Appl Oral Sci 2018;26:e20170161) and reports exactly these two mechanisms."
+ },
+ {
+  "page": "597098",
+  "section": "4.9",
+  "kind": "credit",
+  "text": "Section text adapted from Ball, Hill and Scott, 14.11 Organic Sulfur Compounds",
+  "source_given": "Adapted from 14.11: Organic Sulfur Compounds in The Basics of General, Organic, and Biological Chemistry (Ball, Hill and Scott), CC BY-NC-SA 3.0; page licensed CC BY-NC-SA 4.0",
+  "status": "credit complete",
+  "note": "Authors, source link, license and the ShareAlike consequence are all stated. The page-bottom line says the original material (Lecture Connection) is CC BY 4.0 while the page as a whole is CC BY-NC-SA 4.0: a mixed-license page; the OER librarian should confirm this wording is acceptable."
+ },
+ {
+  "page": "597098",
+  "section": "4.9",
+  "kind": "credit",
+  "text": "Figure 4.9.1 and the batchFJ structure drawings",
+  "source_given": "Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.",
+  "status": "credit complete",
+  "note": "All figures on the page are the author's own drawings; none is third-party."
+ },
+ {
+  "page": "597099",
+  "section": "4.10",
+  "kind": "claim",
+  "text": "Phenol dissolves in water at about 8 g per 100 mL",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Checked: about 8.3 g/100 mL at 20 °C. Reference value; fine."
+ },
+ {
+  "page": "597099",
+  "section": "4.10",
+  "kind": "claim",
+  "text": "Acetaminophen's phenol OH is where the liver attaches sulfate or glucuronide for excretion",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (phase II conjugation). A pharmacology source would strengthen it."
+ },
+ {
+  "page": "597099",
+  "section": "4.10",
+  "kind": "claim",
+  "text": "Phenolic antiseptics and throat sprays work by crossing membranes and denaturing proteins; concentrated phenol causes chemical burns",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct as general statements."
+ },
+ {
+  "page": "597099",
+  "section": "4.10",
+  "kind": "claim",
+  "text": "About 1% of acetaminophen is ionized at pH 7.4 (Exercise 8 answer)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Consistent with a literature pKa near 9.4 (my calculation gives about 1%)."
+ },
+ {
+  "page": "597099",
+  "section": "4.10",
+  "kind": "claim",
+  "text": "Essential-oil mouthrinses contain thymol and, in some products, eugenol, with eucalyptol and menthol",
+  "source_given": "American Dental Association, Mouthrinse (Mouthwash), https://www.ada.org/resources/ada-library/oral-health-topics/mouthrinse-mouthwash",
+  "status": "doubtful",
+  "note": "The ADA page lists eucalyptol, menthol, thymol and methyl salicylate; it does not mention eugenol. 'In some products, eugenol' has no source."
+ },
+ {
+  "page": "597099",
+  "section": "4.10",
+  "kind": "claim",
+  "text": "Essential-oil rinses measure about pH 3.4–4.0",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "The ADA page cited in the box does not give pH values. Published measurements of these rinses fall in roughly this range, but the page should cite one."
+ },
+ {
+  "page": "597099",
+  "section": "4.10",
+  "kind": "claim",
+  "text": "Patients with xerostomia are usually advised to use an alcohol-free rinse because alcohol can be drying",
+  "source_given": "American Dental Association, Mouthrinse (Mouthwash), https://www.ada.org/resources/ada-library/oral-health-topics/mouthrinse-mouthwash",
+  "status": "sourced",
+  "note": "Opened. The ADA wording is weaker ('it may be prudent to recommend an alcohol-free mouthrinse') and it does not mention a label warning; see finding."
+ },
+ {
+  "page": "597099",
+  "section": "4.10",
+  "kind": "claim",
+  "text": "Chlorhexidine is the usual prescription alternative",
+  "source_given": "American Dental Association, Mouthrinse (Mouthwash) (same citation)",
+  "status": "sourced",
+  "note": "ADA page: chlorhexidine rinses are prescription only."
+ },
+ {
+  "page": "597099",
+  "section": "4.10",
+  "kind": "claim",
+  "text": "In the Lab: Experiment 4 uses pH paper; salicylic acid pH about 2–3; unknowns are ethanol, 2-propanol, t-butyl alcohol, cyclohexanol or salicylic acid; FeCl3 yellow to violet; Lucas test timing",
+  "source_given": "Lab manual: Experiment 4 – Alcohols and Phenols (PDF), https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp04_AlcoholsPhenols.pdf",
+  "status": "sourced",
+  "note": "Checked against the lab manual source (chem3b-lab-manual/source/src/exp04.js): every statement in the box matches."
+ },
+ {
+  "page": "597099",
+  "section": "4.10",
+  "kind": "credit",
+  "text": "Whole page and Figures 4.10.1–4.10.2",
+  "source_given": "Written by Daniel Kwasniewski, Fresno City College, for CHEM 3B, with AI assistance; reviewed by the author. Licensed CC BY 4.0. Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.",
+  "status": "credit complete",
+  "note": "No third-party figures or text on this page."
+ }
+]

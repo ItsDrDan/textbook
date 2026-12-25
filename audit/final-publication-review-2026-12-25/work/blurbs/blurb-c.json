@@ -1,0 +1,528 @@
+{
+  "name": "blurb-c",
+  "entries": [
+    {
+      "page": "597166",
+      "title": "11.1: Enzymes",
+      "current_blurb": "This page discusses enzymes as biological catalysts that accelerate chemical reactions at body temperature and physiological pH without undergoing changes. Highly specific to certain substrates, they play a key role in drug development like AIDS treatments targeting HIV enzymes. Enzymes are categorized into six groups based on their reactions, following a systematic naming system by the International Union of Biochemistry that includes a four-digit classification and an '-ase' suffix.",
+      "verdict": "partly wrong",
+      "problems": [
+        "\"they play a key role in drug development like AIDS treatments targeting HIV enzymes\": outdated wording. The page does not use the word AIDS; it says \"HIV treatment is a good example: today’s HIV drugs block enzymes made by the virus (reverse transcriptase, integrase and protease)\".",
+        "\"a systematic naming system by the International Union of Biochemistry\": the page names \"the Nomenclature Committee of the International Union of Biochemistry and Molecular Biology (IUBMB)\"."
+      ],
+      "proposed": "Enzymes are biological catalysts that lower the activation energy of a reaction without being used up. Learn to read an enzyme name that ends in -ase and to sort enzymes into the six classes by the reaction they catalyze."
+    },
+    {
+      "page": "597167",
+      "title": "11.2: Enzyme Action",
+      "current_blurb": "This page discusses how enzymes bind substrates at their active sites to convert them into products via reversible interactions. It explains the induced-fit model, which describes the conformational change of enzymes during substrate binding for improved catalysis. Enzyme specificity varies; some target single substrates while others are selective for related molecules, influenced by the structure of their active sites.",
+      "verdict": "accurate",
+      "problems": [],
+      "proposed": "How a substrate binds in the active site to form the enzyme-substrate complex. Compares the lock-and-key and induced-fit models and explains why each enzyme is specific for its substrate."
+    },
+    {
+      "page": "597168",
+      "title": "11.3: Enzyme Activity",
+      "current_blurb": "This page discusses how enzymes enhance reaction rates in living organisms, affected by pH, temperature, and concentrations of substrates and enzymes. It notes that reaction rates rise with increasing substrate concentration until saturation, and with enzyme concentration when substrates are plentiful.",
+      "verdict": "accurate",
+      "problems": [],
+      "proposed": "How substrate concentration, enzyme concentration, temperature and pH change the rate of an enzyme reaction, with the graphs you need to read. Also shows how enzymes found in the blood point to damaged tissue."
+    },
+    {
+      "page": "597169",
+      "title": "11.4: Enzyme Inhibition",
+      "current_blurb": "This page explains enzyme inhibition mechanisms, contrasting irreversible inhibitors, which form strong covalent bonds, with reversible inhibitors that utilize temporary interactions. It discusses competitive inhibitors like malonate and highlights penicillin's role in inhibiting bacterial growth by targeting enzymes essential for cell wall synthesis, alongside antibiotic resistance issues.",
+      "verdict": "accurate",
+      "problems": [],
+      "proposed": "Competitive, noncompetitive and irreversible inhibitors: where each one binds and whether more substrate restores the rate. Examples include penicillin, statins, aspirin and organophosphate pesticides."
+    },
+    {
+      "page": "597170",
+      "title": "11.5: Enzyme Cofactors and Vitamins",
+      "current_blurb": "This page discusses vitamins as essential organic compounds for normal metabolism, categorized into fat-soluble (A, D, E, K) and water-soluble (B complex, C) types. Water-soluble vitamins often act as coenzymes, and their deficiency can lead to diseases. The roles of key vitamins include supporting vision, bone health, and providing antioxidant protection against free radicals, with vitamins C and E specifically noted for mitigating free radical damage to cells and membranes.",
+      "verdict": "accurate",
+      "problems": [],
+      "proposed": "A cofactor is an inorganic ion and a coenzyme is an organic helper made from a vitamin. Matches each water-soluble vitamin to its coenzyme and gives the roles of the fat-soluble vitamins A, D, E and K."
+    },
+    {
+      "page": "597171",
+      "title": "11.6: Enzyme Regulation: Allosteric Control and Feedback Inhibition",
+      "current_blurb": "This page explains how enzyme activity is regulated through allosteric control, where enzymes have distinct sites for substrate binding and regulatory molecules, and feedback control, where end products inhibit earlier enzymes to conserve resources. It highlights activators and inhibitors in allosteric regulation and uses the example of isoleucine synthesis in bacteria to illustrate feedback control. Both mechanisms are crucial for maintaining efficient cellular functions.",
+      "verdict": "accurate",
+      "problems": [],
+      "proposed": "An allosteric enzyme has a regulatory site away from its active site: an activator bound there speeds the enzyme up and an inhibitor slows it down. In feedback inhibition, the end product of a pathway slows its first enzyme."
+    },
+    {
+      "page": "597172",
+      "title": "11.7: Enzyme Regulation: Covalent Modification and Genetic Control",
+      "current_blurb": "Fast control by phosphorylation (kinases and phosphatases), zymogen activation, and slow control by turning genes on and off (enzyme induction and repression).",
+      "verdict": "accurate",
+      "problems": [],
+      "proposed": "Fast control by phosphorylation, where a kinase adds a phosphate and a phosphatase removes it, and by zymogen activation. Slow genetic control makes more or less enzyme by turning its gene on or off (induction and repression)."
+    },
+    {
+      "page": "597173",
+      "title": "11.8: Chapter Guide - Enzymes and Vitamins",
+      "current_blurb": "Study guide for Chapter 11: objectives, key ideas, worked examples, clinical connections for nursing and dental hygiene, video lessons and Try It practice.",
+      "verdict": "partly wrong",
+      "problems": [
+        "\"video lessons\": the Chapter Guide has no video. Its parts are Learning Objectives, Chapter Summary (numbered key ideas), Health Career Connection, Concept Map, Key Terms, Worked Examples, Common Mistakes to Avoid, a Try It set, Clinical Update: Rosa’s Story (case questions) and Practice. The videos are on the section pages."
+      ],
+      "proposed": "Study guide for Chapter 11: learning objectives, the key ideas in short form, a concept map, key terms, worked examples, common mistakes, a Try It practice set and case questions from Rosa’s story."
+    },
+    {
+      "page": "597174",
+      "title": "11.9: Practice Problems",
+      "current_blurb": "",
+      "verdict": "empty",
+      "problems": [],
+      "proposed": "Practice problems for Chapter 11 with answers: multiple choice, true or false, matching, short answer, more practice by topic, a board-style case set, Find the Error and a cumulative review of Chapters 1 to 11."
+    },
+    {
+      "page": "597241",
+      "title": "11.10: Practice Games",
+      "current_blurb": "[div.showprint answer-key] ## Answers",
+      "verdict": "wrong",
+      "problems": [
+        "\"[div.showprint answer-key] ## Answers\": this is leftover page markup (the heading of the print-only answer key), not a description. The page is a list of study games for the chapter, with what to play in each one, and two Try It quick-check sets."
+      ],
+      "proposed": "Free study games for this chapter: Enzyme Engine, Final Boss and the CHEM 3B Daily 5, plus the review games Carbon Cosmos! and Trail Mixture! and two quick practice sets from the chapter."
+    },
+    {
+      "page": "597175",
+      "title": "12.1: Nucleotides",
+      "current_blurb": "This page explains nucleotides as the building blocks of nucleic acids, composed of phosphoric acid, a pentose sugar, and a nitrogenous base. It distinguishes between ribonucleotides (with ribose) and deoxyribonucleotides (with deoxyribose) and classifies nitrogen bases into pyrimidines and purines. Additionally, it highlights the functions of nucleotides in cell metabolism, where they are vital components of molecules like ADP and ATP and various coenzymes.",
+      "verdict": "accurate",
+      "problems": [],
+      "proposed": "A nucleotide has three parts: a nitrogen base, a five-carbon sugar (ribose or deoxyribose) and phosphate. Covers purines and pyrimidines, nucleoside versus nucleotide, and how to name nucleotides such as AMP, ADP and ATP."
+    },
+    {
+      "page": "597176",
+      "title": "12.2: Nucleic Acid Structure",
+      "current_blurb": "This page discusses nucleic acids, including DNA and RNA, as essential biological polymers composed of nucleotides. DNA functions in genetic storage, featuring a double helix formed by base pairing (adenine with thymine, and guanine with cytosine). RNA translates genetic information to synthesize proteins. Nucleotide connections are established through phosphate and sugar groups, and DNA stability arises from hydrogen bonds between complementary bases.",
+      "verdict": "accurate",
+      "problems": [],
+      "proposed": "DNA stores genetic information and RNA uses it to make proteins. Shows how nucleotides join into a strand and how two antiparallel DNA strands form a double helix held by hydrogen bonds between A and T and between G and C."
+    },
+    {
+      "page": "597177",
+      "title": "12.3: DNA Replication",
+      "current_blurb": "This page discusses the synthesis of DNA and RNA and their roles in genetic information transfer, focusing on three processes: replication, transcription, and translation. DNA is replicated by base pairing with DNA polymerase, while RNA is synthesized from DNA through transcription using RNA polymerase.",
+      "verdict": "accurate",
+      "problems": [],
+      "proposed": "How a cell copies its DNA: each strand is the template for a new strand, built by helicase, primase, DNA polymerase and DNA ligase. Also introduces transcription and the central dogma (DNA to RNA to protein)."
+    },
+    {
+      "page": "597178",
+      "title": "12.4: Ribonucleic Acid (RNA) and Transcription",
+      "current_blurb": "RNAs involved in protein synthesis, i.e., mRNA, tRNA, rRNA, their basic structure feature and functions, along with the process of transcription, codon, and anticodons, are described.",
+      "verdict": "accurate",
+      "problems": [],
+      "proposed": "The three kinds of RNA that make proteins (mRNA, tRNA and rRNA) and how transcription copies a gene into mRNA. Covers the template and coding strands, codons and anticodons, with practice writing mRNA from DNA."
+    },
+    {
+      "page": "597183",
+      "title": "12.5: Structure and Function of RNA",
+      "current_blurb": "How RNA differs from DNA and how messenger, transfer and ribosomal RNA cooperate to turn a gene into a protein.",
+      "verdict": "accurate",
+      "problems": [],
+      "proposed": "How RNA differs from DNA (ribose, uracil, one strand that folds on itself) and what mRNA, tRNA and rRNA each do. Shows how the three work together to build a protein, with links to mRNA vaccines and RNA viruses."
+    },
+    {
+      "page": "597179",
+      "title": "12.6: Protein Synthesis and the Genetic Code",
+      "current_blurb": "This page explains the genetic code's role in encoding polypeptides, highlighting messenger RNA (mRNA) as the transcribed gene copy. Each amino acid is defined by a codon, a triplet of nucleotides. The genetic code is nearly universal and follows specific rules for codon usage. Protein synthesis involves mRNA, transfer RNA (tRNA), ribosomal RNA (rRNA), and various enzymes, with aminoacyl-tRNA synthetase linking amino acids to tRNA before they are added to the polypeptide chain during translation.",
+      "verdict": "accurate",
+      "problems": [],
+      "proposed": "How the genetic code matches each three-base codon in mRNA to an amino acid, and how to read the codon table. Follows the four stages of translation on the ribosome: activation, initiation, elongation and termination."
+    },
+    {
+      "page": "597180",
+      "title": "12.7: Mutations and Genetic Diseases",
+      "current_blurb": "This page explores genetic mutations' impacts on genetic diseases, highlighting common types and their effects, including conditions like PKU and Tay-Sachs. It discusses recombinant DNA technology for creating DNA libraries, where different bacterial colonies contain various DNA fragments. Researchers can screen these for desired genes for replication in host organisms, facilitating the production of crucial proteins and enhancing agricultural traits.",
+      "verdict": "wrong",
+      "problems": [
+        "\"It discusses recombinant DNA technology for creating DNA libraries, where different bacterial colonies contain various DNA fragments.\": not on the page. DNA libraries are never mentioned. The page has one sentence on the topic: \"Recombinant DNA technology ... is covered in Section 12.9.\"",
+        "\"Researchers can screen these for desired genes for replication in host organisms, facilitating the production of crucial proteins and enhancing agricultural traits.\": not on the page. Screening colonies, host organisms and crop traits belong to Section 12.9, not here.",
+        "The blurb leaves out most of what the page teaches now: the types of mutation (point mutation, insertion, deletion; silent, missense, nonsense, frameshift), mutagens such as UV light, and newborn screening for PKU."
+      ],
+      "proposed": "How a change in DNA changes a protein: point mutations, insertions and deletions, and silent, missense, nonsense and frameshift effects. Covers mutagens such as UV light and genetic diseases such as PKU and sickle cell disease."
+    },
+    {
+      "page": "597181",
+      "title": "12.8: Viruses",
+      "current_blurb": "This page discusses viruses as microscopic entities classified into DNA or RNA types, detailing RNA virus replication and retroviruses' reverse transcription. It highlights treatments for HIV, such as AZT and Raltegravir, and the challenge of drug resistance, promoting combination therapies. Additionally, it mentions the role of genetics counselors in aiding families with genetic disorders, which requires a master's degree.",
+      "verdict": "partly wrong",
+      "problems": [
+        "\"it mentions the role of genetics counselors in aiding families with genetic disorders, which requires a master's degree\": not on the page. The words \"counselor\" and \"master\" do not appear. The page ends with acyclovir for cold sores, the three kinds of virus, and nursing and dental hygiene connections."
+      ],
+      "proposed": "A virus is nucleic acid in a protein coat that can copy itself only inside a host cell. Compares DNA viruses, RNA viruses and retroviruses such as HIV, and shows how drugs such as AZT and acyclovir stop viral DNA from being made."
+    },
+    {
+      "page": "597182",
+      "title": "12.9: Genetic Engineering",
+      "current_blurb": "Recombinant DNA and PCR techniques and their applications in biomedical technologies are described.",
+      "verdict": "accurate",
+      "problems": [],
+      "proposed": "How recombinant DNA is made (cut, paste, copy, express) to produce medicines such as human insulin, and how PCR copies a chosen piece of DNA. Uses include genetic testing, DNA fingerprinting and tests for Valley fever."
+    },
+    {
+      "page": "597184",
+      "title": "12.10: Chapter Guide - Nucleic Acids and Protein Synthesis",
+      "current_blurb": "Study guide for Chapter 12: objectives, key ideas, worked examples, clinical connections for nursing and dental hygiene, video lessons and Try It practice.",
+      "verdict": "partly wrong",
+      "problems": [
+        "\"video lessons\": the Chapter Guide has no video. Its parts are Learning Objectives, Chapter Summary (numbered key ideas), Health Career Connection, Concept Map, Key Terms, Worked Examples, Common Mistakes to Avoid, a Try It set, Clinical Update: Rosa’s Story (case questions) and Practice. The videos are on the section pages."
+      ],
+      "proposed": "Study guide for Chapter 12: learning objectives, the key ideas in short form, a concept map, key terms, the genetic code table, worked examples, common mistakes, a Try It practice set and case questions from Rosa’s story."
+    },
+    {
+      "page": "597185",
+      "title": "12.11: Practice Problems",
+      "current_blurb": "",
+      "verdict": "empty",
+      "problems": [],
+      "proposed": "Practice problems for Chapter 12 with answers: multiple choice, true or false, matching, short answer, more practice by topic, a board-style case set, Find the Error and a cumulative review of Chapters 1 to 12."
+    },
+    {
+      "page": "597242",
+      "title": "12.12: Practice Games",
+      "current_blurb": "[div.showprint answer-key] ## Answers",
+      "verdict": "wrong",
+      "problems": [
+        "\"[div.showprint answer-key] ## Answers\": this is leftover page markup (the heading of the print-only answer key), not a description. The page is a list of study games for the chapter, with what to play in each one, and two Try It quick-check sets."
+      ],
+      "proposed": "Free study games for this chapter: Helix Hustle, Peptide Party, Sticky Molecules and Final Boss, plus three review games (Carbon Cosmos!, Trail Mixture! and Periodic Pursuit!) and two quick practice sets."
+    },
+    {
+      "page": "597188",
+      "title": "13.1: Basics of Metabolism",
+      "current_blurb": "Metabolism, its subclasses: catabolism, anabolism; stages of food catabolism, and some important compounds involved in food catabolism, including ATP/ADP, NAD⁺/NADH, FAD/FADH₂ pairs are described.",
+      "verdict": "accurate",
+      "problems": [],
+      "proposed": "Metabolism is catabolism (breaking molecules down, which releases energy) plus anabolism (building molecules, which uses energy). Introduces the three stages of catabolism and the jobs of ATP, NAD⁺, FAD and coenzyme A."
+    },
+    {
+      "page": "597189",
+      "title": "13.2: ATP: The Universal Energy Currency",
+      "current_blurb": "This page explains that adenosine triphosphate (ATP) is an essential energy-rich compound in living organisms, composed of adenine, ribose, and three phosphate groups. Hydrolysis of ATP releases around 7.4 kcal/mol of energy, powering biological processes like carbohydrate synthesis and muscle contractions. ATP acts as the primary energy currency of cells, though other high-energy compounds also play a role in metabolism.",
+      "verdict": "partly wrong",
+      "problems": [
+        "\"Hydrolysis of ATP releases around 7.4 kcal/mol of energy\": the page uses 7.3 kcal/mol (\"ATP + H2O → ADP + Pi + 7.3 kcal/mol\"), and its Professor Tip says \"Use 7.3 kcal/mol (30.5 kJ/mol) for ATP hydrolysis on exams\". 7.3 is also the value in the author’s conventions record."
+      ],
+      "proposed": "ATP is the energy currency of the cell: its hydrolysis to ADP releases 7.3 kcal/mol. Ranks ATP, ADP and AMP by energy and shows how cells couple ATP hydrolysis to reactions that need energy."
+    },
+    {
+      "page": "597191",
+      "title": "13.3: Digestion (Stage I of Catabolism)",
+      "current_blurb": "This page outlines the digestion process of carbohydrates, proteins, and lipids, referred to as catabolism, occurring in three stages. It describes how these macromolecules are broken down into monomers: carbohydrates to sugars, proteins to amino acids, and fats to fatty acids and glycerol.",
+      "verdict": "partly wrong",
+      "problems": [
+        "\"the digestion process of carbohydrates, proteins, and lipids, referred to as catabolism, occurring in three stages\": mixed up. On the page, catabolism has three stages and digestion is only Stage I (\"We can think of catabolism as occurring in three stages\").",
+        "The blurb treats all three foods alike, but the page now follows only carbohydrates in detail (salivary amylase, pancreatic amylase, maltase, sucrase, lactase). Proteins and fats get one short part, \"Proteins and Fats: A Preview\", and are taught in Sections 15.7 and 15.1."
+      ],
+      "proposed": "Digestion is Stage 1 of catabolism: hydrolysis breaks food into small molecules. Follows carbohydrates from salivary amylase in the mouth to maltase, sucrase and lactase in the small intestine, with a preview of proteins and fats."
+    },
+    {
+      "page": "597192",
+      "title": "13.4: Stage II of Carbohydrate Catabolism",
+      "current_blurb": "This page explains glycolysis, a metabolic pathway converting glucose to pyruvate, yielding ATP and NADH. It has two phases: an ATP-consuming phase and an ATP-yielding phase, influenced by oxygen availability. The page also covers diabetes, distinguishing between Type 1 (autoimmune destruction of insulin cells) and Type 2 (insulin resistance), both needing blood sugar monitoring.",
+      "verdict": "partly wrong",
+      "problems": [
+        "\"It has two phases: an ATP-consuming phase and an ATP-yielding phase, influenced by oxygen availability.\": the two phases of glycolysis do not depend on oxygen. The page says glycolysis \"is an anaerobic pathway in the cytosol: no molecular oxygen is used\"; oxygen decides only \"the fates of the pyruvate and the NADH produced in glycolysis\".",
+        "The blurb leaves out two of the page’s three objectives: the three fates of pyruvate (acetyl CoA, lactate, ethanol in yeast) and the ATP count (2 ATP without oxygen, 30 to 32 with oxygen)."
+      ],
+      "proposed": "Glycolysis turns glucose into two pyruvate with a net gain of 2 ATP and 2 NADH. Explains what happens to pyruvate with oxygen (acetyl CoA) and without it (lactate, or ethanol in yeast), and why oxygen raises the yield to 30 to 32 ATP."
+    },
+    {
+      "page": "597193",
+      "title": "13.5: Glycolysis: The Oxidation of Glucose",
+      "current_blurb": "Glycolysis -the metabolic pathway of glucose oxidation and the fate of its end product pyruvate under aerobic and anaerobic conditions are described.",
+      "verdict": "accurate",
+      "problems": [],
+      "proposed": "The ten steps of glycolysis, from glucose to two pyruvate in the cytosol. For each step you name the reaction type, the enzyme class and the coenzyme, count the ATP and NADH, and learn the three enzymes that control the pathway."
+    },
+    {
+      "page": "597194",
+      "title": "13.6: Other Sugars and the Pentose Phosphate Pathway",
+      "current_blurb": "How fructose, galactose and mannose feed into glycolysis, and the pentose phosphate pathway that makes NADPH and ribose.",
+      "verdict": "accurate",
+      "problems": [],
+      "proposed": "How fructose, galactose and mannose enter glycolysis, and what builds up in galactosemia and hereditary fructose intolerance. Then the pentose phosphate pathway, which makes NADPH and ribose-5-phosphate."
+    },
+    {
+      "page": "597196",
+      "title": "13.7: Glycogen Metabolism: Glycogenesis and Glycogenolysis",
+      "current_blurb": "Building glycogen (glycogenesis) and taking it apart (glycogenolysis): enzymes, energy cost, the liver-muscle difference and hormonal control.",
+      "verdict": "accurate",
+      "problems": [],
+      "proposed": "How the body builds glycogen (glycogenesis) and breaks it down (glycogenolysis): the enzymes, the energy cost, and why liver glycogen supplies the blood but muscle glycogen does not. Insulin, glucagon and epinephrine set the switch."
+    },
+    {
+      "page": "597197",
+      "title": "13.8: Gluconeogenesis: Glucose Synthesis from Noncarbohydrates",
+      "current_blurb": "Making glucose from lactate, glycerol and amino acids: the three bypass enzymes, the energy cost, reciprocal regulation and the Cori cycle.",
+      "verdict": "partly wrong",
+      "problems": [
+        "\"the three bypass enzymes\": the page teaches four enzymes that bypass three steps. Its objective reads \"Identify the three irreversible steps of glycolysis and the four enzymes that bypass them\" (pyruvate carboxylase, PEP carboxykinase, fructose-1,6-bisphosphatase and glucose-6-phosphatase; Table 13.8.1 is \"The four bypasses of gluconeogenesis\")."
+      ],
+      "proposed": "How the liver makes glucose from lactate, glycerol and amino acids. Covers the four enzymes that bypass the three irreversible steps of glycolysis, the cost of 6 ATP equivalents per glucose, how it is controlled, and the Cori cycle."
+    },
+    {
+      "page": "597195",
+      "title": "13.9: Regulation of Glucose Metabolism and Metabolism During Stress",
+      "current_blurb": "Insulin, glucagon, epinephrine and cortisol; the fed-fasting cycle; stress hyperglycemia; and diabetes and hypoglycemia at the level of pathways.",
+      "verdict": "accurate",
+      "problems": [],
+      "proposed": "How insulin, glucagon, epinephrine and cortisol keep blood glucose steady through the fed and fasting cycle. Also covers high blood glucose during stress, type 1 and type 2 diabetes, and hypoglycemia."
+    },
+    {
+      "page": "597198",
+      "title": "13.10: Chapter Guide - Carbohydrate Metabolism",
+      "current_blurb": "Study guide for Chapter 13: objectives, key ideas, worked examples, clinical connections for nursing and dental hygiene, video lessons and Try It practice.",
+      "verdict": "partly wrong",
+      "problems": [
+        "\"video lessons\": the Chapter Guide has no video. Its parts are Learning Objectives, Chapter Summary (numbered key ideas), Health Career Connection, Concept Map, Key Terms, Worked Examples, Common Mistakes to Avoid, a Try It set, Clinical Update: Rosa’s Story (case questions) and Practice. The videos are on the section pages."
+      ],
+      "proposed": "Study guide for Chapter 13: learning objectives, the key ideas in short form, a concept map, key terms, worked examples, common mistakes, a Try It practice set and case questions from Rosa’s story."
+    },
+    {
+      "page": "597199",
+      "title": "13.11: Practice Problems",
+      "current_blurb": "",
+      "verdict": "empty",
+      "problems": [],
+      "proposed": "Practice problems for Chapter 13 with answers: multiple choice, true or false, matching, short answer, more practice by topic, a board-style case set, Find the Error and a cumulative review of Chapters 1 to 13."
+    },
+    {
+      "page": "597243",
+      "title": "13.12: Practice Games",
+      "current_blurb": "[div.showprint answer-key] ## Answers",
+      "verdict": "wrong",
+      "problems": [
+        "\"[div.showprint answer-key] ## Answers\": this is leftover page markup (the heading of the print-only answer key), not a description. The page is a list of study games for the chapter, with what to play in each one, and two Try It quick-check sets."
+      ],
+      "proposed": "Free study games for this chapter: Metabolic Marathon, Final Boss and the CHEM 3B Daily 5, plus three review games (Carbon Cosmos!, Trail Mixture! and Periodic Pursuit!) and two quick practice sets."
+    },
+    {
+      "page": "597200",
+      "title": "14.1: Overview of Stage II of Catabolism",
+      "current_blurb": "This page discusses the significance of Acetyl-CoA in metabolism as an intermediary from the breakdown of carbohydrates, fats, and proteins. It highlights glycolysis as the primary pathway producing Acetyl-CoA aerobically, and explains how fats through beta-oxidation also contribute to its production. Additionally, it mentions the role of Thiolase in cleaving Acetyl-CoA to form Acyl-CoA, enabling entry into the TCA and ETC pathways for energy production.",
+      "verdict": "wrong",
+      "problems": [
+        "\"It highlights glycolysis as the primary pathway producing Acetyl-CoA aerobically\": not what the page says. Glycolysis makes pyruvate (\"Glycolysis, which turns glucose into pyruvate, is taught in Section 13.5\"); the pyruvate dehydrogenase complex then turns pyruvate into acetyl CoA, and that step is what this page teaches.",
+        "\"explains how fats through beta-oxidation also contribute to its production\": the page does not explain β-oxidation. It gives one pointer: \"β-oxidation, which cuts fatty acids into acetyl-CoA, is taught in Section 15.4\".",
+        "\"it mentions the role of Thiolase in cleaving Acetyl-CoA to form Acyl-CoA, enabling entry into the TCA and ETC pathways\": not on the page. Thiolase, acyl-CoA, \"TCA\" and \"ETC\" do not appear, and the chemistry is stated backward (thiolase releases acetyl CoA from a longer acyl CoA; Section 15.4).",
+        "The blurb leaves out the page’s main lesson: pyruvate + CoA–SH + NAD⁺ → acetyl CoA + CO2 + NADH (twice per glucose), and counting the carbons of glucose as CO2."
+      ],
+      "proposed": "Acetyl CoA is the common product that carbohydrates, fats and proteins are broken down to. Shows how pyruvate enters the mitochondrion and becomes acetyl CoA, releasing CO₂ and making NADH, and follows the six carbons of glucose."
+    },
+    {
+      "page": "597201",
+      "title": "14.2: Stage III of Catabolism",
+      "current_blurb": "This page explains the citric acid cycle (Krebs cycle) and the electron transport chain (ETC) within cellular respiration. The citric acid cycle oxidizes acetyl-CoA to produce ATP, NADH, and FADH₂, recycling oxaloacetate. The ETC reoxidizes NADH and FADH₂, creating a proton gradient necessary for ATP synthesis via ATP synthase. Each NADH can yield approximately 2.5–3 ATP, while FADH₂ yields 1.5–2 ATP, highlighting the efficient energy production in mitochondria from organic molecules.",
+      "verdict": "partly wrong",
+      "problems": [
+        "\"Each NADH can yield approximately 2.5–3 ATP, while FADH₂ yields 1.5–2 ATP\": the page gives single values, not ranges: \"This course uses 2.5 ATP per NADH and 1.5 per FADH2\", and the Key Takeaways say \"about 2.5\" and \"about 1.5\". The values 3 and 2 appear only as what \"older sources\" count."
+      ],
+      "proposed": "Overview of Stage 3: the citric acid cycle loads NADH and FADH₂, and the electron transport chain uses them to make ATP by oxidative phosphorylation. Course values: 2.5 ATP per NADH, 1.5 per FADH₂ and 10 per acetyl CoA."
+    },
+    {
+      "page": "597202",
+      "title": "14.3: Citric Acid Cycle",
+      "current_blurb": "The third stage of food catabolism, i.e., the citric acid cycle and its eight reactions are described.",
+      "verdict": "accurate",
+      "problems": [],
+      "proposed": "The eight steps of the citric acid cycle, which oxidizes the two carbons of acetyl CoA to CO₂. For each step you name the reaction type, the enzyme class and the coenzyme. One turn makes 3 NADH, 1 FADH₂ and 1 GTP."
+    },
+    {
+      "page": "597203",
+      "title": "14.4: Oxidative Phosphorylation",
+      "current_blurb": "Forth stage of food catabolism, i.e., i) electron transport chain through complexes I through IV, higher energy molecules involved in the process, including flavin mononucleotide, coenzyme Q, iron-sulfur clusters, and their redox chemistry, and ii) ATP synthesis mechanism in complex V, along with accounting for ATP yield, body heating by brown fat, and reactive oxygen species produced in the process are described.",
+      "verdict": "partly wrong",
+      "problems": [
+        "\"Forth stage of food catabolism\": the book uses three stages, and \"Forth\" is a misspelling. The page places electron transport in \"part 2 of stage 3\" and ATP synthase in \"part 3 of stage 3\".",
+        "\"higher energy molecules involved in the process, including flavin mononucleotide, coenzyme Q, iron-sulfur clusters\": flavin mononucleotide (FMN) and iron-sulfur clusters are not on the page. The page names the two mobile carriers, coenzyme Q and cytochrome c, mentions \"iron-containing centers\" only in passing, and says \"the names of the metal centers inside each complex are background\".",
+        "\"reactive oxygen species produced in the process\": not on the page. Reactive oxygen species, superoxide and radicals are never mentioned.",
+        "The blurb leaves out what the page added: inhibitors and uncouplers (cyanide, carbon monoxide, DNP), regulation by ADP, and why NADH gives 2.5 ATP and FADH₂ gives 1.5."
+      ],
+      "proposed": "How electrons from NADH and FADH₂ pass through complexes I to IV to oxygen while H⁺ is pumped out, and how ATP synthase uses the H⁺ flow to make ATP. Also covers cyanide and carbon monoxide, uncouplers and heat from brown fat."
+    },
+    {
+      "page": "597204",
+      "title": "14.5: Energy Output in Complete Glucose Catabolism",
+      "current_blurb": "Counting the 30-32 ATP from one glucose, including the malate-aspartate and glycerol-3-phosphate shuttles, and why anaerobic metabolism gives only 2.",
+      "verdict": "accurate",
+      "problems": [],
+      "proposed": "Counts every ATP from one glucose: 32 with the malate-aspartate shuttle or 30 with the glycerol-3-phosphate shuttle. Explains why NADH from glycolysis needs a shuttle and why a cell without oxygen gets only 2 ATP."
+    },
+    {
+      "page": "597205",
+      "title": "14.6: Chapter Guide - Metabolism and Energy Production",
+      "current_blurb": "Study guide for Chapter 14: objectives, key ideas, worked examples, clinical connections for nursing and dental hygiene, video lessons and Try It practice.",
+      "verdict": "partly wrong",
+      "problems": [
+        "\"video lessons\": the Chapter Guide has no video. Its parts are Learning Objectives, Chapter Summary (numbered key ideas), Health Career Connection, Concept Map, Key Terms, Worked Examples, Common Mistakes to Avoid, a Try It set, Clinical Update: Rosa’s Story (case questions) and Practice. The videos are on the section pages.",
+        "\"clinical connections for nursing and dental hygiene\": this guide has no dental hygiene item. Its Health Career Connection lists respiratory therapy and nursing only."
+      ],
+      "proposed": "Study guide for Chapter 14: learning objectives, the key ideas in short form, a concept map, key terms, worked examples, common mistakes, a Try It practice set and case questions from Rosa’s story."
+    },
+    {
+      "page": "597206",
+      "title": "14.7: Practice Problems",
+      "current_blurb": "",
+      "verdict": "empty",
+      "problems": [],
+      "proposed": "Practice problems for Chapter 14 with answers: multiple choice, true or false, matching, short answer, more practice by topic, a board-style case set, Find the Error and a cumulative review of Chapters 1 to 14."
+    },
+    {
+      "page": "597244",
+      "title": "14.8: Practice Games",
+      "current_blurb": "[div.showprint answer-key] ## Answers",
+      "verdict": "wrong",
+      "problems": [
+        "\"[div.showprint answer-key] ## Answers\": this is leftover page markup (the heading of the print-only answer key), not a description. The page is a list of study games for the chapter, with what to play in each one, and two Try It quick-check sets."
+      ],
+      "proposed": "Free study games for this chapter: Metabolic Marathon, Final Boss and the CHEM 3B Daily 5, plus three review games (Carbon Cosmos!, Trail Mixture! and Periodic Pursuit!) and two quick practice sets."
+    },
+    {
+      "page": "597211",
+      "title": "15.1: Digestion of Lipids and Lipoprotein Transport",
+      "current_blurb": "This page reviews the five lipoprotein classes critical for lipid transport in the bloodstream: chylomicrons, VLDLs, IDLs, LDLs, and HDLs. It explains their compositions, functions, and the distinction between \"good\" HDL and \"bad\" LDL cholesterol. The page underscores the importance of managing cholesterol levels and recommends omega-3 fatty acids for better LDL and HDL balance.",
+      "verdict": "partly wrong",
+      "problems": [
+        "\"recommends omega-3 fatty acids for better LDL and HDL balance\": the page says something different: \"Omega-3 fatty acids from fish mainly lower triglycerides.\" Lower LDL is credited to something else: \"Replacing saturated fats with unsaturated fats ... lowers LDL.\"",
+        "The blurb leaves out the first half of the section title and the first learning objective: how fat is digested (bile salts emulsify it, pancreatic lipase hydrolyzes it, chylomicrons carry it)."
+      ],
+      "proposed": "How dietary fat is digested: bile salts emulsify it, pancreatic lipase hydrolyzes it, and chylomicrons carry it to the blood. Compares the five classes of lipoproteins, including HDL and LDL, often called good and bad cholesterol."
+    },
+    {
+      "page": "597212",
+      "title": "15.2: Storage and Mobilization of Triacylglycerols",
+      "current_blurb": "How adipose tissue stores fat after a meal and releases fatty acids and glycerol in fasting and stress, under the control of insulin, glucagon and epinephrine.",
+      "verdict": "accurate",
+      "problems": [],
+      "proposed": "How fat cells store triacylglycerols after a meal and release fatty acids and glycerol during fasting and stress. Insulin favors storage, and glucagon and epinephrine switch on hormone-sensitive lipase."
+    },
+    {
+      "page": "597207",
+      "title": "15.3: Fatty Acid Activation and Transport",
+      "current_blurb": "This page details fatty acid oxidation in the mitochondria, where fatty acids are converted into carbon dioxide, water, and energy through a series of reactions starting with the activation to fatty acyl-CoA and followed by β-oxidation. This process yields acetyl-CoA, which can either enter the citric acid cycle or be transformed into ketone bodies.",
+      "verdict": "wrong",
+      "problems": [
+        "\"fatty acids are converted into carbon dioxide, water, and energy through a series of reactions starting with the activation to fatty acyl-CoA and followed by β-oxidation\": β-oxidation is no longer taught here. The page says the four reactions and the ATP tally \"are taught in Section 15.4\", and its credit line says the β-oxidation steps, ATP yield and ketone-body passages \"were removed here\". Carbon dioxide and water are not mentioned.",
+        "\"This process yields acetyl-CoA, which can either enter the citric acid cycle or be transformed into ketone bodies.\": not taught on this page. Ketone bodies get one pointer to Section 15.5.",
+        "The blurb leaves out the carnitine shuttle, which is half of the section title (\"Fatty Acid Activation and Transport\") and its only learning objective."
+      ],
+      "proposed": "Before a fatty acid can be oxidized, it is activated by joining it to coenzyme A, at a cost of 2 ATP. The carnitine shuttle then carries it into the mitochondrial matrix, where β-oxidation takes place."
+    },
+    {
+      "page": "597209",
+      "title": "15.4: Oxidation of Fatty Acids",
+      "current_blurb": "Stage two of fat's catabolism, including beta-oxidation of fatty acids, ATP yield per fatty acid, ketogenesis causing ketosis or ketoacidosis, and catabolism of glycerol, are described.",
+      "verdict": "partly wrong",
+      "problems": [
+        "\"ketogenesis causing ketosis or ketoacidosis\": no longer taught here. The page has one short part that says ketone body \"structures, ketosis and ketoacidosis are taught in Section 15.5\", and its learning objective says \"ketone bodies are in Section 15.5\"."
+      ],
+      "proposed": "β-Oxidation removes two carbons at a time from a fatty acid as acetyl CoA, in four repeated reactions. Learn to count the repetitions, the acetyl CoA and the ATP (106 for palmitate), and how glycerol enters glycolysis."
+    },
+    {
+      "page": "597213",
+      "title": "15.5: Ketone Bodies and Ketoacidosis",
+      "current_blurb": "This page explains the structure and function of ketone bodies—acetoacetate, β-hydroxybutyrate, and acetone—produced in the liver from acetyl-CoA during fatty acid oxidation. During prolonged starvation or diabetes, increased fatty acid oxidation leads to elevated ketone levels and ketosis. This condition can cause acidosis, reducing blood pH and impairing hemoglobin function, resulting in health complications like lethargy and dehydration, which may necessitate urgent medical care.",
+      "verdict": "partly wrong",
+      "problems": [
+        "\"reducing blood pH and impairing hemoglobin function\": hemoglobin is not mentioned on the page. The page says excess ketone bodies cause \"a marked decrease in blood pH\", deep rapid breathing, loss of fluid, and that acidosis and dehydration \"depress the central nervous system\"."
+      ],
+      "proposed": "When acetyl CoA builds up during fasting or uncontrolled diabetes, the liver makes the ketone bodies acetoacetate, β-hydroxybutyrate and acetone. Explains ketosis versus ketoacidosis, including diabetic ketoacidosis (DKA)."
+    },
+    {
+      "page": "597214",
+      "title": "15.6: Biosynthesis of Fatty Acids",
+      "current_blurb": "This page discusses the synthesis and breakdown of fatty acids, focusing on lipogenesis in the cytoplasm and endoplasmic reticulum. It explains the construction of fatty acids from acetyl-CoA, highlighting acetyl-CoA carboxylase as a critical regulatory enzyme. Additionally, the page covers elongation and desaturation processes in the endoplasmic reticulum, noting that certain essential fatty acids must be acquired from the diet due to human enzymatic limitations.",
+      "verdict": "partly wrong",
+      "problems": [
+        "\"focusing on lipogenesis in the cytoplasm and endoplasmic reticulum\": the page says \"Lipogenesis or the synthesis of fatty acids occurs in the cytosol of the cell\". Only the later lengthening and desaturation steps are in the endoplasmic reticulum. The word \"cytoplasm\" is not on the page, and the author’s conventions record sets \"cytosol\" for lipogenesis."
+      ],
+      "proposed": "Lipogenesis builds fatty acids two carbons at a time in the cytosol from acetyl CoA, using malonyl CoA and NADPH. Compares it with β-oxidation and shows how insulin turns it on and glucagon and epinephrine turn it off."
+    },
+    {
+      "page": "597215",
+      "title": "15.7: Digestion of Proteins",
+      "current_blurb": "This page explains protein digestion, starting in the stomach with gastric juice that contains HCl and pepsin, hydrolyzing about 10% of peptide bonds. HCl denatures proteins, and pepsin activates specific peptide linkages. The process continues in the small intestine with pancreatic enzymes activated by enteropeptidase, further breaking down peptides, while aminopeptidases finalize the digestion, releasing free amino acids for absorption into the bloodstream for protein synthesis.",
+      "verdict": "partly wrong",
+      "problems": [
+        "\"pepsin activates specific peptide linkages\": pepsin does not activate bonds. The page says \"Pepsin catalyzes the hydrolysis of peptide linkages within protein molecules\"; it is pepsinogen that is activated to pepsin by the drop in pH.",
+        "The blurb leaves out the second half of the page: the amino acid pool and nitrogen balance."
+      ],
+      "proposed": "Protein digestion starts in the stomach, where HCl unfolds proteins and pepsin begins hydrolysis, and ends in the small intestine with trypsin, chymotrypsin and the peptidases. Also covers the amino acid pool and nitrogen balance."
+    },
+    {
+      "page": "597208",
+      "title": "15.8: Removing the Nitrogen: Transamination and Oxidative Deamination",
+      "current_blurb": "This page discusses the metabolism of excess amino acids in the liver, highlighting processes like transamination and oxidative deamination. The amino group's final acceptor is α-ketoglutarate, producing glutamate, which is further processed to release ammonium ions. Amino acids are categorized as glucogenic or ketogenic based on their metabolic pathways. Exercise physiologists utilize these metabolic principles to create exercise plans aimed at disease prevention.",
+      "verdict": "partly wrong",
+      "problems": [
+        "\"Amino acids are categorized as glucogenic or ketogenic based on their metabolic pathways.\": this sorting is no longer taught here. The page says of the carbon skeletons: \"That classification is taught in Section 15.10.\" The word \"ketogenic\" is not on the page."
+      ],
+      "proposed": "The first step in breaking down an amino acid is removing its nitrogen. Transamination moves the amino group to α-ketoglutarate to make glutamate, and oxidative deamination releases it as ammonium ion. Explains the ALT and AST lab tests."
+    },
+    {
+      "page": "597216",
+      "title": "15.9: The Urea Cycle",
+      "current_blurb": "This page explains the urea cycle, a vital biochemical process in mammals that transforms toxic ammonia from amino acid breakdown into urea for excretion, mainly in the liver. It outlines the five enzyme-catalyzed steps of the cycle, which take place in both mitochondria and the cytosol. The page highlights that high blood urea nitrogen (BUN) levels may signal kidney problems, and discusses the connection between uric acid, gout, and dietary effects on nitrogenous waste management.",
+      "verdict": "accurate",
+      "problems": [],
+      "proposed": "The urea cycle in the liver turns toxic ammonium ion into urea, which the kidneys excrete. Covers the entry step and the four steps of the cycle, where the two nitrogens of urea come from, and what BUN and blood ammonia tell you."
+    },
+    {
+      "page": "597210",
+      "title": "15.10: Fates of the Amino Acid Carbon Skeletons",
+      "current_blurb": "Stage two of catabolism of proteins, i.e., catabolism of amino acids, including transamination, oxidative amination, and urea cycle that takes care of the N and processing of the carbon skeleton of the amino acid to intermediates that enter into citric acid cycle for energy production are described.",
+      "verdict": "partly wrong",
+      "problems": [
+        "\"including transamination, oxidative amination, and urea cycle that takes care of the N\": the nitrogen steps are no longer taught here. The page says \"Transamination and oxidative deamination are taught in Section 15.8, and the urea cycle ... in Section 15.9\", and its learning objective says the same.",
+        "\"oxidative amination\": wrong term. The page calls the reaction \"oxidative deamination\".",
+        "The blurb leaves out the page’s main lesson: sorting amino acids as glucogenic or ketogenic, and the hub molecules where the pathways for carbohydrates, fats and proteins meet."
+      ],
+      "proposed": "Once the nitrogen is removed, the carbon skeleton of each amino acid becomes pyruvate, acetyl CoA or a citric acid cycle intermediate. Sorts amino acids as glucogenic or ketogenic and shows where the pathways for all three fuels meet."
+    },
+    {
+      "page": "597217",
+      "title": "15.11: Biosynthesis of Nonessential Amino Acids",
+      "current_blurb": "This page discusses the synthesis of nonessential amino acids by humans, highlighting glutamate, glutamine, and proline as examples that share a common anabolic pathway. It emphasizes glutamine's role in ammonia detoxification and notes that other nonessential amino acids like alanine and aspartate arise from different metabolic pathways. Additionally, the page explains that essential amino acids, vital for metabolism, require complex synthesis processes typically carried out by microorganisms.",
+      "verdict": "accurate",
+      "problems": [],
+      "proposed": "The body makes the ten nonessential amino acids from glycolysis and citric acid cycle intermediates, mostly by transamination. The ten essential amino acids must come from food. Explains how tyrosine is made from phenylalanine, and PKU."
+    },
+    {
+      "page": "597218",
+      "title": "15.12: Chapter Guide - Metabolism of Lipids and Proteins",
+      "current_blurb": "Study guide for Chapter 15: objectives, key ideas, worked examples, clinical connections for nursing and dental hygiene, video lessons and Try It practice.",
+      "verdict": "partly wrong",
+      "problems": [
+        "\"video lessons\": the Chapter Guide has no video. Its parts are Learning Objectives, Chapter Summary (numbered key ideas), Health Career Connection, Concept Map, Key Terms, Worked Examples, Common Mistakes to Avoid, a Try It set, Clinical Update: Rosa’s Story (case questions) and Practice. The videos are on the section pages."
+      ],
+      "proposed": "Study guide for Chapter 15: learning objectives, the key ideas in short form, a concept map, key terms, worked examples, common mistakes, a Try It practice set and case questions from Rosa’s story."
+    },
+    {
+      "page": "597219",
+      "title": "15.13: Practice Problems",
+      "current_blurb": "",
+      "verdict": "empty",
+      "problems": [],
+      "proposed": "Practice problems for Chapter 15 with answers: multiple choice, true or false, matching, short answer, more practice by topic, a board-style case set, Find the Error and a cumulative review of Chapters 1 to 15."
+    },
+    {
+      "page": "597245",
+      "title": "15.14: Practice Games",
+      "current_blurb": "[div.showprint answer-key] ## Answers",
+      "verdict": "wrong",
+      "problems": [
+        "\"[div.showprint answer-key] ## Answers\": this is leftover page markup (the heading of the print-only answer key), not a description. The page is a list of study games for the chapter, with what to play in each one, and two Try It quick-check sets."
+      ],
+      "proposed": "Free study games for this chapter: Metabolic Marathon, Final Boss and the CHEM 3B Daily 5, plus the review games Carbon Cosmos! and Trail Mixture! and two quick practice sets from the chapter."
+    }
+  ],
+  "not_reviewed": []
+}

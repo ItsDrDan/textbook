@@ -1,0 +1,479 @@
+[
+ {
+  "page": "597158",
+  "section": "10.5",
+  "kind": "credit",
+  "text": "Figures 10.5.1, 10.5.2, 10.5.3, 10.5.4, 10.5.7, 10.5.8 (Ball, Hill and Scott)",
+  "source_given": "Caption: '(Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0.)'; page-end line links the source section and the license.",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597158",
+  "section": "10.5",
+  "kind": "credit",
+  "text": "Figure 10.5.6 hemoglobin (Ball figure made from PDB 1I3D)",
+  "source_given": "Caption: '(Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0.)'; page-end line links the source section and the license. Plus source line: RCSB PDB 1I3D, Kidd et al. (2001) Protein Sci. 10(9): 1739-1749, https://www.rcsb.org/structure/1I3D",
+  "status": "credit complete",
+  "note": "Link answers 200. Caption correctly says the structure is hemoglobin Bart's (four gamma chains)."
+ },
+ {
+  "page": "597158",
+  "section": "10.5",
+  "kind": "credit",
+  "text": "Adapted text: Ball et al. 18.4 Proteins, CC BY-NC-SA 3.0; page relicensed CC BY-NC-SA 4.0",
+  "source_given": "Page-end attribution with links",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597158",
+  "section": "10.5",
+  "kind": "claim",
+  "text": "Human insulin: 51 amino acids, chain A 21 and chain B 30, three disulfide bridges",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Checked against the known sequence; Figure 10.5.1 sequence and bridges (A6-A11, A7-B7, A20-B19) are right."
+ },
+ {
+  "page": "597158",
+  "section": "10.5",
+  "kind": "claim",
+  "text": "Heat above 50 °C denatures proteins (Table 10.5.1)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "From the Ball source text; a general rule of thumb."
+ },
+ {
+  "page": "597158",
+  "section": "10.5",
+  "kind": "claim",
+  "text": "Dental box: enamel about 96% hydroxyapatite; dentin about 70% mineral and 20% collagen; pellicle forms within minutes; chlorhexidine substantivity; roles of mucins, amylase, lysozyme, lactoferrin, statherin",
+  "source_given": "Further reading: M. Epple and J. Enax, 'The Chemistry of Dental Care', ChemistryViews, Part 1 https://www.chemistryviews.org/details/ezine/11074858/The_Chemistry_of_Dental_Care__Part_1/ and Part 2 https://www.chemistryviews.org/details/ezine/11082743/The_Chemistry_of_Dental_Care__Part_2/",
+  "status": "sourced",
+  "note": "Given as further reading, not tied to each number. The links refused an automated request (HTTP 403), so they were not opened. Values agree with standard dental texts."
+ },
+ {
+  "page": "597158",
+  "section": "10.5",
+  "kind": "claim",
+  "text": "Enamel cannot repair itself because almost no protein is left",
+  "source_given": "same further reading",
+  "status": "doubtful",
+  "note": "Reason is wrong: enamel has no living cells. See finding."
+ },
+ {
+  "page": "597158",
+  "section": "10.5",
+  "kind": "claim",
+  "text": "Type I collagen is the main protein of gingiva, periodontal ligament, dentin and cementum; periodontitis involves bacterial and host enzymes breaking down collagen",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard; correct."
+ },
+ {
+  "page": "597159",
+  "section": "10.6",
+  "kind": "claim",
+  "text": "Aspartame is about 200 times sweeter than sucrose",
+  "source_given": "MedlinePlus, Sweeteners - sugar substitutes, https://medlineplus.gov/ency/article/007492.htm",
+  "status": "sourced",
+  "note": "Link answers 200."
+ },
+ {
+  "page": "597159",
+  "section": "10.6",
+  "kind": "claim",
+  "text": "Albumin normal range about 3.4-5.4 g/dL",
+  "source_given": "MedlinePlus, Albumin blood test, https://medlineplus.gov/ency/article/003480.htm",
+  "status": "sourced",
+  "note": "Link answers 200."
+ },
+ {
+  "page": "597159",
+  "section": "10.6",
+  "kind": "claim",
+  "text": "Bovine insulin caused more allergic reactions and is no longer sold in the United States; current insulins are human insulin or analogs made by engineered microorganisms",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (beef insulin was withdrawn from the US market in 1998). A source such as the FDA would help."
+ },
+ {
+  "page": "597159",
+  "section": "10.6",
+  "kind": "claim",
+  "text": "Bovine insulin differs from human at A8, A10 and B30",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct; wording implies A9 also changes (see finding)."
+ },
+ {
+  "page": "597159",
+  "section": "10.6",
+  "kind": "claim",
+  "text": "Insulin lispro swaps B28 proline and B29 lysine, clusters less and absorbs faster",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (matches the Humalog label)."
+ },
+ {
+  "page": "597159",
+  "section": "10.6",
+  "kind": "claim",
+  "text": "Gly-His-Lys is a human copper-binding peptide with wound healing and skin remodeling activity",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Overstated and unsourced. See finding."
+ },
+ {
+  "page": "597159",
+  "section": "10.6",
+  "kind": "claim",
+  "text": "Vasopressin and oxytocin sequences, made in the hypothalamus, released by the pituitary; functions",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Sequences checked and correct; they differ at positions 3 and 8."
+ },
+ {
+  "page": "597159",
+  "section": "10.6",
+  "kind": "claim",
+  "text": "Sickle cell: Glu to Val at position 6 of the beta chain (146 residues); hemoglobin has 574 residues; HbS moves more slowly toward the positive electrode",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "All correct. No statement about race or ancestry appears on this page."
+ },
+ {
+  "page": "597159",
+  "section": "10.6",
+  "kind": "claim",
+  "text": "Malfunctioning of insulin causes diabetes",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Inaccurate. See finding."
+ },
+ {
+  "page": "597159",
+  "section": "10.6",
+  "kind": "claim",
+  "text": "Swallowed insulin is digested, so it must be injected",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Too absolute (an inhaled insulin exists). See finding."
+ },
+ {
+  "page": "597159",
+  "section": "10.6",
+  "kind": "claim",
+  "text": "PKU: missing enzyme, newborn screening, diet and aspartame restricted; aspartame products carry a PKU warning",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct in substance."
+ },
+ {
+  "page": "597159",
+  "section": "10.6",
+  "kind": "claim",
+  "text": "Hypoalbuminemia and edema; urine dipstick detects mainly albumin; sickle cell disease causes vaso-occlusive pain crises and hemolytic anemia",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard nursing content; correct."
+ },
+ {
+  "page": "597159",
+  "section": "10.6",
+  "kind": "claim",
+  "text": "Substance P and Met-enkephalin sequences",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Sequences checked and correct (Substance P shown without its C-terminal amide)."
+ },
+ {
+  "page": "597159",
+  "section": "10.6",
+  "kind": "credit",
+  "text": "Figure 10.6.1 peptide backbone",
+  "source_given": "Caption: '(Zlir'a, CC0, via Wikimedia Commons)'",
+  "status": "credit complete",
+  "note": "No link, but CC0 needs none."
+ },
+ {
+  "page": "597159",
+  "section": "10.6",
+  "kind": "credit",
+  "text": "Figure 10.6.2 left (disulfide schematic) and right (human insulin beads)",
+  "source_given": "Caption: '(Left: Jü, CC0, via Wikimedia Commons, right: Zappys Technology Solutions, CC BY 2.0, via Wikimedia Commons)'",
+  "status": "credit incomplete",
+  "note": "CC BY 2.0 panel has no link to the license or source page."
+ },
+ {
+  "page": "597159",
+  "section": "10.6",
+  "kind": "credit",
+  "text": "Sickle cell illustration (uncaptioned)",
+  "source_given": "Printed inside the image: 'The National Heart, Lung, and Blood Institute (NHLBI), Public domain, via Wikimedia Commons'",
+  "status": "credit incomplete",
+  "note": "Credit exists only as text in the picture; no caption. Commons lists File:Sickle cell 01.jpg as NHLBI, public domain."
+ },
+ {
+  "page": "597159",
+  "section": "10.6",
+  "kind": "credit",
+  "text": "Vasopressin and oxytocin line drawings (uncaptioned)",
+  "source_given": "",
+  "status": "credit incomplete",
+  "note": "They come from the Malik source page (public domain), which gives no separate credit; they appear to be Malik's own. Low risk."
+ },
+ {
+  "page": "597159",
+  "section": "10.6",
+  "kind": "credit",
+  "text": "Adapted text: Malik 7.3 Primary structure of proteins, public domain",
+  "source_given": "Page-end attribution with links",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597160",
+  "section": "10.7",
+  "kind": "claim",
+  "text": "Collagen is the most abundant protein in mammals, about 30% of protein by mass",
+  "source_given": "Ricard-Blum, Cold Spring Harbor Perspectives in Biology, The Collagen Family, 2011, https://pmc.ncbi.nlm.nih.gov/articles/PMC3003457/",
+  "status": "sourced",
+  "note": "Link answers 200."
+ },
+ {
+  "page": "597160",
+  "section": "10.7",
+  "kind": "claim",
+  "text": "Vitamin C is needed by the enzyme that makes hydroxyproline; scurvy causes bleeding, swollen gums and later loose teeth; tiredness and aching come first",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct. A source (for example NIH Office of Dietary Supplements) would help."
+ },
+ {
+  "page": "597160",
+  "section": "10.7",
+  "kind": "claim",
+  "text": "Collagen repeat Gly-X-Y; X usually proline, Y generally hydroxyproline",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "'Usually/generally' overstates; the figure says 'often'. See finding."
+ },
+ {
+  "page": "597160",
+  "section": "10.7",
+  "kind": "claim",
+  "text": "Amino acids in beta-pleated sheets usually have short side chains (Gly, Val, Ala, Ser)",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "True for silk only. See finding."
+ },
+ {
+  "page": "597160",
+  "section": "10.7",
+  "kind": "credit",
+  "text": "Figure 10.7.1 panels: alpha-helix (Bilou, public domain), beta-sheet (Pou24 at French Wikipedia, CC BY 1.0), random coil ('Public domain' only), triple helix (Daniel Kwasniewski, CC BY 4.0)",
+  "source_given": "Credits printed inside the first three panels; caption covers the fourth",
+  "status": "credit incomplete",
+  "note": "Random coil panel names no creator."
+ },
+ {
+  "page": "597160",
+  "section": "10.7",
+  "kind": "credit",
+  "text": "Alpha-helix model in the emphasis box",
+  "source_given": "Printed inside the image: 'National Institute of Health of US, Public domain, via Wikimedia Common'",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597160",
+  "section": "10.7",
+  "kind": "credit",
+  "text": "Figure 10.7.2 glucagon",
+  "source_given": "Caption: '(Deposition authors: Blundell, T.L., Sasaki, K., Dockerill, S., Tickle, I.J.; visualization author: User:Astrojan, CC BY 3.0, via Wikimedia Commons)'",
+  "status": "credit complete",
+  "note": "No link to the license."
+ },
+ {
+  "page": "597160",
+  "section": "10.7",
+  "kind": "credit",
+  "text": "Beta-sheet ribbon image (uncaptioned)",
+  "source_given": "",
+  "status": "credit incomplete",
+  "note": "Matches Wikimedia Commons File:Beta-meander1.png (Xenonblast, public domain). See finding."
+ },
+ {
+  "page": "597160",
+  "section": "10.7",
+  "kind": "credit",
+  "text": "Parallel and antiparallel sheet drawings (uncaptioned)",
+  "source_given": "",
+  "status": "credit incomplete",
+  "note": "Match Wikimedia Commons Beta sheet bonding parallel-color.svg and antiparallel-color.svg (Fvasconcellos, public domain). See finding."
+ },
+ {
+  "page": "597160",
+  "section": "10.7",
+  "kind": "credit",
+  "text": "Figure 10.7.3 pleated sheet",
+  "source_given": "Caption: '(Roland.chem, CC0, via Wikimedia Commons)'",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597160",
+  "section": "10.7",
+  "kind": "credit",
+  "text": "Figure 10.7.4 insulin monomer model",
+  "source_given": "Caption: 'Drawn by Daniel Kwasniewski, CC BY 4.0, from the atom positions in Protein Data Bank entry 3I40', https://www.rcsb.org/structure/3I40",
+  "status": "credit complete",
+  "note": "Link answers 200."
+ },
+ {
+  "page": "597160",
+  "section": "10.7",
+  "kind": "credit",
+  "text": "Adapted text: Malik 7.4 Secondary structure of proteins, public domain",
+  "source_given": "Page-end attribution with links",
+  "status": "credit complete",
+  "note": "The source page's collagen figure (CC BY-SA 3.0) was correctly replaced with the author's own."
+ },
+ {
+  "page": "597161",
+  "section": "10.8",
+  "kind": "credit",
+  "text": "Figure 10.8.2 carboxypeptidase A",
+  "source_given": "Caption: '(Lijealso, Public domain, via Wikimedia Commons)'",
+  "status": "credit complete",
+  "note": "Commons lists File:Carboxypeptidase A.png as Lijealso, public domain."
+ },
+ {
+  "page": "597161",
+  "section": "10.8",
+  "kind": "credit",
+  "text": "Serine-asparagine hydrogen bond drawing (uncaptioned)",
+  "source_given": "",
+  "status": "credit incomplete",
+  "note": "From the Malik source page (public domain); appears to be Malik's own. Low risk."
+ },
+ {
+  "page": "597161",
+  "section": "10.8",
+  "kind": "credit",
+  "text": "Adapted text: Malik 7.5 Tertiary structure of proteins, public domain",
+  "source_given": "Page-end attribution with links",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597161",
+  "section": "10.8",
+  "kind": "claim",
+  "text": "A hair perm uses a reducing agent to break disulfide bonds",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard; correct."
+ },
+ {
+  "page": "597162",
+  "section": "10.9",
+  "kind": "claim",
+  "text": "CO binds heme Fe2+ more than 200 times more tightly than O2",
+  "source_given": "ATSDR, Toxicological Profile for Carbon Monoxide, ch. 2, https://www.atsdr.cdc.gov/ToxProfiles/tp201-c2.pdf",
+  "status": "sourced",
+  "note": "Link answers 200."
+ },
+ {
+  "page": "597162",
+  "section": "10.9",
+  "kind": "claim",
+  "text": "In CO poisoning the patient looks pink and the pulse oximeter can read normal",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Pulse oximeter part is right; 'looks pink' is not reliable. See finding."
+ },
+ {
+  "page": "597162",
+  "section": "10.9",
+  "kind": "claim",
+  "text": "UC Davis tested 200 domestic wells in Stanislaus, Merced, Tulare and Kings counties; 42-46% above the nitrate limit; most nitrate from fertilizer and dairy manure",
+  "source_given": "1. Lockhart, King and Harter, UC Davis, 2013, https://ccfruitandnuts.ucanr.edu/sites/default/files/2014-12/202721.pdf",
+  "status": "sourced",
+  "note": "Opened the report: 'Two hundred domestic wells ... Forty six percent of well water samples in Tul/Kings and 42% ... in Stan/Mer exceeded the MCL'. Matches."
+ },
+ {
+  "page": "597162",
+  "section": "10.9",
+  "kind": "claim",
+  "text": "About 254,000 people in the Tulare Lake Basin and Salinas Valley have drinking water at risk",
+  "source_given": "2. Harter, Lund et al., UC Davis, 2012, https://aesm.assembly.ca.gov/sites/aesm.assembly.ca.gov/files/SBX2%201%20Main%20Report%20FINAL.pdf",
+  "status": "sourced",
+  "note": "Opened the report: 'roughly 254,000 people are currently at risk for nitrate contamination of their drinking water'. Matches."
+ },
+ {
+  "page": "597162",
+  "section": "10.9",
+  "kind": "claim",
+  "text": "Nitrite oxidizes heme Fe2+ to Fe3+ (methemoglobin); fetal hemoglobin is oxidized more easily; infant red cells have about half the adult reductase activity",
+  "source_given": "3. ATSDR, Nitrate/Nitrite Toxicity: Who Is at Most Risk, https://archive.cdc.gov/www_atsdr_cdc_gov/csem/nitrate-nitrite/who_risk.html",
+  "status": "sourced",
+  "note": "Opened the page: both statements are there. The ATSDR page says infants under 4 months are most at risk; the book says 'under about 6 months' (EPA's wording), which is also in common use."
+ },
+ {
+  "page": "597162",
+  "section": "10.9",
+  "kind": "claim",
+  "text": "Federal limit 10 mg/L nitrate-nitrogen was set to protect infants",
+  "source_given": "4. University of Washington DEOHS fact sheet, 2014, https://deohs.washington.edu/sites/default/files/documents/Nitrates_Methemoblobinemia_and_Drinking_Water_Health_Professionals_Factsheet_July_2014.pdf",
+  "status": "sourced",
+  "note": "Could not open this link from the review machine (TLS error on my client), so not read. The Lockhart report confirms the purpose of the limit."
+ },
+ {
+  "page": "597162",
+  "section": "10.9",
+  "kind": "claim",
+  "text": "Boiling does not remove nitrate; it concentrates it",
+  "source_given": "5. Iowa HHS, Methemoglobinemia (EPI manual), https://hhs.iowa.gov/epi-manual-guide-surveillance-investigation-and-reporting/environmental-disease/methemoglobinemia",
+  "status": "sourced",
+  "note": "Link answers 200; content not re-read."
+ },
+ {
+  "page": "597162",
+  "section": "10.9",
+  "kind": "claim",
+  "text": "Hemoglobin alpha chain 141 residues, beta chain 146; myoglobin 153",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard values; correct."
+ },
+ {
+  "page": "597162",
+  "section": "10.9",
+  "kind": "claim",
+  "text": "Insulin's two chains start as one chain (proinsulin) that is cut",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct."
+ },
+ {
+  "page": "597162",
+  "section": "10.9",
+  "kind": "credit",
+  "text": "Figure 10.9.1 hemoglobin",
+  "source_given": "Caption: '(Benjah-bmm27. Modificado por Alejandro Porto., CC0, via Wikimedia Commons)'",
+  "status": "credit complete",
+  "note": "Not re-checked on Commons."
+ },
+ {
+  "page": "597162",
+  "section": "10.9",
+  "kind": "credit",
+  "text": "Adapted text: Malik 7.6 Quaternary structure of proteins, public domain",
+  "source_given": "Page-end attribution with links",
+  "status": "credit complete",
+  "note": ""
+ }
+]

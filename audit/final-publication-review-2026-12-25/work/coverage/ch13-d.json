@@ -1,0 +1,17 @@
+{
+ "packet": "ch13-d",
+ "pages_reviewed": [
+  "597195",
+  "597198"
+ ],
+ "images_viewed": 16,
+ "images_total": 16,
+ "assessment_items": 31,
+ "not_reviewed": [
+  "The 44 question-bank items behind the 'Try It: Carbohydrate metabolism' frame on 13.10: only checked that every id exists in bank/metabolism.json; the questions are left to the question-bank packets.",
+  "The embedded YouTube video (Amoeba Sisters) and the 13.9 read-aloud recording were not played; caption availability and audio-to-text match were not tested.",
+  "Linked outside pages other than those named under limits (Rosa's Case Files game, virtual urinalysis lab, practice page) were not opened."
+ ],
+ "limits": "Two sources could not be opened: the ADA hospital-care chapter (DOI resolves to the right article, but the site returned 403) and the StatPearls 'Blood Glucose Monitoring' page (browser check), so the StatPearls year and author list are unconfirmed. The Fresno County Chronic Diseases Overview and the Cochrane review were not re-read. CDC PLACES county values and the Fresno County 2023 death table were checked directly and match. The glucagon-lipolysis point rests on the reviewer's own knowledge, not a fetched source. Pages were read as review text plus raw HTML; the live rendering (mobile layout, MathJax, print view) was not tested.",
+ "summary": "Both pages are in good shape: no Critical or Major findings. All 30 solved items (3 worked examples, 1 Think-about-it and 8 exercises on 13.9; 5 worked examples, 3 case questions and 10 exercises on 13.10) have correct keys. All 16 images were opened; every structure (G3P, 1,3-BPG, ribulose-5-P, ribose-5-P, G6P, F6P, F1,6BP) is drawn correctly and matches its alt text; no question alt text gives an answer away. 13.9, two Moderate items: (1) the body text and Figure 13.9.2 imply the brain runs mostly on ketone bodies from about day 2, while the Exercise 4 key (3-day fast) correctly says mostly glucose; one sentence fixes it. (2) Type 2 diabetes is tied only to body weight and inactivity; add family history and age. 13.9 Minor: 'treated diabetic' / 'labeled diabetic' wording, 'the same phosphate' wording (text and Exercise 3 stem), undefined 'diaphoresis' and 'neuroglycopenia', an unsupported 'most often in the chair' claim, Figure 13.9.1 alt text missing the OFF lists, tables without scope or row headers, pyruvate kinase row missing acetyl CoA. 13.10 Chapter Guide: every ATP count and pathway fact agrees with Sections 13.1–13.9 and CONVENTIONS.md (2 net ATP and 2 NADH for glycolysis, 6 ATP equivalents for gluconeogenesis, 7.3 kcal/mol, cytosol, three stages). Only Minor items: FAD filed under 13.4 instead of 13.1 in Key Terms; 'a C=O appears' for the step 6 dehydrogenase; glycogenesis step list starts at G6P; 'liver only' vs 'liver and kidney'; 'some' vs 'most' amino acids; 'the two kinase steps'; 'vitamins are coenzymes'; 'Key Idea 4/7' labels that do not exist on the page; mixed 'glucose-6-phosphate' / 'glucose 6-phosphate'. Outside sources: the eight CDC PLACES county figures and the Fresno County 2023 death count (288, sixth) were checked and are correct."
+}

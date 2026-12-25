@@ -1,0 +1,353 @@
+[
+ {
+  "page": "597094",
+  "section": "4.5",
+  "kind": "claim",
+  "text": "2025 harvest: crush District 13 crushed about 803,000 tons, about 29% of the state's 2.76 million tons",
+  "source_given": "USDA NASS / CDFA, Final Grape Crush Report, 2025 Crop, 2026 (https://www.nass.usda.gov/statistics-by-state/california/publications/specialty-and-other-releases/grapes/crush/reports)",
+  "status": "sourced",
+  "note": "Checked against press coverage of the final report: 2,761,914 tons statewide, District 13 802,609 tons (29.1%). The link goes to a reports index, not the report itself; I did not test it."
+ },
+ {
+  "page": "597094",
+  "section": "4.5",
+  "kind": "claim",
+  "text": "San Joaquin Valley Air District requires wineries to reduce or offset fermentation emissions by 35%",
+  "source_given": "SJVAPCD, Rule 4694 Analysis Summary, 2019 (https://ww2.valleyair.org/media/5ffhlo0h/rule-4694-analysis-summary.pdf)",
+  "status": "sourced",
+  "note": "Consistent with Rule 4694 as I know it; link not opened."
+ },
+ {
+  "page": "597094",
+  "section": "4.5",
+  "kind": "claim",
+  "text": "Liver is the main site; ADH makes acetaldehyde with NAD+ -> NADH; ALDH2 in mitochondria makes acetate, later oxidized to CO2; ALDH2*2 enzyme nearly inactive",
+  "source_given": "S. Zakhari, NIAAA, Overview: How Is Alcohol Metabolized by the Body?, Alcohol Research & Health 29(4), 2006 (https://pmc.ncbi.nlm.nih.gov/articles/PMC6527027/)",
+  "status": "sourced",
+  "note": ""
+ },
+ {
+  "page": "597094",
+  "section": "4.5",
+  "kind": "claim",
+  "text": "Acetaldehyde is toxic and a carcinogen; flushers who keep drinking have higher risk of esophageal and breast cancer; antihistamines do not stop the damage; histamine release",
+  "source_given": "NIAAA, Alcohol Flush Reaction, updated 2022 (https://www.niaaa.nih.gov/publications/alcohol-flush-reaction)",
+  "status": "sourced",
+  "note": "Opened the page: wording matches ('higher risk for cancer, including esophageal and breast cancer'; 'do not block the damaging effects of acetaldehyde'). The same page says people of other races and ethnicities can also carry the variants; see findings."
+ },
+ {
+  "page": "597094",
+  "section": "4.5",
+  "kind": "claim",
+  "text": "About 40% of people of East Asian descent carry ALDH2*2",
+  "source_given": "C. L. Ehlers, Variations in ADH and ALDH in Southwest California Indians, Alcohol Research & Health 30(1), 2007 (https://pmc.ncbi.nlm.nih.gov/articles/PMC3860438/)",
+  "status": "sourced",
+  "note": "Opened: 'found in approximately 40 percent of people of Far East Asian descent'. Other reviews give 30-50%; the figure is fair."
+ },
+ {
+  "page": "597094",
+  "section": "4.5",
+  "kind": "claim",
+  "text": "Alcohol with acetaminophen can cause liver damage; with anxiety medicines raises overdose risk; with sleep medicines can slow breathing; older adults at higher risk",
+  "source_given": "NIAAA, Harmful Interactions: Mixing Alcohol With Medicines, revised 2014",
+  "status": "sourced",
+  "note": "Not opened; consistent with the brochure as I know it."
+ },
+ {
+  "page": "597094",
+  "section": "4.5",
+  "kind": "claim",
+  "text": "Clinical Connection: Nursing: fomepizole blocks ADH and ethanol competes for it; methanol products damage the optic nerve (4 to 10 mL can blind); ethylene glycol ends in oxalic acid with acidosis and kidney crystals; isopropyl alcohol gives acetone and ketones, usually without acidosis; old breath testers used dichromate, current ones fuel cells or infrared",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct as far as I can judge. The 4 to 10 mL figure is sourced in Section 4.4 (UKHSA). See findings."
+ },
+ {
+  "page": "597094",
+  "section": "4.5",
+  "kind": "claim",
+  "text": "Chromium(VI) compounds are toxic and cause cancer",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Well established (IARC Group 1); a source would cost one line."
+ },
+ {
+  "page": "597094",
+  "section": "4.5",
+  "kind": "claim",
+  "text": "Lucas test: 3° cloudy almost at once, 2° in about 3-10 minutes, 1° stays clear",
+  "source_given": "Lab manual link (Experiment 4 PDF)",
+  "status": "sourced",
+  "note": "Standard textbook behavior; lab manual not opened."
+ },
+ {
+  "page": "597094",
+  "section": "4.5",
+  "kind": "claim",
+  "text": "Ethanol burns with a clean, nearly invisible flame, 'which is why' it is used in fondue burners and alcohol lamps",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "The reason given is wrong way round; see findings."
+ },
+ {
+  "page": "597094",
+  "section": "4.5",
+  "kind": "credit",
+  "text": "Section text adapted from Ball, Hill and Scott, 14.5 Reactions of Alcohols",
+  "source_given": "Adapted from 14.5: Reactions of Alcohols in The Basics of General, Organic, and Biological Chemistry (Ball, Hill and Scott), CC BY-NC-SA 3.0; page licensed CC BY-NC-SA 4.0",
+  "status": "credit complete",
+  "note": "Title, authors, link and license present; changes described."
+ },
+ {
+  "page": "597094",
+  "section": "4.5",
+  "kind": "credit",
+  "text": "All figures on the page (redrawn SVGs)",
+  "source_given": "Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.",
+  "status": "credit complete",
+  "note": "No third-party pictures remain on this page."
+ },
+ {
+  "page": "597095",
+  "section": "4.6",
+  "kind": "claim",
+  "text": "Ethylene glycol boils at 198 °C; a 60% solution in water freezes at -49 °C (-56 °F)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Boiling point right (197-198 °C). Freezing point plausible; tables give about -45 to -53 °C depending on mass or volume percent. The page does not say which."
+ },
+ {
+  "page": "597095",
+  "section": "4.6",
+  "kind": "claim",
+  "text": "Ethylene glycol is toxic through its metabolite oxalate; calcium oxalate crystals cause kidney failure and death; pets and children drink it because it is sweet",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct; from the Ball source text."
+ },
+ {
+  "page": "597095",
+  "section": "4.6",
+  "kind": "claim",
+  "text": "Propylene glycol is essentially nontoxic; oxidized to lactate then pyruvate; used as a drug solvent and in foods",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Needs the IV-dose qualification; see findings."
+ },
+ {
+  "page": "597095",
+  "section": "4.6",
+  "kind": "claim",
+  "text": "Boiling points: ethanol 78 °C, ethylene glycol 198 °C, glycerol 290 °C, 1-propanol 97 °C",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard reference values; all correct."
+ },
+ {
+  "page": "597095",
+  "section": "4.6",
+  "kind": "claim",
+  "text": "Xylitol and sorbitol: plaque bacteria ferment sorbitol slowly and xylitol hardly at all, so they are low- or noncariogenic",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct as far as I know; a dental source would help."
+ },
+ {
+  "page": "597095",
+  "section": "4.6",
+  "kind": "claim",
+  "text": "Glycerin is the base of suppositories and lubricating gels; propylene glycol is a solvent in some injectable and oral liquid medications",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct."
+ },
+ {
+  "page": "597095",
+  "section": "4.6",
+  "kind": "claim",
+  "text": "Glycolic acid is the main cause of the metabolic acidosis in ethylene glycol poisoning",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (standard toxicology)."
+ },
+ {
+  "page": "597095",
+  "section": "4.6",
+  "kind": "credit",
+  "text": "Section text adapted from Ball, Hill and Scott, 14.6 Glycols and Glycerol",
+  "source_given": "Adapted from 14.6: Glycols and Glycerol ... CC BY-NC-SA 3.0; page licensed CC BY-NC-SA 4.0; second line at page bottom: 'Written by Daniel Kwasniewski ... original material ... is CC BY 4.0'",
+  "status": "credit complete",
+  "note": "Two license statements read as if they conflict; see findings."
+ },
+ {
+  "page": "597096",
+  "section": "4.7",
+  "kind": "claim",
+  "text": "Joseph Lister used phenol for antiseptic surgery in 1867 (1860s)",
+  "source_given": "Pitt and Aubin, Joseph Lister: father of modern surgery, Can J Surg, 2012 (https://pmc.ncbi.nlm.nih.gov/articles/PMC3468637/)",
+  "status": "sourced",
+  "note": "Lister began in 1865 and published in 1867; statement is fair. Link not opened."
+ },
+ {
+  "page": "597096",
+  "section": "4.7",
+  "kind": "claim",
+  "text": "Triclosan was removed in 2019 from Colgate Total, the main U.S. toothpaste that contained it",
+  "source_given": "Colgate-Palmolive, Ingredient Safety (https://www.colgatepalmolive.com/en-us/core-values/our-policies/ingredient-safety)",
+  "status": "sourced",
+  "note": "Consistent with what I know (2019 reformulation); link not opened."
+ },
+ {
+  "page": "597096",
+  "section": "4.7",
+  "kind": "claim",
+  "text": "Phenol is toxic, causes severe skin burns and is a systemic poison",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct; from the Ball source text."
+ },
+ {
+  "page": "597096",
+  "section": "4.7",
+  "kind": "claim",
+  "text": "4-Hexylresorcinol is much more powerful than phenol as a germicide and is used in some mouthwashes and throat lozenges",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct as to use in lozenges; 'much more powerful' is from the Ball text."
+ },
+ {
+  "page": "597096",
+  "section": "4.7",
+  "kind": "claim",
+  "text": "Propofol is a substituted phenol; chlorhexidine is the stronger prescription rinse and can stain teeth; thymol, eucalyptol and menthol are in essential-oil mouthrinses",
+  "source_given": "Further reading: Epple and Enax, The Chemistry of Dental Care, ChemistryViews (Part 2)",
+  "status": "unsourced",
+  "note": "Further-reading link covers dental care in general; link not opened. Statements are correct. 'Amine-containing' for chlorhexidine is loose; see findings."
+ },
+ {
+  "page": "597096",
+  "section": "4.7",
+  "kind": "claim",
+  "text": "Zinc oxide-eugenol (ZOE) is a temporary filling and sedative dressing",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct."
+ },
+ {
+  "page": "597096",
+  "section": "4.7",
+  "kind": "claim",
+  "text": "Ferric chloride test: phenols give violet/purple (some blue, green or red); salicylic acid is the phenol used in the lab",
+  "source_given": "Lab manual link (Experiment 4 PDF)",
+  "status": "sourced",
+  "note": "Chemistry correct; lab manual not opened."
+ },
+ {
+  "page": "597096",
+  "section": "4.7",
+  "kind": "credit",
+  "text": "Figure 4.7.1 left: ball-and-stick model of phenol",
+  "source_given": "Model: Benjah-bmm27, public domain; via Wikimedia Commons",
+  "status": "credit incomplete",
+  "note": "Author and license confirmed at https://commons.wikimedia.org/wiki/File:Phenol-3D-balls.png; the caption has no link to the file."
+ },
+ {
+  "page": "597096",
+  "section": "4.7",
+  "kind": "credit",
+  "text": "Figure 4.7.1 right: photo of oxidized phenol crystals",
+  "source_given": "photo: Alit Variatos, CC0; via Wikimedia Commons",
+  "status": "credit incomplete",
+  "note": "Author and license confirmed at https://commons.wikimedia.org/wiki/File:Air-oxidized_phenol.jpg (CC0 1.0, 2021); the caption has no link to the file."
+ },
+ {
+  "page": "597096",
+  "section": "4.7",
+  "kind": "credit",
+  "text": "Painting of an operation, 1753",
+  "source_given": "Gaspare Traversi, public domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:1753_Traversi_Operation_anagoria.JPG)",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597096",
+  "section": "4.7",
+  "kind": "credit",
+  "text": "Section text adapted from Ball, Hill and Scott, 14.7 Phenols",
+  "source_given": "Adapted from 14.7: Phenols ... CC BY-NC-SA 3.0. 'The text is reproduced unchanged' ... page licensed CC BY-NC-SA 4.0; second line at page bottom",
+  "status": "credit complete",
+  "note": "'Reproduced unchanged' is not quite true (photo and captions changed); see findings."
+ },
+ {
+  "page": "597097",
+  "section": "4.8",
+  "kind": "claim",
+  "text": "William Morton, a Boston dentist, introduced diethyl ether into surgical practice in 1846",
+  "source_given": "Makris et al., Henry Jacob Bigelow (1818-1890): A Champion for Anesthesia, Annals of Surgery Open, 2022 (https://pmc.ncbi.nlm.nih.gov/articles/PMC10431324/)",
+  "status": "sourced",
+  "note": "Link not opened; the fact is standard."
+ },
+ {
+  "page": "597097",
+  "section": "4.8",
+  "kind": "claim",
+  "text": "Diethyl ether was the first general anesthetic to be used; it has a fairly wide gap between effective and lethal dose, is highly flammable and often causes nausea",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "From the Ball text. 'First' is the usual textbook statement (nitrous oxide was tried in dentistry in 1844-45)."
+ },
+ {
+  "page": "597097",
+  "section": "4.8",
+  "kind": "claim",
+  "text": "Halothane and enflurane are now rarely used in the United States; sevoflurane, desflurane and isoflurane are the common inhaled anesthetics and are halogenated ethers",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct as far as I know; see findings."
+ },
+ {
+  "page": "597097",
+  "section": "4.8",
+  "kind": "claim",
+  "text": "Table 4.8.1 boiling points and molar masses; 1-methoxypropane 39 °C",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard reference values; all correct (diethyl ether 34.6, pentane 36.1, 1-butanol 117.7, dimethyl ether -24.8, methyl propyl ether 38.8 °C)."
+ },
+ {
+  "page": "597097",
+  "section": "4.8",
+  "kind": "claim",
+  "text": "Diethyl ether and 1-butanol dissolve to about 8 g/100 mL of water",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Reference values about 6-7 (ether) and 7-8 (1-butanol) g/100 mL; the page's own example says 7-8. See findings."
+ },
+ {
+  "page": "597097",
+  "section": "4.8",
+  "kind": "credit",
+  "text": "Painting: Morton and ether, 1846",
+  "source_given": "Painting of William Morton by Ernest Board (public domain, via Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Morton_Ether_1846.jpg)",
+  "status": "credit complete",
+  "note": "Commons page confirms Ernest Board (1877-1934), about 1920, public domain. The painting shows the first use of ether in dental surgery, not the public hospital demonstration; alt text needs a fix (see findings)."
+ },
+ {
+  "page": "597097",
+  "section": "4.8",
+  "kind": "credit",
+  "text": "Halothane / enflurane / isoflurane structure picture (halothane.jpg, from the Ball source page)",
+  "source_given": "Covered only by the page-level 'Adapted from 14.8: Ethers ... CC BY-NC-SA 3.0' line",
+  "status": "credit complete",
+  "note": "Uncaptioned picture carried over with the adapted text; the page-level credit covers it. All three structures checked and correct."
+ },
+ {
+  "page": "597097",
+  "section": "4.8",
+  "kind": "credit",
+  "text": "Section text adapted from Ball, Hill and Scott, 14.8 Ethers",
+  "source_given": "Adapted from 14.8: Ethers ... CC BY-NC-SA 3.0; page licensed CC BY-NC-SA 4.0; Lecture Connection CC BY 4.0",
+  "status": "credit complete",
+  "note": ""
+ }
+]

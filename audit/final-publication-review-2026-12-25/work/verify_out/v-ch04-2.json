@@ -1,0 +1,70 @@
+{
+ "batch": "v-ch04-2",
+ "results": [
+  {
+   "id": "ch04-e-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Listed the forces for all four pairs myself; they match the key. Pairs (a) and (c) each have one O-H to O hydrogen bond, and nothing in the course ranks them. The key's reason compares (a) with (d) only.",
+   "reason": "Real. The question has no single defensible answer as worded. Limiting it to the three like pairs matches the key, which can stay as it is.",
+   "audio": false
+  },
+  {
+   "id": "ch04-e-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Drew 2-methyl-2-butanol: the OH carbon has three neighbors (two CH3 and one CH2). It gives two alkenes, as the key says. Checked A and B: two different neighbors each.",
+   "reason": "Real. 'The two neighbors' is wrong for choice D. The new wording is true for A, B and D. Both copies are covered.",
+   "audio": false
+  },
+  {
+   "id": "ch04-e-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted atoms: the bare equation loses two H. Section 4.9 writes '2 R-SH + [O] -> R-S-S-R + H2O', and its own 'Think about it' answer uses that form. The new equation balances if [O] is one oxygen atom.",
+   "reason": "Real but small. The model answer should use the form 4.9 teaches. Both copies are covered and the HTML is well formed.",
+   "audio": false
+  },
+  {
+   "id": "ch04-e-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the key: it is True only for the alcohol-to-aldehyde step. Problems 4.11, 4.29, 4.32 and 4.34 key 1-degree oxidation as aldehyde, then acid.",
+   "reason": "Real. As worded a careful student can argue False. Naming the aldehyde leaves one reading and the key stands.",
+   "audio": false
+  },
+  {
+   "id": "ch04-e-F008",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the page: the chapters are printed beside each problem number. The same sentence is on 14 practice pages.",
+   "reason": "Too small to matter. No reader is misled. If it is changed, change the template on all 14 pages at once.",
+   "audio": false
+  },
+  {
+   "id": "ch04-e-F012",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the game source (github/organicreactions/index.html): the set menu reads 'Alkanes & alkenes', 'Alcohols, aldehydes & ketones', 'Acids, esters, amines & amides'. There is no set named 'alcohol'.",
+   "reason": "Real. Students cannot find a set by the name the page gives. The new text uses the game's own label and the HTML entities are correct.",
+   "audio": false
+  },
+  {
+   "id": "ch04-e-F013",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the line. 'New modes:' is on 6 pages.",
+   "reason": "Style only. Nothing is wrong today. If the author wants a label that does not age, change all 6 pages at once.",
+   "audio": false
+  }
+ ],
+ "new_findings": [],
+ "not_checked": []
+}

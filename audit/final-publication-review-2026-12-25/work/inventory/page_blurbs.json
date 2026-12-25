@@ -1,0 +1,1022 @@
+[
+ {
+  "page": "597054",
+  "title": "1.1: Covalent Bonds",
+  "chapter_page": "597039",
+  "current_blurb": "This page explains covalent bonding and the octet rule, highlighting the difference between covalent and ionic bonds. It uses examples like H₂ and F₂ to demonstrate electron sharing for stable valence shells and includes Lewis diagrams for visual aid. The text also addresses exceptions to the octet rule, particularly regarding hydrogen and transition elements, using examples like OF₂ and NCl₃ to illustrate bond counting and octet conformity."
+ },
+ {
+  "page": "597055",
+  "title": "1.2: Covalent Compounds: Formulas and Names",
+  "chapter_page": "597039",
+  "current_blurb": "This page explains the differences between covalent and ionic compounds, detailing bond formation, polyatomic ion structure, and characteristics like melting points and conductivity. It also discusses naming conventions for simple covalent compounds, highlighting specific examples such as water, ammonia, and methane, while noting the distinct nomenclature system for organic compounds. The content emphasizes the relationship between a compound's name and its chemical formula."
+ },
+ {
+  "page": "597056",
+  "title": "1.3: Drawing Lewis Structures",
+  "chapter_page": "597039",
+  "current_blurb": "This page details the process for creating Lewis structures and recognizing molecules with multiple covalent bonds. It offers a step-by-step guide that includes calculating valence electrons, atom arrangement, and electron distribution to satisfy the octet rule. Examples like OF₂, HCN, and CO₂ demonstrate these principles."
+ },
+ {
+  "page": "597057",
+  "title": "1.4: Characteristics of Covalent Bonds",
+  "chapter_page": "597039",
+  "current_blurb": "This page covers covalent bond characteristics, emphasizing bond length, polarity, and electronegativity. It explains how bond lengths vary with bond type and strength, decreasing with increased strength. Electronegativity measures an atom's electron attraction, classifying bonds as nonpolar, polar, or ionic based on differences in electronegativity (EN). The overall molecular polarity results from bond polarity and geometry, impacting properties like boiling points."
+ },
+ {
+  "page": "597058",
+  "title": "1.5: Characteristics of Molecules",
+  "chapter_page": "597039",
+  "current_blurb": "This page explains molecular mass, shape, and polarity of covalent molecules, emphasizing molecular mass calculation and VSEPR theory for determining molecular geometry. It highlights that a molecule is polar if polar bonds do not cancel, using water as an example of polarity due to its bent shape, in contrast to nonpolar CO₂ and BF₃."
+ },
+ {
+  "page": "597059",
+  "title": "1.6: Introduction to Organic Chemistry",
+  "chapter_page": "597039",
+  "current_blurb": "This page covers organic chemistry, emphasizing carbon compounds and their bonding properties, including hydrocarbons and functional groups like hydroxyl and carboxyl. It explains how these factors affect molecule reactivity and health. Additionally, it addresses the role of forensic chemists, who analyze materials and testify in court, requiring effective communication and a solid chemistry foundation."
+ },
+ {
+  "page": "597060",
+  "title": "1.7: Representing Organic Compounds",
+  "chapter_page": "597039",
+  "current_blurb": "Organic molecules contain chains and rings of carbons with single, double, or triple bonds connecting the carbons. As described in this chapter, the organic molecules are represented in multiple ways, including Lewis, condensed, and skeletal formulae."
+ },
+ {
+  "page": "597061",
+  "title": "1.8: Intermolecular Interactions",
+  "chapter_page": "597039",
+  "current_blurb": "This page explores phases of matter (solid, liquid, gas) and their dependence on temperature and pressure, highlighting the influence of intermolecular forces on melting and boiling points. It discusses polar and nonpolar molecules, with hydrogen bonding as a significant factor in boiling points, especially in substances like water. The page also details DNA's double-helix structure, emphasizing hydrogen bonds' role in replication."
+ },
+ {
+  "page": "597062",
+  "title": "1.9: Chapter Guide - Bonding Review - Lewis Structures and Intermolecular Forces",
+  "chapter_page": "597039",
+  "current_blurb": "Study guide for Chapter 1: objectives, key ideas, worked examples, clinical connections for nursing and dental hygiene, video lessons and Try It practice."
+ },
+ {
+  "page": "597063",
+  "title": "1.10: Practice Problems",
+  "chapter_page": "597039",
+  "current_blurb": ""
+ },
+ {
+  "page": "597232",
+  "title": "1.11: Practice Games",
+  "chapter_page": "597039",
+  "current_blurb": "[div.showprint answer-key] ## Answers"
+ },
+ {
+  "page": "597065",
+  "title": "2.1: Organic versus Inorganic Compounds",
+  "chapter_page": "597040",
+  "current_blurb": "This page distinguishes between organic and inorganic compounds, detailing their historical development. Organic compounds are carbon-based and initially linked to living organisms, while inorganic compounds include other elements. It mentions Friedrich Wöhler's synthesis of urea, which challenged the idea of a unique \"vital force."
+ },
+ {
+  "page": "597066",
+  "title": "2.2: Structures and Names of Alkanes",
+  "chapter_page": "597040",
+  "current_blurb": "This page defines alkanes as simple organic compounds made exclusively of carbon and hydrogen with single bonds. It describes their saturated characteristics and presents methane, ethane, and propane as examples. The text explains the homologous series principle, where each compound varies by a CH₂ unit, and mentions the general formula for alkanes (CₙH₂ₙ₊₂), which aids in organizing organic chemistry and predicting properties of related compounds."
+ },
+ {
+  "page": "597067",
+  "title": "2.3: Branched-Chain Alkanes",
+  "chapter_page": "597040",
+  "current_blurb": "This page discusses the structure of alkanes, focusing on butane (C₄H₁₀) and its branched isomer isobutane, illustrating isomerism. It explains that lower alkanes like methane, ethane, and propane lack isomers due to simpler structures. The text also presents pentane and its isomers, isopentane and neopentane, emphasizing their unique properties despite having the same molecular formula. Straight-chain alkanes are noted, with butane referred to as n-butane, though the prefix is often omitted."
+ },
+ {
+  "page": "597068",
+  "title": "2.4: Condensed Structural and Line-Angle Formulas",
+  "chapter_page": "597040",
+  "current_blurb": "This page describes three types of chemical formulas for organic compounds: molecular formulas indicate atom types and numbers; structural formulas show atom arrangement and bonding; and condensed formulas simplify this by aligning hydrogen with carbon atoms. Line-angle formulas further condense the representation by suggesting carbon at line ends and corners, with hydrogen atoms implicitly included to fulfill carbon's bonding needs."
+ },
+ {
+  "page": "597069",
+  "title": "2.5: IUPAC Nomenclature",
+  "chapter_page": "597040",
+  "current_blurb": "This page explains the IUPAC naming system for alkanes, detailing key concepts like the longest continuous chain (LCC) principle, alkyl group nomenclature, and numbering rules for substituents. It highlights the complexities of naming isomers as carbon count increases and offers simplified rules and examples for practical application, aiming to ensure that each unique compound is assigned a distinct name."
+ },
+ {
+  "page": "597070",
+  "title": "2.6: Physical Properties of Alkanes",
+  "chapter_page": "597040",
+  "current_blurb": "This page covers the physical properties of alkanes, emphasizing their nonpolarity, low density, and boiling point trends with molar mass. It notes their insolubility in water and effectiveness as solvents for low-polarity substances. The significance of alkanes extends to petroleum products, lipid studies, and cell membranes, along with safety concerns regarding fire hazards related to gas leaks."
+ },
+ {
+  "page": "597071",
+  "title": "2.7: Chemical Properties of Alkanes",
+  "chapter_page": "597040",
+  "current_blurb": "This page discusses alkanes, nonpolar hydrocarbons known for their low reactivity and classified as paraffins. They primarily undergo two reactions: combustion, which produces carbon dioxide, water, and heat (with incomplete combustion potentially generating carbon monoxide), and halogenation, where they react with chlorine or bromine in the presence of ultraviolet light or heat, resulting in halogenated compounds."
+ },
+ {
+  "page": "597072",
+  "title": "2.8: Halogenated Hydrocarbons",
+  "chapter_page": "597040",
+  "current_blurb": "This page discusses halogenated hydrocarbons, formed through halogen-alkane reactions, and their naming conventions. It lists examples and uses, emphasizing health risks associated with chlorinated hydrocarbons, particularly toxicity and cancer concerns. The text also addresses the effects of chlorofluorocarbons on the ozone layer and highlights the transition to safer alternatives."
+ },
+ {
+  "page": "597073",
+  "title": "2.9: Cycloalkanes",
+  "chapter_page": "597040",
+  "current_blurb": "This page explains cycloalkanes, cyclic hydrocarbons made of carbon rings, starting with cyclopropane (C₃H₆), formerly used as an anesthetic but now avoided due to explosiveness. Cycloalkanes are named with \"cyclo-\" as a prefix, and share properties with noncyclic alkanes; cyclopentane and cyclohexane are notably stable. Cyclopropane exhibits strain in its ring structure due to small bond angles."
+ },
+ {
+  "page": "597074",
+  "title": "2.10: Chapter Guide - Alkanes and Cycloalkanes",
+  "chapter_page": "597040",
+  "current_blurb": "Study guide for Chapter 2: objectives, key ideas, worked examples, clinical connections for nursing and dental hygiene, video lessons and Try It practice."
+ },
+ {
+  "page": "597075",
+  "title": "2.11: Practice Problems",
+  "chapter_page": "597040",
+  "current_blurb": ""
+ },
+ {
+  "page": "597231",
+  "title": "2.12: Practice Games",
+  "chapter_page": "597040",
+  "current_blurb": "[div.showprint answer-key] ## Answers"
+ },
+ {
+  "page": "597078",
+  "title": "3.1: Alkenes: Structures and Names",
+  "chapter_page": "597041",
+  "current_blurb": "This page covers alkenes, unsaturated hydrocarbons with carbon-to-carbon double bonds. It explains IUPAC naming conventions, emphasizing the longest carbon chain and the lowest numbering for double bonds. Notable alkenes such as ethene and propene are discussed, along with their industrial importance. Additionally, cycloalkenes are introduced, and examples are provided for naming and structure representation of various alkenes."
+ },
+ {
+  "page": "597079",
+  "title": "3.2: Cis-Trans Isomers (Geometric Isomers)",
+  "chapter_page": "597041",
+  "current_blurb": "This page explains cis-trans isomerism in alkenes, which arises from restricted rotation around carbon-carbon double bonds and depends on the positions of substituents. It covers how to identify and classify these isomers, providing examples like 1,2-dichloroethene and 2-butene, while noting that not all alkenes exhibit this property."
+ },
+ {
+  "page": "597080",
+  "title": "3.3: Physical Properties of Alkenes",
+  "chapter_page": "597041",
+  "current_blurb": "This page discusses the physical properties of alkenes, including their boiling points, solubility, and role in nature. It highlights ethylene's significance in fruit ripening and notes that artificial ripening can alter taste."
+ },
+ {
+  "page": "597081",
+  "title": "3.4: Chemical Properties of Alkenes",
+  "chapter_page": "597041",
+  "current_blurb": "This page discusses the significance of alkenes in addition reactions, highlighting how their double bonds facilitate the attachment of new atoms or groups. Key reactions include hydrogenation, halogenation, and hydration, leading to products like alkanes and alcohols while preserving the alkene's carbon skeleton. Mastering the equations for these reactions is crucial for a deeper understanding of alkene chemistry."
+ },
+ {
+  "page": "597082",
+  "title": "3.5: Polymers",
+  "chapter_page": "597041",
+  "current_blurb": "This page discusses addition polymerization, detailing how monomers like ethylene transform into polymers through carbon-to-carbon double bond reactions. It highlights the production of polyethylene for plastic bags and various addition polymers, showcasing their applications in everyday products and significant uses in healthcare, including medical devices like artificial joints and heart valves."
+ },
+ {
+  "page": "597083",
+  "title": "3.6: Alkynes",
+  "chapter_page": "597041",
+  "current_blurb": "This page discusses alkynes, hydrocarbons featuring carbon-to-carbon triple bonds, with acetylene (C₂H₂) as the simplest form. Acetylene is mainly used in welding and as a precursor for chemical intermediates in plastics and fibers. It shares properties and naming conventions with alkenes, following the IUPAC system where alkynes usually end in \"-yne.\""
+ },
+ {
+  "page": "597084",
+  "title": "3.7: Aromatic Compounds: Benzene",
+  "chapter_page": "597041",
+  "current_blurb": "This page discusses benzene, a key aromatic hydrocarbon (C₆H₆) known for its unique bonding that prevents it from undergoing typical addition reactions. Despite having a high degree of unsaturation, it remains relatively unreactive. Benzene is vital in manufacturing plastics and chemicals, yet carries health risks such as leukemia and aplastic anemia due to its toxicity. The compound's stability and distinct properties arise from its structure, characterized by delocalized electrons."
+ },
+ {
+  "page": "597085",
+  "title": "3.8: Structure and Nomenclature of Aromatic Compounds",
+  "chapter_page": "597041",
+  "current_blurb": "This page covers the identification, naming, and formula writing of aromatic compounds, particularly those with benzene rings. It includes historical insights on their definition by scent, representative compounds, IUPAC naming conventions, and features of disubstituted benzenes. The text introduces polycyclic aromatic hydrocarbons (PAHs) and their cancer risks while also highlighting the importance of benzene-containing compounds in nutrition and medicine."
+ },
+ {
+  "page": "597086",
+  "title": "3.9: Chapter Guide - Alkenes, Alkynes, and Aromatic Compounds",
+  "chapter_page": "597041",
+  "current_blurb": "Study guide for Chapter 3: objectives, key ideas, worked examples, clinical connections for nursing and dental hygiene, video lessons and Try It practice."
+ },
+ {
+  "page": "597087",
+  "title": "3.10: Practice Problems",
+  "chapter_page": "597041",
+  "current_blurb": ""
+ },
+ {
+  "page": "597233",
+  "title": "3.11: Practice Games",
+  "chapter_page": "597041",
+  "current_blurb": "[div.showprint answer-key] ## Answers"
+ },
+ {
+  "page": "597090",
+  "title": "4.1: Organic Compounds with Functional Groups",
+  "chapter_page": "597042",
+  "current_blurb": "This page explores functional groups in organic chemistry, emphasizing their role in determining the reactivity and properties of organic compounds. It defines functional groups as specific atom arrangements that influence chemical behavior, and offers a systematic overview of organic compound families categorized by common functional groups, particularly those with oxygen and nitrogen. Additionally, a table is included that lists different families, their general formulas, and suffixes."
+ },
+ {
+  "page": "597091",
+  "title": "4.2: Alcohols: Nomenclature and Classification",
+  "chapter_page": "597042",
+  "current_blurb": "This page explains that alcohols are organic compounds identified by a hydroxyl (OH) group, classified as primary, secondary, or tertiary based on carbon attachment. They are named according to IUPAC rules, which modify the parent alkane name with the suffix -ol. It highlights the difference between common names and systematic IUPAC names, providing examples like methanol and ethanol. Understanding these principles is crucial for recognizing and naming alcohols in organic chemistry."
+ },
+ {
+  "page": "597092",
+  "title": "4.3: Physical Properties of Alcohols",
+  "chapter_page": "597042",
+  "current_blurb": "This page explains that alcohols have higher boiling points than ethers and alkanes with similar molar masses because of hydrogen bonding from their OH groups. This stronger interaction demands more energy for separation, raising boiling points. Alcohols with four or fewer carbon atoms are water-soluble due to their ability to form hydrogen bonds, while longer alcohols behave more like hydrocarbons, resulting in decreased solubility."
+ },
+ {
+  "page": "597093",
+  "title": "4.4: Reactions that Form Alcohols",
+  "chapter_page": "597042",
+  "current_blurb": "This page discusses the preparation of alcohols from alkenes via hydration processes, particularly focusing on methanol and ethanol. Methanol can be produced from hydrogen gas and carbon monoxide, while ethanol is obtained from ethylene or sugar fermentation. Both methanol and ethanol pose health risks; methanol is highly toxic and can result in blindness or death, and ethanol can impair respiratory control and cognitive functions."
+ },
+ {
+  "page": "597094",
+  "title": "4.5: Reactions of Alcohols",
+  "chapter_page": "597042",
+  "current_blurb": "This page discusses the reactions of alcohols, primarily dehydration and oxidation. Dehydration leads to alkenes or ethers depending on conditions, while oxidation converts primary alcohols to aldehydes and secondary to ketones, with tertiary alcohols resistant to oxidation. These processes are crucial in biological metabolism. Understanding the functional groups of alcohols is essential for grasping their potential reactions."
+ },
+ {
+  "page": "597095",
+  "title": "4.6: Glycols and Glycerol",
+  "chapter_page": "597042",
+  "current_blurb": "This page discusses common polyhydric alcohols, focusing on glycols such as ethylene glycol and propylene glycol, along with glycerol. Ethylene glycol is shown to be toxic and used in antifreeze, while propylene glycol is nontoxic and used as a solvent and food moisturizer. Glycerol is also low in toxicity and linked to fat metabolism. The text emphasizes their structures, applications, and health impacts."
+ },
+ {
+  "page": "597096",
+  "title": "4.7: Phenols",
+  "chapter_page": "597042",
+  "current_blurb": "This page discusses phenols, which are characterized by an OH group attached to an aromatic ring, making them slightly acidic. The notable phenol, C₆H₅OH, has antiseptic qualities but is toxic and can cause burns. Safer alternatives like 4-hexylresorcinol are now preferred for antiseptic use in products such as mouthwashes and skin preparations due to their effectiveness and lower side effects."
+ },
+ {
+  "page": "597097",
+  "title": "4.8: Ethers",
+  "chapter_page": "597042",
+  "current_blurb": "This page discusses the structural differences between alcohols and ethers, including their effects on physical properties and reactivity. Ethers lack the OH group, which results in lower boiling points due to no hydrogen bonding. It includes naming conventions, examples, and applications in general anesthesia, particularly diethyl ether, which has been replaced by safer alternatives. Ethers also share similar water solubility with their corresponding alcohols."
+ },
+ {
+  "page": "597098",
+  "title": "4.9: Organic Sulfur Compounds",
+  "chapter_page": "597042",
+  "current_blurb": "This page discusses the chemical properties of thiols and thioethers, noting the significance of disulfides in protein structure. It also highlights the role of paramedics, who undergo 2-4 years of training, including EMT experience, to provide emergency medical treatment. Their education covers anatomy, physiology, and chemistry, preparing them to handle traumatic injuries while working under medical directors in various employment settings."
+ },
+ {
+  "page": "597099",
+  "title": "4.10: Acidity of Alcohols and Phenols",
+  "chapter_page": "597042",
+  "current_blurb": "Why alcohols are essentially neutral while phenols (and thiols) are weak acids, the pKa scale, and how NaOH distinguishes a phenol from an alcohol in the lab."
+ },
+ {
+  "page": "597100",
+  "title": "4.11: Chapter Guide - Alcohols, Phenols, Ethers, and Thiols",
+  "chapter_page": "597042",
+  "current_blurb": "Study guide for Chapter 4: objectives, key ideas, worked examples, clinical connections for nursing and dental hygiene, video lessons and Try It practice."
+ },
+ {
+  "page": "597101",
+  "title": "4.12: Practice Problems",
+  "chapter_page": "597042",
+  "current_blurb": ""
+ },
+ {
+  "page": "597234",
+  "title": "4.13: Practice Games",
+  "chapter_page": "597042",
+  "current_blurb": "[div.showprint answer-key] ## Answers"
+ },
+ {
+  "page": "597102",
+  "title": "5.1: Aldehydes and Ketones: Structure and Names",
+  "chapter_page": "597043",
+  "current_blurb": "This page covers the structure, naming conventions, and properties of aldehydes and ketones, organic compounds with a carbonyl group (C=O). Aldehydes have one hydrogen atom bonded to the carbonyl carbon, while ketones have two carbon groups. It describes IUPAC naming rules, where aldehydes end in -al and ketones in -one, along with examples and classification methods, highlighting their importance in biological molecules."
+ },
+ {
+  "page": "597103",
+  "title": "5.2: Properties of Aldehydes and Ketones",
+  "chapter_page": "597043",
+  "current_blurb": "This page discusses aldehydes and ketones, highlighting their higher boiling points compared to ethers and alkanes, but lower than alcohols due to dipole-dipole interactions. It notes that aldehydes and lower-chain ketones are water-soluble, with solubility decreasing with longer carbon chains. Aldehydes can oxidize to carboxylic acids, differentiating them from ketones."
+ },
+ {
+  "page": "597104",
+  "title": "5.3: Adding Alcohols to Aldehydes and Ketones: Hemiacetals and Acetals",
+  "chapter_page": "597043",
+  "current_blurb": "Nucleophilic addition reaction mechanisms under base-promoted and acid-catalyzed conditions are described and applied to cyanohydrin, hydrates, hemiacetals, and acetals formation."
+ },
+ {
+  "page": "597105",
+  "title": "5.4: Reduction and Oxidation (Redox) Reactions",
+  "chapter_page": "597043",
+  "current_blurb": "The redox process is defined, and examples of organic redox reactions, including reduction of alkenes, carbonyl compounds, thiols, and oxidation of alcohols, aldehydes, and disulfide are described."
+ },
+ {
+  "page": "597106",
+  "title": "5.5: Introduction to Stereochemistry",
+  "chapter_page": "597043",
+  "current_blurb": "Isomerism and the basic classification of isomers are described."
+ },
+ {
+  "page": "597107",
+  "title": "5.6: Chapter Guide - Aldehydes and Ketones",
+  "chapter_page": "597043",
+  "current_blurb": "Study guide for Chapter 5: objectives, key ideas, worked examples, clinical connections for nursing and dental hygiene, video lessons and Try It practice."
+ },
+ {
+  "page": "597108",
+  "title": "5.7: Practice Problems",
+  "chapter_page": "597043",
+  "current_blurb": ""
+ },
+ {
+  "page": "597235",
+  "title": "5.8: Practice Games",
+  "chapter_page": "597043",
+  "current_blurb": "[div.showprint answer-key] ## Answers"
+ },
+ {
+  "page": "597109",
+  "title": "6.1: Carboxylic Acids: Structures and Names",
+  "chapter_page": "597044",
+  "current_blurb": "This page discusses carboxylic acids, prevalent in nature and found in various products. They have common names based on their sources, like formic acid from ants and acetic acid from vinegar. The IUPAC naming system describes their structure by modifying the longest carbon chain with the suffix -oic and incorporating \"acid.\" The placement of substituents is denoted using Greek letters or numerical designations. Examples highlighted include formic, acetic, propionic, and butyric acids."
+ },
+ {
+  "page": "597110",
+  "title": "6.2: The Formation of Carboxylic Acids",
+  "chapter_page": "597044",
+  "current_blurb": "This page discusses the formation of carboxylic acids through the oxidation of aldehydes or primary alcohols, specifically detailing the conversion of ethanol to acetaldehyde and then to acetic acid via an oxidizing agent. It also highlights the liver's role in this process, where enzymes facilitate the transformation of ethanol to acetic acid, which can subsequently oxidize to carbon dioxide and water."
+ },
+ {
+  "page": "597111",
+  "title": "6.3: Physical Properties of Carboxylic Acids",
+  "chapter_page": "597044",
+  "current_blurb": "This page discusses carboxylic acids, which are colorless liquids with strong odors, particularly those containing 5 to 10 carbon atoms. They have high boiling points due to hydrogen bonding and greater water solubility than alkanes and alcohols of similar molar mass. Acids with 1 to 4 carbon atoms are completely miscible with water, while solubility decreases with longer carbon chains. Their boiling points increase with molar mass, but melting points vary unpredictably."
+ },
+ {
+  "page": "597112",
+  "title": "6.4: Chemical Properties of Carboxylic Acids: Ionization and Neutralization",
+  "chapter_page": "597044",
+  "current_blurb": "This page discusses carboxylic acids as weak acids that partially ionize in water to form carboxylate anions. They react with bases, producing salts (with names ending in -ate) and occasionally carbon dioxide. Organic salts like sodium propionate and sodium benzoate are highlighted for their role as food preservatives, preventing microbial growth."
+ },
+ {
+  "page": "597113",
+  "title": "6.5: Esters: Structures and Names",
+  "chapter_page": "597044",
+  "current_blurb": "This page discusses esters, organic compounds with the formula RCOOR′ and a carbon-to-oxygen double bond. They are common in nature, imparting pleasant scents to fruits and flowers, and are utilized in perfumes and flavorings. Esters are named by placing the alkyl or aryl group name before the acid part while changing the -ic ending to -ate. Examples include methyl acetate and ethyl acetate. Knowledge of their structure and naming is crucial in organic chemistry."
+ },
+ {
+  "page": "597114",
+  "title": "6.6: Physical Properties of Esters",
+  "chapter_page": "597044",
+  "current_blurb": "This page discusses the characteristics of esters, highlighting their polar nature and inability to hydrogen bond with themselves, leading to lower boiling points than carboxylic acids. It notes their solubility in water, particularly for low molar mass esters, and their role as common solvents in applications like caffeine extraction and plasticizers. The page also mentions the variability in boiling points and aromas among different esters."
+ },
+ {
+  "page": "597115",
+  "title": "6.7: Preparation of Esters",
+  "chapter_page": "597044",
+  "current_blurb": "This page discusses the preparation of esters through esterification, where carboxylic acids react with alcohols, often using a mineral acid catalyst. An example provided is butyl acetate from acetic acid and 1-butanol. It also covers condensation polymerization, highlighting the reaction of a dicarboxylic acid with a diol to produce polyesters such as polyethylene terephthalate (PET), which is utilized in fabrics, beverage bottles, and medical applications."
+ },
+ {
+  "page": "597116",
+  "title": "6.8: Hydrolysis of Esters",
+  "chapter_page": "597044",
+  "current_blurb": "This page discusses the hydrolysis of esters, which involves replacing the alkoxy group with water. Acidic hydrolysis results in a carboxylic acid and alcohol, while basic hydrolysis (saponification) yields a carboxylate salt and alcohol, with the latter being irreversible. Key examples highlight the products formed, such as butyric acid and sodium acetate from different esters."
+ },
+ {
+  "page": "597117",
+  "title": "6.9: Esters of Phosphoric Acid",
+  "chapter_page": "597044",
+  "current_blurb": "This page discusses the importance of phosphate esters in biochemistry, noting their presence in all living cells where they serve as intermediates in energy transformation and as structural components of phospholipids and nucleic acids. It highlights ATP's role as a key molecule that releases energy through high-energy bonds for biological processes."
+ },
+ {
+  "page": "597118",
+  "title": "6.10: Acid-Base Reactions",
+  "chapter_page": "597044",
+  "current_blurb": "Proton exchange reactions, i.e., acid-base reactions, factors that affect the strength of acids, direction of acid-base equilibrium based on the pKa of acids involved, and some simple organic acid-base elementary reaction steps are described. The ionization of amino acids and phosphate groups under physiological conditions is discussed."
+ },
+ {
+  "page": "597119",
+  "title": "6.11: Chapter Guide - Carboxylic Acids and Esters",
+  "chapter_page": "597044",
+  "current_blurb": "Study guide for Chapter 6: objectives, key ideas, worked examples, clinical connections for nursing and dental hygiene, video lessons and Try It practice."
+ },
+ {
+  "page": "597120",
+  "title": "6.12: Practice Problems",
+  "chapter_page": "597044",
+  "current_blurb": ""
+ },
+ {
+  "page": "597236",
+  "title": "6.13: Practice Games",
+  "chapter_page": "597044",
+  "current_blurb": "[div.showprint answer-key] ## Answers"
+ },
+ {
+  "page": "597121",
+  "title": "7.1: Amines: Structures and Names",
+  "chapter_page": "597045",
+  "current_blurb": "This page discusses the classification of amines as primary, secondary, or tertiary based on the number of carbon groups bonded to nitrogen. Naming involves specifying the attached alkyl groups followed by the suffix -amine, with special rules for aryl amines like aniline. It also covers the naming of ammonium ions, which reflects the alkyl groups attached to nitrogen. Understanding amine structure and nomenclature is crucial in organic chemistry."
+ },
+ {
+  "page": "597122",
+  "title": "7.2: Physical Properties of Amines",
+  "chapter_page": "597045",
+  "current_blurb": "This page explains that amines have higher boiling points than alkanes and ethers due to hydrogen bonding but lower than alcohols because of the electronegative nature of oxygen. Tertiary amines have boiling points similar to alkanes and ethers. Low molar mass amines are water-soluble due to their ability to hydrogen bond with water. Furthermore, amines possess unique odors, and some aromatic amines are toxic and carcinogenic."
+ },
+ {
+  "page": "597123",
+  "title": "7.3: Amines as Bases",
+  "chapter_page": "597045",
+  "current_blurb": "This page discusses the role of amines as bases that form soluble salts when reacting with acids. It highlights heterocyclic amines, which contain nitrogen in their cyclic structures, and their significance in medicine and biochemistry. Notably, many naturally occurring heterocyclic amines, called alkaloids, are pharmacologically active, including substances like caffeine, nicotine, and cocaine."
+ },
+ {
+  "page": "597124",
+  "title": "7.4: Amides: Structures and Names",
+  "chapter_page": "597045",
+  "current_blurb": "This page explains amides, highlighting their structure with nitrogen bonded to a carbonyl carbon. It distinguishes between simple amides (nitrogen bonded to hydrogen) and substituted amides (having alkyl/aryl groups). The amide linkage's stability is significant in proteins as peptide bonds. Amides are named by changing the -ic or -oic suffix of carboxylic acids to -amide, with examples demonstrating common and IUPAC names of amides from specific acids."
+ },
+ {
+  "page": "597125",
+  "title": "7.5: Physical Properties of Amides",
+  "chapter_page": "597045",
+  "current_blurb": "This page discusses amides, focusing on their properties such as boiling points, solubility in water, and structure. Most simple amides, except formamide, are solids and have higher boiling points than comparable alcohols. Amides with five or fewer carbon atoms are typically water-soluble, while those with more show limited solubility."
+ },
+ {
+  "page": "597126",
+  "title": "7.6: Formation of Amides",
+  "chapter_page": "597045",
+  "current_blurb": "This page discusses the formation of amides through the reaction of ammonia with carboxylic acids, emphasizing that this process is catalyzed by enzymes in living cells to form peptide bonds in proteins. It also notes the synthesis of polyamides from diacids and diamines, leading to the creation of materials like nylons, which have diverse applications. The main point is that amides can be prepared from carboxylic acids in combination with ammonia or amines."
+ },
+ {
+  "page": "597127",
+  "title": "7.7: Chemical Properties of Amides: Hydrolysis",
+  "chapter_page": "597045",
+  "current_blurb": "This page discusses the hydrolysis of amides, which typically resist hydrolysis in water but can be hydrolyzed in acidic or basic conditions, producing carboxylic acids and ammonia or amines, often catalyzed by enzymes in living cells."
+ },
+ {
+  "page": "597128",
+  "title": "7.8: Heterocyclic Nitrogen Compounds",
+  "chapter_page": "597045",
+  "current_blurb": "This page covers heterocyclic amines, which are ring structures containing nitrogen, oxygen, or sulfur, differentiating them from purely carbon-based cyclic hydrocarbons. It highlights their significance in medicine and biochemistry, identifying notable examples like caffeine, nicotine, and cocaine, which are classified as alkaloids due to their basic properties."
+ },
+ {
+  "page": "597129",
+  "title": "7.9: Amines in Plants: Alkaloids",
+  "chapter_page": "597045",
+  "current_blurb": "This page covers addictive alkaloids, cyclic molecules with amine groups in plants that have medicinal uses. It explains their extraction as ammonium salts in acid and recovery through base reactions. The term \"alkaloid\" highlights their reactivity with acids. Examples like nicotine and morphine are discussed, showcasing their physiological and psychotropic effects, as well as their role as chemical defenses for plants against pests."
+ },
+ {
+  "page": "597130",
+  "title": "7.10: Polyamides and Polyesters",
+  "chapter_page": "597045",
+  "current_blurb": "This page provides an overview of the formation and applications of condensation polymers, specifically polyamides like nylon-66 and polyesters such as PET. It explains how these polymers form from monomers with two functional groups and emphasizes their widespread use in products including textiles and packaging."
+ },
+ {
+  "page": "597131",
+  "title": "7.11: Neurotransmitters",
+  "chapter_page": "597045",
+  "current_blurb": "What neurotransmitters are and how to spot the amine, phenol, ester and heterocycle groups in acetylcholine, the catecholamines, serotonin, histamine, GABA, glutamate and glycine."
+ },
+ {
+  "page": "597132",
+  "title": "7.12: Chapter Guide - Amines and Amides",
+  "chapter_page": "597045",
+  "current_blurb": "Study guide for Chapter 7: objectives, key ideas, worked examples, clinical connections for nursing and dental hygiene, video lessons and Try It practice."
+ },
+ {
+  "page": "597133",
+  "title": "7.13: Practice Problems",
+  "chapter_page": "597045",
+  "current_blurb": ""
+ },
+ {
+  "page": "597237",
+  "title": "7.14: Practice Games",
+  "chapter_page": "597045",
+  "current_blurb": "[div.showprint answer-key] ## Answers"
+ },
+ {
+  "page": "597134",
+  "title": "8.1: Carbohydrates",
+  "chapter_page": "597046",
+  "current_blurb": "This page discusses carbohydrates, biological molecules made of carbon, hydrogen, and oxygen, which are classified as monosaccharides, disaccharides, and polysaccharides. Plants synthesize carbohydrates like glucose through photosynthesis, providing essential nutrients for animals and humans, who depend on plants for these vital compounds needed for nucleic acids, proteins, and lipids."
+ },
+ {
+  "page": "597135",
+  "title": "8.2: Classes of Monosaccharides",
+  "chapter_page": "597046",
+  "current_blurb": "This page discusses the classification of monosaccharides by carbon content and carbonyl groups, highlighting the presence of chiral carbons that create stereoisomers, including enantiomers. It mentions the Fischer projection as a common representation and explains how optically active substances can rotate plane-polarized light, distinguishing them as dextrorotatory or levorotatory. This classification system is essential for studying the structural properties of sugars."
+ },
+ {
+  "page": "597136",
+  "title": "8.3: Important Hexoses",
+  "chapter_page": "597046",
+  "current_blurb": "This page discusses three important hexoses: D-glucose, D-galactose, and D-fructose, emphasizing their roles in energy, brain function, and sweetness. It highlights glucose as the most common sugar, galactose's origin from lactose, and fructose's presence in fruits and honey. Additionally, it contrasts artificial sweeteners (saccharin, aspartame, sucralose) regarding their history, sweetness, and safety."
+ },
+ {
+  "page": "597137",
+  "title": "8.4: Cyclic Structures of Monosaccharides",
+  "chapter_page": "597046",
+  "current_blurb": "This page explains that monosaccharides with five or more carbons can create stable cyclic structures in water, resulting in two anomers, alpha (α) and beta (β), which differ at the anomeric carbon. These forms exist in dynamic equilibrium with a straight-chain structure, a process known as mutarotation. While cyclic forms are predominant, a minor amount is present as an open-chain aldehyde that can engage in reactions."
+ },
+ {
+  "page": "597138",
+  "title": "8.5: Properties of Monosaccharides",
+  "chapter_page": "597046",
+  "current_blurb": "This page discusses monosaccharides such as glucose and fructose, highlighting their crystalline structure, high solubility in water, and the influence of functional groups on their chemical behavior. It describes how their aldehyde groups can be oxidized, which can be tested with mild oxidizing agents like Tollens’ and Benedict’s reagents. These tests are used to detect reducing sugars, such as glucose, in blood or urine, indicated by observable color changes."
+ },
+ {
+  "page": "597139",
+  "title": "8.6: Disaccharides",
+  "chapter_page": "597046",
+  "current_blurb": "This page discusses the enzyme sucrase's role in hydrolyzing sucrose into glucose and fructose, forming invert sugar that enhances food sweetness and remains dissolved. It highlights disaccharides like maltose and lactose, which provide energy and have distinct structures. It also addresses health concerns linked to high sucrose intake in American diets, contributing to obesity and dental issues, and notes the conditions affecting sugar digestion, such as lactose intolerance and galactosemia."
+ },
+ {
+  "page": "597140",
+  "title": "8.7: Polysaccharides",
+  "chapter_page": "597046",
+  "current_blurb": "This page discusses three key polysaccharides: glycogen, cellulose, and starch. Glycogen serves as the energy reserve in animals, primarily stored in the liver and muscles, with a highly branched structure. Cellulose, a structural component in plants, consists of linear glucose units linked by β-1,4-glycosidic bonds, making it indigestible to humans but digestible by some microorganisms."
+ },
+ {
+  "page": "597141",
+  "title": "8.8: Chapter Guide - Carbohydrates",
+  "chapter_page": "597046",
+  "current_blurb": "Study guide for Chapter 8: objectives, key ideas, worked examples, clinical connections for nursing and dental hygiene, video lessons and Try It practice."
+ },
+ {
+  "page": "597142",
+  "title": "8.9: Practice Problems",
+  "chapter_page": "597046",
+  "current_blurb": ""
+ },
+ {
+  "page": "597238",
+  "title": "8.10: Practice Games",
+  "chapter_page": "597046",
+  "current_blurb": "[div.showprint answer-key] ## Answers"
+ },
+ {
+  "page": "597144",
+  "title": "9.1: Fatty Acids",
+  "chapter_page": "597047",
+  "current_blurb": "This page discusses fatty acids as carboxylic acids essential for lipid structure, classified into saturated and unsaturated types. It highlights the necessity of essential fatty acids like linoleic and α-linolenic, which must be acquired through diet. The page also covers the role of prostaglandins, derived from arachidonic acid, in physiology, and notes that waxes, esters of long-chain fatty acids, serve protective functions for plants and animals."
+ },
+ {
+  "page": "597145",
+  "title": "9.2: Fats and Oils",
+  "chapter_page": "597047",
+  "current_blurb": "This page discusses triglycerides, comprising three fatty acids and glycerol, differing in melting points and sources: saturated fats are animal-based and unsaturated oils are plant-based. It highlights the health concerns over saturated and trans fats from margarine and hydrogenated oils. Consumers are encouraged to use polyunsaturated oils and reduce fat intake."
+ },
+ {
+  "page": "597146",
+  "title": "9.3: Glycerophospholipids",
+  "chapter_page": "597047",
+  "current_blurb": "Glycerophospholipids are defined, and classification, structural features, and their role in snake poisoning and infant respiratory distress syndrome are described that allow them to organize into lipid bilayers in the watery environment of cells."
+ },
+ {
+  "page": "597147",
+  "title": "9.4: Sphingolipids",
+  "chapter_page": "597047",
+  "current_blurb": "Sphingolipids, their subclasses, their role in signal conduction in the nervous system, and their role in multiple sclerosis are described."
+ },
+ {
+  "page": "597148",
+  "title": "9.5: Membranes and Membrane Lipids",
+  "chapter_page": "597047",
+  "current_blurb": "This page discusses the structure and function of cell membranes, emphasizing their lipid and protein composition. Membrane lipids, primarily phospholipids and sphingolipids, create a bilayer that provides fluidity and facilitates various cellular functions. Integral and peripheral proteins allow the transport of ions and molecules, while lipid diversity aids in cell recognition and communication."
+ },
+ {
+  "page": "597149",
+  "title": "9.6: Steroids",
+  "chapter_page": "597047",
+  "current_blurb": "This page discusses the importance of steroids, particularly cholesterol, in mammals, highlighting their roles in cell membranes and hormone synthesis while noting the health risks associated with high cholesterol levels. It also covers the production of bile acids and salts from cholesterol in the liver and their role in digestion."
+ },
+ {
+  "page": "597150",
+  "title": "9.7: Chapter Guide - Lipids",
+  "chapter_page": "597047",
+  "current_blurb": "Study guide for Chapter 9: objectives, key ideas, worked examples, clinical connections for nursing and dental hygiene, video lessons and Try It practice."
+ },
+ {
+  "page": "597151",
+  "title": "9.8: Practice Problems",
+  "chapter_page": "597047",
+  "current_blurb": ""
+ },
+ {
+  "page": "597239",
+  "title": "9.9: Practice Games",
+  "chapter_page": "597047",
+  "current_blurb": "[div.showprint answer-key] ## Answers"
+ },
+ {
+  "page": "597154",
+  "title": "10.1: Properties of Amino Acids",
+  "chapter_page": "597048",
+  "current_blurb": "This page discusses amino acids, the 20 building blocks of proteins with distinct classifications based on side chains: nonpolar, polar (uncharged), negatively charged, and positively charged. Humans can synthesize approximately half of these amino acids, while others are essential and must be acquired through diet. Additionally, most amino acids are chiral and predominantly found in the L-enantiomeric form in proteins, with glycine as the exception, being non-chiral."
+ },
+ {
+  "page": "597155",
+  "title": "10.2: Acid-Base Properties of Amino Acids",
+  "chapter_page": "597048",
+  "current_blurb": "This page discusses the dual functionality of amino acids as acids and bases, influenced by pH levels. It defines the isoelectric point (pI) where amino acids exist as zwitterions. Fluctuations in pH affect the charge of amino acids by altering hydrogen ion presence. The properties of their functional groups, typical of carboxylic acids and amines, are essential in peptide synthesis and are applicable in chemical tests, such as the ninhydrin test for identifying amino acids."
+ },
+ {
+  "page": "597156",
+  "title": "10.3: Reactions of Amino Acids",
+  "chapter_page": "597048",
+  "current_blurb": "This page discusses the dual functionality of amino acids as acids and bases due to their amino and carboxyl groups. At the isoelectric point (pI), amino acids predominantly exist as zwitterions. pI values differ among amino acids, with neutral ones ranging from 5.0 to 6.5, and basic or acidic ones having higher or lower pIs, respectively. The reactive functional groups of amino acids are essential for peptide and protein formation, which can be analyzed using techniques like the ninhydrin test."
+ },
+ {
+  "page": "597157",
+  "title": "10.4: Peptides",
+  "chapter_page": "597048",
+  "current_blurb": "This page explains that peptides are formed through peptide bonds between amino acids, releasing water in the process. The sequence of amino acids is critical for protein function, with even slight variations potentially causing diseases like sickle cell anemia. While \"peptide\" is a broader term, proteins or polypeptides typically include 50 or more amino acids, emphasizing the importance of the correct amino acid order for physiological activity."
+ },
+ {
+  "page": "597158",
+  "title": "10.5: Proteins",
+  "chapter_page": "597048",
+  "current_blurb": "This page explains that proteins are complex molecules made of amino acids, categorized as fibrous or globular, and structured in four levels: primary, secondary, tertiary, and quaternary. Stability arises from various interactions, including ionic and hydrogen bonds. Denaturation can disrupt protein structure and function due to heat, pH changes, or heavy metals, though some proteins can refold and regain functionality under suitable conditions."
+ },
+ {
+  "page": "597159",
+  "title": "10.6: Primary Structure of Proteins",
+  "chapter_page": "597048",
+  "current_blurb": "Peptide bond, disulfide bond, their nomenclature, and their characteristics, along with the primary structure of proteins and their importance, are described."
+ },
+ {
+  "page": "597160",
+  "title": "10.7: Secondary Structure of Proteins",
+  "chapter_page": "597048",
+  "current_blurb": "Secondary structures of proteins, including alpha-helix, beta-pleated sheets, random coils, and triple helix, are described."
+ },
+ {
+  "page": "597161",
+  "title": "10.8: Tertiary Structure of Proteins",
+  "chapter_page": "597048",
+  "current_blurb": "The tertiary structure of proteins and interaction, including disulfide bonds, salt bridges, coordinate covalent bonds, hydrogen bonding, and hydrophobic interaction, are described as responsible for forming and maintaining the tertiary structure of proteins."
+ },
+ {
+  "page": "597162",
+  "title": "10.9: Quaternary Structure of Proteins",
+  "chapter_page": "597048",
+  "current_blurb": "The quaternary structure of proteins and its need are described."
+ },
+ {
+  "page": "597163",
+  "title": "10.10: Protein Misfolding and Denaturation",
+  "chapter_page": "597048",
+  "current_blurb": "Misfolding of proteins, medical problems associated with the misfolding, and denaturation of proteins are described."
+ },
+ {
+  "page": "597164",
+  "title": "10.11: Chapter Guide - Amino Acids and Proteins",
+  "chapter_page": "597048",
+  "current_blurb": "Study guide for Chapter 10: objectives, key ideas, worked examples, clinical connections for nursing and dental hygiene, video lessons and Try It practice."
+ },
+ {
+  "page": "597165",
+  "title": "10.12: Practice Problems",
+  "chapter_page": "597048",
+  "current_blurb": ""
+ },
+ {
+  "page": "597240",
+  "title": "10.13: Practice Games",
+  "chapter_page": "597048",
+  "current_blurb": "[div.showprint answer-key] ## Answers"
+ },
+ {
+  "page": "597166",
+  "title": "11.1: Enzymes",
+  "chapter_page": "597049",
+  "current_blurb": "This page discusses enzymes as biological catalysts that accelerate chemical reactions at body temperature and physiological pH without undergoing changes. Highly specific to certain substrates, they play a key role in drug development like AIDS treatments targeting HIV enzymes. Enzymes are categorized into six groups based on their reactions, following a systematic naming system by the International Union of Biochemistry that includes a four-digit classification and an '-ase' suffix."
+ },
+ {
+  "page": "597167",
+  "title": "11.2: Enzyme Action",
+  "chapter_page": "597049",
+  "current_blurb": "This page discusses how enzymes bind substrates at their active sites to convert them into products via reversible interactions. It explains the induced-fit model, which describes the conformational change of enzymes during substrate binding for improved catalysis. Enzyme specificity varies; some target single substrates while others are selective for related molecules, influenced by the structure of their active sites."
+ },
+ {
+  "page": "597168",
+  "title": "11.3: Enzyme Activity",
+  "chapter_page": "597049",
+  "current_blurb": "This page discusses how enzymes enhance reaction rates in living organisms, affected by pH, temperature, and concentrations of substrates and enzymes. It notes that reaction rates rise with increasing substrate concentration until saturation, and with enzyme concentration when substrates are plentiful."
+ },
+ {
+  "page": "597169",
+  "title": "11.4: Enzyme Inhibition",
+  "chapter_page": "597049",
+  "current_blurb": "This page explains enzyme inhibition mechanisms, contrasting irreversible inhibitors, which form strong covalent bonds, with reversible inhibitors that utilize temporary interactions. It discusses competitive inhibitors like malonate and highlights penicillin's role in inhibiting bacterial growth by targeting enzymes essential for cell wall synthesis, alongside antibiotic resistance issues."
+ },
+ {
+  "page": "597170",
+  "title": "11.5: Enzyme Cofactors and Vitamins",
+  "chapter_page": "597049",
+  "current_blurb": "This page discusses vitamins as essential organic compounds for normal metabolism, categorized into fat-soluble (A, D, E, K) and water-soluble (B complex, C) types. Water-soluble vitamins often act as coenzymes, and their deficiency can lead to diseases. The roles of key vitamins include supporting vision, bone health, and providing antioxidant protection against free radicals, with vitamins C and E specifically noted for mitigating free radical damage to cells and membranes."
+ },
+ {
+  "page": "597171",
+  "title": "11.6: Enzyme Regulation: Allosteric Control and Feedback Inhibition",
+  "chapter_page": "597049",
+  "current_blurb": "This page explains how enzyme activity is regulated through allosteric control, where enzymes have distinct sites for substrate binding and regulatory molecules, and feedback control, where end products inhibit earlier enzymes to conserve resources. It highlights activators and inhibitors in allosteric regulation and uses the example of isoleucine synthesis in bacteria to illustrate feedback control. Both mechanisms are crucial for maintaining efficient cellular functions."
+ },
+ {
+  "page": "597172",
+  "title": "11.7: Enzyme Regulation: Covalent Modification and Genetic Control",
+  "chapter_page": "597049",
+  "current_blurb": "Fast control by phosphorylation (kinases and phosphatases), zymogen activation, and slow control by turning genes on and off (enzyme induction and repression)."
+ },
+ {
+  "page": "597173",
+  "title": "11.8: Chapter Guide - Enzymes and Vitamins",
+  "chapter_page": "597049",
+  "current_blurb": "Study guide for Chapter 11: objectives, key ideas, worked examples, clinical connections for nursing and dental hygiene, video lessons and Try It practice."
+ },
+ {
+  "page": "597174",
+  "title": "11.9: Practice Problems",
+  "chapter_page": "597049",
+  "current_blurb": ""
+ },
+ {
+  "page": "597241",
+  "title": "11.10: Practice Games",
+  "chapter_page": "597049",
+  "current_blurb": "[div.showprint answer-key] ## Answers"
+ },
+ {
+  "page": "597175",
+  "title": "12.1: Nucleotides",
+  "chapter_page": "597050",
+  "current_blurb": "This page explains nucleotides as the building blocks of nucleic acids, composed of phosphoric acid, a pentose sugar, and a nitrogenous base. It distinguishes between ribonucleotides (with ribose) and deoxyribonucleotides (with deoxyribose) and classifies nitrogen bases into pyrimidines and purines. Additionally, it highlights the functions of nucleotides in cell metabolism, where they are vital components of molecules like ADP and ATP and various coenzymes."
+ },
+ {
+  "page": "597176",
+  "title": "12.2: Nucleic Acid Structure",
+  "chapter_page": "597050",
+  "current_blurb": "This page discusses nucleic acids, including DNA and RNA, as essential biological polymers composed of nucleotides. DNA functions in genetic storage, featuring a double helix formed by base pairing (adenine with thymine, and guanine with cytosine). RNA translates genetic information to synthesize proteins. Nucleotide connections are established through phosphate and sugar groups, and DNA stability arises from hydrogen bonds between complementary bases."
+ },
+ {
+  "page": "597177",
+  "title": "12.3: DNA Replication",
+  "chapter_page": "597050",
+  "current_blurb": "This page discusses the synthesis of DNA and RNA and their roles in genetic information transfer, focusing on three processes: replication, transcription, and translation. DNA is replicated by base pairing with DNA polymerase, while RNA is synthesized from DNA through transcription using RNA polymerase."
+ },
+ {
+  "page": "597178",
+  "title": "12.4: Ribonucleic Acid (RNA) and Transcription",
+  "chapter_page": "597050",
+  "current_blurb": "RNAs involved in protein synthesis, i.e., mRNA, tRNA, rRNA, their basic structure feature and functions, along with the process of transcription, codon, and anticodons, are described."
+ },
+ {
+  "page": "597183",
+  "title": "12.5: Structure and Function of RNA",
+  "chapter_page": "597050",
+  "current_blurb": "How RNA differs from DNA and how messenger, transfer and ribosomal RNA cooperate to turn a gene into a protein."
+ },
+ {
+  "page": "597179",
+  "title": "12.6: Protein Synthesis and the Genetic Code",
+  "chapter_page": "597050",
+  "current_blurb": "This page explains the genetic code's role in encoding polypeptides, highlighting messenger RNA (mRNA) as the transcribed gene copy. Each amino acid is defined by a codon, a triplet of nucleotides. The genetic code is nearly universal and follows specific rules for codon usage. Protein synthesis involves mRNA, transfer RNA (tRNA), ribosomal RNA (rRNA), and various enzymes, with aminoacyl-tRNA synthetase linking amino acids to tRNA before they are added to the polypeptide chain during translation."
+ },
+ {
+  "page": "597180",
+  "title": "12.7: Mutations and Genetic Diseases",
+  "chapter_page": "597050",
+  "current_blurb": "This page explores genetic mutations' impacts on genetic diseases, highlighting common types and their effects, including conditions like PKU and Tay-Sachs. It discusses recombinant DNA technology for creating DNA libraries, where different bacterial colonies contain various DNA fragments. Researchers can screen these for desired genes for replication in host organisms, facilitating the production of crucial proteins and enhancing agricultural traits."
+ },
+ {
+  "page": "597181",
+  "title": "12.8: Viruses",
+  "chapter_page": "597050",
+  "current_blurb": "This page discusses viruses as microscopic entities classified into DNA or RNA types, detailing RNA virus replication and retroviruses' reverse transcription. It highlights treatments for HIV, such as AZT and Raltegravir, and the challenge of drug resistance, promoting combination therapies. Additionally, it mentions the role of genetics counselors in aiding families with genetic disorders, which requires a master's degree."
+ },
+ {
+  "page": "597182",
+  "title": "12.9: Genetic Engineering",
+  "chapter_page": "597050",
+  "current_blurb": "Recombinant DNA and PCR techniques and their applications in biomedical technologies are described."
+ },
+ {
+  "page": "597184",
+  "title": "12.10: Chapter Guide - Nucleic Acids and Protein Synthesis",
+  "chapter_page": "597050",
+  "current_blurb": "Study guide for Chapter 12: objectives, key ideas, worked examples, clinical connections for nursing and dental hygiene, video lessons and Try It practice."
+ },
+ {
+  "page": "597185",
+  "title": "12.11: Practice Problems",
+  "chapter_page": "597050",
+  "current_blurb": ""
+ },
+ {
+  "page": "597242",
+  "title": "12.12: Practice Games",
+  "chapter_page": "597050",
+  "current_blurb": "[div.showprint answer-key] ## Answers"
+ },
+ {
+  "page": "597188",
+  "title": "13.1: Basics of Metabolism",
+  "chapter_page": "597051",
+  "current_blurb": "Metabolism, its subclasses: catabolism, anabolism; stages of food catabolism, and some important compounds involved in food catabolism, including ATP/ADP, NAD⁺/NADH, FAD/FADH₂ pairs are described."
+ },
+ {
+  "page": "597189",
+  "title": "13.2: ATP: The Universal Energy Currency",
+  "chapter_page": "597051",
+  "current_blurb": "This page explains that adenosine triphosphate (ATP) is an essential energy-rich compound in living organisms, composed of adenine, ribose, and three phosphate groups. Hydrolysis of ATP releases around 7.4 kcal/mol of energy, powering biological processes like carbohydrate synthesis and muscle contractions. ATP acts as the primary energy currency of cells, though other high-energy compounds also play a role in metabolism."
+ },
+ {
+  "page": "597191",
+  "title": "13.3: Digestion (Stage I of Catabolism)",
+  "chapter_page": "597051",
+  "current_blurb": "This page outlines the digestion process of carbohydrates, proteins, and lipids, referred to as catabolism, occurring in three stages. It describes how these macromolecules are broken down into monomers: carbohydrates to sugars, proteins to amino acids, and fats to fatty acids and glycerol."
+ },
+ {
+  "page": "597192",
+  "title": "13.4: Stage II of Carbohydrate Catabolism",
+  "chapter_page": "597051",
+  "current_blurb": "This page explains glycolysis, a metabolic pathway converting glucose to pyruvate, yielding ATP and NADH. It has two phases: an ATP-consuming phase and an ATP-yielding phase, influenced by oxygen availability. The page also covers diabetes, distinguishing between Type 1 (autoimmune destruction of insulin cells) and Type 2 (insulin resistance), both needing blood sugar monitoring."
+ },
+ {
+  "page": "597193",
+  "title": "13.5: Glycolysis: The Oxidation of Glucose",
+  "chapter_page": "597051",
+  "current_blurb": "Glycolysis -the metabolic pathway of glucose oxidation and the fate of its end product pyruvate under aerobic and anaerobic conditions are described."
+ },
+ {
+  "page": "597194",
+  "title": "13.6: Other Sugars and the Pentose Phosphate Pathway",
+  "chapter_page": "597051",
+  "current_blurb": "How fructose, galactose and mannose feed into glycolysis, and the pentose phosphate pathway that makes NADPH and ribose."
+ },
+ {
+  "page": "597196",
+  "title": "13.7: Glycogen Metabolism: Glycogenesis and Glycogenolysis",
+  "chapter_page": "597051",
+  "current_blurb": "Building glycogen (glycogenesis) and taking it apart (glycogenolysis): enzymes, energy cost, the liver-muscle difference and hormonal control."
+ },
+ {
+  "page": "597197",
+  "title": "13.8: Gluconeogenesis: Glucose Synthesis from Noncarbohydrates",
+  "chapter_page": "597051",
+  "current_blurb": "Making glucose from lactate, glycerol and amino acids: the three bypass enzymes, the energy cost, reciprocal regulation and the Cori cycle."
+ },
+ {
+  "page": "597195",
+  "title": "13.9: Regulation of Glucose Metabolism and Metabolism During Stress",
+  "chapter_page": "597051",
+  "current_blurb": "Insulin, glucagon, epinephrine and cortisol; the fed-fasting cycle; stress hyperglycemia; and diabetes and hypoglycemia at the level of pathways."
+ },
+ {
+  "page": "597198",
+  "title": "13.10: Chapter Guide - Carbohydrate Metabolism",
+  "chapter_page": "597051",
+  "current_blurb": "Study guide for Chapter 13: objectives, key ideas, worked examples, clinical connections for nursing and dental hygiene, video lessons and Try It practice."
+ },
+ {
+  "page": "597199",
+  "title": "13.11: Practice Problems",
+  "chapter_page": "597051",
+  "current_blurb": ""
+ },
+ {
+  "page": "597243",
+  "title": "13.12: Practice Games",
+  "chapter_page": "597051",
+  "current_blurb": "[div.showprint answer-key] ## Answers"
+ },
+ {
+  "page": "597200",
+  "title": "14.1: Overview of Stage II of Catabolism",
+  "chapter_page": "597052",
+  "current_blurb": "This page discusses the significance of Acetyl-CoA in metabolism as an intermediary from the breakdown of carbohydrates, fats, and proteins. It highlights glycolysis as the primary pathway producing Acetyl-CoA aerobically, and explains how fats through beta-oxidation also contribute to its production. Additionally, it mentions the role of Thiolase in cleaving Acetyl-CoA to form Acyl-CoA, enabling entry into the TCA and ETC pathways for energy production."
+ },
+ {
+  "page": "597201",
+  "title": "14.2: Stage III of Catabolism",
+  "chapter_page": "597052",
+  "current_blurb": "This page explains the citric acid cycle (Krebs cycle) and the electron transport chain (ETC) within cellular respiration. The citric acid cycle oxidizes acetyl-CoA to produce ATP, NADH, and FADH₂, recycling oxaloacetate. The ETC reoxidizes NADH and FADH₂, creating a proton gradient necessary for ATP synthesis via ATP synthase. Each NADH can yield approximately 2.5–3 ATP, while FADH₂ yields 1.5–2 ATP, highlighting the efficient energy production in mitochondria from organic molecules."
+ },
+ {
+  "page": "597202",
+  "title": "14.3: Citric Acid Cycle",
+  "chapter_page": "597052",
+  "current_blurb": "The third stage of food catabolism, i.e., the citric acid cycle and its eight reactions are described."
+ },
+ {
+  "page": "597203",
+  "title": "14.4: Oxidative Phosphorylation",
+  "chapter_page": "597052",
+  "current_blurb": "Forth stage of food catabolism, i.e., i) electron transport chain through complexes I through IV, higher energy molecules involved in the process, including flavin mononucleotide, coenzyme Q, iron-sulfur clusters, and their redox chemistry, and ii) ATP synthesis mechanism in complex V, along with accounting for ATP yield, body heating by brown fat, and reactive oxygen species produced in the process are described."
+ },
+ {
+  "page": "597204",
+  "title": "14.5: Energy Output in Complete Glucose Catabolism",
+  "chapter_page": "597052",
+  "current_blurb": "Counting the 30-32 ATP from one glucose, including the malate-aspartate and glycerol-3-phosphate shuttles, and why anaerobic metabolism gives only 2."
+ },
+ {
+  "page": "597205",
+  "title": "14.6: Chapter Guide - Metabolism and Energy Production",
+  "chapter_page": "597052",
+  "current_blurb": "Study guide for Chapter 14: objectives, key ideas, worked examples, clinical connections for nursing and dental hygiene, video lessons and Try It practice."
+ },
+ {
+  "page": "597206",
+  "title": "14.7: Practice Problems",
+  "chapter_page": "597052",
+  "current_blurb": ""
+ },
+ {
+  "page": "597244",
+  "title": "14.8: Practice Games",
+  "chapter_page": "597052",
+  "current_blurb": "[div.showprint answer-key] ## Answers"
+ },
+ {
+  "page": "597211",
+  "title": "15.1: Digestion of Lipids and Lipoprotein Transport",
+  "chapter_page": "597053",
+  "current_blurb": "This page reviews the five lipoprotein classes critical for lipid transport in the bloodstream: chylomicrons, VLDLs, IDLs, LDLs, and HDLs. It explains their compositions, functions, and the distinction between \"good\" HDL and \"bad\" LDL cholesterol. The page underscores the importance of managing cholesterol levels and recommends omega-3 fatty acids for better LDL and HDL balance."
+ },
+ {
+  "page": "597212",
+  "title": "15.2: Storage and Mobilization of Triacylglycerols",
+  "chapter_page": "597053",
+  "current_blurb": "How adipose tissue stores fat after a meal and releases fatty acids and glycerol in fasting and stress, under the control of insulin, glucagon and epinephrine."
+ },
+ {
+  "page": "597207",
+  "title": "15.3: Fatty Acid Activation and Transport",
+  "chapter_page": "597053",
+  "current_blurb": "This page details fatty acid oxidation in the mitochondria, where fatty acids are converted into carbon dioxide, water, and energy through a series of reactions starting with the activation to fatty acyl-CoA and followed by β-oxidation. This process yields acetyl-CoA, which can either enter the citric acid cycle or be transformed into ketone bodies."
+ },
+ {
+  "page": "597209",
+  "title": "15.4: Oxidation of Fatty Acids",
+  "chapter_page": "597053",
+  "current_blurb": "Stage two of fat's catabolism, including beta-oxidation of fatty acids, ATP yield per fatty acid, ketogenesis causing ketosis or ketoacidosis, and catabolism of glycerol, are described."
+ },
+ {
+  "page": "597213",
+  "title": "15.5: Ketone Bodies and Ketoacidosis",
+  "chapter_page": "597053",
+  "current_blurb": "This page explains the structure and function of ketone bodies—acetoacetate, β-hydroxybutyrate, and acetone—produced in the liver from acetyl-CoA during fatty acid oxidation. During prolonged starvation or diabetes, increased fatty acid oxidation leads to elevated ketone levels and ketosis. This condition can cause acidosis, reducing blood pH and impairing hemoglobin function, resulting in health complications like lethargy and dehydration, which may necessitate urgent medical care."
+ },
+ {
+  "page": "597214",
+  "title": "15.6: Biosynthesis of Fatty Acids",
+  "chapter_page": "597053",
+  "current_blurb": "This page discusses the synthesis and breakdown of fatty acids, focusing on lipogenesis in the cytoplasm and endoplasmic reticulum. It explains the construction of fatty acids from acetyl-CoA, highlighting acetyl-CoA carboxylase as a critical regulatory enzyme. Additionally, the page covers elongation and desaturation processes in the endoplasmic reticulum, noting that certain essential fatty acids must be acquired from the diet due to human enzymatic limitations."
+ },
+ {
+  "page": "597215",
+  "title": "15.7: Digestion of Proteins",
+  "chapter_page": "597053",
+  "current_blurb": "This page explains protein digestion, starting in the stomach with gastric juice that contains HCl and pepsin, hydrolyzing about 10% of peptide bonds. HCl denatures proteins, and pepsin activates specific peptide linkages. The process continues in the small intestine with pancreatic enzymes activated by enteropeptidase, further breaking down peptides, while aminopeptidases finalize the digestion, releasing free amino acids for absorption into the bloodstream for protein synthesis."
+ },
+ {
+  "page": "597208",
+  "title": "15.8: Removing the Nitrogen: Transamination and Oxidative Deamination",
+  "chapter_page": "597053",
+  "current_blurb": "This page discusses the metabolism of excess amino acids in the liver, highlighting processes like transamination and oxidative deamination. The amino group's final acceptor is α-ketoglutarate, producing glutamate, which is further processed to release ammonium ions. Amino acids are categorized as glucogenic or ketogenic based on their metabolic pathways. Exercise physiologists utilize these metabolic principles to create exercise plans aimed at disease prevention."
+ },
+ {
+  "page": "597216",
+  "title": "15.9: The Urea Cycle",
+  "chapter_page": "597053",
+  "current_blurb": "This page explains the urea cycle, a vital biochemical process in mammals that transforms toxic ammonia from amino acid breakdown into urea for excretion, mainly in the liver. It outlines the five enzyme-catalyzed steps of the cycle, which take place in both mitochondria and the cytosol. The page highlights that high blood urea nitrogen (BUN) levels may signal kidney problems, and discusses the connection between uric acid, gout, and dietary effects on nitrogenous waste management."
+ },
+ {
+  "page": "597210",
+  "title": "15.10: Fates of the Amino Acid Carbon Skeletons",
+  "chapter_page": "597053",
+  "current_blurb": "Stage two of catabolism of proteins, i.e., catabolism of amino acids, including transamination, oxidative amination, and urea cycle that takes care of the N and processing of the carbon skeleton of the amino acid to intermediates that enter into citric acid cycle for energy production are described."
+ },
+ {
+  "page": "597217",
+  "title": "15.11: Biosynthesis of Nonessential Amino Acids",
+  "chapter_page": "597053",
+  "current_blurb": "This page discusses the synthesis of nonessential amino acids by humans, highlighting glutamate, glutamine, and proline as examples that share a common anabolic pathway. It emphasizes glutamine's role in ammonia detoxification and notes that other nonessential amino acids like alanine and aspartate arise from different metabolic pathways. Additionally, the page explains that essential amino acids, vital for metabolism, require complex synthesis processes typically carried out by microorganisms."
+ },
+ {
+  "page": "597218",
+  "title": "15.12: Chapter Guide - Metabolism of Lipids and Proteins",
+  "chapter_page": "597053",
+  "current_blurb": "Study guide for Chapter 15: objectives, key ideas, worked examples, clinical connections for nursing and dental hygiene, video lessons and Try It practice."
+ },
+ {
+  "page": "597219",
+  "title": "15.13: Practice Problems",
+  "chapter_page": "597053",
+  "current_blurb": ""
+ },
+ {
+  "page": "597245",
+  "title": "15.14: Practice Games",
+  "chapter_page": "597053",
+  "current_blurb": "[div.showprint answer-key] ## Answers"
+ }
+]

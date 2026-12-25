@@ -1,0 +1,142 @@
+{
+ "batch": "v-bank-metabolism-3-1",
+ "results": [
+  {
+   "id": "bank-metabolism-3-F001",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read tools/CONVENTIONS.md: \"Urea cycle: entry step + four steps; 'equivalent of 3 ATP' per urea\" is a settled decision. Read 15.9 (page 597216): \"The cost of one urea is the equivalent of 3 ATP: two at the carbamoyl phosphate step and one, split all the way to AMP, in step 2\", and the lecture note there already says \"some texts count the ATP → AMP split as two high-energy bonds and say 4\". 15.3 (page 597207) counts fatty acid activation as 2 ATP-equivalents. So the bank wording matches the book word for word, and the book itself explains the two ways of counting.",
+   "reason": "The reviewer is right that the two counts use \"equivalent\" differently, but \"the equivalent of 3 ATP\" is the author's recorded wording and the book flags the other count. Changing only the bank would make it disagree with 15.9.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-3-F002",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read tools/CONVENTIONS.md: \"Urea cycle: entry step + four steps; 'equivalent of 3 ATP' per urea\" is a settled decision. Read 15.9 (page 597216): \"The cost of one urea is the equivalent of 3 ATP: two at the carbamoyl phosphate step and one, split all the way to AMP, in step 2\", and the lecture note there already says \"some texts count the ATP → AMP split as two high-energy bonds and say 4\". 15.3 (page 597207) counts fatty acid activation as 2 ATP-equivalents. x[2] of fb-3B-2311 uses the book's phrase.",
+   "reason": "Same as F001: the phrase is the settled convention and matches 15.9.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-3-F006",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the five items and the Try It id lists in pages 597207 (15.3) and 597209 (15.4). The 15.3 list holds 2102, 2308, 2309 and 2374 (17 ids, 10 drawn). Both 15.4 lists hold 2043 and 2102. The stem of 2102 says activation is at the outer mitochondrial membrane and β-oxidation is in the matrix, which is the key of 2309 and of 2043.",
+   "reason": "Confirmed: one stem gives away the key of two others in the same set, and three items turn on one fact. Shortening a stem or thinning the set is the author's choice.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-3-F008",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the four items and the id list in page 597216 (15.9): it holds 2053, 2054, 2055 and 2315 (13 ids, 10 drawn). The stem of 2054 begins \"Urea is made in the liver\", which is the key of 2053. 2315 asks 2054 and 2055 again as two patients.",
+   "reason": "Confirmed. Trimming the 2054 stem or moving 2315 is a choice about the question set, so it is the author's.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-3-F009",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched 15.4 (page 597209) text for acetoacetate, hydroxybutyrate and acetone: none (only dihydroxyacetone). 15.4 says ketone body structures \"are taught in Section 15.5\". 15.5 (page 597213) names all three. So 15.5 is where the idea is first taught. But fb-3B-2047 is listed by id in the 15.4 page, in the frame titled \"β-Oxidation and ketone bodies\" (pages/live/597209.html), and also in 15.5 and 15.14.",
+   "reason": "The retag to 15.5 is correct, but the item is hand-listed in the 15.4 Try It frame, so the tag alone does not fix it. The author must decide whether to take it (and the other ketone-body items in that frame) out of the 15.4 list. Change the tag and the list together.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-3-F010",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the item. The sentence \"(Phenylalanine is both glucogenic and ketogenic.)\" comes after the question mark and no choice, hint or feedback line uses it. It is a true statement. Checked a side effect: the 15.10 frame picks items with a text filter (q=...glucogenic|ketogenic|alanine...); the item still matches after the cut because \"phenylalanine\" contains \"alanine\", so the cut does not change where the item is served. old occurs once in q and includes the leading space.",
+   "reason": "A stray sentence after the question that has nothing to do with the answer. Deleting it is the smallest fix and changes nothing else.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-3-F011",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched 15.10 (page 597210) for PKU, phenylketonuria and aspartame: no hits. 15.11 (page 597217) has 8, including the low-phenylalanine diet and the aspartame warning label. So 15.11 is where it is first taught. fb-3B-2059 is not listed by id in the 15.10 page; it is listed only in 15.12 (chapter guide) and 15.14 (practice games). sec is used only by the chmax chapter filter, and the chapter stays 15.",
+   "reason": "The tag is wrong and both conditions for a retag hold. One thing the caller should know: the 15.10 frame has no id list. It picks items by a text filter, and \"alanine\" in that filter matches \"phenylalanine\", so this PKU item is still served in 15.10 after the retag. Fixing that needs a change to the frame on page 597210, which is the author's.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-3-F013",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the item and 13.1 (page 597188): the book gives NAD+ as the oxidized form and oxidizing agent, and NADH as the reduced form. NADH, not NAD+, hands electrons to the chain. Checked the new stem: correct, and niacin is still the only right choice. The <sup>+</sup> tag is kept. old occurs once in q.",
+   "reason": "The stem credits the empty carrier with carrying the electrons. The new wording is correct and no longer than it needs to be.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-3-F014",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the item: c[0] and c[1] write B<sub>3</sub> and B<sub>2</sub>; x[1] writes B2 with no subscript. old occurs once in x[1]; the new tag is opened and closed.",
+   "reason": "Plain notation slip. Safe.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-3-F015",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted. The book text writes kcal/g 33 times and never uses a negative-exponent unit. But the bank uses that style throughout: \"kcal g⁻¹\" 14 times in metabolism.json alone and once in lipids.json, \"g mol⁻¹\" about 100 times across the bank, plus g L⁻¹ and kJ mol⁻¹. The reviewer thought only one other item had it.",
+   "reason": "The mismatch with the book is real, but it is a bank-wide notation, not a slip in one item. Changing this one stem would leave 13 others in the same file in the old style. The author should decide whether to convert the whole bank to kcal/g and g/mol.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-3-F016",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the item. Acetoacetate is a ketone body, so two wrong choices overlap. The item still has exactly one right answer. The proposed edit changes c[3] to pyruvate but leaves x[3], which would then explain ketone bodies under a choice that says pyruvate.",
+   "reason": "Overlapping distractors are a weakness, not an error; the key is sound. The edit as given would break the feedback line. Swapping a distractor is the author's choice if he wants it.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-3-F017",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the item. The hint names NAD+ as the oxidizing agent; the student must still turn that into NADH and pick the keto acid.",
+   "reason": "The hint is correct and still leaves a step. Hint strength is a style choice.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-3-F018",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read 15.5 (page 597213): \"a marked decrease in blood pH (below 7.3, and in severe cases below 7.0, from a normal value of 7.4)\" with the 2024 consensus report cited, and \"in DKA the blood pH falls below 7.3\". The bank says \"to 7.30 or lower\". I did not reopen the consensus report itself; this check is bank against book. old occurs once in w.",
+   "reason": "The bank and the book give the cut-off two different ways. The fix makes the bank match the book's sourced wording.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-3-F019",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the item. \"the H+ gradient and ATP synthesis stop\" is loose (a gradient is lost, it does not stop) but the meaning is plain, the choice is still the only right one, and w spells it out: pumping stops, the gradient collapses, ATP synthesis stops.",
+   "reason": "Wording preference in a choice that is clear and correctly keyed. Not a publication fix.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-3-F020",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted the name in the book text: \"glycerol-3-phosphate shuttle\" 28 times (14.5 heading included), \"glycerol-phosphate shuttle\" never. CONVENTIONS.md also uses glycerol-3-phosphate. The bank has each form once. old occurs once in w.",
+   "reason": "Use the book's name so a student can find it. One word, safe.",
+   "audio": false
+  }
+ ],
+ "new_findings": [],
+ "not_checked": []
+}

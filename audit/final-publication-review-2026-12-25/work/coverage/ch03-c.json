@@ -1,0 +1,15 @@
+{
+ "packet": "ch03-c",
+ "pages_reviewed": [
+  "597086"
+ ],
+ "images_viewed": 28,
+ "images_total": 28,
+ "assessment_items": 19,
+ "not_reviewed": [
+  "The 12-question Try It set is drawn from the question bank (93 matching items). I checked the filter and which sections the items come from, not the items themselves; they belong to the bank packets.",
+  "The three videos listed under Video Lessons are embedded in Sections 3.2 and 3.4, not on this page; I checked only that titles and running times match those pages."
+ ],
+ "limits": "I read the review text and raw HTML and viewed all 28 rasterized images (the print-only QR image was skipped as the brief says; the p-xylene image appears twice and was viewed once). I did not load the live page, so I could not test the Try It iframe, the details buttons, mobile layout or print layout. Link status comes from the audit's linkcheck.json (all links on this page returned 200); I did not open the DailyMed label. The FDA DEHP notice and the density of naphthalene were checked by web search. Cross-checks against Sections 3.1–3.8 and the chapter opener used their review texts, read in full.",
+ "summary": "The Chapter 3 guide is in good shape. Every worked example (5), case question (3) and exercise (7, 10 parts) was solved independently and every keyed answer is correct; all structures, names, formulas and reaction equations check out, and all 28 pictures match their text and alt text. No Critical or Major findings.\nTwo Moderate findings: (1) the Reactions at a Glance table claims to list every reaction students must write but leaves out elimination, which Example 4, Learning Objective 4 and the 3.10 problems all require; (2) the trans-fat bullet is unsourced and stops at food labeling, while 3.2 and the chapter opener say (with an FDA source) that partially hydrogenated oils were removed from the food supply.\nTwenty Minor findings. Five are small over-statements in the summary that the sections themselves word correctly: CnH2n with no limit (the same paragraph cites a diene and a cycloalkene), 'natural fatty acids are cis', 'all hydrocarbons float' (solid naphthalene sinks), benzene 'does not add H2' with no conditions, and 'pi electrons' (a term not taught).\nThe rest are editing and accessibility: repeated wording under Figure 3.9.1, uneven bold in Common Mistakes, a duplicated key term spelling, unlinked cross-references (Reaction Roadmap, Practice Games), bare-number link text, no row headers in the Key Terms table, a color-only instruction and two backwards link labels on the concept map, and no practice item for the boiling-point objective.\nThe summary, key terms and reactions agree with Sections 3.1–3.8 apart from the points above."
+}

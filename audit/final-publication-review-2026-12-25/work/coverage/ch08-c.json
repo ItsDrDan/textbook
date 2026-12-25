@@ -1,0 +1,18 @@
+{
+ "packet": "ch08-c",
+ "pages_reviewed": [
+  "597141",
+  "597142",
+  "597238"
+ ],
+ "images_viewed": 30,
+ "images_total": 30,
+ "assessment_items": 107,
+ "not_reviewed": [
+  "Questions inside the embedded Try It practice sets (practice.html iframes on all three pages) and the ADAPT homework set: these are question-bank items, not in the page text; left to the bank packets.",
+  "Content and behavior of the embedded games (Sweet Structures, Mirror Match, Sticky Molecules, Final Boss, Carbon Cosmos!, Trail Mixture!, Periodic Pursuit!): not played. I only confirmed in the local game source folders that the mode, planet and level names quoted on page 597238 exist and that planet=9 is Saccharon.",
+  "The two embedded YouTube videos on the Chapter Guide: not watched; captions not checked."
+ ],
+ "limits": "Page 597238: the 'Review Games' block (Carbon Cosmos!, Trail Mixture!, Periodic Pursuit! cards) is in the signed-out review text but not in the raw HTML snapshot pages/live/597238.html, so the two findings on that block have no old/new strings. The ADAPT numbers (50 of 86 questions, 100 points) could not be checked. Links were not re-tested by me. 30 image references were opened (24 distinct files; 6 answer figures repeat in the print answer key). Several fixes sit in answers that are stored twice (tap-to-open answer and print answer key); each copy has its own finding with its own unique old string. One notation finding (sucrose link, four places) is described without old/new.",
+ "summary": "All three pages were read in full; all 30 images opened; 107 items solved before reading the keys (17 on the Chapter Guide, 90 on Practice Problems). No wrong answer key and no wrong chemistry was found. Every Fischer and Haworth drawing, including the turned-over fructose ring in sucrose, the alpha(1->6) disaccharide and beta-L-glucose, is correct and matches its key.\nEach Chapter Guide summary statement was checked against Sections 8.1-8.7 (numbers for mutarotation, blood glucose, HbA1c, sweetness, glycogen branching, ABO sugars, critical pH): all agree.\nMajor (3): alt text on three QUESTION figures gives away answers: the sucrose figure in Guide Example 2 names the glucose and fructose rings; Problem 8.61 calls Sugar Y 'an aldohexose'; Problem 8.73 says 'glucose rings' and 'carbon 6'. Replacement alt text is supplied.\nModerate (3): Guide Case Question 8.2 says humans have no enzyme that breaks beta(1->4) bonds (lactase does, as the same page says; two copies); Cumulative Problem 8.6 states the answer to part (c) in its stem.\nMinor (16): amylopectin branch spacing 25 vs 25-30 in Section 8.7; mannuronic acid called 'the' building block of alginate; 'an ______ group' blank keyed 'hydroxyl'; untaught word 'enediol'; 'right-hand unit' with no figure; singular question with a two-part key (Cumulative 8.4); leftover 'Key Idea'; 'the slides say'; three spellings of the sucrose link; Exercise 7 rounding; two game-card notes on 597238 (Biomolecule Pursuit covers Chapters 9, 10, 12; 'Unit 9' label).\nAccessibility in content: heading levels are in order, the Key Terms table has column headers with scope, iframes have titles, link text is meaningful, shaded highlights are also described in captions and alt text. Book-wide pattern noted but not filed: every answer button is labeled just 'Answer' (90 on the problems page).\nEquity: person-first language is used ('a patient with diabetes'); no issues found on these pages.\nGeneral state: these pages are in good shape; the fixes are small text and alt-text edits."
+}

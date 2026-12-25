@@ -1,0 +1,378 @@
+{
+ "batch": "v-ch07-2",
+ "results": [
+  {
+   "id": "ch07-d-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Parsed the reaction tables in the live guides 597074, 597086, 597100, 597107 and 597119 and compared them with the 22 rows of the all-chapters table on 597132. The seven rows named are missing here. Each of the seven new rows matches its chapter guide row character for character (script comparison). Link targets checked: 597082 is 3.5, 597084 is 3.7, 597094 is 4.5, 597098 is 4.9, 597104 is 5.3. tools/reaction_tables.js shows why: the all-chapters table was built from an older row list, and the chapter guides gained rows later. Tag balance of the new text checked. The old string occurs once.",
+   "reason": "The table says 'All reactions in Chapters 2 to 7' but lacks seven reactions that the Chapter 3, 4 and 5 guides list as ones to write. The added rows are the book's own wording, in chapter order, so nothing new is claimed. The source file sections/reactions/roadmap_table.html needs the same rows or a rebuild will undo this.",
+   "audio": false
+  },
+  {
+   "id": "ch07-d-F002",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Viewed the live map and read its alt text. There is no arrow out of Amide, no X2 addition to an alkene, no acetal hydrolysis, and no benzene, polymer or thiol reaction. Sections 7.7 and the table on this page teach acid and base hydrolysis of amides.",
+   "reason": "The sentence 'Every organic reaction in Chapters 2 to 7' is not true of the map. The author must choose between redrawing the map (arrows from Amide back to the acid and to the carboxylate) and rewording the sentence. The reviewer's wording is accurate as a stopgap, but its last sentence ('The table under the map lists every reaction') is only true once ch07-d-F001 is applied, and 'To keep the map readable' speaks for the author.",
+   "audio": false
+  },
+  {
+   "id": "ch07-d-F003",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the rendered map. The line from Carboxylic acid to Amide ends under the '+ amine, heat' label and its arrowhead is hidden. The arrow from Amine to Amide has no label. The dashed return arrows sit partly under their labels. In the page source the image is figure > a > img with no fig-scroll wrapper, unlike the concept map. I did not measure the SVG coordinates or test a phone width myself.",
+   "reason": "This is a real drawing fault and needs the figure redrawn, so it is the author's job. The full-size link under the map already helps phone readers.",
+   "audio": false
+  },
+  {
+   "id": "ch07-d-F004",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read objective 4 and Exercise 2 on this page, Section 7.3 (water, HCl and carboxylic acid equations, and RNH3+Cl- + NaOH -> RNH2 + H2O + NaCl), and Practice Problems 7.30, 7.31 and 7.50. The water reaction is asked for; the NaOH reaction is asked about. I could not find the 'Practice 7.9(b)' the reviewer cites (Problem 7.9 is a true or false item on base hydrolysis). I also compared the Chapter 6 guide: its objective says to write the ionization of a carboxylic acid in water, yet its Reactions at a Glance table has no such row and no row for freeing an acid from its salt.",
+   "reason": "The gap is real, and the two row texts are chemically right. But these tables leave out the in-water equilibrium in Chapter 6 too, so this looks like a pattern, and adding rows changes the list of reactions students are told to write. New rows would also have no picture under 'Show a drawn example of each reaction', and the generator script would need the same rows. The author should decide whether these two belong in the table.",
+   "audio": false
+  },
+  {
+   "id": "ch07-d-F005",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same checks as ch07-d-F004. The four Chapter 7 rows in the all-chapters table are identical to the Reactions at a Glance rows.",
+   "reason": "Companion to ch07-d-F004 and it should follow the same decision. If the author adds the rows above, add the same rows here so the two tables match.",
+   "audio": false
+  },
+  {
+   "id": "ch07-d-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked articaine against a web search: its ester side group is hydrolyzed quickly by plasma and tissue esterases to articainic acid, and peer-reviewed sources (Oertel and others, Clin Pharmacokinet 1997; a regional anesthesia study) put most of the clearance there, not in the liver. Checked mepivacaine against the Carbocaine label text: 'The liver is the principal site of metabolism' and it 'is not detoxified by the circulating plasma esterases'. Mepivacaine is already named as an amide anesthetic in Sections 7.3 and 7.7, with the same bold i. Tags in the new text balance. The old string occurs once.",
+   "reason": "Articaine is an amide but it is the known exception to 'the link decides how they are metabolized'. Mepivacaine fits the sentence and is already in the chapter, so the one-word swap is safe. Section 7.7 still lists articaine among amides broken down mainly in the liver; see new_findings.",
+   "audio": false
+  },
+  {
+   "id": "ch07-d-F007",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the six objectives against the seven summary paragraphs and the key terms. No objective covers Sections 7.9 or 7.11, which have their own objectives on their pages.",
+   "reason": "Adding a learning objective is the author's decision (and may touch the course outline mapping). The author should decide whether the guide needs an objective for neurotransmitters and alkaloids.",
+   "audio": false
+  },
+  {
+   "id": "ch07-d-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 7.9: its Nursing box says fentanyl is a fully synthetic opioid, 'so strictly it is not an alkaloid'. Morphine, codeine and nicotine are all named as alkaloids in 7.9 and in Summary 5 on this page. The old string occurs once.",
+   "reason": "'Opioids are alkaloids' is too broad and disagrees with Section 7.9. Naming morphine and codeine is correct and minimal.",
+   "audio": false
+  },
+  {
+   "id": "ch07-d-F010",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the structures: pyrrole has one ring N, which is N-H. Imidazole has two ring N atoms, one of them N-H. So 'a five-membered aromatic ring with one N-H' fits both. Section 7.8 tells them apart by counting nitrogens. The key gives only pyrrole. The question text occurs once (the answer copies are not changed).",
+   "reason": "The stem has two defensible answers. Saying 'only one nitrogen, an N-H' leaves pyrrole as the only answer and keeps the key as it is.",
+   "audio": false
+  },
+  {
+   "id": "ch07-d-F011",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the page source: the sentence sits right above the h2 'Reaction Roadmap: Chapters 2 to 7' on the same page. The same sentence is on the five earlier guides, where it makes sense.",
+   "reason": "On this page the pointer sends the reader away from a map that is the next heading. The new wording is correct and small. Note that the sentence comes from tools/reaction_tables.js, so a rebuild would bring the old wording back.",
+   "audio": false
+  },
+  {
+   "id": "ch07-d-F014",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "The list has one item, so the plural wording is a mismatch. But the reviewer's evidence is wrong: the chapter has two embedded videos, not one. Section 7.3 (597123) embeds 'Conjugate Acid-Base Pairs Examples Explained' (17:15, youtube embed T8Uxtqoi1-8) and Section 7.7 embeds the amide hydrolysis video. I also compared every chapter guide list with the embeds in its sections: Chapters 5, 6, 8, 9 and 10 also list fewer videos than are embedded.",
+   "reason": "The proposed text 'One video walkthrough goes with this chapter' would be untrue, because Section 7.3 has a video too. The author should choose: add the 7.3 video to this list (then the plural wording is right), or keep the short list and reword to the singular without saying 'one'.",
+   "audio": false
+  },
+  {
+   "id": "ch07-d-F015",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched the eleven section pages for worked example boxes. Found them in 7.1, 7.3, 7.4, 7.5, 7.6, 7.7 (Example 7.7.1) and 7.11 (three examples). None in 7.2, 7.8, 7.9 or 7.10.",
+   "reason": "The list leaves out two sections that do have worked examples. The new list is accurate.",
+   "audio": false
+  },
+  {
+   "id": "ch07-d-F016",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the concept map picture. The last detail box reads 'acid: acid + NH4+ salt' and 'base: carboxylate + amine'. The alt text drops the colons and reads 'acid acid + NH4+ salt'. The old string occurs once (the aria-label is cut off before this point).",
+   "reason": "The alt text is garbled for a screen reader. The new text gives what the picture shows, and 'carboxylic acid' is the right reading of the second 'acid'.",
+   "audio": false
+  },
+  {
+   "id": "ch07-d-F017",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened ex4a-num.svg as rendered: chain numbered 1 to 5 starting at the CHO carbon, the CHO group shaded, NH2 on C4, label '(a) 4-aminopentanal'. The caption says the shaded group is the one that gives the name its ending.",
+   "reason": "The old alt text can be read as C5 and leaves out the numbering and shading that the caption refers to. The new text matches the picture and the alt texts for (b) and (c). It is in the solution, so it gives nothing away.",
+   "audio": false
+  },
+  {
+   "id": "ch07-d-F019",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the concept map. The detail boxes in the bottom row have a pale purple fill. The heading boxes above them are white. The center box 'Organic nitrogen' is purple too, so 'the purple boxes' is also inexact.",
+   "reason": "The instruction relies on color alone. The new wording adds position and is true for this map. The same sentence is on every chapter guide and other batches propose slightly different wordings (most often 'Cover the bottom row of boxes (shaded purple)'), so the editor should pick one wording for all chapters.",
+   "audio": false
+  },
+  {
+   "id": "ch07-d-F020",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 7.9: it writes R3N + H3O+ + Cl- -> [R3NH+]Cl- + H2O, with water as a product. Section 7.3 and this guide write RNH2 + HCl -> RNH3+Cl- with no water. Both are balanced. Tags in the new text balance.",
+   "reason": "The guide calls water as a product a mistake, yet the book's own equation in 7.9 shows water. The added clause is correct, short, and removes the clash without changing what is taught.",
+   "audio": false
+  },
+  {
+   "id": "ch07-e-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted choice C, CH3CH2CONHCH2CH2CH3, by hand and with RDKit (CCC(=O)NCCC): three carbons on the carbonyl side, three on the nitrogen side. Choices A and B both have a four-carbon acyl group, so D is the right key. In HCl the nitrogen part of C leaves as propylammonium chloride, as the same answer already says.",
+   "reason": "There is no four-carbon piece in C, so the last sentence contradicts the structure. The new sentence is correct and the key does not change. The print copy is covered by ch07-e-F002.",
+   "audio": false
+  },
+  {
+   "id": "ch07-e-F002",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as ch07-e-F001. This old string ends in </div></div> and occurs once (the print answer key copy).",
+   "reason": "Print copy of the same wrong sentence. Apply together with ch07-e-F001 so the two copies match.",
+   "audio": false
+  },
+  {
+   "id": "ch07-e-F003",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked (CH3)3CCONH2 by hand and with RDKit: the central carbon has four carbon neighbors and no H. The book's own definition (Section 2.4 and the Chapter 2 key terms) is 'tertiary carbon: bonded to three other carbon atoms' and quaternary for four. Key B is correct. The page already writes tert-butyl with an italic tert in three other places, and Section 2.5 teaches the tert-butyl group.",
+   "reason": "'Tertiary carbon' is wrong by the book's own rule: the carbon is quaternary. 'tert-butyl group' is right and keeps the point of the distractor. The print copy is covered by ch07-e-F004.",
+   "audio": false
+  },
+  {
+   "id": "ch07-e-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as ch07-e-F003. This old string ends in </div></div> and occurs once.",
+   "reason": "Print copy of the same sentence. Apply together with ch07-e-F003.",
+   "audio": false
+  },
+  {
+   "id": "ch07-e-F005",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": false,
+   "severity": "Minor",
+   "check": "Read Section 7.11 ('Acetylcholine: a quaternary ammonium ester'; 'a quaternary ammonium ion, so acetylcholine is always charged') and Problem 7.10, which keys quaternary ammonium ion as its own class. But objective 1 of the guide says 'Classify amines as primary, secondary, tertiary, or quaternary ammonium', and Summary 6 lists acetylcholine in the sentence that begins 'Most are amines'.",
+   "reason": "Strictly, acetylcholine is not an amine. But the book itself groups quaternary ammonium with the amine classes, and many texts list acetylcholine with the amine neurotransmitters, so the present key can be defended. Which answers to accept is the author's call. The reviewer's note would be a fair fix if the author wants to exclude it.",
+   "audio": false
+  },
+  {
+   "id": "ch07-e-F006",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": false,
+   "severity": "Minor",
+   "check": "Same check as ch07-e-F005. Print answer key copy.",
+   "reason": "Same decision as ch07-e-F005. If the author changes one copy, change both.",
+   "audio": false
+  },
+  {
+   "id": "ch07-e-F007",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Web search confirms benzocaine hydrochloride is a real catalogued compound (CAS 23239-88-5, ethyl 4-aminobenzoate hydrochloride, several suppliers). So 'cannot be made into' a salt is too strong. The conclusion (topical use only, aromatic amine is a very weak base) agrees with the Chapter 7 opening page.",
+   "reason": "The problem is real but small. The reviewer's text adds a new claim ('to stay protonated at a pH that is safe to inject') that the book does not teach and that would need a source. My text makes only the change the reviewer's own fix line asks for: 'cannot be made into a' becomes 'does not form a useful'.",
+   "new": [
+    "so benzocaine does not form a useful water-soluble ammonium salt (its aromatic amine is far too weak a base). That is why it is used only topically, in gels and sprays.</div></details>"
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch07-e-F008",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as ch07-e-F007. Print answer key copy; old string occurs once.",
+   "reason": "Same change as ch07-e-F007 so the two copies match.",
+   "new": [
+    "so benzocaine does not form a useful water-soluble ammonium salt (its aromatic amine is far too weak a base). That is why it is used only topically, in gels and sprays.</div></div>"
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch07-e-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Web search of FDA label text (DailyMed albuterol sulfate HFA labels; Proventil HFA insert): the inhaler 'contains a microcrystalline suspension of albuterol sulfate in propellant HFA-134a'. So the rescue inhaler holds a suspension, not a solution. The nebulizer product is a water solution of albuterol sulfate. The answer to (b) talks about 'a stable, accurately measured solution', which fits the nebulizer.",
+   "reason": "'The inhaler solution' is not accurate for a rescue inhaler. The new stem is true for both products and the answer still fits. The stem occurs once.",
+   "audio": false
+  },
+  {
+   "id": "ch07-e-F010",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Web search on sunscreen history (PubMed 11744395 'The historical aspects of sunscreens'; Smithsonian Ocean page): the first commercial chemical sunscreen was sold in 1928 with benzyl salicylate and benzyl cinnamate. PABA dates from 1942 to 1943 and was widely used later. I found dates of 1942 and 1943 in different sources, which does not affect the fix.",
+   "reason": "PABA was not the original sunscreen. 'One of the first widely used sunscreen ingredients' is accurate and keeps the point of the sentence.",
+   "audio": false
+  },
+  {
+   "id": "ch07-e-F011",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched every Chapter 11 page text for sulfa, sulfonamide, PABA and aminobenzoic: no match. Section 11.4 (597169, Enzyme Inhibition) teaches competitive inhibition. Sulfa drugs compete with PABA for the bacterial enzyme, so 'competitive inhibition' is the right idea.",
+   "reason": "The pointer to Chapter 11 leads to nothing about sulfa drugs. Naming the idea and Section 11.4 gives the student something to find. The print copy is covered by ch07-e-F012.",
+   "audio": false
+  },
+  {
+   "id": "ch07-e-F012",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as ch07-e-F011. Print answer key copy; old string occurs once.",
+   "reason": "Apply together with ch07-e-F011.",
+   "audio": false
+  },
+  {
+   "id": "ch07-e-F013",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Checked the pharmacology from my own knowledge: most acetaminophen is conjugated at the phenol; a small share is oxidized by liver enzymes to a quinone imine, in which the phenol oxygen becomes a C=O; that product causes the liver damage in overdose. The sentence just before already says the drug is 'mostly cleared by attaching glucuronic acid or sulfate'.",
+   "reason": "The existing sentence is a fair simplification at this level and is not wrong: the phenol is part of what is oxidized, the page already says most of the drug goes the other way, and the overdose point is right. The reviewer's wording is also accurate, so the author may prefer it, but this is not a needed fix.",
+   "audio": false
+  },
+  {
+   "id": "ch07-e-F014",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Same check as ch07-e-F013. Print answer key copy.",
+   "reason": "Same as ch07-e-F013. If the author does choose the new wording, change both copies.",
+   "audio": false
+  },
+  {
+   "id": "ch07-e-F015",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the answers to Problems 7.51(a), 7.53(b) and 7.68(a) on this page: each names dispersion with dipole-dipole. CONVENTIONS.md: intermolecular forces are dispersion, dipole-dipole and hydrogen bonding. Summary 2 of the guide says dispersion forces are in every amine.",
+   "reason": "'Dipole-dipole only' leaves out dispersion forces, which every molecule has and which the book lists everywhere else. The fix is two words and does not change the ranking. The print copy is covered by ch07-e-F016.",
+   "audio": false
+  },
+  {
+   "id": "ch07-e-F016",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as ch07-e-F015. Print answer key copy; old string occurs once.",
+   "reason": "Apply together with ch07-e-F015.",
+   "audio": false
+  },
+  {
+   "id": "ch07-e-F017",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 7.6: the general equation in the page source is written 'RCOOH + H2NR' &rarr;(heat) RCONHR' + H2O', and the text says heat is needed to get past the salt. Problem 7.29 keys the salt for the same kind of mixture with no heat. Problems 7.32 to 7.35 say '(heat)'. The Reactions at a Glance row says 'with heat'.",
+   "reason": "Without heat the model answer looks the same as the salt-forming mixture in 7.29 but gives a different product. Writing heat on the arrow uses the exact style of Section 7.6. The print copy is covered by ch07-e-F018.",
+   "audio": false
+  },
+  {
+   "id": "ch07-e-F018",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as ch07-e-F017. Print answer key copy; old string occurs once.",
+   "reason": "Apply together with ch07-e-F017.",
+   "audio": false
+  },
+  {
+   "id": "ch07-e-F020",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the stem and the four choices: methylamine, dimethylamine, trimethylamine, ammonia. Ammonia is not an amine. Key C (trimethylamine, no N-H) is the only correct answer either way.",
+   "reason": "The stem calls all four choices amines, and one is not. 'Compound' is correct for all four and does not change the answer.",
+   "audio": false
+  },
+  {
+   "id": "ch07-e-F021",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the table: each cell in the second column is a whole condensed structure, not a link. The benzocaine row, H2N-C6H4-C(=O)-O-CH2CH3, has no amine side chain, and part (d) is about that. The table is not repeated in the answer key.",
+   "reason": "The header does not describe what the column holds and is wrong for benzocaine. The new header is accurate for all three rows and does not give away part (a).",
+   "audio": false
+  },
+  {
+   "id": "ch07-e-F022",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the page source: <p class=\"boxtitle\">Cumulative Problem 7.1 <span>(Chapters 1, 4 and 7)</span></p>. The chapters are on the same line as the number, not under it.",
+   "reason": "A one-word fix that makes the sentence match the page. The same sentence is on 14 pages and other batches propose 'after' or 'beside', so the editor should use one word for all of them.",
+   "audio": false
+  },
+  {
+   "id": "ch07-e-F024",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read 597237: the line reads 'New modes: Rank It ...' with one mode listed. The same label is on six Practice Games pages, and other batches propose 'More modes:' or 'Also try:'.",
+   "reason": "'New' will age and here the plural names one mode, but nothing is wrong for a reader today. The label is a wording choice for all six pages, so the author should pick one.",
+   "audio": false
+  }
+ ],
+ "new_findings": [
+  {
+   "id": "v-ch07-2-N001",
+   "page": "597127",
+   "section": "7.7",
+   "where": "Clinical Connection: Dental Hygiene box, last sentence",
+   "severity": "Moderate",
+   "category": "SCIENCE",
+   "author_call": true,
+   "issue": "The box lists articaine with the amide anesthetics and then says amides are broken down 'mainly by enzymes in the liver'. Articaine is the exception: it also has an ester group and is broken down mostly by esterases in the blood and tissues. The first reviewer of 7.12 left this as a note for the 7.7 reviewer, and no finding in batch v-ch07-1 covers it.",
+   "evidence": "Oertel R, Rahn R, Kirch W, Clinical pharmacokinetics of articaine, Clin Pharmacokinet 1997 (https://rd.springer.com/content/pdf/10.2165%2F00003088-199733060-00002.pdf); https://pmc.ncbi.nlm.nih.gov/articles/PMC2042809 ; https://en.wikipedia.org/wiki/Articaine . Found by web search; I read the search summaries, not the full papers.",
+   "fix": "Author's call (clinical wording, and Section 7.7 has read-aloud audio that would need re-recording). Smallest fix: add one sentence after the liver sentence.",
+   "edits": [
+    {
+     "file": "pages/live/597127.html",
+     "old": "Amides are broken down more slowly, mainly by enzymes in the liver, so liver disease matters in the health history.</p>",
+     "new": "Amides are broken down more slowly, mainly by enzymes in the liver, so liver disease matters in the health history. Articaine is the exception: it also has an ester group, so most of it is broken down by esterases in the blood and tissues.</p>"
+    }
+   ],
+   "audio": true
+  }
+ ],
+ "not_checked": []
+}

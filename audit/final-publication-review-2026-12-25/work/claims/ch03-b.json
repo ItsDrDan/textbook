@@ -1,0 +1,218 @@
+[
+ {
+  "page": "597083",
+  "section": "3.6",
+  "kind": "claim",
+  "text": "Acetylene is used in oxyacetylene torches; most acetylene is converted to intermediates for vinyl and acrylic plastics, fibers and resins.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "From the adapted Ball text. Reasonable; no citation on the page."
+ },
+ {
+  "page": "597083",
+  "section": "3.6",
+  "kind": "credit",
+  "text": "Figure 3.6.1 ball-and-spring model of acetylene",
+  "source_given": "Caption: 'Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0.'",
+  "status": "credit complete",
+  "note": "Title, authors and license in the caption; the source link is in the 'Adapted from' note on the same page."
+ },
+ {
+  "page": "597083",
+  "section": "3.6",
+  "kind": "credit",
+  "text": "Section text adapted from Ball, Hill and Scott 13.6",
+  "source_given": "Adapted from 13.6: Alkynes (LibreTexts link), CC BY-NC-SA 3.0; page licensed CC BY-NC-SA 4.0; bottom line says original material incl. Lecture Connection is CC BY 4.0",
+  "status": "credit complete",
+  "note": "Two license statements on one page (page BY-NC-SA 4.0; author's own parts BY 4.0). Coherent, but an OER librarian should confirm the wording book-wide."
+ },
+ {
+  "page": "597084",
+  "section": "3.7",
+  "kind": "claim",
+  "text": "Benzene boils at 80 °C and freezes at 5.5 °C.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard reference values (80.1 °C, 5.5 °C); correct."
+ },
+ {
+  "page": "597084",
+  "section": "3.7",
+  "kind": "claim",
+  "text": "Benzene is the aromatic hydrocarbon produced in the largest volume.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": ""
+ },
+ {
+  "page": "597084",
+  "section": "3.7",
+  "kind": "claim",
+  "text": "Benzene was formerly used to decaffeinate coffee and in paint strippers, rubber cements and spot removers; removed from many products in the 1950s, others until the 1970s when it was associated with leukemia deaths.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "History from the adapted Ball text; no citation."
+ },
+ {
+  "page": "597084",
+  "section": "3.7",
+  "kind": "claim",
+  "text": "Benzene is used as a solvent for cleaning printing equipment and in shoe-sole adhesives (present tense).",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Dated specifics. ATSDR ToxFAQs supports 'used in industry as a solvent' only in general; see finding."
+ },
+ {
+  "page": "597084",
+  "section": "3.7",
+  "kind": "claim",
+  "text": "Benzene's use as an additive in gasoline is now limited because it is a known carcinogen.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Consistent with EPA limits on benzene in gasoline; no citation."
+ },
+ {
+  "page": "597084",
+  "section": "3.7",
+  "kind": "claim",
+  "text": "To Your Health: high concentrations can cause nausea and death from respiratory or heart failure; repeated exposure damages bone marrow (aplastic anemia); long-term exposure can cause leukemia; benzene is a known human carcinogen.",
+  "source_given": "Source: ATSDR, ToxFAQs: Benzene, https://wwwn.cdc.gov/TSP/ToxFAQs/ToxFAQsDetails.aspx?faqid=38&toxid=14",
+  "status": "sourced",
+  "note": "Link returns 200. Page as fetched supports the blood/bone-marrow, anemia, leukemia and carcinogen statements. The acute 'death due to respiratory or heart failure' wording comes from the Ball text and was not found on the current ToxFAQs page."
+ },
+ {
+  "page": "597084",
+  "section": "3.7",
+  "kind": "claim",
+  "text": "In the Lab: bromine and KMnO4 test observations (color changes, brown MnO2 within 60 seconds, sooty flame for aromatics).",
+  "source_given": "Lab manual: Experiment 3 - Hydrocarbons (PDF), https://itsdrdan.github.io/chem3b-lab-manual/pdf/experiments/Exp03_Hydrocarbons.pdf",
+  "status": "sourced",
+  "note": "Link returns 200. Lab manual text itself was not opened."
+ },
+ {
+  "page": "597084",
+  "section": "3.7",
+  "kind": "credit",
+  "text": "Section text and two uncaptioned structure images (benzene.jpg, circle.jpg) adapted from Ball, Hill and Scott 13.7",
+  "source_given": "Adapted from 13.7: Aromatic Compounds- Benzene (LibreTexts link), CC BY-NC-SA 3.0; page CC BY-NC-SA 4.0",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597084",
+  "section": "3.7",
+  "kind": "credit",
+  "text": "Figures 3.7.1 to 3.7.3 and Example 1 figures (author's own)",
+  "source_given": "Page bottom: 'Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.'",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597085",
+  "section": "3.8",
+  "kind": "claim",
+  "text": "Table 3.8.1 typical uses (e.g., nitrobenzene 'in soaps and shoe polish'; benzoic acid 'curing of tobacco'; bromobenzene 'motor oil additive').",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "From the adapted Ball text; several uses are historical. No citation."
+ },
+ {
+  "page": "597085",
+  "section": "3.8",
+  "kind": "claim",
+  "text": "Naphthalene is used in mothballs; anthracene in dye manufacture; all three PAHs are obtained from coal tar.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct general chemistry; no citation."
+ },
+ {
+  "page": "597085",
+  "section": "3.8",
+  "kind": "claim",
+  "text": "Coal-tar workers and 'tar cancer'; benzo[a]pyrene in coal tar, cigarette smoke, exhaust and charcoal-broiled steaks; EPA classifies benzo[a]pyrene as carcinogenic to humans.",
+  "source_given": "Source: U.S. EPA, IRIS: Benzo[a]pyrene, 2017, https://iris.epa.gov/ChemicalLanding/&substance_nmbr=136",
+  "status": "sourced",
+  "note": "Link returns 200."
+ },
+ {
+  "page": "597085",
+  "section": "3.8",
+  "kind": "claim",
+  "text": "Plants can synthesize the benzene ring from CO2, water and inorganic materials; animals cannot synthesize it.",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Overstated for animals (aromatase makes the benzene ring of estrogens); see finding."
+ },
+ {
+  "page": "597085",
+  "section": "3.8",
+  "kind": "claim",
+  "text": "Phenylalanine and tryptophan are essential; tyrosine is made from phenylalanine; vitamins K, B2 and B9 contain a benzene ring.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Checked from the structures; correct."
+ },
+ {
+  "page": "597085",
+  "section": "3.8",
+  "kind": "claim",
+  "text": "Liver oxidation of benzo[a]pyrene gives intermediates that react with DNA; sources are wood smoke, diesel exhaust, charred meat and tobacco smoke.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (diol epoxide pathway); no citation in the Lecture Connection, though the IRIS source above covers it."
+ },
+ {
+  "page": "597085",
+  "section": "3.8",
+  "kind": "claim",
+  "text": "Smokers have a much higher rate of oral squamous cell carcinoma.",
+  "source_given": "Source: National Cancer Institute, Oral Cavity Cancer Prevention, https://www.cancer.gov/types/head-and-neck/patient/oral-prevention-pdq",
+  "status": "sourced",
+  "note": "Link returns 200. Causal wording 'That is why' ties it to PAHs alone; see finding."
+ },
+ {
+  "page": "597085",
+  "section": "3.8",
+  "kind": "claim",
+  "text": "Smokers have a much higher rate of periodontitis.",
+  "source_given": "Source: CDC, Smoking, Gum Disease, and Tooth Loss, https://www.cdc.gov/tobacco/campaign/tips/diseases/periodontal-gum-disease.html",
+  "status": "sourced",
+  "note": "Link returned 403 to an automated request (CDC blocks scripts), so it was not confirmed live. The page attributes gum disease to smoking, not to PAHs."
+ },
+ {
+  "page": "597085",
+  "section": "3.8",
+  "kind": "claim",
+  "text": "Smoking narrows gingival blood vessels, so bleeding that signals gum disease may be hidden.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Clinical statement with no citation; consistent with the periodontal literature. Add a source or fold under the CDC citation if that page supports it."
+ },
+ {
+  "page": "597085",
+  "section": "3.8",
+  "kind": "claim",
+  "text": "Benzocaine is a para-disubstituted benzene (ester on C1, NH2 on C4); sealants and composites are methacrylate (Bis-GMA) resins; denture bases and retainers are PMMA.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Structures and materials are correct; no citation."
+ },
+ {
+  "page": "597085",
+  "section": "3.8",
+  "kind": "credit",
+  "text": "Figures 3.8.1 and 3.8.2 (Ball, Hill and Scott)",
+  "source_given": "Captions: 'Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0.'",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597085",
+  "section": "3.8",
+  "kind": "credit",
+  "text": "Section text, uncaptioned structure images and Table 3.8.2 drug images adapted from Ball, Hill and Scott 13.8",
+  "source_given": "Adapted from 13.8 (LibreTexts link), CC BY-NC-SA 3.0; page CC BY-NC-SA 4.0; 'Lecture Connection by Daniel Kwasniewski, Fresno City College, CC BY 4.0; the section text above keeps its own license and attribution.'",
+  "status": "credit complete",
+  "note": ""
+ }
+]

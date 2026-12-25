@@ -1,0 +1,18 @@
+{
+ "packet": "ch05-c",
+ "pages_reviewed": [
+  "597107",
+  "597108",
+  "597235"
+ ],
+ "images_viewed": 74,
+ "images_total": 74,
+ "assessment_items": 99,
+ "not_reviewed": [
+  "Questions served inside the four Try It frames (5.6, 5.7 and two on 5.8): they are drawn at random from the question bank or made by the game engine; only the frame URLs and print short links were checked.",
+  "Play-through of the seven games on 5.8: only the URLs (HTTP 200) and the mode and level names in the game source were checked.",
+  "The ADAPT homework set described at the top of 5.7 (50 of 93 questions, 100 points): not reachable from the page."
+ ],
+ "limits": "The 74 image references are 52 different picture files; every file was opened and looked at (repeats were viewed once). The local raw file pages/live/597235.html is out of date: it lacks the 'Review Games' section that the live page and the review text have, so no old/new strings could be given for that section (it needed none). Chapter Guide statements were checked against Sections 5.1 to 5.5 by searching the section review texts for each claim, not by a full re-review of those sections. Solubility values for 2-pentanol, 2-pentanone, 1-butanol and butanal disagree between sources; the two solubility findings are marked medium confidence. Cross-references to later chapters (galactosemia in Chapters 8 and 13, ketone bodies in Chapter 15, the Reaction Roadmap in Chapter 7) were confirmed only by word search of those chapters' review texts.",
+ "summary": "39 finding entries for 34 separate issues (5 entries are the print-answer-key copy of an inline-answer fix): 1 Major, 6 Moderate (8 entries), 27 Minor (30 entries); no Critical. Every worked example, exercise, case question, the 73 practice problems and 6 cumulative problems were solved independently; no answer key is wrong, and all structures, Fischer projections and reaction pictures are chemically correct. Major: the alt text of the Problem 5.59 question picture calls C2 and C3 'a chiral carbon', giving away part (a). Moderate: the Chapter Guide never mentions the iodoform test although three problems use it; Problem 5.55 needs the untaught fact that ethanal is iodoform-positive; Problem 5.22's answer leads with the untaught name acetophenone; Problem 5.56(b) claims a solubility order the data do not support; Problem 5.60 presents discontinued Clinitest tablets as current practice; Example 6's question alt text numbers the chain. Chapter Guide summary statements agree with Sections 5.1 to 5.5 except three small points (menthol 'only one hand cools', 'OH on C4 or C5' without the C1 qualifier, one of six videos missing from the list). Accessibility is good overall: heading order is clean, links are descriptive, tables have captions; one table lacks scope on its header cells. All links, short links and game mode names on 5.8 were verified against the live game files; one set name does not match the game's menu. These three pages are close to release quality once the Major and Moderate items are fixed."
+}

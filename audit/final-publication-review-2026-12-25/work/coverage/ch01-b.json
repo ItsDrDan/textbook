@@ -1,0 +1,18 @@
+{
+ "packet": "ch01-b",
+ "pages_reviewed": [
+  "597058",
+  "597059"
+ ],
+ "images_viewed": 53,
+ "images_total": 53,
+ "assessment_items": 42,
+ "not_reviewed": [
+  "The two embedded YouTube videos on 597058 (content, timestamps, caption quality): not watched.",
+  "The read-aloud recordings for Sections 1.5 and 1.6: not listened to (the listen.html links return HTTP 200).",
+  "The Lewis Structure Studio 'Hands-on Lab' embed and the linked Polarity Lab, the virtual lab (e01) and the lab manual PDFs: links return HTTP 200, content not reviewed.",
+  "The Try It widget as rendered: the 10 items were solved from the bank JSON (bank/structure.json, bank/properties.json), not in the live player."
+ ],
+ "limits": "Reviewed from the review text, the raw HTML and the image PNGs; the live LibreTexts page was not opened, so platform rendering (answer toggles for the <dl> answers, print layout, mobile layout, glossary pop-ups) is untested. Print: only Exercise 1.5.2 is in the page-end answer key; Exercises 1.5.1, 1.5.3 and 1.6.1 keep their answers in <dl> lists and I could not check how those print. The original source of third-party Figures 1.5.3 and 1.5.4 could not be confirmed. The January 2026 release month of the Dietary Guidelines was not confirmed from the pages read (all numeric claims were). 53 image markers = 51 different image files (two repeat); every file was opened, and Figure 1.5.4, Figure 1.6.6 and Figure 1.6.7 were also checked at higher zoom.",
+ "summary": "No Critical or Major findings. All 42 assessed items have correct keys (molecular masses, shapes, polarity, functional groups, 10 Try It items); every structure and dipole arrow in the 51 figures is chemically correct and the alt text is accurate and does not leak answers.\nNine Moderate findings. 1.5: (1) 'dipole-dipole molecules are generally water soluble' contradicts Chapter 2 on haloalkanes; (2) 'O–H or N–H carries about four carbons' contradicts Section 7.2 and the conventions record (amines five or six); (3) the Lecture table gives about 105° for alcohol and ether oxygen, which is the water value and disagrees with the page's own Try It item (109°); (4) the CCl4 tetrahedral sentence ends in a colon with no figure; (5) third-party Figures 1.5.3 and 1.5.4 are credited to Ball et al. but their origin is unconfirmed (1.5.4 looks like an Averill figure) and both are low resolution.\n1.6: (6) and (7) stray abbreviation tags label an alcohol OH as 'Hydroxide' and the HCO of HCOOH as 'Bicarbonate'; (8) the tip 'phenol on a ring' should say benzene ring (cholesterol on the same page is an alcohol with its OH on a ring); (9) 'heteroatom' is used in the definition of a functional group before it is defined (Section 1.7).\n31 Minor findings: wording and terminology (pyramidal, 'electron pairs' for groups, 'part of the carbonyl group', 'two lone pairs is always bent'), heading levels and list/table markup, a 'Trigonal pyramid' figure label, the N–H label in the acetaminophen drawing, learning objectives on 1.6 that omit the full functional-group table, and one unsourced health paragraph.\nHealth and nutrition statements on 1.6 were checked against the FDA page and the 2025–2030 Dietary Guidelines PDF and are accurate. No equity concerns found. Most fixes are exact text replacements (28 findings carry old/new strings that occur once in the raw HTML)."
+}

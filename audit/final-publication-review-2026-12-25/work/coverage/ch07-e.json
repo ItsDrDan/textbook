@@ -1,0 +1,16 @@
+{
+ "packet": "ch07-e",
+ "pages_reviewed": [
+  "597133",
+  "597237"
+ ],
+ "images_viewed": 108,
+ "images_total": 108,
+ "assessment_items": 86,
+ "not_reviewed": [
+  "The questions inside the three embedded Try It sets (one on 7.13, two on 7.14): they draw at random from the question bank or the game engine, which the bank packets cover. Only the links were checked (all respond).",
+  "The eight embedded or linked games were not played; only their URLs and the print short links were checked (all HTTP 200)."
+ ],
+ "limits": "Images: the 108 image places use 48 different files (45 on 7.13, repeated in the print answer key and in later problems; 3 icons on 7.14). Each of the 48 files was viewed once, on 12 labeled contact sheets of 4 at about 750 px each; the repeats were matched by file name, not opened again. Raw HTML: pages/live/597237.html does not contain the Review Games section (Carbon Cosmos!, Trail Mixture!, Periodic Pursuit!) that the review text shows, so its markup and heading level could not be checked and no exact old/new strings are given for it. Every answer text on 7.13 occurs twice in the raw HTML (web answer and print answer key); text fixes are therefore given as two findings each, with the closing tags added to make each old string unique: 26 finding entries cover 18 separate issues. ADAPT: bank size of 57 confirmed from the local QTI export; the 40-question draw, points, attempts and hints were not checked in ADAPT. Boiling points and drug facts were checked against standard reference values from memory; the web was used for three claims (benzocaine hydrochloride, albuterol inhaler formulation, sunscreen history). Print (PDF) layout was not checked.",
+ "summary": "Both pages reviewed in full; all 83 problems (77 plus 6 cumulative, every lettered part) were solved before reading the key.\nNo wrong keyed answer was found. Four answers are partly correct because of one wrong or overstated sentence in the explanation.\nModerate (3): Problem 7.72 explanation says choice C has a four-carbon piece on the N side (it is propyl, three carbons); Problem 7.47 explanation calls the central carbon of (CH3)3C-CONH2 tertiary (it is quaternary by Section 2.4); Problem 7.46 accepts acetylcholine as an amine although Sections 7.11 and Problem 7.10 class it as a quaternary ammonium ion.\nMinor (15): benzocaine 'cannot be made into' a salt; 'inhaler solution' for albuterol; PABA 'the original sunscreen'; '(Chapter 11)' cross-reference that does not find sulfa drugs; acetaminophen oxidation sentence needs a qualification; 'dipole-dipole only' for ether; missing heat on the 7.11 arrow; uneven hydrolysis conditions; small wording, header and link-text items; no license named for the games on 7.14.\nAll 45 structure drawings are correct (carbon counts, charges, ring positions, names) and match their alt text and captions; no alt text on a question picture gives away an answer; both tables have captions and header cells; headings are all level 2.\nNames, formulas, molar masses and data values checked (RDKit for formulas and masses). Cross-references to Sections 7.6 and 8.5 and to Chapters 10 and 15 are right.\nGeneral state: accurate, well graded from recall to analysis, with good clinical items; ready after the small text fixes above."
+}

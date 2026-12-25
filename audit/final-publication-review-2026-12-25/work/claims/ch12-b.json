@@ -1,0 +1,407 @@
+[
+ {
+  "page": "597183",
+  "section": "12.5",
+  "kind": "claim",
+  "text": "A cell holds several times more RNA than DNA by mass",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard textbook value; not doubtful."
+ },
+ {
+  "page": "597183",
+  "section": "12.5",
+  "kind": "claim",
+  "text": "Shares of cell RNA: mRNA about 5%, tRNA about 15%, rRNA about 80%; tRNA about 75 nt; ribosome about half rRNA (human) to two-thirds (bacteria), four rRNAs and about 80 proteins",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard textbook values; consistent with my own mass estimate (human rRNA about 7,200 nt = about 2.4 MDa of a 4.3 MDa ribosome)."
+ },
+ {
+  "page": "597183",
+  "section": "12.5",
+  "kind": "claim",
+  "text": "Hepatitis B vaccine has been made from the same viral surface protein since the 1980s",
+  "source_given": "CDC, Pink Book, Hepatitis B, https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-10-hepatitis-b.html",
+  "status": "sourced",
+  "note": "Link returns 200 in the audit link check."
+ },
+ {
+  "page": "597183",
+  "section": "12.5",
+  "kind": "claim",
+  "text": "RNA virus polymerase error rate about 1 per 5,000 to 100,000 bases; flu genome about 13,500 bases",
+  "source_given": "Pauly, Procario and Lauring, eLife 2017, https://elifesciences.org/articles/26437",
+  "status": "sourced",
+  "note": "The paper reports about 1.8 x 10^-4 and 2.5 x 10^-4 per nucleotide for influenza A (about 1 per 4,000 to 5,500), which supports the low end only; the 1-per-100,000 end is the general RNA-virus range and is not from this paper. I could not open the article through the fetch tool (site blocked automated access); the rate is from my own knowledge of the paper."
+ },
+ {
+  "page": "597183",
+  "section": "12.5",
+  "kind": "claim",
+  "text": "Coronaviruses carry their own proofreading enzyme, so SARS-CoV-2 changes more slowly per base than influenza",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (nsp14 exonuclease); a one-line source would help."
+ },
+ {
+  "page": "597183",
+  "section": "12.5",
+  "kind": "claim",
+  "text": "mRNA vaccine facts: lipid nanoparticles, translated for a few days, mRNA degraded within days, never enters the nucleus, not converted to DNA",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Matches CDC public information; a CDC source line would strengthen a statement students may repeat to patients."
+ },
+ {
+  "page": "597183",
+  "section": "12.5",
+  "kind": "claim",
+  "text": "Influenza and SARS-CoV-2 spread in aerosols from ultrasonic scalers; high-volume evacuation, pre-procedural rinses, annual flu vaccine for clinicians",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Transmission by dental aerosols is a possible risk, not a documented route; see finding. ADHA/CDHA position paper: https://www.adha.org/wp-content/uploads/2024/02/AGPs_Control_Mitigation_Measures_ADHA_CDHA_2024-Feb_JDHVol98No1.pdf"
+ },
+ {
+  "page": "597183",
+  "section": "12.5",
+  "kind": "claim",
+  "text": "Some periodontal antibiotics work by binding bacterial ribosomes (rRNA differences give selectivity)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (tetracyclines, macrolides); basic pharmacology."
+ },
+ {
+  "page": "597183",
+  "section": "12.5",
+  "kind": "credit",
+  "text": "Figures 12.5.1 to 12.5.3 and the Exercise 5 hairpin: author's own",
+  "source_given": "Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597179",
+  "section": "12.6",
+  "kind": "claim",
+  "text": "The genetic code was cracked by Khorana, Nirenberg, Leder and Ochoa 'from 1961 to 1964'",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "End date should be 1966; they were biochemists. See finding."
+ },
+ {
+  "page": "597179",
+  "section": "12.6",
+  "kind": "claim",
+  "text": "Protein synthesis needs more than 100 enzymes",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "From the Ball source text; reasonable (synthetases, factors, modifying enzymes)."
+ },
+ {
+  "page": "597179",
+  "section": "12.6",
+  "kind": "credit",
+  "text": "Figure 12.6.1 (19.12.jpg) from Ball, Hill and Scott, CC BY-NC-SA 3.0",
+  "source_given": "(Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0.)",
+  "status": "credit incomplete",
+  "note": "Appears modified (ATP line added); should say 'adapted from'. Source link is in the page attribution, not the caption."
+ },
+ {
+  "page": "597179",
+  "section": "12.6",
+  "kind": "credit",
+  "text": "Figure 12.6.3 (19.14v2.jpg) from Ball, Hill and Scott, CC BY-NC-SA 3.0",
+  "source_given": "(Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0.)",
+  "status": "credit complete",
+  "note": "Source link is in the page attribution line."
+ },
+ {
+  "page": "597179",
+  "section": "12.6",
+  "kind": "credit",
+  "text": "Adapted text: 19.4 Protein Synthesis and the Genetic Code, Ball, Hill and Scott, CC BY-NC-SA 3.0; page licensed CC BY-NC-SA 4.0; Lecture Connection CC BY 4.0",
+  "source_given": "Adapted from 19.4 ... CC BY-NC-SA 3.0 ... This page is licensed CC BY-NC-SA 4.0",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597179",
+  "section": "12.6",
+  "kind": "credit",
+  "text": "Two Amoeba Sisters YouTube videos (embedded)",
+  "source_given": "Video by the Amoeba Sisters on YouTube, embedded here. It is not covered by this book's Creative Commons license.",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597179",
+  "section": "12.6",
+  "kind": "credit",
+  "text": "NDSU Virtual Cell 'Translation' video (embedded)",
+  "source_given": "Video: NDSU Virtual Cell Animations project animation \"Translation\". For more information, see VCell, NDSU [www.vcell.science]",
+  "status": "credit incomplete",
+  "note": "No license or 'not covered by this book's license' note, unlike the other videos."
+ },
+ {
+  "page": "597179",
+  "section": "12.6",
+  "kind": "credit",
+  "text": "Figure 12.6.2 and the Gly-Glu-Lys drawing: author's own",
+  "source_given": "Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597180",
+  "section": "12.7",
+  "kind": "claim",
+  "text": "Spontaneous replication errors that escape proofreading and repair: fewer than 1 in a billion nucleotides copied",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard value (10^-9 to 10^-10)."
+ },
+ {
+  "page": "597180",
+  "section": "12.7",
+  "kind": "claim",
+  "text": "PKU: heel stick 12 to 48 hours after birth in California; lifelong low-phenylalanine diet; about 1 in 25,000 US newborns",
+  "source_given": "MedlinePlus Genetics, Phenylketonuria, https://medlineplus.gov/genetics/condition/phenylketonuria/",
+  "status": "sourced",
+  "note": "Checked 2026-12-25: the page reads 'In the United States, PKU occurs in 1 in 25,000 newborns.'"
+ },
+ {
+  "page": "597180",
+  "section": "12.7",
+  "kind": "claim",
+  "text": "Every US state mandates newborn screening for PKU",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct; PKU is on every state panel."
+ },
+ {
+  "page": "597180",
+  "section": "12.7",
+  "kind": "claim",
+  "text": "California newborn screening: required by law, religious exemption only, 12 to 48 hours, more than 80 conditions, about 1 in 600 diagnosed, positive screen is not a diagnosis; conditions listed",
+  "source_given": "California Department of Public Health, California Newborn Screening Program, https://www.cdph.ca.gov/Programs/CFH/DGDS/Pages/nbs/default.aspx ; NBS Program Disorders Detectable, https://www.cdph.ca.gov/Programs/CFH/DGDS/Pages/nbs/NBS-Disorders-Detectable.aspx",
+  "status": "sourced",
+  "note": "Checked 2026-12-25 at https://www.cdph.ca.gov/cfh/dgds/nbs/default/ (the cited URL redirects there): every number matches. The cited URLs still resolve but redirect; updating them to the new addresses is optional."
+ },
+ {
+  "page": "597180",
+  "section": "12.7",
+  "kind": "claim",
+  "text": "Tay-Sachs: hexosaminidase A, infantile form, death usually by about age four or five, carrier blood test, prenatal diagnosis",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct; 'no treatment' should be 'no cure' (finding). No ancestry statement is made, which is appropriate."
+ },
+ {
+  "page": "597180",
+  "section": "12.7",
+  "kind": "claim",
+  "text": "Since 2024 the ADA no longer recommends routine thyroid collars or lead aprons; some states still require them",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Verified: ADA press release, https://www.ada.org/en/about/press-releases/ada-releases-updated-recommendations-to-enhance-radiography-safety-in-dentistry (JADA, 1 Feb 2024). Add this as the source line."
+ },
+ {
+  "page": "597180",
+  "section": "12.7",
+  "kind": "claim",
+  "text": "Aflatoxin: Valley pistachios must be sampled and tested before shipping",
+  "source_given": "USDA Agricultural Marketing Service, Federal Register 2014-15596, https://www.federalregister.gov/documents/2014/07/03/2014-15596/pistachios-grown-in-california-arizona-and-new-mexico-modification-of-aflatoxin-regulations",
+  "status": "sourced",
+  "note": "Link returns 200 in the audit link check."
+ },
+ {
+  "page": "597180",
+  "section": "12.7",
+  "kind": "claim",
+  "text": "Polycyclic aromatic hydrocarbons and aflatoxin bond to guanine after oxidation in the liver; most carcinogens are mutagens",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct basic toxicology."
+ },
+ {
+  "page": "597180",
+  "section": "12.7",
+  "kind": "claim",
+  "text": "Sickle cell: codon 6 GAG to GTG, Glu to Val; cystic fibrosis F508del; CFTR modulators (elexacaftor/tezacaftor/ivacaftor); all three conditions autosomal recessive and on the newborn screen",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct and current. No race or ancestry statements are made about any of the diseases."
+ },
+ {
+  "page": "597180",
+  "section": "12.7",
+  "kind": "claim",
+  "text": "Amelogenesis imperfecta and dentinogenesis imperfecta come from mutations in tooth matrix protein genes",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct at this level."
+ },
+ {
+  "page": "597180",
+  "section": "12.7",
+  "kind": "credit",
+  "text": "Figure 12.7.2 (19.16.jpg), thymine dimer, from Ball, Hill and Scott, CC BY-NC-SA 3.0",
+  "source_given": "(Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0.)",
+  "status": "credit complete",
+  "note": "Source link is in the page attribution."
+ },
+ {
+  "page": "597180",
+  "section": "12.7",
+  "kind": "credit",
+  "text": "Two uncaptioned reaction images from the Ball source (phenylalanine_hydroxylase.jpg, phenylpyruvate.jpg)",
+  "source_given": "Page-level: Adapted from 19.5 Mutations and Genetic Diseases ... CC BY-NC-SA 3.0",
+  "status": "credit complete",
+  "note": "Uncaptioned, so covered by the page attribution; the footer line 'Captioned figures: Daniel Kwasniewski' does not apply to them."
+ },
+ {
+  "page": "597180",
+  "section": "12.7",
+  "kind": "credit",
+  "text": "Adapted text: 19.5 Mutations and Genetic Diseases, Ball, Hill and Scott; page CC BY-NC-SA 4.0; a second footer line says original material is CC BY 4.0",
+  "source_given": "Adapted from 19.5 ... ; Written by Daniel Kwasniewski ... with text adapted from ...",
+  "status": "credit complete",
+  "note": "Two attribution lines on one page (one mid-page, one at the foot) say slightly different things about the page license (BY-NC-SA 4.0 for the page; BY 4.0 for original material). Consistent with 12.8; a licensing librarian may want one combined line."
+ },
+ {
+  "page": "597180",
+  "section": "12.7",
+  "kind": "credit",
+  "text": "Amoeba Sisters 'Mutations' video",
+  "source_given": "Video by the Amoeba Sisters on YouTube, embedded here. It is not covered by this book's Creative Commons license.",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597181",
+  "section": "12.8",
+  "kind": "claim",
+  "text": "AZT (zidovudine, Retrovir) was the first drug approved for AIDS, in 1987",
+  "source_given": "FDA, History of FDA's Role in Preventing the Spread of HIV/AIDS, https://www.fda.gov/about-fda/fda-history-exhibits/history-fdas-role-preventing-spread-hivaids",
+  "status": "sourced",
+  "note": "Link returns 200."
+ },
+ {
+  "page": "597181",
+  "section": "12.8",
+  "kind": "claim",
+  "text": "Raltegravir (Isentress) was the first integrase inhibitor; integrase inhibitors are now a core part of most HIV treatment",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (approved 2007; current first-line regimens are integrase-inhibitor based)."
+ },
+ {
+  "page": "597181",
+  "section": "12.8",
+  "kind": "claim",
+  "text": "A person whose virus stays undetectable cannot pass HIV to sexual partners (U=U); PrEP",
+  "source_given": "CDC, HIV Treatment as Prevention, https://www.cdc.gov/hivpartners/php/hiv-treatment/index.html",
+  "status": "sourced",
+  "note": "Checked 2026-12-25: the page says such a person 'will not transmit HIV to their sex partners'. Wording on the textbook page is accurate, current and respectful ('people with HIV')."
+ },
+ {
+  "page": "597181",
+  "section": "12.8",
+  "kind": "claim",
+  "text": "Acyclovir: guanosine look-alike with no 3'-OH, activated by viral thymidine kinase, used for cold sores",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct basic pharmacology."
+ },
+ {
+  "page": "597181",
+  "section": "12.8",
+  "kind": "claim",
+  "text": "HPV is linked to about 60% to 70% of oropharyngeal cancers; HPV vaccine is a recombinant coat protein",
+  "source_given": "CDC, Basic Information about HPV and Cancer, https://www.cdc.gov/cancer/hpv/basic-information.html",
+  "status": "sourced",
+  "note": "Checked 2026-12-25: 'about 60% to 70% of cancers of the oropharynx may be linked to HPV'."
+ },
+ {
+  "page": "597181",
+  "section": "12.8",
+  "kind": "claim",
+  "text": "Hepatitis B virus stays infectious on surfaces for at least 7 days; vaccine is a recombinant protein made in yeast",
+  "source_given": "CDC, Clinical Overview of Hepatitis B, https://www.cdc.gov/hepatitis-b/hcp/clinical-overview/index.html",
+  "status": "sourced",
+  "note": "Link returns 200 in the audit link check; the 7-day figure is the standard CDC statement."
+ },
+ {
+  "page": "597181",
+  "section": "12.8",
+  "kind": "claim",
+  "text": "Folic acid in early pregnancy lowers the risk of neural tube defects; neural tube closes in the first month",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct but should say 'before and during early pregnancy' (finding). A CDC source line would help: https://www.cdc.gov/folic-acid/about/index.html (not opened in this review)."
+ },
+ {
+  "page": "597181",
+  "section": "12.8",
+  "kind": "claim",
+  "text": "Chemotherapy drugs that block nucleotide supply hit fast-dividing tissues: mucositis, low blood counts, hair loss",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct at this level."
+ },
+ {
+  "page": "597181",
+  "section": "12.8",
+  "kind": "claim",
+  "text": "HSV-1 stays latent in the trigeminal nerve; elective dental treatment is put off during an active lesion",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard dental hygiene practice."
+ },
+ {
+  "page": "597181",
+  "section": "12.8",
+  "kind": "credit",
+  "text": "Figure 12.8.1 (19.17v1.jpg) from Ball, Hill and Scott, CC BY-NC-SA 3.0",
+  "source_given": "(Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0.)",
+  "status": "credit complete",
+  "note": "Source link is in the page attribution."
+ },
+ {
+  "page": "597181",
+  "section": "12.8",
+  "kind": "credit",
+  "text": "dTTP/AZT figure adapted from Ball, Hill and Scott, CC BY-NC-SA 3.0",
+  "source_given": "(Figure adapted from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0.)",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597181",
+  "section": "12.8",
+  "kind": "credit",
+  "text": "Raltegravir structure redrawn by the author",
+  "source_given": "(Structure redrawn by Daniel Kwasniewski, CC BY 4.0.)",
+  "status": "credit complete",
+  "note": "CONVENTIONS says the author's own figures take no credit in the caption (one line per page); this caption credit is extra, not wrong."
+ },
+ {
+  "page": "597181",
+  "section": "12.8",
+  "kind": "credit",
+  "text": "Adapted text: 19.6 Viruses, Ball, Hill and Scott, CC BY-NC-SA 3.0; page CC BY-NC-SA 4.0; footer line for original material CC BY 4.0",
+  "source_given": "Adapted from 19.6 Viruses ... ; Written by Daniel Kwasniewski ... with text adapted from ...",
+  "status": "credit complete",
+  "note": "Two attribution lines, as in 12.7."
+ },
+ {
+  "page": "597181",
+  "section": "12.8",
+  "kind": "credit",
+  "text": "Amoeba Sisters 'Viruses' video",
+  "source_given": "Video by the Amoeba Sisters on YouTube, embedded here. It is not covered by this book's Creative Commons license.",
+  "status": "credit complete",
+  "note": ""
+ }
+]

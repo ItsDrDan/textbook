@@ -1,0 +1,119 @@
+[
+ {
+  "page": "597086",
+  "section": "3.9",
+  "kind": "claim",
+  "text": "PVC is made flexible with the plasticizer DEHP, which can leach into lipid-containing fluids; lipid-emulsion labels say not to use DEHP-containing tubing.",
+  "source_given": "DailyMed, Nutrilipid I.V. Fat Emulsion label, https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=193290b1-a0a1-4054-a22a-de5c9e7a8b73",
+  "status": "sourced",
+  "note": "Link returned 200 in the audit link check. I did not open the label text itself."
+ },
+ {
+  "page": "597086",
+  "section": "3.9",
+  "kind": "claim",
+  "text": "FDA recommends considering DEHP-free devices for high-exposure procedures in newborns.",
+  "source_given": "U.S. FDA, PVC Devices Containing the Plasticizer DEHP, 2002, https://webharvest.gov/peth04/20041015194019/http://www.fda.gov/cdrh/safety/dehp.pdf",
+  "status": "sourced",
+  "note": "Checked by web search: the 12 July 2002 FDA Public Health Notification recommends considering alternatives for high-risk procedures in male neonates, pregnant women carrying male fetuses and peripubertal males. 'Newborns' is a fair simplification. The source is a 2002 notice on an archive site; it is still the FDA statement usually cited."
+ },
+ {
+  "page": "597086",
+  "section": "3.9",
+  "kind": "claim",
+  "text": "Trans fats raise LDL cholesterol, which is why they have to be listed on food labels.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "True but dated and incomplete: 3.2 and the chapter opener add, with the FDA 'Trans Fat' page as source, that partially hydrogenated oils were removed from the U.S. food supply. See finding."
+ },
+ {
+  "page": "597086",
+  "section": "3.9",
+  "kind": "claim",
+  "text": "Natural fatty acids are cis.",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Too broad as worded; 3.2 says the double bonds in natural unsaturated fatty acids are almost all cis. See finding."
+ },
+ {
+  "page": "597086",
+  "section": "3.9",
+  "kind": "claim",
+  "text": "Composite resins and pit-and-fissure sealants are methacrylate monomers such as Bis-GMA that a curing light links into an addition polymer.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard dental-materials fact; the same statement in 3.8 is also unsourced. Low risk."
+ },
+ {
+  "page": "597086",
+  "section": "3.9",
+  "kind": "claim",
+  "text": "IV bags and tubing are often PVC; syringes are usually polypropylene; DEHP is the most common plasticizer for medical PVC.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "The PVC and DEHP parts are supported by the FDA notice cited in the same bullet; the syringe statement has no source. Consistent with the 3.5 polymer table. Low risk."
+ },
+ {
+  "page": "597086",
+  "section": "3.9",
+  "kind": "claim",
+  "text": "Health-care uses of addition polymers: polyethylene (specimen bottles, joint replacements), polypropylene (syringes, masks), PTFE (grafts, floss), polystyrene (petri dishes), PMMA (dentures, bone cement).",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Matches the 3.5 table, which gives no source for the uses either. All are well-established uses."
+ },
+ {
+  "page": "597086",
+  "section": "3.9",
+  "kind": "claim",
+  "text": "Benzo[a]pyrene from tobacco smoke and charred food is a carcinogen; several PAHs in smoke are carcinogens.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "No source on this page; Section 3.8 cites U.S. EPA IRIS (2017) for the same claim, and the summary item links to 3.8."
+ },
+ {
+  "page": "597086",
+  "section": "3.9",
+  "kind": "claim",
+  "text": "Benzene boils at 80 °C and 1-hexene at 63 °C; naphthalene is C10H8 and is used in mothballs.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Reference values, correct (80.1 °C and 63.5 °C) and the same as the 3.3 data table."
+ },
+ {
+  "page": "597086",
+  "section": "3.9",
+  "kind": "claim",
+  "text": "Benzene rings appear in aspirin, acetaminophen and ibuprofen.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct; structures are shown in 3.8 Table 2."
+ },
+ {
+  "page": "597086",
+  "section": "3.9",
+  "kind": "credit",
+  "text": "Figure 3.9.1 and the eight drawn reaction examples",
+  "source_given": "Reaction examples drawn with the Bond Voyage! engine (ItsDrDan), CC BY 4.0.",
+  "status": "credit complete",
+  "note": "Author's own work with a license. The name is given as 'ItsDrDan', not 'Daniel Kwasniewski' (see finding)."
+ },
+ {
+  "page": "597086",
+  "section": "3.9",
+  "kind": "credit",
+  "text": "Concept map (figures/conceptmaps/ch03.svg) and the worked-example structure drawings (figures/batchFI/*.svg)",
+  "source_given": "Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.",
+  "status": "credit complete",
+  "note": "Covered by the page-bottom line. No third-party figures on this page."
+ },
+ {
+  "page": "597086",
+  "section": "3.9",
+  "kind": "credit",
+  "text": "Page text (Chapter Guide)",
+  "source_given": "",
+  "status": "credit incomplete",
+  "note": "The page has no 'Written by' or license line for its text, only the figure line. This is the same on the other Chapter Guides I looked at (2.x, 4.x, 7.12), so it may be handled by the book-level license and page tags; flagged for the licensing reviewer, not as a finding."
+ }
+]

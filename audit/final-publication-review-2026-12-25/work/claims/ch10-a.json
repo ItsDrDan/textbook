@@ -1,0 +1,299 @@
+[
+ {
+  "page": "597048",
+  "section": "10",
+  "kind": "claim",
+  "text": "Urine albumin-to-creatinine ratio of 45 mg/g is above normal; under 30 mg/g is normal; an abnormal result is repeated to confirm",
+  "source_given": "National Kidney Foundation, Urine albumin-creatinine ratio (uACR), https://www.kidney.org/kidney-topics/urine-albumin-creatinine-ratio-uacr",
+  "status": "sourced",
+  "note": "Checked against the NKF page 2026-12-25: below 30 mg/g normal; 30–299 moderately increased; test \"often needs to be repeated one or more times to confirm\"."
+ },
+ {
+  "page": "597048",
+  "section": "10",
+  "kind": "claim",
+  "text": "Albumin in urine is an early warning sign of kidney damage from diabetes and high blood pressure; lisinopril helps protect the kidneys",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard clinical teaching (ACE inhibitors slow diabetic kidney disease). The NKF link in the same paragraph supports the first half. Story carries a \"not medical advice\" line."
+ },
+ {
+  "page": "597048",
+  "section": "10",
+  "kind": "claim",
+  "text": "In periodontitis, enzymes from bacteria and from the patient's own immune cells break down the collagen fibers that hold teeth in their sockets",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate (bacterial and host collagenases/matrix metalloproteinases). No source given."
+ },
+ {
+  "page": "597048",
+  "section": "10",
+  "kind": "credit",
+  "text": "Chapter opener image: Human Oxy-Hemoglobin Protein (PDB 2DN1, rendered in JSmol) by M-Khemist",
+  "source_given": "Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Human_Oxy-Hemoglobin_Protein.jpg, CC0 1.0; PDB 2DN1 (Park et al., 2006)",
+  "status": "credit complete",
+  "note": "Checked the Commons file page 2026-12-25: CC0 1.0, uploader M-Khemist, PDB 2DN1, Park et al. 2006."
+ },
+ {
+  "page": "597048",
+  "section": "10",
+  "kind": "credit",
+  "text": "Rosa illustration (rosa-10.jpg)",
+  "source_given": "Illustration created with ChatGPT (OpenAI); released under CC0",
+  "status": "credit complete",
+  "note": "AI-generated image, disclosed. Alt text matches the picture."
+ },
+ {
+  "page": "597048",
+  "section": "10",
+  "kind": "credit",
+  "text": "Embedded video: Protein Structure and Folding (Amoeba Sisters, YouTube hok2hyED9go)",
+  "source_given": "\"Video by the Amoeba Sisters on YouTube, embedded here. It is not covered by this book's Creative Commons license.\"",
+  "status": "credit complete",
+  "note": "Embedded, not copied. The page tells readers to turn on captions; I did not play the video, so caption availability is not verified."
+ },
+ {
+  "page": "597154",
+  "section": "10.1",
+  "kind": "claim",
+  "text": "Adults need about 0.8 g protein per kilogram of body weight per day",
+  "source_given": "Wolfe et al., Advances in Nutrition, Optimizing Protein Intake in Adults, 2017, https://pmc.ncbi.nlm.nih.gov/articles/PMC5347101/",
+  "status": "sourced",
+  "note": "Checked 2026-12-25: article states the adult RDA as 0.8 g/kg/day. Citation details match."
+ },
+ {
+  "page": "597154",
+  "section": "10.1",
+  "kind": "claim",
+  "text": "Proteins make up about half of the dry weight of the body",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Common textbook figure (usually stated for cells). Reasonable; no source."
+ },
+ {
+  "page": "597154",
+  "section": "10.1",
+  "kind": "claim",
+  "text": "Meat, eggs and milk supply all ten essential amino acids; grains, beans and nuts are each short of one or more",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Over-general: soy supplies all in good amounts, and plant foods are low in, not lacking, some amino acids. See findings for a softer wording."
+ },
+ {
+  "page": "597154",
+  "section": "10.1",
+  "kind": "claim",
+  "text": "Ten essential amino acids, arginine counted (PVT TIM HALL)",
+  "source_given": "Cross-reference to Section 15.11",
+  "status": "sourced",
+  "note": "Author convention (CONVENTIONS.md). The list and the \"Essential?\" column agree (10 yes)."
+ },
+ {
+  "page": "597154",
+  "section": "10.1",
+  "kind": "claim",
+  "text": "Asparagine was the first amino acid isolated (1806, from asparagus juice); glycine named from Greek glykys",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate history (Vauquelin and Robiquet, 1806); from the Ball source text."
+ },
+ {
+  "page": "597154",
+  "section": "10.1",
+  "kind": "claim",
+  "text": "D-amino acids occur in bacterial cell walls and a few antibiotics; human proteins use L-amino acids",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate."
+ },
+ {
+  "page": "597154",
+  "section": "10.1",
+  "kind": "claim",
+  "text": "Molar masses of the 20 amino acids (Table 10.1.1)",
+  "source_given": "",
+  "status": "sourced",
+  "note": "All 20 checked against standard values (75, 89, 117, 131, 131, 165, 204, 149, 115, 105, 119, 121, 181, 132, 146, 133, 147, 155, 146, 174): all correct."
+ },
+ {
+  "page": "597154",
+  "section": "10.1",
+  "kind": "credit",
+  "text": "Adapted text and uncaptioned source figures (zwitterion, 20 structures, proline/hydroxyproline, glyceraldehyde): 18.1 Properties of Amino Acids, The Basics of General, Organic, and Biological Chemistry (Ball, Hill and Scott)",
+  "source_given": "Link to the LibreTexts page; CC BY-NC-SA 3.0; page relicensed CC BY-NC-SA 4.0",
+  "status": "credit complete",
+  "note": "Author, source link and license are all given at page level. Source figures have no captions, so no per-figure credit is required by the book's rule."
+ },
+ {
+  "page": "597154",
+  "section": "10.1",
+  "kind": "credit",
+  "text": "Figures 10.1.1, 10.1.2, 10.1.3 and the Example 1 and 2 drawings (author's own)",
+  "source_given": "\"Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.\"",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597155",
+  "section": "10.2",
+  "kind": "claim",
+  "text": "pI values: Ala 6.0, Val 6.0, Ser 5.7, Thr 5.6, Arg 10.8, His 7.6, Lys 9.7, Asp 3.0, Glu 3.2",
+  "source_given": "From the adapted source table",
+  "status": "sourced",
+  "note": "All match standard tables to one decimal except aspartic acid, which current pKa data put at 2.8 (the source table says 3.0; embedded bank items say 2.8)."
+ },
+ {
+  "page": "597155",
+  "section": "10.2",
+  "kind": "claim",
+  "text": "Sickle hemoglobin (HbS) has two fewer negative charges than HbA (Glu → Val in each β chain) and moves more slowly toward the positive electrode",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate for standard alkaline hemoglobin electrophoresis."
+ },
+ {
+  "page": "597155",
+  "section": "10.2",
+  "kind": "claim",
+  "text": "Casein is precipitated from milk by adding acid to pH 4.6; a protein is least soluble at its pI",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate (casein pI about 4.6)."
+ },
+ {
+  "page": "597155",
+  "section": "10.2",
+  "kind": "credit",
+  "text": "Adapted text and figure: 18.4 Acid-Base Properties of Amino Acids, Fundamentals of General, Organic, and Biological Chemistry (LibreTexts)",
+  "source_given": "Link to the LibreTexts page; CC BY-NC-SA 3.0",
+  "status": "credit complete",
+  "note": "The source page itself names no individual authors (\"authored, remixed, and/or curated by LibreTexts\"), checked 2026-12-25, so the credit matches the source. The text is the same as Ball, Hill and Scott 18.2; naming them as well would be more complete."
+ },
+ {
+  "page": "597155",
+  "section": "10.2",
+  "kind": "credit",
+  "text": "Embedded video: Drawing Zwitterions and Amino Acids Made Simple (author's own, YouTube Y_bXmJDoANI)",
+  "source_given": "\"Video by Daniel Kwasniewski on the ItsDrDan YouTube channel.\"",
+  "status": "credit complete",
+  "note": "Not played; captions and the five chapter time stamps not verified."
+ },
+ {
+  "page": "597156",
+  "section": "10.3",
+  "kind": "claim",
+  "text": "Milk brought in $10.4 billion in California in 2022 and is the state's top farm commodity",
+  "source_given": "California Department of Food and Agriculture, California Agricultural Statistics Review 2022–2023, https://www.cdfa.ca.gov/Statistics/PDFs/2022-2023_california_agricultural_statistics_review.pdf, 2023",
+  "status": "sourced",
+  "note": "The PDF is too large for the fetch tool, so I could not read it. The 2023–2024 edition says 2023 milk value was $8.1 billion, down 21.8% from 2022, which gives about $10.4 billion for 2022: consistent."
+ },
+ {
+  "page": "597156",
+  "section": "10.3",
+  "kind": "claim",
+  "text": "California led the nation in milk production with 18.2% of the U.S. supply (2022)",
+  "source_given": "Same CDFA review",
+  "status": "sourced",
+  "note": "Not re-verified (PDF too large to fetch). USDA production totals put California near 18.5% in 2022, so the figure should be checked against the cited page before release."
+ },
+ {
+  "page": "597156",
+  "section": "10.3",
+  "kind": "claim",
+  "text": "Tulare County was California's leading agricultural county in 2022; California ranked first in the U.S. in Hispanic-style cheese production",
+  "source_given": "Same CDFA review",
+  "status": "sourced",
+  "note": "Not re-verified (PDF too large to fetch). Tulare led the 2022 county crop-report totals, which agrees."
+ },
+ {
+  "page": "597156",
+  "section": "10.3",
+  "kind": "claim",
+  "text": "Ninhydrin is used to detect fingerprints because it reacts with free amino acids in the sweat a fingertip leaves",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate; confirmed by a web search (https://en.wikipedia.org/wiki/Ninhydrin; https://www.chm.bris.ac.uk/motm/ninhydrin/ninhydrinh.htm)."
+ },
+ {
+  "page": "597156",
+  "section": "10.3",
+  "kind": "claim",
+  "text": "Casein has a pI near 4.6; cheese making, yogurt and stomach acid use the same chemistry",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "The pI is right. \"Cheese making\" is over-general: most cheese is rennet-set (see findings)."
+ },
+ {
+  "page": "597156",
+  "section": "10.3",
+  "kind": "credit",
+  "text": "Ninhydrin structure and fingerprint photograph (ninhydrin.jpg)",
+  "source_given": "\"(Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0.)\"",
+  "status": "credit complete",
+  "note": "Source and license named; the page-level credit links the source page. The LibreTexts source page shows no separate credit for the photograph (checked 2026-12-25), so its original photographer cannot be confirmed from here."
+ },
+ {
+  "page": "597156",
+  "section": "10.3",
+  "kind": "credit",
+  "text": "Adapted text: 18.2 Reactions of Amino Acids, The Basics of General, Organic, and Biological Chemistry (Ball, Hill and Scott)",
+  "source_given": "Link; CC BY-NC-SA 3.0; page relicensed CC BY-NC-SA 4.0",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597156",
+  "section": "10.3",
+  "kind": "claim",
+  "text": "In the Lab: Experiment 11 uses cellulose thin-layer plates and ninhydrin; Experiment 12 isolates casein from warm nonfat milk and uses ninhydrin and biuret tests",
+  "source_given": "Links to the lab manual PDFs and virtual labs",
+  "status": "sourced",
+  "note": "Checked against the lab manual source files in the local chem3b-lab-manual repo (cellulose TLC, nonfat milk, percent casein, ninhydrin, biuret): consistent. \"Six amino acids\" not confirmed."
+ },
+ {
+  "page": "597157",
+  "section": "10.4",
+  "kind": "claim",
+  "text": "Bradykinin is the nine-residue peptide Arg-Pro-Pro-Gly-Phe-Ser-Pro-Phe-Arg; it lowers blood pressure, stimulates smooth muscle, increases capillary permeability and causes pain; the reversed sequence is inactive",
+  "source_given": "From the adapted source text",
+  "status": "sourced",
+  "note": "Sequence correct. The \"reversed peptide is inactive\" statement comes from the Ball text; no primary source."
+ },
+ {
+  "page": "597157",
+  "section": "10.4",
+  "kind": "claim",
+  "text": "Each hemoglobin β chain has 146 amino acids and the whole molecule 574; in sickle cell anemia one valine replaces a glutamic acid in each β chain",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate (2 × 141 + 2 × 146 = 574; β6 Glu → Val)."
+ },
+ {
+  "page": "597157",
+  "section": "10.4",
+  "kind": "credit",
+  "text": "Figure 10.4.1, space-filling model of bradykinin",
+  "source_given": "\"(Public Domain; Fvasconcellos) (Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0.)\"",
+  "status": "credit incomplete",
+  "note": "Two credits that disagree (public domain and CC BY-NC-SA); link goes to the Commons user page, not the file. See findings."
+ },
+ {
+  "page": "597157",
+  "section": "10.4",
+  "kind": "credit",
+  "text": "Adapted text and uncaptioned source figures (peptide.jpg, protein.jpg, terminal_end.jpg): 18.3 Peptides, The Basics of General, Organic, and Biological Chemistry (Ball, Hill and Scott)",
+  "source_given": "Link; CC BY-NC-SA 3.0; page relicensed CC BY-NC-SA 4.0",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597157",
+  "section": "10.4",
+  "kind": "credit",
+  "text": "Figures 10.4.2, 10.4.3, 10.4.4 (author's own)",
+  "source_given": "\"Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.\"",
+  "status": "credit complete",
+  "note": ""
+ }
+]

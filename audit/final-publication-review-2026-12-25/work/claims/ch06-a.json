@@ -1,0 +1,281 @@
+[
+ {
+  "page": "597044",
+  "section": "6",
+  "kind": "credit",
+  "text": "Chapter opener photo 'Oil and Vinegar' by Sheila Sund",
+  "source_given": "Wikimedia Commons https://commons.wikimedia.org/wiki/File:Oil_and_Vinegar_(9890682964).jpg, CC BY 2.0",
+  "status": "credit complete",
+  "note": "Author, source link and license given. License not re-checked on Commons."
+ },
+ {
+  "page": "597044",
+  "section": "6",
+  "kind": "credit",
+  "text": "Rosa illustration (rosa-06.jpg)",
+  "source_given": "'Illustration created with ChatGPT (OpenAI); released under CC0'",
+  "status": "credit complete",
+  "note": "AI-generated image; whether CC0 can be asserted is a policy matter for the OER librarian."
+ },
+ {
+  "page": "597044",
+  "section": "6",
+  "kind": "claim",
+  "text": "Holding an aspirin tablet against the gum causes an 'aspirin burn' (white patch)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Well-documented oral mucosal chemical burn; accurate. Box states it is not medical advice."
+ },
+ {
+  "page": "597044",
+  "section": "6",
+  "kind": "claim",
+  "text": "Plaque pH can drop below about 5.5, where enamel starts to dissolve",
+  "source_given": "C. Dawes, What Is the Critical pH and Why Does a Tooth Dissolve in Acid?, J Can Dent Assoc 2003, https://jcda.ca/sites/default/files/back_issues/vol-69/issue-11/722.pdf",
+  "status": "sourced",
+  "note": "Dawes stresses the critical pH is not a fixed value (depends on Ca and phosphate in plaque fluid); 'about 5.5' is a fair summary."
+ },
+ {
+  "page": "597044",
+  "section": "6",
+  "kind": "claim",
+  "text": "Old aspirin smells like vinegar",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct chemistry (hydrolysis gives acetic acid); explained in 6.8."
+ },
+ {
+  "page": "597044",
+  "section": "6",
+  "kind": "claim",
+  "text": "Many prodrugs are esters that the body hydrolyzes into the active drug",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate general statement."
+ },
+ {
+  "page": "597109",
+  "section": "6.1",
+  "kind": "credit",
+  "text": "Figure 6.1.1, five photos (vinegar bottle, aspirin tin, vitamin C tablets, lemon, spinach)",
+  "source_given": "Each with title, author/institution, Wikimedia Commons link and license (CC BY 4.0 or CC0); 'Photos cropped and combined into one figure.'",
+  "status": "credit complete",
+  "note": "Licenses not re-checked on Commons."
+ },
+ {
+  "page": "597109",
+  "section": "6.1",
+  "kind": "credit",
+  "text": "Figure 6.1.2 ball-and-stick models (15.2A.jpg)",
+  "source_given": "'Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0.'",
+  "status": "credit complete",
+  "note": "No link in the caption itself; the source link is in the 'Adapted from' note on the same page."
+ },
+ {
+  "page": "597109",
+  "section": "6.1",
+  "kind": "credit",
+  "text": "Adapted text and uncaptioned structure images (formic, acetic, benzoic acid)",
+  "source_given": "'Adapted from 15.1 ... (Ball, Hill and Scott), CC BY-NC-SA 3.0 ... This page is licensed CC BY-NC-SA 4.0' plus bottom line 'original material ... is CC BY 4.0'",
+  "status": "credit complete",
+  "note": "Two license statements on one page (page NC-SA 4.0; author's own material CC BY 4.0). Legally workable; worth a librarian check that readers can tell which parts are which."
+ },
+ {
+  "page": "597109",
+  "section": "6.1",
+  "kind": "claim",
+  "text": "Vinegar is 4%–10% acetic acid; pure acetic acid freezes at 16.6 °C",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Both correct (standard reference values)."
+ },
+ {
+  "page": "597109",
+  "section": "6.1",
+  "kind": "claim",
+  "text": "Butyric acid: rancid butter, body odor, vomit; fuel for cells lining the colon",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate."
+ },
+ {
+  "page": "597109",
+  "section": "6.1",
+  "kind": "claim",
+  "text": "Propionic acid is made by gut bacteria from fiber; calcium propionate keeps bread from molding",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate."
+ },
+ {
+  "page": "597109",
+  "section": "6.1",
+  "kind": "claim",
+  "text": "Formic acid is the toxic product of methanol metabolism",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate; consistent with 4.5."
+ },
+ {
+  "page": "597109",
+  "section": "6.1",
+  "kind": "claim",
+  "text": "Blood lactate is a marker of poor tissue oxygenation",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Acceptable at this level (lactate also rises for other reasons); stated as 'a marker'."
+ },
+ {
+  "page": "597109",
+  "section": "6.1",
+  "kind": "claim",
+  "text": "Citrate is the anticoagulant in blood-collection tubes",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate."
+ },
+ {
+  "page": "597109",
+  "section": "6.1",
+  "kind": "claim",
+  "text": "PABA is released when benzocaine is hydrolyzed",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct: benzocaine is ethyl 4-aminobenzoate."
+ },
+ {
+  "page": "597110",
+  "section": "6.2",
+  "kind": "credit",
+  "text": "Adapted text and two reaction images (Ball 15.2)",
+  "source_given": "'Adapted from 15.2 ... CC BY-NC-SA 3.0. The text is reproduced unchanged ...'",
+  "status": "credit complete",
+  "note": "Compared with the source page: the adapted text does match."
+ },
+ {
+  "page": "597110",
+  "section": "6.2",
+  "kind": "claim",
+  "text": "In the liver, alcohol dehydrogenase and aldehyde dehydrogenase oxidize ethanol to acetaldehyde and then acetic acid",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard biochemistry; correct."
+ },
+ {
+  "page": "597111",
+  "section": "6.3",
+  "kind": "credit",
+  "text": "Figure 6.3.1 (15.3.jpg) hydrogen bonding of acetic acid with water",
+  "source_given": "'Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0.'",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597111",
+  "section": "6.3",
+  "kind": "claim",
+  "text": "Table 6.3.1 melting points, boiling points and solubilities of seven acids",
+  "source_given": "From the source text (Ball et al.)",
+  "status": "sourced",
+  "note": "Checked against standard values: all within rounding (propionic acid mp is −21 °C in most handbooks, table has −22)."
+ },
+ {
+  "page": "597111",
+  "section": "6.3",
+  "kind": "claim",
+  "text": "C5–C10 acids have 'goaty' odors (Limburger cheese); skin bacteria make them from sebum",
+  "source_given": "From the source text (Ball et al.)",
+  "status": "sourced",
+  "note": "Reasonable."
+ },
+ {
+  "page": "597111",
+  "section": "6.3",
+  "kind": "claim",
+  "text": "Boiling points: methyl formate 32 °C, 1-propanol 97 °C, acetic acid 118 °C, butane −1 °C, propanal 49 °C",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "All correct."
+ },
+ {
+  "page": "597111",
+  "section": "6.3",
+  "kind": "claim",
+  "text": "Professor Tip: C5–C10 acids linger because they are 'only slightly soluble in the water of saliva'",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Unsupported and internally inconsistent (see finding)."
+ },
+ {
+  "page": "597112",
+  "section": "6.4",
+  "kind": "credit",
+  "text": "Adapted text (Ball 15.4)",
+  "source_given": "'Adapted from 15.4 ... The text is reproduced unchanged ...'",
+  "status": "credit incomplete",
+  "note": "The text was changed (Example 2 solution, exercise answers, added figures); the note should say it was edited (see finding)."
+ },
+ {
+  "page": "597112",
+  "section": "6.4",
+  "kind": "credit",
+  "text": "Figure 6.4.1 (Slide16.png) 'from the lecture slides'",
+  "source_given": "Covered by page line 'Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.'",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597112",
+  "section": "6.4",
+  "kind": "claim",
+  "text": "Calcium and sodium propionate, sodium benzoate, sodium and potassium sorbate are food preservatives in the listed foods",
+  "source_given": "From the source text (Ball et al.)",
+  "status": "sourced",
+  "note": "Accurate; sodium sorbate is little used today but the statement is not wrong."
+ },
+ {
+  "page": "597112",
+  "section": "6.4",
+  "kind": "claim",
+  "text": "Sodium salicylate and sodium citrate are used in solutions and IV preparations",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "True for citrate; no current IV sodium salicylate product known to me (see finding)."
+ },
+ {
+  "page": "597112",
+  "section": "6.4",
+  "kind": "claim",
+  "text": "Ibuprofen lysine is given intravenously and is absorbed faster from fast-acting oral products",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate (IV ibuprofen lysine is used for patent ductus arteriosus in newborns; oral lysine salt reaches peak level faster)."
+ },
+ {
+  "page": "597112",
+  "section": "6.4",
+  "kind": "claim",
+  "text": "Light-blue-top tube contains sodium citrate; citrate binds Ca2+; rapid transfusion of citrated blood can cause hypocalcemia",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate standard nursing content."
+ },
+ {
+  "page": "597112",
+  "section": "6.4",
+  "kind": "claim",
+  "text": "Enamel (hydroxyapatite) starts to dissolve below about pH 5.5",
+  "source_given": "C. Dawes, J Can Dent Assoc 2003, https://jcda.ca/sites/default/files/back_issues/vol-69/issue-11/722.pdf",
+  "status": "sourced",
+  "note": ""
+ },
+ {
+  "page": "597112",
+  "section": "6.4",
+  "kind": "claim",
+  "text": "Brushing right after an acidic drink is discouraged because softened enamel is brushed away",
+  "source_given": "Further reading: M. Epple and J. Enax, The Chemistry of Dental Care, ChemistryViews, Parts 1 and 2",
+  "status": "unsourced",
+  "note": "Common dental advice; the evidence is mixed. The further-reading link is general, not a source for this sentence. Links not opened."
+ }
+]

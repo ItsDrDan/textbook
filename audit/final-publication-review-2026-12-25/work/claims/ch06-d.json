@@ -1,0 +1,137 @@
+[
+ {
+  "page": "597119",
+  "section": "6.11",
+  "kind": "claim",
+  "text": "Enamel (hydroxyapatite) begins to dissolve below a critical pH of about 5.5 (Health Career box, Rosa recap, Case Question 6.3)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "No source on this page. The same figure is sourced on the Chapter 6 opener and in Section 6.4 (C. Dawes, J Can Dent Assoc 2003, https://jcda.ca/sites/default/files/back_issues/vol-69/issue-11/722.pdf). Dawes notes the critical pH varies with salivary calcium and phosphate; 'about 5.5' is the usual teaching value."
+ },
+ {
+  "page": "597119",
+  "section": "6.11",
+  "kind": "claim",
+  "text": "An aspirin tablet held against the gum causes a chemical burn of the mucosa (Rosa recap, Case Question 6.4)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Well-documented clinical entity ('aspirin burn'); no citation here or on the opener."
+ },
+ {
+  "page": "597119",
+  "section": "6.11",
+  "kind": "claim",
+  "text": "Old aspirin smells like vinegar because moisture hydrolyzes the ester to salicylic acid and acetic acid",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard chemistry; consistent with Section 6.8."
+ },
+ {
+  "page": "597119",
+  "section": "6.11",
+  "kind": "claim",
+  "text": "Salicylate and lactate are ionized at blood pH; this explains metabolic acidosis and alkaline urine therapy in salicylate overdose (Health Career box)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Matches the Section 6.10 Clinical Connection, which also gives no citation. Standard toxicology (urinary alkalinization with sodium bicarbonate)."
+ },
+ {
+  "page": "597119",
+  "section": "6.11",
+  "kind": "claim",
+  "text": "Sodium citrate in (light) blue-top blood tubes binds Ca2+",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard phlebotomy fact; consistent with Section 6.4."
+ },
+ {
+  "page": "597119",
+  "section": "6.11",
+  "kind": "claim",
+  "text": "Benzocaine is an ester anesthetic hydrolyzed to PABA",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard pharmacology; consistent with Section 6.8."
+ },
+ {
+  "page": "597119",
+  "section": "6.11",
+  "kind": "claim",
+  "text": "Dental composites and denture bases are methacrylate esters",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Consistent with Section 6.5 (bis-GMA, PMMA)."
+ },
+ {
+  "page": "597119",
+  "section": "6.11",
+  "kind": "claim",
+  "text": "Pentyl acetate smells like pears; ethyl methanoate has a rum flavor",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Agrees with the Ball/Hill/Scott table in Section 6.6 (ethyl formate: rum; pentyl acetate: pear)."
+ },
+ {
+  "page": "597119",
+  "section": "6.11",
+  "kind": "claim",
+  "text": "Potassium benzoate is used as a food preservative because the salt is much more water soluble than benzoic acid",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard; Section 6.3 gives benzoic acid 0.29 g/100 g water."
+ },
+ {
+  "page": "597119",
+  "section": "6.11",
+  "kind": "claim",
+  "text": "Ibuprofen is nearly insoluble in water; its salts (sodium, lysine) dissolve; a sodium-salt tablet is turned back into the acid by stomach acid",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Consistent with Section 6.4. Name 'sodium ibuprofenate' is unusual; label name is 'ibuprofen sodium'."
+ },
+ {
+  "page": "597119",
+  "section": "6.11",
+  "kind": "claim",
+  "text": "At blood pH 7.4 lactic, pyruvic and citric acids and aspirin circulate as lactate, pyruvate, citrate and salicylate",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "True for the first three. Aspirin reaches salicylate by hydrolysis as well as ionization (ionized aspirin is acetylsalicylate); see findings."
+ },
+ {
+  "page": "597119",
+  "section": "6.11",
+  "kind": "claim",
+  "text": "Thioester bonds (acetyl CoA) are high-energy bonds in metabolism (Key Terms)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard biochemistry; not stated in Section 6.7, taught later (Chapters 13–14)."
+ },
+ {
+  "page": "597119",
+  "section": "6.11",
+  "kind": "credit",
+  "text": "Captioned figures on the page (Figure 6.11.1, concept map, worked-example structures)",
+  "source_given": "Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.",
+  "status": "credit complete",
+  "note": "All figures are the author's own drawings; none is third-party."
+ },
+ {
+  "page": "597119",
+  "section": "6.11",
+  "kind": "credit",
+  "text": "Reaction examples in 'Reactions at a Glance'",
+  "source_given": "Reaction examples drawn with the Bond Voyage! engine (ItsDrDan), CC BY 4.0.",
+  "status": "credit complete",
+  "note": "Uses 'ItsDrDan' instead of 'Daniel Kwasniewski' (convention); see findings."
+ },
+ {
+  "page": "597119",
+  "section": "6.11",
+  "kind": "credit",
+  "text": "Page text, worked examples and answers",
+  "source_given": "",
+  "status": "credit incomplete",
+  "note": "No author or license line for the text on this page (only the figures line). Could not see the LibreTexts page license tag in the saved HTML."
+ }
+]

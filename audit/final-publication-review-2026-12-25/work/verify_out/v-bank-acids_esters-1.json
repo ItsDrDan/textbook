@@ -1,0 +1,199 @@
+{
+ "batch": "v-bank-acids_esters-1",
+ "results": [
+  {
+   "id": "bank-acids_esters-1-F001",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched the review text of every Chapter 6 page for resonance: no hits. Section 6.10 says only that the negative charge is shared by two oxygen atoms. Section 4.10 says you do not need to draw the resonance structures for this course. The key (2) is right. No page lists fb-3B-0775 by id.",
+   "reason": "The item asks students to count resonance structures of a carboxylate, which Chapter 6 never asks. Whether to keep it, and whether to add a sentence to 6.10, is a choice about what is taught and tested. Note that fb-3B-0776 also uses the word resonance in its keyed choice.",
+   "audio": false
+  },
+  {
+   "id": "bank-acids_esters-1-F002",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched Section 6.4 (page 597112) for shared, resonance and delocal: no hits. Section 6.10 (page 597118) says the negative charge of the carboxylate is shared by two oxygen atoms. Searched pages/live for fb-3B-0776: no page lists it by id. sec is 6.4 now, so the old value matches once.",
+   "reason": "The idea is first taught in the body of 6.10, not 6.4. The tag is not shown to students.",
+   "audio": false
+  },
+  {
+   "id": "bank-acids_esters-1-F004",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Ran molDesc from js/fbx.js myself on the stem drawing and on a propyl acetate drawing I built. Both return the same words: '5 carbons, longest carbon chain 3, O double-bonded to an end carbon, O joining 2-carbon group that starts with a C=O and 3-carbon group'. The stem picture uses molDesc alone for its label.",
+   "reason": "A listener cannot tell isopropyl from propyl, and that is the question. The fix is in the description code, which is the author's job.",
+   "audio": false
+  },
+  {
+   "id": "bank-acids_esters-1-F005",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Ran molDesc myself on butanoic acid and on 4-hydroxybutanal. Both give 'O double-bonded to an end carbon' and 'OH on an end carbon', in a different order. The spoken label for the keyed choice of fb-3B-0909 is exactly that.",
+   "reason": "The description does not say that the C=O and the OH are on the same carbon. The fix is in the description code, which is the author's job.",
+   "audio": false
+  },
+  {
+   "id": "bank-acids_esters-1-F006",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the item: no structure is shown, the stem calls aspirin acetylsalicylic acid, and only the keyed choice has a carboxylic acid. The hint says the –COOH stays. The id is in the Section 6.5 Try It frame (page 597113), and the 6.5 text never mentions aspirin.",
+   "reason": "The item can be answered from the name alone. The fix adds a structure and changes a choice and the hint, which is a rewrite of the problem. That is the author's call.",
+   "audio": false
+  },
+  {
+   "id": "bank-acids_esters-1-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the card picture. Stored choice 1 is the ester with an ethyl group on the O (ethyl 3-methylbutanoate), choice 2 is the ether, and choice 3 is the acetate with its O on a branched carbon. The widget shuffles choices, so 'the first wrong ester' and 'the last one' point nowhere. Each new phrase picks out one drawing only. The old text occurs once in w.",
+   "reason": "Position words fail on shuffled choices. The replacement describes each drawing and is correct.",
+   "audio": false
+  },
+  {
+   "id": "bank-acids_esters-1-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the item. Stored choice 3 shows sodium acetate and phenol, as its own feedback says. The widget shuffles choices, so 'the last choice' is wrong three times in four. The old text occurs once in w.",
+   "reason": "Position words fail on shuffled choices. The replacement names the choice by what it shows.",
+   "audio": false
+  },
+  {
+   "id": "bank-acids_esters-1-F009",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the choices. Only the keyed drawing contains sodium benzoate, which the stem names. A student still has to pick out which drawing is the salt.",
+   "reason": "The stem does cue the answer, but only partly. Dropping the name makes the item harder, which is a choice about what the item tests. The author should decide; the reviewer's wording is ready to use.",
+   "audio": false
+  },
+  {
+   "id": "bank-acids_esters-1-F010",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched the book text: isoamyl never appears, and Section 6.6 calls the banana ester isopentyl acetate. But the bank also says 'Isoamyl alcohol (3-methyl-1-butanol)' in fb-3B-0507, and this item says isoamyl in w and x[3] too. Renaming only the stem, as the edit does, would leave three other places with the old name. The old text occurs once in q.",
+   "reason": "The name mismatch with 6.6 is real. A short gloss ties the two names together with one edit and leaves the rest of the item and fb-3B-0507 in step.",
+   "audio": false,
+   "new": [
+    "Acetic acid and isoamyl alcohol react with an acid catalyst (H<sup>+</sup>) to make isoamyl acetate (also called isopentyl acetate), which smells like bananas."
+   ]
+  },
+  {
+   "id": "bank-acids_esters-1-F011",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched Chapters 3 to 7 of the review text for 'Ar–': the only hit is in a concept-map description in the Chapter 4 guide. The book never explains Ar. The new wording is plain and fits the hint, which says the O side is attached to the ring. The old text occurs once in w.",
+   "reason": "Ar is an abbreviation the book does not teach. Safe wording fix.",
+   "audio": false
+  },
+  {
+   "id": "bank-acids_esters-1-F012",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted carbons from the O in O–CH2–CH2–CH(CH3)2: the branch is on the third carbon. In 2-methyl-1-butanol it is on the second. So the branch is one carbon farther, not two. The old text occurs once in x[2].",
+   "reason": "The feedback miscounts by one. The replacement is correct.",
+   "audio": false
+  },
+  {
+   "id": "bank-acids_esters-1-F013",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the choices: one acid, one alcohol, one ester, one ether. The hint names carboxylic acids, so it states the answer. Section 6.3 teaches the two-hydrogen-bond dimer, so the new hint is answerable. The old text occurs once in h.",
+   "reason": "The hint names the class of the right answer. The replacement asks instead and is correct.",
+   "audio": false
+  },
+  {
+   "id": "bank-acids_esters-1-F014",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "The hint is the ranking itself. Section 6.10 explains acid strength by the carboxylate charge being shared by two oxygen atoms, which is what the new hint asks about. Acetate shares the charge over two O; the other three anions have one O. The old text occurs once in h.",
+   "reason": "The hint states the answer. The replacement points to the reason taught in 6.10.",
+   "audio": false
+  },
+  {
+   "id": "bank-acids_esters-1-F015",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Sections 6.4, 6.10 and 4.10. Section 6.4 points ahead to 6.10, so 6.4 is the wrong tag. But Section 4.10 already teaches this ranking: its objectives say to rank water, alcohols, thiols, phenols and carboxylic acids, its table puts acetic acid at the top, and CONVENTIONS.md lists 4.10 and 6.10 as where the ranking is taught. The id is listed in the 6.10 Try It frame only.",
+   "reason": "I could not confirm that 6.10 is where the idea is first taught; 4.10 teaches it first. The author should pick 6.10 (where Chapter 6 covers it and the item is used) or 4.10 (first appearance).",
+   "audio": false
+  },
+  {
+   "id": "bank-acids_esters-1-F016",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the choices: only one is a one-carbon acid, and the hint says one carbon and acid ending. The new hint keeps the method and drops the answer. The old text occurs once in h.",
+   "reason": "The hint states the answer. The replacement is correct and short.",
+   "audio": false
+  },
+  {
+   "id": "bank-acids_esters-1-F017",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Counted the unit forms across all bank files: g mol⁻¹ (typed or with a superscript tag) appears about 110 times, and g/mol 7 times. The book text uses g/mol. Both forms are correct.",
+   "reason": "g mol⁻¹ is the bank's usual form, so changing this item would make it the odd one out. Switching the whole bank to g/mol is a style choice for the author, not a fix to this item.",
+   "audio": false
+  },
+  {
+   "id": "bank-acids_esters-1-F018",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Counted the unit forms across all bank files: g mol⁻¹ (typed or with a superscript tag) appears about 110 times, and g/mol 7 times. The book text uses g/mol. Both forms are correct.",
+   "reason": "g mol⁻¹ is the bank's usual form, so changing this item would make it the odd one out. Switching the whole bank to g/mol is a style choice for the author, not a fix to this item.",
+   "audio": false
+  },
+  {
+   "id": "bank-acids_esters-1-F020",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the item. The stem asks which carboxylic acid forms, and two of the three wrong choices are not acids. The feedback for 'butanal only' ends with 'The question asks for a carboxylic acid.', so the edit to q alone would leave a false sentence in x[2]. The id is in the Section 6.2 Try It frame.",
+   "reason": "The cue is real. Removing it makes the item harder and needs two edits (the stem, and the last sentence of x[2]). That is a choice about what the item tests, so the author should decide.",
+   "audio": false
+  },
+  {
+   "id": "bank-acids_esters-1-F021",
+   "verdict": "AUTHOR",
+   "valid": "could not check",
+   "severity_ok": true,
+   "check": "Two web searches. Sources list isopropyl acetate as a solvent in nail polish, inks, coatings and perfumes. I found no source that names it in nail-polish removers, and the remover ingredient lists I saw use ethyl or methyl acetate. I could not prove the claim false either.",
+   "reason": "The use is not confirmed. The author may have a source. If not, the reviewer's replacement (printing inks and coatings) is supported and ready to use.",
+   "audio": false
+  },
+  {
+   "id": "bank-acids_esters-1-F026",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Searched the book text for stem. Chapters 1 to 3 use it for the first part of a name ('the stem eth- means two carbon atoms', 'a stem name indicates the number of carbon atoms', 'the same stem as the alkane'). Other bank hints use it the same way.",
+   "reason": "The hint uses the book's own word for the first part of a name. Students do not call a question a stem.",
+   "audio": false
+  },
+  {
+   "id": "bank-acids_esters-1-F027",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the choices: sodium benzoate, benzoic acid, chlorobenzene and toluene. Two are not forms of benzoic acid. The old text occurs once in q.",
+   "reason": "One word makes the stem fit all four choices. Safe.",
+   "audio": false
+  }
+ ],
+ "new_findings": [],
+ "not_checked": []
+}

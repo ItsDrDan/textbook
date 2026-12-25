@@ -1,0 +1,209 @@
+[
+ {
+  "page": "597174",
+  "section": "11.9",
+  "kind": "claim",
+  "text": "ADAPT homework: random set of 50 questions from a bank of 82, 100 points, three attempts, hint after a wrong answer; every question public under CC BY 4.0",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Not checked: ADAPT was not opened in this review. Needs a check against the live ADAPT assignment."
+ },
+ {
+  "page": "597174",
+  "section": "11.9",
+  "kind": "claim",
+  "text": "Problem 11.46: pellagra from niacin deficiency; dermatitis, diarrhea, dementia",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard; matches the 11.5 vitamin table."
+ },
+ {
+  "page": "597174",
+  "section": "11.9",
+  "kind": "claim",
+  "text": "Problem 11.47: beriberi from thiamine deficiency; TPP coenzyme",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard."
+ },
+ {
+  "page": "597174",
+  "section": "11.9",
+  "kind": "claim",
+  "text": "Problem 11.53(c): pepsin moved from pH 2 to 7.5 is denatured, usually permanently",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Johnston et al., Laryngoscope 2007 (https://www.pubmed.gov/17417109/): human pepsin stable at pH 7.0 (79% activity back on re-acidifying), irreversibly inactivated at pH 8.0. See findings."
+ },
+ {
+  "page": "597174",
+  "section": "11.9",
+  "kind": "claim",
+  "text": "Problem 11.54: statins are competitive inhibitors of HMG-CoA reductase; ATP is a negative allosteric regulator of phosphofructokinase",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard biochemistry; statin example also in the 11.4 table."
+ },
+ {
+  "page": "597174",
+  "section": "11.9",
+  "kind": "claim",
+  "text": "Problem 11.59: lead (old paint) and mercury bond to cysteine -SH groups and inhibit enzymes irreversibly",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard; matches 11.4. No source on this page."
+ },
+ {
+  "page": "597174",
+  "section": "11.9",
+  "kind": "claim",
+  "text": "Problem 11.60: organophosphates phosphorylate the active-site serine of acetylcholinesterase; a drug can remove the phosphate in the first hours before the bond 'ages'",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (pralidoxime). Section 11.4 cites StatPearls 'Organophosphate Toxicity' for the same point; this page gives no source."
+ },
+ {
+  "page": "597174",
+  "section": "11.9",
+  "kind": "claim",
+  "text": "Problem 11.61: scurvy develops within months; vitamin C keeps the Fe2+ of prolyl hydroxylase reduced",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard (NIH ODS vitamin C fact sheet supports 1-3 months)."
+ },
+ {
+  "page": "597174",
+  "section": "11.9",
+  "kind": "claim",
+  "text": "Problem 11.62: S. mutans glucosyltransferase builds glucans from sucrose; sucrose more cariogenic than glucose",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard cariology; same statement in the 11.1 dental box."
+ },
+ {
+  "page": "597174",
+  "section": "11.9",
+  "kind": "claim",
+  "text": "Problem 11.63: giving IV glucose before thiamine to a thiamine-deficient patient can precipitate or worsen Wernicke encephalopathy",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard nursing teaching and hedged with 'can'. The evidence is mostly case reports; a review (Schabelman and Kuo, J Emerg Med 2012) advises not delaying glucose for hypoglycemia. Acceptable as worded; a source in 11.5 would help."
+ },
+ {
+  "page": "597174",
+  "section": "11.9",
+  "kind": "claim",
+  "text": "Problem 11.64: aspirin acetylates a serine of cyclooxygenase; platelet effect lasts about 7-10 days",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard pharmacology."
+ },
+ {
+  "page": "597174",
+  "section": "11.9",
+  "kind": "claim",
+  "text": "Problem 11.65: without insulin glycogen phosphorylase stays phosphorylated; hyperglycemia; DKA in type 1 diabetes",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard; matches 11.7."
+ },
+ {
+  "page": "597174",
+  "section": "11.9",
+  "kind": "claim",
+  "text": "Board-style case set intro: licensing exams such as the National Board Dental Hygiene Examination use case sets",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "True (NBDHE has a case-based component). No source needed beyond a link if wanted."
+ },
+ {
+  "page": "597174",
+  "section": "11.9",
+  "kind": "claim",
+  "text": "Case set: warfarin interferes with vitamin K recycling; patient with atrial fibrillation",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard; 11.4 cites the ADA page for warfarin and dental care."
+ },
+ {
+  "page": "597174",
+  "section": "11.9",
+  "kind": "claim",
+  "text": "Cumulative 11.3: fomepizole is first choice for methanol poisoning, ethanol the older alternative",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Current practice; consistent with Chapter 4 and the 11.4 table."
+ },
+ {
+  "page": "597174",
+  "section": "11.9",
+  "kind": "claim",
+  "text": "Cumulative 11.3(c): cyanide binds the iron of cytochrome oxidase and 'acts' as a noncompetitive inhibitor",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Binds at the O2 site; 'behaves like' is the wording in 11.4. See findings."
+ },
+ {
+  "page": "597174",
+  "section": "11.9",
+  "kind": "claim",
+  "text": "Cumulative 11.4: pancreatic bicarbonate raises intestinal pH to about 8; fever above about 41 C is dangerous",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Textbook values; duodenal pH is often nearer 6-7 in measurements, but 'about 8' is the usual GOB statement and matches 11.3."
+ },
+ {
+  "page": "597174",
+  "section": "11.9",
+  "kind": "claim",
+  "text": "Cumulative 11.6: penicillin bonds covalently to a serine of the bacterial transpeptidase; fluoride inhibits enolase in S. mutans",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard; consistent with 11.3 and 11.4."
+ },
+ {
+  "page": "597174",
+  "section": "11.9",
+  "kind": "claim",
+  "text": "Problem 11.76: bacterial histidine synthesis is a ten-step pathway with feedback inhibition of the first enzyme",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (ATP phosphoribosyltransferase is inhibited by histidine)."
+ },
+ {
+  "page": "597174",
+  "section": "11.9",
+  "kind": "credit",
+  "text": "Page credit line: 'Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.'",
+  "source_given": "",
+  "status": "credit complete",
+  "note": "Three captioned figures (rate-substrate, rate-enzyme pair, Problem figure 11.1), all the author's own; none third-party."
+ },
+ {
+  "page": "597174",
+  "section": "11.9",
+  "kind": "credit",
+  "text": "Case set credit: 'Case set by Daniel Kwasniewski, Fresno City College, CC BY 4.0.'",
+  "source_given": "",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597241",
+  "section": "11.10",
+  "kind": "credit",
+  "text": "Games credit: 'Games and practice sets by ItsDrDan (Daniel Kwasniewski, Fresno City College) ... code written with AI assistance and checked by the author.'",
+  "source_given": "",
+  "status": "credit complete",
+  "note": "No license is stated for the games themselves on this page; the two card icons (rocket, mountains) are decorative, uncaptioned and appear to be the author's own."
+ },
+ {
+  "page": "597241",
+  "section": "11.10",
+  "kind": "claim",
+  "text": "'These games are free, work on your phone, and keep score in your browser.'",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Links return 200 (coordinator link check and my own fetch of the Enzyme Engine page and the five print short links). Phone behaviour and score saving were not tested here."
+ }
+]

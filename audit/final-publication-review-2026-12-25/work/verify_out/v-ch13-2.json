@@ -1,0 +1,622 @@
+{
+ "batch": "v-ch13-2",
+ "results": [
+  {
+   "id": "ch13-c-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the Exercise 6 answer in the page source (both copies). Checked the science: in hard exercise muscle glucose 6-phosphate rises, it does not fall (web search found the 1986 human study of leg glucose uptake in maximal exercise, PubMed 3728665, and two later studies reporting higher G6P in exercise). The page body only says ATP and G6P inhibit phosphorylase, which is right. Checked the read-aloud script for 13.7: its Exercise 6 answer does not contain the clause.",
+   "reason": "The clause about G6P falling is wrong and deleting it leaves a correct, complete answer. I added the same change for the print answer key copy.",
+   "extra_edits": [
+    {
+     "file": "pages/live/597196.html",
+     "old": "<strong>Exercise 6</strong></p><div>AMP binds an allosteric site on muscle glycogen phosphorylase and activates it even in its dephosphorylated form, so G1P production rises immediately; ATP and G6P, which fall during work, no longer inhibit it.",
+     "new": "<strong>Exercise 6</strong></p><div>AMP binds an allosteric site on muscle glycogen phosphorylase and activates it even in its dephosphorylated form, so G1P production rises immediately."
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch13-c-F002",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read both copies of the Exercise 7 answer and the Clinical Connection box on the same page. Glycogen is never exported; what cannot leave is glucose made from G6P. The new sentence matches the box ('cannot release free glucose') and the usual account of von Gierke disease. The read-aloud script for 13.7 repeats the old wording ('Glycogen that cannot be exported enlarges the liver').",
+   "reason": "The old wording says glycogen is exported, which the section itself contradicts. The replacement is short and correct. I added the print answer key copy.",
+   "extra_edits": [
+    {
+     "file": "pages/live/597196.html",
+     "old": "<strong>Exercise 7</strong></p><div>Without glucose-6-phosphatase the liver cannot convert G6P to free glucose, so neither glycogenolysis nor gluconeogenesis can raise blood glucose (fasting hypoglycemia). Glycogen that cannot be exported accumulates, enlarging the liver (hepatomegaly).",
+     "new": "<strong>Exercise 7</strong></p><div>Without glucose-6-phosphatase the liver cannot convert G6P to free glucose, so neither glycogenolysis nor gluconeogenesis can raise blood glucose (fasting hypoglycemia). Because G6P cannot leave the liver as glucose, glycogen builds up, enlarging the liver (hepatomegaly)."
+    }
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch13-c-F003",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Redid the count with the book's numbers: storage costs 2 ATP; glycolysis from G6P nets 3; round trip gain is 1. Glucose used straight from blood nets 2. So storing first costs 2 minus 1 = 1 ATP. The old sentence gets its 1 from 3 minus 2, which is the gain, not the cost. The read-aloud script has the same sentence.",
+   "reason": "The numbers stay the same and the new wording gives the comparison that makes the 1 ATP cost true. It agrees with the Check line that follows.",
+   "audio": true
+  },
+  {
+   "id": "ch13-c-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence in the source and looked at Figure 13.7.1 and its alt text: the reducing-end glucose is bonded to glycogenin, so it has no free hemiacetal. The read-aloud script already says 'The one reducing end is tied to a small protein'.",
+   "reason": "The sentence calls the end free and tied at once. The fix is four words and correct.",
+   "audio": false
+  },
+  {
+   "id": "ch13-c-F005",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Table 13.7.1 and 13.7.2. The synthase step releases UDP, not water, and the page classes both enzymes as transferases. Chapter 8 (page 597139) defines condensation as two molecules joining with loss of a small molecule (water) and uses it for every glycosidic bond. Net, glucose to glycogen is a condensation paid for by ATP and UTP.",
+   "reason": "The point is fair at the level of the enzyme step, but 'condensation' ties this table to the Chapter 8 definition. The author should choose between keeping the Chapter 8 word and saying 'group transfer (UDP leaves)'.",
+   "audio": false
+  },
+  {
+   "id": "ch13-c-F006",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence. It does not say glucagon comes only as an injection, and Exercise 8 on this page and the Nursing box in 13.9 use the same wording ('glucagon injection', 'works only by forcing liver glycogenolysis'). The teaching point (glucagon needs liver glycogen) is the standard one on the drug label. I did not fetch a source for the nasal form.",
+   "reason": "The current sentence is not wrong. The change is a preference and would make this box disagree with Exercise 8 and Section 13.9.",
+   "audio": false
+  },
+  {
+   "id": "ch13-c-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "30 km is 18.6 miles and 20 miles is 32 km, so the pair does not match. Fetched the cited paper (Rapoport 2010, PMC2958805): the likelihood of hitting the wall 'exhibits a peak around mile 21 (kilometer 33-34)'. The read-aloud script says 'often around mile 20'.",
+   "reason": "The new numbers are the source's own and the two units now agree. The entity and the rest of the sentence are unchanged.",
+   "audio": true
+  },
+  {
+   "id": "ch13-c-F012",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": false,
+   "check": "Looked at Figure 13.8.2 (bottom strip): PEP sits below the triose phosphates and 3-PG/2-PG, so 'below PEP' covers only pyruvate carboxylase and PEP carboxykinase, yet the list that follows also doubles phosphoglycerate kinase and the dehydrogenase. Counted carbons: every step from pyruvate up to the triose phosphates runs twice per glucose. The read-aloud script for 13.8 already says 'every step below fructose 1,6-bisphosphate counts twice', which confirms the page wording is a slip.",
+   "reason": "The location named is wrong and the new clause is right. The list of costs after it is already correct, so I rate this Minor, not Moderate. No re-recording is needed.",
+   "severity": "Minor",
+   "audio": false
+  },
+  {
+   "id": "ch13-c-F013",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Compared the tip with Table 13.8.1 ('pyruvate kinase, makes ATP') and the cost list ('phosphoglycerate kinase running in reverse ... 2 ATP'). Pyruvate kinase does not add phosphate from ATP, and phosphoglycerate kinase works in both pathways, so the rule as written gives a wrong answer for it. The read-aloud script only says the three kinases belong to glycolysis, so it stays correct.",
+   "reason": "The problem is real. I changed one phrase in the fix: pyruvate kinase passes its phosphate to ADP, not 'to ATP', so the text now says 'move a phosphate from ATP or onto ADP'.",
+   "new": [
+    "look at the name's ending. The three one-way <em>kinases</em> (hexokinase, PFK-1, pyruvate kinase) move a phosphate from ATP or onto ADP and belong to glycolysis; phosphoglycerate kinase is the exception, because it is reversible and works in both pathways."
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch13-c-F014",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the row. Glucagon, through cAMP and protein kinase A, gets liver pyruvate kinase phosphorylated and turned off; cortisol works by changing how much enzyme is made (the last cell of the row and the figure caption say so). The insulin row above is worded 'activates liver pyruvate kinase (dephosphorylation)'.",
+   "reason": "The cell does read as if cortisol phosphorylates pyruvate kinase. The reviewer's text is long and adds a new claim ('cortisol does not act at this step'). A shorter cell that matches the insulin row fixes it.",
+   "new": [
+    "<td>glucagon inhibits liver pyruvate kinase (phosphorylation)</td>"
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch13-c-F015",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the table and the text around it: three irreversible steps, four enzyme rows, and Example 1 says 'Three irreversible steps, four bypass enzymes'.",
+   "reason": "The caption miscounts the bypasses. Two words fix it.",
+   "audio": false
+  },
+  {
+   "id": "ch13-c-F016",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened both pictures. The 'lactate' picture ends in C(=O)OH and alanine is drawn with NH2 and COOH. The later figures on the page and CONVENTIONS.md use the charged forms at body pH.",
+   "reason": "The pictures do not match the book's rule. The author should choose between redrawing the two structures and adding the caption note; the caption wording offered is correct if that route is taken.",
+   "audio": false
+  },
+  {
+   "id": "ch13-c-F017",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the bottom strip of Figure 13.8.2: it reads 'Triose phosphates, 3-PG, 2-PG (six reversible steps)'. Searched the page text: neither abbreviation is defined; the body writes 3-phosphoglycerate in full.",
+   "reason": "One short caption sentence defines the two abbreviations. The names are right and the figcaption tag is kept.",
+   "audio": false
+  },
+  {
+   "id": "ch13-c-F018",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Found all three places ('fasting drinkers' in the Example 2 title and the Summary, 'A well-fed drinker' in the Check). The read-aloud script has the same words. Only the title has an edit in this finding.",
+   "reason": "This is a wording choice, not an error, and changing the title alone would leave the other two places and the recording behind. The author should decide and, if yes, change all three together.",
+   "audio": false
+  },
+  {
+   "id": "ch13-c-F019",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence and the matching box in 13.4 and the Chapter Guide, which teach lactate as a marker of poor perfusion. The sentence does not say poor perfusion is the only cause. I did not fetch the sepsis guideline.",
+   "reason": "The sentence is a fair simplification at this level and agrees with the rest of the chapter. Adding 'in part' is a refinement, not a correction.",
+   "audio": false
+  },
+  {
+   "id": "ch13-c-F020",
+   "verdict": "AUTHOR",
+   "valid": "could not check",
+   "severity_ok": true,
+   "check": "Web search (Merck Manual professional edition, neonatal hypoglycemia) confirms that preterm and small-for-gestational-age babies have low glycogen stores. I found no authoritative statement of how fast a healthy term baby uses its store, so I could not confirm the replacement wording. The read-aloud script has 'Their glycogen store is small'.",
+   "reason": "'Small' is loose for a healthy term baby but the proposed clinical wording is not confirmed. The author should decide whether to reword, with a source.",
+   "audio": false
+  },
+  {
+   "id": "ch13-c-F021",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence and Section 13.7 (epinephrine turns on glycogen breakdown). 'Raises the demand' can be read as demand on the liver's stores or as the body needing more glucose.",
+   "reason": "The meaning is unclear and only the author knows which was meant. The proposed wording changes the clinical point, so it is the author's call.",
+   "audio": false
+  },
+  {
+   "id": "ch13-c-F022",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Metformin is a strong base that carries one positive charge at body pH (the charge is shared over the N atoms), so 'its basic nitrogens are protonated' overstates it. The new wording uses no pKa, in line with CONVENTIONS.md. The read-aloud script already says 'it carries a positive charge at body pH'.",
+   "reason": "The plural suggests several charges. The new clause is correct and the conclusion (a cation, water-soluble) is unchanged. I added the print answer key copy.",
+   "extra_edits": [
+    {
+     "file": "pages/live/597197.html",
+     "old": "<strong>Molecule in the Clinic: Metformin (a)</strong></p><div><strong>Water-soluble.</strong> It is small, full of N&ndash;H groups that hydrogen-bond with water, and its basic nitrogens are protonated at body pH, so it is a cation.",
+     "new": "<strong>Molecule in the Clinic: Metformin (a)</strong></p><div><strong>Water-soluble.</strong> It is small, full of N&ndash;H groups that hydrogen-bond with water, and it is a base that picks up an H<sup>+</sup> at body pH, so it is a cation."
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch13-c-F023",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Compared the alt text and the caption: they are close copies. Then checked the other Molecule in the Clinic boxes (acetaminophen in Chapter 1, halothane in 2, methyl methacrylate in 3, eugenol in 4, glutaraldehyde in 5, propofol in 9, phenylbutyric acid in 15): all use the same kind of caption, a word description of the skeletal structure with plain-text formulas.",
+   "reason": "This caption style is the book's pattern for these boxes. Changing one box would make it the odd one out; it is a style choice for the whole book, not an error here.",
+   "audio": false
+  },
+  {
+   "id": "ch13-c-F024",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Redid the NADH count per lactate: step 3 makes one NADH in the cytosol; leaving as malate would bring a second one out; step 6 uses one. So the malate route does not fit the Check ('lactate brings its own NADH'). With lactate as the start, the usual account is that PEP is made without the malate step, and Table 13.8.1 already lists PEP carboxykinase in the mitochondrion too. The read-aloud script for Example 3 already leaves the malate clause out.",
+   "reason": "The edit only removes a clause, adds no claim, and makes the example agree with its own Check; the ATP count does not change. The reviewer marked it as the author's call; I judge the deletion safe.",
+   "audio": false
+  },
+  {
+   "id": "ch13-c-F025",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the Metformin box and the two Clinical Connection boxes in the source: 'current American Diabetes Association guidance' has no document name, year or link, and the other drug statements have no source.",
+   "reason": "The author should name the ADA document and year and choose a drug reference; only the author can pick and open the sources.",
+   "audio": false
+  },
+  {
+   "id": "ch13-d-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the bullet, Figure 13.9.2 and the Exercise 4 answer: the timeline puts the ketone-burning brain at the start of 'days to weeks' (about 2 days) but the key says glucose is still the main brain fuel on day three. Checked the timing: a 2014 review (Hashim and VanItallie, J Lipid Res, PMC4617348, Table 1) gives ketone bodies about 18% of brain energy after a 2 to 3 day fast and about 60% after an 8 day fast; Owen 1967 found ketone bodies were the main brain fuel after 5 to 6 weeks of starvation. So the key is right and 'after a week or more they supply most of it' is supported. The read-aloud script has the old sentence.",
+   "reason": "A student who answers Exercise 4 from the page's own timeline is marked wrong. The new bullet makes the text agree with the key. The figure label 'brain uses mostly ketones' still starts at about 2 days; the figure says 'not to scale', so no redraw is required.",
+   "audio": true
+  },
+  {
+   "id": "ch13-d-F002",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the bullet and the later paragraph on the same page, which separates the epinephrine signs from the brain signs. Checked the signs against the American Diabetes Association symptoms page (fetched today): sweating and a pounding heart come from epinephrine; confusion and seizures are listed for worse lows. The fix keeps the same signs and only regroups them. The read-aloud script already words it in two stages.",
+   "reason": "As written, sweating and tremor are given as the brain failing, which the page itself corrects further down. The new sentences keep every sign and put them in the two stages the page teaches.",
+   "audio": false
+  },
+  {
+   "id": "ch13-d-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the paragraph. Each enzyme gets its own phosphate; the shared thing is the signal. The read-aloud script has 'The same phosphate turns ...'.",
+   "reason": "Small and correct, and it removes the same wrong picture as the Exercise 3 stem.",
+   "audio": true
+  },
+  {
+   "id": "ch13-d-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Solved Exercise 3 myself: one hormone signal leads to a phosphate on each of the two enzymes; phosphorylase turns on, synthase turns off; no futile cycle; insulin reverses it. That matches the key. The stem's 'a single phosphate group' cannot be on two enzymes. The read-aloud script asks it the same way ('one phosphate, added by one kinase').",
+   "reason": "The stem plants a wrong picture; the new stem asks the same question and the keyed answer still fits.",
+   "audio": true
+  },
+  {
+   "id": "ch13-d-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked Section 13.5 (page 597193: 'Pyruvate kinase (step 10) is inhibited by high levels of ATP or acetyl CoA'), the Chapter Guide part 5, and Problem 13.47, which all teach acetyl CoA as an inhibitor. The 13.9 table says it collects the control points met so far but leaves it out.",
+   "reason": "Adding two words makes the three pages agree. The fact is already taught in 13.5.",
+   "audio": false
+  },
+  {
+   "id": "ch13-d-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched the CDC Diabetes Risk Factors page today. For type 2 it lists overweight or obesity, age 45 or older, a parent or sibling with type 2 diabetes, and being active fewer than 3 times a week (and others). The table cell names only weight and inactivity.",
+   "reason": "The added factors are confirmed at the CDC and the change is four words. The read-aloud script does not include this cell.",
+   "audio": false
+  },
+  {
+   "id": "ch13-d-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence. The 2017 ADA and AADE consensus report on language in diabetes care (Diabetes Care 40:1790) asks writers not to equate a person with the condition ('diabetic'); found by web search today. The rest of the page already says 'people with type 2 diabetes'. The read-aloud script already says 'in treated diabetes'.",
+   "reason": "A small change that follows the profession's own language guidance and the page's other wording.",
+   "audio": false
+  },
+  {
+   "id": "ch13-d-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as the 'treated diabetic' finding. The read-aloud script has 'before anyone is labeled diabetic'.",
+   "reason": "Same language point; the meaning (do not diagnose from one stress reading) is kept.",
+   "audio": true
+  },
+  {
+   "id": "ch13-d-F010",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the problem and the solution: the problem never says the sample was fasting.",
+   "reason": "Dropping one word makes the solution match the problem; the interpretation is unchanged.",
+   "audio": false
+  },
+  {
+   "id": "ch13-d-F011",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the Check line: 'One catch: ...' is followed at once by 'The one subtlety is (c)'.",
+   "reason": "A one-word fix to two sentences that each claim to be the only exception.",
+   "audio": false
+  },
+  {
+   "id": "ch13-d-F012",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched the page: 'diaphoresis' and 'tachycardia' are not explained anywhere, while the same box and the rest of the chapter gloss other clinical words (NPO, hepatomegaly, xerostomia). The meanings given are the standard ones. The read-aloud script already says 'sweating, tremor, a fast heart rate'.",
+   "reason": "Two short glosses in the book's own style; nothing else changes.",
+   "audio": false
+  },
+  {
+   "id": "ch13-d-F013",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched the page: 'neuroglycopenia' appears only in the Summary and is never defined.",
+   "reason": "A summary should not bring in a new undefined term; the replacement uses the section's own words.",
+   "audio": false
+  },
+  {
+   "id": "ch13-d-F014",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "The page gives no source for the superlative. High blood pressure is far more common in U.S. adults than diabetes (from my own knowledge of CDC figures, not fetched today; the book's own figure for diabetes is about 12%).",
+   "reason": "Softening to 'one of the chronic conditions' removes an unsupported claim and adds none.",
+   "audio": false
+  },
+  {
+   "id": "ch13-d-F015",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Figure 13.9.1. The insulin box reads 'OFF: gluconeogenesis, glycogenolysis', the glucagon box reads 'OFF: glycogenesis, glycolysis', and the end boxes read 'back to 70-99 mg/dL'. The alt text has none of these three items. The new alt text matches the picture and has no quote marks that would break the attribute.",
+   "reason": "The alt text leaves out what the picture teaches; the addition is exact.",
+   "audio": false
+  },
+  {
+   "id": "ch13-d-F019",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the line in the source.",
+   "reason": "Only the author knows whether the lab is in the manual now. He should delete the note or choose the replacement.",
+   "audio": false
+  },
+  {
+   "id": "ch13-d-F020",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked Section 13.1 (page 597188): it has its own heading 'Flavin adenine dinucleotide (FAD)', the structure figure and the riboflavin link. Section 13.4 only uses FADH2 in the ATP count. The Glossary (page 488232) also files FAD under Section 13.4.",
+   "reason": "The link is wrong, but the same entry is in the Glossary and the index tag follows the section (CONVENTIONS.md). The author should move all three together, not this table alone.",
+   "audio": false
+  },
+  {
+   "id": "ch13-d-F021",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Looked at the step 6 structures on this page (alt text of g3p and bpg): C1 has a C=O before and after; it gains a second bond to oxygen. Worked Example 2 and Chapter Summary part 2 on this page both say 'more C-O bonds'.",
+   "reason": "No C=O appears in the only dehydrogenase step of glycolysis. The new words are the page's own rule.",
+   "audio": false
+  },
+  {
+   "id": "ch13-d-F022",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Compared with Section 13.7, which counts lecture step 1 as glucose to G6P to G1P (hexokinase, then phosphoglucomutase). The summary says 'glucose to glycogen takes three steps' and then starts at glucose-6-phosphate.",
+   "reason": "The first step now starts at glucose, as in 13.7. Enzyme names and classes are right.",
+   "audio": false
+  },
+  {
+   "id": "ch13-d-F023",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Section 13.7 text says 'In the liver (and kidney)' and Table 13.8.1 says 'liver and kidney cells'. The point here is liver versus muscle.",
+   "reason": "'Liver, not muscle' is accurate and keeps the contrast. Note for the author: the Figure 13.7.2 caption in Section 13.7 still says 'Only the liver has glucose-6-phosphatase'.",
+   "audio": false
+  },
+  {
+   "id": "ch13-d-F024",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "The Key Terms table and the Case Question answer on the same page say 'most amino acids'. Of the 20, only leucine and lysine cannot give glucose.",
+   "reason": "One word, so the page says the same thing in all three places.",
+   "audio": false
+  },
+  {
+   "id": "ch13-d-F025",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Glycolysis has four kinase steps (1, 3, 7, 10); this page calls 1, 3 and 10 'the three kinase steps'. Steps 1 and 3 are the ones undone by phosphatases.",
+   "reason": "Naming the steps removes the doubt and is correct.",
+   "audio": false
+  },
+  {
+   "id": "ch13-d-F026",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "CONVENTIONS.md: a coenzyme is organic and usually vitamin-derived. The sentence after the lead says the vitamins 'become' the coenzymes.",
+   "reason": "The bold lead now says what the sentence says. The same lead is in Section 13.1 (page 597188), outside this batch.",
+   "audio": false
+  },
+  {
+   "id": "ch13-d-F027",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 13.6: the oxidative phase is two dehydrogenase steps. Read Worked Example 3 in full. Chapter Summary part 7 on the same page describes the phase in one line the same way ('glucose-6-phosphate to ribulose-5-phosphate + CO2, dehydrogenases'). My answer for the four columns matches the book's.",
+   "reason": "The lumped wording is a simplification, and the keyed table is right. The fix would leave 'Second step' in the caption, the solution and the Check, so the example would name it two ways. Not worth a publication change.",
+   "audio": false
+  },
+  {
+   "id": "ch13-d-F028",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Companion to the Example 3 problem finding; same check.",
+   "reason": "Without the change to the problem statement, 'each enzyme' has nothing to refer to. The class given (oxidoreductase) is right as it stands.",
+   "audio": false
+  },
+  {
+   "id": "ch13-d-F029",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Searched the whole book. 'Key Idea' is the book's name for the numbered parts of every Chapter Summary: the front matter page 597270 says the Chapter Guide has 'short Key Ideas', the Chapter 10, 11 and 12 guides say 'Each Key Idea is the lecture in a few lines', and the Chapter 14 guide uses 'Key Idea 3' in the same way.",
+   "reason": "The label is not broken; it is used across the book and part 4 is easy to find. Changing it here only would make Chapter 13 differ from the other guides.",
+   "audio": false
+  },
+  {
+   "id": "ch13-d-F030",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Same check as the Example 2 finding.",
+   "reason": "Same reason: 'Key Idea 7' is the book-wide label for part 7 of the Chapter Summary.",
+   "audio": false
+  },
+  {
+   "id": "ch13-d-F031",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the concept map. The detail boxes are the lower row with a pale purple fill; the main boxes above them are white. (The top 'Glucose' box is also purple, so color alone is not even exact.)",
+   "reason": "Adding 'lower' gives a cue that does not depend on color and is true for this map. The same sentence is on all 15 Chapter Guide pages, so the coordinator may want to make the same change wherever the purple boxes are the lower row.",
+   "audio": false
+  },
+  {
+   "id": "ch13-e-F001",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": false,
+   "check": "Read Problem 13.51 and its answer. The question asks about plaque pH and a 'xylitol-sweetened drink'; the answer is right for bacterial acid. It does not mention that an acidic drink can erode enamel directly, which Section 13.7 does say for sports drinks. I did not fetch the cited beverage pH paper.",
+   "reason": "The answer is not wrong for the question asked, so I rate this Minor. Adding the erosion caution is new content with a new number; the author should decide whether to add it.",
+   "severity": "Minor",
+   "audio": false
+  },
+  {
+   "id": "ch13-e-F002",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": false,
+   "check": "Section 13.1 says thiamine is given 'before or with IV dextrose'; the stem says 'before'. Web search today: StatPearls (Wernicke encephalopathy) says thiamine should be given before or alongside glucose; another StatPearls article says before. So the stem is traditional teaching, not an error.",
+   "reason": "The stem is stricter than the book's own Section 13.1 but matches some current sources, so I rate it Minor. Rewording the question changes what is asked, and it is clinical wording; the author should decide.",
+   "severity": "Minor",
+   "audio": false
+  },
+  {
+   "id": "ch13-e-F003",
+   "verdict": "AUTHOR",
+   "valid": "could not check",
+   "severity_ok": false,
+   "check": "Same search as the stem finding. 'Before or along with' is supported. I could not find an authoritative source today for the added sentence that dextrose is not held back in a patient with dangerously low glucose.",
+   "reason": "The added safety sentence is clinical wording I could not confirm. The author should decide the wording of the stem and the answer together.",
+   "severity": "Minor",
+   "audio": false
+  },
+  {
+   "id": "ch13-e-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Solved Problem 13.47 from the table. Pyruvate kinase rises from 20% to 90% in condition 2 because ATP, its inhibitor, is low; nothing in the chapter (13.5, 13.9 table, part (a) of this same answer) teaches ADP or AMP as activators of pyruvate kinase. Phosphofructokinase is the one that binds AMP and ADP.",
+   "reason": "Part (b) contradicted part (a). The new wording is correct for both enzymes. I added the print answer key copy.",
+   "extra_edits": [
+    {
+     "file": "pages/live/597199.html",
+     "old": "<strong>Problem 13.47</strong></p><div>(a) Glucose-6-phosphate inhibits hexokinase (compare 1 and 3); ATP inhibits and ADP/AMP activate phosphofructokinase (compare 1 and 2); ATP and acetyl CoA inhibit pyruvate kinase (compare 1, 2 and 4). (b) Condition 2: with ATP low and ADP/AMP high, phosphofructokinase and pyruvate kinase bind the activators at allosteric sites and run near full speed.",
+     "new": "<strong>Problem 13.47</strong></p><div>(a) Glucose-6-phosphate inhibits hexokinase (compare 1 and 3); ATP inhibits and ADP/AMP activate phosphofructokinase (compare 1 and 2); ATP and acetyl CoA inhibit pyruvate kinase (compare 1, 2 and 4). (b) Condition 2: with ATP low and ADP/AMP high, phosphofructokinase binds its activators at an allosteric site, pyruvate kinase is no longer held back by ATP, and both run near full speed."
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch13-e-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Section 13.6 (page 597194) says the red cell has 'no other NADPH source'. Red cells do have other defenses (catalase, for example), so 'only defense' overstates it.",
+   "reason": "The new wording says what 13.6 teaches. I added the print answer key copy.",
+   "extra_edits": [
+    {
+     "file": "pages/live/597199.html",
+     "old": "<strong>Problem 13.49</strong></p><div>The oxidative phase of the pentose phosphate pathway is blocked, so NADPH production falls (and, with it, ribose-5-phosphate from the oxidative route). Red blood cells are hit first because NADPH is their only defense against oxidants: without it",
+     "new": "<strong>Problem 13.49</strong></p><div>The oxidative phase of the pentose phosphate pathway is blocked, so NADPH production falls (and, with it, ribose-5-phosphate from the oxidative route). Red blood cells are hit first because this pathway is their only source of NADPH, which they need to defend against oxidants: without it"
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch13-e-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Ordinary wine is not fizzy: the CO2 escapes during fermentation. Beer and sparkling wine keep it.",
+   "reason": "A small false aside made true. I added the print answer key copy.",
+   "extra_edits": [
+    {
+     "file": "pages/live/597199.html",
+     "old": "in beer and wine both the gas and the ethanol are kept. Like lactate formation, the point of step 2 is to regenerate NAD<sup>+</sup>.</div></div>",
+     "new": "in beer and wine the ethanol is kept (and in beer and sparkling wine, the gas too). Like lactate formation, the point of step 2 is to regenerate NAD<sup>+</sup>.</div></div>"
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch13-e-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Section 13.3 table (page 597191): pancreatic amylase gives 'Maltose, maltotriose, small branched dextrins', which are larger than maltose.",
+   "reason": "'Smaller fragments' reads as smaller than maltose. 'Other short fragments' agrees with 13.3. I added the print answer key copy.",
+   "extra_edits": [
+    {
+     "file": "pages/live/597199.html",
+     "old": "<strong>Cumulative Problem 13.5 (Chapters 5, 8 and 13)</strong></p><div>(a) <strong>Salivary &alpha;-amylase</strong> in the mouth and <strong>pancreatic &alpha;-amylase</strong> in the small intestine hydrolyze the <strong>&alpha;-1,4 glycosidic (acetal) bonds</strong> (Chapters 5 and 8) to maltose and smaller fragments;",
+     "new": "<strong>Cumulative Problem 13.5 (Chapters 5, 8 and 13)</strong></p><div>(a) <strong>Salivary &alpha;-amylase</strong> in the mouth and <strong>pancreatic &alpha;-amylase</strong> in the small intestine hydrolyze the <strong>&alpha;-1,4 glycosidic (acetal) bonds</strong> (Chapters 5 and 8) to maltose and other short fragments;"
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch13-e-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "The question asks why the step 'traps' glucose. The chapter keeps 'committed' for phosphofructokinase (Problem 13.6), and Problem 13.47(c) says glucose 6-phosphate can still go to glycogen or the pentose phosphate pathway.",
+   "reason": "'Trapped' is the chapter's word and the question's word. I added the print answer key copy.",
+   "extra_edits": [
+    {
+     "file": "pages/live/597199.html",
+     "old": "or through the glucose transporter; the cell has committed it. (c) Both are <strong>peptide hormones</strong> (chains of amino acids, Chapter 10). <strong>Insulin</strong>, released after a meal, signals cells to take up glucose and store it as glycogen and fat; <strong>glucagon</strong>, released during fasting, signals the liver to break down glycogen and make new glucose.</div></div>",
+     "new": "or through the glucose transporter; the glucose is trapped in the cell. (c) Both are <strong>peptide hormones</strong> (chains of amino acids, Chapter 10). <strong>Insulin</strong>, released after a meal, signals cells to take up glucose and store it as glycogen and fat; <strong>glucagon</strong>, released during fasting, signals the liver to break down glycogen and make new glucose.</div></div>"
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch13-e-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted the '?' cells in the Problem 13.46 table: two in each of the four rows, and the answer fills two per row.",
+   "reason": "The stem miscounts the blanks.",
+   "audio": false
+  },
+  {
+   "id": "ch13-e-F010",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the source: the task is in the sentence above the table and only the answer follows it.",
+   "reason": "Harmless trim of a caption note that points the wrong way.",
+   "audio": false
+  },
+  {
+   "id": "ch13-e-F011",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Problems 13.55 to 13.67: only 13.58, 13.59, 13.62 and 13.67 describe a step; the rest are matching, fill-in, true or false, multiple choice and word roots.",
+   "reason": "The instruction now fits the group. No answer changes.",
+   "audio": false
+  },
+  {
+   "id": "ch13-e-F015",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Checked the file now on disk: pages/live/597243.html is 12,068 bytes, saved 13:36, and contains the 'Review Games' heading once. A read-only fetch of the public page today shows the same headings in the same order. So the snapshot was refreshed after this finding was written.",
+   "reason": "The stale snapshot no longer exists; the current file matches the live page. Nothing to apply.",
+   "audio": false
+  },
+  {
+   "id": "ch13-e-F016",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched the game source in the local clone (github/metabolism/index.html, commit 8441502): 'Pathway Order' and 'Count the Coenzymes' do not occur; the topic labels are 'Put it in order', 'Coenzyme count' and 'Fuel scenarios', and 'Fuel Fates & Health' is a category. Read the data behind them: 'Put it in order' has glucose to ATP, the Cori cycle and glycogen to energy; 'Coenzyme count' has glycolysis, pyruvate to acetyl CoA and both fermentations. I did not play the game. The old string matches the refreshed snapshot once and the live page still has it.",
+   "reason": "The page names buttons the game does not have. The new names are the game's own. The topics in parentheses broadly fit the two sets I read; I did not read the 'Fuel scenarios' questions.",
+   "audio": false
+  }
+ ],
+ "new_findings": [],
+ "not_checked": []
+}

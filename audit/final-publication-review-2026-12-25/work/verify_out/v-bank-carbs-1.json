@@ -1,0 +1,131 @@
+{
+ "batch": "v-bank-carbs-1",
+ "results": [
+  {
+   "id": "bank-carbs-1-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the item and Section 8.6 (597139): 'lactase hydrolyzes the β(1→4) link of lactose; no human enzyme hydrolyzes the β(1→4) links of cellulose'. The old hint ('Human digestive enzymes fit α links only') is false. Checked the new hint against x[1] of the same item ('Amylase fits only α(1→4) links, in cows and in humans') and against Section 8.7. The keyed choice stays the only right one. old occurs once in h.",
+   "reason": "The hint states a false rule that the book contradicts. The new hint is true, short and matches the item's own feedback.",
+   "audio": false
+  },
+  {
+   "id": "bank-carbs-1-F002",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the item and Section 8.6. 'Humans cannot digest them' (β bonds) is false for lactose. The reviewer's new clause ('no enzyme for a β(1→4) link between two glucose units') is an absolute claim I could not confirm; as far as I recall, intestinal lactase has some activity on cellobiose (from memory, not looked up). The book's own sentence is about cellulose, which I could confirm in 8.6 and 8.7.",
+   "reason": "Problem is real. I changed the new clause to the book's own wording about cellulose, which is safely true and still fits the sentence before it.",
+   "new": [
+    "Maltase does not break β bonds, and no human enzyme breaks the β(1→4) links of cellulose."
+   ],
+   "audio": false
+  },
+  {
+   "id": "bank-carbs-1-F003",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": false,
+   "severity": "Minor",
+   "check": "Read 8.3 (597136): HbA1c appears once, as a pointer to Section 8.4. Read 8.4 (597137): the nursing box teaches that the open-chain aldehyde reacts with an amine group of hemoglobin. Searched pages/live/*.html for fb-3B-2112: no Try It frame lists it. js/widget.js uses sec only for the chmax filter, by chapter number, so a retag inside one chapter changes no set. old occurs once in sec.",
+   "reason": "The idea is first taught in 8.4 and no page frame names the item, so the retag is safe. Severity is Minor because the tag change has no effect on any set.",
+   "audio": false
+  },
+  {
+   "id": "bank-carbs-1-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read 8.3 and 8.4: the 120-day life of the red cell and the two-to-three-month average are stated only in the 8.4 box. Searched pages/live/*.html for fb-3B-2113: no frame lists it. old occurs once in sec.",
+   "reason": "The fact is first taught in 8.4 and no page frame names the item, so the retag is safe.",
+   "audio": false
+  },
+  {
+   "id": "bank-carbs-1-F005",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Ran js/fbx.js (FBX.figBlock) on fb-3B-0735, 0736 and 0742 in a browser. Labels read: 'label a is on C1; label b is on C2; label c is on C4; label d is on C5', 'label a is on C2 ... label d is on the ring O', and 'label a is on C1 of the right ring'. The drawings show no carbon numbers. The text comes from fbA11yRingText and fbA11yTagText.",
+   "reason": "The spoken label gives carbon numbers that the picture hides. Fixing it means a change to the widget code, so the author must decide how positions should be spoken when a ring is drawn without numbers.",
+   "audio": false
+  },
+  {
+   "id": "bank-carbs-1-F007",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Ran FBX.optLabels on fb-3B-0935. Choice B reads '3 carbons, 2 × OH on an end carbon, OH on a chain carbon'. Choice D reads 'O double-bonded to an end carbon, OH on an end carbon, NH2 on a chain carbon' with no 'drawn as' formula. Choices A and C do get one. The drawings are right.",
+   "reason": "Two of the four spoken labels can be misheard. The fix is a change to the label code in js/fbx.js, which is the author's call.",
+   "audio": false
+  },
+  {
+   "id": "bank-carbs-1-F012",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 8.6 (597139): 'Fermenting milk uses up part of the lactose, and aged cheese contains very little'. 'Much of the lactose' is too strong for yogurt. With 'part of', the keyed choice is still the only choice that is true. old occurs once in c[0].",
+   "reason": "The change matches the book's own words and keeps the key the single right answer.",
+   "audio": false
+  },
+  {
+   "id": "bank-carbs-1-F013",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as F012. Searched the Chapter 8 page texts for live cultures or bacterial lactase in yogurt: no hit. The reviewer's added sentence about live bacteria carrying their own lactase is a new claim that the book does not make.",
+   "reason": "Change 'much of' to 'part of' only. I removed the added sentence because it is a new claim that would need a source.",
+   "new": [
+    "During fermentation, bacteria break down part of the milk's lactose and turn it into lactic acid (which makes yogurt tangy)."
+   ],
+   "audio": false
+  },
+  {
+   "id": "bank-carbs-1-F014",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 8.7 (597140): it speaks of microorganisms in herbivores and termites and never says that no animal makes cellulase. Some animals (for example some termites) do make their own cellulase, so 'Animals do not make an enzyme' is too broad. 'Cows and humans' is true and is all the question needs. old occurs once in w.",
+   "reason": "Small, true narrowing of an over-broad statement. I did not look up the cited paper; the general fact is well known.",
+   "audio": false
+  },
+  {
+   "id": "bank-carbs-1-F015",
+   "verdict": "AUTHOR",
+   "valid": "could not check",
+   "severity_ok": true,
+   "check": "Read the item. Searched the book: 'poorly controlled diabetes' is in five live pages (597172 in Chapter 11, 13.9, 15.1, 15.2, 15.5) and 'uncontrolled diabetes' in several more pages and five bank items. I did not look up the ADA and ADCES language guidance.",
+   "reason": "The chemistry is fine. Whether to drop 'poorly controlled' is a wording policy for the whole book, not for one item, so the author should decide it once for all pages.",
+   "audio": false
+  },
+  {
+   "id": "bank-carbs-1-F016",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the item: two of the four choices (sorbitol, gluconic acid) are not sugars. Section 8.5 (597138) says 'brick-red' for Cu2O each time and never 'orange-red'. The new stem keeps the HTML (one sup pair). Key (lactose) stays the only reducing sugar. old occurs once in q.",
+   "reason": "Both parts are real and the fix is two small word changes that match the book.",
+   "audio": false
+  },
+  {
+   "id": "bank-carbs-1-F017",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the explanation and solved it: C2, C3 and C4 are chiral, n = 3, 2^3 = 8. The key and the explanation are right.",
+   "reason": "The sentence is a little clumsy but correct and clear enough. This is a style change, below the bar for a publication fix.",
+   "audio": false
+  },
+  {
+   "id": "bank-carbs-1-F018",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched the Chapter 8 page texts: 'hexopyranose' has no hit; 8.4 defines 'pyranose' as the six-membered ring and 8.2 teaches 'aldohexose'. Checked the science: C1 OH up is β, C2 down, C3 up, C4 up is galactose, so the key holds. old occurs once in q.",
+   "reason": "The stem uses a word the book never teaches. The new wording uses the book's words and changes nothing else.",
+   "audio": false
+  }
+ ],
+ "new_findings": [],
+ "not_checked": []
+}

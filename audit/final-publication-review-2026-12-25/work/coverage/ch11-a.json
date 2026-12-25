@@ -1,0 +1,19 @@
+{
+ "packet": "ch11-a",
+ "pages_reviewed": [
+  "597049",
+  "597166",
+  "597167",
+  "597168",
+  "597169"
+ ],
+ "images_viewed": 39,
+ "images_total": 39,
+ "assessment_items": 37,
+ "not_reviewed": [
+  "Embedded content inside iframes was not opened: the four 'Listen to this section' recordings (audio not compared with page text), the two Amoeba Sisters videos (content and caption quality not checked), the Enzyme Bench hands-on lab (11.3 and 11.4), and the 41 question-bank items in the 11.4 Try It set (fb-3B-0131 … fb-3B-2122), which belong to the bank packets.",
+  "The Experiment 13 lab manual PDF and virtual lab were only checked for a live link, not compared with the 'In the Lab' box line by line."
+ ],
+ "limits": "Reviewed from the review text plus raw HTML; pages were not rendered in a browser, so phone layout, the swipe-sideways figures, the desktop/phone figure swap in 11.4 and print layout were not tested. Source links were checked only for an HTTP response: CDC (2), BLS, Wiley DOI and ChemistryViews (2) returned 403 to an automated request (bot blocking) and the CalEPA link returned a redirect, so those seven were not confirmed live. The origin of the three lecture-slide figures (Slide26, Slide68, Slide69) could not be verified. One image file (g3p.svg) appears twice in 11.1; 38 distinct files, 39 placements, all viewed.",
+ "summary": "No Critical or Major findings. All 37 assessed items were solved independently; 36 match the key and one (11.3 Example 2e) has a right answer with a misleading Check line. Every enzyme-class assignment in 11.1 (10 reactions in Example 1 and Practice 11.1, plus the class table) is correct against EC classes and the book's conventions, and all 15 metabolite structures are drawn correctly. Graphs in 11.3 and 11.4 have correct axes, shapes and optima; only small drawing flaws (curve start, cropped slide, touching shapes, color-only solid lines). Five Moderate items: CK-MB shown as a current heart-attack test; heat stroke tied to 41–42 °C instead of about 40 °C; Example 2 Check treats every pH loss as permanent; the only noncompetitive example (cyanide) binds in the active site, against the table's own rule; and three lecture-slide figures whose origin the author should confirm. Minor items include the EC fourth-digit meaning, 'Hg2+ from fish' (it is methylmercury), salivary peroxidase said to give O2, 'one test question' for three inhibitor types, DIFP called a nerve gas, a skipped heading level in 11.2, undefined THF, and thin learning objectives in 11.2 and 11.3. Drug and poison mechanisms (statins, methotrexate, penicillin, aspirin, organophosphates, fomepizole, warfarin, doxycycline) and the Central Valley chlorpyrifos and medical-supervision facts check out. Third-party credits are complete for the Ball figures, the PDB image, the chapter photo and the AI illustration."
+}

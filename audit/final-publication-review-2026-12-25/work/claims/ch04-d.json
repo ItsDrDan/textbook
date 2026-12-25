@@ -1,0 +1,137 @@
+[
+ {
+  "page": "597100",
+  "section": "4.11",
+  "kind": "claim",
+  "text": "70% isopropyl alcohol swabs denature bacterial proteins",
+  "source_given": "none on this page; the sentence points to Section 4.4, which cites CDC, Chemical Disinfectants (https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/chemical-disinfectants.html)",
+  "status": "sourced",
+  "note": "Sourced by cross-reference to Section 4.4."
+ },
+ {
+  "page": "597100",
+  "section": "4.11",
+  "kind": "claim",
+  "text": "Liver alcohol dehydrogenase oxidizes ethanol, methanol and ethylene glycol; the products of methanol and ethylene glycol are the poisons; antidotes work by keeping the enzyme busy",
+  "source_given": "none on this page; points to Sections 4.5 and 4.6",
+  "status": "unsourced",
+  "note": "Section 4.5 cites NIAAA (Zakhari 2006) for ethanol only. 'Keeping the enzyme busy' fits ethanol, not fomepizole (see findings)."
+ },
+ {
+  "page": "597100",
+  "section": "4.11",
+  "kind": "claim",
+  "text": "Ethylene glycol is toxic because alcohol dehydrogenase oxidizes it to oxalic acid; propylene glycol oxidizes to normal metabolites",
+  "source_given": "none; points to Section 4.6",
+  "status": "doubtful",
+  "note": "Direction is right, but alcohol dehydrogenase does only the first step; other enzymes finish the oxidation, and glycolic acid causes the acidosis (see findings)."
+ },
+ {
+  "page": "597100",
+  "section": "4.11",
+  "kind": "claim",
+  "text": "Eugenol and thymol are phenolic antiseptics",
+  "source_given": "none; points to Section 4.7",
+  "status": "unsourced",
+  "note": "Correct, standard dental chemistry."
+ },
+ {
+  "page": "597100",
+  "section": "4.11",
+  "kind": "claim",
+  "text": "Xylitol and sorbitol cause little or no tooth decay",
+  "source_given": "none; points to Section 4.6",
+  "status": "unsourced",
+  "note": "Consistent with Section 4.6 (sorbitol fermented slowly, xylitol hardly at all). No citation in either place that I saw."
+ },
+ {
+  "page": "597100",
+  "section": "4.11",
+  "kind": "claim",
+  "text": "Halitosis is largely methanethiol and other volatile sulfur compounds",
+  "source_given": "none; points to Section 4.9, which cites Suzuki et al., J Appl Oral Sci 2018 (https://pmc.ncbi.nlm.nih.gov/articles/PMC5777415/)",
+  "status": "sourced",
+  "note": "Sourced by cross-reference. The chapter opener names hydrogen sulfide first, then methanethiol; wording here is compatible."
+ },
+ {
+  "page": "597100",
+  "section": "4.11",
+  "kind": "claim",
+  "text": "Boiling points: ethanol 78 °C, ethylene glycol 198 °C, glycerol 290 °C; butane −1, ethyl methyl ether 7, 1-propanol 97, 1,2-propanediol 188 °C",
+  "source_given": "none",
+  "status": "unsourced",
+  "note": "Reference values; all agree with standard handbook data to rounding (ethylene glycol 197–198 °C). A general data-source line would cover them."
+ },
+ {
+  "page": "597100",
+  "section": "4.11",
+  "kind": "claim",
+  "text": "Thiols are detected by the nose at extremely low concentrations (Case Question 4.1)",
+  "source_given": "none",
+  "status": "unsourced",
+  "note": "Correct, general knowledge; same statement in Section 4.9."
+ },
+ {
+  "page": "597100",
+  "section": "4.11",
+  "kind": "claim",
+  "text": "Oxidizing mouth rinses turn sulfur compounds into odorless products beyond the disulfide (Case Question 4.3)",
+  "source_given": "none",
+  "status": "unsourced",
+  "note": "Plausible and consistent with the chapter opener; no citation in this chapter for oxidizing rinses (Section 4.9 cites only zinc rinses)."
+ },
+ {
+  "page": "597100",
+  "section": "4.11",
+  "kind": "claim",
+  "text": "Disulfide bonds cross-link proteins such as keratin and insulin (Key Terms)",
+  "source_given": "none",
+  "status": "unsourced",
+  "note": "Correct, basic biochemistry; taught in Chapter 10."
+ },
+ {
+  "page": "597100",
+  "section": "4.11",
+  "kind": "claim",
+  "text": "Alcohol dehydrogenase oxidizes ethanol to acetaldehyde using NAD+ and turns methanol into formaldehyde (Key Terms)",
+  "source_given": "none; row links to Section 4.5, which cites NIAAA (Zakhari 2006)",
+  "status": "sourced",
+  "note": "Sourced by cross-reference."
+ },
+ {
+  "page": "597100",
+  "section": "4.11",
+  "kind": "credit",
+  "text": "Figure 4.11.1 and the seven drawn reaction examples",
+  "source_given": "\"Reaction examples drawn with the Bond Voyage! engine (ItsDrDan), CC BY 4.0.\" plus page line \"Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.\"",
+  "status": "credit complete",
+  "note": "Author's own figures. Three of the drawn examples are in a different drawing style; credit is still the author's."
+ },
+ {
+  "page": "597100",
+  "section": "4.11",
+  "kind": "credit",
+  "text": "Concept map (figures/conceptmaps/ch04.svg) and the worked-example and exercise structures (figures/batchFJ/*.svg)",
+  "source_given": "page line \"Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.\"",
+  "status": "credit complete",
+  "note": "Author's own. No third-party figures or adapted text found on this page."
+ },
+ {
+  "page": "597100",
+  "section": "4.11",
+  "kind": "credit",
+  "text": "Page as a whole (text written by the author)",
+  "source_given": "no visible 'Written by ... / license' line in the page body; tools/author_tags_2026-11-13.json lists 597100 among pages that carry LibreTexts author and license tags",
+  "status": "credit complete",
+  "note": "Could not see the live LibreTexts footer from the review text; taken from the tag record."
+ },
+ {
+  "page": "597100",
+  "section": "4.11",
+  "kind": "credit",
+  "text": "Three videos listed under Video Lessons (ItsDrDan YouTube)",
+  "source_given": "titles and lengths only; full credit is in Sections 4.5 and 4.8 where they are embedded",
+  "status": "credit complete",
+  "note": "Lengths match VIDEO-CATALOG.md (10:26, 9:27, 11:47)."
+ }
+]

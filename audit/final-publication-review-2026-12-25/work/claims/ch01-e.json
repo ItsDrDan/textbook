@@ -1,0 +1,173 @@
+[
+ {
+  "page": "597063",
+  "section": "1.10",
+  "kind": "claim",
+  "text": "ADAPT homework: each student gets 50 questions drawn from a bank of 114, 100 points, three attempts, hint after a wrong answer; every question public under CC BY 4.0",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Not checked in ADAPT itself. The repo note adapt/README.md (update of 2026-11-13) lists \"Ch1 114\" for the live course; draw size, points and attempts not verified."
+ },
+ {
+  "page": "597063",
+  "section": "1.10",
+  "kind": "claim",
+  "text": "Boiling points used as data: 1-propanol 97 °C, ethyl methyl ether 7 °C, methanol 65 °C, methanethiol 6 °C, ethylamine 17 °C, trimethylamine 3 °C, butane −1 °C, propanal 48 °C, ethylene glycol 197 °C, isopropyl alcohol 82 °C, acetone 56 °C, butan-1-ol 118 °C, butane-1,4-diol 230 °C",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "All agree with standard handbook values (CRC / PubChem) to the rounding shown. No source line on the page; a general \"Data: CRC Handbook / PubChem\" line would cover them."
+ },
+ {
+  "page": "597063",
+  "section": "1.10",
+  "kind": "claim",
+  "text": "Melting points: stearic acid 69 °C, oleic acid 13 °C, NaCl 801 °C, propan-1-ol −126 °C",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Agree with handbook values."
+ },
+ {
+  "page": "597063",
+  "section": "1.10",
+  "kind": "claim",
+  "text": "Water solubility: butan-1-ol about 7 g per 100 mL; butane-1,4-diol miscible; acetaminophen roughly 14 g/L; ibuprofen about 0.02 g/L; 1-pentanol a few g per 100 mL; 1-octanol barely dissolves",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Agree with PubChem-level values (butan-1-ol 7.3 g/100 mL at 25 °C; acetaminophen 14 g/L at 25 °C; ibuprofen 21 mg/L; 1-pentanol 2.2 g/100 mL; 1-octanol about 0.5 g/L)."
+ },
+ {
+  "page": "597063",
+  "section": "1.10",
+  "kind": "claim",
+  "text": "Lidocaine is \"the most common dental local anesthetic\" (Problem 1.57)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Generally accepted for U.S. dental practice; articaine leads in some other countries. Could read \"the most widely used dental local anesthetic in the United States\"."
+ },
+ {
+  "page": "597063",
+  "section": "1.10",
+  "kind": "claim",
+  "text": "\"An antiseptic swab works partly because the liquid evaporates quickly\" (Problem 1.56(c) answer)",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Evaporation is not a mechanism of antisepsis; Section 1.8 (citing CDC, Chemical Disinfectants) says pure alcohol evaporates too fast. See finding."
+ },
+ {
+  "page": "597063",
+  "section": "1.10",
+  "kind": "claim",
+  "text": "Ethylene glycol (antifreeze) is toxic (Problem 1.56(c) answer)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (toxic if swallowed); standard knowledge."
+ },
+ {
+  "page": "597063",
+  "section": "1.10",
+  "kind": "claim",
+  "text": "D5W is 5% dextrose (glucose) in water, given IV to a patient who is NPO; fat-based drugs need a lipid carrier (emulsion) (Problem 1.60)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "D5W definition is standard. \"Nonpolar drugs need a lipid-based carrier (an emulsion)\" is a simplification: co-solvents, surfactants and cyclodextrins are also used."
+ },
+ {
+  "page": "597063",
+  "section": "1.10",
+  "kind": "claim",
+  "text": "In diabetic ketoacidosis the body makes large amounts of acetone and the breath smells fruity (Problem 1.61)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard clinical teaching; acetone forms from acetoacetate. Section 1.6 table makes the same statement."
+ },
+ {
+  "page": "597063",
+  "section": "1.10",
+  "kind": "claim",
+  "text": "Eugenol (clove oil) is mixed with zinc oxide to make a temporary dental cement; it \"stays put in the cement rather than washing away in saliva\" (Problem 1.62)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "ZOE cement is standard. The \"stays put\" explanation by dispersion forces is a simplification (eugenol also reacts with ZnO to form zinc eugenolate); same wording as Section 1.8."
+ },
+ {
+  "page": "597063",
+  "section": "1.10",
+  "kind": "claim",
+  "text": "Sodium fluoride is the active ingredient in fluoride varnish and is soluble in water (Problem 1.62(d))",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (5% NaF varnish; about 4 g/100 mL)."
+ },
+ {
+  "page": "597063",
+  "section": "1.10",
+  "kind": "claim",
+  "text": "Aspartame is \"the sweetener in sugar-free gum\"; vitamin B5 (pantothenic acid) and aspartame contain an amide (Problem 1.76)",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Amide statement correct. Sugar-free gum is sweetened mainly with sugar alcohols; aspartame is one added sweetener in many brands. See finding."
+ },
+ {
+  "page": "597063",
+  "section": "1.10",
+  "kind": "claim",
+  "text": "Oleic acid has a cis C=C; oils rich in unsaturated fatty acids are liquids while saturated fats are solids (Problem 1.64)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct; taught with sources in Chapter 9."
+ },
+ {
+  "page": "597063",
+  "section": "1.10",
+  "kind": "credit",
+  "text": "8 figures on the page (formaldehyde, acetone, lidocaine, eugenol, ibuprofen, three IMF sketches), all the author's own drawings",
+  "source_given": "Page-end line: \"Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.\"",
+  "status": "credit complete",
+  "note": "No third-party figures or adapted text on this page."
+ },
+ {
+  "page": "597232",
+  "section": "1.11",
+  "kind": "credit",
+  "text": "Lewis Structure Studio (embedded game)",
+  "source_given": "\"Lewis Structure Studio by ItsDrDan (Daniel Kwasniewski, Fresno City College): Dr. Dan's Chemistry Study Hub (https://itsdrdan.github.io/games/). Game design and chemistry by ItsDrDan; code written with AI assistance and checked by the author. The game is free to play and embedded by link; it is not part of the licensed text (© ItsDrDan, all rights reserved).\"",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597232",
+  "section": "1.11",
+  "kind": "credit",
+  "text": "Organic Origins, Functional Group Flashcards, Sticky Molecules, Final Boss (embedded games); Carbon Cosmos!, Trail Mixture!, Periodic Pursuit! (linked games); two Try It practice sets",
+  "source_given": "\"Games and practice sets by ItsDrDan (Daniel Kwasniewski, Fresno City College): Dr. Dan's Chemistry Study Hub (https://itsdrdan.github.io/games/). Game design and chemistry by ItsDrDan; code written with AI assistance and checked by the author.\"",
+  "status": "credit incomplete",
+  "note": "Author and link given, but no license statement for these seven games (all rights reserved per their repos) or for the Try It questions (CC BY 4.0 per LICENSE.md). The book-level About/Licensing pages do cover it. See finding."
+ },
+ {
+  "page": "597232",
+  "section": "1.11",
+  "kind": "claim",
+  "text": "\"Students who practice this way stop losing points for missing lone pairs on O and N, which is the most common Lewis-structure error in CHEM 3B\" (Professor Tip)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "The author's own classroom observation; reads as such. No outside source needed, but it is an experience claim, not data."
+ },
+ {
+  "page": "597232",
+  "section": "1.11",
+  "kind": "claim",
+  "text": "Functional Group Flashcards has \"the 16 functional groups\"",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "The live game shows 17. See finding."
+ },
+ {
+  "page": "597232",
+  "section": "1.11",
+  "kind": "claim",
+  "text": "Game descriptions: Sticky Molecules modes (Spot the Forces, Boiling Point Battles, Liquids & Mixing, H-Bond Lab with water, ammonia, methanol, methane); Final Boss Topic Training topics \"Structure & Functional Groups\" and \"IMFs, Polarity & Acid–Base\"; Organic Origins \"Spot the Group\"; Carbon Cosmos planet Functiona (Unit 1), Madame Isomer; Trail Mixture 100 miles per leg, Hybrid Orchards Day Hike; Periodic Pursuit Functional Group Pursuit and Case Book",
+  "source_given": "",
+  "status": "sourced",
+  "note": "Each name was found in the source of the live game page fetched on 2026-12-25. Not play-tested."
+ }
+]

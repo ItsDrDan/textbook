@@ -1,0 +1,106 @@
+{
+ "batch": "v-ch12-2",
+ "results": [
+  {
+   "id": "ch12-c-F041",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the case question and Section 12.4. Introns and splicing are taught in 12.4. Page 597178 is Section 12.4.",
+   "reason": "The section list was missing 12.4. The link target is right.",
+   "audio": false
+  },
+  {
+   "id": "ch12-d-F001",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the figure source (met-ser-asp.svg) and viewed the picture. The aspartate side chain is two lines drawn end to end in one straight vertical line, so no corner shows for the CH2. It reads as a carboxylate bonded to the alpha carbon. The figure is used twice on the page.",
+   "reason": "The drawing is wrong as it reads and needs a redraw with a bend or a CH2 label. Figure redraws are the author's call.",
+   "audio": false
+  },
+  {
+   "id": "ch12-d-F002",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched the book: the word tetracycline appears only here, so calcium binding is not taught. Checked the drug facts by search: tetracycline class labels warn of permanent tooth discoloration during tooth development and say these drugs form a stable calcium complex in bone-forming tissue. I read label text in search results and a PubMed review summary, not the full label.",
+   "reason": "Part (b) cannot be answered from the book without the calcium fact. The added clause is true and makes the question fair. The answer does not change.",
+   "audio": false
+  },
+  {
+   "id": "ch12-d-F003",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Chapter 5 is Aldehydes and Ketones and the answer does not use it. The answer uses an intermolecular force idea from Chapter 1, hemoglobin from Chapter 10 and codons from Chapter 12. Both copies of the tag are edited.",
+   "reason": "The chapter tag was wrong.",
+   "audio": false
+  },
+  {
+   "id": "ch12-d-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Thymine has two C=O groups and two ring N-H. It has no NH2. Adenine, guanine and cytosine do. 'Heterocyclic amine' is a term the book teaches in Chapter 7 and uses in 12.1. Both copies are edited.",
+   "reason": "'With amine groups on it' is false for thymine. The new wording is true for all four bases.",
+   "audio": false
+  },
+  {
+   "id": "ch12-d-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the strands by hand. The mRNA is AUG GCU UGU AAA UAG, Met-Ala-Cys-Lys. The change TGT to TGA in the DNA is T to A, which makes UGA, a stop codon, so the protein ends after Met-Ala. Both copies are edited.",
+   "reason": "The question asks about the DNA, so the answer should name T to A. The new text gives both.",
+   "audio": false
+  },
+  {
+   "id": "ch12-d-F006",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Worked the answer by hand. The mRNA 5'-ACG UUA GGC-3' and the anticodon 3'-UGC-5' are correct. 'Flip the direction' is the phrase the author uses in the 12.2 Professor Tip to mean switching the end labels.",
+   "reason": "The answer is right and uses the book's own phrase. Preference.",
+   "audio": false
+  },
+  {
+   "id": "ch12-d-F007",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the question: name a medicine made with recombinant DNA technology. The answer says human insulin, also human growth hormone and many vaccines. Several licensed vaccines are recombinant, so 'many vaccines' is true.",
+   "reason": "The answer is correct. Listing the 12.9 examples is optional. If the author wants the list, the proposed text is accurate.",
+   "audio": false
+  },
+  {
+   "id": "ch12-d-F008",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Worked it by hand. Template 3'-TAC ATG TAG ACT-5' gives mRNA 5'-AUG UAC AUC UGA-3', Met-Tyr-Ile, then stop.",
+   "reason": "The answer is correct. Stop codons are taught in 12.6. The note is optional.",
+   "audio": false
+  },
+  {
+   "id": "ch12-d-F010",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Searched for the source. A 2020 worldwide survey of PKU gene variants found Arg408Trp to be the most common, at about 22% of variant alleles. So the sentence is true as written.",
+   "reason": "Adding 'worldwide' is harmless but not needed.",
+   "audio": false
+  },
+  {
+   "id": "ch12-d-F011",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the page. The chapters are in brackets after the problem number on the same line. The same sentence is on 14 pages of the book.",
+   "reason": "Small true fix. Reviewers of other chapters used 'after' (Chapters 3, 4, 9) and 'beside' (Chapters 2, 7). Use 'after' on all 14 pages.",
+   "audio": false
+  }
+ ],
+ "new_findings": [],
+ "not_checked": []
+}

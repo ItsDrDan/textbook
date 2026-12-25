@@ -1,0 +1,20 @@
+{
+ "packet": "ch08-a",
+ "pages_reviewed": [
+  "597046",
+  "597134",
+  "597135",
+  "597136",
+  "597137"
+ ],
+ "images_viewed": 45,
+ "images_total": 45,
+ "assessment_items": 35,
+ "not_reviewed": [
+  "Picture-based Try It bank questions embedded on 8.2, 8.3 and 8.4 (fb-3B-0720 to 0736, 0744, 0935, 0941): their card images are in the bank-carbs packet, not this one. Text-only stems and stored right answers for the other embedded ids were read from bank/carbs.json and agree with my own answers.",
+  "Video content (YouTube 1Dx7LDwINLU, 417CUTR3H1E, 5L0AmyTCyi4, xMjXa2mliZA) and the read-aloud recordings were not watched or listened to; caption availability was not tested.",
+  "The Hands-on Lab (Chirality Pilot! level 11) and the Types of Carbohydrates virtual lab were not played; only that their links resolve."
+ ],
+ "limits": "Learning Objectives are missing from the review text files (they were read from the raw HTML instead). The chapter-page section blurbs are not in the raw HTML of 597046, so no old/new strings could be given for them. Provenance of Figure 8.4.3 (Slide36.png) cannot be established from the page. 'Reproduced unchanged' was checked against the live Ball, Hill and Scott source pages for 16.1 and 16.4 only. AUDIT TOOLING NOTE for the coordinator: in bank/*.json the field k is a 'calculator' flag (fbx.js: q.k shows the Calculator chip), not the key index; the live widget always grades c[0] as right (widget.js comment 'right answer is stored first, key 0'; fbx.js '+b.dataset.k===0'). The bank packet text files mark choice k as [KEYED], so the 63 items with k=1 (for example fb-3B-0417 and fb-3B-0426 in carbs, 32 in metabolism) show the wrong choice as keyed there. Those are not wrong keys in the book.",
+ "summary": "All five pages read in full; all 45 images opened; every example, exercise and practice item solved independently (35 assessment records, no wrong answer keys). Every Fischer and Haworth drawing was checked against the known configurations (D-glucose, D-galactose, D-mannose, D-fructose, L-glucose, L-mannose, L-galactose, alpha/beta glucose, beta-D-fructofuranose, alpha-L-galactopyranose, sucrose and sucralose): all are correct. No Critical findings. One Major: the alt text of Example 8.1.1(a) calls the choice 'A three-carbon sugar', leaking the answer. Moderate: (1) 8.1 and 8.4 credit lines say the source text is 'reproduced unchanged' when it was edited (verified against the source), and on 8.4 this contradicts the page-bottom 'Written by' line; (2) 'every other carbon' in 8.1 reads as 'alternate carbons' and is a trap for multilingual learners; (3) the polarized-light alt text in 8.2 describes a second polarizer that is not drawn and gets the physics backwards; (4) Figure 8.4.3 is a lecture-slide image in a different drawing style whose authorship should be confirmed. The rest are minor: objectives that do not cover what the Lecture Connection teaches, a mutarotation wording slip, a fructose 'three forms' caption, the D5W 170 kcal/L figure needing its 3.4 kcal/g reason, a blood-type statistic without a source, duplicate Try It sets on 8.4, a Canvas-only handout reference, heading-level and contrast details. Clinical numbers (ADA glucose and HbA1c cut-offs, USDA 47% carbohydrate energy, MedlinePlus urine glucose, WHO aspartame) were checked and are right; all external links tested resolve."
+}

@@ -1,0 +1,236 @@
+[
+ {
+  "page": "597116",
+  "section": "6.8",
+  "kind": "credit",
+  "text": "Adapted section text and equation figures: Ball, Hill and Scott, The Basics of General, Organic, and Biological Chemistry, 15.8",
+  "source_given": "'Adapted from 15.8: Hydrolysis of Esters ... (Ball, Hill and Scott), CC BY-NC-SA 3.0' with link to the LibreTexts source page and the license; authors' full names in the bottom line",
+  "status": "credit incomplete",
+  "note": "Author, source link and license are all present. The line says 'The text is reproduced unchanged', which is not true (see findings). The equation figures are new SVG files, not the source images."
+ },
+ {
+  "page": "597116",
+  "section": "6.8",
+  "kind": "credit",
+  "text": "Page license statements",
+  "source_given": "Mid-page: 'This page is licensed CC BY-NC-SA 4.0, as the source's ShareAlike terms require.' Bottom: 'The original material on this page, including the Lecture Connection, is CC BY 4.0.'",
+  "status": "credit complete",
+  "note": "For the OER librarian: the two statements can both stand (the author can offer his own separable parts under CC BY), but a reader may find them confusing side by side. Book-wide pattern, not specific to this page."
+ },
+ {
+  "page": "597116",
+  "section": "6.8",
+  "kind": "credit",
+  "text": "Embedded video 'Dehydration Synthesis and Hydrolysis' (Amoeba Sisters, YouTube)",
+  "source_given": "'Video by the Amoeba Sisters on YouTube, embedded here. It is not covered by this book's Creative Commons license.'",
+  "status": "credit complete",
+  "note": "Video exists (YouTube oEmbed title and channel match)."
+ },
+ {
+  "page": "597116",
+  "section": "6.8",
+  "kind": "credit",
+  "text": "Embedded video 'Hydrolysis of Esters: Acid and Base (Saponification)' (ItsDrDan)",
+  "source_given": "'Video by Daniel Kwasniewski on the ItsDrDan YouTube channel.'",
+  "status": "credit complete",
+  "note": "Video exists; the YouTube title is 'Hydrolysis of Esters | Acid and Base (Saponification) Hydrolysis Explained'. Captions were not checked."
+ },
+ {
+  "page": "597116",
+  "section": "6.8",
+  "kind": "claim",
+  "text": "Old aspirin smells like vinegar because moisture hydrolyzes the ester to acetic acid; such tablets should be discarded",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct and standard."
+ },
+ {
+  "page": "597116",
+  "section": "6.8",
+  "kind": "claim",
+  "text": "Aspirin is hydrolyzed quickly by esterases in the gut wall, liver and blood to salicylate, which is what a serum salicylate level measures",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (aspirin half-life in blood is about 15 to 20 minutes)."
+ },
+ {
+  "page": "597116",
+  "section": "6.8",
+  "kind": "claim",
+  "text": "Benzocaine is the ethyl ester of PABA; ester-type anesthetics are hydrolyzed quickly by blood esterases and are short-acting; PABA is behind most true allergies to the class; amide-type anesthetics hydrolyze far more slowly and are used for injections",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Mostly right. 'Short-acting' is not true of every ester (tetracaine), and amides are cleared mainly by the liver, not by slow hydrolysis in blood (see findings)."
+ },
+ {
+  "page": "597116",
+  "section": "6.8",
+  "kind": "claim",
+  "text": "Triacetin (glyceryl triacetate) is used as a food additive",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (food additive E1518)."
+ },
+ {
+  "page": "597116",
+  "section": "6.8",
+  "kind": "claim",
+  "text": "Tributyrin is found in butter",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Acceptable. Butterfat contains butanoate mostly in mixed triacylglycerols; tributyrin itself is a small part."
+ },
+ {
+  "page": "597116",
+  "section": "6.8",
+  "kind": "claim",
+  "text": "Pancreatic lipase usually cuts only the two outer esters",
+  "source_given": "Cross-reference to Section 15.1",
+  "status": "sourced",
+  "note": "Matches Section 15.1 of this book. It conflicts with the earlier sentence on this page that enzyme hydrolysis of a fat gives glycerol (see findings)."
+ },
+ {
+  "page": "597116",
+  "section": "6.8",
+  "kind": "claim",
+  "text": "In Experiment 6 students saponify methyl salicylate with hot NaOH, then add HCl to get solid salicylic acid",
+  "source_given": "Link to the lab manual PDF (itsdrdan.github.io/chem3b-lab-manual/.../Exp06_CarboxylicAcidsEsters.pdf)",
+  "status": "sourced",
+  "note": "Link works (HTTP 200). I did not read the lab manual to confirm the procedure."
+ },
+ {
+  "page": "597116",
+  "section": "6.8",
+  "kind": "claim",
+  "text": "Soap's nonpolar tail dissolves grease and its ionic head dissolves in water, so rinse water carries oils and microbes away",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct and standard."
+ },
+ {
+  "page": "597117",
+  "section": "6.9",
+  "kind": "credit",
+  "text": "Adapted section text and two figures (esters.jpg, esters_2.jpg): Ball, Hill and Scott, 15.9",
+  "source_given": "'Adapted from 15.9: Esters of Phosphoric Acid ... (Ball, Hill and Scott), CC BY-NC-SA 3.0', with link, license and a statement that the text was edited",
+  "status": "credit complete",
+  "note": "The two source figures have no caption, so the page-level credit covers them."
+ },
+ {
+  "page": "597117",
+  "section": "6.9",
+  "kind": "claim",
+  "text": "Nitroglycerin (glyceryl trinitrate) is used in medicine to relieve chest pain in heart disease",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (angina). From the source text."
+ },
+ {
+  "page": "597117",
+  "section": "6.9",
+  "kind": "claim",
+  "text": "Organophosphate pesticides such as chlorpyrifos are esters of phosphoric or thiophosphoric acid (P=S) with C-O-P links",
+  "source_given": "Cross-reference to the Valley Connection in Section 7.11",
+  "status": "unsourced",
+  "note": "Chemistry is correct (chlorpyrifos is an O,O-diethyl phosphorothioate). The Valley Connection box exists on page 597131 with the title quoted."
+ },
+ {
+  "page": "597117",
+  "section": "6.9",
+  "kind": "claim",
+  "text": "At body pH the two remaining P-OH groups of glycerol 3-phosphate are ionized (2- charge); the charge keeps sugar phosphates from leaking out of the cell",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct at this level."
+ },
+ {
+  "page": "597117",
+  "section": "6.9",
+  "kind": "claim",
+  "text": "Hydrolysis of ATP phosphoanhydride bonds releases a large amount of energy ('high-energy' bonds; Chapter 13 explains)",
+  "source_given": "Cross-reference to Chapter 13",
+  "status": "sourced",
+  "note": "Matches the book convention in CONVENTIONS.md."
+ },
+ {
+  "page": "597118",
+  "section": "6.10",
+  "kind": "credit",
+  "text": "Adapted section text: Malik, Introduction to Organic and Biochemistry, 4.3",
+  "source_given": "'Adapted from 4.3: Acid-base reactions in Introduction to Organic and Biochemistry (Malik), public domain' with links to the source page and to the Public Domain Mark 1.0; statement that the text was edited",
+  "status": "credit complete",
+  "note": "The book's Sources page calls the same source 'Public domain (CC0)'; the page links the Public Domain Mark instead (see findings). I did not open the Malik page to check its license tag."
+ },
+ {
+  "page": "597118",
+  "section": "6.10",
+  "kind": "credit",
+  "text": "Two embedded ItsDrDan videos (pH scale; conjugate acid-base pairs)",
+  "source_given": "'Video by Daniel Kwasniewski on the ItsDrDan YouTube channel.'",
+  "status": "credit complete",
+  "note": "Both videos exist (YouTube oEmbed). Captions were not checked."
+ },
+ {
+  "page": "597118",
+  "section": "6.10",
+  "kind": "claim",
+  "text": "Blood is at pH 7.4; stomach pH is about 1 to 2",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard reference values."
+ },
+ {
+  "page": "597118",
+  "section": "6.10",
+  "kind": "claim",
+  "text": "More than 99% of lactic acid, pyruvic acid, citric acid, aspirin and ibuprofen in blood are carboxylate ions; citric acid is mostly the 3- ion",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Checked by calculation from textbook acid constants: all are above 99.6% ionized at pH 7.4; citrate is about 90% in the 3- form."
+ },
+ {
+  "page": "597118",
+  "section": "6.10",
+  "kind": "claim",
+  "text": "Un-ionized acids cross membranes; the charged carboxylate stays in water (aspirin in stomach versus blood)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard pharmacology."
+ },
+ {
+  "page": "597118",
+  "section": "6.10",
+  "kind": "claim",
+  "text": "Large salicylate overdose: disrupts energy metabolism so lactic acid and ketone acids build up, giving metabolic acidosis (blood pH below 7.35)",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Correct as far as it goes but incomplete: the early respiratory alkalosis is left out (see findings). MSD Manual: https://www.msdmanuals.com/professional/injuries-poisoning/poisoning/aspirin-and-other-salicylate-poisoning"
+ },
+ {
+  "page": "597118",
+  "section": "6.10",
+  "kind": "claim",
+  "text": "Making the urine alkaline with sodium bicarbonate traps salicylate as the charged ion in the kidney tubule so it is excreted faster",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct; standard treatment (same MSD Manual page)."
+ },
+ {
+  "page": "597118",
+  "section": "6.10",
+  "kind": "claim",
+  "text": "Lactic acidosis in sepsis and shock: poorly oxygenated tissue makes lactic acid; the lab reports lactate",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct at this level."
+ },
+ {
+  "page": "597118",
+  "section": "6.10",
+  "kind": "claim",
+  "text": "Phosphodiesters in DNA and RNA are stronger acids than carboxylic acids and are ionized at body pH",
+  "source_given": "From the adapted source text",
+  "status": "unsourced",
+  "note": "Correct."
+ }
+]

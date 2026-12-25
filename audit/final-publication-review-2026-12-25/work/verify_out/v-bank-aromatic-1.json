@@ -1,0 +1,223 @@
+{
+ "batch": "v-bank-aromatic-1",
+ "results": [
+  {
+   "id": "bank-aromatic-1-F001",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the card picture and rebuilt the stored drawings in RDKit. The stem is Cc1cc(C)c(C)cc1C (1,2,4,5-tetramethylbenzene); its two ring H atoms are on opposite ring carbons. Choice B is CC1=C(C)C(Cl)C(Cl)C(C)=C1C: the two Cl atoms sit on neighboring CH carbons and the four CH3 groups are on four carbons in a row. No ring C=C of the starting material joins two CH carbons, so this is not an adduct of the compound shown.",
+   "reason": "The distractor drawing is wrong as the reviewer says. It needs a redraw (Cl on one ring CH carbon and Cl on the next ring carbon, which keeps its CH3). A redraw is the author's job. The feedback text can stay.",
+   "audio": false
+  },
+  {
+   "id": "bank-aromatic-1-F002",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the stem, choices and hint. The stem gives 1,4 and the hint says para = opposite (1,4), so the hint states the answer. The new hint is correct and asks a question, like the author's hint on fb-3B-0031. The old text occurs once in h.",
+   "reason": "The hint gives the answer outright. The replacement points to the method and is safe.",
+   "audio": false
+  },
+  {
+   "id": "bank-aromatic-1-F003",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the item and Section 3.8, which says larger PAHs form when organic matter burns incompletely. The hint states that rule. The student still has to match it to a choice.",
+   "reason": "The hint gives the rule, not the answer. The proposed hint points to the same choice just as directly and adds a smoke test the book does not use, so nothing is gained.",
+   "audio": false
+  },
+  {
+   "id": "bank-aromatic-1-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the item and Section 3.7. The item asks why sulfonation is a substitution and not an addition, and this feedback says the whole SO3 is added. The new sentence is the wording of the Practice 3.7 answer (b). Atom count: C6H6 + SO3 gives C6H5SO3H with nothing left over. The old text occurs once in x[2].",
+   "reason": "In an item about substitution versus addition, the word added can mislead. The replacement uses the page's own wording and is correct.",
+   "audio": false
+  },
+  {
+   "id": "bank-aromatic-1-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Electrons are not destroyed in a reaction. The new wording matches the hint of the same item (the stable ring of shared electrons) and fb-3B-0029. The old text occurs once in w.",
+   "reason": "Small wording fix that makes the statement correct.",
+   "audio": false
+  },
+  {
+   "id": "bank-aromatic-1-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Printed the item. The right-answer text writes H–O, while the feedback for the same drawing (x[3]) writes –OH. The old text occurs once in w.",
+   "reason": "Notation fix inside one item. Safe.",
+   "audio": false
+  },
+  {
+   "id": "bank-aromatic-1-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted atoms. C6H6 + Cl2 is C6H6Cl2. 1,2-Dichlorocyclohexane is C6H10Cl2, so it is not what adding Cl2 to benzene would give. The new sentence names no product and is correct. The distractor and its own feedback do not change. The old text occurs once in w.",
+   "reason": "The explanation called a compound an addition product when the atoms do not balance. The replacement is correct and short.",
+   "audio": false
+  },
+  {
+   "id": "bank-aromatic-1-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Web search of a U.S. insulin label: Humalog lists metacresol with a trace of phenol, so m-cresol is one preservative, not the only one. I also know other insulin labels list phenol with metacresol (from memory, not looked up today). A preservative slows the growth of microbes; it does not make an opened vial sterile. The old text occurs once in q.",
+   "reason": "The stem overstates a health fact that nursing students will meet again. The new wording is accurate and plain.",
+   "audio": false
+  },
+  {
+   "id": "bank-aromatic-1-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Section 3.8 says a number of PAHs are carcinogens. Not every large fused-ring aromatic is classed as a carcinogen (pyrene is one that is not). The old text occurs once in w.",
+   "reason": "One added word makes the statement true and matches the section.",
+   "audio": false
+  },
+  {
+   "id": "bank-aromatic-1-F010",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Section 3.8 says naphthalene is used in mothballs and fb-3B-0033 says used in some mothballs. Naphthalene mothballs are still sold in the United States (my own knowledge, not looked up today). The old text occurs once in q.",
+   "reason": "The stem says the use has ended, and it has not. The fix matches the sister item.",
+   "audio": false
+  },
+  {
+   "id": "bank-aromatic-1-F011",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Printed the raw fields. The same item writes plain ortho-xylene and para-xylene in its right-answer text, and the choices of fb-3B-0412 are plain too. The bank uses both the italic and the plain form.",
+   "reason": "Style only. One edit would not make the bank consistent, and the plain form is not an error.",
+   "audio": false
+  },
+  {
+   "id": "bank-aromatic-1-F013",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched all review text of the book for debye: no hits, and no dipole moment is given with a unit anywhere. The values are right (dichlorobenzenes about 2.5, 1.7 and 0 D; chlorobenzene 1.7 D; difluorobenzenes about 2.5, 1.5 to 1.6 and 0 D; from memory of handbook values). Printed the item: the wrong-answer feedback x[1], x[2] and x[3] also shows D.",
+   "reason": "D is never defined, so the problem is real but small. The proposed edit defines it only in the right-answer text, so a student who misses still sees an undefined unit. The author should choose: define the debye once in the stem, or drop the numbers and keep the angle reasoning.",
+   "audio": false
+  },
+  {
+   "id": "bank-aromatic-1-F014",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched all review text of the book for debye: no hits, and no dipole moment is given with a unit anywhere. The values are right (dichlorobenzenes about 2.5, 1.7 and 0 D; chlorobenzene 1.7 D; difluorobenzenes about 2.5, 1.5 to 1.6 and 0 D; from memory of handbook values). Printed the item: the wrong-answer feedback x[1], x[2] and x[3] also shows D.",
+   "reason": "D is never defined, so the problem is real but small. The proposed edit defines it only in the right-answer text, so a student who misses still sees an undefined unit. The author should choose: define the debye once in the stem, or drop the numbers and keep the angle reasoning.",
+   "audio": false
+  },
+  {
+   "id": "bank-aromatic-1-F018",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 3.7 (page 597084). It teaches that all six C–C bonds of benzene are the same and that benzene does not add. Section 3.8 (page 597085) is naming and PAHs. Searched pages/live for fb-3B-0029: it is listed only in the Section 3.7 Try It frame. The 3.8 frame lists no ids. sec is 3.8 now, so the old value matches once.",
+   "reason": "The idea is first taught in 3.7 and the item is already used there. The tag is not shown to students.",
+   "audio": false
+  },
+  {
+   "id": "bank-aromatic-1-F019",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 3.7 (page 597084). It teaches halogenation with Cl2 and FeCl3 (table of substitution reactions). Section 3.8 (page 597085) is naming and PAHs. Searched pages/live for fb-3B-0034: it is listed only in the Section 3.7 Try It frame. The 3.8 frame lists no ids. sec is 3.8 now, so the old value matches once.",
+   "reason": "The idea is first taught in 3.7 and the item is already used there. The tag is not shown to students.",
+   "audio": false
+  },
+  {
+   "id": "bank-aromatic-1-F020",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 3.7 (page 597084). It teaches nitration with HNO3 and H2SO4, giving nitrobenzene and H2O. Section 3.8 (page 597085) is naming and PAHs. Searched pages/live for fb-3B-0414: it is listed only in the Section 3.7 Try It frame. The 3.8 frame lists no ids. sec is 3.8 now, so the old value matches once.",
+   "reason": "The idea is first taught in 3.7 and the item is already used there. The tag is not shown to students.",
+   "audio": false
+  },
+  {
+   "id": "bank-aromatic-1-F021",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 3.7 (page 597084). It teaches nitration with HNO3 and H2SO4, giving nitrobenzene. Section 3.8 (page 597085) is naming and PAHs. Searched pages/live for fb-3B-0525: it is listed only in the Section 3.7 Try It frame. The 3.8 frame lists no ids. sec is 3.8 now, so the old value matches once.",
+   "reason": "The idea is first taught in 3.7 and the item is already used there. The tag is not shown to students.",
+   "audio": false
+  },
+  {
+   "id": "bank-aromatic-1-F022",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 3.7 (page 597084). It teaches bromination with Br2 and FeBr3, and why Br2 does not add. Section 3.8 (page 597085) is naming and PAHs. Searched pages/live for fb-3B-0526: it is listed only in the Section 3.7 Try It frame. The 3.8 frame lists no ids. sec is 3.8 now, so the old value matches once.",
+   "reason": "The idea is first taught in 3.7 and the item is already used there. The tag is not shown to students.",
+   "audio": false
+  },
+  {
+   "id": "bank-aromatic-1-F023",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 3.7 (page 597084). It teaches ring halogenation with Cl2 and FeCl3, and says substituted benzenes react the same way. Section 3.8 (page 597085) is naming and PAHs. Searched pages/live for fb-3B-0717: it is listed only in the Section 3.7 Try It frame. The 3.8 frame lists no ids. sec is 3.8 now, so the old value matches once.",
+   "reason": "The idea is first taught in 3.7 and the item is already used there. The tag is not shown to students.",
+   "audio": false
+  },
+  {
+   "id": "bank-aromatic-1-F024",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 3.7 (page 597084). It shows the two Kekule drawings and says chemists call them resonance structures. Section 3.8 does not teach this. Searched pages/live for fb-3B-0774: no page lists it by id. sec is 3.8 now, so the old value matches once.",
+   "reason": "The idea is first taught in 3.7. The tag is not shown to students.",
+   "audio": false
+  },
+  {
+   "id": "bank-aromatic-1-F025",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 3.7 and the item. The reaction is taught in 3.7 (substituted benzenes react the same way) and fb-3B-0715 is listed in the 3.7 Try It frame and nowhere else. But its stem and feedback use numbered ring names, which Section 3.8 teaches first.",
+   "reason": "Two fair choices: retag to 3.7 and keep it in the 3.7 set, or keep 3.8 and take it out of the 3.7 list. That is the author's call. One decision covers fb-3B-0715, 0716, 0718 and 0719.",
+   "audio": false
+  },
+  {
+   "id": "bank-aromatic-1-F026",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 3.7 and the item. The reaction is taught in 3.7 (substituted benzenes react the same way) and fb-3B-0716 is listed in the 3.7 Try It frame and nowhere else. But its stem and feedback use numbered ring names, which Section 3.8 teaches first.",
+   "reason": "Two fair choices: retag to 3.7 and keep it in the 3.7 set, or keep 3.8 and take it out of the 3.7 list. That is the author's call. One decision covers fb-3B-0715, 0716, 0718 and 0719.",
+   "audio": false
+  },
+  {
+   "id": "bank-aromatic-1-F027",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 3.7 and the item. The reaction is taught in 3.7 (substituted benzenes react the same way) and fb-3B-0718 is listed in the 3.7 Try It frame and nowhere else. But its stem and feedback use numbered ring names, which Section 3.8 teaches first.",
+   "reason": "Two fair choices: retag to 3.7 and keep it in the 3.7 set, or keep 3.8 and take it out of the 3.7 list. That is the author's call. One decision covers fb-3B-0715, 0716, 0718 and 0719.",
+   "audio": false
+  },
+  {
+   "id": "bank-aromatic-1-F028",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 3.7 and the item. The reaction is taught in 3.7 (substituted benzenes react the same way) and fb-3B-0719 is listed in the 3.7 Try It frame and nowhere else. But its stem and feedback use numbered ring names, which Section 3.8 teaches first.",
+   "reason": "Two fair choices: retag to 3.7 and keep it in the 3.7 set, or keep 3.8 and take it out of the 3.7 list. That is the author's call. One decision covers fb-3B-0715, 0716, 0718 and 0719.",
+   "audio": false
+  }
+ ],
+ "new_findings": [],
+ "not_checked": []
+}

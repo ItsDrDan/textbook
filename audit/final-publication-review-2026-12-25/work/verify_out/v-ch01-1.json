@@ -1,0 +1,900 @@
+{
+ "batch": "v-ch01-1",
+ "results": [
+  {
+   "id": "ch01-a-F002",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted tags in the raw files. 597039 has 4 <p class=\"boxtitle\"> and one <h2> (\"Answers\", in the print-only block); no role=\"heading\". 597054 has 3 boxtitle paragraphs, 597056 has 8, 597057 has 4.",
+   "reason": "Real: box titles are paragraphs, so they are missing from a screen reader's heading list. The fix is a book-wide template change (every page uses this pattern), so the author decides how and when to roll it out.",
+   "audio": false
+  },
+  {
+   "id": "ch01-a-F003",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the raw HTML. The Solution <details>, its inner <div>, the mt-section <div> and <section class=\"box-example\"> all close right after the Cl2 figure; the part (b) paragraph and HBr figure follow as open body text. Traced the tags in the new text: mt-align-center div closes, paragraph and figure sit inside the Solution div, then </div></div></details></div></section> closes everything in the same order as before.",
+   "reason": "Real. The answer to part (b) shows in plain view under the example while part (a) is hidden. The new text only moves the paragraph and figure inside the Solution button (it also wraps the HBr figure in the same centering div the Cl2 figure has). No words change.",
+   "audio": false
+  },
+  {
+   "id": "ch01-a-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Page 597054 is Section 1.1, the first content page of the book. The chapter page (597039) names CHEM 3A as the place this background was taught.",
+   "reason": "Real: \"mentioned previously\" points to text this book does not have. The new wording is short, correct and matches the chapter page.",
+   "audio": true
+  },
+  {
+   "id": "ch01-a-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the full sentence in the raw HTML. No earlier section of this book covers ionic bonding; the chapter page lists it as CHEM 3A background.",
+   "reason": "Real leftover back-reference from the source book. The new sentence reads cleanly and says the same chemistry. The read-aloud already says \"In ionic bonding, electrons are transferred\", so no re-recording is needed.",
+   "audio": false
+  },
+  {
+   "id": "ch01-a-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence in the raw HTML. \"methane (CH4), the central carbon atom bonded to four hydrogen atoms, can be represented\" does not parse. The section heading is \"Covalent Bonds in Larger Molecules\".",
+   "reason": "Real grammar break, and \"Other large molecules\" follows water. The fix is minimal and keeps the MathJax. The read-aloud already uses a clean version of this sentence.",
+   "audio": false
+  },
+  {
+   "id": "ch01-a-F007",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Number.jpg. Row 3 shows 4 | 3, 5 | 2, 6 | 1. The body text and the Professor Tip teach only 3 bonds for group 5A and 2 for group 6A. Nothing on the page explains the 5 and the 6.",
+   "reason": "The gap is real but small. The proposed caption sentence brings in expanded octets, which the page does not teach, and its wording is loose (it reads as if both P and S form 5 or 6 bonds). Whether to explain the second numbers, crop them out or leave them is the author's call.",
+   "audio": false
+  },
+  {
+   "id": "ch01-a-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Formal charge on C with 3 bonds and no lone pair: 4 - 0 - 3 = +1. The printed rule says \"fewer bonds / more lone pairs than usual -> negative\", and 3 bonds is fewer than carbon's 4, so the rule gives the wrong sign. Section 1.3 (formal charge box) says \"C is ... +1 with 3 bonds and no lone pair\" and Practice Problems 1.10 has an answer \"+1 (a carbocation)\". The formal charge formula named in the new text is in Section 1.3.",
+   "reason": "Real: the shortcut points the wrong way for a case the chapter itself tests. The added two sentences are correct, use words the chapter already uses (carbocation, formal charge) and point to the right section.",
+   "audio": true
+  },
+  {
+   "id": "ch01-a-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched the page: methanol, methylamine and chloromethane appear only in this line, with no formula. Checked the three formulas: CH3OH, CH3NH2, CH3Cl are right.",
+   "reason": "Real: a student who has read only Section 1.1 cannot tell what to draw. Adding the three formulas is the smallest fix and the HTML is sound.",
+   "audio": true
+  },
+  {
+   "id": "ch01-a-F011",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": false,
+   "severity": "Minor",
+   "check": "Same page, Professor Tip: \"Inorganic compounds can be either: water and carbon dioxide are molecular\". Section 1.6 says: \"By convention, compounds containing carbonate ions and bicarbonate ions, as well as carbon dioxide and carbon monoxide, are not considered part of organic chemistry\". The Tip on this page says the IUPAC system begins in Chapter 2.",
+   "reason": "The page does contradict itself (CO2 has carbon atoms but is called inorganic), so a small fix is right. The reviewer's text adds a new claim (\"almost always with C-H bonds\") that the book does not teach. My text keeps the book's own definition from Section 1.6 and adds only the exception and the Chapter 2 pointer. This is Minor, not Moderate: Section 1.6 gives the same simple definition.",
+   "new": [
+    "Organic compounds are compounds of carbon (by convention a few simple ones, such as CO, CO<sub>2</sub> and carbonates, are counted as inorganic; Section 1.6). They are named by a separate system, the IUPAC system, which begins in Chapter 2."
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch01-a-F012",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "The raw <img> src is /@api/deki/files/78172/CK12_Screenshot_7-1-1.png. Fetched the LibreTexts Ball page 4.2: it uses the same file with no caption and no figure credit; its only attribution is the page footer (Staff, CC BY-NC-SA 3.0).",
+   "reason": "The file name says CK-12, and the source page gives no credit, so the Ball credit in the caption is not supported. I could not confirm the CK-12 origin or its license at the source. The author or OER librarian should confirm the origin, or replace the picture with an own drawing.",
+   "audio": false
+  },
+  {
+   "id": "ch01-a-F013",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Raw HTML: paragraph 1 uses \"nonmetals\" and \"semimetals\"; paragraph 2 uses \"non-metal\" (5 times) and \"semi-metal\" (2 times) and has <font size=\"2\"> inside two subscripts.",
+   "reason": "Real spelling inconsistency inside one section, and the old font tags should go. The reviewer also reworded \"binding with either\" and \"covalently bound\", which is restyling. My text changes only the spelling and removes the font tags.",
+   "new": [
+    "<p>As a general rule of thumb, compounds that involve a metal binding with either a nonmetal or a semimetal will display ionic bonding. Thus, the compound formed from sodium and chlorine will be ionic (a metal and a nonmetal). Nitrogen monoxide (NO) will be a covalently bound molecule (two nonmetals), silicon dioxide (SiO<sub>2</sub>) will be covalently bonded (a semimetal and a nonmetal) and MgCl<sub>2</sub> will be ionic (a metal and a nonmetal).</p>"
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch01-a-F014",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Listed every heading in 597055 and 597056. All-capital headings: COVALENT AND IONIC COMPOUNDS (h3), MOLECULAR FORMULAS (h4), NAMING COVALENT COMPOUNDS (h4) on 1.2; DRAWING LEWIS STRUCTURES (h3), MULTIPLE BONDS (h4) on 1.3. Sections 1.1 and 1.4 use title case. Searched all live pages: no link points to the anchors of these five headings.",
+   "reason": "Real. The edit as given fixes one heading only, which would leave four still in capitals, so I added the same capitals fix for the other four (text only, same heading levels). The heading levels (h3/h4 where 1.1 and 1.4 use h2, and naming filed under \"Characteristics\") are still open: that restructure is for the author to do in the LibreTexts editor.",
+   "extra_edits": [
+    {
+     "file": "pages/live/597055.html",
+     "old": "<h4 class=\"editable\"><span class=\"acronym-ignore\">MOLECULAR</span> <span class=\"acronym-ignore\">FORMULAS</span></h4>",
+     "new": "<h4 class=\"editable\">Molecular Formulas</h4>"
+    },
+    {
+     "file": "pages/live/597055.html",
+     "old": "<h4 class=\"editable\"><span class=\"acronym-ignore\">NAMING</span> COVALENT COMPOUNDS</h4>",
+     "new": "<h4 class=\"editable\">Naming Covalent Compounds</h4>"
+    },
+    {
+     "file": "pages/live/597056.html",
+     "old": "<h3 class=\"editable\"><span class=\"acronym-ignore\">DRAWING</span> <span class=\"acronym-ignore\">LEWIS</span> <span class=\"acronym-ignore\">STRUCTURES</span></h3>",
+     "new": "<h3 class=\"editable\">Drawing Lewis Structures</h3>"
+    },
+    {
+     "file": "pages/live/597056.html",
+     "old": "<h4 class=\"editable\"><span class=\"acronym-ignore\">MULTIPLE</span> <span class=\"acronym-ignore\">BONDS</span></h4>",
+     "new": "<h4 class=\"editable\">Multiple Bonds</h4>"
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch01-a-F015",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Raw HTML: the footnote is <th colspan=\"2\" scope=\"colgroup\"> inside <tfoot>. The string \"This prefix is not used\" occurs 21 times in the page; 20 are inside data-th attributes on the body cells.",
+   "reason": "Real: a footnote marked as a column-group header. Changing it to a plain <td> is correct and well formed. Note for whoever applies it: the 20 data-th phone labels in the saved page still carry the footnote text until the table is re-saved in the LibreTexts editor; this edit alone does not clear them.",
+   "audio": false
+  },
+  {
+   "id": "ch01-a-F016",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the objectives and the two Key Takeaways. Both takeaways are about names and formulas; none covers ionic versus covalent.",
+   "reason": "The observation is true, but nothing on the page is wrong. This is a \"consider adding\" suggestion, below the bar for a publication fix. The author can add a takeaway if he wishes.",
+   "audio": false
+  },
+  {
+   "id": "ch01-a-F017",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched the page: \"IMF\" appears once, in this table cell. The full term appears once earlier with no abbreviation; the abbreviation is defined in Section 1.8.",
+   "reason": "Real: an abbreviation used before it is defined. The fix spells it out in five words and is safe.",
+   "audio": false
+  },
+  {
+   "id": "ch01-a-F018",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Enamel is about 95 to 97 percent mineral by weight (carbonated hydroxyapatite); the rest is water and protein. That is standard dental histology; I did not look up a source for this pass.",
+   "reason": "Over-strict. \"Enamel is hydroxyapatite, an ionic solid\" is the usual simplification at this level, and the box's point (ionic, not molecular) is right. The rewrite changes the author's voice for no gain a student would notice.",
+   "audio": false
+  },
+  {
+   "id": "ch01-a-F019",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Raw HTML: \"<li>In HCN, form two more C&ndash;N bonds</li>\" with no period; the bullets beside it end with periods. Chemistry check: H-C-N with three lone pairs on N uses all 10 electrons; sharing two of them gives H-C≡N: with octets on C and N. The figure and caption below say the same.",
+   "reason": "Real (missing period, and the bullet does not say where the bonds come from). The reviewer's wording \"move two lone pairs from N in between C and N\" is clumsy. My text says the same thing in plain words. The read-aloud already explains this step, so no re-recording.",
+   "new": [
+    "<li>In HCN, share two lone pairs from N with C to form two more C&ndash;N bonds (a triple bond).</li>"
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch01-a-F020",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the paragraph in the raw HTML: \"the total number of valence electrons are present\" (subject and verb disagree) and a sentence that starts \"And then,\".",
+   "reason": "Real grammar errors. The new wording keeps the same two checks and is plain. The read-aloud already paraphrases this passage with the same meaning.",
+   "audio": false
+  },
+  {
+   "id": "ch01-a-F022",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the page. The body example is headed \"Example 1.3.1\" on the rendered page (PageIndex), and the Lecture Connection box is titled \"Example 1: Finding the error in a Lewis structure\". Figure 1.3.1 sits inside that box's own Solution.",
+   "reason": "The two labels are different (1.3.1 and 1), and the figure is inside the example it names, so a reader is not misled. A book-wide relabel of Lecture Connection examples is a style choice. The author may still want to consider it; no fix is needed for publication.",
+   "audio": false
+  },
+  {
+   "id": "ch01-a-F024",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "The raw <img> src is /@api/deki/files/66703/CNX_Chem_07_02_ENTable.jpg. CNX_Chem_07_02 is OpenStax Chemistry file naming (Section 7.2). Fetched https://openstax.org/books/chemistry-2e/pages/7-2-covalent-bonding today: Figure 7.6 (\"The electronegativity values derived by Pauling follow predictable periodic trends...\") has this caption and this picture. The same OpenStax page states \"Creative Commons Attribution-NonCommercial-ShareAlike 4.0 (CC BY NC-SA)\". Fetched the LibreTexts Ball page 4.4: it uses the same file with no figure credit. Section 1.8 of this book already credits Chemistry 2e in exactly this form and with this license.",
+   "reason": "Real: the figure is OpenStax's, not Ball's, and the origin is certain from the file name, the caption and the picture. I confirmed the source and the license OpenStax states today. The new credit matches the form the book already uses on 1.8, and the links are well formed.",
+   "audio": false
+  },
+  {
+   "id": "ch01-a-F025",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "The raw <img> src is /@api/deki/files/66708/CNX_Chem_07_02_DeltaEN.jpg. CNX_Chem_07_02 is OpenStax Chemistry file naming (Section 7.2). Fetched https://openstax.org/books/chemistry-2e/pages/7-2-covalent-bonding today: Figure 7.8 (\"As the electronegativity difference increases between two atoms, the bond becomes more ionic.\") has this caption and this picture. The same OpenStax page states \"Creative Commons Attribution-NonCommercial-ShareAlike 4.0 (CC BY NC-SA)\". Fetched the LibreTexts Ball page 4.4: it uses the same file with no figure credit. Section 1.8 of this book already credits Chemistry 2e in exactly this form and with this license.",
+   "reason": "Same case as Figure 1.4.3: an OpenStax figure credited to Ball. Source and license confirmed at openstax.org. The new credit matches the book's own style on 1.8.",
+   "audio": false
+  },
+  {
+   "id": "ch01-a-F026",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Raw HTML of both <img> tags: data-flx-url=\"/flx/show/THUMB_POSTCARD/image/user%3Ack12editor/...\" and longdesc=\"http://www.ck12.org/.../CHE-103-Chemistry-for-Health-Professionals-Fall-2015/section/5.3/...\". The LibreTexts Ball page 4.4 (fetched today) uses the same two files with no figure credit.",
+   "reason": "Real: both pictures carry CK-12 markers and both captions credit Ball. I did not confirm the CK-12 license at the source. The credit wording, or a redraw, is for the author or OER librarian. Removing the leftover longdesc and data-flx-url attributes is safe housekeeping when the credit is fixed.",
+   "audio": false
+  },
+  {
+   "id": "ch01-a-F027",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Linus_Pauling.jpg: a head-and-shoulders portrait, smiling, jacket and tie; no table is in the picture. The LibreTexts Ball page 4.4 (fetched today) shows the photo with a caption and no photographer or archive credit.",
+   "reason": "The edit given changes only the alt text, and that change is correct and safe, so apply it. The larger point stays open and is for the author or OER librarian: the photo's origin and rights are not shown anywhere, and a textbook's license does not prove who owns a portrait.",
+   "audio": false
+  },
+  {
+   "id": "ch01-a-F028",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "The page has two credit statements: \"Adapted from 4.4 ... This page is licensed CC BY-NC-SA 4.0\" after Key Takeaways, and \"Written by Daniel Kwasniewski ... is CC BY 4.0\" at the bottom. Pages 1.1 to 1.3 end with \"Lecture Connection by ...\". tools/authorship_share_2026-11-14.tsv lists 597057 at 69% (1,891 of 2,739 words) while 1.1 to 1.3 are 24 to 34%. The LibreTexts source page 4.4 has the same sections and figures in the same order.",
+   "reason": "The two statements on one page do disagree, and the body follows the source closely. Authorship and license wording is the author's decision; he should recheck the share for this page and choose the matching credit line.",
+   "audio": false
+  },
+  {
+   "id": "ch01-a-F029",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the figure and read every value in the new alt text against it: H 2.1, C 2.5, N 3.0, O 3.5, F 4.0, P 2.1, S 2.5, Cl 3.0, Br 2.8, I 2.5, Na 0.9, K 0.8, Cs 0.7. All match. Exercise 1.4.1 needs C, O, K, Br, Cs and F, and its answers give only \"greater than 1.8\" for two parts. The alt attribute uses double quotes and the new text has none.",
+   "reason": "Real: a student who cannot see the picture cannot work the exercise. The added values are ones the picture shows plainly, so nothing is given away.",
+   "audio": false
+  },
+  {
+   "id": "ch01-a-F030",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Raw HTML: the link text is the single word \"previously\".",
+   "reason": "Small but real for screen-reader link lists. The new text moves the link onto \"Section 1.1\" and keeps the href and title. No visible words change.",
+   "audio": false
+  },
+  {
+   "id": "ch01-a-F031",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Pauling and Corey published a three-chain DNA model in early 1953 (PNAS), which was wrong. Watson and Crick's paper appeared in Nature in April 1953 beside the X-ray papers of Franklin and Gosling and of Wilkins. These are well-known facts; I did not fetch the papers.",
+   "reason": "\"Came very close\" is generous, and the sentence leaves out Franklin. Rewriting a history box and deciding how to tell this story is the author's call. The read-aloud for 1.4 has this sentence, so a change means re-recording.",
+   "audio": false
+  },
+  {
+   "id": "ch01-a-F032",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Raw HTML: \"is pictured below (see figure below)\". The figure that follows is captioned Figure \\(\\PageIndex{5}\\).",
+   "reason": "Real doubled pointer. The new text cites the right figure number in the same MathJax form the caption uses.",
+   "audio": false
+  },
+  {
+   "id": "ch01-b-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Page 597072 (Chapter 2) says: \"Neither alkanes nor haloalkanes can hydrogen bond, and both are insoluble in water.\" CH3Cl, CH2Cl2 and CHCl3 are polar and dissolve only about 0.5 to 2 g per 100 mL. Section 1.8 says: \"Molecules that can hydrogen bond with water tend to dissolve in water\", and the 1.2 table says small polar molecules dissolve \"best when they can hydrogen bond with water\".",
+   "reason": "Real: the sentence says dipole-dipole forces alone make a small molecule water soluble, which is false for haloalkanes and contradicts Chapter 2. The new wording is correct and agrees with 1.2, 1.8 and Chapter 2.",
+   "audio": true
+  },
+  {
+   "id": "ch01-b-F002",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "CONVENTIONS.md: \"alcohols <=4 C, carboxylic acids <=~5 C, amines up to about 5-6 C\". The sentence gives four carbons for N-H. The matching sentence in Section 1.8 is covered by companion finding ch01-d-F007 in the other Chapter 1 batch.",
+   "reason": "Real conflict with a settled convention. The new text gives the three limits the convention lists, with the right chapter for each.",
+   "audio": true
+  },
+  {
+   "id": "ch01-b-F003",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Measured angles (standard reference values): water 104.5 degrees, methanol C-O-H about 108.5 to 109, dimethyl ether C-O-C about 111.7. Bank item fb-3B-0228 (on this page's Try It) keys \"bent, about 109 degrees\" for dimethyl ether and says water's angle \"is squeezed to about 105\". CONVENTIONS.md fixes only \"Water bent ~105, amine ~107; ideal angle by electron groups\". Finding ch01-e-F008 in the other batch shows the 1.10 answers also give 105 for alcohols and ethers.",
+   "reason": "The chemistry point is right, and the page disagrees with its own Try It question. But the 105 value for alcohol and ether oxygens is used in this table, the tip, the read-aloud and the 1.10 answers, so it is a teaching convention. The author should decide what students report for an alcohol or ether oxygen, then change every place together (table, tip, 1.9, 1.10, audio).",
+   "audio": false
+  },
+  {
+   "id": "ch01-b-F004",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Measured angles (standard reference values): water 104.5 degrees, methanol C-O-H about 108.5 to 109, dimethyl ether C-O-C about 111.7. Bank item fb-3B-0228 (on this page's Try It) keys \"bent, about 109 degrees\" for dimethyl ether and says water's angle \"is squeezed to about 105\". CONVENTIONS.md fixes only \"Water bent ~105, amine ~107; ideal angle by electron groups\". Finding ch01-e-F008 in the other batch shows the 1.10 answers also give 105 for alcohols and ethers.",
+   "reason": "Same decision as the table row (ch01-b-F003). It should not be changed here alone.",
+   "audio": false
+  },
+  {
+   "id": "ch01-b-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Raw HTML: <th>Ideal angle</th>; two of the five cells under it read \"~107° (a bit less than 109.5°)\" and \"~105° (a bit less than 109.5°)\". The Professor Tip below uses \"ideal angle\" only for 109.5, 120 and 180. The table caption already says \"bond angles\".",
+   "reason": "Real: the header is wrong for two rows. \"Bond angle\" is right for all five and matches the caption. One word changes.",
+   "audio": false
+  },
+  {
+   "id": "ch01-b-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Example 1 on the same page says of the carbonyl oxygen in ethanal (two lone pairs): \"it does not have a 'shape' of its own\". So \"An oxygen with two lone pairs is always bent\" contradicts it.",
+   "reason": "Real: the page contradicts itself. Adding \"two single bonds and\" makes the sentence true.",
+   "audio": true
+  },
+  {
+   "id": "ch01-b-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Raw HTML: \"this molecule is <em>pyramidal</em>\". Table 1.5.1 and the NH3 paragraph use \"trigonal pyramidal\", which is also the term in CONVENTIONS.md.",
+   "reason": "Real term slip against a settled convention. One word added. The read-aloud also says \"pyramidal\" here.",
+   "audio": true
+  },
+  {
+   "id": "ch01-b-F009",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Raw HTML: \"...<em><strong>tetrahedral</strong></em> shape:</p>\" is followed directly by the AB2/AB3/AB4 table. BeCl2 and BF3 each have a drawing and a model; CCl4 has none.",
+   "reason": "Real gap: the key tetrahedral case has no picture where the colon promises one. The proper fix is a new CCl4 drawing and model, which only the author can add. If he chooses not to add one, the reviewer's text patch (\"The three shapes so far are summarized in this table:\") is correct and safe to apply as written.",
+   "audio": false
+  },
+  {
+   "id": "ch01-b-F011",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened CBr4-flat.svg and p597058-100.svg (BCl3): plain structural formulas, no lone pairs on Br or Cl. The PCl3 drawing in the example just above shows every lone pair, and Section 1.7 says a Lewis structure shows every bond and every lone pair.",
+   "reason": "Real, though small: the answers call drawings without lone pairs a Lewis structure. The text fix is accurate (C in CBr4 and B in BCl3 have no lone pairs). I added the matching change for answer b, which the reviewer described but left out of the edits.",
+   "extra_edits": [
+    {
+     "file": "pages/live/597058.html",
+     "old": "The Lewis diagram shows 3 groups attached to the central atom",
+     "new": "The structure shows 3 groups (3 bonds, no lone pairs) on the central atom"
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch01-b-F012",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched the LibreTexts Ball page 4.5: it has both figures (CCl4.jpg and clipboard_e80d...png) with these captions and no figure credit; the only attribution is the page footer (Staff, CC BY-NC-SA 3.0). In this book's page, Figure 1.5.4 is never cited in the body text (the text says only \"the figure below\", which is Figure 1.5.3). That confirms the core claim (the Ball credit is not supported at the source). I did not trace either image to an original source, so I could not check the suggested Averill and Eldredge origin.",
+   "reason": "The Ball credit is unproven and the origin is unknown, so this needs the author or OER librarian: confirm the source of each image, or redraw both in the book's style. A redraw would also fix the low resolution and the red-versus-blue-only coding.",
+   "audio": false
+  },
+  {
+   "id": "ch01-b-F016",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Raw HTML: \"It is equivalent to the below in Table 1.5.1.\" occurs twice (Example 1.5.2) and \"this molecule is equivalent to the below\" occurs twice (Exercise 1.5.2: the tap-to-open answer and the print answer key).",
+   "reason": "Real: \"equivalent to the below\" is not standard English. The edit given covers one of four places, so I added the other three with the reviewer's own wording (the second example sentence, and both copies of the exercise answer).",
+   "extra_edits": [
+    {
+     "file": "pages/live/597058.html",
+     "old": "<p>It is equivalent to the below in Table 1.5.1. Hence, the shape of this molecule is",
+     "new": "<p>It matches the trigonal pyramidal entry in Table 1.5.1, shown below. Hence, the shape of this molecule is"
+    },
+    {
+     "file": "pages/live/597058.html",
+     "old": "<summary>Answer</summary><div><p>Focus on the central atom, N. It has a double bond to O, count this as one bond. It also has a single bond to Cl. Thus, N has 2 bonds and one lone pair. These 3 electron pairs will spread out 120 degrees from each other. But, since the shape is defined by the arrangement of the atoms only, the shape is bent or angular. If you consult Table 1.5.1, this molecule is equivalent to the below.",
+     "new": "<summary>Answer</summary><div><p>Focus on the central atom, N. It has a double bond to O, count this as one bond. It also has a single bond to Cl. Thus, N has 2 bonds and one lone pair. These 3 electron pairs will spread out 120 degrees from each other. But, since the shape is defined by the arrangement of the atoms only, the shape is bent or angular. In Table 1.5.1, this molecule matches the entry shown below."
+    },
+    {
+     "file": "pages/live/597058.html",
+     "old": "<strong>Exercise 1.5.2</strong></p><div><p>Focus on the central atom, N. It has a double bond to O, count this as one bond. It also has a single bond to Cl. Thus, N has 2 bonds and one lone pair. These 3 electron pairs will spread out 120 degrees from each other. But, since the shape is defined by the arrangement of the atoms only, the shape is bent or angular. If you consult Table 1.5.1, this molecule is equivalent to the below.",
+     "new": "<strong>Exercise 1.5.2</strong></p><div><p>Focus on the central atom, N. It has a double bond to O, count this as one bond. It also has a single bond to Cl. Thus, N has 2 bonds and one lone pair. These 3 electron pairs will spread out 120 degrees from each other. But, since the shape is defined by the arrangement of the atoms only, the shape is bent or angular. In Table 1.5.1, this molecule matches the entry shown below."
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch01-b-F017",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the summary sentence and Table 1.5.2. \"Softer\" is taught in Section 1.2 (\"typically much softer than ionic solids\") and flammability in the 1.2 Lecture Connection. The sentence is a general comparison with ionic compounds.",
+   "reason": "The sentence is a fair general summary at this level and its claims are taught elsewhere in the chapter. The rewrite is a restyle, not a correction.",
+   "audio": false
+  },
+  {
+   "id": "ch01-b-F018",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the four Key Takeaways. The bullet right after this one says: \"Dipoles that are directly opposite one another cancel each other out.\"",
+   "reason": "The bullet is true as far as it goes, and the next bullet supplies the shape condition. Taken together the takeaways are correct, so this is a wording preference.",
+   "audio": false
+  },
+  {
+   "id": "ch01-b-F019",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Line structures are first explained in Section 1.7 (597060); this example is in 1.5. The Section 1.6 Lecture Connection example handles the same situation with the same kind of note: \"every corner is a carbon, and the hydrogens on carbon are not drawn (Section 1.7)\".",
+   "reason": "Real sequencing gap: a notation is used two sections before it is taught. The caption note is one clause, is correct, and copies the author's own wording from 1.6. The read-aloud does not read this caption.",
+   "audio": false
+  },
+  {
+   "id": "ch01-b-F021",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Raw HTML: \"If an <abbr title=\"Hydroxide\">OH</abbr> group (also called a hydroxyl group)\".",
+   "reason": "Real: hover text and screen readers call an alcohol's OH group \"hydroxide\", which is wrong chemistry. Removing the tag fixes it and changes no visible words.",
+   "audio": false
+  },
+  {
+   "id": "ch01-b-F022",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Raw HTML: \"<strong><abbr title=\"Bicarbonate\">HCO</abbr></strong><strong>OH</strong>\".",
+   "reason": "Real: formic acid's formula is split and half of it is labeled bicarbonate. The new text writes HCOOH as one bold piece.",
+   "audio": false
+  },
+  {
+   "id": "ch01-b-F023",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Cyclohexanol and cholesterol (called an alcohol on this page) have an O-H on a ring that is not benzene and are alcohols. The table row and the paragraph under the table both say \"benzene ring\".",
+   "reason": "Real: \"phenol on a ring\" is wrong as written and disagrees with the table above it. The fix adds \"benzene\".",
+   "audio": true
+  },
+  {
+   "id": "ch01-b-F024",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched the Chapter 1 review text: \"heteroatom\" first appears here, undefined; Section 1.7 defines it later (\"any atom other than C or H\").",
+   "reason": "Real: the definition of a functional group rests on a word not yet defined. The added words give the same definition Section 1.7 uses.",
+   "audio": true
+  },
+  {
+   "id": "ch01-b-F025",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Objective 2 names five families. The Professor Tip on the page says: \"Learn every row of the functional-group table above now, not just the five families introduced first, because exam questions in Chapter 1 already ask you to circle and name the groups\".",
+   "reason": "The mismatch is real. Adding or rewriting a learning objective is the author's decision (and it may need to match the course outline).",
+   "audio": false
+  },
+  {
+   "id": "ch01-b-F026",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "In ethanamide, CH3CONH2 (the Amide row example), N is bonded to one carbon and two hydrogens, so it fits the Amine row as printed. The Alcohol row already has this kind of exclusion.",
+   "reason": "Real: the row as written also describes an amide nitrogen. The added clause is correct and uses the page's own wording (\"C=O\").",
+   "audio": true
+  },
+  {
+   "id": "ch01-b-F027",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "The carbonyl group is the C=O alone. The table on this page uses \"carbonyl carbon\" in that narrow sense. An amide N or ester O is part of the amide or ester group, not of the carbonyl.",
+   "reason": "Real term error. The new wording says what the author means (one unit, not counted twice) without misusing \"carbonyl group\".",
+   "audio": true
+  },
+  {
+   "id": "ch01-b-F028",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence; as written the carbon is \"double-bonded to an oxygen atom and to an OH group\". Figure 1.6.5 shows C=O and a single C-OH bond.",
+   "reason": "Real: it reads as a double bond to OH. Two words fix it. The read-aloud already says \"a single bond to an OH group\".",
+   "audio": false
+  },
+  {
+   "id": "ch01-b-F029",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "No list or table of crustal abundance exists in this book's Chapter 1. Carbon is about 0.02% of the crust by mass, well outside the top ten (O, Si, Al, Fe, Ca, Na, K, Mg, Ti, H).",
+   "reason": "Real leftover pointer to a list that is not in this book. The new sentence is true and needs no list. The read-aloud does not mention the list.",
+   "audio": false
+  },
+  {
+   "id": "ch01-b-F030",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Formic acid is the venom of formicine ants (wood ants, carpenter ants), which have no sting and spray it. Ants that sting, such as fire ants, use alkaloid venoms. General entomology; I did not fetch a source for this pass.",
+   "reason": "The printed wording is wrong in a small way, and the three-word fix is right.",
+   "audio": true
+  },
+  {
+   "id": "ch01-b-F031",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence: \"Organic compounds contain carbon and hydrogen, usually nitrogen and oxygen, and sometimes phosphorus, sulfur, and the halogens.\"",
+   "reason": "\"Usually\" already allows for hydrocarbons, and most known organic compounds do contain O or N. \"Often\" versus \"usually\" is a wording preference in the author's own lecture text. Harmless if he wants it, but not a publication fix (and the read-aloud has this sentence).",
+   "audio": false
+  },
+  {
+   "id": "ch01-b-F032",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Sevoflurane, isoflurane and desflurane are halogenated ethers. Nitrous oxide (used in dental offices) and halothane are inhaled anesthetics that are not ethers. Chapter 2 (597072) words it with a limit: \"The inhaled anesthetics used in surgery today, sevoflurane ... and isoflurane\".",
+   "reason": "Real: the flat statement is false for nitrous oxide. \"Most modern\" makes it true.",
+   "audio": false
+  },
+  {
+   "id": "ch01-b-F033",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Raw HTML: the lower-alpha <ol> holds one <li> (structure a); b, c and d follow as paragraphs with typed letters. Checked the new markup: one <ol> with four <li>, same images and attributes, typed letters removed so the list supplies them.",
+   "reason": "Real list-markup defect. The new markup is well formed and shows the same a to d labels.",
+   "audio": false
+  },
+  {
+   "id": "ch01-b-F034",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Raw HTML: the <ol> has three <li>; part d is a paragraph with a typed \"d.\". The new markup moves it into the list unchanged.",
+   "reason": "Same defect as Example 1.6.1, same safe fix.",
+   "audio": false
+  },
+  {
+   "id": "ch01-b-F039",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Raw HTML has no link in this paragraph. Page 597232 is Section 1.11 Practice Games. Section 1.1 also names that page without a link, so unlinked mentions are not unusual in this chapter. The second checker of the other Chapter 1 batch rejected the same kind of finding for 1.9 (ch01-d-F034).",
+   "reason": "The reference is correct, only unlinked. That is a convenience, not an error. If the author wants the link, use <a href=\"https://chem.libretexts.org/@go/page/597232\">Chapter 1 Practice Games page</a> and leave out the reviewer's added \"(Section 1.11)\", which would put two parentheses in a row.",
+   "audio": false
+  },
+  {
+   "id": "ch01-c-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Raw HTML: the first row of Table 1.7.1 is in <tbody>; its first cell is <th scope=\"row\"> and the rest are <td>. The table has no <thead> and no scope=\"col\". The caption calls the zigzag drawing a \"skeletal formula\" while the header cell says \"Structural formula\". Checked the new markup: same cells, same class, th opened and closed for each.",
+   "reason": "Real: Table 1.7.1 has no column headers for a screen reader. Marking the first row as column headers is the standard fix, and \"Skeletal formula\" matches the table's own caption.",
+   "audio": false
+  },
+  {
+   "id": "ch01-c-F002",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Raw HTML: the first row of Table 1.7.2 is in <tbody>; its first cell is <th scope=\"row\"> and the rest are <td>. The table has no <thead> and no scope=\"col\". The caption calls the zigzag drawing a \"skeletal formula\" while the header cell says \"Structural formula\". Checked the new markup: same cells, same class, th opened and closed for each.",
+   "reason": "Real: Table 1.7.2 has no column headers for a screen reader. Marking the first row as column headers is the standard fix, and \"Skeletal formula\" matches the table's own caption.",
+   "audio": false
+  },
+  {
+   "id": "ch01-c-F003",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Raw HTML: the first row of Table 1.7.3 is in <tbody>; its first cell is <th scope=\"row\"> and the rest are <td>. The table has no <thead> and no scope=\"col\". The caption calls the zigzag drawing a \"skeletal formula\" while the header cell says \"Structural formula\". Checked the new markup: same cells, same class, th opened and closed for each.",
+   "reason": "Real: Table 1.7.3 has no column headers for a screen reader. Marking the first row as column headers is the standard fix, and \"Skeletal formula\" matches the table's own caption.",
+   "audio": false
+  },
+  {
+   "id": "ch01-c-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Raw HTML: the first row of Table 1.7.4 is in <tbody>; its first cell is <th scope=\"row\"> and the rest are <td>. The table has no <thead> and no scope=\"col\". The caption calls the zigzag drawing a \"skeletal formula\" while the header cell says \"Structural formula\". Checked the new markup: same cells, same class, th opened and closed for each.",
+   "reason": "Real: Table 1.7.4 has no column headers for a screen reader. Marking the first row as column headers is the standard fix, and \"Skeletal formula\" matches the table's own caption.",
+   "audio": false
+  },
+  {
+   "id": "ch01-c-F005",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "The page's four headings are Molecular formula, Lewis formula, Condensed formula and Skeletal formula; objective 1 lists \"molecular, Lewis, condensed, and structural\". The read-aloud objectives also say \"structural formulas\".",
+   "reason": "The term slip in objective 1 is real and safe to fix (one word, so it names the four formulas the page teaches). Changing the verb of objective 2 and restyling both lines is rewriting learning objectives, which is the author's call. My text changes \"structural\" to \"skeletal\" only.",
+   "new": [
+    "<li>Read and draw molecular, Lewis, condensed, and skeletal formulae of simple organic compounds.</li>\n    <li>Understand the mixed versions of and slight variations in drawing the formulae of simple organic compounds.</li>"
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch01-c-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence in the raw HTML: \"a line or lines connected zigzag way are the structural formulas that represent structures of n-alkanes\". The box just above it calls this drawing the skeletal formula.",
+   "reason": "Real grammar break. The two new sentences say the same thing, use the page's own term and keep the MathJax.",
+   "audio": false
+  },
+  {
+   "id": "ch01-c-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Listed the headings of 597060: h3 Skeletal formulas of n-alkanes, h4 Stem names, then h5 Homologous series, h5 General formula, h5 Variations. The three h5 boxes are siblings of the h4 box, not parts of it. The drawings in Table 1.7.1 that this box talks about are the skeletal formulas.",
+   "reason": "Real outline error and term slip. The new markup opens and closes h4 correctly. I added one more word change so the box does not switch back to \"structural formulas\" in its last sentence. After the push, check that the page outline in LibreTexts shows the new level.",
+   "extra_edits": [
+    {
+     "file": "pages/live/597060.html",
+     "old": "All three structural formulas shown in Figure",
+     "new": "All three skeletal formulas shown in Figure"
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch01-c-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Listed the headings of 597060: the sibling box \"Stem names of organic compounds\" is h4 under an h3; this box (\"Homologous series\") is h5.",
+   "reason": "Real outline error: the box is filed under \"Stem names\". h4 puts it at the right level. Tags open and close correctly.",
+   "audio": false
+  },
+  {
+   "id": "ch01-c-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Listed the headings of 597060: the sibling box \"Stem names of organic compounds\" is h4 under an h3; this box (\"General formula of n-alkanes\") is h5.",
+   "reason": "Real outline error: the box is filed under \"Stem names\". h4 puts it at the right level. Tags open and close correctly.",
+   "audio": false
+  },
+  {
+   "id": "ch01-c-F010",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Listed the headings of 597060: h2 Examples of drawing..., h3 Example 1, h5 Example 2, h5 Example 3.",
+   "reason": "Real skipped level: Example 2 is filed two levels below Example 1. h3 matches Example 1. Tags open and close correctly.",
+   "audio": false
+  },
+  {
+   "id": "ch01-c-F011",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Listed the headings of 597060: h2 Examples of drawing..., h3 Example 1, h5 Example 2, h5 Example 3.",
+   "reason": "Real skipped level: Example 3 is filed two levels below Example 1. h3 matches Example 1. Tags open and close correctly.",
+   "audio": false
+  },
+  {
+   "id": "ch01-c-F012",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened steps-amine.png: Step 2 shows H-C-C-N-C with no lone pair on N and the label \"This is Lewis formula, also called Expanded formula\". The Lecture Connection table says a Lewis structure shows \"Every bond and every lone pair\". The adapted text says lone pairs \"are usually omitted\".",
+   "reason": "The page does give two rules. The proposed sentence states what is required on an exam, which only the author can say. He should decide the rule and may prefer to fix the two step figures instead.",
+   "audio": false
+  },
+  {
+   "id": "ch01-c-F013",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Slide32.png: five molecules (alkane, alkene, alkyne, alcohol, ether), rows labeled \"Complete structural formula\" and \"Condensed structural formula\". Searched the raw HTML: \"Figure 1.7.4\" appears only in its own caption. The table just above calls the same drawing an \"expanded structural formula\".",
+   "reason": "Real: an uncited figure brings in a third name for one drawing, in a section that is about these names. The one-line lead-in is accurate and well formed.",
+   "audio": true
+  },
+  {
+   "id": "ch01-c-F014",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Slide32.png: under \"Alkane\" the condensed formula reads CH3—CH3, not H3C-CH3.",
+   "reason": "Real mismatch between alt text and picture. Three characters change.",
+   "audio": false
+  },
+  {
+   "id": "ch01-c-F015",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "A C-C-C-C dihedral of 180 degrees (zigzag) and of 0 degrees (U shape) both put four carbons in one plane. Only the zigzag has the end carbons farthest apart, which is the reason the sentence gives; the U shape is the least stable.",
+   "reason": "Real, though small. The reviewer's \"in the same plane as a zigzag\" can be misread (the same plane as what?). My text sets the phrase off with commas. No conformer terms are added, in line with CONVENTIONS.md.",
+   "new": [
+    "placing all four \\(\\ce{C's}\\) of butane in the same plane, in a zigzag, is the most stable arrangement"
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch01-c-F017",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Image (a) shows a zigzag chain; its alt text already says \"extended zigzag conformation\". Section 1.5 teaches \"linear\" as the 180 degree shape.",
+   "reason": "Real term clash: the chain is not linear. The new wording matches the alt text.",
+   "audio": false
+  },
+  {
+   "id": "ch01-c-F019",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened clipboard_eb69...png: a gray model with faint red circles around two carbons; no bond is colored. The caption says the rotation is about the middle C-C bond \"between C's in red circles\", which in hexane is C3-C4.",
+   "reason": "Real: the alt text describes something the picture does not show. The new text describes what is drawn and agrees with the caption.",
+   "audio": false
+  },
+  {
+   "id": "ch01-c-F020",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened clipboard_eea2...png: a gray U-shaped model with faint red circles around two carbons; no bond is colored. The caption says the second C-C bond from the left, which is C2-C3.",
+   "reason": "Same error as the (b) model, same fix.",
+   "audio": false
+  },
+  {
+   "id": "ch01-c-F023",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Raw HTML: the sentence is wrapped in two <span style=\"font-size:17.6px;\"> tags and has no period. Example 1.7.1 has no such spans.",
+   "reason": "Safe cleanup plus a missing period. The words and the formula are unchanged.",
+   "audio": false
+  },
+  {
+   "id": "ch01-c-F024",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Raw HTML: same two font-size spans, no period, and \"formula\" where three formulas are asked for.",
+   "reason": "Safe cleanup, a missing period and a plural. Nothing else changes.",
+   "audio": false
+  },
+  {
+   "id": "ch01-c-F025",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted: CH2=CH-CH3, the end carbon of the double line has 2 H; HC≡C-CH3, the end carbon of the triple line has 1 H. So \"a carbon at the end of a line has three\" is true only for single bonds. Bank item fb-3B-0404 on this page tests this exact case (C5H10), and its wrong choice C5H12 \"ignores the double line\".",
+   "reason": "Real: the shortcut gives the wrong count for the alkenes and alkynes this page asks students to read. The new wording is correct and short.",
+   "audio": true
+  },
+  {
+   "id": "ch01-c-F026",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Section 1.8 (597061) teaches the donor as H on N, O or F. Rule 3 lists N, O, S and the halogens and then says \"Those are the hydrogens that matter for hydrogen bonding\", which takes in S-H.",
+   "reason": "Real, small: the sentence implies a thiol S-H hydrogen bonds, against Section 1.8. The new sentence names N and O and points to 1.8.",
+   "audio": true
+  },
+  {
+   "id": "ch01-c-F027",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted the structure: seven carbons in the chain plus a one-carbon branch = 8 C. The solution gives C8H18 and the Check line says \"an eight-carbon alkane\".",
+   "reason": "Real: \"the seven-carbon chain below\" for an eight-carbon molecule can throw a beginner. The new wording is exact. The read-aloud already describes it correctly.",
+   "audio": false
+  },
+  {
+   "id": "ch01-c-F029",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence in the raw HTML: stray parentheses around the formula and \"there is one carbon and four hydrogen atoms\".",
+   "reason": "Real typo and grammar slip. MathJax kept.",
+   "audio": false
+  },
+  {
+   "id": "ch01-c-F030",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "The Lecture Connection on the same page says \"A branch goes in parentheses\". In U.S. usage \"brackets\" means [ ].",
+   "reason": "Real term mismatch inside one page; the formulas shown use ( ). One word changes.",
+   "audio": false
+  },
+  {
+   "id": "ch01-c-F031",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "The formulas in this paragraph, (CH3)3CH and CH3(CH2)8CH3, use parentheses; the Lecture Connection calls them parentheses.",
+   "reason": "Same term mismatch as the first bullet. The new wording is accurate.",
+   "audio": false
+  },
+  {
+   "id": "ch01-c-F032",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence: the branch is attached to a carbon of the main chain, not of a \"main branch\".",
+   "reason": "Real wrong word. One word changes.",
+   "audio": false
+  },
+  {
+   "id": "ch01-c-F033",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence: \"will be described later in reference to name organic compounds\" does not parse.",
+   "reason": "Real broken sentence. The new one is short and correct (the stems are used for naming from Chapter 2).",
+   "audio": false
+  },
+  {
+   "id": "ch01-c-F034",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence in the raw HTML: \"All of the n-Alkanes shown\".",
+   "reason": "Real typo. One letter changes.",
+   "audio": false
+  },
+  {
+   "id": "ch01-c-F035",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the caption in the raw HTML: \"4-Ethyloctane -a branched alkane:\".",
+   "reason": "Real typo. A comma replaces the stray hyphen.",
+   "audio": false
+  }
+ ],
+ "new_findings": [
+  {
+   "id": "v-ch01-1-N001",
+   "page": "597057",
+   "section": "1.4",
+   "where": "Exercise 1.4.1, Answer a",
+   "severity": "Moderate",
+   "category": "TECHNICAL",
+   "author_call": false,
+   "issue": "The letters EN (electronegativity, as the exercise itself defines them) are wrapped in an abbreviation tag whose expansion is \"Ethylenediamine\". Hover text and screen readers that expand abbreviations give the wrong meaning. This is the same kind of wrong tag as the two found on 1.6 (ch01-b-F021, ch01-b-F022).",
+   "evidence": "Raw HTML of 597057: <p>The <abbr title=\"Ethylenediamine\">EN</abbr> difference is 1.0, hence polar. The exercise stem says \"electronegativity (EN) difference\". No finding in verify_in mentions it.",
+   "fix": "Remove the abbreviation tag.",
+   "edits": [
+    {
+     "file": "pages/live/597057.html",
+     "old": "<abbr title=\"Ethylenediamine\">EN</abbr>",
+     "new": "EN"
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "v-ch01-1-N002",
+   "page": "597055",
+   "section": "1.2",
+   "where": "Example 1.2.3, part c",
+   "severity": "Minor",
+   "category": "ASSESSMENT",
+   "author_call": false,
+   "issue": "The example asks students to write the name of CO. The formula is wrapped in an abbreviation tag whose expansion is \"Carbon Monoxide\", so hovering over it, or a screen reader that expands abbreviations, gives the answer before the Solution button is opened.",
+   "evidence": "Raw HTML of 597055: <li><abbr title=\"Carbon Monoxide\">CO</abbr></li> in the list under \"Write the name for each compound.\" The Solution gives \"c. carbon monoxide\".",
+   "fix": "Remove the abbreviation tag.",
+   "edits": [
+    {
+     "file": "pages/live/597055.html",
+     "old": "<li><abbr title=\"Carbon Monoxide\">CO</abbr></li>",
+     "new": "<li>CO</li>"
+    }
+   ],
+   "audio": false
+  }
+ ],
+ "not_checked": []
+}

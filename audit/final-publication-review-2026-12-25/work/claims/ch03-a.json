@@ -1,0 +1,335 @@
+[
+ {
+  "page": "597041",
+  "section": "3",
+  "kind": "claim",
+  "text": "Partial hydrogenation turned some cis double bonds into trans; trans fats raise LDL cholesterol; FDA has removed partially hydrogenated oils from the U.S. food supply",
+  "source_given": "U.S. FDA, Trans Fat, https://www.fda.gov/food/food-additives-petitions/trans-fat",
+  "status": "sourced",
+  "note": "Link answered 200 on 2026-12-25."
+ },
+ {
+  "page": "597041",
+  "section": "3",
+  "kind": "claim",
+  "text": "Smokers have twice the risk of gum disease that nonsmokers have",
+  "source_given": "CDC, Smoking, Gum Disease, and Tooth Loss, https://www.cdc.gov/tobacco/campaign/tips/diseases/periodontal-gum-disease.html",
+  "status": "sourced",
+  "note": "Opened in a browser on 2026-12-25: 'You have twice the risk for gum disease compared with a nonsmoker.' The site returns 403 to automated link checkers, so the link check flags it; it works for readers."
+ },
+ {
+  "page": "597041",
+  "section": "3",
+  "kind": "claim",
+  "text": "Tobacco smoke contains polycyclic aromatic hydrocarbons such as benzo[a]pyrene",
+  "source_given": "(same CDC link, which does not mention PAHs)",
+  "status": "unsourced",
+  "note": "Well established (IARC, Surgeon General reports), but the cited CDC page supports only the gum-disease sentence."
+ },
+ {
+  "page": "597041",
+  "section": "3",
+  "kind": "claim",
+  "text": "Dental sealants and composite fillings are polymers that harden by light-started addition polymerization of C=C monomers",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard dental-materials fact; accurate."
+ },
+ {
+  "page": "597041",
+  "section": "3",
+  "kind": "credit",
+  "text": "Photo 'Meyer Lemon' by Debra Roby, Wikimedia Commons, CC BY 2.0",
+  "source_given": "caption with links to the Commons file page and the license",
+  "status": "credit complete",
+  "note": "Commons page not opened by me."
+ },
+ {
+  "page": "597041",
+  "section": "3",
+  "kind": "credit",
+  "text": "Rosa illustration: created with ChatGPT (OpenAI), released under CC0",
+  "source_given": "caption",
+  "status": "credit complete",
+  "note": "AI-generated image, disclosed."
+ },
+ {
+  "page": "597078",
+  "section": "3.1",
+  "kind": "claim",
+  "text": "Table 3.1.1 melting and boiling points of seven 1-alkenes",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Inherited from Ball/Hill/Scott; all 14 values agree with standard handbook values to within 1 °C."
+ },
+ {
+  "page": "597078",
+  "section": "3.1",
+  "kind": "claim",
+  "text": "Ethylene is made in larger amounts than any other synthetic organic chemical; more than half goes into polyethylene",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate; no figure or year is quoted, so it will not date quickly."
+ },
+ {
+  "page": "597078",
+  "section": "3.1",
+  "kind": "credit",
+  "text": "Figure 3.1.1 ball-and-spring models, from Ball, Hill and Scott, CC BY-NC-SA 3.0",
+  "source_given": "in caption",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597078",
+  "section": "3.1",
+  "kind": "credit",
+  "text": "Page text and uncaptioned images adapted from Ball, Hill and Scott 13.1, CC BY-NC-SA 3.0; page licensed CC BY-NC-SA 4.0",
+  "source_given": "adapted-note with link and license",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597079",
+  "section": "3.2",
+  "kind": "claim",
+  "text": "Trans fatty acids raise LDL and lower HDL and are worse for the heart than saturated fat; partially hydrogenated oils were removed from the U.S. food supply",
+  "source_given": "U.S. FDA, Trans Fat, https://www.fda.gov/food/food-additives-petitions/trans-fat",
+  "status": "sourced",
+  "note": "The FDA page supports the LDL effect and the removal; the HDL-lowering and 'worse than saturated fat' comparison are well supported in the literature but not on that page."
+ },
+ {
+  "page": "597079",
+  "section": "3.2",
+  "kind": "claim",
+  "text": "Sorbic acid is a food preservative that stops mold growth in cheese and baked goods",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate (2,4-hexadienoic acid, E200)."
+ },
+ {
+  "page": "597079",
+  "section": "3.2",
+  "kind": "claim",
+  "text": "Beta-carotene is split by the body into two molecules of vitamin A",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate as a simplification; wording fix in findings."
+ },
+ {
+  "page": "597079",
+  "section": "3.2",
+  "kind": "claim",
+  "text": "Double bonds in natural unsaturated fatty acids are almost all cis",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate."
+ },
+ {
+  "page": "597079",
+  "section": "3.2",
+  "kind": "credit",
+  "text": "Figures 3.2.1 and 3.2.2, from Ball, Hill and Scott, CC BY-NC-SA 3.0",
+  "source_given": "in captions",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597079",
+  "section": "3.2",
+  "kind": "credit",
+  "text": "Two YouTube videos by Daniel Kwasniewski (ItsDrDan)",
+  "source_given": "credited under each video",
+  "status": "credit complete",
+  "note": "Author's own; captions said to be available via the CC button (not played by me)."
+ },
+ {
+  "page": "597079",
+  "section": "3.2",
+  "kind": "credit",
+  "text": "Page text and uncaptioned images adapted from Ball, Hill and Scott 13.2",
+  "source_given": "adapted-note with link and license",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597080",
+  "section": "3.3",
+  "kind": "claim",
+  "text": "Ripening rooms hold tomatoes and bananas in about 100 to 150 ppm ethylene",
+  "source_given": "M. E. Saltveit, USDA Agriculture Handbook 66, Ethylene Effects (web archive link)",
+  "status": "sourced",
+  "note": "Archive link answered 200 in the coordinator's link check; I did not open the PDF."
+ },
+ {
+  "page": "597080",
+  "section": "3.3",
+  "kind": "claim",
+  "text": "Lycopene and the carotenes are isomeric polyenes, C40H56; vitamin A is derived from a carotene",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate."
+ },
+ {
+  "page": "597080",
+  "section": "3.3",
+  "kind": "claim",
+  "text": "Lecture table: boiling points of hexane, 1-hexene, 1-hexyne, cyclohexane, benzene, toluene, 1-octene, naphthalene (and mp of toluene, benzene, naphthalene in Practice 3.3)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "All values agree with standard handbook values."
+ },
+ {
+  "page": "597080",
+  "section": "3.3",
+  "kind": "claim",
+  "text": "Benzene and toluene are absorbed through skin; benzene is a carcinogen, so labs replace it with toluene",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate (benzene is IARC Group 1). A source such as the ATSDR benzene ToxFAQs would strengthen it; Section 3.7 may already cite one."
+ },
+ {
+  "page": "597080",
+  "section": "3.3",
+  "kind": "credit",
+  "text": "Tomato photo: Ivan Timov, Wikimedia Commons, CC0",
+  "source_given": "line under the photo with links",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597080",
+  "section": "3.3",
+  "kind": "credit",
+  "text": "Lycopene structure: Jeff Dahl, public domain, Wikimedia Commons",
+  "source_given": "line under the image with link",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597080",
+  "section": "3.3",
+  "kind": "credit",
+  "text": "Page adapted from Ball, Hill and Scott 13.3; bottom line says 'Written by Daniel Kwasniewski ... with text adapted from' Ball",
+  "source_given": "adapted-note plus page-bottom line",
+  "status": "credit complete",
+  "note": "The page carries two license statements (page CC BY-NC-SA 4.0; original material CC BY 4.0). They are compatible, but an OER librarian may want one sentence saying which parts are which."
+ },
+ {
+  "page": "597081",
+  "section": "3.4",
+  "kind": "claim",
+  "text": "Ethylene is a plant hormone active at ppm to ppb levels; it triggers ripening in climacteric fruit (pears, avocados, bananas, tomatoes)",
+  "source_given": "1. M. E. Saltveit, Ethylene Effects (USDA ARS Handbook 66), web archive link",
+  "status": "sourced",
+  "note": "PDF not opened by me."
+ },
+ {
+  "page": "597081",
+  "section": "3.4",
+  "kind": "claim",
+  "text": "Kiwifruit grows in most of the Sacramento and San Joaquin Valleys; above 5 ppb ethylene shortens storage life; battery-powered forklifts only",
+  "source_given": "2. UC Small Farm Program, Kiwifruit, 1990, https://www.ucanr.edu/program/uc-small-farms-network/kiwifruit",
+  "status": "sourced",
+  "note": "Link answered 200 on 2026-12-25; a 1990 source is old but the storage chemistry has not changed."
+ },
+ {
+  "page": "597081",
+  "section": "3.4",
+  "kind": "claim",
+  "text": "Ripening room: about 100 ppm ethylene for 12 hours; keep it far from long-term storage; permanganate sachets and ozone generators tested",
+  "source_given": "3. Crisosto et al., Central Valley Postharvest Newsletter 9(2), 2000",
+  "status": "sourced",
+  "note": "PDF not opened by me."
+ },
+ {
+  "page": "597081",
+  "section": "3.4",
+  "kind": "claim",
+  "text": "1-MCP blocks ethylene receptors and extended kiwifruit shelf life in a UC Davis study",
+  "source_given": "4. Cantin, Holcroft & Crisosto, Acta Horticulturae 913, 2011",
+  "status": "sourced",
+  "note": "PDF not opened by me."
+ },
+ {
+  "page": "597081",
+  "section": "3.4",
+  "kind": "claim",
+  "text": "Constant ethylene did not change decay in stone fruit or table grapes; apricots softened",
+  "source_given": "5. Palou, Crisosto et al., Postharvest Biology and Technology 27, 2003",
+  "status": "sourced",
+  "note": "PDF not opened by me."
+ },
+ {
+  "page": "597081",
+  "section": "3.4",
+  "kind": "credit",
+  "text": "Page adapted from Ball, Hill and Scott 13.4 (three uncaptioned reaction images)",
+  "source_given": "adapted-note with link and license",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597082",
+  "section": "3.5",
+  "kind": "claim",
+  "text": "More than 1 million hip and knee joints are replaced in the US each year",
+  "source_given": "Maradit Kremers et al., J Bone Joint Surg Am, 2015, https://pmc.ncbi.nlm.nih.gov/articles/PMC4551172/",
+  "status": "sourced",
+  "note": "Opened on 2026-12-25: the introduction says 'over 1 million total hip and total knee replacement procedures performed each year in the United States'. The paper is from 2015; the number is now a floor, which the wording 'more than' allows."
+ },
+ {
+  "page": "597082",
+  "section": "3.5",
+  "kind": "claim",
+  "text": "Hip joints are made of a special steel ball and a plastic socket",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Dated; see findings (cobalt-chromium or ceramic ball, polyethylene liner)."
+ },
+ {
+  "page": "597082",
+  "section": "3.5",
+  "kind": "claim",
+  "text": "PMMA is used for denture bases, custom impression trays and bone cement; mixed as liquid monomer plus polymer powder",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate dental/orthopedic materials fact."
+ },
+ {
+  "page": "597082",
+  "section": "3.5",
+  "kind": "claim",
+  "text": "Health-care uses in the Lecture table (UHMWPE joint surfaces, polypropylene sutures and mask fibers, PVC IV bags with plasticizers, PTFE grafts, polystyrene labware, PMMA dentures)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "All accurate; none is a number or a safety claim."
+ },
+ {
+  "page": "597082",
+  "section": "3.5",
+  "kind": "claim",
+  "text": "Growers use polyethylene mulch film and drip tape; drip tape can be recycled and mulch-film recycling programs are being developed",
+  "source_given": "1. NOAA, Monterey Bay National Marine Sanctuary, Agricultural Field Plastics, accessed 2026",
+  "status": "sourced",
+  "note": "Link answered 200 on 2026-12-25; page content not read by me. The source is a Monterey Bay (Central Coast) page used for a Central Valley box."
+ },
+ {
+  "page": "597082",
+  "section": "3.5",
+  "kind": "credit",
+  "text": "Figure 3.5.1 hip joint replacement, from Ball, Hill and Scott, CC BY-NC-SA 3.0",
+  "source_given": "in caption",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597082",
+  "section": "3.5",
+  "kind": "credit",
+  "text": "Page adapted from Ball, Hill and Scott 13.5",
+  "source_given": "adapted-note with link and license",
+  "status": "credit complete",
+  "note": ""
+ }
+]

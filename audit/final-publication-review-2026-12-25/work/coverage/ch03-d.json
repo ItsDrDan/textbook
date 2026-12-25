@@ -1,0 +1,17 @@
+{
+ "packet": "ch03-d",
+ "pages_reviewed": [
+  "597087",
+  "597233"
+ ],
+ "images_viewed": 16,
+ "images_total": 16,
+ "assessment_items": 136,
+ "not_reviewed": [
+  "Questions served inside the three embedded Try It practice sets (one on 597087, two on 597233): they are random draws from the question bank or are generated in the browser. I checked only their settings and pool (see limits); the questions themselves were not solved.",
+  "The seven embedded or linked games on 597233 were not played. I checked that each link answers and that the mode, topic and place names the page cites exist in each game's source.",
+  "The print/PDF rendering of both pages was not viewed; print remarks come from the page source."
+ ],
+ "limits": "Images: 16 placements, 11 different files; the other 5 are the same answer figures repeated in the print answer key. All 11 files were opened and checked. The raw snapshot pages/live/597233.html does not contain the 'Review Games' section (Carbon Cosmos!, Trail Mixture!, Periodic Pursuit!) that the review text shows, so that section was reviewed from the review text only and no exact old strings could be taken for it; no raw snapshot in pages/live contains it. ADAPT numbers (50 of 85 questions, 100 points, three attempts) could not be checked. Boiling points and clinical facts were checked against my own knowledge, with web checks only for benzocaine bromination and rose oil composition. Each answer on 597087 appears twice in the raw HTML (tap-to-open and print key); the print key matches the tap-to-open answers for all 84 problems (script comparison; 12 print answers are shortened on purpose). Fixes to answers are therefore given as paired findings marked companion_of. Practice-set pools checked from the public bank files: cumulative mix 285 questions, all first taught in Chapters 1-3; 'Alkenes, alkynes and aromatics' 93 questions, all Sections 2.2-3.8.",
+ "summary": "84 problems (136 parts and embedded items recorded), all solved before reading the key. 121 parts correct, 1 wrong key, 4 partly right, 10 embedded sets or games not checkable. Critical: Problem 3.59(c),(d) says benzocaine will not decolorize Br2 and needs FeBr3 to brominate; false, because its NH2 group makes the ring react with Br2 at once with no catalyst. Fix offered: ask about addition instead of the color, and correct the answer. Major: Problem 3.56 stem gives cyclopentene the formula C5H10 (it is C5H8; the page says so itself in 3.72). Major: Problem 3.70(c) has a second right answer, 2-methyl-1-propanol, missing from the key. Major: alt text on two question pictures gives away answers (3.72 names 'cyclopentene' and 'ethyl'; 3.59 says 'benzene ring'). Moderate: Cumulative 3.6 says chain packing is 'why' trans fats raise LDL. Minor: wording in 3.51, 3.54, 3.60(b); three different colors for Br2; geraniol 'the main' scent of rose oil; a template sentence; two small wording items and a missing print address on the games page. All eight structure figures are correct and match their names; all naming, cis/trans, reaction, combustion and formula answers are right; print key matches the on-screen answers; headings, table headers and link text are in order. Overall these two pages are in good shape; four answer or stem corrections and two alt-text rewrites are needed before release."
+}

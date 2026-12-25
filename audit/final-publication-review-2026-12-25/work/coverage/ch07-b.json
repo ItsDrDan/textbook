@@ -1,0 +1,22 @@
+{
+ "packet": "ch07-b",
+ "pages_reviewed": [
+  "597124",
+  "597125",
+  "597126",
+  "597127",
+  "597128",
+  "597129",
+  "597130"
+ ],
+ "images_viewed": 60,
+ "images_total": 60,
+ "assessment_items": 40,
+ "not_reviewed": [
+  "Three embedded Try It sets were not played through in a browser. For the two generated sets (7.6 amidation; 7.7 amide hydrolysis) I read the generator code and confirmed the practice page returns HTTP 200. For the 7.10 set I solved the five bank items (stem and key) from bank/amines.json; their distractor feedback and hints belong to the bank packets.",
+  "Read-aloud audio (listen.html?s=7.4 to 7.10) was not listened to; only confirmed that the player page responds.",
+  "The 19-minute video in 7.7 was not watched and its captions were not checked."
+ ],
+ "limits": "Live rendering was not checked (print layout, the LibreTexts fold for the 'Answer a:' list in Exercise 7.4.1, mobile figure scrolling). OpenStax origin of the two 7.9 figures is inferred from the CNX file names and the matching text; I did not open the OpenStax page. The two PubMed Central suture sources and the EBSCO nylon source were not opened. Clinical statements were checked against general pharmacology knowledge, not against a named reference.",
+ "summary": "All seven pages (7.4 to 7.10) read in full; all 60 images opened; 40 assessment items solved independently. Every answer key is correct: no wrong keys, names, formulas or products were found.\nFindings: 2 Major, 7 Moderate, 26 Minor, 0 Critical.\nMajor 1: Figure 7.5.1(a) (third-party) draws the water-to-carbonyl hydrogen bond as O···O with no hydrogen between the oxygens. Needs a redraw.\nMajor 2: Figure 7.6.1 (lecture slide) shows amidation with no water product and no heat, so the equation is unbalanced and disagrees with its own alt text and with Figure 7.6.2.\nModerate: 7.5 learning objectives do not match the page (alcohols and alkanes are never compared); 7.6 opening sentence ('addition', 'slow at room temperature') conflicts with the Lecture Connection; the COR term 'nucleophilic acyl substitution' is never named in the book; 7.8 says caffeine, nicotine and cocaine 'are sold as hydrochloride salts'.\nLicensing: 7.10 says the source text is 'reproduced unchanged' but two sentences were changed (verified against the source); the two 7.9 figures are OpenStax-origin (CNX file names) but credited only to the LibreTexts GOB text.\nMinor items: wording fixes with exact old/new strings, a wrong cross-reference in 7.9 (cocaine is in 7.3), an internal inconsistency on what counts as an alkaloid, nylon-6,6 written three ways, heading-level skips in the Example/Exercise boxes of 7.4 and 7.7, an unlabeled first column in one 7.7 table, and small NH-label artifacts in three structure drawings.\nGeneral state: the chemistry is sound and at the right level; structures, names, molar masses, boiling points, the CDPH statistic and the FDA date all check out. Author conventions (no pKa, no mechanisms, IUPAC plus common names, solutions behind buttons) are followed. No equity problems found."
+}

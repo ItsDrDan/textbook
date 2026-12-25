@@ -1,0 +1,20 @@
+{
+ "packet": "ch04-a",
+ "pages_reviewed": [
+  "597042",
+  "597090",
+  "597091",
+  "597092",
+  "597093"
+ ],
+ "images_viewed": 66,
+ "images_total": 66,
+ "assessment_items": 34,
+ "not_reviewed": [
+  "Try It question sets embedded in 4.2 (14 bank items) and 4.3 (19 bank items): not solved here; they belong to the question-bank packets. I only confirmed every id exists in the bank and noted its filed section.",
+  "Hands-on Lab 'Spot the group' game (4.1), the Listen audio players (4.1 to 4.4), the lab manual PDF and the virtual lab (4.3): links return HTTP 200, but I did not play, listen to or read them.",
+  "Section 4.5 to 4.13 pages named in the chapter page blurbs, except for three single-fact checks (no 'pKa' in 4.10; the ether solubility sentence in 4.8; the paramedic box in 4.9)."
+ ],
+ "limits": "All 66 image slots in the packet list were covered: they are 61 different image files (5 slots are the same answer pictures repeated in the print answer keys of 4.2 and 4.4), and all 61 files were opened and looked at. QR code images were ignored as the brief says. Learning Objectives boxes are missing from the review text files; I read them from the raw HTML. Mobile layout was checked only for Table 4.1.1 on the live 4.1 page at 375 px. The dated methanol-synthesis conditions were judged from general knowledge, not looked up. Reference boiling and melting points and solubilities were checked from memory of standard handbook values, not against a cited handbook.",
+ "summary": "No Critical or Major findings. Every worked example, exercise and practice answer in these five pages is chemically correct, and every structure drawing matches its name. Five Moderate items: (1) the chapter page blurb for 4.10 promises 'the pKa scale', which the book does not teach; (2) 4.2 defines an alcohol with the undefined word 'aliphatic'; (3) the caption on the Example 4.2.1(a) question figure counts the chain and numbers it the wrong way; (4) 4.3 says an ether is less soluble than a similar alcohol while its own Professor Tip and 4.8 say about the same; (5) the 4.4 'Read the alcohol label' example asks about CDC advice that is given only in the hidden solution. The rest are Minor: heading levels that skip (4.2, 4.4), a few alt texts (one naming-question alt gives the ring name, one miscounts molecules, one doubled phrase), wrong table pointers, the 4.4 health box that closes early, HC2H3O2 for acetic acid, dated methanol process conditions, and rough double-bond drawing in four author figures. Outside claims that carry a source (UKHSA methanol, CDC hand sanitizer, CDC disinfectants, MMWR alcohol poisoning) were opened and match, except the 'helps alcohol enter cells' half-sentence. Third-party credits are complete; the cropped opener photo should say 'cropped'. No equity concerns found."
+}

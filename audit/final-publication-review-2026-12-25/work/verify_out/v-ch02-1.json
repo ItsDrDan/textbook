@@ -1,0 +1,869 @@
+{
+ "batch": "v-ch02-1",
+ "results": [
+  {
+   "id": "ch02-a-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the raw HTML of 597040. The readiness list is a plain ordered list, so it shows 1, 2, 3. The print key headings say (a), (b), (c).",
+   "reason": "The labels do not match and the edit makes them match. All 15 chapter openers have the same mismatch, so fix them all in the same direction.",
+   "audio": false
+  },
+  {
+   "id": "ch02-a-F003",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence in 597065 and the matching line in the 2.1 read-aloud. Hydrocarbon vapors also harm by breathing, so 'the one property' is too strong.",
+   "reason": "The overstatement is real. The first new sentence fixes it. The added second sentence about the fume hood is not needed, so I dropped it.",
+   "new": [
+    "Second, &quot;flammable&quot; is the property that most often makes a hydrocarbon dangerous to handle."
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch02-a-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read 597065 and Section 1.6 (597059). The page defines organic as a compound of carbon and then calls CO2 inorganic. Section 1.6 states the convention that carbonates, CO2 and CO are not counted as organic.",
+   "reason": "The page contradicts itself without the convention. The new text is correct and short.",
+   "audio": true
+  },
+  {
+   "id": "ch02-a-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched the raw HTML of 597065 for a table tag. There is none, but a heading says 'Read the table'. No link points to that heading.",
+   "reason": "The heading names a table that is not on the page. The read-aloud uses its own heading, so no re-record.",
+   "audio": false
+  },
+  {
+   "id": "ch02-a-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence in 597065 and searched the 2.1 read-aloud for the phrase. It is not spoken.",
+   "reason": "Confirmed in the page source and the new wording is correct.",
+   "audio": false
+  },
+  {
+   "id": "ch02-a-F008",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Compared the objectives with the page content.",
+   "reason": "The mismatch is real, but changing a learning objective is the author's call.",
+   "audio": true
+  },
+  {
+   "id": "ch02-a-F010",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read 597067. The definition says skeletal isomers have 'branches in different places'. The shortcut and the Summary say positional isomers differ 'only in a locant'. By the shortcut, 2-methylpentane and 3-methylpentane would be positional. By the definition they are skeletal.",
+   "reason": "The inconsistency is real. Instructors class a moved alkyl branch in different ways, so the author should pick the rule. The offered text is one valid choice.",
+   "audio": true
+  },
+  {
+   "id": "ch02-a-F011",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Viewed the image: an unbranched five-carbon zigzag. Counted alt patterns in the book: 'Skeletal structure of' 593 times, 'Line structure of' 119 times.",
+   "reason": "The alt text needs the description. Keep the book's usual opening words 'Skeletal structure of', which the same page uses elsewhere.",
+   "new": [
+    "alt=\"Skeletal structure of pentane: an unbranched five-carbon zigzag\""
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch02-a-F012",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Viewed the image: a four-carbon zigzag with one branch on carbon 2.",
+   "reason": "Same as a-F011. Description is right. Keep 'Skeletal structure of'.",
+   "new": [
+    "alt=\"Skeletal structure of 2-methylbutane: a four-carbon zigzag with one methyl branch on carbon 2\""
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch02-a-F013",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Viewed the image: one central carbon with four lines, an X shape.",
+   "reason": "Same as a-F011. Description is right. Keep 'Skeletal structure of'.",
+   "new": [
+    "alt=\"Skeletal structure of 2,2-dimethylpropane: one central carbon with four methyl groups, drawn as an X\""
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch02-a-F014",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Viewed the image: a three-carbon zigzag with a green Cl on the end carbon.",
+   "reason": "Same as a-F011. Description is right. Keep 'Skeletal structure of'.",
+   "new": [
+    "alt=\"Skeletal structure of 1-chloropropane: a three-carbon zigzag with Cl on an end carbon\""
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch02-a-F015",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Viewed the image: Cl on the middle carbon of a three-carbon chain.",
+   "reason": "Same as a-F011. Description is right. Keep 'Skeletal structure of'.",
+   "new": [
+    "alt=\"Skeletal structure of 2-chloropropane: a three-carbon chain with Cl on the middle carbon\""
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch02-a-F016",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Viewed the isobutane image: three red carbons in a row, a fourth carbon below the middle one, open bond lines at the ends.",
+   "reason": "The new alt text matches the picture.",
+   "audio": false
+  },
+  {
+   "id": "ch02-a-F018",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Compared the objectives with the page.",
+   "reason": "A rewrite of learning objectives is the author's call.",
+   "audio": true
+  },
+  {
+   "id": "ch02-a-F019",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the 12 bank items in the 2.3 Try It. None asks about conformations or about skeletal versus positional isomers. Four use cis-trans isomers as a wrong choice. The keys look right.",
+   "reason": "The intro promises topics the items do not cover. The new intro describes the real items.",
+   "audio": false
+  },
+  {
+   "id": "ch02-a-F020",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Tried the tip's rule on the condensed formulas on the same page. It fails for formulas that start with a group in parentheses, such as (CH3)3CH.",
+   "reason": "The rule as written gives a wrong reading for formulas on the same page. The new wording is correct.",
+   "audio": true
+  },
+  {
+   "id": "ch02-a-F021",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Compared the objectives with the page.",
+   "reason": "Adding a learning objective is the author's call.",
+   "audio": true
+  },
+  {
+   "id": "ch02-a-F023",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Viewed the slide image. Methane is drawn three ways and ethane two ways. The caption says otherwise.",
+   "reason": "The caption does not match the picture. The new caption does.",
+   "audio": false
+  },
+  {
+   "id": "ch02-a-F024",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 7.1. Amines are classed by the carbons on N, and the text contrasts a primary amine with a secondary alcohol.",
+   "reason": "The qualifier is correct and stops a later wrong carry-over to amines.",
+   "audio": true
+  },
+  {
+   "id": "ch02-a-F026",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked that page 597231 is the Chapter 2 games page and has the 'Organic Origins' heading.",
+   "reason": "The link target is right. Low priority.",
+   "audio": false
+  },
+  {
+   "id": "ch02-a-F027",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the tie rule (equal longest chains: pick the one with more branches). It is correct IUPAC. Checked the 2.5 Try It items and the chapter problems: tie-case names are always given as names and never asked from a structure.",
+   "reason": "The rule is correct but it adds a step to the author's four-step recipe, and no item in the chapter needs it. The author should decide.",
+   "audio": true
+  },
+  {
+   "id": "ch02-a-F028",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Listed the headings in 597069: h3 Example 1, then h5 for the exercise and the next example. The page already uses h3.box-legend.",
+   "reason": "Heading levels skip. The change is safe.",
+   "audio": false
+  },
+  {
+   "id": "ch02-a-F029",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same heading list as a-F028.",
+   "reason": "Companion edit. Safe.",
+   "audio": false
+  },
+  {
+   "id": "ch02-a-F030",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same heading list as a-F028.",
+   "reason": "Companion edit. Safe.",
+   "audio": false
+  },
+  {
+   "id": "ch02-a-F032",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence in the page and in the read-aloud.",
+   "reason": "The meaning is clear as written. This is a wording preference.",
+   "audio": false
+  },
+  {
+   "id": "ch02-a-F034",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the table footer markup in 597070.",
+   "reason": "A footnote cell marked as a header cell is wrong for screen readers. The change is safe.",
+   "audio": false
+  },
+  {
+   "id": "ch02-a-F035",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the NIST WebBook. Propane melts at 85.5 K, which is about -187.7 C. So -188 is right and -190 is off.",
+   "reason": "The corrected value matches NIST.",
+   "audio": false
+  },
+  {
+   "id": "ch02-a-F036",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the NASA page for the oil slick image. The credit is 'NASA image by Jeff Schmaltz, MODIS Rapid Response Team'. The page states no licence. NASA's media page says its content is generally not subject to copyright in the United States and asks for NASA to be acknowledged.",
+   "reason": "The source is confirmed, but the licence wording is for the author or librarian. NASA's own words are 'not subject to copyright in the United States', not 'public domain'.",
+   "audio": false
+  },
+  {
+   "id": "ch02-a-F038",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the markup in the page source.",
+   "reason": "Confirmed and the change is safe.",
+   "audio": false
+  },
+  {
+   "id": "ch02-a-F039",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the markup in the page source.",
+   "reason": "Confirmed and the change is safe.",
+   "audio": false
+  },
+  {
+   "id": "ch02-a-F040",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the cited paper (Santana and others, BMC Oral Health 2024, PMC10822166). It does not mention petroleum jelly or lip protection. It only says a lip and cheek retractor was placed. A web search did not find an authoritative source for petroleum jelly on the lips before bleaching.",
+   "reason": "The source does not support the lip claim. I could not confirm the clinical practice, so the author should choose a source or cut the claim. Splitting the sentence, as offered, is a safe step for now. The same claim is in Problem 2.66.",
+   "audio": true
+  },
+  {
+   "id": "ch02-a-F041",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence and searched the 2.6 read-aloud. The phrase is not spoken.",
+   "reason": "Confirmed and the new wording is correct.",
+   "audio": false
+  },
+  {
+   "id": "ch02-a-F042",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the three materials: paraffin wax and petroleum jelly are alkane mixtures. PTFE has no hydrogen, so it is not an alkane.",
+   "reason": "Calling PTFE alkane-based is wrong. One short sentence fixes it. The offered three sentences are more than needed, and the next lines already explain PTFE.",
+   "new": [
+    "Three materials built from long carbon chains turn up in a dental operatory, and each works because it is nonpolar."
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch02-a-F043",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the table row and Example 1.",
+   "reason": "This is a 'consider adding' note. The row is labeled and Example 1 explains it.",
+   "audio": false
+  },
+  {
+   "id": "ch02-b-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read js/engine.js. The combustion template had no 'excl' list, and the class list includes 'Oxidation'. Ran the real question builder 20,000 times in Node on a copy held in memory. In the 'which class of reaction' question (7,775 draws) Oxidation was a wrong choice 2,942 times (38%). In the 'which reaction type' question (12,225 draws) it was a wrong choice 1,143 times (9%). The feedback then says '<b>Oxidation</b> would mean the carbon gains bonds to oxygen and/or loses hydrogen. That is not what happens here.' Section 2.7 says combustion is an oxidation. With excl:['Oxidation'] added to the combustion template, Oxidation was offered 0 times in both question kinds, there were still four choices, and the key was still Combustion. Later, at 13:50 on 2026-12-25, another session changed js/engine.js in the working copy (not committed, not by me). Line 231 now starts {type:'Combustion',cls:'Combustion',excl:['Oxidation'],set:'hydrocarbon', which is the same fix. I ran the test again on that file: Oxidation offered 0 times in 20,000 draws.",
+   "reason": "The finding is real. A student who picked Oxidation was marked wrong and told something false. The fix is one added property on the combustion template: excl:['Oxidation'], the same pattern other templates use. That change is already in the working copy of js/engine.js, so I give no extra edit; do not add it a second time. It still needs to be committed and published, and the game the engine came from needs the same change if it shares this code. I did not run the live widget.",
+   "audio": false
+  },
+  {
+   "id": "ch02-b-F002",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read js/engine.js and js/widget.js. In mix mode the widget can ask the student to type a haloalkane name, can use cyclohexane, and burns an alcohol in about 23% of combustion questions. The page places it in Section 2.7, before those topics.",
+   "reason": "Confirmed from the code. What the widget should ask at this point is the author's choice.",
+   "audio": false
+  },
+  {
+   "id": "ch02-b-F004",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Compared the objectives with the page.",
+   "reason": "A rewrite of learning objectives is the author's call.",
+   "audio": true
+  },
+  {
+   "id": "ch02-b-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked Section 3 (one mole of H2 turns an alkyne into an alkene) and the Glossary (addition gives 'a single (or double) bond').",
+   "reason": "The table cell was wrong for one-step addition to a triple bond. The new text agrees with Chapter 3. The bullet just above the table still says 'a multiple bond becomes a single bond', which is loose but can stay.",
+   "audio": true
+  },
+  {
+   "id": "ch02-b-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence and the 2.7 read-aloud line.",
+   "reason": "Same overstatement as a-F003. The new wording is correct.",
+   "audio": true
+  },
+  {
+   "id": "ch02-b-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the table rows. From my own knowledge, CFC-11, CFC-12 and methyl chloroform were phased out of production in the United States in 1996 under the Montreal Protocol. I did not open a source for the dates. The same table already marks carbon tetrachloride as a past use.",
+   "reason": "Listing banned uses as current is wrong. The edit matches the page's own ozone text.",
+   "audio": false
+  },
+  {
+   "id": "ch02-b-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as b-F007.",
+   "reason": "Companion edit.",
+   "audio": false
+  },
+  {
+   "id": "ch02-b-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as b-F007.",
+   "reason": "Companion edit.",
+   "audio": false
+  },
+  {
+   "id": "ch02-b-F010",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read every example and exercise in 2.8. All go from formula to name. None goes from name to formula.",
+   "reason": "Confirmed. Whether to add items or change the objective is the author's call.",
+   "audio": false
+  },
+  {
+   "id": "ch02-b-F011",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the markup.",
+   "reason": "A plain typo.",
+   "audio": false
+  },
+  {
+   "id": "ch02-b-F012",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Example 2 and its solution.",
+   "reason": "The question list and the answer list are both numbered 1 and 2 and match each other. Style only.",
+   "audio": false
+  },
+  {
+   "id": "ch02-b-F013",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same as b-F012.",
+   "reason": "Style only.",
+   "audio": false
+  },
+  {
+   "id": "ch02-b-F014",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Listed the headings in 597072: h3 Example 1, then h5 three times.",
+   "reason": "Heading levels skip. Safe change.",
+   "audio": false
+  },
+  {
+   "id": "ch02-b-F015",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same heading list.",
+   "reason": "Companion edit.",
+   "audio": false
+  },
+  {
+   "id": "ch02-b-F016",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same heading list.",
+   "reason": "Companion edit.",
+   "audio": false
+  },
+  {
+   "id": "ch02-b-F017",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the table markup. It has one tbody, and the two group rows are data cells. The offered edit covers one of the two rows. In a single tbody, scope=colgroup would not tie each group label to only its own rows.",
+   "reason": "Real but small. A proper fix is a table rebuild (two row groups) and a screen-reader test, which is more than this edit.",
+   "audio": false
+  },
+  {
+   "id": "ch02-b-F018",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the NASA page for the ozone image. The credit is 'NASA image and animations courtesy GSFC Ozone Processing Team'. The page states no licence.",
+   "reason": "Same as a-F036. Licence wording is for the author or librarian.",
+   "audio": false
+  },
+  {
+   "id": "ch02-b-F019",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Compared alt and caption. They are word for word the same. The formula CF3CHBrCl matches the text.",
+   "reason": "A screen reader says the same sentence twice. The new alt text is right.",
+   "audio": false
+  },
+  {
+   "id": "ch02-b-F021",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the paragraph.",
+   "reason": "The sentence is true and in place. Moving it is an editorial preference.",
+   "audio": false
+  },
+  {
+   "id": "ch02-b-F022",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the 2.8 sentence and the 2.10 Key Terms row. The Key Terms list 'haloalkane, alkyl halide' as one term.",
+   "reason": "The sentence is not wrong. The offered wording would make 'alkyl halide' narrower than 'haloalkane', which conflicts with the book's own Key Terms.",
+   "audio": false
+  },
+  {
+   "id": "ch02-b-F023",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked with CCl4: polar bonds, nonpolar molecule. The same chapter uses that example in Cumulative Problem 2.6.",
+   "reason": "'It makes the molecule polar' is too general. The new wording is correct.",
+   "audio": true
+  },
+  {
+   "id": "ch02-b-F026",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the raw HTML of 597073. The h2 'To Your Health' opens a section that runs to the Key Takeaway. Only its first paragraph is about the anesthetic. The naming rules, the example and the exercise sit under it. The read-aloud already has its own heading here ('Naming and drawing simple rings').",
+   "reason": "Confirmed. A new h2 at that point is safe HTML and gives the lesson its own heading. I did not test-render it in LibreTexts.",
+   "audio": false
+  },
+  {
+   "id": "ch02-b-F027",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence. Its grammar says each carbon atom is called cyclopropane. The read-aloud already says it correctly.",
+   "reason": "A broken sentence. The fix is right.",
+   "audio": false
+  },
+  {
+   "id": "ch02-b-F028",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Listed the headings: h3 Example, h5 Exercise.",
+   "reason": "Heading levels skip. Safe change.",
+   "audio": false
+  },
+  {
+   "id": "ch02-b-F029",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the bullet and the later paragraph on the same page, which says 'a ring prevents rotation about its C-C bonds'. The read-aloud already uses the correct form.",
+   "reason": "The bullet is loose and the page says it correctly a few lines later. The new wording agrees with it.",
+   "audio": false
+  },
+  {
+   "id": "ch02-b-F031",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Opened the live page read-only at a 375 px wide screen. The image box measured 354 by 108 px, the same proportion as 558 by 170. The site's own CSS already applies max-width 100%. The page did not scroll sideways.",
+   "reason": "The problem does not happen. The site styles already shrink the image in proportion.",
+   "audio": false
+  },
+  {
+   "id": "ch02-b-F033",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened bank item fb-3B-0789. Its choices are constitutional isomers, enantiomers, diastereomers, identical. The key (constitutional isomers) is right and the hint mentions wedges. Searched every Chapter 2 page: enantiomer and diastereomer never appear. The id is in the 597074 Try It list twice (frame and link), in t/597074a.html, and also on the games page 597231.",
+   "reason": "Confirmed. Two wrong choices use terms taught in Chapter 5. Removing an item from a set changes what is tested, so the author should decide. To remove it, delete ',fb-3B-0789' from those id lists.",
+   "audio": false
+  },
+  {
+   "id": "ch02-b-F034",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked against 1-chloropropane (Summary 9 on the same page), 1-bromopropane (2.8) and methylcyclopentane (2.9). The Common Mistakes list on the same page already says 'An alkyl group on C1'.",
+   "reason": "As written the rule is too broad. The new wording is correct and matches the page's own Common Mistakes.",
+   "audio": false
+  },
+  {
+   "id": "ch02-b-F035",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Compared with Section 2.9: 'cyclopropane, with only three carbons, is flat'.",
+   "reason": "The summary contradicts Section 2.9. The new wording agrees with it.",
+   "audio": false
+  },
+  {
+   "id": "ch02-b-F036",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched Section 2.7 for the symbol: it never appears. Section 2.7 says to write 'light or heat' over the arrow. The practice widget and the drawn figures use 'light (hv)'.",
+   "reason": "The symbol is used but never explained in the chapter. The new text explains it once and keeps 'or heat'.",
+   "audio": false
+  },
+  {
+   "id": "ch02-b-F037",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the line under the second drawing.",
+   "reason": "Repeated words. The cut reads cleanly and matches the combustion line above it.",
+   "audio": false
+  },
+  {
+   "id": "ch02-b-F040",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Viewed the concept map. The top box and the bottom row are purple. The middle row is white. The same sentence is on all 15 chapter guides, and the first reviewers offered several different rewordings.",
+   "reason": "Naming boxes by color only is an accessibility problem, and the top box is purple too. Use one sentence on all 15 guides: 'Cover the bottom row of boxes and try to fill them in from memory.'",
+   "audio": false
+  },
+  {
+   "id": "ch02-b-F042",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Viewed the solution drawing. The numbers 5 and 6 do run up the vertical arm. Step 1 of the solution already says the chain can run through the ethyl branch and gives the same name.",
+   "reason": "The solution already explains it. This is a 'might confuse' note.",
+   "audio": false
+  },
+  {
+   "id": "ch02-b-F043",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the book's rule: credit lines use the name Daniel Kwasniewski. Searched all pages: the same credit is on six chapter guides (597074, 597086, 597100, 597107, 597119, 597132).",
+   "reason": "The edit follows the settled rule. Change all six pages the same way. Page 597100 has no finding of its own.",
+   "audio": false
+  },
+  {
+   "id": "ch02-c-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Problem 2.66 on the same page ('roughly C25 and longer') and the Section 2.6 table (C5 to C17 are liquids). Hexadecane is a C16 liquid. Rechecked the equation: 2 C16H34 + 49 O2 gives 32 CO2 + 34 H2O, with 32 C, 68 H and 98 O on each side.",
+   "reason": "The stem contradicts the problem before it. The new wording is correct and the answer does not need to change.",
+   "audio": false
+  },
+  {
+   "id": "ch02-c-F002",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": false,
+   "severity": "Minor",
+   "check": "Counted bonds. In halogenation each carbon keeps four single bonds. In dehydration each alkene carbon has two single bonds and one double bond, still four. So 'the number of bonds to carbon' stays the same in both. Also found that Section 2.7 teaches this same phrase (table row and Example 2 check).",
+   "reason": "The wording is loose and the fix is correct. But the stem already pairs the two reactions, and Section 2.7 teaches the phrase, so few students would miss it. Minor. See the new finding for Section 2.7.",
+   "audio": false
+  },
+  {
+   "id": "ch02-c-F003",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": false,
+   "severity": "Minor",
+   "check": "Same working as c-F002. Confirmed this is the tap-to-open copy.",
+   "reason": "Correct fix for the answer.",
+   "audio": false
+  },
+  {
+   "id": "ch02-c-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": false,
+   "severity": "Minor",
+   "check": "Same working as c-F002. Confirmed this is the print key copy.",
+   "reason": "Correct fix for the print key.",
+   "audio": false
+  },
+  {
+   "id": "ch02-c-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the NIOSH Pocket Guide page for n-butane. It lists a limit of 800 ppm and the symptoms drowsiness, narcosis and asphyxia. The reviewer's PubMed link did not load for me.",
+   "reason": "'Not poisonous' is too strong for a health statement. 'Not very toxic' is accurate and the answer does not change.",
+   "audio": false
+  },
+  {
+   "id": "ch02-c-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the rule. In an open-chain alkane an ethyl on C2 always makes a longer chain. Found a correct 2-ethyl name later in the book: 2-ethyl-4-methylphenol in Section 4 (597096).",
+   "reason": "'Always' is too broad, and the book itself later uses a correct 2-ethyl name. The fix is right.",
+   "audio": false
+  },
+  {
+   "id": "ch02-c-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same as c-F006. Confirmed this is the print key copy.",
+   "reason": "Print key copy of the same fix.",
+   "audio": false
+  },
+  {
+   "id": "ch02-c-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted the products with RDKit. Replacing one H of methylcyclopentane with Cl gives 4 different compounds by position. Counting cis and trans gives 6. The correct name of the side-chain product is (chloromethyl)cyclopentane.",
+   "reason": "'Four' is right for positions. The name needs its parentheses, and the short note stops a student who counts cis and trans from thinking the answer is wrong.",
+   "audio": false
+  },
+  {
+   "id": "ch02-c-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same as c-F008. Confirmed this is the print key copy.",
+   "reason": "Print key copy of the same fix.",
+   "audio": false
+  },
+  {
+   "id": "ch02-c-F010",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Problem 2.62 on the same page and the Section 2.6 table. Both give -1 C for butane. The measured value is -0.5 C.",
+   "reason": "One page should not give two values for the same boiling point. -1 matches the rest of the book.",
+   "audio": false
+  },
+  {
+   "id": "ch02-c-F011",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same as c-F010. Confirmed this is the print key copy.",
+   "reason": "Print key copy of the same fix.",
+   "audio": false
+  },
+  {
+   "id": "ch02-c-F012",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the stem and Section 2.8.",
+   "reason": "'Is an inhaled general anesthetic' is true. Halothane is still used in some countries, as Section 2.8 says. The added clause is not needed.",
+   "audio": false
+  },
+  {
+   "id": "ch02-c-F013",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the structure CF3CHCl-O-CHF2: no H on O or N. Read Section 4 (597097): 'ethers cannot hydrogen bond to each other, but they can accept a hydrogen bond from water'.",
+   "reason": "The new wording matches what Chapter 4 teaches about ethers. Section 2.8 has the same loose phrase. See the new finding.",
+   "audio": false
+  },
+  {
+   "id": "ch02-c-F014",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same as c-F013. Confirmed this is the print key copy.",
+   "reason": "Print key copy of the same fix.",
+   "audio": false
+  },
+  {
+   "id": "ch02-c-F015",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the problem and its answer. The problem asks for a Lewis structure and the answer gives none. Checked the description: 2 C-C plus 8 C-H is 10 single bonds, and 3 x 4 + 8 = 20 valence electrons.",
+   "reason": "The answer skips the first task. The added sentence is correct.",
+   "audio": false
+  },
+  {
+   "id": "ch02-c-F016",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same as c-F015. Confirmed this is the print key copy.",
+   "reason": "Print key copy of the same fix.",
+   "audio": false
+  },
+  {
+   "id": "ch02-c-F017",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the caption markup.",
+   "reason": "Missing subscripts. Sub tags are valid inside a caption.",
+   "audio": false
+  },
+  {
+   "id": "ch02-c-F018",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the raw HTML. The chapters sit in the title line of each problem. The same sentence is on 14 pages.",
+   "reason": "'Listed under its number' also reads as 'listed in that problem's entry', which is true. Not an error.",
+   "audio": false
+  },
+  {
+   "id": "ch02-c-F021",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the game's page in the local copy of its repository (last commit 2026-12-23). It says '17 functional groups' three times.",
+   "reason": "The count on the page is out of date. The same sentence on 597232 is covered by ch01-e-F013.",
+   "audio": false
+  },
+  {
+   "id": "ch02-c-F022",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 2.3 (the terms taught are skeletal and positional). Read the game's code: its labels are 'Chain isomers' and 'Position isomers'.",
+   "reason": "The page uses two terms the book never defines. The new wording gives the book's terms and keeps the game's word in parentheses.",
+   "audio": false
+  }
+ ],
+ "new_findings": [
+  {
+   "id": "v-ch02-1-N001",
+   "severity": "Minor",
+   "category": "SCIENCE",
+   "page": "597071",
+   "section": "2.7",
+   "where": "Reaction types table, Substitution row; and the Check line of Example 2",
+   "issue": "Section 2.7 teaches the loose phrase that Problem 2.69 was flagged for: 'the number of bonds to carbon does not change' as the mark of substitution. Carbon has four bonds before and after in addition and elimination too.",
+   "evidence": "Read 597071. The phrase is in the table row and in the Example 2 check. Both are spoken in the 2.7 read-aloud. This is the source of findings ch02-c-F002 to c-F004.",
+   "fix": "Say what really stays the same: the number of atoms attached to each carbon.",
+   "edits": [
+    {
+     "file": "pages/live/597071.html",
+     "old": "the number of bonds to carbon does not change</td>",
+     "new": "the number of atoms attached to each carbon does not change</td>"
+    },
+    {
+     "file": "pages/live/597071.html",
+     "old": "and the number of bonds to carbon has not changed, which is the signature of substitution",
+     "new": "and the number of atoms attached to each carbon has not changed, which is the signature of substitution"
+    }
+   ],
+   "audio": true,
+   "author_call": false
+  },
+  {
+   "id": "v-ch02-1-N002",
+   "severity": "Minor",
+   "category": "SCIENCE",
+   "page": "597072",
+   "section": "2.8",
+   "where": "Clinical Connection: Nursing (sevoflurane and isoflurane)",
+   "issue": "The box says the anesthetic ethers 'cannot hydrogen bond'. They cannot hydrogen bond to one another, but an ether oxygen can accept a hydrogen bond from water, as Chapter 4 teaches. Same point as ch02-c-F013.",
+   "evidence": "Read 597072 and 597097 ('ethers cannot hydrogen bond to each other, but they can accept a hydrogen bond from water').",
+   "fix": "Use the same wording as the fix for Problem 2.65.",
+   "edits": [
+    {
+     "file": "pages/live/597072.html",
+     "old": "so they cannot hydrogen bond, and their IMFs",
+     "new": "so their molecules cannot hydrogen bond to one another, and their IMFs"
+    }
+   ],
+   "audio": true,
+   "author_call": false
+  }
+ ],
+ "not_checked": []
+}

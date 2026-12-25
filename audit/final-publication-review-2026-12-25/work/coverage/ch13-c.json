@@ -1,0 +1,16 @@
+{
+ "packet": "ch13-c",
+ "pages_reviewed": [
+  "597196",
+  "597197"
+ ],
+ "images_viewed": 43,
+ "images_total": 43,
+ "assessment_items": 34,
+ "not_reviewed": [
+  "Read-aloud audio recordings for 13.7 and 13.8 (listen.html iframes): not played, so not checked against the page text.",
+  "The live Try It player (practice.html iframe) was not run in a browser; its eight questions were read and solved from bank/metabolism.json."
+ ],
+ "limits": "Clinical statements were checked against my own knowledge of standard references and current guidance, not looked up one by one; one claim (marathon 'wall' distance) was checked on the web against the cited paper. Table and heading accessibility was judged from the raw HTML, not with a screen reader. Color contrast in figures was judged by eye. Print layout (PDF) was not checked.",
+ "summary": "Both pages are in good shape scientifically. Every pathway step, enzyme, enzyme class, nucleotide, the 2 ATP-equivalent cost of glycogenesis, the 6 ATP-equivalent + 2 NADH cost of gluconeogenesis, the Cori cycle arithmetic and the direction of every regulation statement (insulin, glucagon, epinephrine, AMP, ATP, G6P, citrate, fructose 2,6-bisphosphate, acetyl CoA, cortisol) were checked and are correct. All 43 images were opened; structures, charges, anomers and arrows are right and alt text is accurate and does not leak answers. No Critical or Major findings. Four Moderate: (1) 13.7 Exercise 6 answer says G6P falls in working muscle (it rises); (2) 13.8 'every step below PEP is counted twice' names the wrong point; (3) 13.8 Professor Tip kinase rule fails for pyruvate kinase and phosphoglycerate kinase; (4) the metformin box cites 'current ADA guidance' with no document, year or link, and other clinical statements are unsourced. Minor items: marathon distance does not match its cited source (mile 21, 33–34 km), a few loose sentences in answers, Figure 13.8.1 shows uncharged lactic acid and alanine, undefined 3-PG/2-PG in Figure 13.8.2, table row headers, acetyl-CoA versus acetyl CoA spelling, person-first wording in Example 2, and small currency qualifiers (nasal glucagon, sepsis lactate, newborn glycogen). Diabetes wording is person-first and careful throughout. 33 of 34 assessed items are correct (three of those carry a small wording note); one is partly correct."
+}

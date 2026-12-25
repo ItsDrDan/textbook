@@ -1,0 +1,299 @@
+[
+ {
+  "page": "597040",
+  "section": "2",
+  "kind": "claim",
+  "text": "Petroleum jelly (petrolatum) is a mixture of large alkanes with roughly 25 or more carbon atoms",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Agrees with the usual description of petrolatum (mostly hydrocarbons above C25). Not wrong; no source on the page."
+ },
+ {
+  "page": "597040",
+  "section": "2",
+  "kind": "claim",
+  "text": "Diabetes often leaves the mouth dry",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Dry mouth is a recognized problem in diabetes; the page gives no source. \"Often\" is a fair qualifier."
+ },
+ {
+  "page": "597040",
+  "section": "2",
+  "kind": "claim",
+  "text": "People on home oxygen should not use petroleum jelly on the nose or lips; use a water-based moisturizer",
+  "source_given": "MedlinePlus, Oxygen safety, https://medlineplus.gov/ency/patientinstructions/000049.htm",
+  "status": "sourced",
+  "note": "Fetched 2026-12-25: page says not to use Vaseline or other petroleum-based creams and lotions on the face or upper body and names water-based products. Supports the claim."
+ },
+ {
+  "page": "597040",
+  "section": "2",
+  "kind": "claim",
+  "text": "Sevoflurane and desflurane are small halogenated ethers used as inhaled anesthetics",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct basic pharmacology; no source needed beyond a standard text."
+ },
+ {
+  "page": "597040",
+  "section": "2",
+  "kind": "credit",
+  "text": "Chapter photo: \"Gas stove burner flame\" by Lisa Redfern (Lisafern)",
+  "source_given": "Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Gas_stove_burner_flame.jpg, CC0 1.0",
+  "status": "credit complete",
+  "note": "Fetched the Commons page: author Lisafern / Lisa Redfern, CC0 1.0. Matches."
+ },
+ {
+  "page": "597040",
+  "section": "2",
+  "kind": "credit",
+  "text": "Rosa illustration (rosa-02.jpg)",
+  "source_given": "Illustration created with ChatGPT (OpenAI); released under CC0",
+  "status": "credit complete",
+  "note": "AI-generated image, disclosed. Whether the college wants AI images disclosed in another form is an author / librarian call."
+ },
+ {
+  "page": "597065",
+  "section": "2.1",
+  "kind": "claim",
+  "text": "Woehler made urea in 1828 from silver cyanate and ammonium chloride; vital force theory declined",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard history, carried over from the Ball/Hill/Scott text. Correct."
+ },
+ {
+  "page": "597065",
+  "section": "2.1",
+  "kind": "claim",
+  "text": "More than 300 million substances are registered by Chemical Abstracts Service; most are carbon compounds",
+  "source_given": "CAS, CAS Content, https://www.cas.org/content",
+  "status": "sourced",
+  "note": "Fetched 2026-12-25: page gives \"300M+\" for CAS REGISTRY. Supports the number."
+ },
+ {
+  "page": "597065",
+  "section": "2.1",
+  "kind": "claim",
+  "text": "Hexane melts at -95 C, boils at 69 C; NaCl melts at 801 C, boils at 1,413 C",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Reference values, correct (NaCl boiling point is quoted as 1,413 or 1,465 C depending on the handbook)."
+ },
+ {
+  "page": "597065",
+  "section": "2.1",
+  "kind": "claim",
+  "text": "Hexane is used to extract soybean oil; organic foods are generally grown without synthetic pesticides or fertilizers",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Both acceptable as general statements; \"generally\" is the right qualifier for organic food rules."
+ },
+ {
+  "page": "597065",
+  "section": "2.1",
+  "kind": "credit",
+  "text": "Section text adapted from Ball, Hill and Scott 12.1",
+  "source_given": "Adapted from 12.1: Organic Chemistry in The Basics of GOB (Ball, Hill and Scott), CC BY-NC-SA 3.0, with link; page licensed CC BY-NC-SA 4.0",
+  "status": "credit complete",
+  "note": "Author names, source link, license and a note of changes are all present."
+ },
+ {
+  "page": "597066",
+  "section": "2.2",
+  "kind": "claim",
+  "text": "Number of isomers: butane 2, pentane 3, hexane 5, heptane 9, octane 18, nonane 35, decane 75",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (constitutional isomers)."
+ },
+ {
+  "page": "597066",
+  "section": "2.2",
+  "kind": "credit",
+  "text": "Figures 2.2.1, 2.2.2, 2.2.3 (Ball, Hill and Scott)",
+  "source_given": "Caption: Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0; source link in the page credit",
+  "status": "credit complete",
+  "note": "Source and license are in each caption; the link is in the page credit line."
+ },
+ {
+  "page": "597066",
+  "section": "2.2",
+  "kind": "credit",
+  "text": "Section text adapted from Ball, Hill and Scott 12.2",
+  "source_given": "Adapted from 12.2 ..., CC BY-NC-SA 3.0, with link",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597067",
+  "section": "2.3",
+  "kind": "claim",
+  "text": "Boiling points: pentane 36.1 C, isopentane 27.7 C, neopentane 9.5 C",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct to within 0.2 C of handbook values."
+ },
+ {
+  "page": "597067",
+  "section": "2.3",
+  "kind": "credit",
+  "text": "Ball, Hill and Scott pictures: butane, isobutane skeleton, isobutane expanded, Figure 2.3.1 ball-and-stick, bent chains, C5H12 isomers",
+  "source_given": "Two carry a caption credit (book, authors, CC BY-NC-SA 3.0); four have no caption and rely on the page credit line",
+  "status": "credit complete",
+  "note": "The four uncaptioned pictures are covered only by the \"Adapted from 12.3\" line. Acceptable under the book rule (the rule is for captioned figures)."
+ },
+ {
+  "page": "597067",
+  "section": "2.3",
+  "kind": "credit",
+  "text": "Section text adapted from Ball, Hill and Scott 12.3",
+  "source_given": "Adapted from 12.3 ..., CC BY-NC-SA 3.0, with link; plus \"Written by Daniel Kwasniewski ... original material CC BY 4.0\"",
+  "status": "credit complete",
+  "note": "Two license statements on one page (page CC BY-NC-SA 4.0; original material CC BY 4.0). Consistent with the other pages; an OER librarian may want one combined sentence."
+ },
+ {
+  "page": "597068",
+  "section": "2.4",
+  "kind": "claim",
+  "text": "2,2,4-Trimethylpentane is the \"isooctane\" of octane ratings",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct."
+ },
+ {
+  "page": "597068",
+  "section": "2.4",
+  "kind": "credit",
+  "text": "Two Ball, Hill and Scott pictures (butane \"condenses to\", line-angle pentane and isopentane), no captions",
+  "source_given": "Page credit line: Adapted from 12.4 ..., CC BY-NC-SA 3.0, with link",
+  "status": "credit complete",
+  "note": "Uncaptioned; covered by the page credit."
+ },
+ {
+  "page": "597069",
+  "section": "2.5",
+  "kind": "credit",
+  "text": "Ball, Hill and Scott picture LCC.jpg (no caption); other structure pictures redrawn by the author",
+  "source_given": "Page credit line: Adapted from 12.5 ..., CC BY-NC-SA 3.0, with link",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597070",
+  "section": "2.6",
+  "kind": "claim",
+  "text": "Table 2.6.1: melting points, boiling points and densities of eight alkanes",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "All checked against reference values. One value is off: propane melting point is -187.7 C, page has -190 (see findings)."
+ },
+ {
+  "page": "597070",
+  "section": "2.6",
+  "kind": "claim",
+  "text": "Deepwater Horizon rig sank after an explosion; leak about a mile below the surface",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (wellhead at about 1,500 m)."
+ },
+ {
+  "page": "597070",
+  "section": "2.6",
+  "kind": "claim",
+  "text": "Thinnest visible sheen about 0.04 micrometer; one liter covers about 2.5 hectares (6.2 acres)",
+  "source_given": "A. Lewis for the Bonn Agreement, Current Status of the Bonn Agreement Oil Appearance Code, 2007 (PDF link)",
+  "status": "sourced",
+  "note": "Arithmetic checked: 0.001 m3 / 4e-8 m = 25,000 m2 = 2.5 ha = 6.2 acres. PDF itself not opened."
+ },
+ {
+  "page": "597070",
+  "section": "2.6",
+  "kind": "claim",
+  "text": "Gas densities at 20 C: methane 0.67 g/L, air 1.20 g/L, propane 1.87 g/L, butanes about 2.5 g/L",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct at 20 C and 1 atm."
+ },
+ {
+  "page": "597070",
+  "section": "2.6",
+  "kind": "claim",
+  "text": "Fresno County: about 14,400 households, 4.3% of occupied homes, heat mainly with bottled, tank or LP gas; 2.9% statewide",
+  "source_given": "U.S. Census Bureau, ACS 2024 1-year, Table B25040, via Census Reporter (link), accessed 2026",
+  "status": "sourced",
+  "note": "Verified through the Census Reporter data API on 2026-12-25: Fresno County 14,391 of 331,460 = 4.34%; California 401,981 of 13,797,638 = 2.91%. Matches."
+ },
+ {
+  "page": "597070",
+  "section": "2.6",
+  "kind": "claim",
+  "text": "A thiol odorant is added to propane",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (ethanethiol); cross-reference to Section 4.9 is right (4.9 is Organic Sulfur Compounds)."
+ },
+ {
+  "page": "597070",
+  "section": "2.6",
+  "kind": "claim",
+  "text": "Alkanes C1-C4 are gases, C5-C17 liquids, C18 and up solids at room temperature",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct for straight-chain alkanes."
+ },
+ {
+  "page": "597070",
+  "section": "2.6",
+  "kind": "claim",
+  "text": "Boiling points: 2-methylbutane 28, 2,2-dimethylpropane 10, 1-chloropentane 108, 2,2-dimethylbutane about 50, 1-chlorohexane about 135 C",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "All correct."
+ },
+ {
+  "page": "597070",
+  "section": "2.6",
+  "kind": "claim",
+  "text": "Paraffin wax is a blend of C20-C40 alkanes",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct as usually stated."
+ },
+ {
+  "page": "597070",
+  "section": "2.6",
+  "kind": "claim",
+  "text": "Petroleum jelly is often painted on the lips before in-office bleaching, while the gingiva is covered with a light-cured resin barrier",
+  "source_given": "Santana et al., BMC Oral Health, 2024, https://pmc.ncbi.nlm.nih.gov/articles/PMC10822166/",
+  "status": "doubtful",
+  "note": "The paper is real and supports the resin gingival barrier. It does not mention petroleum jelly or lip protection at all (full text searched 2026-12-25). The lip claim is plausible practice but unsupported by this source."
+ },
+ {
+  "page": "597070",
+  "section": "2.6",
+  "kind": "claim",
+  "text": "PTFE is the coating on some dental floss and the tape used to isolate adjacent teeth during composite placement",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate general statement; no source on the page."
+ },
+ {
+  "page": "597070",
+  "section": "2.6",
+  "kind": "credit",
+  "text": "Figure 2.6.1 oil slick photo (NASA Goddard / MODIS Rapid Response Team)",
+  "source_given": "Source: Photo courtesy of NASA Goddard / MODIS Rapid Response Team, NASA.gov link",
+  "status": "credit incomplete",
+  "note": "Source and link given; no license or public-domain statement in the caption (see findings)."
+ },
+ {
+  "page": "597070",
+  "section": "2.6",
+  "kind": "credit",
+  "text": "Section text adapted from Ball, Hill and Scott 12.6",
+  "source_given": "Adapted from 12.6 ..., CC BY-NC-SA 3.0, with link",
+  "status": "credit complete",
+  "note": ""
+ }
+]

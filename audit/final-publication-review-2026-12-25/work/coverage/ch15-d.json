@@ -1,0 +1,17 @@
+{
+ "packet": "ch15-d",
+ "pages_reviewed": [
+  "597219",
+  "597245"
+ ],
+ "images_viewed": 54,
+ "images_total": 54,
+ "assessment_items": 127,
+ "not_reviewed": [
+  "597219 'Try It: Cumulative mix, Chapters 1-15' frame: 12 questions drawn at random from the whole bank each load, so there is no fixed set to check here (the bank packets cover the items). I checked only that the frame address loads and lists 16 topics.",
+  "597245 game frames Metabolic Marathon, Final Boss and CHEM 3B Daily 5: not played question by question. I checked that each address loads, that the mode, topic and planet names on the page exist in the game source, and read the Metabolic Marathon source for mode names and the word 'hydride'.",
+  "597245 Carbon Cosmos! and Trail Mixture!: links load and names match the source; game questions not reviewed."
+ ],
+ "limits": "The 54 image places use 26 different picture files; I opened all 26 and matched each to its alt text and caption at every place it is used. The two Try It sets on 15.14 (49 bank questions) were solved from the bank JSON in the repo, not in the live widget, so I did not see how drawn figures ('spiral shown', 'cycle shown') render. ADAPT counts were checked against adapt/README.md in the repo, not in ADAPT. Game checks used the local game repos plus one fetch of the live Metabolic Marathon page. The repo snapshot pages/live/597245.html is older than the live page (no Review Games section); the review text and my reading used the live body, and old/new strings were checked in both. Trail Mixture's '100 miles to the next stop' could not be confirmed.",
+ "summary": "15.13 Practice Problems is in good shape. I solved all 78 items (69 problems, 3 case set questions, 6 cumulative problems) before reading the answers. No wrong answer key and no wrong structure was found. Every fatty acid ATP count (C8 50, C10 64, C14 92, C16 106, C18 120, C20 134, C24 162; 16:1 104.5, 14:1 90.5, 18:2 117) matches the book's conventions.\nNo Critical or Major findings. Two Moderate: Problem 15.60(a) asks a question with no whole-number answer and its key sidesteps it; the Problem 15.67(b) answer says acetyl CoA 'can only go to fatty acids or ketone bodies', leaving out the citric acid cycle.\nMinor science wording: H+ missing from the glutamate dehydrogenase equation in the 15.50 table; 'ammonia/ammonium is a base'; VLDL said to be absent in fasting; 'cells cannot use glucose'; 'six to seven times' does not fit '2-3 g water'; linoleic acid answer not labeled as the course rule.\nAll 26 picture files (54 places) are correct: atoms, charges, carbon counts and shading match the captions and alt text. No question picture's alt text gives away an answer. The HMG-CoA cleavage shading is right.\nAssessment design notes: 15.12 and 15.30 are the same question; 10 of 18 multiple-choice keys are B and the case set is A, A, A; the print key drops the explanation for 12 items.\n15.14 Practice Games: all links and frames load. The Metabolic Marathon line names two modes that do not exist under those names; the game uses the word 'hydride' against the book convention; the three main games have no printed address or QR code. The 49 Try It bank questions are all keyed correctly.\nEquity and tone: patients are described neutrally, cases refer rather than diagnose, and no race, body-size or blame language was found."
+}

@@ -1,0 +1,938 @@
+[
+ {
+  "page": "597270",
+  "section": "Front Matter: About This Book",
+  "kind": "credit",
+  "text": "Source: The Basics of General, Organic, and Biological Chemistry (Ball, Hill and Scott; Saylor Foundation edition on LibreTexts), CC BY-NC-SA 3.0, 84 section pages",
+  "source_given": "Table \"Source texts and their licenses\", link /Bookshelves/Introductory_Chemistry/The_Basics_of_General_Organic_and_Biological_Chemistry_(Ball_et_al.)",
+  "status": "credit complete",
+  "note": "Verified 2026-12-25: link loads; LibreTexts states CC BY-NC-SA 3.0. LibreTexts credits the pages to \"Staff\"/\"Anonymous\" because the original publisher asked for attribution to be removed; this book names the three authors. OER librarian should confirm the preferred attribution wording."
+ },
+ {
+  "page": "597270",
+  "section": "Front Matter: About This Book",
+  "kind": "credit",
+  "text": "Source: Introduction to Organic and Biochemistry (Muhammad Arif Malik), public domain, 20 section pages",
+  "source_given": "Same table, link /Bookshelves/Introductory_Chemistry/Introduction_to_Organic_and_Biochemistry_(Malik)",
+  "status": "credit complete",
+  "note": "Verified 2026-12-25: LibreTexts states \"shared under a Public Domain license ... Muhammad Arif Malik\"."
+ },
+ {
+  "page": "597270",
+  "section": "Front Matter: About This Book",
+  "kind": "credit",
+  "text": "Source: Fundamentals of General, Organic, and Biological Chemistry (LibreTexts), CC BY-NC-SA 3.0, 11 section pages",
+  "source_given": "Same table, link /Bookshelves/Introductory_Chemistry/Fundamentals_of_General_Organic_and_Biological_Chemistry_(LibreTexts)",
+  "status": "credit complete",
+  "note": "Verified 2026-12-25: LibreTexts states CC BY-NC-SA 3.0, curated by LibreTexts."
+ },
+ {
+  "page": "597270",
+  "section": "Front Matter: About This Book",
+  "kind": "claim",
+  "text": "84 + 20 + 11 adapted section pages and ten new sections; \"95 pages adapted from CC BY-NC-SA books\"",
+  "source_given": "",
+  "status": "sourced",
+  "note": "Arithmetic checks: 84+11 = 95; 84+20+11+10 = 125 = number of section pages in the live book. Per-page source not checked here (back matter packet)."
+ },
+ {
+  "page": "597270",
+  "section": "Front Matter: About This Book",
+  "kind": "claim",
+  "text": "Adapted CC BY-NC-SA 3.0 text is released as CC BY-NC-SA 4.0 pages; author's own blocks and figures on those pages are CC BY 4.0",
+  "source_given": "CC BY-NC-SA 3.0 and 4.0 links",
+  "status": "sourced",
+  "note": "BY-NC-SA 3.0 section 4(b) allows a later version of the same license. Sample page footers (6.1, 8.1, 13.2) match the statement. Block-level CC BY inside a BY-NC-SA page is workable but should be confirmed by the OER librarian (see findings on redrawn figures)."
+ },
+ {
+  "page": "597270",
+  "section": "Front Matter: About This Book",
+  "kind": "claim",
+  "text": "The book can be retained, reused, revised, remixed and redistributed (\"5 Rs\") within its licenses",
+  "source_given": "",
+  "status": "sourced",
+  "note": "True for CC BY and CC BY-NC-SA pages (noncommercial, share-alike on 95 pages). Not true for the framed games, Try It widget code and videos, which the page states are excluded."
+ },
+ {
+  "page": "597270",
+  "section": "Front Matter: About This Book",
+  "kind": "claim",
+  "text": "Study games and Try It widgets are free to use but all rights reserved; Virtual Lab Hub simulations are CC BY 4.0 except FCC name and logos",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Matches repository LICENSE.md for the games and engine code. LICENSE.md also says the question bank is CC BY 4.0; the front matter does not say this for the Try It questions."
+ },
+ {
+  "page": "597270",
+  "section": "Front Matter: About This Book",
+  "kind": "claim",
+  "text": "\"No content from commercial textbooks, test banks, homework sets or exams was used.\"",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Cannot be verified from the pages. The course outline lists a commercial text (Timberlake) and its unit order follows that book; a similarity spot-check of the original problems against that text would support the claim."
+ },
+ {
+  "page": "597270",
+  "section": "Front Matter: About This Book",
+  "kind": "claim",
+  "text": "\"Development of this book was supported by the Fresno City College OER Award Program, funded by the State of California.\"",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Author knowledge. Award license terms not seen (see finding)."
+ },
+ {
+  "page": "597270",
+  "section": "Front Matter: About This Book",
+  "kind": "claim",
+  "text": "Sections using the book, lab manual and study tools \"qualify as zero-textbook-cost sections under California Education Code section 66406.9\"",
+  "source_given": "Statute named, no link",
+  "status": "doubtful",
+  "note": "Statute text supports labeling courses that exclusively use free digital materials (https://california.public.law/codes/education_code_section_66406.9), but qualification is the college's decision and depends on all required materials. See finding."
+ },
+ {
+  "page": "597270",
+  "section": "Front Matter: About This Book",
+  "kind": "claim",
+  "text": "Free to read online, free to download, students never required to buy; \"A printed copy may be offered at cost, but it is optional.\"",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Reading online without an account is consistent with the signed-out fetch used for this audit. PDF download and print-at-cost were not tested."
+ },
+ {
+  "page": "597270",
+  "section": "Front Matter: About This Book",
+  "kind": "claim",
+  "text": "Companion lab manual: 15 experiments and 2 workshops, CC BY 4.0, PDF and Word, at itsdrdan.github.io/chem3b-lab-manual; \"The Fall 2026 edition of the manual is a working draft\"",
+  "source_given": "Link to the manual site",
+  "status": "sourced",
+  "note": "Local copy of the manual repository has a CC BY 4.0 LICENSE and 15 experiments + 2 workshops in the alignment table. Links not fetched. \"Fall 2026 edition\" will read as dated for Spring 2027 classes."
+ },
+ {
+  "page": "488226",
+  "section": "Front Matter: TitlePage",
+  "kind": "claim",
+  "text": "\"Version 1.4, December 2026 - CC BY 4.0 unless otherwise indicated\"",
+  "source_given": "",
+  "status": "sourced",
+  "note": "Version number is the same on the title page and in About This Book (three places). Date detail \"last updated December 23, 2026\" is stale (see finding)."
+ },
+ {
+  "page": "488223",
+  "section": "Home page",
+  "kind": "credit",
+  "text": "17 chapter thumbnails (third-party photographs)",
+  "source_given": "None on the home page; credits are in figures/openers/CREDITS.md and, per that file, in captions on the chapter pages",
+  "status": "credit incomplete",
+  "note": "Thumbnails are navigation cards with no credit beside them. CC BY photos used: ch1 (CC BY 3.0), ch3, ch4, ch5, ch6, ch8 (CC BY 2.0). Credit on the chapter landing page is the usual practice; chapter reviewers should confirm those captions."
+ },
+ {
+  "page": "597270",
+  "section": "Front Matter: About This Book",
+  "kind": "claim",
+  "text": "AI use: \"mainly Claude (Anthropic)\"; used to draft and revise some explanations, exercises, answer keys; write and check practice and ADAPT questions; compare with the outline and flag errors; draw figures; improve accessibility; code widgets, games, labs; format web and PDF",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Transparent and specific. Human responsibility is stated (\"The author is responsible for the accuracy of everything in it\"). It honestly says the author \"read a sample of each set closely\", i.e. not every AI-drafted change was read line by line. Missing: the computer-voice narration (see finding). \"some explanations\" may understate the share of AI-drafted text; only the author can judge."
+ },
+ {
+  "page": "597270",
+  "section": "Front Matter: About This Book",
+  "kind": "claim",
+  "text": "\"It has been reviewed by the author against the CHEM 3B course outline, the CHEM 3B lecture slides and the exam study guides; it has not yet had an independent peer review.\"",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Honest statement. For the publication gate: no independent human peer review has been recorded."
+ },
+ {
+  "page": "598377",
+  "section": "Front Matter: How to Use This Book",
+  "kind": "claim",
+  "text": "15 chapters; 78 video lessons, every one with captions; about 120 Try It boxes; eleven Hands-on Lab boxes; 30 In the Lab boxes (28 name an experiment; all 30 have a Virtual lab link); 67 to 83 practice problems per chapter; 162 QR codes; 329 glossary terms",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Checked against the live pages: 78 video frames (75 different videos) OK; In the Lab 30/28/30 OK; problems 67 (Ch 14) to 83 (Ch 2) OK; glossary 329 OK. Wrong or stale: Try It 144, Hands-on Lab 17, QR codes 197. See findings."
+ },
+ {
+  "page": "598377",
+  "section": "Front Matter: How to Use This Book",
+  "kind": "claim",
+  "text": "Try It: \"Your answers are counted anonymously (no name, email or student ID) ... turning on your browser's Do Not Track or Global Privacy Control setting turns this off.\"",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "practice.html loads games/track.js. The Do Not Track / GPC behavior was not tested; lead should test it. About This Book says the opposite (\"nothing is ... tracked\")."
+ },
+ {
+  "page": "598377",
+  "section": "Front Matter: How to Use This Book",
+  "kind": "claim",
+  "text": "ADAPT homework: auto-graded, three attempts per question, a hint after a wrong answer; opens from Canvas",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Not testable from the pages (needs an ADAPT course)."
+ },
+ {
+  "page": "598377",
+  "section": "Front Matter: How to Use This Book",
+  "kind": "claim",
+  "text": "\"The whole book can be downloaded as a free PDF\"; print copy has an answer key at the end of each page and a QR code for each Try It box, Hands-on Lab and virtual lab",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Print-only answer keys and QR images are present in the page source. The PDF download itself was not tested."
+ },
+ {
+  "page": "598377",
+  "section": "Front Matter: How to Use This Book",
+  "kind": "claim",
+  "text": "\"Move between sections with the table of contents or with the Previous and Next arrows at the top of a page.\"",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Platform feature; not tested signed out."
+ },
+ {
+  "page": "598377",
+  "section": "Front Matter: How to Use This Book",
+  "kind": "claim",
+  "text": "Review games \"are free and save your progress in your browser\"; exam-prep links for Chapters 1-4, 5-7, 8-11, 12-15 and the whole course",
+  "source_given": "10 links to itsdrdan.github.io/carboncosmos and /trailmixture",
+  "status": "unsourced",
+  "note": "Links not opened. The exam groupings are one instructor's; the page says \"Your instructor will tell you which chapters each exam covers.\""
+ },
+ {
+  "page": "597396",
+  "section": "Front Matter: For Instructors",
+  "kind": "claim",
+  "text": "\"Every question is public in ADAPT under CC BY 4.0 (author Daniel Kwasniewski), so you can copy the assignments into your own ADAPT course.\"",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Not testable from the pages."
+ },
+ {
+  "page": "597396",
+  "section": "Front Matter: For Instructors",
+  "kind": "claim",
+  "text": "Virtual Lab Hub has 20 simulations: every experiment and workshop in the manual plus three new labs; report PDFs open only with a signed make-up link that \"Dr. Dan makes ... for FCC CHEM 3B students\"",
+  "source_given": "Links to the hub and its instructor guide",
+  "status": "unsourced",
+  "note": "15 + 2 + 3 = 20 is consistent. Sustainability note for adopters: make-up report links depend on one person; the instructor guide is said to cover other schools (not opened)."
+ },
+ {
+  "page": "597396",
+  "section": "Front Matter: For Instructors",
+  "kind": "claim",
+  "text": "Conventions list (ATP 2.5/1.5/10, 30-32 per glucose, 106 palmitate, 7.3 kcal/mol; six enzyme classes; oligopeptide 2-20, polypeptide 21-40, protein > 40; ten essential amino acids; no mechanisms, R/S, E/Z, meso, pKa)",
+  "source_given": "",
+  "status": "sourced",
+  "note": "Matches tools/CONVENTIONS.md item for item."
+ },
+ {
+  "page": "597272",
+  "section": "Front Matter: Course Outline Alignment",
+  "kind": "claim",
+  "text": "\"This page maps every topic in the ... course outline of record for CHEM 3B (effective Spring 2027, C-ID CHEM 102) to the sections of this book that teach it.\"",
+  "source_given": "",
+  "status": "sourced",
+  "note": "Checked against tools/COR_outline.md: all 6 objectives quoted correctly; all 17 units and every numbered item present; all 227 section links point to the right page; keyword check found each outline item in at least one cited section. Gaps: see findings (soap lab, 13.9 for regulation, 10.5, the term \"nucleophilic acyl substitution\")."
+ },
+ {
+  "page": "597270",
+  "section": "Front Matter: About This Book",
+  "kind": "claim",
+  "text": "24 Valley Connection boxes, at least one per chapter; \"Each one cites its sources and ends with a 'Think about it' question\"",
+  "source_given": "24 section links",
+  "status": "unsourced",
+  "note": "All 24 links point to the named sections and every chapter 1-15 has at least one. Whether each box cites sources is for the chapter reviewers."
+ },
+ {
+  "page": "597270",
+  "section": "Front Matter: About This Book",
+  "kind": "claim",
+  "text": "\"Exam questions in a health-science organic course are increasingly written as scenarios\" (Professor Tip)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Opinion stated as fact; low stakes."
+ },
+ {
+  "page": "597270",
+  "section": "Front Matter: About This Book (accessibility statement)",
+  "kind": "claim",
+  "text": "\"This book is built to meet ... WCAG 2.1 at level AA.\"",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "ACR rates 6 criteria Partially supports. See finding."
+ },
+ {
+  "page": "597270",
+  "section": "Front Matter: About This Book (accessibility statement)",
+  "kind": "claim",
+  "text": "\"Every figure ... carries a text description for screen readers and a visible caption\"; \"all 875 figures inherited from the source textbooks\"",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Alt text: no img without an alt attribute in 201 live pages (71 empty-alt strips, 312 QR images). Captions: about half of the pictures have none. 875 not verifiable."
+ },
+ {
+  "page": "597270",
+  "section": "Front Matter: About This Book (accessibility statement)",
+  "kind": "claim",
+  "text": "\"tables have header rows and captions\"",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "214 live tables; one data table has no caption (How to Use This Book) and one layout table is marked presentation."
+ },
+ {
+  "page": "597270",
+  "section": "Front Matter: About This Book (accessibility statement)",
+  "kind": "claim",
+  "text": "\"headings follow a consistent outline\"",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Front matter pages: no skipped levels (h2 then h3). Other pages: chapter reviewers."
+ },
+ {
+  "page": "597270",
+  "section": "Front Matter: About This Book (accessibility statement)",
+  "kind": "claim",
+  "text": "\"formulas are written as text, not images\"",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Not true of every formula: many inline structures and Lewis diagrams in adapted text are images with alt text. True for MathJax equations."
+ },
+ {
+  "page": "597270",
+  "section": "Front Matter: About This Book (accessibility statement)",
+  "kind": "claim",
+  "text": "\"meaning is never carried by color alone\"",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Absolute claim; needs a figure-by-figure check (ACR itself notes 12 red/green figures)."
+ },
+ {
+  "page": "597270",
+  "section": "Front Matter: About This Book (accessibility statement)",
+  "kind": "claim",
+  "text": "\"links are descriptive\"",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Front matter uses bare web addresses as link text in 8 places and 17 links named \"Open\"."
+ },
+ {
+  "page": "597270",
+  "section": "Front Matter: About This Book (accessibility statement)",
+  "kind": "claim",
+  "text": "\"Every page was checked with an automated WCAG 2.1 A/AA scan (axe-core) before publication\"",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Last full scan November 20, 2026 per the ACR; not repeated for version 1.4."
+ },
+ {
+  "page": "597270",
+  "section": "Front Matter: About This Book (accessibility statement)",
+  "kind": "claim",
+  "text": "\"The Try It widgets and games ... work from the keyboard\"; \"the games have no required timed mode\"",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Contradicted by the ACR (games not tested). Lead should test a keyboard-only pass of one Try It box and each Hands-on Lab, and check the arcade review games for timers."
+ },
+ {
+  "page": "597270",
+  "section": "Front Matter: About This Book (accessibility statement)",
+  "kind": "claim",
+  "text": "\"Every video has captions (use the CC button), and YouTube can translate the captions into Spanish.\"",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "4 of 75 videos have automatic captions only; accuracy unchecked."
+ },
+ {
+  "page": "597270",
+  "section": "Front Matter: About This Book (accessibility statement)",
+  "kind": "claim",
+  "text": "\"Every term in the Glossary has a plain-English definition and its Spanish equivalent\"",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "329 entries and 330 lang=\"es\" spans in the live glossary; consistent."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report",
+  "kind": "claim",
+  "text": "Scope: \"every page of this book (201 pages...), the Try It practice boxes inside the pages, and the PDF version\"; games and Hands-on Labs \"tested separately\"; Virtual Lab Hub, YouTube, ADAPT and lab manual not covered",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "201 pages matches the live book. Hands-on Lab frames inside section pages are not rated."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report",
+  "kind": "claim",
+  "text": "Games check of November 13, 2026: \"the 16 game pages and the reaction lab ... all had a page title, a main heading, a declared language, a reduced-motion setting, no sideways scrolling, no unlabeled visible button, and no image without alternative text\"; no full scan, keyboard play-through or screen-reader test",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Predates several framed games (18 game hosts are framed now). To test."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report",
+  "kind": "claim",
+  "text": "Virtual Lab Hub: opening screen of each of 20 simulations passes axe-core WCAG 2.1 A/AA; nothing wider than 375 px (December 12, 2026); later steps not scanned",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "To test."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report",
+  "kind": "claim",
+  "text": "Automated WCAG 2.1 and 2.2 A/AA scan (axe-core 4.10.2, with best-practice rules) of \"all 199 live pages\" at 320 px with every hidden answer opened",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "199 vs 201 pages; last full run November 20, 2026."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report",
+  "kind": "claim",
+  "text": "Check on every page for content wider than the screen at 320 px and at 375 px",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "To retest on version 1.4."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report",
+  "kind": "claim",
+  "text": "Source check: alt text on every image (1,407), header cells on every data table (194), a title on every frame (274), no skipped heading levels, no vague link text",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Live counts now: 426 frames (all titled), 214 tables, about 2,690 non-QR images (0 without alt attribute, 71 empty). \"No vague link text\" fails on 17 \"Open\" links."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report",
+  "kind": "claim",
+  "text": "\"A check of the spoken text MathJax generates for equations.\"",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "To test with a screen reader."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report",
+  "kind": "claim",
+  "text": "\"A color check of the book's 116 drawn (SVG) figures under simulated red-green color blindness, and of every sentence that names a color.\"",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Number of drawn figures is higher now (many redrawn December 23-24). To redo."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report",
+  "kind": "claim",
+  "text": "axe-core scan (WCAG 2.0 to 2.2 A/AA) of a Try It box before and after answering; hand test of hint, feedback and score announcement",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "One box tested; 144 boxes, several question types."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report",
+  "kind": "claim",
+  "text": "\"A check of the PDF's tags (headings, figures with alternative text, table headers, document language)\"; PDF not checked against PDF/UA; reading order not checked with a screen reader",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "To test on the current PDF."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report",
+  "kind": "claim",
+  "text": "\"A signed-out reading test in Safari on an iPhone simulator.\"",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "To repeat."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report",
+  "kind": "claim",
+  "text": "\"Last tested: November 20, 2026 (every page)\"; 52 pages rescanned November 29; counts rechecked December 11; \"the full automated scan was not repeated\"",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Stale for version 1.4. See finding."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report",
+  "kind": "claim",
+  "text": "Summary: \"supports 40 of the 50 WCAG 2.1 Level A and AA criteria and partially supports 6; 4 do not apply\"",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Table rows counted: 50 rows; 40 Supports, 6 Partially supports (1.2.2, 1.2.5, 1.4.5, 1.4.13, 2.1.1, 4.1.2), 4 Not applicable (1.2.4, 1.3.5, 2.5.4, 3.3.4). Levels shown for each criterion are correct."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report",
+  "kind": "claim",
+  "text": "Known issue: \"A listening test with a screen reader (VoiceOver) ... is planned but has not been done.\"",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Honest limit; a real gap for a release claim."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "1.1.1 Non-text Content: Supports. All 1,407 images have alt text; 34 empty on purpose (strips); Lewis structures typeset as math have a written description; 875 inherited figures re-described; all 274 frames titled",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Counts stale; no img lacks alt in live pages. Quality of alt text is for chapter reviewers. Home-page thumbnails read \"mindtouch.page#thumbnail\" (platform)."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "1.2.1 Audio-only and Video-only: Supports. \"The book has no audio-only media\"; four silent animated figures",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "False since the Listen recordings were added. See finding."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "1.2.2 Captions (Prerecorded): Partially supports. 78 videos, 75 different; 71 with uploaded captions, 4 automatic only; accuracy not checked",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Counts match the live pages. Honest rating."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "1.2.3 Audio Description or Media Alternative: Supports. \"the page itself is the media alternative\"",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Reads stronger than the evidence; see finding."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "1.2.4 Captions (Live): Not applicable. No live media",
+  "source_given": "",
+  "status": "unsourced",
+  "note": ""
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "1.2.5 Audio Description (Prerecorded): Partially supports. No audio-description track",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Honest rating."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "1.3.1 Info and Relationships: Supports. Headings, lists, tables marked up; all 194 data tables have header cells and a caption; details/summary answers; MathJax; scroll regions named",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "One data table has no caption. Counts stale."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "1.3.2 Meaningful Sequence: Supports. Code order matches visual order; PDF tag tree same",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "To test."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "1.3.3 Sensory Characteristics: Supports. No instruction depends on shape, color, size or position alone",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "To test; chapter reviewers flag color-only wording."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "1.3.4 Orientation: Supports. Nothing locked to portrait or landscape",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "To test for the framed games."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "1.3.5 Identify Input Purpose: Not applicable. \"The book collects no personal information.\"",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Try It answers are counted anonymously; the per-page report form sends no name. Reasonable."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "1.4.1 Use of Color: Supports. Never color alone; 12 of 116 drawn figures use similar red and green, 11 also labeled",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Counts stale; to recheck after redraws."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "1.4.2 Audio Control: Supports. \"No audio plays automatically.\"",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Listen player uses preload=\"none\" and native controls (code read, not run). To test."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "1.4.3 Contrast (Minimum): Supports. No contrast failures in page text; text over images flagged; text inside pictures not measured",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Stronger than the evidence for figures."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "1.4.4 Resize Text: Supports. Reflows at 320 px so text can be enlarged to 200%",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Inferred, not tested at 200%."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "1.4.5 Images of Text: Partially supports. Lecture-slide figures are pictures of slides with long descriptions",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Honest rating."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "1.4.10 Reflow: Supports. Every page fits at 320 px; wide equations on five pages and wide tables/figures scroll in their own boxes",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "To retest on version 1.4."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "1.4.11 Non-text Contrast: Supports. Answer button outline about 5.4:1, focus ring about 8.6:1; Try It focus ring about 5.7:1",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Figure graphics not assessed."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "1.4.12 Text Spacing: Supports. Tested on six sample pages; frames not tested",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Sample only."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "1.4.13 Content on Hover or Focus: Partially supports. Glossary pop-ups (platform) open on hover or tap, not keyboard",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Honest rating."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "2.1.1 Keyboard: Partially supports. All book links, Answer buttons, scrolling boxes and Try It boxes work from the keyboard; pop-ups do not",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Hands-on Labs and the Listen player are not mentioned. To test."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "2.1.2 No Keyboard Trap: Supports. Tested on Section 1.3 only (Lewis Structure Builder and one Try It box)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "One page."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "2.1.4 Character Key Shortcuts: Supports. No single-character shortcuts in the book or Try It boxes",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Games not covered."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "2.2.1 Timing Adjustable: Supports. Nothing timed; \"The optional study games have no required timed mode.\"",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Games untested by the report's own scope. To test."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "2.2.2 Pause, Stop, Hide: Supports. Four animated figures (two in 9.3, one each in 10.7 and 14.4) have a keyboard Pause button and start paused under reduced motion",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Four anim.html frames found in the live pages. To test."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "2.3.1 Three Flashes: Supports. No content flashes",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Games not covered."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "2.4.1 Bypass Blocks: Supports. Headings; platform landmarks and table of contents",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Platform."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "2.4.2 Page Titled: Supports. Every page has a descriptive title",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Front matter pages \"TitlePage\" and \"InfoPage\" are platform names; acceptable."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "2.4.3 Focus Order: Supports. Focus moves in reading order",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "To test."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "2.4.4 Link Purpose (In Context): Supports. No \"click here\" links or bare web addresses as link text",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Contradicted in the front matter (bare addresses; 17 \"Open\" links)."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "2.4.5 Multiple Ways: Supports. Table of contents, search, Index, Glossary, Key Terms tables, cross-references",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Reasonable."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "2.4.6 Headings and Labels: Supports. Headings do not skip a level (last skips in 3.2 and 15.4 fixed)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Front matter pages pass. To rescan."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "2.4.7 Focus Visible: Supports. Focus ring on all links and controls",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "To test."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "2.5.1 Pointer Gestures: Supports. \"Everything in the book works with a single tap or click.\"",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Hands-on Labs with 3-D models not covered."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "2.5.2 Pointer Cancellation: Supports. Standard buttons and links",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "To test for the labs."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "2.5.3 Label in Name: Supports. Visible labels match accessible names",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "To test."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "2.5.4 Motion Actuation: Not applicable. Nothing responds to device motion",
+  "source_given": "",
+  "status": "unsourced",
+  "note": ""
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "3.1.1 Language of Page: Supports. Pages and PDF declare English",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Platform; PDF to test."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "3.1.2 Language of Parts: Supports. Spanish equivalents marked lang=\"es\"",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Live glossary has 330 lang=\"es\" spans for 329 entries; supported there. Key Terms tables not checked here."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "3.2.1 On Focus: Supports. Focusing a control never changes the page",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "To test."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "3.2.2 On Input: Supports. Selecting a Try It answer does not submit it; separate Check button",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "To test. The Listen player's \"Jump to\" menu starts playback on change; that is a change of content, so it should be described in the label or tested."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "3.2.3 Consistent Navigation: Supports. Platform navigation",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Platform."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "3.2.4 Consistent Identification: Supports. Same names for same functions",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Reasonable."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "3.3.1 Error Identification: Supports. Wrong Try It answers identified in text; score announced",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "To test."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "3.3.2 Labels or Instructions: Supports. Every practice box and question has instructions",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "To test."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "3.3.3 Error Suggestion: Supports. Per-choice feedback in Try It; retry allowed",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "To test."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "3.3.4 Error Prevention: Not applicable. No legal, financial or data transactions",
+  "source_given": "",
+  "status": "unsourced",
+  "note": ""
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "4.1.1 Parsing: Supports. One duplicate id and one invalid list fixed November 20, 2026",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Stale date."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "4.1.2 Name, Role, Value: Partially supports. Book controls have names and roles; platform pop-up markup uses a disallowed ARIA attribute",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Honest rating."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report (WCAG table)",
+  "kind": "claim",
+  "text": "4.1.3 Status Messages: Supports. Try It feedback and scores use a polite live region",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "To test."
+ },
+ {
+  "page": "598376",
+  "section": "Front Matter: Accessibility Conformance Report",
+  "kind": "claim",
+  "text": "PDF: \"tagged, declares English, and shows its title\"; headings, tables and figures tagged; Try It, Hands-on Lab and virtual lab replaced by a QR code and short web address",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "To test on the current PDF."
+ }
+]

@@ -1,0 +1,335 @@
+[
+ {
+  "page": "597039",
+  "section": "1",
+  "kind": "claim",
+  "text": "A1c goal under 7% for many adults with diabetes",
+  "source_given": "American Diabetes Association, Standards of Care in Diabetes—2026, Section 6, https://pmc.ncbi.nlm.nih.gov/articles/PMC12690178/",
+  "status": "sourced",
+  "note": "Checked the linked article 2026-12-25: Recommendation 6.3a, \"An A1C goal of <7% ... is appropriate for many nonpregnant adults\"."
+ },
+ {
+  "page": "597039",
+  "section": "1",
+  "kind": "claim",
+  "text": "Fasting blood glucose 70–99 mg/dL without diabetes",
+  "source_given": "MedlinePlus, Blood sugar test, https://medlineplus.gov/ency/article/003482.htm",
+  "status": "sourced",
+  "note": "Link returns 200; value matches the usual normal fasting range (under 100 mg/dL). Page text not re-read line by line."
+ },
+ {
+  "page": "597039",
+  "section": "1",
+  "kind": "claim",
+  "text": "LDL under 100 mg/dL; under 70 for adults 40–75 with diabetes and other heart risk factors",
+  "source_given": "American Diabetes Association, Standards of Care in Diabetes—2026, Section 10, https://pmc.ncbi.nlm.nih.gov/articles/PMC12690187/",
+  "status": "sourced",
+  "note": "Checked 2026-12-25: Recommendation 10.20 gives the <70 mg/dL goal for ages 40–75 at higher cardiovascular risk (and <55 with established ASCVD, not needed here). The general \"under 100\" is not from the ADA section; it matches MedlinePlus Cholesterol levels, which the page also cites for HDL and triglycerides."
+ },
+ {
+  "page": "597039",
+  "section": "1",
+  "kind": "claim",
+  "text": "HDL 50 mg/dL or higher for women; triglycerides under 150 mg/dL",
+  "source_given": "MedlinePlus, Cholesterol levels, https://medlineplus.gov/cholesterollevelswhatyouneedtoknow.html",
+  "status": "sourced",
+  "note": "Link returns 200; values are the standard ones."
+ },
+ {
+  "page": "597039",
+  "section": "1",
+  "kind": "claim",
+  "text": "Blood pressure under 130/80 mm Hg for many adults with diabetes",
+  "source_given": "American Diabetes Association, Standards of Care in Diabetes—2026, Section 10, https://pmc.ncbi.nlm.nih.gov/articles/PMC12690187/",
+  "status": "sourced",
+  "note": "Checked 2026-12-25: Recommendation 10.4, on-treatment goal <130/80 mmHg if it can be safely attained."
+ },
+ {
+  "page": "597039",
+  "section": "1",
+  "kind": "claim",
+  "text": "Metformin is taken with meals and a full glass of water; it is a small molecule with several N–H bonds that dissolves easily in water; atorvastatin is much larger and mostly C–C and C–H bonds",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate (metformin C4H11N5, hydrochloride freely soluble in water; atorvastatin C33H35FN2O5). Taking metformin with meals is standard label advice. A source is not essential; the box carries a not-medical-advice line."
+ },
+ {
+  "page": "597039",
+  "section": "1",
+  "kind": "claim",
+  "text": "Pharmacy technicians prepare and label medications under a pharmacist’s supervision",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "General job description; accurate. Could cite the BLS Occupational Outlook Handbook if the author wants every career box sourced."
+ },
+ {
+  "page": "597039",
+  "section": "1",
+  "kind": "credit",
+  "text": "Chapter photo: \"Molymods\" by Sonia, Wikimedia Commons, CC BY 3.0",
+  "source_given": "Image: “Molymods” by Sonia, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Molymods.jpg), CC BY 3.0",
+  "status": "credit complete",
+  "note": "Checked the Commons page 2026-12-25: author Sonia, own work, CC BY 3.0 Unported."
+ },
+ {
+  "page": "597039",
+  "section": "1",
+  "kind": "credit",
+  "text": "Rosa illustration (rosa-01.jpg)",
+  "source_given": "Illustration created with ChatGPT (OpenAI); released under CC0",
+  "status": "credit complete",
+  "note": "AI-generated image is disclosed. Whether AI output can be dedicated CC0 is a policy point for the OER librarian, not a defect on the page."
+ },
+ {
+  "page": "597039",
+  "section": "1",
+  "kind": "credit",
+  "text": "Embedded video: Properties of Water, Amoeba Sisters (YouTube 3jwAGWky98c)",
+  "source_given": "Video by the Amoeba Sisters on YouTube, embedded here. It is not covered by this book’s Creative Commons license.",
+  "status": "credit complete",
+  "note": "YouTube oEmbed confirms title and channel. Run time (6:51) and caption availability not checked."
+ },
+ {
+  "page": "597054",
+  "section": "1.1",
+  "kind": "claim",
+  "text": "H–H bond length about 7.4 × 10^−11 m (74 pm)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard value (74 pm); basic chemistry, no source needed."
+ },
+ {
+  "page": "597054",
+  "section": "1.1",
+  "kind": "claim",
+  "text": "Lidocaine in a dental cartridge is sold in its N+ form because the charged ion dissolves in water",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate (lidocaine hydrochloride). No source given."
+ },
+ {
+  "page": "597054",
+  "section": "1.1",
+  "kind": "credit",
+  "text": "Figure 1.1.1 (Number.jpg), periodic-table outline of bond counts",
+  "source_given": "Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0",
+  "status": "credit complete",
+  "note": "No link in the caption itself; the \"Adapted from\" line on the same page links the source and license."
+ },
+ {
+  "page": "597054",
+  "section": "1.1",
+  "kind": "credit",
+  "text": "Adapted text and the two uncaptioned hydrogen-atom pictures (1.jpg, 151652045252650907.jpg)",
+  "source_given": "Adapted from 4.1: Covalent Bonds in The Basics of General, Organic, and Biological Chemistry (Ball, Hill and Scott), CC BY-NC-SA 3.0 ... This page is licensed CC BY-NC-SA 4.0",
+  "status": "credit complete",
+  "note": "Source link is a relative LibreTexts path; it works on LibreTexts but not in an exported copy."
+ },
+ {
+  "page": "597055",
+  "section": "1.2",
+  "kind": "claim",
+  "text": "Water boils at 100 °C; sodium chloride boils at 1413 °C",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Reference books disagree on NaCl: 1413 °C in older tables and many textbooks, 1465 °C in the current CRC Handbook. Either supports the point; no change required."
+ },
+ {
+  "page": "597055",
+  "section": "1.2",
+  "kind": "claim",
+  "text": "Sulfur hexafluoride is so unreactive that it is used as a spark suppressant in electrical devices such as transformers",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate (SF6 is an insulating gas in switchgear and transformers)."
+ },
+ {
+  "page": "597055",
+  "section": "1.2",
+  "kind": "claim",
+  "text": "Tooth enamel is hydroxyapatite, Ca5(PO4)3OH; plaque acid demineralizes it; fluoride replaces hydroxide to give fluorapatite, Ca5(PO4)3F, which resists acid better and favors remineralization",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate at this level; \"is hydroxyapatite\" should read \"is almost entirely\" (see finding). A dental source (for example an ADA or CDC fluoride page) would support the clinical statement."
+ },
+ {
+  "page": "597055",
+  "section": "1.2",
+  "kind": "credit",
+  "text": "Figure \"Reading a molecular formula\" (CK12_Screenshot_7-1-1.png)",
+  "source_given": "Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0",
+  "status": "credit incomplete",
+  "note": "File name shows a CK-12 origin; the LibreTexts source page carries it with no credit. See finding."
+ },
+ {
+  "page": "597055",
+  "section": "1.2",
+  "kind": "credit",
+  "text": "Uncaptioned picture of the ammonium and carbonate ions (clipboard_e7b8...png)",
+  "source_given": "",
+  "status": "credit incomplete",
+  "note": "No caption, so no figure credit; it is on the LibreTexts source page 4.2 without credit and is covered only by the page-level \"Adapted from\" line. Simple enough to redraw in the book’s own style (it is also a low-resolution raster)."
+ },
+ {
+  "page": "597055",
+  "section": "1.2",
+  "kind": "credit",
+  "text": "Adapted text",
+  "source_given": "Adapted from 4.2: Covalent Compounds - Formulas and Names in The Basics of General, Organic, and Biological Chemistry (Ball, Hill and Scott), CC BY-NC-SA 3.0 ... This page is licensed CC BY-NC-SA 4.0",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597056",
+  "section": "1.3",
+  "kind": "claim",
+  "text": "Formaldehyde (CH2O) is used to preserve biological specimens; its water solutions are called formalin and have a sharp odor",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate; basic chemistry."
+ },
+ {
+  "page": "597056",
+  "section": "1.3",
+  "kind": "credit",
+  "text": "Three embedded videos by Daniel Kwasniewski (CGmbd2YwflY, oxbd7aS8ROg, -WH0D2cWcJc)",
+  "source_given": "Video by Daniel Kwasniewski on the ItsDrDan YouTube channel",
+  "status": "credit complete",
+  "note": "YouTube oEmbed confirms titles and channel. Run times, jump-to time stamps and captions were not checked."
+ },
+ {
+  "page": "597056",
+  "section": "1.3",
+  "kind": "credit",
+  "text": "Adapted text",
+  "source_given": "Adapted from 4.3: Drawing Lewis Structures in The Basics of General, Organic, and Biological Chemistry (Ball, Hill and Scott), CC BY-NC-SA 3.0 ... This page is licensed CC BY-NC-SA 4.0",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597057",
+  "section": "1.4",
+  "kind": "claim",
+  "text": "Bond lengths in Tables 1.4.1 and 1.4.2 (H–H 74 pm ... N≡N 110 pm, O=O 121 pm)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "All 24 values agree with standard average bond lengths to within a few pm (for example C–C 154, C=C 134, C≡C 120, C=O 120 to 123, O–O 145 to 148)."
+ },
+ {
+  "page": "597057",
+  "section": "1.4",
+  "kind": "claim",
+  "text": "Pauling electronegativity values (Figure 1.4.3) and the 0.4 / 1.8 cut-offs",
+  "source_given": "Figure caption credits Ball, Hill and Scott",
+  "status": "sourced",
+  "note": "Values are the rounded Pauling values used by OpenStax; the figure itself is an OpenStax figure (see finding)."
+ },
+ {
+  "page": "597057",
+  "section": "1.4",
+  "kind": "claim",
+  "text": "Linus Pauling won the 1954 Nobel Prize in Chemistry for research on the chemical bond and its use in working out the structures of complex substances",
+  "source_given": "Royal Swedish Academy of Sciences, Linus Carl Pauling, https://kva.se/en/prize-laureate/linus-carl-pauling-2",
+  "status": "sourced",
+  "note": "Link returns 200; wording matches the Nobel citation."
+ },
+ {
+  "page": "597057",
+  "section": "1.4",
+  "kind": "claim",
+  "text": "Pauling (1901–94) is the only person to have won two unshared Nobel Prizes; The Nature of the Chemical Bond was published in 1939; 1962 Nobel Peace Prize for work to ban nuclear weapons testing",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "All accurate. The Nobel Prize site (nobelprize.org facts pages) would source the first and third."
+ },
+ {
+  "page": "597057",
+  "section": "1.4",
+  "kind": "claim",
+  "text": "Pauling \"came very close to finding the double helix structure of DNA, but James Watson and Francis Crick announced it first, in 1953\"",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Pauling published a triple-helix model in 1953 that was wrong; \"very close\" overstates it, and Rosalind Franklin’s X-ray work is left out. See finding."
+ },
+ {
+  "page": "597057",
+  "section": "1.4",
+  "kind": "claim",
+  "text": "Pauling believed large doses of vitamin C prevent disease including the common cold; most clinical research failed to show a connection",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Fair summary (Cochrane review, Hemilä and Chalker 2013: regular vitamin C does not lower the number of colds in the general population). This is a health statement; a source line would help."
+ },
+ {
+  "page": "597057",
+  "section": "1.4",
+  "kind": "claim",
+  "text": "Carbon dioxide sublimes at −78 °C; water boils at 100 °C",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate (−78.5 °C); basic chemistry."
+ },
+ {
+  "page": "597057",
+  "section": "1.4",
+  "kind": "claim",
+  "text": "Ethanolamine is used to make the emulsifiers in many creams",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate (ethanolamine and its fatty-acid salts and amides are common surfactants and emulsifiers)."
+ },
+ {
+  "page": "597057",
+  "section": "1.4",
+  "kind": "credit",
+  "text": "Figure 1.4.1 (polar versus nonpolar bond, H2 and HCl clouds)",
+  "source_given": "Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0",
+  "status": "credit complete",
+  "note": "This one is a Ball figure (same title as the original). No link in the caption; the page-level line links the source."
+ },
+ {
+  "page": "597057",
+  "section": "1.4",
+  "kind": "credit",
+  "text": "Figure 1.4.3 (CNX_Chem_07_02_ENTable.jpg) and Figure 1.4.4 (CNX_Chem_07_02_DeltaEN.jpg)",
+  "source_given": "Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0",
+  "status": "credit incomplete",
+  "note": "Both are OpenStax Chemistry 2e figures (7.6 and 7.8). Wrong source in the caption. See findings."
+ },
+ {
+  "page": "597057",
+  "section": "1.4",
+  "kind": "credit",
+  "text": "Figure 1.4.5 and Figure 1.4.6 (CK-12 images)",
+  "source_given": "Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0",
+  "status": "credit incomplete",
+  "note": "Image tags point to ck12.org (CHE 103 Chemistry for Health Professionals FlexBook). Wrong source in the caption. See finding."
+ },
+ {
+  "page": "597057",
+  "section": "1.4",
+  "kind": "credit",
+  "text": "Photograph of Linus Pauling (Linus_Pauling.jpg)",
+  "source_given": "Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0",
+  "status": "credit incomplete",
+  "note": "No photographer or archive named here or on the source page. See finding."
+ },
+ {
+  "page": "597057",
+  "section": "1.4",
+  "kind": "credit",
+  "text": "Adapted text and the page-bottom \"Written by\" line",
+  "source_given": "Adapted from 4.4: Characteristics of Covalent Bonds ... CC BY-NC-SA 3.0 ... This page is licensed CC BY-NC-SA 4.0; and: Written by Daniel Kwasniewski ... with text adapted from ... The original material on this page, including the Lecture Connection, is CC BY 4.0",
+  "status": "credit incomplete",
+  "note": "Two different statements on one page; \"Written by\" does not fit a page whose body follows the source. The source page also contains merged CK-12 and OpenStax material that neither statement names. See finding."
+ },
+ {
+  "page": "597057",
+  "section": "1.4",
+  "kind": "credit",
+  "text": "Embedded video: Electronegativity and Polarity (Part 1: Polar Bonds), Daniel Kwasniewski (Wz23sE4KUBE)",
+  "source_given": "Video by Daniel Kwasniewski on the ItsDrDan YouTube channel",
+  "status": "credit complete",
+  "note": "oEmbed confirms title and channel; run time, time stamps and captions not checked."
+ }
+]

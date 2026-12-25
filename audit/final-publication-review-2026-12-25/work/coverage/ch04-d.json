@@ -1,0 +1,15 @@
+{
+ "packet": "ch04-d",
+ "pages_reviewed": [
+  "597100"
+ ],
+ "images_viewed": 59,
+ "images_total": 59,
+ "assessment_items": 19,
+ "not_reviewed": [
+  "The 63 bank questions behind the 'Try It' embed were not solved here; they belong to bank packet bank-alcohols-1. Only the embed's filter and link were checked.",
+  "The three videos were not played (titles and lengths compared with VIDEO-CATALOG.md and Sections 4.5 and 4.8 only)."
+ ],
+ "limits": "Worked from the review text, the raw HTML and the image files; the live LibreTexts page was not opened, so the platform footer (author and license tags), glossary pop-ups, the iframe at runtime and the print layout were not seen. Sections 4.1 to 4.10 were compared by reading 4.1, 4.5 and 4.9 and by targeted searches of the others, not by a full reread of every section. The ethylene glycol pathway finding rests on standard toxicology knowledge, not on a web source fetched today.",
+ "summary": "Page 597100 (4.11 Chapter Guide) is in good shape: no Critical or Major findings. All 59 image slots (43 different files) were opened; every structure, name, reagent and alt text matches, and no question picture gives its answer away. All 5 worked examples, 3 case questions and 7 exercises were solved independently and the keys are right; one case answer (4.1) only restates the question. Every summary statement, key term and reaction was checked against Sections 4.1 to 4.10 and agrees, with these exceptions. Moderate: (1) the 'Reactions at a Glance' table claims to list every reaction students must write but omits phenol/thiol + NaOH, which Section 4.10 and Exercise 6 require; (2) 'like the O in water (angle close to 109.5°)' reads as water's angle and conflicts with the book's 105°. Minor: 'only dipole–dipole forces' omits dispersion; ethylene glycol to oxalic acid is credited to alcohol dehydrogenase alone; 'antidotes keep the enzyme busy' does not fit fomepizole; Key Terms are not in taught order and the Glossary files secondary/tertiary alcohol under 4.5 instead of 4.2; the 'dehydration' key term mentions ether formation, which the book never teaches; objectives omit acidity; 'purple boxes' is a color-only cue (book-wide sentence); table row headers are plain cells (template); three drawn examples use a different figure style. No equity concerns. No third-party material on the page."
+}

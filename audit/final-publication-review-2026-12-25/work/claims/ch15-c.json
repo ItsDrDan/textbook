@@ -1,0 +1,290 @@
+[
+ {
+  "page": "597208",
+  "section": "15.8",
+  "kind": "claim",
+  "text": "Transamination occurs with any amino acid except lysine, proline and threonine; transaminases need pyridoxal phosphate",
+  "source_given": "Ball, Hill and Scott 20.7 (page credit line)",
+  "status": "sourced",
+  "note": "Standard statement from the adapted source."
+ },
+ {
+  "page": "597208",
+  "section": "15.8",
+  "kind": "claim",
+  "text": "Exercise physiologists usually need at least a bachelor's degree",
+  "source_given": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook: Exercise Physiologists, https://www.bls.gov/ooh/healthcare/exercise-physiologists.htm",
+  "status": "sourced",
+  "note": ""
+ },
+ {
+  "page": "597208",
+  "section": "15.8",
+  "kind": "credit",
+  "text": "Photo: VO2 max test on a treadmill",
+  "source_given": "Cpl. William Smith, U.S. Army, public domain, via Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Finding_the_max_130305-A-UK001-003.jpg",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597208",
+  "section": "15.8",
+  "kind": "credit",
+  "text": "Uncaptioned source figures transamination.jpg (general scheme) and urea.jpg, from Ball, Hill and Scott",
+  "source_given": "Page credit line: adapted from 20.7 Stage II of Protein Catabolism, Ball, Hill and Scott, CC BY-NC-SA 3.0",
+  "status": "credit complete",
+  "note": "Covered by the page-level adaptation line; the figures have no caption."
+ },
+ {
+  "page": "597208",
+  "section": "15.8",
+  "kind": "claim",
+  "text": "ALT is concentrated in liver; high ALT points to hepatocyte injury (viral hepatitis, alcohol, acetaminophen overdose, fatty liver); AST also in heart and skeletal muscle, can rise after muscle injury or a hard workout",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct as general clinical chemistry; no source on the page."
+ },
+ {
+  "page": "597208",
+  "section": "15.8",
+  "kind": "claim",
+  "text": "Aminotransferases 'appear in blood only when cells are damaged and leak'",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Normal blood has low, nonzero ALT/AST; see finding."
+ },
+ {
+  "page": "597208",
+  "section": "15.8",
+  "kind": "claim",
+  "text": "Vitamin B6 deficiency can give a falsely low ALT; deficiency seen in alcohol use disorder and with isoniazid without B6; shows as glossitis and angular cheilitis",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct to my knowledge; clinical claim with no source."
+ },
+ {
+  "page": "597208",
+  "section": "15.8",
+  "kind": "claim",
+  "text": "'When transamination fails or the liver fails ... blood ammonia rises'",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Failed transamination does not raise ammonia; see finding."
+ },
+ {
+  "page": "597216",
+  "section": "15.9",
+  "kind": "claim",
+  "text": "Overall urea cycle equation; five enzymes; first two reactions in mitochondria, last three in cytosol; OTC deficiency causes hyperammonemia; BUN indicates kidney function",
+  "source_given": "Fundamentals of GOB Chemistry (LibreTexts) 25.4, CC BY-NC-SA 3.0 (page credit line)",
+  "status": "sourced",
+  "note": "Equation checked for atom balance (2 H2O with bicarbonate and 4 Pi)."
+ },
+ {
+  "page": "597216",
+  "section": "15.9",
+  "kind": "claim",
+  "text": "Gout: uric acid comes from purines; limit red meat, organ meats, some seafood, alcohol, fructose-sweetened drinks; coffee, tea, chocolate methylxanthines are not turned into uric acid",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Agrees with current gout diet guidance (e.g., ACR 2020), but no source is given for the dietary advice."
+ },
+ {
+  "page": "597216",
+  "section": "15.9",
+  "kind": "claim",
+  "text": "'Mammals use uric acid as an antioxidant in their cells'",
+  "source_given": "source text (LibreTexts 25.4)",
+  "status": "doubtful",
+  "note": "True of humans and apes (no uricase), not of mammals in general; see finding."
+ },
+ {
+  "page": "597216",
+  "section": "15.9",
+  "kind": "claim",
+  "text": "Sodium phenylbutyrate → phenylacetate → phenylacetylglutamine, excreted in urine, as an alternative nitrogen route in urea cycle disorders",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (drug label mechanism); no source on the page."
+ },
+ {
+  "page": "597216",
+  "section": "15.9",
+  "kind": "claim",
+  "text": "Ornithine transcarbamoylase deficiency is the most common urea cycle disorder",
+  "source_given": "Batshaw ML, et al., A longitudinal study of urea cycle disorders, Mol Genet Metab, 2014, https://pmc.ncbi.nlm.nih.gov/articles/PMC4178008/",
+  "status": "sourced",
+  "note": ""
+ },
+ {
+  "page": "597216",
+  "section": "15.9",
+  "kind": "claim",
+  "text": "Hepatic encephalopathy and urea cycle disorders 'are managed partly by limiting dietary protein'",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Dated for hepatic encephalopathy: current guidelines say not to restrict protein (1.2–1.5 g/kg/day). See finding."
+ },
+ {
+  "page": "597216",
+  "section": "15.9",
+  "kind": "claim",
+  "text": "Lactulose lowers ammonia by acidifying the colon, trapping NH3 as NH4+",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct standard pharmacology."
+ },
+ {
+  "page": "597216",
+  "section": "15.9",
+  "kind": "claim",
+  "text": "BUN rises before creatinine in dehydration because urea is reabsorbed with water",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Reasonable (prerenal BUN:creatinine ratio); no source."
+ },
+ {
+  "page": "597216",
+  "section": "15.9",
+  "kind": "claim",
+  "text": "Uremic fetor; salivary urea split by bacterial urease raises plaque pH; dialysis patients have more calculus and, in some studies, fewer caries",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "The one source in the box covers local anesthetics only; the calculus/caries statement has no source."
+ },
+ {
+  "page": "597216",
+  "section": "15.9",
+  "kind": "claim",
+  "text": "Liver disease: more bleeding, slower lidocaine clearance; articaine mostly broken down in blood",
+  "source_given": "Becker and Reed, Local Anesthetics: Review of Pharmacological Considerations, https://pmc.ncbi.nlm.nih.gov/articles/PMC3403589/",
+  "status": "sourced",
+  "note": ""
+ },
+ {
+  "page": "597210",
+  "section": "15.10",
+  "kind": "claim",
+  "text": "Only about 10 to 15% of our energy usually comes from amino acids",
+  "source_given": "Malik, Introduction to Organic and Biochemistry 9.7 (page credit line)",
+  "status": "sourced",
+  "note": "Common textbook figure; carried from the adapted source."
+ },
+ {
+  "page": "597210",
+  "section": "15.10",
+  "kind": "claim",
+  "text": "Glucogenic/ketogenic assignments of the 20 amino acids (Figure 15.10.1 and table)",
+  "source_given": "Malik 9.7 for text; figure is the author's",
+  "status": "sourced",
+  "note": "Checked against the standard (Lehninger-style) table: all 20 agree; threonine treated as both, with a note that texts differ."
+ },
+ {
+  "page": "597210",
+  "section": "15.10",
+  "kind": "credit",
+  "text": "Adapted text: 9.7 Degradation of amino acids, Malik",
+  "source_given": "'Introduction to Organic and Biochemistry (Malik), public domain' with link to the source page and to the Public Domain Mark",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597217",
+  "section": "15.11",
+  "kind": "claim",
+  "text": "Nine amino acids essential for all adults; arginine conditionally essential (infants, severe illness); tyrosine and cysteine conditionally essential",
+  "source_given": "Fundamentals of GOB Chemistry (LibreTexts) 25.6 (page credit line); author convention for ten",
+  "status": "sourced",
+  "note": "Standard nutrition; the count of ten is the author's stated convention."
+ },
+ {
+  "page": "597217",
+  "section": "15.11",
+  "kind": "claim",
+  "text": "PKU: phenylalanine hydroxylase missing; phenylalanine builds up and damages the developing brain; every newborn is screened; diet restricts phenylalanine and supplies tyrosine",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct; 'every newborn is screened' is true for the U.S. and most countries with newborn screening programs. No source on the page."
+ },
+ {
+  "page": "597217",
+  "section": "15.11",
+  "kind": "claim",
+  "text": "Aspartame is the methyl ester of the dipeptide Asp-Phe; products carry 'Phenylketonurics: contains phenylalanine'",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (FDA labeling rule 21 CFR 172.804); no source on the page."
+ },
+ {
+  "page": "597217",
+  "section": "15.11",
+  "kind": "claim",
+  "text": "Xylitol-sweetened gum without aspartame as an alternative for a patient with PKU",
+  "source_given": "cross-reference to Section 13.5",
+  "status": "unsourced",
+  "note": "Reasonable; framed as an option, not as medical advice. Section 13.5 does discuss xylitol."
+ },
+ {
+  "page": "597217",
+  "section": "15.11",
+  "kind": "credit",
+  "text": "Adapted text: 25.6 Biosynthesis of Nonessential Amino Acids, Fundamentals of GOB Chemistry (LibreTexts)",
+  "source_given": "CC BY-NC-SA 3.0 with links to source page and license",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597218",
+  "section": "15.12",
+  "kind": "claim",
+  "text": "About 95% of dietary lipids are triacylglycerols; gastric lipase hydrolyzes about 10%",
+  "source_given": "none on this page (15.1 cites Wang TY, et al.)",
+  "status": "sourced",
+  "note": "Sourced in Section 15.1, which the paragraph links to."
+ },
+ {
+  "page": "597218",
+  "section": "15.12",
+  "kind": "claim",
+  "text": "Proteins supply only about 10% of the body's energy",
+  "source_given": "none on this page (15.7 cites CDC NCHS for 'about 15% of Calories')",
+  "status": "doubtful",
+  "note": "Disagrees with 15.7 and 15.10 ('about 10 to 15%'); see finding."
+ },
+ {
+  "page": "597218",
+  "section": "15.12",
+  "kind": "claim",
+  "text": "Fat gives about 2.4× the ATP per gram of carbohydrate; 9 vs 4 kcal/g",
+  "source_given": "none",
+  "status": "unsourced",
+  "note": "Recalculated: palmitate 106 ATP / 256 g vs glucose 32 ATP / 180 g = 2.3; stearate 2.4; with 30 ATP per glucose 2.5. 'About 2.4' is fair and matches 15.4."
+ },
+ {
+  "page": "597218",
+  "section": "15.12",
+  "kind": "claim",
+  "text": "DKA signs: fruity breath, Kussmaul breathing, frequent urination, dehydration; medical emergency",
+  "source_given": "none on this page (taught in 15.5)",
+  "status": "unsourced",
+  "note": "Correct standard clinical description; matches 15.5."
+ },
+ {
+  "page": "597218",
+  "section": "15.12",
+  "kind": "claim",
+  "text": "Rosa: one year on her A1c is 7.0%",
+  "source_given": "Chapter 15 opening page (597053)",
+  "status": "sourced",
+  "note": "Story detail; agrees with the opening page."
+ },
+ {
+  "page": "597218",
+  "section": "15.12",
+  "kind": "credit",
+  "text": "All figures on this page (concept map, worked-example structures)",
+  "source_given": "'Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.'",
+  "status": "credit complete",
+  "note": "No third-party figures on the page."
+ }
+]

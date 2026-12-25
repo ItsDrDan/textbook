@@ -1,0 +1,862 @@
+{
+ "597054": {
+  "title": "1.1: Covalent Bonds",
+  "chapter": "ch01",
+  "objectives": [
+   "To describe how a covalent bond forms.",
+   "To apply the octet rule to covalent compounds."
+  ]
+ },
+ "597055": {
+  "title": "1.2: Covalent Compounds: Formulas and Names",
+  "chapter": "ch01",
+  "objectives": [
+   "Identify covalent and ionic compounds.",
+   "Determine the chemical formula of a simple covalent compound from its name.",
+   "Determine the name of a simple covalent compound from its chemical formula."
+  ]
+ },
+ "597056": {
+  "title": "1.3: Drawing Lewis Structures",
+  "chapter": "ch01",
+  "objectives": [
+   "To draw Lewis structures.",
+   "To recognize molecules that are likely to have multiple covalent bonds."
+  ]
+ },
+ "597057": {
+  "title": "1.4: Characteristics of Covalent Bonds",
+  "chapter": "ch01",
+  "objectives": [
+   "Recognize bond characteristics of covalent compounds: bond length and bond polarity.",
+   "Use electronegativity values to predict bond polarity."
+  ]
+ },
+ "597058": {
+  "title": "1.5: Characteristics of Molecules",
+  "chapter": "ch01",
+  "objectives": [
+   "Determine the molecular mass of a molecule.",
+   "Predict the general shape of a simple covalent molecule.",
+   "Predict the polarity of the molecule.",
+   "Compare the properties of ionic and molecular compounds."
+  ]
+ },
+ "597059": {
+  "title": "1.6: Introduction to Organic Chemistry",
+  "chapter": "ch01",
+  "objectives": [
+   "Define organic chemistry .",
+   "Identify organic molecules as alkanes, alkenes, alkynes, alcohols, or carboxylic acids."
+  ]
+ },
+ "597060": {
+  "title": "1.7: Representing Organic Compounds",
+  "chapter": "ch01",
+  "objectives": [
+   "Read and draw molecular, Lewis, condensed, and structural formulae of simple organic compounds.",
+   "Understand the mixed versions of and slight variations in drawing the formulae of simple organic compounds."
+  ]
+ },
+ "597061": {
+  "title": "1.8: Intermolecular Interactions",
+  "chapter": "ch01",
+  "objectives": [
+   "Define phase .",
+   "Identify the types of interactions between molecules."
+  ]
+ },
+ "597065": {
+  "title": "2.1: Organic versus Inorganic Compounds",
+  "chapter": "ch02",
+  "objectives": [
+   "To recognize the composition and properties typical of organic and inorganic compounds."
+  ]
+ },
+ "597066": {
+  "title": "2.2: Structures and Names of Alkanes",
+  "chapter": "ch02",
+  "objectives": [
+   "To identify and name simple (straight-chain) alkanes given formulas and write formulas for straight-chain alkanes given their names."
+  ]
+ },
+ "597067": {
+  "title": "2.3: Branched-Chain Alkanes",
+  "chapter": "ch02",
+  "objectives": [
+   "To learn how alkane molecules can have branched chains and recognize compounds that are isomers."
+  ]
+ },
+ "597068": {
+  "title": "2.4: Condensed Structural and Line-Angle Formulas",
+  "chapter": "ch02",
+  "objectives": [
+   "Write condensed structural formulas for alkanes given complete structural formulas.",
+   "Draw line-angle formulas given structural formulas."
+  ]
+ },
+ "597069": {
+  "title": "2.5: IUPAC Nomenclature",
+  "chapter": "ch02",
+  "objectives": [
+   "To name alkanes by the IUPAC system and write formulas for alkanes given IUPAC names"
+  ]
+ },
+ "597070": {
+  "title": "2.6: Physical Properties of Alkanes",
+  "chapter": "ch02",
+  "objectives": [
+   "To identify the physical properties of alkanes and describe trends in these properties."
+  ]
+ },
+ "597071": {
+  "title": "2.7: Chemical Properties of Alkanes",
+  "chapter": "ch02",
+  "objectives": [
+   "To identify the main chemical properties of alkanes."
+  ]
+ },
+ "597072": {
+  "title": "2.8: Halogenated Hydrocarbons",
+  "chapter": "ch02",
+  "objectives": [
+   "To name halogenated hydrocarbons given formulas and write formulas for these compounds given names."
+  ]
+ },
+ "597073": {
+  "title": "2.9: Cycloalkanes",
+  "chapter": "ch02",
+  "objectives": [
+   "To name cycloalkanes given their formulas and write formulas for these compounds given their names."
+  ]
+ },
+ "597078": {
+  "title": "3.1: Alkenes: Structures and Names",
+  "chapter": "ch03",
+  "objectives": [
+   "To name alkenes given formulas and write formulas for alkenes given names."
+  ]
+ },
+ "597079": {
+  "title": "3.2: Cis-Trans Isomers (Geometric Isomers)",
+  "chapter": "ch03",
+  "objectives": [
+   "Recognize alkenes that can exist as cis-trans isomers.",
+   "Classify isomers as cis or trans.",
+   "Draw structures for cis-trans isomers given their names."
+  ]
+ },
+ "597080": {
+  "title": "3.3: Physical Properties of Alkenes",
+  "chapter": "ch03",
+  "objectives": [
+   "To identify the physical properties of alkenes and describe trends in these properties."
+  ]
+ },
+ "597081": {
+  "title": "3.4: Chemical Properties of Alkenes",
+  "chapter": "ch03",
+  "objectives": [
+   "To write equations for the addition reactions of alkenes with hydrogen, halogens, and water"
+  ]
+ },
+ "597082": {
+  "title": "3.5: Polymers",
+  "chapter": "ch03",
+  "objectives": [
+   "To draw structures for monomers that can undergo addition polymerization and for three-monomer-unit sections of an addition polymer."
+  ]
+ },
+ "597083": {
+  "title": "3.6: Alkynes",
+  "chapter": "ch03",
+  "objectives": [
+   "Describe the general physical and chemical properties of alkynes.",
+   "Name alkynes given formulas and write formulas for alkynes given names."
+  ]
+ },
+ "597084": {
+  "title": "3.7: Aromatic Compounds: Benzene",
+  "chapter": "ch03",
+  "objectives": [
+   "To describe the bonding in benzene and the way typical reactions of benzene differ from those of the alkenes."
+  ]
+ },
+ "597085": {
+  "title": "3.8: Structure and Nomenclature of Aromatic Compounds",
+  "chapter": "ch03",
+  "objectives": [
+   "Recognize aromatic compounds from structural formulas.",
+   "Name aromatic compounds given formulas.",
+   "Write formulas for aromatic compounds given their names."
+  ]
+ },
+ "597090": {
+  "title": "4.1: Organic Compounds with Functional Groups",
+  "chapter": "ch04",
+  "objectives": [
+   "To describe functional groups and explain why they are useful in the study of organic chemistry."
+  ]
+ },
+ "597091": {
+  "title": "4.2: Alcohols: Nomenclature and Classification",
+  "chapter": "ch04",
+  "objectives": [
+   "Identify the general structure for an alcohol.",
+   "Identify the structural feature that classifies alcohols as primary, secondary, or tertiary.",
+   "Name alcohols with both common names and IUPAC names."
+  ]
+ },
+ "597092": {
+  "title": "4.3: Physical Properties of Alcohols",
+  "chapter": "ch04",
+  "objectives": [
+   "Explain why the boiling points of alcohols are higher than those of ethers and alkanes of similar molar masses.",
+   "Explain why alcohols and ethers of four or fewer carbon atoms are soluble in water while comparable alkanes are not soluble."
+  ]
+ },
+ "597093": {
+  "title": "4.4: Reactions that Form Alcohols",
+  "chapter": "ch04",
+  "objectives": [
+   "To describe how to prepare alcohols from alkenes."
+  ]
+ },
+ "597094": {
+  "title": "4.5: Reactions of Alcohols",
+  "chapter": "ch04",
+  "objectives": [
+   "Give two major types of reactions of alcohols.",
+   "Describe the result of the oxidation of a primary alcohol.",
+   "Describe the result of the oxidation of a secondary alcohol."
+  ]
+ },
+ "597095": {
+  "title": "4.6: Glycols and Glycerol",
+  "chapter": "ch04",
+  "objectives": [
+   "To describe the structure and uses of some common polyhydric alcohols."
+  ]
+ },
+ "597096": {
+  "title": "4.7: Phenols",
+  "chapter": "ch04",
+  "objectives": [
+   "To describe the structure and uses of some phenols."
+  ]
+ },
+ "597097": {
+  "title": "4.8: Ethers",
+  "chapter": "ch04",
+  "objectives": [
+   "Describe the structural difference between an alcohol and an ether that affects physical characteristics and reactivity of each.",
+   "Name simple ethers.",
+   "Describe the structure and uses of some ethers."
+  ]
+ },
+ "597098": {
+  "title": "4.9: Organic Sulfur Compounds",
+  "chapter": "ch04",
+  "objectives": [
+   "Identify thiols (mercaptans) by the presence of an SH group.",
+   "The mild oxidation of thiols gives disulfides."
+  ]
+ },
+ "597102": {
+  "title": "5.1: Aldehydes and Ketones: Structure and Names",
+  "chapter": "ch05",
+  "objectives": [
+   "Identify the general structure for an aldehyde and a ketone.",
+   "Use common names to name aldehydes and ketones.",
+   "Use the IUPAC system to name aldehydes and ketones."
+  ]
+ },
+ "597103": {
+  "title": "5.2: Properties of Aldehydes and Ketones",
+  "chapter": "ch05",
+  "objectives": [
+   "Explain why the boiling points of aldehydes and ketones are higher than those of ethers and alkanes of similar molar masses but lower than those of comparable alcohols.",
+   "Compare the solubilities in water of aldehydes and ketones of four or fewer carbon atoms with the solubilities of comparable alkanes and alcohols.",
+   "Name the typical reactions that take place with aldehydes and ketones.",
+   "Describe some of the uses of common aldehydes and ketones."
+  ]
+ },
+ "597105": {
+  "title": "5.4: Reduction and Oxidation (Redox) Reactions",
+  "chapter": "ch05",
+  "objectives": [
+   "Recognize an oxidation (more C–O bonds or fewer C–H bonds) and a reduction (the reverse) in an organic reaction.",
+   "Predict the products of hydrogenating an alkene and of reducing an aldehyde or ketone.",
+   "Predict the products of oxidizing 1° and 2° alcohols and aldehydes, and explain why 3° alcohols and ketones are not oxidized.",
+   "Describe the Tollens’ and Benedict’s tests, the role of NAD + /NADH in the body, and the thiol/disulfide pair in proteins."
+  ]
+ },
+ "597106": {
+  "title": "5.5: Introduction to Stereochemistry",
+  "chapter": "ch05",
+  "objectives": [
+   "Identify isomers and tell constitutional isomers from stereoisomers.",
+   "Name the three kinds of constitutional isomers (skeletal, positional and functional group) and the kinds of stereoisomers used in this course (cis–trans isomers, enantiomers and diastereomers).",
+   "Identify and count the chiral carbons in a molecule, and use 2 n to find the maximum number of stereoisomers.",
+   "Tell whether two stereoisomers are enantiomers or diastereomers.",
+   "Read a Fischer projection and assign D or L from the chiral carbon farthest from the C=O."
+  ]
+ },
+ "597109": {
+  "title": "6.1: Carboxylic Acids: Structures and Names",
+  "chapter": "ch06",
+  "objectives": [
+   "Name carboxylic acids with common names.",
+   "Name carboxylic acids according to IUPAC nomenclature."
+  ]
+ },
+ "597110": {
+  "title": "6.2: The Formation of Carboxylic Acids",
+  "chapter": "ch06",
+  "objectives": [
+   "To describe the preparation of carboxylic acids."
+  ]
+ },
+ "597111": {
+  "title": "6.3: Physical Properties of Carboxylic Acids",
+  "chapter": "ch06",
+  "objectives": [
+   "Compare the boiling points of carboxylic acids with alcohols of similar molar mass.",
+   "Compare the solubilities of carboxylic acids in water with the solubilities of comparable alkanes and alcohols in water."
+  ]
+ },
+ "597112": {
+  "title": "6.4: Chemical Properties of Carboxylic Acids: Ionization and Neutralization",
+  "chapter": "ch06",
+  "objectives": [
+   "Name the typical reactions that take place with carboxylic acids.",
+   "Describe how carboxylic acids react with basic compounds."
+  ]
+ },
+ "597113": {
+  "title": "6.5: Esters: Structures and Names",
+  "chapter": "ch06",
+  "objectives": [
+   "Identify the general structure for an ester.",
+   "Use common names to name esters.",
+   "Name esters according to the IUPAC system."
+  ]
+ },
+ "597114": {
+  "title": "6.6: Physical Properties of Esters",
+  "chapter": "ch06",
+  "objectives": [
+   "Compare the boiling points of esters with alcohols of similar molar mass.",
+   "Compare the solubilities of esters in water with the solubilities of comparable alkanes and alcohols in water."
+  ]
+ },
+ "597116": {
+  "title": "6.8: Hydrolysis of Esters",
+  "chapter": "ch06",
+  "objectives": [
+   "Describe the typical reaction that takes place with esters.",
+   "Identify the products of an acidic hydrolysis of an ester.",
+   "Identify the products of a basic hydrolysis of an ester."
+  ]
+ },
+ "597117": {
+  "title": "6.9: Esters of Phosphoric Acid",
+  "chapter": "ch06",
+  "objectives": [
+   "Describe phosphate esters.",
+   "Understand why phosphate esters are important in living cells."
+  ]
+ },
+ "597121": {
+  "title": "7.1: Amines: Structures and Names",
+  "chapter": "ch07",
+  "objectives": [
+   "Identify the general structure for an amine.",
+   "Identify the functional group for amines.",
+   "Determine the structural feature that classifies amines as primary, secondary, or tertiary.",
+   "Use nomenclature systems to name amines."
+  ]
+ },
+ "597123": {
+  "title": "7.3: Amines as Bases",
+  "chapter": "ch07",
+  "objectives": [
+   "Name the typical reactions that take place with amines.",
+   "Describe heterocyclic amines."
+  ]
+ },
+ "597124": {
+  "title": "7.4: Amides: Structures and Names",
+  "chapter": "ch07",
+  "objectives": [
+   "Identify the general structure for an amide.",
+   "Identify the functional group for an amide.",
+   "Name amides with common names.",
+   "Name amides according to the IUPAC system."
+  ]
+ },
+ "597125": {
+  "title": "7.5: Physical Properties of Amides",
+  "chapter": "ch07",
+  "objectives": [
+   "Compare the boiling points of amides with alcohols of similar molar mass.",
+   "Compare the solubilities in water of amides of five or fewer carbon atoms with the solubilities of comparable alkanes and alcohols in water."
+  ]
+ },
+ "597126": {
+  "title": "7.6: Formation of Amides",
+  "chapter": "ch07",
+  "objectives": [
+   "To describe the preparation procedure for amides."
+  ]
+ },
+ "597127": {
+  "title": "7.7: Chemical Properties of Amides: Hydrolysis",
+  "chapter": "ch07",
+  "objectives": [
+   "To identify the typical reaction that amides undergo."
+  ]
+ },
+ "597128": {
+  "title": "7.8: Heterocyclic Nitrogen Compounds",
+  "chapter": "ch07",
+  "objectives": [
+   "Define a heterocyclic amine and recognize pyridine, pyrimidine, purine, pyrrole, imidazole, and indole rings.",
+   "Decide whether a ring nitrogen is basic."
+  ]
+ },
+ "597129": {
+  "title": "7.9: Amines in Plants: Alkaloids",
+  "chapter": "ch07",
+  "objectives": [
+   "Define an alkaloid and name common examples and their plant sources.",
+   "Use amine basicity to explain how alkaloids are extracted with acid and recovered with base."
+  ]
+ },
+ "597130": {
+  "title": "7.10: Polyamides and Polyesters",
+  "chapter": "ch07",
+  "objectives": [
+   "Describe how polyamides and polyesters are formed."
+  ]
+ },
+ "597134": {
+  "title": "8.1: Carbohydrates",
+  "chapter": "ch08",
+  "objectives": [
+   "To recognize carbohydrates and classify them as mono-, di-, or polysaccharides."
+  ]
+ },
+ "597135": {
+  "title": "8.2: Classes of Monosaccharides",
+  "chapter": "ch08",
+  "objectives": [
+   "Classify monosaccharides as aldoses or ketoses and as trioses, tetroses, pentoses, or hexoses.",
+   "Distinguish between a D sugar and an L sugar."
+  ]
+ },
+ "597136": {
+  "title": "8.3: Important Hexoses",
+  "chapter": "ch08",
+  "objectives": [
+   "To identify the structures of D-glucose, D-galactose, and D-fructose and describe how they differ from each other."
+  ]
+ },
+ "597137": {
+  "title": "8.4: Cyclic Structures of Monosaccharides",
+  "chapter": "ch08",
+  "objectives": [
+   "Define what is meant by anomers and describe how they are formed.",
+   "Explain what is meant by mutarotation.",
+   "Convert a Fischer projection to a Haworth projection and back, and label the α and β anomers."
+  ]
+ },
+ "597138": {
+  "title": "8.5: Properties of Monosaccharides",
+  "chapter": "ch08",
+  "objectives": [
+   "To identify the physical and chemical properties of monosaccharides."
+  ]
+ },
+ "597139": {
+  "title": "8.6: Disaccharides",
+  "chapter": "ch08",
+  "objectives": [
+   "Identify the structures of sucrose, lactose, and maltose.",
+   "Identify the monosaccharides that are needed to form sucrose, lactose, and maltose."
+  ]
+ },
+ "597144": {
+  "title": "9.1: Fatty Acids",
+  "chapter": "ch09",
+  "objectives": [
+   "To recognize the structures of common fatty acids and classify them as saturated, monounsaturated, or polyunsaturated."
+  ]
+ },
+ "597145": {
+  "title": "9.2: Fats and Oils",
+  "chapter": "ch09",
+  "objectives": [
+   "Explain why fats and oils are referred to as triglycerides.",
+   "Explain how the fatty acid composition of the triglycerides determines whether a substance is a fat or oil.",
+   "Describe the importance of key reactions of triglycerides, such as hydrolysis, hydrogenation, and oxidation."
+  ]
+ },
+ "597146": {
+  "title": "9.3: Glycerophospholipids",
+  "chapter": "ch09",
+  "objectives": [
+   "Define glycerophospholipids and understand the structural features that allow them to organize into lipid bilayers.",
+   "Understand the classification of glycerophospholipids and their role in infant respiratory distress syndrome."
+  ]
+ },
+ "597147": {
+  "title": "9.4: Sphingolipids",
+  "chapter": "ch09",
+  "objectives": [
+   "Define and understand the structure of sphingolipids, their subclasses, and their role in the nervous system.",
+   "Understand the role of sphingolipids in multiple sclerosis."
+  ]
+ },
+ "597148": {
+  "title": "9.5: Membranes and Membrane Lipids",
+  "chapter": "ch09",
+  "objectives": [
+   "Identify the distinguishing characteristics of membrane lipids.",
+   "Describe membrane components and how they are arranged."
+  ]
+ },
+ "597149": {
+  "title": "9.6: Steroids",
+  "chapter": "ch09",
+  "objectives": [
+   "To identify the functions of steroids produced in mammals."
+  ]
+ },
+ "597154": {
+  "title": "10.1: Properties of Amino Acids",
+  "chapter": "ch10",
+  "objectives": [
+   "To recognize amino acids and classify them based on the characteristics of their side chains."
+  ]
+ },
+ "597155": {
+  "title": "10.2: Acid-Base Properties of Amino Acids",
+  "chapter": "ch10",
+  "objectives": [
+   "To explain how an amino acid can act as both an acid and a base."
+  ]
+ },
+ "597156": {
+  "title": "10.3: Reactions of Amino Acids",
+  "chapter": "ch10",
+  "objectives": [
+   "Describe the main reactions of amino acids: acid–base reactions, peptide bond formation, and disulfide formation from cysteine.",
+   "Explain what the ninhydrin test detects."
+  ]
+ },
+ "597157": {
+  "title": "10.4: Peptides",
+  "chapter": "ch10",
+  "objectives": [
+   "Explain how a peptide is formed from individual amino acids.",
+   "Explain why the sequence of amino acids in a protein is important."
+  ]
+ },
+ "597158": {
+  "title": "10.5: Proteins",
+  "chapter": "ch10",
+  "objectives": [
+   "Describe the four levels of protein structure.",
+   "Identify the types of attractive interactions that hold proteins in their most stable three-dimensional structure.",
+   "Explain what happens when proteins are denatured.",
+   "Identify how a protein can be denatured."
+  ]
+ },
+ "597159": {
+  "title": "10.6: Primary Structure of Proteins",
+  "chapter": "ch10",
+  "objectives": [
+   "Describe the peptide bond and the disulfide bond and their properties.",
+   "Define the primary structure of a protein, write it from the N-terminus to the C-terminus, and explain why it matters."
+  ]
+ },
+ "597160": {
+  "title": "10.7: Secondary Structure of Proteins",
+  "chapter": "ch10",
+  "objectives": [
+   "Define the secondary structure of proteins and understand the structural features of major secondary structures, including \\(\\alpha\\)-helix, \\(\\beta\\)-pleated sheet, random coil, and triple helix structures."
+  ]
+ },
+ "597161": {
+  "title": "10.8: Tertiary Structure of Proteins",
+  "chapter": "ch10",
+  "objectives": [
+   "Define the tertiary structure of proteins and understand the interactions that form and maintain the tertiary structure."
+  ]
+ },
+ "597162": {
+  "title": "10.9: Quaternary Structure of Proteins",
+  "chapter": "ch10",
+  "objectives": [
+   "Define the quaternary structure of proteins and explain why some proteins need more than one chain."
+  ]
+ },
+ "597163": {
+  "title": "10.10: Protein Misfolding and Denaturation",
+  "chapter": "ch10",
+  "objectives": [
+   "Describe protein misfolding and the diseases associated with it.",
+   "Describe denaturation of proteins and what causes it."
+  ]
+ },
+ "597166": {
+  "title": "11.1: Enzymes",
+  "chapter": "ch11",
+  "objectives": [
+   "Explain the functions of enzymes.",
+   "Explain how enzymes are classified and named."
+  ]
+ },
+ "597167": {
+  "title": "11.2: Enzyme Action",
+  "chapter": "ch11",
+  "objectives": [
+   "To describe the interaction between an enzyme and its substrate."
+  ]
+ },
+ "597168": {
+  "title": "11.3: Enzyme Activity",
+  "chapter": "ch11",
+  "objectives": [
+   "To describe how pH, temperature, and the concentration of an enzyme and its substrate influence enzyme activity."
+  ]
+ },
+ "597169": {
+  "title": "11.4: Enzyme Inhibition",
+  "chapter": "ch11",
+  "objectives": [
+   "Explain what an enzyme inhibitor is.",
+   "Distinguish between reversible and irreversible inhibitors.",
+   "Distinguish among competitive, noncompetitive and irreversible inhibitors."
+  ]
+ },
+ "597170": {
+  "title": "11.5: Enzyme Cofactors and Vitamins",
+  "chapter": "ch11",
+  "objectives": [
+   "To explain why vitamins are necessary in the diet."
+  ]
+ },
+ "597171": {
+  "title": "11.6: Enzyme Regulation: Allosteric Control and Feedback Inhibition",
+  "chapter": "ch11",
+  "objectives": [
+   "Describe how allosteric activators and inhibitors change an enzyme's activity by binding at a site other than the active site.",
+   "Explain how feedback inhibition by the end product controls a multistep pathway."
+  ]
+ },
+ "597175": {
+  "title": "12.1: Nucleotides",
+  "chapter": "ch12",
+  "objectives": [
+   "To identify the different molecules that combine to form nucleotides."
+  ]
+ },
+ "597177": {
+  "title": "12.3: DNA Replication",
+  "chapter": "ch12",
+  "objectives": [
+   "Describe how a new copy of DNA is synthesized.",
+   "Describe how RNA is synthesized from DNA.",
+   "Identify the different types of RNA and the function of each type of RNA."
+  ]
+ },
+ "597178": {
+  "title": "12.4: Ribonucleic Acid (RNA) and Transcription",
+  "chapter": "ch12",
+  "objectives": [
+   "Understand the basic structural features and functions of RNAs involved in protein synthesis, including mRNA, tRNA, and rRNA.",
+   "Understand the transcription process, i.e., synthesis of mRNA from the DNA template, codons on DNA and mRNA, and anticodons on tRNA that specify amino acid to be incorporated in the protein."
+  ]
+ },
+ "597179": {
+  "title": "12.6: Protein Synthesis and the Genetic Code",
+  "chapter": "ch12",
+  "objectives": [
+   "describe the characteristics of the genetic code.",
+   "describe how a protein is synthesized from mRNA."
+  ]
+ },
+ "597180": {
+  "title": "12.7: Mutations and Genetic Diseases",
+  "chapter": "ch12",
+  "objectives": [
+   "To describe the causes of genetic mutations and how they lead to genetic diseases."
+  ]
+ },
+ "597181": {
+  "title": "12.8: Viruses",
+  "chapter": "ch12",
+  "objectives": [
+   "To explain how viruses reproduce in cells."
+  ]
+ },
+ "597182": {
+  "title": "12.9: Genetic Engineering",
+  "chapter": "ch12",
+  "objectives": [
+   "Understand recombinant DNA technology and its applications in biomedical technologies.",
+   "Understand PCR and its applications in genetic testing, fingerprinting, and the Human Genome Project."
+  ]
+ },
+ "597188": {
+  "title": "13.1: Basics of Metabolism",
+  "chapter": "ch13",
+  "objectives": [
+   "Define metabolism, its subclasses: catabolism and anabolism, and stages of food catabolism.",
+   "Understand the structure of a typical cell and mitochondrion, the sites of catabolism.",
+   "Understand the basic structural features and functions of some common compounds involved in the catabolism of food, including ATP/ADP, NAD + /NADH, FAD/FADH 2 pairs.",
+   "Understand the basic structural features of enzymes that are involved in their catalytic activity."
+  ]
+ },
+ "597189": {
+  "title": "13.2: ATP: The Universal Energy Currency",
+  "chapter": "ch13",
+  "objectives": [
+   "To describe the importance of ATP as a source of energy in living organisms."
+  ]
+ },
+ "597191": {
+  "title": "13.3: Digestion (Stage I of Catabolism)",
+  "chapter": "ch13",
+  "objectives": [
+   "To describe how carbohydrates, fats, and proteins are broken down during digestion.",
+   "List the carbohydrate-digesting enzymes in the order food meets them, and say where each one works."
+  ]
+ },
+ "597192": {
+  "title": "13.4: Stage II of Carbohydrate Catabolism",
+  "chapter": "ch13",
+  "objectives": [
+   "Describe the function of glycolysis and identify its major products.",
+   "Describe how the presence or absence of oxygen determines what happens to the pyruvate and the NADH that are produced in glycolysis.",
+   "Determine the amount of ATP produced by the oxidation of glucose in the presence and absence of oxygen."
+  ]
+ },
+ "597193": {
+  "title": "13.5: Glycolysis: The Oxidation of Glucose",
+  "chapter": "ch13",
+  "objectives": [
+   "Understand glycolysis and the essential reactions in this metabolic pathway responsible for glucose oxidation to two pyruvate molecules.",
+   "Count the ATP and NADH made in glycolysis and identify the steps that make them."
+  ]
+ },
+ "597200": {
+  "title": "14.1: Overview of Stage II of Catabolism",
+  "chapter": "ch14",
+  "objectives": [
+   "To describe the role of acetyl-CoA in metabolism."
+  ]
+ },
+ "597201": {
+  "title": "14.2: Stage III of Catabolism",
+  "chapter": "ch14",
+  "objectives": [
+   "Describe the reactions of the citric acid cycle.",
+   "Describe the function of the citric acid cycle and identify the products produced.",
+   "Describe the role of the electron transport chain in energy metabolism.",
+   "Describe the role of oxidative phosphorylation in energy metabolism."
+  ]
+ },
+ "597202": {
+  "title": "14.3: Citric Acid Cycle",
+  "chapter": "ch14",
+  "objectives": [
+   "Understand the citric acid cycle, its reactions, and the yield of energetic molecules."
+  ]
+ },
+ "597203": {
+  "title": "14.4: Oxidative Phosphorylation",
+  "chapter": "ch14",
+  "objectives": [
+   "Describe how electron transport and ATP synthase together carry out oxidative phosphorylation, and name the two mobile electron carriers, coenzyme Q (ubiquinone) and cytochrome c.",
+   "Understand the electron transport process basics, including basic redox reactions and proton pumping in complexes I through IV.",
+   "Understand the ATP synthesis process, accounting for the ATP yield and body heating."
+  ]
+ },
+ "597211": {
+  "title": "15.1: Digestion of Lipids and Lipoprotein Transport",
+  "chapter": "ch15",
+  "objectives": [
+   "Describe how dietary fat is digested and absorbed: emulsification by bile salts, hydrolysis by pancreatic lipase to a monoacylglycerol and two fatty acids, and repackaging into chylomicrons.",
+   "Describe the difference in composition and function between the five classes of lipoproteins."
+  ]
+ },
+ "597207": {
+  "title": "15.3: Fatty Acid Activation and Transport",
+  "chapter": "ch15",
+  "objectives": [
+   "Describe how a fatty acid is activated and carried into the mitochondrion by the carnitine shuttle."
+  ]
+ },
+ "597209": {
+  "title": "15.4: Oxidation of Fatty Acids",
+  "chapter": "ch15",
+  "objectives": [
+   "Understand the catabolism of fatty acids, i.e., \\(\\beta\\)-oxidation of fatty acids, the reactions involved in the process, the number of cycles needed, and the calculation of ATP yield per fatty acid.",
+   "Describe the two steps that turn glycerol into dihydroxyacetone phosphate (obesity and BMI are background; ketone bodies are in Section 15.5)."
+  ]
+ },
+ "597213": {
+  "title": "15.5: Ketone Bodies and Ketoacidosis",
+  "chapter": "ch15",
+  "objectives": [
+   "Describe the structure and function of ketone bodies."
+  ]
+ },
+ "597214": {
+  "title": "15.6: Biosynthesis of Fatty Acids",
+  "chapter": "ch15",
+  "objectives": [
+   "Describe how fatty acids are synthesized and compare to fatty acid break-down."
+  ]
+ },
+ "597215": {
+  "title": "15.7: Digestion of Proteins",
+  "chapter": "ch15",
+  "objectives": [
+   "List the steps of protein digestion."
+  ]
+ },
+ "597208": {
+  "title": "15.8: Removing the Nitrogen: Transamination and Oxidative Deamination",
+  "chapter": "ch15",
+  "objectives": [
+   "To describe how excess amino acids are degraded."
+  ]
+ },
+ "597216": {
+  "title": "15.9: The Urea Cycle",
+  "chapter": "ch15",
+  "objectives": [
+   "Describe the urea cycle reactions."
+  ]
+ },
+ "597210": {
+  "title": "15.10: Fates of the Amino Acid Carbon Skeletons",
+  "chapter": "ch15",
+  "objectives": [
+   "Describe how the carbon skeletons of amino acids enter the citric acid cycle, and classify amino acids as glucogenic or ketogenic (removing the nitrogen is covered in Sections 15.8 and 15.9)."
+  ]
+ },
+ "597217": {
+  "title": "15.11: Biosynthesis of Nonessential Amino Acids",
+  "chapter": "ch15",
+  "objectives": [
+   "Tell essential from nonessential amino acids and explain why some amino acids are conditionally essential.",
+   "Describe how nonessential amino acids are made from metabolic intermediates, mainly by transamination.",
+   "Explain the link between phenylalanine, tyrosine and phenylketonuria (PKU)."
+  ]
+ }
+}

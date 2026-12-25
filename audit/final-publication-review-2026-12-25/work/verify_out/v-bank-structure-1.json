@@ -1,0 +1,235 @@
+{
+ "batch": "v-bank-structure-1",
+ "results": [
+  {
+   "id": "bank-structure-1-F001",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Ran the widget's own molDesc on the stem drawing and worked through 2-methyl-1-butene by hand: both give 5 carbons, longest chain 4, a C=C with 1 and 4 carbons on its two sides, 10 H atoms.",
+   "reason": "A screen-reader user cannot tell the key from one distractor. The fix is widget code or a hand-written description, which is the author's change.",
+   "audio": false
+  },
+  {
+   "id": "bank-structure-1-F002",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Ran molDesc: no letter in the output. Checked the stored data: label a is on the CH2 carbon between the C=C carbon and the CH3, as the proposed text says.",
+   "reason": "The gap is real, but the stem edit also tells a sighted student which kind of carbon it is, which is part of what the question tests. The clean fix is in the widget (speak each label), and about 25 items across the bank need it. The author should choose.",
+   "audio": false
+  },
+  {
+   "id": "bank-structure-1-F003",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Ran molDesc: no letter in the output. Checked the stored data: label a is on the carbon double-bonded to O.",
+   "reason": "The gap is real, but the stem edit also tells a sighted student which kind of carbon it is, which is part of what the question tests. The clean fix is in the widget (speak each label), and about 25 items across the bank need it. The author should choose.",
+   "audio": false
+  },
+  {
+   "id": "bank-structure-1-F004",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Ran molDesc: no letter in the output. Checked the stored data: label a is on one of the two triple-bonded carbons.",
+   "reason": "The gap is real, but the stem edit also tells a sighted student which kind of carbon it is, which is part of what the question tests. The clean fix is in the widget (speak each label), and about 25 items across the bank need it. The author should choose. Here the added words nearly give the answer (a triple-bonded carbon is 180 degrees).",
+   "audio": false
+  },
+  {
+   "id": "bank-structure-1-F005",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Ran molDesc: no letters in the output. Checked the stored data: a is the CH2 next to the CHO carbon and b is the CHO carbon.",
+   "reason": "The gap is real, but the stem edit also tells a sighted student which kind of carbon it is, which is part of what the question tests. The clean fix is in the widget (speak each label), and about 25 items across the bank need it. The author should choose.",
+   "audio": false
+  },
+  {
+   "id": "bank-structure-1-F006",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Ran molDesc: no letters in the output. Checked the stored data: a is the branched CH carbon and b is a triple-bonded carbon.",
+   "reason": "The gap is real, but the stem edit also tells a sighted student which kind of carbon it is, which is part of what the question tests. The clean fix is in the widget (speak each label), and about 25 items across the bank need it. The author should choose.",
+   "audio": false
+  },
+  {
+   "id": "bank-structure-1-F007",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Ran molDesc on the nicotine drawing: it reports '2 × carbon–carbon double bond in the ring' and nothing for the C=N. The stored bonds include a ring C=N.",
+   "reason": "The spoken text leaves out a double bond that the H count depends on. The fix is in the widget code.",
+   "audio": false
+  },
+  {
+   "id": "bank-structure-1-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the stored drawing: every atom is drawn as C or N with no H written. Formula C10H14N2 (checked with RDKit). 10(12.01) + 2(14.01) = 148.12, the zero-H total. The old text occurs once in w.",
+   "reason": "The stock phrase 'H atoms written on O or N' does not fit nicotine, which has no O and no H on N. The new wording says what the 148.12 mistake really is.",
+   "audio": false
+  },
+  {
+   "id": "bank-structure-1-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same drawing check: both N atoms are in rings and neither has an H. The old text occurs once in w and does not overlap the F008 edit.",
+   "reason": "'The ring N that has no H' picks out neither N. The new sentence is correct.",
+   "audio": false
+  },
+  {
+   "id": "bank-structure-1-F010",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the four values of each of the eight items (fb-3B-0581 to 0588): the key is the largest number in all eight.",
+   "reason": "Real test-wise cue. Fixing it means new distractor values and new feedback in several items, which is the author's change.",
+   "audio": false
+  },
+  {
+   "id": "bank-structure-1-F011",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted the unit across the bank: 'g mol⁻¹' appears about 126 times in nine bank files, and 'g/mol' 7 times. The book text uses g/mol. The edit supplied changes only the keyed choice of one item.",
+   "reason": "Do not apply the single edit: the key would be the only choice with a different unit style. Switching the whole bank to g/mol is a bank-wide style decision for the author.",
+   "audio": false
+  },
+  {
+   "id": "bank-structure-1-F012",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 1.5 (about 105 degrees for an ether O), Section 4.3 (close to 109.5) and the answer to Problem 1.29 ('a little less than 109.5'). From my own knowledge the measured C–O–C angle in simple ethers is about 110 to 112 degrees, so the bank clause is true.",
+   "reason": "The book gives two messages and the bank a third. The author should settle what Section 1.5 says about ethers. This line and fb-3B-0228 then follow.",
+   "audio": false
+  },
+  {
+   "id": "bank-structure-1-F013",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the card and the stored data: the nitrogen is drawn as 'NH', so its H is written, not hidden. The old text occurs once in h.",
+   "reason": "The hint calls a written H hidden. One word is removed.",
+   "audio": false
+  },
+  {
+   "id": "bank-structure-1-F014",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same card check. Section 1.5 and the settled conventions use 'trigonal pyramidal'. The old text occurs once in w.",
+   "reason": "Fixes the 'hidden H' wording and uses the book's shape name.",
+   "audio": false
+  },
+  {
+   "id": "bank-structure-1-F015",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same card check. The old text occurs once in x[1].",
+   "reason": "Same 'hidden H' wording. The fix is correct.",
+   "audio": false
+  },
+  {
+   "id": "bank-structure-1-F016",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same card check. The old text occurs once in x[2].",
+   "reason": "Same 'hidden H' wording. The fix is correct.",
+   "audio": false
+  },
+  {
+   "id": "bank-structure-1-F017",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the Section 1.5 table: N in an amine is 'trigonal pyramidal', and the verifier brief lists that term as settled. The old text occurs once in c[0]. The other three choices also carry a shape name in brackets, so the longer key does not stand out.",
+   "reason": "Uses the book's settled shape name in the keyed choice. Note: a choice change alters the item's wording fingerprint, and the ADAPT and game copies need the same edit.",
+   "audio": false
+  },
+  {
+   "id": "bank-structure-1-F018",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the stored drawing: CH3–CH(OH)–CH2–CHO. From the CHO end the OH is on C3. From the CH3 end it is on C2. Nothing puts it on C4, so 'numbers from the wrong end' is the wrong reason for 4-hydroxybutanal. The old text occurs once in x[3].",
+   "reason": "The feedback gives a false reason. I kept the reviewer's first sentence and changed the second: the widget shows this line after a first wrong pick and then lets the student try again, so it should not state 'the –OH is on C3'.",
+   "new": [
+    "Carbon 4 is the CH<sub>3</sub> at the far end, and it has no –OH. Count from the –CHO carbon as C1 to find the carbon that carries the –OH."
+   ],
+   "audio": false
+  },
+  {
+   "id": "bank-structure-1-F019",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read x[1]: 'Count from the –CHO carbon as C1. The –OH is not on the carbon right next to it; one CH2 lies in between.' That is correct for 2-hydroxybutanal.",
+   "reason": "The current line is correct and tells the student what to do. The proposed line also states the answer (C3) before the second try.",
+   "audio": false
+  },
+  {
+   "id": "bank-structure-1-F021",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the explanation: each term is followed at once by what it means ('the two Cl atoms sit on opposite sides', 'both Cl atoms are on the same side'). The chemistry is correct.",
+   "reason": "The explanation is correct and explains the two words as it uses them. Reordering it is a style change.",
+   "audio": false
+  },
+  {
+   "id": "bank-structure-1-F023",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the item: the hint names amide, ether and phenol, and only the keyed choice has all three. Checked the new hint against capsaicin: C=O bonded to N, an OCH3 and an OH on the ring, and a C=C in the chain.",
+   "reason": "The hint gives most of the answer. The new hint asks the questions that lead to each group.",
+   "audio": false
+  },
+  {
+   "id": "bank-structure-1-F026",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 1.3 (page 597056): step 5 is 'Rearrange the electrons of the outer atoms to make multiple bonds'. The old text occurs once in x[1].",
+   "reason": "'Step 5' has no meaning in ADAPT or the game, where the list is not on the page. The new text says what the step is and where it comes from.",
+   "audio": false
+  },
+  {
+   "id": "bank-structure-1-F027",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the item and Section 1.5: the book shows CCl4 as nonpolar with polar C–Cl bonds and CH3Cl as polar. The item's own feedback says 'CCl4 has polar C–Cl bonds'. The old text occurs once in h.",
+   "reason": "The hint's list leaves out Cl, so a student can rule out CCl4 for the wrong reason, against the item's own feedback. Small and correct fix.",
+   "audio": false
+  },
+  {
+   "id": "bank-structure-1-F028",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 4.8 (page 597097): 'name both R groups, arrange them alphabetically', with ethyl methyl ether and methyl propyl ether as examples. The old text occurs once in w.",
+   "reason": "The name breaks the book's own rule. 'Butyl methyl ether' is correct.",
+   "audio": false
+  },
+  {
+   "id": "bank-structure-1-F029",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as F028. The old text occurs once in x[1].",
+   "reason": "Same name in the wrong-answer line.",
+   "audio": false
+  }
+ ],
+ "new_findings": [],
+ "not_checked": []
+}

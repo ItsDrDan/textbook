@@ -1,0 +1,19 @@
+{
+ "packet": "ch04-b",
+ "pages_reviewed": [
+  "597094",
+  "597095",
+  "597096",
+  "597097"
+ ],
+ "images_viewed": 74,
+ "images_total": 74,
+ "assessment_items": 56,
+ "not_reviewed": [
+  "Videos (three YouTube lectures on 4.5 and 4.8) and the read-aloud audio players: not watched or listened to; captions not checked beyond the page's statement that they exist.",
+  "Try It widgets were not played in a browser. 4.5: generator rules read from js/engine.js. 4.7 and 4.8: the 21 embedded bank items were solved from the bank JSON text; three items whose choices are drawn pictures (fb-3B-0640, fb-3B-0599, fb-3B-0600) were not rendered and are marked 'not checkable' (the bank packets cover them with card pictures).",
+  "Lab manual PDF, virtual lab simulation and the tinyurl-style print links (itsdrdan.github.io/textbook/t/...) were not opened."
+ ],
+ "limits": "Outside links opened and checked: NIAAA flush page, Ehlers 2007, three Wikimedia Commons file pages, and press coverage of the 2025 grape crush report. Not opened: USDA report link, SJVAPCD PDF, Zakhari 2006, NIAAA interactions brochure, Pitt and Aubin, Colgate page, Makris et al., ChemistryViews. Wikimedia search was down, so the phenol photo was found through its category page. Print layout, LibreTexts glossary pop-ups and page headers were not tested. Heading levels and box boundaries were read from the raw HTML, not from a screen reader.",
+ "summary": "All four pages (4.5 Reactions of Alcohols, 4.6 Glycols and Glycerol, 4.7 Phenols, 4.8 Ethers) were read in full, all 74 pictures were opened, and all 56 assessment items were solved independently. No Critical or Major findings: every worked example, exercise, practice answer and keyed Try It item I could check is correct, every drawn structure and reaction is chemically right, and all equations balance. 42 findings: 7 Moderate, 35 Minor. Moderate: learning objectives on 4.5, 4.6 and 4.7 do not match what the pages teach and test (Zaitsev, combustion, naming phenols, acidity; 4.6 uses the undefined word 'polyhydric'); 4.8 says an ether dissolves 'about as well as its isomeric alcohol' while 4.3 teaches that the ether is less soluble; the 4.6 nursing box calls propylene glycol safe with no IV-dose caution; the 4.5 nursing box and all of 4.6 have no sources for their toxicology statements. Minor: small science wording (3-pentanol 'only one alkene', ADH credited with both oxidation steps on 4.5 and 4.6, ethanol flame 'invisible' as a benefit, 'ethers do not oxidize', chlorhexidine 'amine-containing'); figure touch-ups (H+ not superscript in Figure 4.5.2, [O] plus dichromate in Figure 4.5.3, flipped molecule in the 4.6 pathway row); alt text (Morton painting mislabeled as the public demonstration, 'cyclobutane' leaks part of an exercise answer, eugenol caption duplicates alt); heading levels that skip from h3 to h5 on 4.5 and 4.8; To Your Health boxes that close too early on 4.6 and 4.8; Figure 4.7.1 credit without file links; two license lines that read as conflicting on 4.6 and 4.7. Third-party pictures (phenol model, phenol photo, two paintings) were checked on Wikimedia Commons and their licenses are as stated. The Valley Connection statistics and health claims on 4.5 are sourced and the three sources I opened support them."
+}

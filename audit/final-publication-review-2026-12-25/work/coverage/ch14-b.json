@@ -1,0 +1,16 @@
+{
+ "packet": "ch14-b",
+ "pages_reviewed": [
+  "597203",
+  "597204"
+ ],
+ "images_viewed": 30,
+ "images_total": 30,
+ "assessment_items": 30,
+ "not_reviewed": [
+  "Embedded Try It question sets (14.4: 22 bank ids; 14.5: 44 bank ids): the questions load in an iframe and are not in the page text; they belong to the question-bank packets.",
+  "The ATP synthase animation (anim.html?a=atp) and the two 'Listen to this section' recordings: iframes, not opened. The print still of the animation was viewed."
+ ],
+ "limits": "Page text was read from the review text and checked against the raw HTML for every quoted string. Two web sources were opened to check claims (Tracking California CO page; CDC CO clinical guidance) and one to find a missing link (CDC physical activity table). The other cited sources were not re-opened. Statements about current cardiac-arrest temperature practice and sprint glycogen use come from the reviewer's own knowledge, not a web check. Rendering on the live site (MathJax, phone layout) was not tested.",
+ "summary": "Both pages are in good shape; no Critical or Major findings. Severity counts: Minor 22, Moderate 4. Every ATP total was recomputed and agrees across text, table, figures, examples, exercises and CONVENTIONS: 2.5 and 1.5, 10 per acetyl CoA, 25 per two pyruvates, 32 and 30 per glucose, 38 and 36 with the old values, 35% efficiency in both sections. The four complex equations balance for H+ and electrons and match their figures and the proton bookkeeping box (10 and 6 H+). All 30 images were viewed; structures (coenzyme Q, DNP, dicumarol, salicylic acid, glucose, pyruvate, lactate, shuttle intermediates) are correct and the alt text is accurate. Moderate items: (1) 14.5 says losing oxygen removes 'nearly 90%' of the yield, but the page's own numbers give 30/32 = 94%; (2) 14.4 sends 4 H+ through ATP synthase in the equation and small figure but about 3 (+1 for transport) in the Figure 14.4.2 caption and bookkeeping box; (3) the carbon monoxide 'Think about it' answer explains the lactate only by Complex IV and leaves out poor O2 delivery; (4) the 14.4 learning objectives use 'Understand' and omit regulation, inhibitors and uncouplers, which the page teaches and tests. Minor items: 'equilibrium' for 'reversible', 'muscle' for 'skeletal muscle' on both pages, F0 versus FO, a 55 versus 56 minute rounding in Example 4, small grammar fixes in the adapted text, table row headers, and a few unsourced clinical statements. The CO Valley Connection statistics and treatment statements were checked against their cited sources and are right."
+}

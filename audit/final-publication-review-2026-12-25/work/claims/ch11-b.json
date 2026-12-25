@@ -1,0 +1,326 @@
+[
+ {
+  "page": "597170",
+  "section": "11.5",
+  "kind": "credit",
+  "text": "Section text adapted from Ball, Hill and Scott, 18.9 Enzyme Cofactors and Vitamins",
+  "source_given": "Adapted from 18.9: Enzyme Cofactors and Vitamins in The Basics of General, Organic, and Biological Chemistry (Ball, Hill and Scott), CC BY-NC-SA 3.0; page licensed CC BY-NC-SA 4.0",
+  "status": "credit complete",
+  "note": "Authors, source link and license all present."
+ },
+ {
+  "page": "597170",
+  "section": "11.5",
+  "kind": "credit",
+  "text": "Figure 11.5.1 (Slide70.png) and the five drawn structure figures",
+  "source_given": "Page-bottom line: Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted",
+  "status": "credit complete",
+  "note": "All look like the author's own drawings and lecture slide."
+ },
+ {
+  "page": "597170",
+  "section": "11.5",
+  "kind": "claim",
+  "text": "Thirteen vitamins are required in the human diet",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (A, D, E, K, C and eight B vitamins). Basic fact; no source needed."
+ },
+ {
+  "page": "597170",
+  "section": "11.5",
+  "kind": "claim",
+  "text": "Water-soluble vitamins are rapidly eliminated, must be constantly replenished and are unlikely to be toxic",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Over-general: B12 is stored for years; B6 and niacin are harmful in large supplement doses. NIH ODS: https://ods.od.nih.gov/factsheets/VitaminB12-Consumer/ ; https://ods.od.nih.gov/factsheets/VitaminB6-HealthProfessional/"
+ },
+ {
+  "page": "597170",
+  "section": "11.5",
+  "kind": "claim",
+  "text": "The fat-soluble vitamins are not coenzymes",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Vitamin K is a coenzyme for vitamin K-dependent carboxylase. NIH ODS: https://ods.od.nih.gov/factsheets/VitaminK-HealthProfessional/"
+ },
+ {
+  "page": "597170",
+  "section": "11.5",
+  "kind": "claim",
+  "text": "Water-soluble vitamin table: coenzyme forms, functions and deficiency diseases (pellagra, glossitis, beriberi and Wernicke, anemia and neuropathy, megaloblastic anemia and neural-tube defects, pernicious anemia, scurvy)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "All nine rows checked against the reviewer's knowledge of the NIH ODS fact sheets (the ODS site blocked direct fetching, HTTP 403). No errors found. A single 'Source: NIH Office of Dietary Supplements fact sheets' line under the tables would support them."
+ },
+ {
+  "page": "597170",
+  "section": "11.5",
+  "kind": "claim",
+  "text": "Fat-soluble vitamin table: active forms, roles, deficiency and excess (A: night blindness / liver damage, birth defects; D: rickets, osteomalacia / high blood calcium; E: rare, nerve problems / bleeding; K: bleeding, newborn injection / rare)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "All four rows consistent with NIH ODS fact sheets as known to the reviewer. No source given on the page."
+ },
+ {
+  "page": "597170",
+  "section": "11.5",
+  "kind": "claim",
+  "text": "IV glucose without thiamine can precipitate Wernicke encephalopathy; thiamine is given first",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard clinical teaching; correct. No source on the page."
+ },
+ {
+  "page": "597170",
+  "section": "11.5",
+  "kind": "claim",
+  "text": "Pernicious anemia, gastric surgery, long-term metformin and a strict vegan diet all lead to B12 deficiency",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "'All lead to' overstates metformin and vegan diet. NIH ODS: metformin 'might reduce' absorption; plant foods have none 'unless they are fortified'. https://ods.od.nih.gov/factsheets/VitaminB12-Consumer/"
+ },
+ {
+  "page": "597170",
+  "section": "11.5",
+  "kind": "claim",
+  "text": "Folate before and during early pregnancy prevents neural-tube defects",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct in direction; 'prevents' should be 'lowers the risk of'. CDC source is cited in the Valley Connection box, not here."
+ },
+ {
+  "page": "597170",
+  "section": "11.5",
+  "kind": "claim",
+  "text": "The United States (almost all California) grows about 73% of the world's almonds; orchards run through Stanislaus, Merced, Madera, Fresno and Kern counties",
+  "source_given": "Almond Board of California, 2025 Almond Almanac, pp. 24 and 29, https://www.almonds.org/sites/default/files/2025-12/Digital-Almanac-2025.pdf",
+  "status": "sourced",
+  "note": "Could not open the PDF (over the fetch size limit), so the 73% figure and page numbers were not confirmed. USDA figures for 2024/25 (1.23 of about 1.64 million tonnes) give about 75%, so 73% is plausible."
+ },
+ {
+  "page": "597170",
+  "section": "11.5",
+  "kind": "claim",
+  "text": "One ounce of almonds has about 7.3 mg vitamin E, about half of the 15 mg adult daily need",
+  "source_given": "Almond Board of California, Vitamin E page, citing NIH 15 mg/day",
+  "status": "sourced",
+  "note": "Adult RDA 15 mg is correct. NIH ODS lists 6.8 mg per ounce for dry roasted almonds; 7.3 mg matches USDA data for raw almonds. Both are 'about half'."
+ },
+ {
+  "page": "597170",
+  "section": "11.5",
+  "kind": "claim",
+  "text": "Vitamin E deficiency is rare and seen with fat malabsorption (Crohn's disease, cystic fibrosis); very high supplement doses can interfere with vitamin K and clotting",
+  "source_given": "NIH ODS Vitamin E fact sheet (consumer), https://ods.od.nih.gov/factsheets/VitaminE-Consumer/ ; University of Kentucky Cooperative Extension FCS3-644",
+  "status": "sourced",
+  "note": "Consistent with the ODS fact sheet."
+ },
+ {
+  "page": "597170",
+  "section": "11.5",
+  "kind": "claim",
+  "text": "CDC: Hispanic/Latina women have a high risk of having a baby with a neural-tube defect",
+  "source_given": "CDC, Improving Folic Acid Intake, https://www.cdc.gov/folic-acid/improving-intake/index.html",
+  "status": "sourced",
+  "note": "Verified by fetching the page 2026-12-25; wording matches. CDC also lists reasons (lower folate intake from fortified foods, among others) that the box omits; see the EQUITY finding."
+ },
+ {
+  "page": "597170",
+  "section": "11.5",
+  "kind": "claim",
+  "text": "In 2016 the FDA allowed folic acid to be added to corn masa flour voluntarily",
+  "source_given": "CDC, Folic Acid: Sources and Recommended Intake, https://www.cdc.gov/folic-acid/about/intake-and-sources.html",
+  "status": "sourced",
+  "note": "Year 2016 is correct (FDA rule, April 2016). The cited CDC page was not fetched; the other CDC page confirms the voluntary allowance without the year."
+ },
+ {
+  "page": "597170",
+  "section": "11.5",
+  "kind": "claim",
+  "text": "Data from 2011–2020 show voluntary fortification had not yet improved folate levels among Hispanic/Latina women",
+  "source_given": "CDC, Improving Folic Acid Intake",
+  "status": "sourced",
+  "note": "Verified 2026-12-25: 'has not yet improved folate status among Hispanic/Latina women'."
+ },
+ {
+  "page": "597170",
+  "section": "11.5",
+  "kind": "claim",
+  "text": "AB 1830, signed September 28, 2024: from January 1, 2026 corn masa flour must contain 0.7 mg folic acid per pound; wet corn masa products may contain 0.4 mg per pound",
+  "source_given": "California Department of Public Health, AB 1830 FAQ",
+  "status": "sourced",
+  "note": "Verified by fetching the CDPH page 2026-12-25: signing date, start date, 0.7 mg 'must' and 0.4 mg 'may' all match."
+ },
+ {
+  "page": "597171",
+  "section": "11.6",
+  "kind": "credit",
+  "text": "Section text adapted from Fundamentals of General, Organic, and Biological Chemistry (LibreTexts), 19.7",
+  "source_given": "Adapted from 19.7 in Fundamentals of General, Organic, and Biological Chemistry (LibreTexts), CC BY-NC-SA 3.0; page licensed CC BY-NC-SA 4.0",
+  "status": "credit complete",
+  "note": "The source is a LibreTexts remix with no named authors on the credit line; source link and license present."
+ },
+ {
+  "page": "597171",
+  "section": "11.6",
+  "kind": "credit",
+  "text": "Figures 11.6.1, 11.6.2 (redrawn) and 11.6.3",
+  "source_given": "Page-bottom line: Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted",
+  "status": "credit complete",
+  "note": "All three are the author's drawings."
+ },
+ {
+  "page": "597171",
+  "section": "11.6",
+  "kind": "claim",
+  "text": "Bacteria make isoleucine from threonine in five enzyme steps; isoleucine inhibits threonine deaminase",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (standard biochemistry)."
+ },
+ {
+  "page": "597171",
+  "section": "11.6",
+  "kind": "claim",
+  "text": "ATCase: CTP slows it; ATP binds 'another regulatory site' and speeds it up",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "ATP and CTP bind the same regulatory site. https://pmc.ncbi.nlm.nih.gov/articles/PMC3428212"
+ },
+ {
+  "page": "597172",
+  "section": "11.7",
+  "kind": "credit",
+  "text": "Whole page",
+  "source_given": "Written by Daniel Kwasniewski, Fresno City College, for CHEM 3B, with AI assistance; reviewed by the author. CC BY 4.0. Captioned figures: Daniel Kwasniewski, CC BY 4.0",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597172",
+  "section": "11.7",
+  "kind": "claim",
+  "text": "Blood glucose between meals is held near 4–5.5 mmol/L (about 70–100 mg/dL)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct: 70 mg/dL = 3.9 mmol/L, 100 mg/dL = 5.6 mmol/L."
+ },
+ {
+  "page": "597172",
+  "section": "11.7",
+  "kind": "claim",
+  "text": "Proinsulin loses the 31-amino-acid C-peptide plus two linking pairs (35 in all)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct: human proinsulin 86 = B 30 + 2 + C 31 + 2 + A 21."
+ },
+ {
+  "page": "597172",
+  "section": "11.7",
+  "kind": "claim",
+  "text": "Lactase declines after childhood in about two-thirds of all people",
+  "source_given": "MedlinePlus Genetics, Lactose intolerance, https://medlineplus.gov/genetics/condition/lactose-intolerance/",
+  "status": "sourced",
+  "note": "Verified 2026-12-25: 'Approximately 65 percent of the human population has a reduced ability to digest lactose after infancy.'"
+ },
+ {
+  "page": "597172",
+  "section": "11.7",
+  "kind": "claim",
+  "text": "Rifampin is a strong inducer of CYP3A",
+  "source_given": "FDA, Drug Development and Drug Interactions: Table of Substrates, Inhibitors and Inducers",
+  "status": "sourced",
+  "note": "Consistent with the FDA table; page not re-fetched."
+ },
+ {
+  "page": "597172",
+  "section": "11.7",
+  "kind": "claim",
+  "text": "St. John's wort can weaken birth control pills, warfarin and some statins such as simvastatin",
+  "source_given": "NCCIH, St. John's Wort, https://www.nccih.nih.gov/health/st-johns-wort",
+  "status": "sourced",
+  "note": "Verified 2026-12-25: all three are on the NCCIH list."
+ },
+ {
+  "page": "597172",
+  "section": "11.7",
+  "kind": "claim",
+  "text": "Grapefruit juice inhibits CYP3A4 in the small intestine, so more simvastatin reaches the blood",
+  "source_given": "FDA, Grapefruit Juice and Some Drugs Don't Mix",
+  "status": "sourced",
+  "note": "Consistent with the FDA consumer update; page not re-fetched."
+ },
+ {
+  "page": "597172",
+  "section": "11.7",
+  "kind": "claim",
+  "text": "Warfarin is monitored with the INR whenever another medication is started or stopped",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard practice; correct."
+ },
+ {
+  "page": "597172",
+  "section": "11.7",
+  "kind": "claim",
+  "text": "Daily heavy drinking induces liver enzymes that metabolize acetaminophen (to a toxic product), many sedatives, and possibly amide local anesthetics; acute intoxication slows drug clearance",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct for acetaminophen and sedatives (CYP2E1 induction); the local anesthetic part is hedged with 'possibly'. No source given."
+ },
+ {
+  "page": "597172",
+  "section": "11.7",
+  "kind": "claim",
+  "text": "Many dental references advise limiting epinephrine-containing anesthetic in patients with poorly controlled diabetes",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "No reference named. See SOURCE finding."
+ },
+ {
+  "page": "597172",
+  "section": "11.7",
+  "kind": "claim",
+  "text": "Smallest effective dose of epinephrine in patients with heart disease",
+  "source_given": "DailyMed, Lidocaine HCl and Epinephrine Injection label",
+  "status": "sourced",
+  "note": "Label link given; not re-fetched."
+ },
+ {
+  "page": "597173",
+  "section": "11.8",
+  "kind": "credit",
+  "text": "Concept map and structure figures",
+  "source_given": "Page-bottom line: Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597173",
+  "section": "11.8",
+  "kind": "claim",
+  "text": "Trypsinogen loses a six-amino-acid piece to become trypsin",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Six is the bovine value; the human activation peptide has eight amino acids."
+ },
+ {
+  "page": "597173",
+  "section": "11.8",
+  "kind": "claim",
+  "text": "Blood markers by tissue: troponin and CK-MB heart; ALT and AST liver; lipase and amylase pancreas; alkaline phosphatase bone and bile ducts",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct and consistent with Section 11.3. Troponin is not an enzyme (11.3 says so; the guide does not)."
+ },
+ {
+  "page": "597173",
+  "section": "11.8",
+  "kind": "claim",
+  "text": "Low-dose doxycycline targets zinc-dependent MMPs in periodontitis; warfarin patients need monitoring before dental procedures",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Consistent with Section 11.4, which cites the ADA for the warfarin statement."
+ }
+]

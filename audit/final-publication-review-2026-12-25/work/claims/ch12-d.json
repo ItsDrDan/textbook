@@ -1,0 +1,182 @@
+[
+ {
+  "page": "597185",
+  "section": "12.11",
+  "kind": "claim",
+  "text": "ADAPT homework set: random 40 of a bank of 58 questions, 100 points, three attempts per question, hint after a wrong answer",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Repo file adapt/README.md agrees on 58 questions and a draw of 40 for Chapter 12. Attempts, points and hints were not checked in live ADAPT."
+ },
+ {
+  "page": "597185",
+  "section": "12.11",
+  "kind": "claim",
+  "text": "Problem 12.53: HIV reverse transcriptase inhibitors fit the viral enzyme much better than any human enzyme, so few effects on the patient's cells",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard pharmacology at this level; 'few effects' is a simplification (some older drugs of this class affect mitochondrial DNA polymerase)."
+ },
+ {
+  "page": "597185",
+  "section": "12.11",
+  "kind": "claim",
+  "text": "Problem 12.56: RNA polymerase does not proofread; RNA viruses mutate fast",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "No source on this page; Section 12.5 gives sources (Pauly, Procario and Lauring) and notes the coronavirus exception."
+ },
+ {
+  "page": "597185",
+  "section": "12.11",
+  "kind": "claim",
+  "text": "Problem 12.57 and Cumulative 12.2: PCR primers and probes are designed with G + C content in mind",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard laboratory practice; accurate."
+ },
+ {
+  "page": "597185",
+  "section": "12.11",
+  "kind": "claim",
+  "text": "Problem 12.58(e): F508del in cystic fibrosis is an in-frame three-base deletion",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Taught in Section 12.7; accurate."
+ },
+ {
+  "page": "597185",
+  "section": "12.11",
+  "kind": "claim",
+  "text": "Problem 12.59: in hemoglobin electrophoresis at pH 8.6, HbS moves more slowly toward the positive electrode than HbA",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate (alkaline hemoglobin electrophoresis); given as a fact in the question stem."
+ },
+ {
+  "page": "597185",
+  "section": "12.11",
+  "kind": "claim",
+  "text": "Problem 12.60: newborn heel-stick screening tests for PKU; PKU is a non-functional phenylalanine hydroxylase",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "No source on this page; Section 12.7 sources it (MedlinePlus Genetics, California Newborn Screening Program)."
+ },
+ {
+  "page": "597185",
+  "section": "12.11",
+  "kind": "claim",
+  "text": "Problem 12.60(b): the most common PKU mutation changes an arginine codon to a tryptophan codon",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate worldwide: Arg408Trp is 22.2% of PAH alleles (Hillert et al. 2020, https://pmc.ncbi.nlm.nih.gov/articles/PMC7413859/). Population dependent; see finding."
+ },
+ {
+  "page": "597185",
+  "section": "12.11",
+  "kind": "claim",
+  "text": "Problem 12.60(c): aspartame is a phenylalanine-containing dipeptide ester and carries a PKU warning",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate (aspartame is Asp-Phe methyl ester; U.S. labels must state that it contains phenylalanine)."
+ },
+ {
+  "page": "597185",
+  "section": "12.11",
+  "kind": "claim",
+  "text": "Problem 12.61: 30 PCR doublings multiply the DNA about a billion-fold; RNA viruses need reverse transcriptase before PCR",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "2^30 = 1.07 x 10^9, checked. RT-PCR is taught in Sections 12.8 and 12.9."
+ },
+ {
+  "page": "597185",
+  "section": "12.11",
+  "kind": "claim",
+  "text": "Problem 12.62: vaccine mRNA is translated in the cytoplasm for a few days, does not enter the nucleus, is not made into DNA, and is broken down by nucleases within days",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "No source on this page; matches Section 12.5. Current and correctly qualified; not personal medical advice."
+ },
+ {
+  "page": "597185",
+  "section": "12.11",
+  "kind": "claim",
+  "text": "Case Set 12.1: elective dental care is rescheduled while a herpes labialis lesion is active",
+  "source_given": "Section 12.8 (link to page 597181)",
+  "status": "sourced",
+  "note": "Section 12.8 says 'During an active lesion, elective treatment is put off, because the virus spreads by contact and aerosol.' Standard dental hygiene practice."
+ },
+ {
+  "page": "597185",
+  "section": "12.11",
+  "kind": "claim",
+  "text": "Case Set 12.2: acyclovir lacks a 3'-OH and ends the growing viral DNA chain",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Matches the 'Molecule in the Clinic' box in Section 12.8; accurate."
+ },
+ {
+  "page": "597185",
+  "section": "12.11",
+  "kind": "claim",
+  "text": "Case Set 12.3: ionizing radiation can break DNA strands and alter bases; ALARA",
+  "source_given": "Section 12.7 (link to page 597180)",
+  "status": "sourced",
+  "note": "Section 12.7 teaches ALARA with dental radiographs."
+ },
+ {
+  "page": "597185",
+  "section": "12.11",
+  "kind": "claim",
+  "text": "Cumulative 12.6(b): tetracycline blocks bacterial ribosomes, binds calcium, and is deposited in forming enamel and dentin, leaving a permanent yellow-brown stain in children",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate, but taught nowhere in the book; see finding."
+ },
+ {
+  "page": "597185",
+  "section": "12.11",
+  "kind": "claim",
+  "text": "Cumulative 12.6(c): PCR is heated to about 95 °C to separate strands, then cooled so primers bind; heat-stable polymerase",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Matches Figure 12.9.2 in Section 12.9."
+ },
+ {
+  "page": "597185",
+  "section": "12.11",
+  "kind": "credit",
+  "text": "Figure in Problem 12.71 answer (met-ser-asp.svg), captioned, author's own",
+  "source_given": "Page-bottom line: 'Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.'",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597185",
+  "section": "12.11",
+  "kind": "credit",
+  "text": "Board-style case set",
+  "source_given": "'Case set by Daniel Kwasniewski, Fresno City College, CC BY 4.0.'",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597185",
+  "section": "12.11",
+  "kind": "credit",
+  "text": "ADAPT question bank",
+  "source_given": "'every question is public in ADAPT under CC BY 4.0 (author Daniel Kwasniewski)'",
+  "status": "credit complete",
+  "note": "License of the live ADAPT items not checked."
+ },
+ {
+  "page": "597242",
+  "section": "12.12",
+  "kind": "credit",
+  "text": "Embedded games (Helix Hustle, Peptide Party, Sticky Molecules, Final Boss), review games and Try It sets",
+  "source_given": "'Games and practice sets by ItsDrDan (Daniel Kwasniewski, Fresno City College): Dr. Dan's Chemistry Study Hub. Game design and chemistry by ItsDrDan; code written with AI assistance and checked by the author.'",
+  "status": "credit complete",
+  "note": "No license is stated for the games on this page (author's own work, hosted off LibreTexts); the three card icons are the author's, decorative, alt=''."
+ }
+]

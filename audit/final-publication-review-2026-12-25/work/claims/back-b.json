@@ -1,0 +1,290 @@
+[
+ {
+  "page": "597271",
+  "section": "Back Matter",
+  "kind": "credit",
+  "text": "The Basics of General, Organic, and Biological Chemistry (source of 84 sections)",
+  "source_given": "Title: The Basics of General, Organic, and Biological Chemistry. Author: David W. Ball, John W. Hill and Rhonda J. Scott (Saylor Foundation edition, on LibreTexts). Source: each row links the LibreTexts section, /Bookshelves/Introductory_Chemistry/The_Basics_of_General_Organic_and_Biological_Chemistry_(Ball_et_al.)/... License: CC BY-NC-SA 3.0, https://creativecommons.org/licenses/by-nc-sa/3.0/ (no edition or version date given)",
+  "status": "credit complete",
+  "note": "All four parts present. License VERIFIED 2026-12-25: all 84 linked LibreTexts pages carry tags license:ccbyncsa, licenseversion:30 and the footer \"shared under a CC BY-NC-SA 3.0 license\"; book home https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/The_Basics_of_General_Organic_and_Biological_Chemistry_(Ball_et_al.) says the same. Author: LibreTexts shows \"Anonymous/Staff\", not the three names; the 2012 archive it cites (https://2012books.lardbucket.org/books/introduction-to-chemistry-general-organic-and-biological/) says the publisher asked for attribution to be removed; Open Textbook Library names the three authors and the Saylor Foundation (https://open.umn.edu/opentextbooks/textbooks/the-basics-of-general-organic-and-biological-chemistry). The LibreTexts copies are not pure Ball text: see findings for 1.3, 1.8 (OpenStax text) and 14.1 (Darik Benson)."
+ },
+ {
+  "page": "597271",
+  "section": "Back Matter",
+  "kind": "credit",
+  "text": "Introduction to Organic and Biochemistry (source of 20 sections)",
+  "source_given": "Title: Introduction to Organic and Biochemistry. Author: Muhammad Arif Malik (LibreTexts). Source: each row links the LibreTexts section, /Bookshelves/Introductory_Chemistry/Introduction_to_Organic_and_Biochemistry_(Malik)/... License: Public domain, linked to https://creativecommons.org/publicdomain/mark/1.0/",
+  "status": "credit complete",
+  "note": "All four parts present. Status VERIFIED 2026-12-25: all 20 linked pages carry tag license:publicdomain, authorname:mmalik and the footer \"shared under a Public Domain license and was authored, remixed, and/or curated by Muhammad Arif Malik\"; book home https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introduction_to_Organic_and_Biochemistry_(Malik) the same. Basis for \"public domain\" = the author's marking on LibreTexts (no CC0 deed is shown there). Malik's pages include third-party Commons images with their own licenses (CC BY-SA on 5.3 and 14.4 sources); the book says it replaced the ShareAlike ones."
+ },
+ {
+  "page": "597271",
+  "section": "Back Matter",
+  "kind": "credit",
+  "text": "Fundamentals of General, Organic, and Biological Chemistry (source of 11 sections)",
+  "source_given": "Title: Fundamentals of General, Organic, and Biological Chemistry. Author: LibreTexts. Source: each row links the LibreTexts section, /Bookshelves/Introductory_Chemistry/Fundamentals_of_General_Organic_and_Biological_Chemistry_(LibreTexts)/... License: CC BY-NC-SA 3.0, https://creativecommons.org/licenses/by-nc-sa/3.0/",
+  "status": "credit incomplete",
+  "note": "Title, source and license present; author is only \"LibreTexts\". License tag VERIFIED 2026-12-25 on all 11 pages (license:ccbyncsa, licenseversion:30; footer \"authored, remixed, and/or curated by LibreTexts\"; one page \"Staff\"). But the pages reuse other works without credit: Ball/Hill/Scott (16.04, 18.04, 24.06, 25.01), OpenStax Chemistry 2e (16.07), CK-12 (17.05, labelled \"CK-12 license\" at its origin), Ahern/Rajagopal/Tan (24.07, part). 19.07, 24.02, 25.04, 25.06 not fully traced. So the upstream NC-SA 3.0 label could not be verified as valid for 17.05."
+ },
+ {
+  "page": "597271",
+  "section": "Back Matter",
+  "kind": "credit",
+  "text": "OpenStax Chemistry 2e (figures in Section 1.8; named on this page only as \"OpenStax\")",
+  "source_given": "On this page: \"third-party images (for example from Wikimedia Commons, OpenStax or IntechOpen)\". On 1.8: \"Figure from Chemistry 2e (Flowers et al., OpenStax), CC BY-NC-SA 4.0\" with link https://openstax.org/books/chemistry-2e/pages/10-1-intermolecular-forces (2 captions); \"Figure from OpenStax, Chemistry 2e, Section 10.1, CC BY-NC-SA 4.0\" (3 captions, no link, no authors)",
+  "status": "credit incomplete",
+  "note": "Not listed as a source work on this page (no title, author, link or license here). License VERIFIED 2026-12-25 at https://openstax.org/books/chemistry-2e/pages/10-1-intermolecular-forces : \"This book uses the Creative Commons Attribution-NonCommercial-ShareAlike License\"; required line \"Access for free at https://openstax.org/books/chemistry-2e/pages/1-introduction\" is absent from the book. (LibreTexts labels the same figures \"CC BY 4.0; OpenStax\", the license the book carried when LibreTexts copied them; either label is compatible with this CC BY-NC-SA 4.0 page.) OpenStax TEXT is also present, uncredited, in 1.3, 1.8 and 7.9, and three more OpenStax figures (1.4.3, 1.4.4, 1.8.7) are credited to Ball."
+ },
+ {
+  "page": "597271",
+  "section": "Back Matter",
+  "kind": "credit",
+  "text": "CK-12 Chemistry text inside Section 7.10 (not named anywhere in the book)",
+  "source_given": "",
+  "status": "credit incomplete",
+  "note": "Found by text comparison, not named by the book. Origin page https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(CK-12)/25%3A_Organic_Chemistry/25.20%3A_Polymerization_-_Condensation_Polymers is \"shared under a CK-12 license\"; terms at https://www.ck12info.org/curriculum-materials-license/ . Not a CC license. Needs a librarian decision."
+ },
+ {
+  "page": "597211",
+  "section": "15.1",
+  "kind": "credit",
+  "text": "IntechOpen chapter used as the data source for the lipoprotein diagram (named on this page as \"IntechOpen\")",
+  "source_given": "Vikram Jairam, Koji Uchida and Vasanthy Narayanaswami, \"Pathophysiology of Lipoprotein Oxidation\", in Lipoproteins: Role in Health and Diseases, IntechOpen, 2012, CC BY 3.0, https://www.intechopen.com/chapters/39567",
+  "status": "credit complete",
+  "note": "VERIFIED 2026-12-25: the chapter page https://www.intechopen.com/chapters/39567 says \"distributed under the terms of the Creative Commons Attribution 3.0 License\"; authors and title match."
+ },
+ {
+  "page": "597271",
+  "section": "Back Matter",
+  "kind": "credit",
+  "text": "Chapter 1 opener photo: Molymods",
+  "source_given": "Title: Molymods. Author: Sonia. Source: https://commons.wikimedia.org/wiki/File:Molymods.jpg. License: CC BY 3.0",
+  "status": "credit complete",
+  "note": "All four parts present; identical to the caption on the chapter page. VERIFIED 2026-12-25 with the Wikimedia Commons API: license \"CC BY 3.0\", artist \"Sonia\"."
+ },
+ {
+  "page": "597271",
+  "section": "Back Matter",
+  "kind": "credit",
+  "text": "Chapter 2 opener photo: Gas stove burner flame",
+  "source_given": "Title: Gas stove burner flame. Author: Lisa Redfern (Lisafern). Source: https://commons.wikimedia.org/wiki/File:Gas_stove_burner_flame.jpg. License: CC0 1.0",
+  "status": "credit complete",
+  "note": "All four parts present; identical to the caption on the chapter page. VERIFIED 2026-12-25 with the Wikimedia Commons API: license \"CC0\", artist \"Lisafern\"."
+ },
+ {
+  "page": "597271",
+  "section": "Back Matter",
+  "kind": "credit",
+  "text": "Chapter 3 opener photo: Meyer Lemon",
+  "source_given": "Title: Meyer Lemon. Author: Debra Roby. Source: https://commons.wikimedia.org/wiki/File:Meyer_Lemon.jpg. License: CC BY 2.0",
+  "status": "credit complete",
+  "note": "All four parts present; identical to the caption on the chapter page. VERIFIED 2026-12-25 with the Wikimedia Commons API: license \"CC BY 2.0\", artist \"Debra Roby\"."
+ },
+ {
+  "page": "597271",
+  "section": "Back Matter",
+  "kind": "credit",
+  "text": "Chapter 4 opener photo: Hand Sanitizer",
+  "source_given": "Title: Hand Sanitizer. Author: ajay_suresh. Source: https://commons.wikimedia.org/wiki/File:Hand_Sanitizer_(50826859471).jpg. License: CC BY 2.0",
+  "status": "credit complete",
+  "note": "All four parts present; identical to the caption on the chapter page. VERIFIED 2026-12-25 with the Wikimedia Commons API: license \"CC BY 2.0\", artist \"ajay_suresh\"."
+ },
+ {
+  "page": "597271",
+  "section": "Back Matter",
+  "kind": "credit",
+  "text": "Chapter 5 opener photo: Cassia bark - (1)",
+  "source_given": "Title: Cassia bark - (1). Author: trophygeek. Source: https://commons.wikimedia.org/wiki/File:Cassia_bark_-_(1).jpg. License: CC BY 2.0",
+  "status": "credit complete",
+  "note": "All four parts present; identical to the caption on the chapter page. VERIFIED 2026-12-25 with the Wikimedia Commons API: license \"CC BY 2.0\", artist \"trophygeek from San Francisco\"."
+ },
+ {
+  "page": "597271",
+  "section": "Back Matter",
+  "kind": "credit",
+  "text": "Chapter 6 opener photo: Oil and Vinegar",
+  "source_given": "Title: Oil and Vinegar. Author: Sheila Sund. Source: https://commons.wikimedia.org/wiki/File:Oil_and_Vinegar_(9890682964).jpg. License: CC BY 2.0",
+  "status": "credit complete",
+  "note": "All four parts present; identical to the caption on the chapter page. VERIFIED 2026-12-25 with the Wikimedia Commons API: license \"CC BY 2.0\", artist \"Sheila Sund from Salem, United States\"."
+ },
+ {
+  "page": "597271",
+  "section": "Back Matter",
+  "kind": "credit",
+  "text": "Chapter 7 opener photo: US Navy 050326-N-0357S-021 (Navy dentist giving an injection, USNS Mercy, 2005)",
+  "source_given": "Title: US Navy 050326-N-0357S-021 (Navy dentist giving an injection, USNS Mercy, 2005). Author: Journalist 1st Class Joshua Smith, U.S. Navy. Source: https://commons.wikimedia.org/wiki/File:US_Navy_050326-N-0357S-021_Cmdr._Mark_Roback,_a_Navy_dentist_from_the_Military_Sealift_Command_(MSC)_hospital_ship_USNS_Mercy_(T-AH_19),_speaking_to_his_patient_through_an_interpreter,_tells_her_that_the_injection_he_is_giving.jpg. License: Public domain (U.S. Navy photo; U.S. federal government work)",
+  "status": "credit complete",
+  "note": "All four parts present; identical to the caption on the chapter page. VERIFIED 2026-12-25 with the Wikimedia Commons API: license \"Public domain\", artist \"U.S. Navy photo by Journalist 1st Class Joshua Smith\"."
+ },
+ {
+  "page": "597271",
+  "section": "Back Matter",
+  "kind": "credit",
+  "text": "Chapter 8 opener photo: Low Blood Sugar - Glucose Monitor",
+  "source_given": "Title: Low Blood Sugar - Glucose Monitor. Author: formulatehealth (Flickr). Source: https://commons.wikimedia.org/wiki/File:Low_Blood_Sugar_-_Glucose_Monitor_-_50191694906.jpg. License: CC BY 2.0",
+  "status": "credit complete",
+  "note": "All four parts present; identical to the caption on the chapter page. VERIFIED 2026-12-25 with the Wikimedia Commons API: license \"CC BY 2.0\", artist \"formulatehealth\"."
+ },
+ {
+  "page": "597271",
+  "section": "Back Matter",
+  "kind": "credit",
+  "text": "Chapter 9 opener photo: Olive oil, tomatoes and basil",
+  "source_given": "Title: Olive oil, tomatoes and basil. Author: congerdesign (Pixabay). Source: https://commons.wikimedia.org/wiki/File:Olive-oil-1412361_1920.jpg. License: CC0 1.0",
+  "status": "credit complete",
+  "note": "All four parts present; identical to the caption on the chapter page. VERIFIED 2026-12-25 with the Wikimedia Commons API: license \"CC0\", artist \"https://pixabay.com/it/users/congerdesign-509903/\"."
+ },
+ {
+  "page": "597271",
+  "section": "Back Matter",
+  "kind": "credit",
+  "text": "Chapter 10 opener photo: Human Oxy-Hemoglobin Protein (PDB 2DN1, rendered in JSmol)",
+  "source_given": "Title: Human Oxy-Hemoglobin Protein (PDB 2DN1, rendered in JSmol). Author: M-Khemist (Wikimedia Commons), rendered from PDB entry 2DN1 (Park et al., 2006). Source: https://commons.wikimedia.org/wiki/File:Human_Oxy-Hemoglobin_Protein.jpg. License: CC0 1.0",
+  "status": "credit complete",
+  "note": "All four parts present; identical to the caption on the chapter page. VERIFIED 2026-12-25 with the Wikimedia Commons API: license \"CC0\", artist \"PDB code 2DN1 1.25 a resolution crystal structures of human haemoglobin in the o\"."
+ },
+ {
+  "page": "597271",
+  "section": "Back Matter",
+  "kind": "credit",
+  "text": "Chapter 11 opener photo: Vitamin supplement pills",
+  "source_given": "Title: Vitamin supplement pills. Author: Raysonho. Source: https://commons.wikimedia.org/wiki/File:VitaminSupplementPills2.jpg. License: CC0 1.0",
+  "status": "credit complete",
+  "note": "All four parts present; identical to the caption on the chapter page. VERIFIED 2026-12-25 with the Wikimedia Commons API: license \"CC0\", artist \"Raysonho @ Open Grid Scheduler / Grid Engine\"."
+ },
+ {
+  "page": "597271",
+  "section": "Back Matter",
+  "kind": "credit",
+  "text": "Chapter 12 opener photo: DNA double helix",
+  "source_given": "Title: DNA double helix. Author: PublicDomainPictures (Pixabay). Source: https://commons.wikimedia.org/wiki/File:Dna-163466.jpg. License: CC0 1.0",
+  "status": "credit complete",
+  "note": "All four parts present; identical to the caption on the chapter page. VERIFIED 2026-12-25 with the Wikimedia Commons API: license \"CC0\", artist \"PublicDomainPictures\"."
+ },
+ {
+  "page": "597271",
+  "section": "Back Matter",
+  "kind": "credit",
+  "text": "Chapter 13 opener photo: Running woman during 21 km",
+  "source_given": "Title: Running woman during 21 km. Author: Peter van der Sluijs. Source: https://commons.wikimedia.org/wiki/File:Running_woman_during_21_km.JPG. License: CC0 1.0",
+  "status": "credit complete",
+  "note": "All four parts present; identical to the caption on the chapter page. VERIFIED 2026-12-25 with the Wikimedia Commons API: license \"CC0\", artist \"Peter van der Sluijs\"."
+ },
+ {
+  "page": "597271",
+  "section": "Back Matter",
+  "kind": "credit",
+  "text": "Chapter 14 opener photo: Human skeletal muscle tissue 2 - TEM",
+  "source_given": "Title: Human skeletal muscle tissue 2 - TEM. Author: Louisa Howard, Dartmouth Electron Microscope Facility. Source: https://commons.wikimedia.org/wiki/File:Human_skeletal_muscle_tissue_2_-_TEM.jpg. License: Public domain (released by the author)",
+  "status": "credit complete",
+  "note": "All four parts present; identical to the caption on the chapter page. VERIFIED 2026-12-25 with the Wikimedia Commons API: license \"Public domain\", artist \"Louisa Howard\"."
+ },
+ {
+  "page": "597271",
+  "section": "Back Matter",
+  "kind": "credit",
+  "text": "Chapter 15 opener photo: Fish Oil Capsules",
+  "source_given": "Title: Fish Oil Capsules. Author: Oddman47. Source: https://commons.wikimedia.org/wiki/File:Fish_Oil_Capsules.jpg. License: CC0 1.0",
+  "status": "credit complete",
+  "note": "All four parts present; identical to the caption on the chapter page. VERIFIED 2026-12-25 with the Wikimedia Commons API: license \"CC0\", artist \"Oddman47\"."
+ },
+ {
+  "page": "597271",
+  "section": "Back Matter",
+  "kind": "credit",
+  "text": "\"Rosa's Story\" illustrations on the 15 chapter pages",
+  "source_given": "Caption on each chapter page: \"Illustration created with ChatGPT (OpenAI); released under CC0\" (https://creativecommons.org/publicdomain/zero/1.0/). Not mentioned on this page.",
+  "status": "credit incomplete",
+  "note": "Not listed under \"Figures and media\". No author or title; CC0 is a reasonable label for AI-made images. Could not verify how the images were made."
+ },
+ {
+  "page": "597271",
+  "section": "Back Matter",
+  "kind": "credit",
+  "text": "Third-party videos: Amoeba Sisters, BioMan Biology, NDSU Virtual Cell Animations, Biotech Review, NHLBI",
+  "source_given": "Named on this page without titles or links; \"credited where they appear ... embedded by link and are not part of the licensed text\"",
+  "status": "credit incomplete",
+  "note": "Creators named; titles and links are on the pages where the videos appear (22 Amoeba Sisters credits found, others present). Embedded YouTube players, not copied, so no license is needed; I did not check each video's own terms."
+ },
+ {
+  "page": "597271",
+  "section": "Back Matter",
+  "kind": "credit",
+  "text": "Try It widgets and study games (itsdrdan.github.io)",
+  "source_given": "\"© ItsDrDan, all rights reserved; reuse by permission only ... not part of the licensed text\"",
+  "status": "credit complete",
+  "note": "The only all-rights-reserved material in the book; it is the author's own and is embedded by link, not adapted. Consistent with About This Book and the repository LICENSE.md."
+ },
+ {
+  "page": "597103",
+  "section": "5.2",
+  "kind": "credit",
+  "text": "Figure 5.2.1 photo of silvered ornaments",
+  "source_given": "\"Source: Photo courtesy of Krebs Glas Lauscha, commons.wikimedia.org/wiki/File:Silvering.jpg.\"",
+  "status": "credit incomplete",
+  "note": "License missing. Commons API 2026-12-25: CC BY 3.0, artist Krebs Glas Lauscha."
+ },
+ {
+  "page": "597160",
+  "section": "10.7",
+  "kind": "credit",
+  "text": "Figure 10.7.1 panels (alpha helix, beta sheet, random coil)",
+  "source_given": "Printed inside the images only: \"Bilou, Public domain, via Wikimedia Commons\"; \"Pou24 at French Wikipedia., CC BY 1.0, via Wikimedia Commons\"; \"Public domain\"",
+  "status": "credit incomplete",
+  "note": "No links; random-coil panel has no creator. Not verified against Commons."
+ },
+ {
+  "page": "597271",
+  "section": "Back Matter",
+  "kind": "claim",
+  "text": "\"All are public-domain, CC0 or CC BY works (no ShareAlike-only images were used ...)\" (chapter-opener photos)",
+  "source_given": "Table of 15 Commons links on this page",
+  "status": "sourced",
+  "note": "VERIFIED: Commons API shows 6 CC BY (2.0 or 3.0), 7 CC0, 2 public domain; none ShareAlike."
+ },
+ {
+  "page": "597271",
+  "section": "Back Matter",
+  "kind": "claim",
+  "text": "\"Each was cropped to a 16:9 banner; no other changes were made.\"",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Not checked against the original files."
+ },
+ {
+  "page": "597271",
+  "section": "Back Matter",
+  "kind": "claim",
+  "text": "Ten sections \"replaced empty placeholder pages in the source book and are entirely original\"",
+  "source_given": "",
+  "status": "sourced",
+  "note": "Consistent with the pages: all 10 carry \"Written by Daniel Kwasniewski ... Licensed CC BY 4.0\", no \"Adapted from\" note, no third-party figure credits, and LibreTexts tag ccby 4.0. I did not test their text for overlap with other books."
+ },
+ {
+  "page": "597271",
+  "section": "Back Matter",
+  "kind": "claim",
+  "text": "\"Each page carries an “Adapted from” note at the end of the adapted text that says whether its text was edited.\"",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "True that all 115 pages carry exactly one note with the right source, link and license. But 7 of the 12 notes that say \"reproduced unchanged\" are wrong (2.2, 4.7, 6.4, 6.8, 7.10, 8.1, 8.4)."
+ },
+ {
+  "page": "597271",
+  "section": "Back Matter",
+  "kind": "claim",
+  "text": "\"Every page was then extended with a “Lecture Connection” block\"",
+  "source_given": "",
+  "status": "sourced",
+  "note": "All 115 listed pages have a Lecture Connection heading."
+ },
+ {
+  "page": "597271",
+  "section": "Back Matter",
+  "kind": "claim",
+  "text": "\"Lecture-slide figures (file names SlideNN): drawn by the author\"; \"Bond Voyage! engine\" drawings; \"Diagram: Daniel Kwasniewski\"",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Authorship statements; cannot be verified from the pages. No conflicting credit seen in captions."
+ }
+]

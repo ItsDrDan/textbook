@@ -1,0 +1,14 @@
+{
+ "packet": "bank-metabolism-3",
+ "questions_total": 70,
+ "questions_solved": 70,
+ "cards_viewed": 0,
+ "cards_total": 0,
+ "not_reviewed": [],
+ "limits": "No card images in this packet (text-only items, no drawn structures). Formulas written in stems (fb-3B-2252, 2307, 2313) were checked by hand. Checked each item against the live text of its section (13.1, 13.3, 13.8, 13.9, 14.3-14.5, 15.1-15.11) and CONVENTIONS.md; did not check how the ADAPT or study-game copies read the fields. The first packet text had [KEYED] on the wrong choice for fb-3B-2100 (packet-tool slip, corrected by the coordinator); re-read the corrected item: keyed choice 0 = 118.5 is correct and the verdict stands.",
+ "summary": "All 70 questions solved before reading the key; all 70 keyed answers are correct and each has one best answer. Every ATP count was redone with the book's values (2.5/1.5/10; 30 vs 32 per glucose; 106 palmitate, 120 stearate; 118.5 oleic; 104.5 palmitoleic; activation 2; Cori 2 - 6 = -4) and agrees. Pathway steps, enzymes, coenzymes, compartments and regulation directions (ADP activates, ATP/NADH inhibit; low ADP slows the chain; uncoupler) agree with standard biochemistry and the section text. No Critical or Major findings. One Moderate: 'the equivalent of 3 ATP' per urea (fb-3B-2314, 2311) uses 'equivalent' differently from the activation items, where one ATP split to AMP is 'the equivalent of 2 ATP' (author's call; conventions record the 3). Minor: near-duplicates and cross-cues inside Try It sets (2306/2373; 2100/2375/2376/2101; carnitine cluster 2102/2308/2374/2309/2043; 2056/2057; 2053/2054/2315; 2047/2252); two section tags (2047 should be 15.5 and is used in the 15.4 set before ketone bodies are named; 2059 should be 15.11); a stray sentence in the 2059 stem; a hint that gives the answer (2060); overlapping distractors (2049); the linoleic acid item (2101) extends the course's one-FADH2-per-C=C rule to a case where real biochemistry differs; small wording and notation fixes (2034, 2037, 2038, 2039, 2254); calculator flag on 2100 but not on the matching 2375. Clinical items (CO, ALT, BUN, ammonia, burns, PKU, DKA, A1C cut-offs) are sound and respectfully worded.",
+ "severity_counts": {
+  "Moderate": 1,
+  "Minor": 19
+ }
+}

@@ -1,0 +1,317 @@
+[
+ {
+  "page": "597045",
+  "section": "7",
+  "kind": "credit",
+  "text": "Chapter photo: U.S. Navy dentist giving an injection (USNS Mercy, 2005)",
+  "source_given": "“US Navy 050326-N-0357S-021 ...” by Journalist 1st Class Joshua Smith, U.S. Navy, via Wikimedia Commons, Public domain (U.S. federal government work)",
+  "status": "credit complete",
+  "note": "Author, source link and status given. Patient and interpreter are identifiable; public-domain military photo."
+ },
+ {
+  "page": "597045",
+  "section": "7",
+  "kind": "credit",
+  "text": "Rosa illustration (rosa-07.jpg)",
+  "source_given": "Illustration created with ChatGPT (OpenAI); released under CC0",
+  "status": "credit complete",
+  "note": "AI-generated image; labelled as such."
+ },
+ {
+  "page": "597045",
+  "section": "7",
+  "kind": "claim",
+  "text": "Lidocaine has an amide group and a 3° amine and is supplied as the hydrochloride; metformin is also sold as a hydrochloride",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct; basic drug facts."
+ },
+ {
+  "page": "597045",
+  "section": "7",
+  "kind": "claim",
+  "text": "Inflamed tissue is more acidic and local anesthetics often work less well there",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct and qualified ('often'); explained with sources in 7.3."
+ },
+ {
+  "page": "597045",
+  "section": "7",
+  "kind": "claim",
+  "text": "In many states, including California, dental hygienists may give local anesthetic injections after additional training",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Believed correct (California Business and Professions Code, dental hygiene scope of practice). A citation would help."
+ },
+ {
+  "page": "597045",
+  "section": "7",
+  "kind": "claim",
+  "text": "Lidocaine and articaine are amides, benzocaine is an ester; benzocaine's aromatic amine is too weak a base, so it is used only topically",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct."
+ },
+ {
+  "page": "597121",
+  "section": "7.1",
+  "kind": "credit",
+  "text": "Section text and its uncaptioned figures (aniline examples, amine functional group)",
+  "source_given": "Adapted from 15.10: Amines - Structures and Names, Ball, Hill and Scott, CC BY-NC-SA 3.0 (linked); page CC BY-NC-SA 4.0",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597121",
+  "section": "7.1",
+  "kind": "credit",
+  "text": "Figures 7.1.2-7.1.4 and solution drawings",
+  "source_given": "Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted",
+  "status": "credit complete",
+  "note": "Author's own."
+ },
+ {
+  "page": "597122",
+  "section": "7.2",
+  "kind": "claim",
+  "text": "Boiling points, molar masses and solubilities in Table 7.2.1 and in the Lecture Connection table",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Values checked against standard reference data; all agree except triethylamine solubility (14 in table; about 7 g/100 g at 25 °C per PubChem). No data source is named for either table."
+ },
+ {
+  "page": "597122",
+  "section": "7.2",
+  "kind": "claim",
+  "text": "Triethylamine solubility 14 g/100 g water at 25 °C",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "PubChem: 68.6 g/L at 25 °C; 112 g/L at 20 °C."
+ },
+ {
+  "page": "597122",
+  "section": "7.2",
+  "kind": "claim",
+  "text": "Putrescine and cadaverine come from decarboxylation of ornithine and lysine and contribute to the smell of rotting fish",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct."
+ },
+ {
+  "page": "597122",
+  "section": "7.2",
+  "kind": "claim",
+  "text": "Aromatic amines are generally quite toxic and absorbed through skin; beta-naphthylamine is a potent carcinogen",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (2-naphthylamine is an IARC Group 1 bladder carcinogen). A citation would help."
+ },
+ {
+  "page": "597122",
+  "section": "7.2",
+  "kind": "claim",
+  "text": "Bacteria in periodontal pockets make putrescine and cadaverine, which contribute to the odor of periodontal disease",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Plausible; the main malodor compounds are volatile sulfur compounds, as Section 4.9 says. Qualification suggested in findings."
+ },
+ {
+  "page": "597122",
+  "section": "7.2",
+  "kind": "credit",
+  "text": "Figure 7.2.1 hydrogen bonding",
+  "source_given": "Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0",
+  "status": "credit complete",
+  "note": "No link in the caption itself; the page credit line links the source."
+ },
+ {
+  "page": "597122",
+  "section": "7.2",
+  "kind": "credit",
+  "text": "Section text and beta-naphthylamine figure",
+  "source_given": "Adapted from 15.11: Physical Properties of Amines, Ball, Hill and Scott, CC BY-NC-SA 3.0 (linked)",
+  "status": "credit complete",
+  "note": "Page also has a second, differently worded credit line at the bottom (see findings)."
+ },
+ {
+  "page": "597123",
+  "section": "7.3",
+  "kind": "claim",
+  "text": "Caffeine: single dose up to about 200 mg considered safe for healthy adults; FDA cites 400 mg a day",
+  "source_given": "EFSA Scientific Opinion on the safety of caffeine, 2015 (https://www.efsa.europa.eu/en/efsajournal/pub/4102); FDA, Spilling the Beans (https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much)",
+  "status": "sourced",
+  "note": "Matches both sources. EFSA link redirects to the Wiley page (bot-blocked but live)."
+ },
+ {
+  "page": "597123",
+  "section": "7.3",
+  "kind": "claim",
+  "text": "Caffeine works mainly by blocking adenosine receptors",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct; standard pharmacology."
+ },
+ {
+  "page": "597123",
+  "section": "7.3",
+  "kind": "claim",
+  "text": "Nicotine lethal dose: long quoted 50-60 mg; current estimates roughly 0.5 to 1 g",
+  "source_given": "B. Mayer, How Much Nicotine Kills a Human?, Archives of Toxicology, 2014 (https://pmc.ncbi.nlm.nih.gov/articles/PMC3880486/)",
+  "status": "sourced",
+  "note": "Matches the paper."
+ },
+ {
+  "page": "597123",
+  "section": "7.3",
+  "kind": "claim",
+  "text": "Nicotine 'probably mimics' acetylcholine",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Dated hedge: nicotine is an established agonist at nicotinic acetylcholine receptors. Fix in findings."
+ },
+ {
+  "page": "597123",
+  "section": "7.3",
+  "kind": "claim",
+  "text": "Young children can be seriously poisoned by liquid nicotine, pouches or gum; nicotine has been used as a contact insecticide",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Both correct. A poison-control or FDA citation would help."
+ },
+ {
+  "page": "597123",
+  "section": "7.3",
+  "kind": "claim",
+  "text": "Cocaine blocks dopamine reuptake; 'After the binge, dopamine is depleted in less than an hour'",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Reuptake block is correct. The 'depleted in less than an hour' statement has no source and is not on the cited NIDA page."
+ },
+ {
+  "page": "597123",
+  "section": "7.3",
+  "kind": "claim",
+  "text": "Smoked cocaine reaches the blood almost as fast as injection; high lasts 5 to 10 minutes",
+  "source_given": "National Institute on Drug Abuse, What Are the Short-Term Effects of Cocaine Use? (https://nida.nih.gov/publications/research-reports/cocaine/what-are-short-term-effects-cocaine-use)",
+  "status": "sourced",
+  "note": "Link now redirects to NIDA 'Cocaine' (https://nida.nih.gov/research-topics/cocaine), which still states both facts. Update link title."
+ },
+ {
+  "page": "597123",
+  "section": "7.3",
+  "kind": "claim",
+  "text": "San Joaquin Valley ammonia: about 325 tons/day total; confined animal facilities about 187; dairy cattle about two-thirds of that; fertilizers about 111",
+  "source_given": "CARB and SJVAPCD, Ammonia: Supplemental Information for EPA in Support of 15 µg/m3 Annual PM2.5 Standard, 2023 (https://ww2.arb.ca.gov/sites/default/files/2023-04/AmmoniaSupplementalInformation.pdf)",
+  "status": "sourced",
+  "note": "Checked in the PDF: 324.9 tpd total, 186.5 tpd CAFs, 111.2 tpd fertilizers, dairy cattle 67.2% of CAF ammonia."
+ },
+ {
+  "page": "597123",
+  "section": "7.3",
+  "kind": "claim",
+  "text": "NO2 reacts with oxidizing species to form HNO3; ammonia is in excess, NOx is the limiting precursor; regulators favor NOx cuts",
+  "source_given": "Same CARB/SJVAPCD 2023 document; U.S. EPA Basic Information about NO2",
+  "status": "sourced",
+  "note": "Checked in the PDF (ammonium nitrate about 40 percent of PM2.5; NOx is the limiting precursor)."
+ },
+ {
+  "page": "597123",
+  "section": "7.3",
+  "kind": "claim",
+  "text": "Ammonium nitrate is about 40% of annual PM2.5 mass and 55-60% on peak days; large in winter",
+  "source_given": "SJVAPCD, Demonstration of NH3 Precursor Contributions to PM2.5 in the San Joaquin Valley, 2019 (https://archive.valleyair.org/Workshops/postings/2019/04-15-19_rules/nh3.pdf)",
+  "status": "sourced",
+  "note": "40% figure confirmed in the CARB document; the 55-60% peak-day figure was not re-checked in the 2019 PDF."
+ },
+ {
+  "page": "597123",
+  "section": "7.3",
+  "kind": "claim",
+  "text": "PM2.5 is about 30 times smaller than a hair; health effects; groups most at risk",
+  "source_given": "U.S. EPA, Particulate Matter (PM) Basics; U.S. EPA, Health and Environmental Effects of Particulate Matter",
+  "status": "sourced",
+  "note": "Matches EPA wording."
+ },
+ {
+  "page": "597123",
+  "section": "7.3",
+  "kind": "claim",
+  "text": "Dental cartridge pH about 3.3-6.8, lowest with a vasoconstrictor",
+  "source_given": "DailyMed labels: Carbocaine (mepivacaine); Citanest Forte Dental (prilocaine with epinephrine)",
+  "status": "sourced",
+  "note": "Consistent with label pH ranges (3.3-5.5 with vasoconstrictor; 4.5-6.8 plain). Labels not re-read line by line."
+ },
+ {
+  "page": "597123",
+  "section": "7.3",
+  "kind": "claim",
+  "text": "Neutral amine form crosses the nerve membrane; anesthesia is slower and weaker in inflamed (acidic) tissue",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard local-anesthetic pharmacology; correct and appropriately worded."
+ },
+ {
+  "page": "597123",
+  "section": "7.3",
+  "kind": "claim",
+  "text": "Chlorhexidine substantivity; amine fluorides (olaflur) as surfactants; cetylpyridinium chloride is a quaternary ammonium salt",
+  "source_given": "Further reading: M. Epple and J. Enax, The Chemistry of Dental Care, ChemistryViews, Part 3 (https://www.chemistryviews.org/details/ezine/11097179/The_Chemistry_of_Dental_Care__Part_3/)",
+  "status": "sourced",
+  "note": "Given as further reading, not as a citation for each statement."
+ },
+ {
+  "page": "597123",
+  "section": "7.3",
+  "kind": "claim",
+  "text": "Benzalkonium chloride is a disinfectant in surgical scrubs, instrument-storage solutions, and some mouthwashes",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Used as a skin antiseptic and preservative; 'surgical scrubs' and 'mouthwashes' are less typical uses (most quaternary mouthwashes use cetylpyridinium chloride). Author may prefer 'antiseptic wipes, hand sanitizers and eye-drop preservative'."
+ },
+ {
+  "page": "597123",
+  "section": "7.3",
+  "kind": "claim",
+  "text": "Most amine drugs are supplied as hydrochloride salts; catecholamines are IV drugs for shock and cardiac arrest; alkaline solutions can precipitate the free amine",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "'Most' should be 'many' (see findings). The rest is correct."
+ },
+ {
+  "page": "597123",
+  "section": "7.3",
+  "kind": "claim",
+  "text": "Diphenhydramine free base is an oily, poorly water-soluble liquid",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct."
+ },
+ {
+  "page": "597123",
+  "section": "7.3",
+  "kind": "credit",
+  "text": "Section text and uncaptioned reaction figures (ammonium.jpg, methylammonium_ion.jpg)",
+  "source_given": "Adapted from 15.12: Amines as Bases, Ball, Hill and Scott, CC BY-NC-SA 3.0 (linked); page CC BY-NC-SA 4.0",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597123",
+  "section": "7.3",
+  "kind": "credit",
+  "text": "Video: Conjugate Acid-Base Pairs Examples Explained",
+  "source_given": "Video by Daniel Kwasniewski on the ItsDrDan YouTube channel",
+  "status": "credit complete",
+  "note": "Page says captions are available with the CC button; not verified in this review."
+ },
+ {
+  "page": "597123",
+  "section": "7.3",
+  "kind": "credit",
+  "text": "Figures 7.3.1, 7.3.2 and example drawings",
+  "source_given": "Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted",
+  "status": "credit complete",
+  "note": "Author's own."
+ }
+]

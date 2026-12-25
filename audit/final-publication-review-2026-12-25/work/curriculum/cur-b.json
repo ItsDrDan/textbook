@@ -1,0 +1,2884 @@
+{
+ "name": "cur-b",
+ "chapters": [
+  "ch06",
+  "ch07",
+  "ch08",
+  "ch09",
+  "ch10"
+ ],
+ "numbering_note": "The COR prints numbers only for Objectives 1 to 6 and SLOs 1 to 5. Content items have no numbers in the COR. This file uses the numbering of the book's Course Outline Alignment page (unit.item, in COR order). Lab items have no numbers, so they are named by their COR heading.",
+ "practice_problems_summary": {
+  "ch06": "6.12 Practice Problems: 72 numbered problems plus a cumulative review. No problem on phosphate esters (6.9), conjugate pairs (6.10), melting point ranking, or amine acid base reactions.",
+  "ch07": "7.13 Practice Problems: 77 numbered problems plus 6 cumulative. No problem on alkaloids (7.9). Polymers only in 7.59c. Problem 7.62 tests skeletal isomers of amines, which no Chapter 7 section teaches (one mention in the Chapter Guide).",
+  "ch08": "8.9 Practice Problems: 81 numbered problems, a board-style case set and 6 cumulative. Physical properties (COR Content 9.3) are assessed only in Cumulative 8.3. No problem on blood glucose unit conversion (Practice 8.3 only).",
+  "ch09": "9.8 Practice Problems: 73 numbered problems, a board-style case set and 6 cumulative. No problem on infant respiratory distress syndrome, multiple sclerosis, osmosis or IV fluid tonicity.",
+  "ch10": "10.12 Practice Problems: 81 numbered problems, a board-style case set and 6 cumulative. No problem on misfolding, amyloid or prions, the ninhydrin test, essential amino acids, or why some proteins need more than one chain."
+ },
+ "sections": [
+  {
+   "page": "597109",
+   "section": "6.1",
+   "title": "Carboxylic Acids: Structures and Names",
+   "objectives": [
+    {
+     "text": "Name carboxylic acids with common names.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Opening text (formic, acetic, propionic, butyric, benzoic acid; Greek letters); Lecture Connection 'Naming carboxylic acids' and the table 'Acids you will meet by their common names'",
+     "practiced": "yes",
+     "practiced_where": "Example 6.1.1 (common and IUPAC names), Example 6.1.2 (structure from a common name); Try It: Naming carboxylic acids; Practice Problems 6.28",
+     "cor_items": [
+      "Objective 1",
+      "Content 7.2"
+     ]
+    },
+    {
+     "text": "Name carboxylic acids according to IUPAC nomenclature.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "IUPAC paragraph before Example 6.1.1; Lecture Connection 'Naming carboxylic acids' and 'Substituents and benzoic acid derivatives'",
+     "practiced": "yes",
+     "practiced_where": "Example 6.1.1, Exercise 6.1.1, Exercise 6.1.2; Try It; Practice Problems 6.1, 6.13 to 6.19, 6.50, 6.67a and b, 6.68a",
+     "cor_items": [
+      "Objective 1",
+      "Content 7.2",
+      "SLO 1"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "The acyl group and the acyl family (acid, ester, amide, acid chloride). Taught in 'The acyl group family' and tested in Practice Problem 6.49. This is COR Content 7.1.",
+    "Drawing a condensed structure from a name (Example 6.1.2, Exercise 6.1.2, Practice Problem 6.68a).",
+    "Naming acids with hydroxy, alkoxy and oxo substituents, dioic acids, and benzoic acid derivatives (taught in 'Substituents and benzoic acid derivatives'; tested in Practice Problems 6.13, 6.17 to 6.19, 6.50, 6.67)."
+   ],
+   "cor_items_covered": [
+    "Content 7.1",
+    "Content 7.2",
+    "Objective 1",
+    "Objective 4"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "The two objectives are only about naming. The acyl group (the one item the COR lists under Structures) and name to structure work have no objective. The hydroxy, alkoxy and oxo prefixes are taught by worked text only; the page has no printed exercise on them, so practice comes from the Try It set and Practice Problems."
+  },
+  {
+   "page": "597110",
+   "section": "6.2",
+   "title": "The Formation of Carboxylic Acids",
+   "objectives": [
+    {
+     "text": "To describe the preparation of carboxylic acids.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Opening text (oxidation of 1° alcohols and aldehydes); Lecture Connection 'The oxidation ladder'",
+     "practiced": "yes",
+     "practiced_where": "Example: The oxidation ladder; Practice 6.2 a to d; Try It: Making carboxylic acids; Practice Problems 6.61a, 6.63, 6.64",
+     "cor_items": [
+      "Objective 3",
+      "Content 4.4",
+      "Content 5.4"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Predicting the oxidation product of a given alcohol, and working backward from an acid to the alcohol it came from (Example, Practice 6.2, Practice Problems 6.63, 6.64). The objective only says 'describe'.",
+    "Naming the two liver enzymes that oxidize ethanol (Practice 6.2 d)."
+   ],
+   "cor_items_covered": [
+    "Content 4.4",
+    "Content 5.4",
+    "Objective 3"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "The COR does not list formation of carboxylic acids under Carboxylic Acids and Esters. This page reviews the oxidation items of the alcohol and aldehyde units, which fits. The objective starts with 'To', unlike most others."
+  },
+  {
+   "page": "597111",
+   "section": "6.3",
+   "title": "Physical Properties of Carboxylic Acids",
+   "objectives": [
+    {
+     "text": "Compare the boiling points of carboxylic acids with alcohols of similar molar mass.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Lecture Connection 'Forces between carboxylic acid molecules' (dimer figure, boiling point trend line)",
+     "practiced": "yes",
+     "practiced_where": "Example: Boiling point ranking; Practice 6.3 a; Try It; Practice Problems 6.2, 6.45, 6.56, 6.69",
+     "cor_items": [
+      "Objective 2",
+      "Content 7.3",
+      "SLO 2"
+     ]
+    },
+    {
+     "text": "Compare the solubilities of carboxylic acids in water with the solubilities of comparable alkanes and alcohols in water.",
+     "verb_measurable": true,
+     "taught": "partly",
+     "taught_where": "Opening text and 'Solubility in water' (acids compared with alcohols, ethers, aldehydes and ketones; five carbon cut-off). Alkanes are not compared for solubility on this page.",
+     "practiced": "partly",
+     "practiced_where": "Practice 6.3 b and Practice Problem 6.46 compare acids with other acids by chain length. No problem compares an acid with an alkane or an alcohol for solubility.",
+     "cor_items": [
+      "Objective 2",
+      "Content 7.3"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Ranking solubility by chain length within the acid family (Practice 6.3 b, Practice Problem 6.46).",
+    "Using a melting point to decide solid or liquid at room temperature (Practice 6.3 c)."
+   ],
+   "cor_items_covered": [
+    "Content 7.3",
+    "Objective 2"
+   ],
+   "depth": "shallower than COR",
+   "depth_note": "The COR asks for ranking by melting point, boiling point and solubility; the page says melting points 'show no regular pattern' and never ranks by melting point.",
+   "prerequisites_assumed": [],
+   "notes": "Boiling point and solubility are well covered. Melting point ranking is the one missing part of COR Content 7.3."
+  },
+  {
+   "page": "597112",
+   "section": "6.4",
+   "title": "Chemical Properties of Carboxylic Acids: Ionization and Neutralization",
+   "objectives": [
+    {
+     "text": "Name the typical reactions that take place with carboxylic acids.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Opening text (ionization, neutralization with NaOH, Na2CO3, NaHCO3); Lecture Connection 'Weak acid, strong neutralization'",
+     "practiced": "yes",
+     "practiced_where": "Example 6.4.1 and Exercise 6.4.1 (ionization equations); Try It: Neutralizing carboxylic acids; Practice Problems 6.3, 6.9, 6.44",
+     "cor_items": [
+      "Objective 3",
+      "Content 7.3",
+      "Content 7.4"
+     ]
+    },
+    {
+     "text": "Describe how carboxylic acids react with basic compounds.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Neutralization equations in the opening text; Lecture Connection; Professor Tip on reversing with HCl",
+     "practiced": "yes",
+     "practiced_where": "Example 6.4.2, Exercise 6.4.2; Try It; Practice Problems 6.3, 6.41 to 6.43, 6.52, 6.58d, 6.60c",
+     "cor_items": [
+      "Objective 3",
+      "Content 7.4",
+      "SLO 2"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Writing balanced ionization and neutralization equations (every example and exercise on the page). The objectives say only 'name' and 'describe'.",
+    "Naming carboxylate salts (taught in the opening text and 'Naming the salt'; tested in the Try It set and Practice Problems 6.10, 6.20 to 6.22).",
+    "Explaining why a carboxylate salt dissolves when the acid does not (section 'Carboxylate salts dissolve in water'; tested in Practice Problems 6.7, 6.54). This is COR Content 7.3 'Solubility of carboxylate salts'."
+   ],
+   "cor_items_covered": [
+    "Content 7.3",
+    "Content 7.4",
+    "Objective 3",
+    "Lab: Carboxylic Acids and Esters"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "Has an In the Lab box for Experiment 6. The page's best assessed skills (write the equation, name the salt, salt solubility) are not in the objectives."
+  },
+  {
+   "page": "597113",
+   "section": "6.5",
+   "title": "Esters: Structures and Names",
+   "objectives": [
+    {
+     "text": "Identify the general structure for an ester.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Opening text (RCOOR′), Figure 6.5.1; Lecture Connection 'Reading and naming an ester'",
+     "practiced": "yes",
+     "practiced_where": "Try It: Esters; Practice Problems 6.49, 6.57a, 6.59a, 6.70a",
+     "cor_items": [
+      "Objective 4",
+      "Content 7.1",
+      "SLO 1"
+     ]
+    },
+    {
+     "text": "Use common names to name esters.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "'Names of Esters' and Table 6.5.1",
+     "practiced": "yes",
+     "practiced_where": "Example 6.5.1, Exercise 6.5.1",
+     "cor_items": [
+      "Objective 1",
+      "Content 7.2"
+     ]
+    },
+    {
+     "text": "Name esters according to the IUPAC system.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "'Names of Esters', Table 6.5.1; Lecture Connection examples (naming from structures, substituents on both halves)",
+     "practiced": "yes",
+     "practiced_where": "Example 6.5.1, Exercise 6.5.1; Try It; Practice Problems 6.4, 6.23 to 6.27, 6.67c and d, 6.72",
+     "cor_items": [
+      "Objective 1",
+      "Content 7.2",
+      "SLO 1"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Drawing an ester from its name (Example 6.5.2, Exercise 6.5.2, Practice Problem 6.68b and c).",
+    "Finding the acid and the alcohol an ester came from (Professor Tip, Valley Connection question, Try It, Practice Problems 6.5, 6.39).",
+    "Classifying pairs of acids and esters as skeletal, positional or functional group isomers (worked example 'Classifying isomers of acids and esters'; tested in Practice Problems 6.65, 6.66)."
+   ],
+   "cor_items_covered": [
+    "Content 7.1",
+    "Content 7.2",
+    "Objective 1",
+    "Objective 4"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "Isomer classification for acids and esters is not a COR item for this unit, but it is tested in the chapter problems and has no objective."
+  },
+  {
+   "page": "597114",
+   "section": "6.6",
+   "title": "Physical Properties of Esters",
+   "objectives": [
+    {
+     "text": "Compare the boiling points of esters with alcohols of similar molar mass.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Opening text; Lecture Connection 'Where esters sit in the ranking' and the bar chart",
+     "practiced": "yes",
+     "practiced_where": "Practice 6.6 a; Practice Problems 6.2, 6.8, 6.45, 6.56, 6.69",
+     "cor_items": [
+      "Objective 2",
+      "Content 7.3",
+      "SLO 2"
+     ]
+    },
+    {
+     "text": "Compare the solubilities of esters in water with the solubilities of comparable alkanes and alcohols in water.",
+     "verb_measurable": true,
+     "taught": "partly",
+     "taught_where": "Lecture Connection 'Solubility' compares esters with aldehydes and ketones, and the Professor Tip compares an ester with its acid. No sentence compares ester solubility with alcohols.",
+     "practiced": "partly",
+     "practiced_where": "Practice 6.6 c (ester against an alkane); Practice Problems 6.54, 6.69 (ester against an acid). No problem compares an ester with an alcohol for solubility.",
+     "cor_items": [
+      "Objective 2",
+      "Content 7.3"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Deciding whether esters can hydrogen bond to each other and to water (Practice 6.6 b; Practice Problems 6.8, 6.69)."
+   ],
+   "cor_items_covered": [
+    "Content 7.3",
+    "Objective 2",
+    "Lab: Carboxylic Acids and Esters"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "Has an In the Lab box for Experiment 6 (ester odors). This page has no Try It set, unlike most sections in the chapter."
+  },
+  {
+   "page": "597115",
+   "section": "6.7",
+   "title": "Preparation of Esters",
+   "objectives": [
+    {
+     "text": "To identify and describe the substances from which most esters are prepared.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Opening text; Lecture Connection 'Fischer esterification: a condensation at equilibrium'",
+     "practiced": "partly",
+     "practiced_where": "No worked example or exercise is printed on this page. Practice is the online Try It: Esterification and Practice Problems 6.5, 6.11, 6.29 to 6.32, 6.39, 6.59b.",
+     "cor_items": [
+      "Objective 3",
+      "Content 7.4"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Predicting, drawing and naming the ester formed from a given acid and alcohol (Professor Tip; Try It; Practice Problems 6.11, 6.29 to 6.32, 6.61b). This is the main assessed skill and COR Objective 3.",
+    "Using Le Chatelier's principle to raise the yield of ester (text after Figure 6.7.1; Practice Problems 6.40, 6.51).",
+    "Lactones and thioesters (section 'Cyclic esters and thioesters'; Practice Problem 6.71).",
+    "Defining a condensation reaction and telling it from a dehydration."
+   ],
+   "cor_items_covered": [
+    "Content 7.4",
+    "Objective 3",
+    "Lab: Carboxylic Acids and Esters",
+    "Lab: Synthesis of an Organic Compound (e.g. aspirin or acetaminophen)"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "This is the only reaction section in the chapter with no printed example or exercise. Its objective is missing from learning_objectives.json although the page has one. Lactones, thioesters and the polyester box go a little past the COR wording but are short."
+  },
+  {
+   "page": "597116",
+   "section": "6.8",
+   "title": "Hydrolysis of Esters",
+   "objectives": [
+    {
+     "text": "Describe the typical reaction that takes place with esters.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Opening text; Lecture Connection 'Same bond, two outcomes' and the comparison table",
+     "practiced": "yes",
+     "practiced_where": "Examples 6.8.1 and 6.8.2; Try It; Practice Problems 6.6, 6.53",
+     "cor_items": [
+      "Objective 3",
+      "Content 7.5"
+     ]
+    },
+    {
+     "text": "Identify the products of an acidic hydrolysis of an ester.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Opening text (acidic hydrolysis); Figure 6.8.1; comparison table",
+     "practiced": "yes",
+     "practiced_where": "Example 6.8.1, Exercise 6.8.1; Molecule in the Clinic: Aspirin; Worked Example (triacetin) part a; Practice Problems 6.12, 6.33 to 6.35, 6.53, 6.57, 6.70b",
+     "cor_items": [
+      "Objective 3",
+      "Content 7.5",
+      "SLO 2"
+     ]
+    },
+    {
+     "text": "Identify the products of a basic hydrolysis of an ester.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Opening text (saponification); Figure 6.8.1 and 6.8.2; comparison table",
+     "practiced": "yes",
+     "practiced_where": "Example 6.8.2, Exercise 6.8.2; Worked Example part b and 'Your turn' (tributyrin); Practice Problems 6.6, 6.36 to 6.38, 6.53, 6.61c, 6.70c",
+     "cor_items": [
+      "Objective 3",
+      "Content 7.5",
+      "SLO 2"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Comparing the two hydrolyses: catalyst or reactant, reversible or not, and the extra acid step to recover the free acid (comparison table; Practice Problem 6.53).",
+    "Saponification of a triester and how soap works (Figure 6.8.2, Worked Example, 'Your turn').",
+    "Writing and naming the products, not only identifying them (all examples and exercises)."
+   ],
+   "cor_items_covered": [
+    "Content 7.5",
+    "Objective 3",
+    "Lab: Carboxylic Acids and Esters"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "Strong match between objectives, teaching and practice. Has an In the Lab box for Experiment 6 (saponification of methyl salicylate)."
+  },
+  {
+   "page": "597117",
+   "section": "6.9",
+   "title": "Esters of Phosphoric Acid",
+   "objectives": [
+    {
+     "text": "Describe phosphate esters.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Opening text (mono, di and triesters); Lecture Connection 'Any acid with an –OH can make an ester'",
+     "practiced": "partly",
+     "practiced_where": "Exercise 6.9.1 (one recall question). No Try It set. Practice Problem 6.62d touches nitroglycerin only.",
+     "cor_items": [
+      "Objective 4"
+     ]
+    },
+    {
+     "text": "Understand why phosphate esters are important in living cells.",
+     "verb_measurable": false,
+     "taught": "yes",
+     "taught_where": "Opening text (ATP, phospholipids, nucleic acids); Lecture Connection",
+     "practiced": "no",
+     "practiced_where": "No exercise on the page and no problem in 6.12 asks about the role of phosphate esters.",
+     "cor_items": []
+    }
+   ],
+   "taught_but_no_objective": [
+    "Recognizing the C–O–P link of a phosphate ester in a structure. The Professor Tip names this as the one thing to know, but no objective says it and nothing on the page tests it."
+   ],
+   "cor_items_covered": [],
+   "depth": "deeper than COR",
+   "depth_note": "Phosphate esters are not listed in the COR unit on Carboxylic Acids and Esters; the page itself says it is a preview and not an exam topic.",
+   "prerequisites_assumed": [],
+   "notes": "The page supports later COR units (phospholipids, nucleic acids, metabolism). The second objective uses 'Understand' and has no practice."
+  },
+  {
+   "page": "597118",
+   "section": "6.10",
+   "title": "Acid-Base Reactions",
+   "objectives": [
+    {
+     "text": "Rank the strengths of organic acids: carboxylic acid > phenol > alcohol.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "'Strength of an acid'; Lecture Connection 'How weak is weak?' and the NaOH and NaHCO3 table",
+     "practiced": "partly",
+     "practiced_where": "No worked example or exercise is printed on this page. Practice is the online Try It: Acidity and carboxylate salts and Practice Problems 6.47, 6.52, 6.55.",
+     "cor_items": [
+      "Content 7.3",
+      "Content 4.3",
+      "Objective 2"
+     ]
+    },
+    {
+     "text": "Write simple acid–base reactions of carboxylic acids and amines.",
+     "verb_measurable": true,
+     "taught": "partly",
+     "taught_where": "'Reactions of organic acids' gives the acid equations. For amines the page gives one general equation and then says the topic 'is covered in Section 7.3'.",
+     "practiced": "partly",
+     "practiced_where": "Carboxylic acids: Practice Problems 6.41 to 6.44, 6.58c, 6.60c. Amines: nothing in Chapter 6.",
+     "cor_items": [
+      "Objective 3",
+      "Content 7.4",
+      "Content 8.5"
+     ]
+    },
+    {
+     "text": "Predict whether an acidic or basic group is ionized at the pH of the body.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "'Ionization of acidic and basic functional groups at physiological pH'; Lecture Connection 'Ionized or not at body pH?' and Figure 6.10.1",
+     "practiced": "partly",
+     "practiced_where": "No printed exercise on the page. Try It set; Practice Problems 6.48, 6.55b, 6.58b.",
+     "cor_items": [
+      "Content 7.3",
+      "Content 11.2"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Conjugate acid–base pairs and the rule that the reaction favors the weaker acid and base (opening sections). Not tested in 6.12.",
+    "The bench tests: which classes react with NaOH and which with NaHCO3 (table; Practice Problems 6.52, 6.55a)."
+   ],
+   "cor_items_covered": [
+    "Content 7.3",
+    "Content 7.4"
+   ],
+   "depth": "deeper than COR",
+   "depth_note": "The COR lists 'Acidity of carboxylic acids: Weak acids'; the page adds conjugate pairs, the direction of equilibrium, and ionization at body pH for acids, amines, amino acids and phosphodiesters.",
+   "prerequisites_assumed": [
+    "Amines as bases and the ammonium ion are used here before Chapter 7 teaches them (the page points ahead to Section 7.3)."
+   ],
+   "notes": "The page has no worked example and no printed exercise. Its objectives are missing from learning_objectives.json although the page has three. The author's no pKa convention is followed."
+  },
+  {
+   "page": "597121",
+   "section": "7.1",
+   "title": "Amines: Structures and Names",
+   "objectives": [
+    {
+     "text": "Identify the general structure for an amine.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Opening text and Figure 7.1.1; Summary",
+     "practiced": "yes",
+     "practiced_where": "Try It: Classify and name amines; Practice Problems 7.10, 7.61",
+     "cor_items": [
+      "Objective 4",
+      "Content 8.1",
+      "SLO 1"
+     ]
+    },
+    {
+     "text": "Identify the functional group for amines.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Summary (amine functional group figure); Lecture Connection",
+     "practiced": "yes",
+     "practiced_where": "Practice Problems 7.10, 7.55a, 7.57a; Cumulative 7.5",
+     "cor_items": [
+      "Objective 4",
+      "Content 8.1"
+     ]
+    },
+    {
+     "text": "Determine the structural feature that classifies amines as primary, secondary, or tertiary.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Opening text; Lecture Connection 'Classifying amines: count the carbons on N' and Figure 7.1.2",
+     "practiced": "yes",
+     "practiced_where": "Examples 7.1.1, 7.1.2, 7.1.4; Exercises 7.1.1, 7.1.2, 7.1.4; Try It; Practice Problems 7.1, 7.10, 7.14 to 7.19; Cumulative 7.4",
+     "cor_items": [
+      "Content 8.1",
+      "Objective 4"
+     ]
+    },
+    {
+     "text": "Use nomenclature systems to name amines.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Opening text (common names, aniline, ammonium ions); Lecture Connection 'IUPAC names: the N- locant' and 'Aniline derivatives'",
+     "practiced": "yes",
+     "practiced_where": "Examples and Exercises 7.1.1, 7.1.3, 7.1.6; Example 1 (substituted aniline); Try It; Practice Problems 7.14 to 7.19, 7.48, 7.63 to 7.65",
+     "cor_items": [
+      "Objective 1",
+      "Content 8.3",
+      "SLO 1"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Drawing an amine from its name (Examples and Exercises 7.1.2, 7.1.4, 7.1.5).",
+    "Naming alkylammonium ions and recognizing a quaternary ammonium ion (Example and Exercise 7.1.6; Practice Problem 7.10).",
+    "Choosing between the -amine suffix and the amino- prefix when a higher priority group is present (Lecture Connection; Practice Problems 7.63, 7.64)."
+   ],
+   "cor_items_covered": [
+    "Content 8.1",
+    "Content 8.3",
+    "Objective 1",
+    "Objective 4"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "The first two objectives say nearly the same thing. 'Use nomenclature systems' does not say which systems; the page teaches common names, IUPAC names with the N- locant, and aniline names (COR Content 8.3 'Including aniline derivatives')."
+  },
+  {
+   "page": "597122",
+   "section": "7.2",
+   "title": "Physical Properties of Amines",
+   "objectives": [
+    {
+     "text": "Explain why the boiling points of primary and secondary amines are higher than those of alkanes or ethers of similar molar mass but are lower than those of alcohols.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Opening text; Lecture Connection 'Shape, polarity, and intermolecular forces' and the boiling point table",
+     "practiced": "partly",
+     "practiced_where": "No worked example or exercise is printed on this page. Practice is the online Try It and Practice Problems 7.42, 7.43, 7.69; Cumulative 7.1.",
+     "cor_items": [
+      "Objective 2",
+      "Content 8.4",
+      "SLO 2"
+     ]
+    },
+    {
+     "text": "Compare the boiling points of tertiary amines with alcohols, alkanes, and ethers of similar molar mass.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Opening text and Table 7.2.1; Key Takeaways; Professor Tips",
+     "practiced": "partly",
+     "practiced_where": "No printed exercise on the page. Try It; Practice Problems 7.2, 7.43, 7.51a, 7.53b.",
+     "cor_items": [
+      "Objective 2",
+      "Content 8.4"
+     ]
+    },
+    {
+     "text": "Compare the solubilities in water of amines of up to about five or six carbon atoms with the solubilities of comparable alkanes and alcohols in water.",
+     "verb_measurable": true,
+     "taught": "partly",
+     "taught_where": "Opening text and Table 7.2.1 give solubility data for amines, an alcohol and an ether; the Lecture Connection gives the five or six carbon limit. No sentence compares amines with alkanes for solubility.",
+     "practiced": "partly",
+     "practiced_where": "Practice Problem 7.51b (1° amine against 3° amine). No problem compares an amine with an alkane or an alcohol for solubility.",
+     "cor_items": [
+      "Objective 2",
+      "Content 8.4"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Shape and polarity at nitrogen: four electron groups, trigonal pyramidal, about 107° (Lecture Connection; Practice Problem 7.76)."
+   ],
+   "cor_items_covered": [
+    "Content 8.4",
+    "Objective 2"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "This page has no worked example and no printed exercise; the Professor Tip gives two exam style questions with the answers in the same paragraph. Its three objectives are missing from learning_objectives.json. A heading says 'Ranking boiling and melting points' but the text only ranks boiling points."
+  },
+  {
+   "page": "597123",
+   "section": "7.3",
+   "title": "Amines as Bases",
+   "objectives": [
+    {
+     "text": "Name the typical reactions that take place with amines.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Opening text (amine with water, amine with strong acid); Lecture Connection 'Writing the reactions'",
+     "practiced": "yes",
+     "practiced_where": "Example 7.3.1, Exercise 7.3.1; Lecture Examples 1 and 2; Valley Connection question; Try It: Amine neutralization; Practice Problems 7.3, 7.4, 7.25 to 7.31, 7.50, 7.75",
+     "cor_items": [
+      "Objective 3",
+      "Content 8.4",
+      "Content 8.5",
+      "SLO 2"
+     ]
+    },
+    {
+     "text": "Describe heterocyclic amines.",
+     "verb_measurable": true,
+     "taught": "partly",
+     "taught_where": "'Heterocyclic Amines' (two paragraphs and three alkaloid structures). The rings themselves are taught in Section 7.8.",
+     "practiced": "no",
+     "practiced_where": "Nothing on this page asks about heterocyclic amines. They are practiced in Section 7.8 and Practice Problems 7.7, 7.49.",
+     "cor_items": [
+      "Content 8.2"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Writing the equation for an amine with water, HCl or a carboxylic acid, and naming the ammonium salt (Lecture Examples 1 and 2; Try It; Practice Problems 7.25 to 7.30).",
+    "Explaining why ammonium salts dissolve and why amine drugs are sold as hydrochlorides (section 'Why drugs are sold as ammonium salts'; Practice Problems 7.13, 7.55c, 7.74). This is COR Content 8.4 'Solubility of ammonium salts'.",
+    "Deciding which nitrogen in a molecule is basic: alkyl amine, aniline type, amide or pyrrole type (Example 3 and 'Your turn'; Practice Problem 7.57d).",
+    "Freeing the amine from its salt with NaOH, and the charged or neutral form at a given pH (Practice Problems 7.31, 7.50, 7.56)."
+   ],
+   "cor_items_covered": [
+    "Content 8.4",
+    "Content 8.5",
+    "Content 8.2",
+    "Objective 3",
+    "Lab: Amines and Amides"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "This is the main reaction page of the chapter, but its objectives are the weakest match: one vague objective for the reactions and one that belongs to Section 7.8. Has an In the Lab box for Experiment 7."
+  },
+  {
+   "page": "597124",
+   "section": "7.4",
+   "title": "Amides: Structures and Names",
+   "objectives": [
+    {
+     "text": "Identify the general structure for an amide.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Opening text; Key Takeaways; Lecture Connection 'Recognizing and classifying amides'",
+     "practiced": "yes",
+     "practiced_where": "In-text practice 'which is not an amide'; Practice Problems 7.10, 7.61",
+     "cor_items": [
+      "Objective 4",
+      "Content 8.1",
+      "SLO 1"
+     ]
+    },
+    {
+     "text": "Identify the functional group for an amide.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Opening text and Key Takeaways",
+     "practiced": "yes",
+     "practiced_where": "Practice Problems 7.54a, 7.57a, 7.59a, 7.60a",
+     "cor_items": [
+      "Objective 4",
+      "Content 8.1"
+     ]
+    },
+    {
+     "text": "Name amides with common names.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Opening text (formamide, acetamide, benzamide); naming table",
+     "practiced": "yes",
+     "practiced_where": "Example 7.4.1, Exercise 7.4.1; 'Check yourself' a to c",
+     "cor_items": [
+      "Objective 1",
+      "Content 8.3"
+     ]
+    },
+    {
+     "text": "Name amides according to the IUPAC system.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Opening text; Lecture Connection 'Naming amides' (N- locant, chain numbers)",
+     "practiced": "yes",
+     "practiced_where": "Example 7.4.1, Exercise 7.4.1; Example 1 (N-ethyl-N-methylbenzamide); 'Check yourself'; Practice Problems 7.6, 7.20 to 7.23, 7.66, 7.67",
+     "cor_items": [
+      "Objective 1",
+      "Content 8.3",
+      "SLO 1"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Classifying amides as 1°, 2° or 3° (opening text, Figure 7.4.1, Example 1, 'Check yourself'; Practice Problems 7.24, 7.47, 7.57b, 7.66). This is COR Content 8.1.",
+    "Amides are not basic and do not form salts with HCl (section 'What the amide group does'; Practice Problems 7.8, 7.57d). This is part of COR Content 8.4 'Basicity of amines and amides'."
+   ],
+   "cor_items_covered": [
+    "Content 8.1",
+    "Content 8.3",
+    "Content 8.4",
+    "Objective 1",
+    "Objective 4"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "The first two objectives repeat each other. Classification of amides and amide basicity are COR items that are taught and tested here with no objective. The page has no Try It set."
+  },
+  {
+   "page": "597125",
+   "section": "7.5",
+   "title": "Physical Properties of Amides",
+   "objectives": [
+    {
+     "text": "Compare the boiling points of amides with alcohols of similar molar mass.",
+     "verb_measurable": true,
+     "taught": "partly",
+     "taught_where": "Key Takeaways states it in one sentence. The Lecture Connection compares amides with amines, esters and alkanes, not with alcohols.",
+     "practiced": "partly",
+     "practiced_where": "Example 1 and Practice 7.5 a rank amides against amines and other amides; Practice Problems 7.53, 7.70. No problem compares an amide with an alcohol.",
+     "cor_items": [
+      "Objective 2",
+      "Content 8.4",
+      "SLO 2"
+     ]
+    },
+    {
+     "text": "Compare the solubilities in water of amides of five or fewer carbon atoms with the solubilities of comparable alkanes and alcohols in water.",
+     "verb_measurable": true,
+     "taught": "partly",
+     "taught_where": "Opening text and the 'Solubility' bullet give the five carbon limit. No comparison with alkanes or alcohols is made.",
+     "practiced": "partly",
+     "practiced_where": "Practice 7.5 c (short amide against long amide); Practice Problem 7.68. No comparison with an alkane or an alcohol.",
+     "cor_items": [
+      "Objective 2",
+      "Content 8.4"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Ranking 1°, 2° and 3° amides by the number of N–H bonds (Lecture Connection; Practice 7.5 a; Practice Problem 7.53).",
+    "Predicting solid or liquid from melting point and hydrogen bonding (Practice 7.5 b; Practice Problem 7.44)."
+   ],
+   "cor_items_covered": [
+    "Content 8.4",
+    "Objective 2"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "The objectives were kept from the source book, but the page now teaches and tests comparisons with amines, esters and alkanes and among amide classes. The page has no Try It set."
+  },
+  {
+   "page": "597126",
+   "section": "7.6",
+   "title": "Formation of Amides",
+   "objectives": [
+    {
+     "text": "To describe the preparation procedure for amides.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Opening text; Lecture Connection 'Amidation: a condensation that needs heat', Figures 7.6.1 and 7.6.2",
+     "practiced": "partly",
+     "practiced_where": "Example 1 is worked, but the page has no printed exercise. Practice is the online Try It: Amidation and Practice Problems 7.5, 7.11, 7.32 to 7.35, 7.71, 7.77; Cumulative 7.3.",
+     "cor_items": [
+      "Objective 3",
+      "Content 8.6"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Predicting, drawing and naming the amide from a given acid and amine (Example 1; Try It; Practice Problems 7.11, 7.32 to 7.35). This is the assessed skill and COR Objective 3.",
+    "Knowing that a 3° amine cannot form an amide and gives only the ammonium salt (Professor Tip; Practice Problems 7.5, 7.71, 7.77).",
+    "Linking the class of amine used to the class of amide formed."
+   ],
+   "cor_items_covered": [
+    "Content 8.6",
+    "Objective 3"
+   ],
+   "depth": "shallower than COR",
+   "depth_note": "The COR lists 'Nucleophilic acyl Substitution' under Preparation of Amides; the page describes 'a substitution at the acyl carbon' but never uses the COR term, in line with the author's no mechanism convention.",
+   "prerequisites_assumed": [],
+   "notes": "The term 'nucleophilic acyl substitution' does not appear anywhere in Chapters 6 or 7. The polyamide part of this page repeats Section 7.10."
+  },
+  {
+   "page": "597127",
+   "section": "7.7",
+   "title": "Chemical Properties of Amides: Hydrolysis",
+   "objectives": [
+    {
+     "text": "To identify the typical reaction that amides undergo.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Opening text; Lecture Connection 'Predicting the products' and both tables",
+     "practiced": "yes",
+     "practiced_where": "Example 7.7.1, Exercise 7.7.1; 'Try it' in the ester and amide box; Try It: Amide hydrolysis in acid and base; Practice Problems 7.9, 7.12, 7.36 to 7.41, 7.52, 7.72",
+     "cor_items": [
+      "Objective 3",
+      "Content 8.7",
+      "SLO 2"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Predicting the products of amide hydrolysis in acid, in base and with an enzyme, including which piece becomes a salt (tables; Professor Tip 'On exams you will always be told acid or base'; Practice Problems 7.12, 7.36 to 7.41, 7.52). This is COR Content 8.7.",
+    "Comparing ester and amide hydrolysis (side by side table; 'Try it'; Practice Problems 7.58, 7.72)."
+   ],
+   "cor_items_covered": [
+    "Content 8.7",
+    "Objective 3",
+    "Lab: Amines and Amides"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "The single objective only asks students to identify that hydrolysis happens. The Professor Tip tells students the exam needs the right salt under acid or base, and no objective says so. Exercise 7.7.1 does not state acid or base. Has an In the Lab box for Experiment 7."
+  },
+  {
+   "page": "597128",
+   "section": "7.8",
+   "title": "Heterocyclic Nitrogen Compounds",
+   "objectives": [
+    {
+     "text": "Define a heterocyclic amine and recognize pyridine, pyrimidine, purine, pyrrole, imidazole, and indole rings.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "'Heterocyclic Amines' list; Lecture Connection 'The six rings to recognize', Figure 7.8.1 and the table",
+     "practiced": "yes",
+     "practiced_where": "'Check yourself' a to d; Practice Problems 7.7, 7.49",
+     "cor_items": [
+      "Content 8.2",
+      "Objective 4",
+      "SLO 3"
+     ]
+    },
+    {
+     "text": "Decide whether a ring nitrogen is basic.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Figure 7.8.1 caption; Professor Tip; Figure 7.8.2 (nicotine)",
+     "practiced": "partly",
+     "practiced_where": "'Check yourself' e (one item). No problem in 7.13 asks whether a ring nitrogen is basic.",
+     "cor_items": [
+      "Content 8.2",
+      "Content 8.4"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [],
+   "cor_items_covered": [
+    "Content 8.2"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [
+    "Aromatic rings that 'share the lone pair' are used to explain why pyrrole is not basic; the idea is stated, not built up."
+   ],
+   "notes": "Objectives match the page well. The page has no Try It set and only one self check question."
+  },
+  {
+   "page": "597129",
+   "section": "7.9",
+   "title": "Amines in Plants: Alkaloids",
+   "objectives": [
+    {
+     "text": "Define an alkaloid and name common examples and their plant sources.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "'Addictive Alkaloids'; Lecture Connection 'Alkaloids: amines made by plants'; Summary",
+     "practiced": "no",
+     "practiced_where": "Practice 7.9 does not ask for a definition, an example or a plant source. No problem in 7.13 is about alkaloids.",
+     "cor_items": [
+      "Content 8.2"
+     ]
+    },
+    {
+     "text": "Use amine basicity to explain how alkaloids are extracted with acid and recovered with base.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Opening equations; second paragraph of the Lecture Connection",
+     "practiced": "yes",
+     "practiced_where": "Practice 7.9 a to c; related Practice Problems 7.31, 7.50",
+     "cor_items": [
+      "Content 8.5",
+      "Objective 3"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [],
+   "cor_items_covered": [
+    "Content 8.5"
+   ],
+   "depth": "deeper than COR",
+   "depth_note": "Alkaloids are not named in the COR; the page applies COR Content 8.5 (acid/base neutralization of amines) to plant amines and opioids.",
+   "prerequisites_assumed": [],
+   "notes": "The first objective is never practiced or assessed. The page has no Try It set."
+  },
+  {
+   "page": "597130",
+   "section": "7.10",
+   "title": "Polyamides and Polyesters",
+   "objectives": [
+    {
+     "text": "Describe how polyamides and polyesters are formed.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "'Polymerization - Condensation Polymers'; Lecture Connection",
+     "practiced": "yes",
+     "practiced_where": "Practice 7.10 c; Try It: Polyesters and polyamides",
+     "cor_items": [
+      "Content 8.9",
+      "Content 2.9"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Telling an ester link from an amide link in a polymer or peptide by finding each C=O (Lecture Connection 'Spotting ester and amide links in macromolecules'; Practice 7.10 a and b; Try It; Practice Problem 7.59). This is the COR item itself: 'Recognizing functional groups in macromolecules (polyesters, polyamides, peptides)'.",
+    "Finding the monomers of a condensation polymer by cutting each link (Professor Tip; Practice 7.10 a and b).",
+    "Explaining why a polyester suture is absorbed and a nylon suture is not (Practice 7.10 d)."
+   ],
+   "cor_items_covered": [
+    "Content 8.9"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "The page teaches and tests exactly what the COR asks (recognizing the links), but the one objective is about formation only."
+  },
+  {
+   "page": "597131",
+   "section": "7.11",
+   "title": "Neurotransmitters",
+   "objectives": [
+    {
+     "text": "Define neurotransmitter and describe how one carries a signal across a synapse and is then removed.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "'What a neurotransmitter is' and Figure 7.11.1",
+     "practiced": "yes",
+     "practiced_where": "Exercises 1 and 8; Practice Problems 7.45, 7.73",
+     "cor_items": [
+      "Content 8.8"
+     ]
+    },
+    {
+     "text": "Identify the functional groups (amine, phenol, ester, carboxylic acid, heterocyclic ring) in acetylcholine, the catecholamines, serotonin, histamine, GABA, glutamate, and glycine.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "'Structural families' and Figures 7.11.2 to 7.11.6; Professor Tip",
+     "practiced": "yes",
+     "practiced_where": "Examples 1 and 2; Exercises 3 to 6; Molecule in the Clinic 'Your turn'; Practice Problems 7.46, 7.55",
+     "cor_items": [
+      "Content 8.8",
+      "Objective 4",
+      "SLO 3"
+     ]
+    },
+    {
+     "text": "Classify the nitrogen in each neurotransmitter as 1°, 2°, 3°, or quaternary.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "'Structural families'; Examples 1 and 2",
+     "practiced": "yes",
+     "practiced_where": "Exercise 2; Molecule in the Clinic 'Your turn'; Practice Problem 7.55a",
+     "cor_items": [
+      "Content 8.8",
+      "Content 8.1"
+     ]
+    },
+    {
+     "text": "Explain, using polarity and charge, why L-DOPA enters the brain while dopamine cannot.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Example 3",
+     "practiced": "yes",
+     "practiced_where": "Exercise 7",
+     "cor_items": [
+      "Content 8.8"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Writing the hydrolysis of acetylcholine and explaining what blocking acetylcholinesterase does (Example 2; Exercises 3 and 8; Valley Connection question)."
+   ],
+   "cor_items_covered": [
+    "Content 8.8"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [
+    "'Decarboxylation' is used in the answer to Exercise 6 (and in Section 7.2) without being defined in this chapter."
+   ],
+   "notes": "Best aligned page in the chapter: four specific objectives, each taught and each tested by its own exercise. Its objectives are missing from learning_objectives.json. The page has no Try It set."
+  },
+  {
+   "page": "597134",
+   "section": "8.1",
+   "title": "Carbohydrates",
+   "objectives": [
+    {
+     "text": "To recognize carbohydrates and classify them as mono-, di-, or polysaccharides.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Opening text (polyhydroxy aldehydes or ketones; mono-, di-, polysaccharide paragraph); Lecture Connection 'What a carbohydrate is, and why we care'",
+     "practiced": "partly",
+     "practiced_where": "Example 8.1.1 and Exercise 8.1.1 practice recognizing a carbohydrate. Nothing on this page practices sorting sugars into mono-, di- and polysaccharides; that is Practice Problem 8.68.",
+     "cor_items": [
+      "Objective 4",
+      "Content 9.1",
+      "SLO 3"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [],
+   "cor_items_covered": [
+    "Objective 4",
+    "Content 9.1"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "Short introduction page. The second half of its objective (mono-, di-, poly-) is practiced only in the chapter problems. No Try It set."
+  },
+  {
+   "page": "597135",
+   "section": "8.2",
+   "title": "Classes of Monosaccharides",
+   "objectives": [
+    {
+     "text": "Classify monosaccharides as aldoses or ketoses and as trioses, tetroses, pentoses, or hexoses.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Opening text; Lecture Connection 'Classify by carbonyl and by carbon count' and the classification table",
+     "practiced": "yes",
+     "practiced_where": "Example 8.2.1, Exercise 8.2.1; Lecture Example 1; Try It; Practice Problems 8.1, 8.14 to 8.20, 8.61a; Cumulative 8.4",
+     "cor_items": [
+      "Content 9.1",
+      "Objective 4",
+      "SLO 3"
+     ]
+    },
+    {
+     "text": "Distinguish between a D sugar and an L sugar.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Text on D- and L-glyceraldehyde and the penultimate carbon; Lecture Connection 'Reading a Fischer projection'",
+     "practiced": "yes",
+     "practiced_where": "Lecture Examples 1 and 2; Try It; Practice Problems 8.11, 8.22, 8.23, 8.56, 8.61b, 8.69",
+     "cor_items": [
+      "Content 9.2"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Sorting pairs of sugars into enantiomers, diastereomers, epimers and functional group isomers (Lecture Connection table and Figure 8.2.3; Examples 1 and 2; Try It; Practice Problems 8.8, 8.55, 8.61d, 8.69, 8.78). All four are named COR items under Content 9.2.",
+    "Reading and drawing Fischer projections, including drawing the enantiomer (Examples 1 and 2; Practice Problem 8.69). 'Fischer Projections' is a COR item under Content 9.2.",
+    "Counting chiral carbons in an open-chain sugar (Professor Tip; Practice Problems 8.11, 8.14 to 8.21).",
+    "Optical activity and the polarimeter (Looking Closer box and the Hands-on Lab)."
+   ],
+   "cor_items_covered": [
+    "Content 9.1",
+    "Content 9.2"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "This page carries most of COR Content 9.2 'Isomerism', but its two objectives name none of it. The polarimeter material goes past the COR, and the Professor Tip says rotation values are not on exams."
+  },
+  {
+   "page": "597136",
+   "section": "8.3",
+   "title": "Important Hexoses",
+   "objectives": [
+    {
+     "text": "To identify the structures of D-glucose, D-galactose, and D-fructose and describe how they differ from each other.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "'Glucose', 'Galactose', 'Fructose'; Lecture Connection 'The three monosaccharides to know', Figure 8.3.3 and the Professor Tip patterns",
+     "practiced": "partly",
+     "practiced_where": "The only printed exercise, Practice 8.3, is a unit conversion. The objective is practiced in the online Try It: Important hexoses and in Practice Problems 8.1, 8.8, 8.62b.",
+     "cor_items": [
+      "Content 9.4",
+      "SLO 3"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Converting blood glucose between mmol/L and mg/dL and classifying a value as hypoglycemia, normal, prediabetes or diabetes (section 'Glucose in the blood'; Professor Tip 'What you must know'; Practice 8.3 a to c).",
+    "Explaining ABO blood types by the last sugar on a cell surface chain (section 'Carbohydrates on cell surfaces'; Practice Problem 8.80)."
+   ],
+   "cor_items_covered": [
+    "Content 9.4"
+   ],
+   "depth": "deeper than COR",
+   "depth_note": "The COR lists only 'Common Monosaccharides: Glucose, galactose, fructose'; the page adds blood glucose ranges with unit conversion, sweeteners and blood types.",
+   "prerequisites_assumed": [],
+   "notes": "The Professor Tip tells students the glucose unit and cut-offs are things they 'must know', and the only printed exercise tests them, but no objective names them."
+  },
+  {
+   "page": "597137",
+   "section": "8.4",
+   "title": "Cyclic Structures of Monosaccharides",
+   "objectives": [
+    {
+     "text": "Define what is meant by anomers and describe how they are formed.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Opening text and Figure 8.4.2; Lecture Connection 'Why the ring forms, and which ring'",
+     "practiced": "yes",
+     "practiced_where": "Example 1; Practice 8.4 c; Try It: Sugar structures; Practice Problems 8.5, 8.24, 8.25, 8.62a, 8.78",
+     "cor_items": [
+      "Content 9.2",
+      "Content 5.4"
+     ]
+    },
+    {
+     "text": "Explain what is meant by mutarotation.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Opening text (third paragraph); Lecture Connection 'Mutarotation'",
+     "practiced": "yes",
+     "practiced_where": "Practice 8.4 a, b and d; Try It: Haworth rings and anomers; Practice Problems 8.26, 8.66b",
+     "cor_items": [
+      "Content 9.2"
+     ]
+    },
+    {
+     "text": "Convert a Fischer projection to a Haworth projection and back, and label the α and β anomers.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Lecture Connection 'Haworth projections and the α/β call' and 'From Fischer to Haworth in three steps, and back' (Figure 8.4.5)",
+     "practiced": "yes",
+     "practiced_where": "Examples 1, 2 and 3; Try It: Haworth rings and anomers; Practice Problems 8.27, 8.28, 8.62, 8.70 to 8.72",
+     "cor_items": [
+      "Content 9.2",
+      "SLO 3"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Naming the ring type, pyranose or furanose (Lecture Connection; Practice Problems 8.29, 8.30)."
+   ],
+   "cor_items_covered": [
+    "Content 9.2",
+    "Lab: Carbohydrates"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "Well aligned page. Figure 8.4.3 uses the one curved arrow the author's conventions allow. Has an In the Lab box for the Types of Carbohydrates workshop."
+  },
+  {
+   "page": "597138",
+   "section": "8.5",
+   "title": "Properties of Monosaccharides",
+   "objectives": [
+    {
+     "text": "To identify the physical and chemical properties of monosaccharides.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Opening text; Lecture Connection 'Physical properties: it is all hydrogen bonding', 'Reducing sugars: oxidation at C1', 'The three kinds of sugar acids', 'Reduction to sugar alcohols'",
+     "practiced": "partly",
+     "practiced_where": "Example 1 is worked, but the page has no printed exercise. Practice is the online Try It: Oxidation, reduction and reducing sugars and Practice Problems 8.2, 8.6, 8.12, 8.31 to 8.42, 8.57, 8.60, 8.74; Cumulative 8.3.",
+     "cor_items": [
+      "Content 9.3",
+      "Content 9.5",
+      "Objective 3",
+      "SLO 4"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Predicting whether a sugar is a reducing sugar from its free hemiacetal (table and Example 1; Practice Problems 8.2, 8.38 to 8.42, 8.60). COR item 'Reducing Sugars'.",
+    "Naming and telling apart aldonic, aldaric and alduronic acids by the carbon oxidized (table, two Professor Tips; Practice Problems 8.12, 8.35 to 8.37, 8.57, 8.74). COR item 'Aldonic, aldaric and alduronic acids'.",
+    "Naming the sugar alcohol formed by reduction (section 'Reduction to sugar alcohols'; Practice Problems 8.6, 8.31 to 8.34). COR item 'Reduction to sugar alcohols'.",
+    "Explaining solubility and high melting point by hydrogen bonding (Lecture Connection; Cumulative 8.3)."
+   ],
+   "cor_items_covered": [
+    "Content 9.3",
+    "Content 9.5",
+    "Objective 3",
+    "Lab: Carbohydrates"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "One broad objective sits over two whole COR items (9.3 and 9.5) and at least three separately tested skills. The Professor Tip says 'Know all four products ... and their name endings'. Has an In the Lab box for Experiment 8."
+  },
+  {
+   "page": "597139",
+   "section": "8.6",
+   "title": "Disaccharides",
+   "objectives": [
+    {
+     "text": "Identify the structures of sucrose, lactose, and maltose.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "'Maltose', 'Lactose', 'Sucrose'; Lecture Connection table and Figures 8.6.2 and 8.6.3",
+     "practiced": "yes",
+     "practiced_where": "Lecture Example 1 (read a disaccharide drawing); Try It: Disaccharides and glycosidic bonds; Practice Problems 8.58, 8.73, 8.77",
+     "cor_items": [
+      "Content 9.6",
+      "SLO 3"
+     ]
+    },
+    {
+     "text": "Identify the monosaccharides that are needed to form sucrose, lactose, and maltose.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Section text and Summary; Lecture Connection table",
+     "practiced": "yes",
+     "practiced_where": "Molecule in the Clinic 'Your turn'; Try It; Practice Problems 8.7, 8.43 to 8.46",
+     "cor_items": [
+      "Content 9.6"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Naming a glycosidic linkage as α or β with its carbon numbers (Example 8.6.1, Exercise 8.6.1, Lecture Example 1; Practice Problems 8.43 to 8.46, 8.73). COR item 'Condensation reactions: glycosidic linkages'.",
+    "Explaining why maltose and lactose are reducing sugars and sucrose is not (two tables; the page calls it 'the single most-tested idea in the chapter'; Practice Problems 8.2, 8.38 to 8.40, 8.58, 8.81; Cumulative 8.2).",
+    "Writing the products of hydrolysis of a disaccharide and naming the enzyme (section 'Building and breaking glycosidic bonds'; Valley Connection question; Practice Problems 8.7, 8.47 to 8.49, 8.54, 8.75). COR item 'Hydrolysis of glycosidic linkages'.",
+    "Classifying a reaction as condensation or hydrolysis (Practice Problem 8.75)."
+   ],
+   "cor_items_covered": [
+    "Content 9.6",
+    "Content 9.5"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "The page itself names the reducing or non-reducing question as the most tested idea, yet no objective covers it, the linkage names, or hydrolysis."
+  },
+  {
+   "page": "597140",
+   "section": "8.7",
+   "title": "Polysaccharides",
+   "objectives": [
+    {
+     "text": "To compare and contrast the structures and uses of starch, glycogen, and cellulose.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "'Starch', 'Glycogen', 'Cellulose'; Lecture Connection 'Four glucose polymers' table and Figures 8.7.4 to 8.7.6",
+     "practiced": "partly",
+     "practiced_where": "No worked example or exercise is printed on this page. Practice is the online Try It: Polysaccharides and Practice Problems 8.3, 8.4, 8.9, 8.13, 8.42, 8.50 to 8.53, 8.59, 8.76.",
+     "cor_items": [
+      "Content 9.6",
+      "SLO 3"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Telling amylose from amylopectin by linkage and branching (text and table; Practice Problems 8.13, 8.76). Both are named in COR Content 9.6.",
+    "Using the iodine test and following starch hydrolysis (text and In the Lab box; Practice Problems 8.10, 8.52)."
+   ],
+   "cor_items_covered": [
+    "Content 9.6",
+    "Lab: Carbohydrates"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "The objective is missing from learning_objectives.json although the page has it. The page has no printed example or exercise. Has an In the Lab box for Experiment 8."
+  },
+  {
+   "page": "597144",
+   "section": "9.1",
+   "title": "Fatty Acids",
+   "objectives": [
+    {
+     "text": "To recognize the structures of common fatty acids and classify them as saturated, monounsaturated, or polyunsaturated.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Opening text and Table 9.1.1; Lecture Connection 'Fatty acids: saturation, packing, and melting point' and the second fatty acid table",
+     "practiced": "yes",
+     "practiced_where": "Example 3 part a; Try It: Fatty acids; Practice Problems 9.14 to 9.21, 9.61, 9.62",
+     "cor_items": [
+      "Content 10.3",
+      "Objective 4",
+      "SLO 3"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Omega numbering and the carbons : double bonds shorthand (Lecture Connection, Example 2, Example 3; Professor Tip says both 'are required in this course'; Practice Problems 9.9, 9.14 to 9.21, 9.54, 9.62; Cumulative 9.5). COR item 'Omega terminology'.",
+    "Telling cis from trans and what each does to the chain (opening figure, Professor Tip, Example 3; Practice Problem 9.62). COR item 'Cis-trans isomers'.",
+    "Ranking fatty acids by melting point and explaining with dispersion forces (Professor Tip 'Two rules', Example 1; Practice Problems 9.1, 9.22, 9.23, 9.54; Cumulative 9.2). COR item 'Melting point'.",
+    "Sorting lipids into hydrolyzable and non-hydrolyzable (section 'The map of the chapter', Figure 9.1.2; Practice Problems 9.4, 9.71). These are the two COR headings 10.2 and 10.3.",
+    "Waxes: recognizing one, drawing it from its acid and alcohol, and writing its hydrolysis products (section 'Waxes', Example 4; Practice Problems 9.49, 9.59, 9.63). COR item 'Waxes'.",
+    "Eicosanoids: prostaglandins, thromboxanes and leukotrienes, their enzymes and how NSAIDs act (To Your Health box; section 'Eicosanoids', Figures 9.1.5 and 9.1.6; Practice Problems 9.10, 9.39, 9.40, 9.51, 9.69). COR item 'Eicosanoids (Prostaglandins, Leukotrienes, Thromboxane)'.",
+    "Labeling the alpha, beta and omega carbons (Example 3; Practice Problems 9.24, 9.62).",
+    "Naming the two essential fatty acids."
+   ],
+   "cor_items_covered": [
+    "Content 10.1",
+    "Content 10.2",
+    "Content 10.3",
+    "Objective 2",
+    "Objective 4"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "Worst objective mismatch in the chapter. One objective covers about a fifth of the page. The page also teaches waxes and eicosanoids, which its title does not suggest. No printed exercise, but four worked examples."
+  },
+  {
+   "page": "597145",
+   "section": "9.2",
+   "title": "Fats and Oils",
+   "objectives": [
+    {
+     "text": "Explain why fats and oils are referred to as triglycerides.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "'Structures of Fats and Oils'; Lecture Connection 'Drawing a triacylglycerol', Figure 9.2.1",
+     "practiced": "yes",
+     "practiced_where": "Hands-on Lab: Build and break fats; Try It: Fatty acids and triacylglycerols; Practice Problems 9.2, 9.31, 9.64; Cumulative 9.1",
+     "cor_items": [
+      "Content 10.3",
+      "SLO 3"
+     ]
+    },
+    {
+     "text": "Explain how the fatty acid composition of the triglycerides determines whether a substance is a fat or oil.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "'Structures of Fats and Oils' and Table 9.2.1; Valley Connection; Lecture Connection bullet 'Fat vs. oil'",
+     "practiced": "yes",
+     "practiced_where": "Valley Connection 'Think about it'; Try It; Practice Problems 9.32, 9.53a, 9.70",
+     "cor_items": [
+      "Content 10.3",
+      "Objective 2",
+      "SLO 4"
+     ]
+    },
+    {
+     "text": "Describe the importance of key reactions of triglycerides, such as hydrolysis, hydrogenation, and oxidation.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "'Chemical Reactions of Fats and Oils'; Lecture Connection 'The three reactions' and 'Oxidation of fats (rancidity)'",
+     "practiced": "partly",
+     "practiced_where": "The page never asks for 'importance'. It asks for products: Figures 9.2.3 to 9.2.5 practice prompts, Examples 1 and 2, Try It: Triacylglycerol reactions; Practice Problems 9.3, 9.8, 9.11, 9.12, 9.25 to 9.30, 9.48, 9.53, 9.65, 9.66, 9.73.",
+     "cor_items": [
+      "Content 10.3",
+      "Objective 3",
+      "SLO 4"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Drawing a triacylglycerol from glycerol and a fatty acid formula (Professor Tip; the Lecture Connection says 'You must be able to draw every one of them'; Practice Problem 9.64).",
+    "Predicting the products of acid hydrolysis, saponification and hydrogenation, with moles of base or H2 (Examples 1 and 2, three figure prompts; Practice Problems 9.11, 9.25 to 9.30, 9.53, 9.65, 9.73). COR Objective 3 skill.",
+    "Explaining how soap cleans: amphipathic ions, micelles, hard water (Looking Closer box; 'Why soap cleans'). COR lab item 'Properties of soaps'.",
+    "Trans fats: how they form and why they act like saturated fats (Practice Problems 9.33, 9.48).",
+    "The bromine test for unsaturation (In the Lab box, Figure 9.2.5)."
+   ],
+   "cor_items_covered": [
+    "Content 10.3",
+    "Objective 2",
+    "Objective 3",
+    "Lab: Lipids"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "The third objective asks students to 'describe the importance' of the reactions. The page and the problems ask them to predict and draw products, which is the COR Objective 3 skill. Saponification is not named in the objective although it is a COR item. No printed exercise box, but two worked examples, three figure prompts, a Hands-on Lab and two Try It sets."
+  },
+  {
+   "page": "597146",
+   "section": "9.3",
+   "title": "Glycerophospholipids",
+   "objectives": [
+    {
+     "text": "Define glycerophospholipids and understand the structural features that allow them to organize into lipid bilayers.",
+     "verb_measurable": false,
+     "taught": "yes",
+     "taught_where": "'What are glycerophospholipids?'; 'Lipid bilayer'; Lecture Connection 'Phospholipids: a charged head on two tails'",
+     "practiced": "yes",
+     "practiced_where": "Example 1 (classify the lipid); Molecule in the Clinic 'Your turn'; Practice Problems 9.5, 9.13, 9.34, 9.45, 9.68; Cumulative 9.3",
+     "cor_items": [
+      "Content 10.4",
+      "Objective 4",
+      "SLO 3"
+     ]
+    },
+    {
+     "text": "Understand the classification of glycerophospholipids and their role in infant respiratory distress syndrome.",
+     "verb_measurable": false,
+     "taught": "yes",
+     "taught_where": "'Classes of glycerophospholipids' and Figure 9.3.2; box 'Infant respiratory distress syndrome (IRDS)'; Clinical Connection: Nursing",
+     "practiced": "partly",
+     "practiced_where": "Classification: Example 1; Practice Problems 9.34, 9.68. The role in infant respiratory distress syndrome is not practiced on the page and no Practice Problem asks about it.",
+     "cor_items": [
+      "Content 10.4"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Telling the four lipid families apart by backbone (table 'Classes of membrane and steroid lipids' and Professor Tip).",
+    "Explaining how lecithin works as an emulsifier (Molecule in the Clinic; Lecture Connection)."
+   ],
+   "cor_items_covered": [
+    "Content 10.4"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "'Define' is measurable but 'understand' is not, and the second objective uses only 'understand'. No Try It and no printed exercise on this page (the joint Try It sits on 9.4). The Professor Tip marks phosphatidylinositol, snake venom and lysophospholipids as background."
+  },
+  {
+   "page": "597147",
+   "section": "9.4",
+   "title": "Sphingolipids",
+   "objectives": [
+    {
+     "text": "Define and understand the structure of sphingolipids, their subclasses, and their role in the nervous system.",
+     "verb_measurable": false,
+     "taught": "yes",
+     "taught_where": "'Sphingolipids and their subclasses', Figures 9.4.1 and 9.4.2; Lecture Connection 'Sphingomyelin and the myelin sheath'",
+     "practiced": "yes",
+     "practiced_where": "Practice 9.4 a to c; Try It: Phospholipids and sphingolipids; Practice Problems 9.10, 9.35, 9.52, 9.60, 9.67, 9.71",
+     "cor_items": [
+      "Content 10.4",
+      "Objective 4",
+      "SLO 3"
+     ]
+    },
+    {
+     "text": "Understand the role of sphingolipids in multiple sclerosis.",
+     "verb_measurable": false,
+     "taught": "yes",
+     "taught_where": "Box 'Multiple sclerosis' and Figure 9.4.3; Lecture Connection",
+     "practiced": "no",
+     "practiced_where": "Practice 9.4 does not ask about multiple sclerosis and no Practice Problem does.",
+     "cor_items": []
+    }
+   ],
+   "taught_but_no_objective": [
+    "Identifying the amide bond that holds the fatty acid, and using it to tell a sphingolipid from a glycerolipid (Professor Tip; Practice 9.4 b; Practice Problems 9.52, 9.60).",
+    "Classifying sphingolipids as hydrolyzable and listing the hydrolysis products (Professor Tip; Practice 9.4; Practice Problems 9.60, 9.71)."
+   ],
+   "cor_items_covered": [
+    "Content 10.4"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "The first objective lists 'subclasses', but the Professor Tip says ceramide and ganglioside will not be asked. The multiple sclerosis objective is never practiced or assessed and is not a COR item."
+  },
+  {
+   "page": "597148",
+   "section": "9.5",
+   "title": "Membranes and Membrane Lipids",
+   "objectives": [
+    {
+     "text": "Identify the distinguishing characteristics of membrane lipids.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Opening text on amphipathic lipids, micelles, monolayers and bilayers; Figure 9.5.4",
+     "practiced": "partly",
+     "practiced_where": "No worked example or exercise is printed on this page. Practice is the online Try It: Membranes and transport and Practice Problems 9.13, 9.45, 9.52; Cumulative 9.3.",
+     "cor_items": [
+      "Content 10.4",
+      "Objective 4"
+     ]
+    },
+    {
+     "text": "Describe membrane components and how they are arranged.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Figure 9.5.3; 'Membrane Proteins'; Lecture Connection 'The bilayer and the fluid-mosaic model'",
+     "practiced": "partly",
+     "practiced_where": "No printed exercise. Online Try It; Practice Problems 9.13, 9.46; Cumulative 9.3.",
+     "cor_items": [
+      "Content 10.4"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Classifying a crossing as diffusion, facilitated transport or active transport and saying whether it needs a protein or ATP (Lecture Connection 'Three ways across', table and Figure 9.5.5; Professor Tip 'On exams, sort membrane transport into the three types'; Practice Problems 9.7, 9.42 to 9.44, 9.50, 9.72). This is the COR item 'Cell membranes: Diffusion, facilitated, and active transports'.",
+    "Osmosis and isotonic, hypotonic and hypertonic IV fluids (paragraph 'Osmosis and IV fluids', Figure 9.5.6). Not assessed in the Practice Problems."
+   ],
+   "cor_items_covered": [
+    "Content 10.4"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "The COR transport item is taught and tested here but has no objective. The page has no printed example or exercise."
+  },
+  {
+   "page": "597149",
+   "section": "9.6",
+   "title": "Steroids",
+   "objectives": [
+    {
+     "text": "To identify the functions of steroids produced in mammals.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "'Cholesterol', 'Steroid Hormones' and Table 9.6.1, 'Bile Salts'; Lecture Connection 'Steroid hormones' table",
+     "practiced": "partly",
+     "practiced_where": "The only printed example is a lipid panel calculation. The objective is practiced in the online Try It: Steroids, vitamins and lipid classes and in Practice Problems 9.6, 9.36 to 9.38, 9.46, 9.47, 9.58, 9.67; Cumulative 9.6.",
+     "cor_items": [
+      "Content 10.2",
+      "Objective 4",
+      "SLO 4"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Recognizing the steroid nucleus and classifying any lipid from its drawing, with hydrolyzable or not and the hydrolysis products (section 'Recognizing a lipid from its structure' and its table; Practice Problems 9.4, 9.10, 9.34 to 9.41, 9.49, 9.68, 9.69).",
+    "Fat-soluble vitamins A, D, E and K: function, deficiency, toxicity and why they are stored (section and table; Practice Problems 9.41, 9.56, 9.58). COR item 'Fat-soluble vitamins'.",
+    "Reading a lipid panel and using LDL = total cholesterol − HDL − triglycerides/5 (Clinical Connection: Nursing, Example 1; Practice Problem 9.55).",
+    "LDL and HDL lipoproteins and their link to heart disease (To Your Health box)."
+   ],
+   "cor_items_covered": [
+    "Content 10.2"
+   ],
+   "depth": "deeper than COR",
+   "depth_note": "The COR lists steroid and vitamin names only; the page adds lipoproteins, lipid panel targets with the LDL formula, statins and vitamin deficiency and toxicity.",
+   "prerequisites_assumed": [],
+   "notes": "One objective about steroid functions sits on a page that also holds the fat-soluble vitamins (a COR item), the lipid recognition table and a lipid panel calculation. Its only worked example tests the calculation, not the objective."
+  },
+  {
+   "page": "597154",
+   "section": "10.1",
+   "title": "Properties of Amino Acids",
+   "objectives": [
+    {
+     "text": "To recognize amino acids and classify them based on the characteristics of their side chains.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "'Classification' and Table 10.1.1; Lecture Connection 'The parts of an amino acid' and 'The 20 amino acids, sorted the way we sort them in lecture'",
+     "practiced": "yes",
+     "practiced_where": "Examples 1 and 2; Try It: Classify the side chain; Practice Problems 10.1, 10.14 to 10.22, 10.55, 10.69, 10.77",
+     "cor_items": [
+      "Content 11.1",
+      "Objective 4",
+      "SLO 3"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Three-letter and one-letter codes (both tables; Professor Tip 'you should know the codes'; Example 1; Practice Problems 10.10, 10.14 to 10.26). COR item 'Abbreviations: 1- and 3-letters'.",
+    "Assigning D or L from a Fischer projection, and why glycine is achiral (section 'Configuration'; Lecture Connection 'Stereochemistry'; Practice Problems 10.9, 10.78; Cumulative 10.2). COR item 'Stereochemistry: D- and L- notation'.",
+    "Drawing an amino acid in strong acid and strong base and giving its net charge at pH 7.4 (Examples 1 and 2 part d). This belongs to Section 10.2.",
+    "Naming the essential amino acids (PVT TIM HALL). Not assessed in the Practice Problems."
+   ],
+   "cor_items_covered": [
+    "Content 11.1",
+    "Objective 4"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [
+    "Example 2 part d asks for the forms at pH 1 and pH 11 before Section 10.2 teaches them"
+   ],
+   "notes": "One objective covers one of the three COR sub-items for this page. Codes and D/L are taught and tested but have no objective. No printed exercise box, but two worked examples and a Try It."
+  },
+  {
+   "page": "597155",
+   "section": "10.2",
+   "title": "Acid-Base Properties of Amino Acids",
+   "objectives": [
+    {
+     "text": "To explain how an amino acid can act as both an acid and a base.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Opening text and figure; Lecture Connection 'The zwitterion'",
+     "practiced": "yes",
+     "practiced_where": "Example 10.2.1, Exercise 10.2.1; Hands-on Lab: Build the zwitterion; Try It; Practice Problems 10.2; Cumulative 10.1",
+     "cor_items": [
+      "Content 11.2",
+      "SLO 4"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Defining the isoelectric point and predicting the sign of the net charge below, at and above the pI (text, Professor Tip, three rules; Lecture Example 1; Practice Problems 10.3, 10.27 to 10.33, 10.56). COR items 'Isoelectric point' and 'Structure above, below, and at pI'.",
+    "Drawing the main form of an amino acid in strong acid, at the pI and in strong base, including acidic and basic side chains (Lecture Examples 1 and 2; Hands-on Lab: pH Dial; Practice Problems 10.34, 10.35, 10.77d).",
+    "Predicting which way an amino acid moves in electrophoresis (section 'Electrophoresis: charge you can see', Example 1; Practice Problems 10.59, 10.65d).",
+    "Explaining why a protein is least soluble at its pI (Practice Problem 10.36)."
+   ],
+   "cor_items_covered": [
+    "Content 11.2"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "The Lecture Connection calls this the 'draw it at three pH values' section, and most problems test that. The one objective does not mention the isoelectric point at all. The page follows the no pKa convention."
+  },
+  {
+   "page": "597156",
+   "section": "10.3",
+   "title": "Reactions of Amino Acids",
+   "objectives": [
+    {
+     "text": "Describe the main reactions of amino acids: acid–base reactions, peptide bond formation, and disulfide formation from cysteine.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Opening list of three reactions; Lecture Connection 'Three reactions, two functional groups'",
+     "practiced": "yes",
+     "practiced_where": "Practice 10.3 a to c; Try It: Reactions of amino acids; Practice Problems 10.42, 10.57, 10.67, 10.75",
+     "cor_items": [
+      "Content 11.2",
+      "Content 11.3",
+      "Objective 3"
+     ]
+    },
+    {
+     "text": "Explain what the ninhydrin test detects.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Opening text; In the Lab box (Experiments 11 and 12)",
+     "practiced": "yes",
+     "practiced_where": "Practice 10.3 d; Try It. No Practice Problem asks about ninhydrin.",
+     "cor_items": [
+      "Lab: Amino Acids and Proteins"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "The biuret test and using it with ninhydrin to tell amino acids from proteins (In the Lab box; Practice 10.3 d; Practice Problem 10.54). COR lab item 'Test to distinguish between amino acids and peptides/proteins'.",
+    "Precipitating casein at its isoelectric point (Valley Connection and its question; In the Lab box; Practice Problem 10.36). COR lab item 'Isolation of protein (e.g. casein from milk)'.",
+    "Thin-layer chromatography and Rf values for identifying an unknown amino acid (In the Lab box). COR lab item 'Identifying an unknown amino acid based on chromatography'."
+   ],
+   "cor_items_covered": [
+    "Lab: Amino Acids and Proteins",
+    "Content 11.3"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "Short bridge page. Objectives match the body text. Its main value for the COR is the In the Lab box, which touches three of the four lab items for this unit."
+  },
+  {
+   "page": "597157",
+   "section": "10.4",
+   "title": "Peptides",
+   "objectives": [
+    {
+     "text": "Explain how a peptide is formed from individual amino acids.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Opening text and figure; Lecture Connection 'Condensation builds it, hydrolysis breaks it', Figures 10.4.2 and 10.4.3",
+     "practiced": "yes",
+     "practiced_where": "Hands-on Lab: Condense and hydrolyze; Try It: Peptides; Practice Problems 10.11, 10.75; Cumulative 10.3",
+     "cor_items": [
+      "Content 11.3",
+      "Content 8.9",
+      "Objective 3"
+     ]
+    },
+    {
+     "text": "Explain why the sequence of amino acids in a protein is important.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Bradykinin and sickle cell hemoglobin paragraphs",
+     "practiced": "partly",
+     "practiced_where": "Not practiced on this page. Assessed in Practice Problems 10.61 and 10.65.",
+     "cor_items": [
+      "Content 11.4"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Naming a peptide with -yl endings and writing it in three-letter and one-letter form (section 'Naming and writing peptides', Example 1; Practice Problems 10.38, 10.60, 10.70, 10.74). COR item 'Naming peptides' and COR Objective 1.",
+    "Drawing a peptide at pH 7.4 from its name and giving its net charge (Professor Tip, Example 1; Practice Problems 10.11, 10.74, 10.81).",
+    "Finding the N-terminus and C-terminus and counting peptide bonds (text; Hands-on Lab; Practice Problems 10.4, 10.37, 10.39).",
+    "Hydrolysis of the peptide bond and its products (Lecture Connection; Hands-on Lab; Practice Problems 10.7, 10.60d, 10.76). COR item 'Hydrolysis of peptide linkage'.",
+    "Telling sequence notation (dashes) from composition notation (commas) and counting possible sequences (Practice Problems 10.13, 10.40, 10.73).",
+    "The size rule: oligopeptide 2 to 20, polypeptide 21 to 40, protein more than 40."
+   ],
+   "cor_items_covered": [
+    "Content 11.3",
+    "Content 8.9",
+    "Objective 1"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "The Lecture Connection states the skills as 'draw a peptide from its name, name it from its structure, and count its peptide bonds'. None of these is an objective, and naming peptides and hydrolysis are named COR items. No printed exercise box."
+  },
+  {
+   "page": "597158",
+   "section": "10.5",
+   "title": "Proteins",
+   "objectives": [
+    {
+     "text": "Describe the four levels of protein structure.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "'Levels of Protein Structure'; Lecture Connection 'The four levels at a glance'",
+     "practiced": "yes",
+     "practiced_where": "Practice 10.5 a and b; Practice Problems 10.5, 10.46 to 10.49",
+     "cor_items": [
+      "Content 11.4",
+      "SLO 3"
+     ]
+    },
+    {
+     "text": "Identify the types of attractive interactions that hold proteins in their most stable three-dimensional structure.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Numbered list of four interactions and Figure 10.5.5; Professor Tip",
+     "practiced": "partly",
+     "practiced_where": "Example 1 and Practice 10.5 d use the idea (surface or interior) but do not ask the student to name an interaction. That practice is in Section 10.8 and Practice Problems 10.6, 10.41 to 10.45.",
+     "cor_items": [
+      "Content 11.4"
+     ]
+    },
+    {
+     "text": "Explain what happens when proteins are denatured.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "'Denaturation of Proteins' and Figure 10.5.8",
+     "practiced": "no",
+     "practiced_where": "Nothing on this page asks about denaturation. It is practiced in Section 10.10 and Practice Problems 10.50 to 10.53.",
+     "cor_items": [
+      "Content 11.5"
+     ]
+    },
+    {
+     "text": "Identify how a protein can be denatured.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Table 10.5.1",
+     "practiced": "no",
+     "practiced_where": "Nothing on this page. Practiced in Section 10.10.",
+     "cor_items": [
+      "Content 11.5"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Classifying a protein as fibrous or globular (opening text; section 'Fibrous or globular?'; Practice 10.5 c; Practice Problem 10.63a).",
+    "Predicting whether a segment sits on the surface or in the interior of a protein (Example 1; Practice 10.5 d; Practice Problem 10.12)."
+   ],
+   "cor_items_covered": [
+    "Content 11.4",
+    "Content 11.5"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "Overview page. Two of its four objectives (denaturation) repeat the objectives of Section 10.10 and are not practiced here. No Try It on this page."
+  },
+  {
+   "page": "597159",
+   "section": "10.6",
+   "title": "Primary Structure of Proteins",
+   "objectives": [
+    {
+     "text": "Describe the peptide bond and the disulfide bond and their properties.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "'Peptide', 'Structure of a peptide backbone', box 'Disulfide bond'",
+     "practiced": "yes",
+     "practiced_where": "Molecule in the Clinic 'Your turn' (disulfide bonds in insulin); Example 1; Practice Problems 10.11, 10.42, 10.57, 10.60e",
+     "cor_items": [
+      "Content 11.3",
+      "Content 11.4"
+     ]
+    },
+    {
+     "text": "Define the primary structure of a protein, write it from the N-terminus to the C-terminus, and explain why it matters.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "'What is the primary structure of proteins?'; Lecture Connection 'Why one residue matters'",
+     "practiced": "yes",
+     "practiced_where": "Examples 1 and 2; Molecule in the Clinic 'Your turn'; Try It: Levels of structure and primary structure; Practice Problems 10.4, 10.39, 10.46, 10.65",
+     "cor_items": [
+      "Content 11.4",
+      "SLO 3"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Naming a peptide and writing its hydrolysis products (section 'Naming peptides', Example 1). This repeats Section 10.4.",
+    "Finding the net charge of a peptide at pH 7.4 from its one-letter code (Example 2; Practice Problems 10.74, 10.81)."
+   ],
+   "cor_items_covered": [
+    "Content 11.3",
+    "Content 11.4"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "Objectives and content match well. Peptide naming is taught in both 10.4 and 10.6. No printed exercise box, but two worked examples."
+  },
+  {
+   "page": "597160",
+   "section": "10.7",
+   "title": "Secondary Structure of Proteins",
+   "objectives": [
+    {
+     "text": "Define the secondary structure of proteins and understand the structural features of major secondary structures, including α-helix, β-pleated sheet, random coil, and triple helix structures.",
+     "verb_measurable": false,
+     "taught": "yes",
+     "taught_where": "Definition box; 'α-Helix', 'β-Pleated sheet', 'Random coil', 'Triple helix'; Lecture Connection 'Helix, sheet, and what holds them'",
+     "practiced": "yes",
+     "practiced_where": "Practice 10.7 a to c; Try It: Secondary structure; Practice Problems 10.5, 10.47, 10.58, 10.68, 10.72",
+     "cor_items": [
+      "Content 11.4",
+      "SLO 3"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [],
+   "cor_items_covered": [
+    "Content 11.4"
+   ],
+   "depth": "deeper than COR",
+   "depth_note": "The COR lists only 'Secondary'; the page adds parallel and antiparallel sheets, the 3.6 residues per turn figure and the Gly-X-Y repeat of collagen.",
+   "prerequisites_assumed": [],
+   "notes": "Content and practice match the objective. 'Define' is measurable but 'understand' is not."
+  },
+  {
+   "page": "597161",
+   "section": "10.8",
+   "title": "Tertiary Structure of Proteins",
+   "objectives": [
+    {
+     "text": "Define the tertiary structure of proteins and understand the interactions that form and maintain the tertiary structure.",
+     "verb_measurable": false,
+     "taught": "yes",
+     "taught_where": "Definition box; 'Disulfide linkage', 'Salt bridge', 'Hydrogen bonding', 'Hydrophobic interactions'; Lecture Connection 'The four R-group interactions'",
+     "practiced": "yes",
+     "practiced_where": "Examples 1 and 2; Practice 10.8 a to d; Try It: Tertiary structure; Practice Problems 10.6, 10.41 to 10.45, 10.57, 10.71; Cumulative 10.4",
+     "cor_items": [
+      "Content 11.4",
+      "SLO 4"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [],
+   "cor_items_covered": [
+    "Content 11.4"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [
+    "R-group classes from Section 10.1",
+    "Thiol oxidation from Chapter 4"
+   ],
+   "notes": "Best aligned page in the chapter apart from the verb. The Lecture Connection states the real skill: 'given two side chains, name the interaction between them'."
+  },
+  {
+   "page": "597162",
+   "section": "10.9",
+   "title": "Quaternary Structure of Proteins",
+   "objectives": [
+    {
+     "text": "Define the quaternary structure of proteins and explain why some proteins need more than one chain.",
+     "verb_measurable": true,
+     "taught": "partly",
+     "taught_where": "The definition is taught (definition box; Lecture Connection). The page says some proteins 'require more than one polypeptide' and that hemoglobin subunits 'work cooperatively', but it does not explain why a protein needs more than one chain.",
+     "practiced": "partly",
+     "practiced_where": "The definition: Practice 10.9 a and b; Try It; Practice Problems 10.8, 10.49, 10.79a. No item asks why a protein needs more than one chain.",
+     "cor_items": [
+      "Content 11.4"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Oxygen binding by heme Fe2+ and why carbon monoxide is poisonous (Lecture Connection; Practice 10.9 c; Practice Problem 10.79).",
+    "Methemoglobin from nitrite (Valley Connection and its question)."
+   ],
+   "cor_items_covered": [
+    "Content 11.4"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "The second half of the objective is not really taught or practiced. The page spends more space on heme chemistry than on why subunits are needed."
+  },
+  {
+   "page": "597163",
+   "section": "10.10",
+   "title": "Protein Misfolding and Denaturation",
+   "objectives": [
+    {
+     "text": "Describe protein misfolding and the diseases associated with it.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "'Protein misfolding and associated diseases'; Lecture Connection 'Misfolding'",
+     "practiced": "no",
+     "practiced_where": "No example, exercise or Practice Problem asks about misfolding, amyloid or prions.",
+     "cor_items": []
+    },
+    {
+     "text": "Describe denaturation of proteins and what causes it.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "'Denaturation of proteins'; Lecture Connection table 'Denaturing agents and the interactions they disrupt'",
+     "practiced": "yes",
+     "practiced_where": "Example 1; Valley Connection 'Think about it'; Try It: Denaturation; In the Lab box (Experiment 12 Part B); Practice Problems 10.50 to 10.53, 10.62, 10.80; Cumulative 10.5",
+     "cor_items": [
+      "Content 11.5",
+      "Lab: Amino Acids and Proteins",
+      "SLO 4"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Telling denaturation from hydrolysis and saying which level of structure each destroys (Lecture Connection 'Hydrolysis is different'; the page says 'the exam always asks you to tell them apart'; Example 1 b; Practice Problems 10.7, 10.76, 10.80). 'Protein Hydrolysis' is half of COR Content 11.5.",
+    "Matching each denaturing agent to the interactions it breaks (table, two Professor Tips; Example 1; Practice Problems 10.50 to 10.53, 10.62)."
+   ],
+   "cor_items_covered": [
+    "Content 11.5",
+    "Lab: Amino Acids and Proteins"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [
+    "The four R-group interactions from Section 10.8"
+   ],
+   "notes": "Misfolding has an objective but no practice or assessment, and it is not a COR item. Protein hydrolysis is a COR item, is taught and tested here, and has no objective. No printed exercise box. Has an In the Lab box for Experiment 12."
+  }
+ ],
+ "cor_rows": [
+  {
+   "cor_item": "Objective 1: Perform structural formula-to-name conversions for the organic and biochemical compounds.",
+   "sections": [
+    "6.1",
+    "6.4",
+    "6.5",
+    "7.1",
+    "7.3",
+    "7.4",
+    "10.4",
+    "10.6"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice Problems 6.13 to 6.28, 6.67, 6.68; 7.14 to 7.23, 7.63 to 7.67; 10.38, 10.60, 10.70, 10.74",
+   "gap": "Chapters 6 to 10 supply names for acids, salts, esters, amines, amides and peptides. Chapters 8 and 9 use common names only, which fits the COR. The rest of this objective is in other chapters."
+  },
+  {
+   "cor_item": "Objective 2: Describe physical properties of organic compounds.",
+   "sections": [
+    "6.3",
+    "6.6",
+    "6.10",
+    "7.2",
+    "7.5",
+    "8.5",
+    "9.1",
+    "9.2"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice Problems 6.2, 6.7 to 6.9, 6.45 to 6.48; 7.2, 7.42 to 7.44, 7.51, 7.53, 7.68 to 7.70; Cumulative 8.3; 9.1, 9.22, 9.23, 9.70",
+   "gap": "Boiling point and solubility are ranked for every family. Melting point ranking is thin for acids, esters and amines (see Content 7.3 and 8.4)."
+  },
+  {
+   "cor_item": "Objective 3: Predict products of representative chemical reactions.",
+   "sections": [
+    "6.2",
+    "6.4",
+    "6.7",
+    "6.8",
+    "7.3",
+    "7.6",
+    "7.7",
+    "8.5",
+    "8.6",
+    "9.2",
+    "10.3",
+    "10.4"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice Problems 6.29 to 6.44; 7.25 to 7.41; 8.31 to 8.37, 8.54, 8.74; 9.11, 9.25 to 9.30, 9.65; 10.75, 10.76",
+   "gap": "Well practiced. Several of these pages have objectives that say 'name', 'describe' or 'identify' the reaction, not 'predict the products' (6.4, 6.7, 7.3, 7.6, 7.7, 8.5, 9.2)."
+  },
+  {
+   "cor_item": "Objective 4: Describe the major organic functional groups and identify the major categories of biological chemical compounds.",
+   "sections": [
+    "6.1",
+    "6.5",
+    "7.1",
+    "7.4",
+    "7.8",
+    "7.10",
+    "7.11",
+    "8.1",
+    "8.2",
+    "9.1",
+    "9.3",
+    "9.4",
+    "9.6",
+    "10.1"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice Problems 6.49; 7.10, 7.55, 7.57; 8.1, 8.68; 9.10, 9.34 to 9.41, 9.67; 10.1, 10.14 to 10.22",
+   "gap": "Chapters 6 and 7 cover the acyl and nitrogen groups. Chapters 8, 9 and 10 cover carbohydrates, lipids and proteins. Nucleic acids are not in these chapters."
+  },
+  {
+   "cor_item": "Objective 5: Organize and illustrate the function and processes that enzyme and coenzymes perform in each the major metabolic pathways.",
+   "sections": [],
+   "coverage": "none",
+   "assessed_where": "",
+   "gap": "Not in these chapters. Enzymes and metabolism are Chapters 11 and 13 to 15."
+  },
+  {
+   "cor_item": "Objective 6: Compare and contrast the processes of DNA replication and transcription, RNA translation, and common types of mutation.",
+   "sections": [],
+   "coverage": "none",
+   "assessed_where": "",
+   "gap": "Not in these chapters. Nucleic acids are Chapter 12."
+  },
+  {
+   "cor_item": "Content 7.1 (Carboxylic Acids and Esters) Structures: Acyl functional groups",
+   "sections": [
+    "6.1",
+    "6.5"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice Problem 6.49",
+   "gap": "Taught in 6.1 'The acyl group family', but no objective names the acyl group."
+  },
+  {
+   "cor_item": "Content 7.2 (Carboxylic Acids and Esters) Nomenclature: IUPAC nomenclature; Molecules may have halogen, (unbranched) alkyl, hydroxy, alkoxy, or oxo substituents; Benzoic acid derivatives",
+   "sections": [
+    "6.1",
+    "6.4",
+    "6.5"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice Problems 6.1, 6.4, 6.13 to 6.28, 6.50, 6.67, 6.68, 6.72",
+   "gap": ""
+  },
+  {
+   "cor_item": "Content 7.3 (Carboxylic Acids and Esters) Physical Properties: Use intermolecular forces to rank molecules by relative: Melting points, Boiling points, Solubility; Acidity of carboxylic acids: Weak acids; Solubility of carboxylate salts",
+   "sections": [
+    "6.3",
+    "6.4",
+    "6.6",
+    "6.10"
+   ],
+   "coverage": "partial",
+   "assessed_where": "Practice Problems 6.2, 6.7 to 6.9, 6.45 to 6.48, 6.52, 6.54 to 6.56, 6.69",
+   "gap": "Boiling point, solubility, weak acids and salt solubility are covered. Ranking by melting point is not. Section 6.3 says melting points 'show no regular pattern', and only Practice 6.3 c uses a melting point (solid or liquid). No Practice Problem ranks acids or esters by melting point."
+  },
+  {
+   "cor_item": "Content 7.4 (Carboxylic Acids and Esters) Reactions of Carboxylic Acids: Acid-base neutralization; Condensation reactions: Fischer esterification",
+   "sections": [
+    "6.4",
+    "6.7",
+    "6.10"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice Problems 6.3, 6.5, 6.11, 6.29 to 6.32, 6.39 to 6.44, 6.51, 6.61",
+   "gap": ""
+  },
+  {
+   "cor_item": "Content 7.5 (Carboxylic Acids and Esters) Reactions of Esters: Hydrolysis of esters: Acid-catalyzed hydrolysis; Base-promoted hydrolysis (Saponification)",
+   "sections": [
+    "6.8"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice Problems 6.6, 6.12, 6.33 to 6.38, 6.53, 6.57, 6.61, 6.62, 6.70",
+   "gap": ""
+  },
+  {
+   "cor_item": "Content 8.1 (Amines and Amides) Structures: Classification of Amines and Amides (primary, secondary, tertiary, and quaternary)",
+   "sections": [
+    "7.1",
+    "7.4",
+    "7.11"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice Problems 7.1, 7.10, 7.14 to 7.19, 7.24, 7.47",
+   "gap": "Amide classification is taught in 7.4 but has no objective."
+  },
+  {
+   "cor_item": "Content 8.2 (Amines and Amides) Structures: Heterocyclic Amines",
+   "sections": [
+    "7.8",
+    "7.3",
+    "7.9"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice Problems 7.7, 7.49",
+   "gap": ""
+  },
+  {
+   "cor_item": "Content 8.3 (Amines and Amides) Nomenclature: IUPAC nomenclature; Including aniline derivatives",
+   "sections": [
+    "7.1",
+    "7.4"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice Problems 7.6, 7.14 to 7.23, 7.48, 7.63 to 7.67",
+   "gap": ""
+  },
+  {
+   "cor_item": "Content 8.4 (Amines and Amides) Physical Properties: Use intermolecular forces to rank molecules by relative: Melting points, Boiling points, Solubility; Basicity of amines and amides: Weak bases; Solubility of ammonium salts",
+   "sections": [
+    "7.2",
+    "7.3",
+    "7.4",
+    "7.5"
+   ],
+   "coverage": "partial",
+   "assessed_where": "Practice Problems 7.2, 7.13, 7.42 to 7.44, 7.51, 7.53, 7.68 to 7.70, 7.74",
+   "gap": "Boiling point, solubility, weak bases, amide basicity and salt solubility are covered. Melting point is used only for amides (7.5 text, Practice 7.5 b, Practice Problem 7.44). Section 7.2 has a heading 'Ranking boiling and melting points' but ranks only boiling points."
+  },
+  {
+   "cor_item": "Content 8.5 (Amines and Amides) Reactions of Amines: Acid/Base neutralization",
+   "sections": [
+    "7.3",
+    "7.9",
+    "6.10"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice Problems 7.3, 7.4, 7.25 to 7.31, 7.50, 7.75",
+   "gap": ""
+  },
+  {
+   "cor_item": "Content 8.6 (Amines and Amides) Preparation of Amides: Nucleophilic acyl Substitution; Amidation",
+   "sections": [
+    "7.6"
+   ],
+   "coverage": "partial",
+   "assessed_where": "Practice Problems 7.5, 7.11, 7.32 to 7.35, 7.71, 7.77",
+   "gap": "Amidation is fully taught and tested. The COR term 'Nucleophilic acyl Substitution' is never used in Chapters 6 or 7. Section 7.6 says 'a substitution at the acyl carbon'. This follows the author's no mechanism convention, so it is a decision to confirm, not an error."
+  },
+  {
+   "cor_item": "Content 8.7 (Amines and Amides) Reactions of Amides: Hydrolysis: Acid-catalyzed hydrolysis; Base-catalyzed hydrolysis",
+   "sections": [
+    "7.7"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice Problems 7.9, 7.12, 7.36 to 7.41, 7.52, 7.72",
+   "gap": "The COR says 'Base-catalyzed'. The book treats the base as a reactant that is used up, which is the correct chemistry."
+  },
+  {
+   "cor_item": "Content 8.8 (Amines and Amides) Neurotransmitters: Definition, structure, and general function",
+   "sections": [
+    "7.11"
+   ],
+   "coverage": "full",
+   "assessed_where": "Exercises 1 to 8 in 7.11; Practice Problems 7.45, 7.46, 7.55, 7.73",
+   "gap": ""
+  },
+  {
+   "cor_item": "Content 8.9 (Amines and Amides) Recognizing functional groups in macromolecules (polyesters, polyamides, peptides)",
+   "sections": [
+    "7.10",
+    "7.6",
+    "10.4",
+    "10.6"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice 7.10 a to d; Practice Problems 7.59, 10.11, 10.66",
+   "gap": "The skill is taught and tested, but the one objective in 7.10 is about how the polymers form, not about recognizing the links."
+  },
+  {
+   "cor_item": "Content 9.1 (Carbohydrates) Classification of monosaccharides: Functional group (aldoses, ketoses); Number of carbons",
+   "sections": [
+    "8.1",
+    "8.2"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice Problems 8.1, 8.14 to 8.20, 8.61; Cumulative 8.4",
+   "gap": ""
+  },
+  {
+   "cor_item": "Content 9.2 (Carbohydrates) Structure: Fischer Projections; Isomerism: Functional group isomers; Chirality: Enantiomers, D- and L- notation, Diastereomers, Epimers; Cyclic forms: Hemiacetals: alpha and beta anomers; Haworth Projections; Mutarotation",
+   "sections": [
+    "8.2",
+    "8.4"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice Problems 8.5, 8.8, 8.11, 8.21 to 8.30, 8.55, 8.56, 8.61, 8.62, 8.69 to 8.72, 8.78",
+   "gap": "All sub-items are taught and tested. Enantiomers, diastereomers, epimers, functional group isomers and Fischer projections have no objective in 8.2."
+  },
+  {
+   "cor_item": "Content 9.3 (Carbohydrates) Physical Properties",
+   "sections": [
+    "8.5",
+    "8.6"
+   ],
+   "coverage": "full",
+   "assessed_where": "Cumulative 8.3 only",
+   "gap": "Taught in 8.5 'Physical properties: it is all hydrogen bonding'. Assessment is thin: one cumulative problem."
+  },
+  {
+   "cor_item": "Content 9.4 (Carbohydrates) Common Monosaccharides: Glucose, galactose, fructose",
+   "sections": [
+    "8.3"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice Problems 8.1, 8.8, 8.62; Try It: Important hexoses",
+   "gap": ""
+  },
+  {
+   "cor_item": "Content 9.5 (Carbohydrates) Oxidation and Reduction of Monosaccharides: Oxidation to acidic sugars: Aldonic, aldaric and alduronic acids; Reducing Sugars; Reduction to sugar alcohols",
+   "sections": [
+    "8.5",
+    "8.6"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice Problems 8.2, 8.6, 8.12, 8.31 to 8.42, 8.57, 8.60, 8.74",
+   "gap": "Fully taught and tested. The only objective in 8.5 is 'identify the physical and chemical properties of monosaccharides'."
+  },
+  {
+   "cor_item": "Content 9.6 (Carbohydrates) Disaccharides and Polysaccharides: Common disaccharides and polysaccharides: Maltose, lactose, sucrose, starch, amylose, amylopectin, glycogen, and cellulose; Polymerization: formation of disaccharides and polysaccharides: Condensation reactions: glycosidic linkages; Hydrolysis of glycosidic linkages",
+   "sections": [
+    "8.6",
+    "8.7"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice Problems 8.3, 8.4, 8.7, 8.9, 8.13, 8.43 to 8.54, 8.58, 8.59, 8.73, 8.75 to 8.77",
+   "gap": "Fully taught and tested. Naming glycosidic linkages and hydrolysis have no objective in 8.6."
+  },
+  {
+   "cor_item": "Content 10.1 (Lipids) Properties of Lipids",
+   "sections": [
+    "9.1",
+    "9.2",
+    "9.3"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice Problems 9.4, 9.10, 9.34 to 9.41",
+   "gap": "Lipids are defined by solubility in 9.1 and in the 9.3 Professor Tip. No objective states this."
+  },
+  {
+   "cor_item": "Content 10.2 (Lipids) Non-hydrolyzable Lipids: Steroids: Cholesterol, Bile salts, Steroid hormones: Sex hormones, Corticosteroids; Fat-soluble vitamins; Eicosanoids: Prostaglandins, Leukotrienes, Thromboxane",
+   "sections": [
+    "9.6",
+    "9.1"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice Problems 9.6, 9.10, 9.36 to 9.41, 9.47, 9.51, 9.56, 9.58, 9.69; Cumulative 9.6",
+   "gap": "Steroids and vitamins are in 9.6. Eicosanoids are in 9.1 (Fatty Acids). Neither the vitamins nor the eicosanoids have an objective."
+  },
+  {
+   "cor_item": "Content 10.3 (Lipids) Hydrolyzable Lipids: Fatty acids: Saturation, Cis-trans isomers, Melting point, Omega terminology; Waxes; Triacylglycerols: Fat and oil, Hydrogenation, Overview of oxidation, Hydrolysis/Saponification",
+   "sections": [
+    "9.1",
+    "9.2"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice Problems 9.1 to 9.3, 9.8, 9.9, 9.11, 9.12, 9.14 to 9.33, 9.48, 9.49, 9.53, 9.54, 9.59, 9.61 to 9.66, 9.70, 9.73",
+   "gap": "Fully taught and tested. In 9.1 only saturation has an objective. Cis-trans, melting point, omega terminology and waxes do not."
+  },
+  {
+   "cor_item": "Content 10.4 (Lipids) Storage and membranes lipids: Glycerolipids, Phospholipids, Sphingolipids; Cell membranes: Diffusion, facilitated, and active transports",
+   "sections": [
+    "9.2",
+    "9.3",
+    "9.4",
+    "9.5"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice Problems 9.5, 9.7, 9.13, 9.34, 9.35, 9.42 to 9.46, 9.50, 9.52, 9.68, 9.72",
+   "gap": "Fully taught and tested. The three kinds of transport have no objective in 9.5."
+  },
+  {
+   "cor_item": "Content 11.1 (Amino Acids and Proteins) Structure of Amino Acids: Classification of R groups; Abbreviations: 1- and 3-letters; Stereochemistry: D- and L- notation",
+   "sections": [
+    "10.1"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice Problems 10.1, 10.9, 10.10, 10.14 to 10.26, 10.55, 10.69, 10.77, 10.78",
+   "gap": "Fully taught and tested. Abbreviations and D/L have no objective."
+  },
+  {
+   "cor_item": "Content 11.2 (Amino Acids and Proteins) Amino acids as Acids and Bases: Zwitterion form; Isoelectric point; Structure above, below, and at pI",
+   "sections": [
+    "10.2",
+    "10.1",
+    "10.3"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice Problems 10.2, 10.3, 10.27 to 10.36, 10.56, 10.59; Cumulative 10.1",
+   "gap": "Fully taught and tested without pKa, as the author's conventions say. The isoelectric point has no objective."
+  },
+  {
+   "cor_item": "Content 11.3 (Amino Acids and Proteins) Peptides: Polymerization: Formation of polypeptides and proteins; Condensation reactions: peptide linkage; Hydrolysis of peptide linkage; Naming peptides",
+   "sections": [
+    "10.4",
+    "10.6",
+    "10.3"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice Problems 10.4, 10.11, 10.13, 10.37 to 10.40, 10.60, 10.61, 10.70, 10.73 to 10.76; Cumulative 10.3",
+   "gap": "Fully taught and tested. Naming peptides and hydrolysis have no objective in 10.4."
+  },
+  {
+   "cor_item": "Content 11.4 (Amino Acids and Proteins) Protein Structure: Primary, Secondary, Tertiary, Quaternary",
+   "sections": [
+    "10.5",
+    "10.6",
+    "10.7",
+    "10.8",
+    "10.9"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice Problems 10.5, 10.6, 10.8, 10.41 to 10.49, 10.57, 10.58, 10.65, 10.71, 10.72, 10.79; Cumulative 10.4",
+   "gap": ""
+  },
+  {
+   "cor_item": "Content 11.5 (Amino Acids and Proteins) Protein Hydrolysis and Denaturation",
+   "sections": [
+    "10.10",
+    "10.5",
+    "10.4",
+    "10.6"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice Problems 10.7, 10.50 to 10.53, 10.62, 10.76, 10.80; Cumulative 10.5",
+   "gap": "Fully taught and tested. Hydrolysis has no objective in 10.10."
+  },
+  {
+   "cor_item": "Lab: Carboxylic Acids and Esters: Observations of physical properties (Can include solubility, acidity, odor, boiling and melting points); Connection with structures and nomenclature; Reactions: Acid-base neutralization; Esterification and hydrolysis",
+   "sections": [
+    "6.4",
+    "6.6",
+    "6.8"
+   ],
+   "coverage": "full",
+   "assessed_where": "In the Lab boxes in 6.4, 6.6 and 6.8 (Experiment 6)",
+   "gap": "The boxes point to Experiment 6. The lab manual was checked by keyword only, not read."
+  },
+  {
+   "cor_item": "Lab: Amines and Amides: Observations of physical properties (Can include solubility, acidity, odor, boiling and melting points); Solubility of ammonium salts; Connection with structures and nomenclature; Reactions: Acid-base neutralization; Amidation and hydrolysis",
+   "sections": [
+    "7.3",
+    "7.7"
+   ],
+   "coverage": "full",
+   "assessed_where": "In the Lab boxes in 7.3 and 7.7 (Experiment 7)",
+   "gap": "The boxes point to Experiment 7. The lab manual was checked by keyword only, not read."
+  },
+  {
+   "cor_item": "Lab: Synthesis of an Organic Compound (e.g. aspirin or acetaminophen)",
+   "sections": [
+    "6.7"
+   ],
+   "coverage": "full",
+   "assessed_where": "In the Lab box in 6.7 (Experiment 10, Aspirin and Analgesics)",
+   "gap": ""
+  },
+  {
+   "cor_item": "Lab: Carbohydrates: Distinguish between specific monosaccharides and disaccharides; Identifying an unknown sugar; Identifying when hydrolysis occurs",
+   "sections": [
+    "8.4",
+    "8.5",
+    "8.7"
+   ],
+   "coverage": "full",
+   "assessed_where": "In the Lab boxes in 8.5 and 8.7 (Experiment 8) and 8.4 (Workshop: Types of Carbohydrates); Practice Problems 8.10, 8.60",
+   "gap": ""
+  },
+  {
+   "cor_item": "Lab: Lipids: Saponification - Making Soaps; Properties of soaps",
+   "sections": [
+    "9.2",
+    "6.8"
+   ],
+   "coverage": "partial",
+   "assessed_where": "Text and figures in 9.2 (saponification, 'Why soap cleans'); Practice Problems 9.8, 9.27, 9.28, 9.65, 9.66, 9.73",
+   "gap": "The textbook teaches saponification and how soap works. The wet lab is missing. The 9.2 In the Lab box describes Experiment 9 as solubility, a bromine test and a hand lotion, and says the soap lab is 'a new lab, not in the lab manual yet'. A keyword check of the lab manual source found no soap making in Experiment 9. A soap experiment exists only as a draft and as a simulation."
+  },
+  {
+   "cor_item": "Lab: Amino Acids and Proteins: Identifying an unknown amino acid based on chromatography; Denaturation of a protein (e.g. albumin in egg); Isolation of protein (e.g. casein from milk); Test to distinguish between amino acids and peptides/proteins",
+   "sections": [
+    "10.3",
+    "10.10"
+   ],
+   "coverage": "full",
+   "assessed_where": "In the Lab boxes in 10.3 (Experiments 11 and 12) and 10.10 (Experiment 12 Part B); Practice 10.3 d; Practice Problems 10.36, 10.54",
+   "gap": ""
+  }
+ ],
+ "alignment_page_errors": [
+  {
+   "row": "Lab paragraph under the lab table: 'One outline lab topic is not yet in the manual: analysis of simulated urine for glucose, ketone bodies and protein'",
+   "problem": "A second outline lab topic is also not in the manual: 'Lipids: Saponification - Making Soaps; Properties of soaps'. The page does not say so.",
+   "evidence": "Section 9.2 In the Lab box: 'Making and Testing Soap (simulation) (a new lab, not in the lab manual yet)'. The same box lists Experiment 9 as solubility, bromine test and hand lotion. A keyword search of the lab manual source for Experiment 9 found no 'soap' or 'saponification'."
+  },
+  {
+   "row": "Lab table, 'Experiment 9 – Lipids' → 9.2",
+   "problem": "The row is right about the box, but it suggests Experiment 9 meets the COR Lipids lab item. By the book's own box, Experiment 9 does not make or test soap.",
+   "evidence": "COR lab content: 'Lipids / Saponification - Making Soaps / Properties of soaps'. Section 9.2 In the Lab box as quoted above."
+  },
+  {
+   "row": "Lab table, 'Experiment 6 – Carboxylic Acids and Esters' → 6.4, 6.6, 6.7, 6.8",
+   "problem": "The page says the table 'lists the sections whose boxes point to each one'. The In the Lab box in 6.7 is for Experiment 10 (aspirin), not Experiment 6. Experiment 6 is only mentioned in the body text of 6.7.",
+   "evidence": "Section 6.7 has one In the Lab box, and it describes the aspirin synthesis of Experiment 10."
+  },
+  {
+   "row": "Course objectives table, objective 3 'Predict products of representative chemical reactions.' → ... 6.7, 6.8, 7.6, 7.7",
+   "problem": "The row leaves out sections in Chapters 6 to 10 where students predict products: 6.4 (neutralization), 7.3 (amine salts), 8.5 (oxidation and reduction of sugars), 8.6 (hydrolysis of disaccharides), 9.2 (hydrogenation, hydrolysis, saponification) and 10.4 (peptide formation and hydrolysis).",
+   "evidence": "Each of these pages has worked examples that ask for products, for example 9.2 Example 1 'Products of saponifying a mixed triacylglycerol' and 8.5 'Know all four products'."
+  },
+  {
+   "row": "Course objectives table, objective 2 'Describe physical properties of organic compounds.' → ... 6.3, 6.6, 7.2, 7.5",
+   "problem": "The row leaves out 8.5 (physical properties of monosaccharides) and 9.1 (melting points of fatty acids), where physical properties are explained with intermolecular forces.",
+   "evidence": "8.5 Lecture Connection 'Physical properties: it is all hydrogen bonding'. 9.1 Professor Tip 'Two rules decide every melting-point ranking in this chapter'."
+  },
+  {
+   "row": "Outline unit 8, '8.4–8.5 Physical properties; basicity, ammonium salts, neutralization' → 7.2, 7.3, 7.5",
+   "problem": "The row leaves out 7.4, where the basicity of amides (part of COR 'Basicity of amines and amides') is taught.",
+   "evidence": "7.4 section 'What the amide group does' teaches that amides are not basic and do not form salts with HCl."
+  },
+  {
+   "row": "Outline unit 8, '8.6–8.7 Amidation; amide hydrolysis' → 7.6, 7.7",
+   "problem": "The row summary drops the COR item 'Nucleophilic acyl Substitution'. The book does not use this term, so a reader of the alignment page cannot tell that the item was scoped out.",
+   "evidence": "COR: 'Preparation of Amides / Nucleophilic acyl Substitution / Amidation'. A search of Chapters 6 and 7 found no use of 'nucleophil'."
+  },
+  {
+   "row": "Outline unit 9, '9.3–9.4 Physical properties; glucose, galactose, fructose' → 8.1, 8.3, 8.5",
+   "problem": "8.1 is a general introduction. It does not teach physical properties or the three hexoses. The sections that do are 8.5 (properties) and 8.3 (hexoses).",
+   "evidence": "8.1 objective: 'To recognize carbohydrates and classify them as mono-, di-, or polysaccharides.' Its only example and exercise ask whether a structure is a carbohydrate."
+  },
+  {
+   "row": "Outline unit 11, '11.4 Primary, secondary, tertiary and quaternary structure' → 10.6, 10.7, 10.8, 10.9 and '11.5 Protein hydrolysis and denaturation' → 10.10",
+   "problem": "Both rows leave out 10.5, the overview page that teaches all four levels and has a denaturation section and table. The 11.5 row also leaves out 10.4, where peptide hydrolysis is first taught.",
+   "evidence": "10.5 objectives: 'Describe the four levels of protein structure.' and 'Explain what happens when proteins are denatured.'"
+  },
+  {
+   "row": "Course objectives table, wording of objectives 1, 4, 5 and 6",
+   "problem": "The page does not quote the COR exactly. This is small, but the page presents the list as the course objectives.",
+   "evidence": "COR objective 6: 'Compare and contrast the processes of DNA replication and transcription, RNA translation, and common types of mutation.' Page: 'Compare and contrast DNA replication, transcription, RNA translation, and common types of mutation.' COR objective 4 says 'biological chemical compounds'; the page says 'biological compounds'. COR objective 1 says 'for the organic and biochemical compounds'; the page drops 'the'. COR objective 5 says 'that enzyme and coenzymes perform in each the major metabolic pathways'; the page corrects the grammar."
+  }
+ ],
+ "findings": [
+  {
+   "page": "597145",
+   "section": "9.2",
+   "severity": "Major",
+   "issue": "The COR lab item 'Lipids: Saponification - Making Soaps; Properties of soaps' is not met by the lab the book points to. Experiment 9 has no soap making. The textbook itself teaches saponification and how soap works, so only the lab part is missing.",
+   "evidence": "9.2 In the Lab box lists Experiment 9 as lipid solubility, the bromine test and a hand lotion, then says 'Making and Testing Soap (simulation) (a new lab, not in the lab manual yet)'. A keyword search of the lab manual source for Experiment 9 found no 'soap' or 'saponification'. A soap experiment exists there only as a draft. The alignment page says only one outline lab topic (urinalysis) is not yet in the manual.",
+   "fix": "Decide one of these. (1) Add the drafted soap experiment to the lab manual and point the 9.2 box to it. (2) Keep it as a simulation and say so on the alignment page next to the urinalysis note. The lab manual was not read in full for this review, so confirm first.",
+   "author_call": true
+  },
+  {
+   "page": "597111",
+   "section": "6.3",
+   "severity": "Moderate",
+   "issue": "COR partial coverage: ranking by melting point is missing for carboxylic acids, esters and amines. The COR asks for it in both units.",
+   "evidence": "COR units 7 and 8: 'Use intermolecular forces to rank molecules by relative: Melting points, Boiling points, Solubility'. 6.3 says melting points 'show no regular pattern'. 6.6 lists melting points in a table but does not discuss or rank them. 7.2 has a heading 'Ranking boiling and melting points' but ranks only boiling points. Only amides (7.5) get a melting point comparison. No Practice Problem in 6.12 ranks by melting point.",
+   "fix": "Add two or three sentences and one exercise in 6.3 and 7.2 that rank a small set by melting point using hydrogen bonding and chain length (for example an acid against an ester of the same size). Or confirm that boiling point and solubility ranking are enough for this course.",
+   "author_call": true
+  },
+  {
+   "page": "597126",
+   "section": "7.6",
+   "severity": "Moderate",
+   "issue": "Decision to confirm: the COR item 'Nucleophilic acyl Substitution' is not named anywhere in the book. The reaction itself (amidation) is fully taught.",
+   "evidence": "COR: 'Preparation of Amides / Nucleophilic acyl Substitution / Amidation'. 7.6 says 'a substitution at the acyl carbon'. A search of Chapters 6 and 7 found no use of 'nucleophil'. The author's conventions say no curved-arrow mechanisms.",
+   "fix": "Add one sentence in 7.6 that gives the name without a mechanism, for example: 'Chemists call this type of reaction a nucleophilic acyl substitution: the amine takes the place of the OH on the acyl carbon.' Or confirm the term is left out on purpose and note it on the alignment page.",
+   "author_call": true
+  },
+  {
+   "page": "597109",
+   "section": "6.1",
+   "severity": "Moderate",
+   "issue": "Objectives cover naming only. Three tested skills have no objective: the acyl group (the one COR item under Structures), drawing a structure from a name, and naming with hydroxy, alkoxy and oxo substituents and benzoic acid derivatives.",
+   "evidence": "Objectives: 'Name carboxylic acids with common names.' and 'Name carboxylic acids according to IUPAC nomenclature.' The page teaches 'The acyl group family' and 'Substituents and benzoic acid derivatives'. Practice Problems 6.49, 6.13, 6.17 to 6.19, 6.50, 6.67, 6.68a test them.",
+   "fix": "Suggested objectives: (1) Identify the acyl group and the carboxyl group in a structure. (2) Name carboxylic acids by IUPAC and common names, including halogen, alkyl, hydroxy, alkoxy and oxo substituents and benzoic acid derivatives. (3) Draw a carboxylic acid from its name.",
+   "author_call": true
+  },
+  {
+   "page": "597110",
+   "section": "6.2",
+   "severity": "Minor",
+   "issue": "The objective says 'describe', but the page asks students to predict the oxidation product and to work back from an acid to its alcohol.",
+   "evidence": "Objective: 'To describe the preparation of carboxylic acids.' Practice 6.2 and Practice Problems 6.63 and 6.64 ask for products and starting alcohols.",
+   "fix": "Suggested objective: 'Predict the carboxylic acid formed when a primary alcohol or an aldehyde is oxidized.'",
+   "author_call": true
+  },
+  {
+   "page": "597111",
+   "section": "6.3",
+   "severity": "Moderate",
+   "issue": "The solubility objective names comparisons the page does not make or practice.",
+   "evidence": "Objective: 'Compare the solubilities of carboxylic acids in water with the solubilities of comparable alkanes and alcohols in water.' The page compares acids with alcohols, ethers, aldehydes and ketones and gives the five carbon limit. Practice 6.3 b and Practice Problem 6.46 compare acids with other acids by chain length. No problem compares an acid with an alkane.",
+   "fix": "Suggested objective: 'Rank carboxylic acids and compounds of similar molar mass by boiling point and by solubility in water, and explain the order with hydrogen bonding and chain length.'",
+   "author_call": true
+  },
+  {
+   "page": "597112",
+   "section": "6.4",
+   "severity": "Moderate",
+   "issue": "The objectives say 'name' and 'describe', but the page tests writing equations, naming salts and explaining salt solubility. Salt solubility is a COR item with no objective.",
+   "evidence": "Objectives: 'Name the typical reactions that take place with carboxylic acids.' and 'Describe how carboxylic acids react with basic compounds.' Every example and exercise asks for an equation. Practice Problems 6.10 and 6.20 to 6.22 name salts. Practice Problems 6.7 and 6.54 ask about salt solubility. COR: 'Solubility of carboxylate salts'.",
+   "fix": "Suggested objectives: (1) Write the equation for the ionization of a carboxylic acid in water and for its neutralization by NaOH, NaHCO3 or an amine. (2) Name the carboxylate salt that forms. (3) Explain why a carboxylate salt is more soluble in water than its acid.",
+   "author_call": true
+  },
+  {
+   "page": "597113",
+   "section": "6.5",
+   "severity": "Moderate",
+   "issue": "Three tested skills have no objective: drawing an ester from its name, finding the acid and alcohol parts of an ester, and classifying isomers of acids and esters.",
+   "evidence": "Objectives cover the general structure and common and IUPAC names. Example 6.5.2 and Exercise 6.5.2 draw esters. The Professor Tip and Practice Problems 6.5 and 6.39 split an ester into its parts. The worked example 'Classifying isomers of acids and esters' is tested in Practice Problems 6.65 and 6.66.",
+   "fix": "Add: 'Draw an ester from its name and identify the acid part and the alcohol part.' Add an isomer objective, or move the isomer example and Problems 6.65 and 6.66 if isomers are not meant to be tested here.",
+   "author_call": true
+  },
+  {
+   "page": "597114",
+   "section": "6.6",
+   "severity": "Moderate",
+   "issue": "The solubility objective names comparisons with alcohols that the page does not teach or practice.",
+   "evidence": "Objective: 'Compare the solubilities of esters in water with the solubilities of comparable alkanes and alcohols in water.' The Lecture Connection compares esters with aldehydes, ketones and acids. Practice 6.6 c compares an ester with an alkane. Practice Problems 6.54 and 6.69 compare an ester with an acid. Nothing compares an ester with an alcohol for solubility.",
+   "fix": "Suggested objective: 'Explain why esters boil lower than acids and alcohols of similar molar mass, and why small esters are still soluble in water.' Or add one sentence and one item that compare an ester with an alcohol.",
+   "author_call": true
+  },
+  {
+   "page": "597115",
+   "section": "6.7",
+   "severity": "Moderate",
+   "issue": "The objective is vague and the main tested skill, predicting the ester, has no objective. The page has no printed worked example or exercise.",
+   "evidence": "Objective: 'To identify and describe the substances from which most esters are prepared.' Practice Problems 6.11 and 6.29 to 6.32 ask students to draw and name the ester. Problems 6.40 and 6.51 use Le Chatelier's principle. Problem 6.71 uses lactones. The only practice on the page is the online Try It.",
+   "fix": "Suggested objectives: (1) Predict and name the ester formed from a carboxylic acid and an alcohol (Fischer esterification). (2) Explain how removing water or adding excess alcohol raises the yield. Add one printed worked example and one exercise.",
+   "author_call": true
+  },
+  {
+   "page": "597117",
+   "section": "6.9",
+   "severity": "Moderate",
+   "issue": "One objective uses 'Understand' and is never practiced. The one skill the page says students need has no objective.",
+   "evidence": "Objectives: 'Describe phosphate esters.' and 'Understand why phosphate esters are important in living cells.' The page has one recall exercise and no Try It. No problem in 6.12 covers phosphate esters. The Professor Tip names recognizing the C–O–P link as the thing to know. The page says it is a preview and not an exam topic.",
+   "fix": "Suggested objectives: (1) Recognize a phosphate ester by its C–O–P link. (2) Give two examples of phosphate esters in cells (for example ATP and DNA). Add one recognition item.",
+   "author_call": true
+  },
+  {
+   "page": "597118",
+   "section": "6.10",
+   "severity": "Moderate",
+   "issue": "One objective promises amine reactions that the page defers to Chapter 7. The page has no worked example and no printed exercise. Conjugate pairs are taught but not in an objective and not tested.",
+   "evidence": "Objective: 'Write simple acid–base reactions of carboxylic acids and amines.' For amines the page gives one general equation and says the topic 'is covered in Section 7.3'. No Chapter 6 problem has an amine reaction. Practice is the online Try It and Practice Problems 6.47, 6.48, 6.52, 6.55.",
+   "fix": "Change the objective to 'Write simple acid–base reactions of carboxylic acids' and leave amines to 7.3. Add one printed example on ranking acid strength and one on ionization at body pH.",
+   "author_call": true
+  },
+  {
+   "page": "597121",
+   "section": "7.1",
+   "severity": "Moderate",
+   "issue": "The first two objectives say the same thing, the naming objective is vague, and three tested skills have no objective.",
+   "evidence": "Objectives: 'Identify the general structure for an amine.' and 'Identify the functional group for amines.' and 'Use nomenclature systems to name amines.' The page also teaches drawing an amine from a name (Examples 7.1.2, 7.1.4, 7.1.5), naming ammonium ions and spotting a quaternary ion (Example 7.1.6; Practice Problem 7.10), and the amino- prefix (Practice Problems 7.63, 7.64).",
+   "fix": "Suggested objectives: (1) Identify an amine and classify it as primary, secondary or tertiary, and recognize a quaternary ammonium ion. (2) Name amines by common and IUPAC names, including N- substituents and aniline derivatives. (3) Draw an amine from its name.",
+   "author_call": true
+  },
+  {
+   "page": "597122",
+   "section": "7.2",
+   "severity": "Moderate",
+   "issue": "The page has no worked example and no printed exercise, and the solubility objective names a comparison with alkanes that the page does not make.",
+   "evidence": "Objective: 'Compare the solubilities in water of amines of up to about five or six carbon atoms with the solubilities of comparable alkanes and alcohols in water.' No sentence compares amines with alkanes for solubility. Practice Problem 7.51b compares a primary amine with a tertiary amine. The Professor Tip gives two exam questions with the answers in the same paragraph.",
+   "fix": "Turn the two Professor Tip questions into a printed exercise with hidden answers. Suggested third objective: 'Predict whether an amine is soluble in water from its carbon count and its ability to hydrogen bond.'",
+   "author_call": true
+  },
+  {
+   "page": "597123",
+   "section": "7.3",
+   "severity": "Moderate",
+   "issue": "Weakest objective match in the chapter. One objective is vague, one belongs to another section, and four tested skills (two of them COR items) have no objective.",
+   "evidence": "Objectives: 'Name the typical reactions that take place with amines.' and 'Describe heterocyclic amines.' Nothing on the page practices heterocyclic amines. The page tests writing amine and acid equations and naming the salt (Practice Problems 7.25 to 7.30), salt solubility (7.13, 7.55c, 7.74; COR 'Solubility of ammonium salts'), which nitrogen is basic (Example 3; 7.57d) and freeing the amine with NaOH (7.31, 7.50, 7.56).",
+   "fix": "Suggested objectives: (1) Write the equation for an amine acting as a weak base with water and with an acid, and name the ammonium salt. (2) Explain why ammonium salts are soluble in water and why amine drugs are sold as salts. (3) Decide which nitrogen in a molecule is basic. Move 'Describe heterocyclic amines' to 7.8.",
+   "author_call": true
+  },
+  {
+   "page": "597124",
+   "section": "7.4",
+   "severity": "Moderate",
+   "issue": "The first two objectives repeat each other. Two COR items taught and tested on this page have no objective: classifying amides and the fact that amides are not basic.",
+   "evidence": "Objectives: 'Identify the general structure for an amide.' and 'Identify the functional group for an amide.' Amide classification is tested in Practice Problems 7.24, 7.47, 7.57b, 7.66 (COR 'Classification of Amines and Amides'). 'What the amide group does' teaches that amides are not basic (Practice Problems 7.8, 7.57d; COR 'Basicity of amines and amides').",
+   "fix": "Suggested objectives: (1) Identify an amide and classify it as primary, secondary or tertiary. (2) Name amides by common and IUPAC names. (3) Explain why an amide nitrogen is not basic.",
+   "author_call": true
+  },
+  {
+   "page": "597125",
+   "section": "7.5",
+   "severity": "Moderate",
+   "issue": "Both objectives name comparisons (with alcohols and alkanes) that the page now barely teaches and never practices.",
+   "evidence": "Objectives: 'Compare the boiling points of amides with alcohols of similar molar mass.' and 'Compare the solubilities in water of amides of five or fewer carbon atoms with the solubilities of comparable alkanes and alcohols in water.' The Lecture Connection, Example 1 and Practice 7.5 compare amides with amines, esters and alkanes and rank primary, secondary and tertiary amides. No item compares an amide with an alcohol.",
+   "fix": "Suggested objectives: (1) Rank primary, secondary and tertiary amides and compounds of similar molar mass by boiling and melting point, using the number of N–H bonds. (2) Predict whether an amide is soluble in water.",
+   "author_call": true
+  },
+  {
+   "page": "597126",
+   "section": "7.6",
+   "severity": "Moderate",
+   "issue": "The objective says 'describe the preparation procedure', but the tested skill is predicting the amide. The page has no printed exercise.",
+   "evidence": "Objective: 'To describe the preparation procedure for amides.' Example 1 and Practice Problems 7.11 and 7.32 to 7.35 ask students to draw and name the amide. The Professor Tip rule that a tertiary amine gives only a salt is tested in Practice Problems 7.5, 7.71, 7.77.",
+   "fix": "Suggested objectives: (1) Predict and name the amide formed when a carboxylic acid is heated with ammonia or a primary or secondary amine. (2) Explain why a tertiary amine cannot form an amide. Add one printed exercise.",
+   "author_call": true
+  },
+  {
+   "page": "597127",
+   "section": "7.7",
+   "severity": "Moderate",
+   "issue": "The one objective asks only that students identify the reaction. The COR item and the problems ask for the products in acid and in base.",
+   "evidence": "Objective: 'To identify the typical reaction that amides undergo.' COR: 'Hydrolysis / Acid-catalyzed hydrolysis / Base-catalyzed hydrolysis'. The Professor Tip says 'On exams you will always be told acid or base'. Practice Problems 7.12, 7.36 to 7.41 and 7.52 ask for products. Exercise 7.7.1 does not say acid or base.",
+   "fix": "Suggested objectives: (1) Predict the products of amide hydrolysis in acid (carboxylic acid and ammonium salt) and in base (carboxylate salt and amine). (2) Compare amide hydrolysis with ester hydrolysis. State acid or base in Exercise 7.7.1.",
+   "author_call": true
+  },
+  {
+   "page": "597128",
+   "section": "7.8",
+   "severity": "Minor",
+   "issue": "The objective 'Decide whether a ring nitrogen is basic' has one self-check item on the page and no Practice Problem.",
+   "evidence": "'Check yourself' item e is the only practice. No problem in 7.13 asks whether a ring nitrogen is basic. The page has no Try It.",
+   "fix": "Add one or two items to 7.13, for example pyridine against pyrrole.",
+   "author_call": true
+  },
+  {
+   "page": "597129",
+   "section": "7.9",
+   "severity": "Moderate",
+   "issue": "The first objective is never practiced or assessed. Alkaloids are not a COR item.",
+   "evidence": "Objective: 'Define an alkaloid and name common examples and their plant sources.' Practice 7.9 does not ask for a definition, an example or a source. No problem in 7.13 is about alkaloids.",
+   "fix": "Add two recall items (one to Practice 7.9, one to 7.13), or drop the objective and keep the second one, which is taught and practiced.",
+   "author_call": true
+  },
+  {
+   "page": "597130",
+   "section": "7.10",
+   "severity": "Moderate",
+   "issue": "The objective is about how the polymers form. The COR item and the page's own practice are about recognizing the links and finding the monomers.",
+   "evidence": "Objective: 'Describe how polyamides and polyesters are formed.' COR: 'Recognizing functional groups in macromolecules (polyesters, polyamides, peptides)'. Lecture Connection 'Spotting ester and amide links in macromolecules'; Practice 7.10 a and b; Practice Problem 7.59.",
+   "fix": "Add: 'Recognize the ester or amide link in a polyester, polyamide or peptide, and identify the monomers it came from.'",
+   "author_call": true
+  },
+  {
+   "page": "597133",
+   "section": "7.13",
+   "severity": "Moderate",
+   "issue": "A Practice Problem tests a skill that no Chapter 7 section teaches.",
+   "evidence": "Practice Problem 7.62 asks about skeletal isomers of amines. A search of Sections 7.1 to 7.11 found no use of 'isomer'. The only mention is in the Chapter Guide.",
+   "fix": "Add a short isomer example to 7.1 with an objective, or move Problem 7.62 to the cumulative set.",
+   "author_call": true
+  },
+  {
+   "page": "597134",
+   "section": "8.1",
+   "severity": "Minor",
+   "issue": "Half of the objective is not practiced on the page.",
+   "evidence": "Objective: 'To recognize carbohydrates and classify them as mono-, di-, or polysaccharides.' Example 8.1.1 and Exercise 8.1.1 only ask whether a structure is a carbohydrate. Sorting into mono-, di- and polysaccharides is first practiced in Practice Problem 8.68.",
+   "fix": "Add one exercise that sorts five or six named sugars into the three classes.",
+   "author_call": true
+  },
+  {
+   "page": "597135",
+   "section": "8.2",
+   "severity": "Moderate",
+   "issue": "Most of COR item 9.2 is taught and tested on this page with no objective: Fischer projections and the four kinds of isomer.",
+   "evidence": "Objectives cover aldose or ketose, carbon count, and D or L. COR: 'Fischer Projections / Isomerism / Functional group isomers / Chirality: Enantiomers ... Diastereomers / Epimers'. The page has a table 'How to tell isomers of sugars apart', Figure 8.2.3, Examples 1 and 2 and a Try It on isomers. Practice Problems 8.8, 8.55, 8.61, 8.69 and 8.78 test them.",
+   "fix": "Add: (1) Read and draw a Fischer projection of a monosaccharide and count its chiral carbons. (2) Decide whether two sugars are enantiomers, diastereomers, epimers or functional group isomers.",
+   "author_call": true
+  },
+  {
+   "page": "597136",
+   "section": "8.3",
+   "severity": "Moderate",
+   "issue": "The only printed exercise tests a skill with no objective (blood glucose units and ranges). The objective itself is practiced only online.",
+   "evidence": "Objective: 'To identify the structures of D-glucose, D-galactose, and D-fructose and describe how they differ from each other.' Practice 8.3 a to c converts mmol/L to mg/dL and classifies fasting glucose values. The Professor Tip says 'What you must know is the unit (mg/dL)' and the cut-offs.",
+   "fix": "Add: 'Interpret a fasting blood glucose value in mg/dL as low, normal, prediabetes or diabetes.' Add one printed item that compares the three Fischer projections.",
+   "author_call": true
+  },
+  {
+   "page": "597138",
+   "section": "8.5",
+   "severity": "Moderate",
+   "issue": "One broad objective sits over two COR items and at least three separately tested skills. The page has no printed exercise.",
+   "evidence": "Objective: 'To identify the physical and chemical properties of monosaccharides.' COR: 'Oxidation to acidic sugars / Aldonic, aldaric and alduronic acids / Reducing Sugars / Reduction to sugar alcohols'. The Professor Tip says 'Know all four products'. Practice Problems 8.2, 8.6, 8.12, 8.31 to 8.42, 8.57, 8.60 and 8.74 test these.",
+   "fix": "Suggested objectives: (1) Explain the solubility and high melting points of monosaccharides with hydrogen bonding. (2) Decide whether a sugar is a reducing sugar. (3) Name the aldonic, aldaric or alduronic acid formed by oxidation and the sugar alcohol formed by reduction. Add one printed exercise.",
+   "author_call": true
+  },
+  {
+   "page": "597139",
+   "section": "8.6",
+   "severity": "Moderate",
+   "issue": "The idea the page calls 'the single most-tested idea in the chapter' has no objective. Neither do naming the glycosidic link or hydrolysis, which are COR items.",
+   "evidence": "Objectives: identify the structures of sucrose, lactose and maltose, and the monosaccharides needed to form them. The page teaches why maltose and lactose are reducing and sucrose is not, linkage names (Example 8.6.1, Exercise 8.6.1, Lecture Example 1) and hydrolysis. COR: 'Condensation reactions: glycosidic linkages / Hydrolysis of glycosidic linkages'. Practice Problems 8.38 to 8.40, 8.43 to 8.49, 8.54, 8.58, 8.73, 8.75, 8.81.",
+   "fix": "Add: (1) Name a glycosidic linkage as alpha or beta with its carbon numbers. (2) Predict whether a disaccharide is a reducing sugar. (3) Write the products of hydrolysis of a disaccharide and name the enzyme.",
+   "author_call": true
+  },
+  {
+   "page": "597140",
+   "section": "8.7",
+   "severity": "Moderate",
+   "issue": "The page has no printed worked example or exercise. Amylose and amylopectin, both named in the COR, and the iodine test are tested but not in the objective.",
+   "evidence": "Objective: 'To compare and contrast the structures and uses of starch, glycogen, and cellulose.' Practice is the online Try It and Practice Problems 8.13, 8.52, 8.59, 8.76. COR list: 'starch, amylose, amylopectin, glycogen, and cellulose'.",
+   "fix": "Reword: 'Compare amylose, amylopectin, glycogen and cellulose by linkage, branching, function and digestibility.' Add one printed exercise, for example a short matching set.",
+   "author_call": true
+  },
+  {
+   "page": "597144",
+   "section": "9.1",
+   "severity": "Moderate",
+   "issue": "Worst objective mismatch in these chapters. One objective covers a small part of the page. Six COR items taught and tested here have no objective.",
+   "evidence": "Objective: 'To recognize the structures of common fatty acids and classify them as saturated, monounsaturated, or polyunsaturated.' The page also teaches omega numbering (the Professor Tip says it is 'required in this course'), cis and trans, melting point ranking, hydrolyzable against non-hydrolyzable lipids, waxes (Example 4) and eicosanoids. COR: 'Cis-trans isomers / Melting point / Omega terminology / Waxes / Eicosanoids / Prostaglandins / Leukotrienes / Thromboxane'. Practice Problems 9.1, 9.9, 9.22, 9.23, 9.39, 9.40, 9.49, 9.51, 9.54, 9.59, 9.62, 9.63, 9.69.",
+   "fix": "Suggested objectives: (1) Classify a lipid as hydrolyzable or non-hydrolyzable. (2) Classify a fatty acid as saturated, monounsaturated or polyunsaturated, as cis or trans, and by omega number. (3) Rank fatty acids by melting point and explain the order. (4) Draw a wax from its acid and alcohol and give its hydrolysis products. (5) Recognize prostaglandins, thromboxanes and leukotrienes and state what each does. Consider moving waxes and eicosanoids to their own section or changing the page title.",
+   "author_call": true
+  },
+  {
+   "page": "597145",
+   "section": "9.2",
+   "severity": "Moderate",
+   "issue": "The reaction objective asks students to 'describe the importance' of the reactions, but the page and the problems ask them to predict and draw products. Saponification, a COR item, is not named in any objective.",
+   "evidence": "Objective: 'Describe the importance of key reactions of triglycerides, such as hydrolysis, hydrogenation, and oxidation.' The Lecture Connection says 'You must be able to draw every one of them'. Examples 1 and 2 and three figure prompts ask for products. Practice Problems 9.11, 9.25 to 9.30, 9.53, 9.64, 9.65 and 9.73 do the same. COR: 'Hydrolysis/Saponification'.",
+   "fix": "Suggested objectives: (1) Draw a triacylglycerol from glycerol and three fatty acids. (2) Predict the products of hydrogenation, acid or enzyme hydrolysis, and saponification of a triacylglycerol. (3) Explain how soap cleans. (4) Explain why unsaturated oils turn rancid.",
+   "author_call": true
+  },
+  {
+   "page": "597146",
+   "section": "9.3",
+   "severity": "Moderate",
+   "issue": "Both objectives use 'understand'. The part about infant respiratory distress syndrome is never practiced or assessed. The page has no Try It and no printed exercise.",
+   "evidence": "Objectives: 'Define glycerophospholipids and understand the structural features that allow them to organize into lipid bilayers.' and 'Understand the classification of glycerophospholipids and their role in infant respiratory distress syndrome.' No item on the page or in 9.8 asks about the syndrome or lung surfactant.",
+   "fix": "Suggested objectives: (1) Identify the parts of a glycerophospholipid and its polar head and nonpolar tails. (2) Explain why glycerophospholipids form a bilayer in water. (3) Recognize lecithin and cephalin. Add one item on lung surfactant or drop that part of the objective.",
+   "author_call": true
+  },
+  {
+   "page": "597147",
+   "section": "9.4",
+   "severity": "Moderate",
+   "issue": "Both objectives use 'understand'. The multiple sclerosis objective is never practiced or assessed. The skill the page stresses most (the amide bond) has no objective.",
+   "evidence": "Objectives: 'Define and understand the structure of sphingolipids, their subclasses, and their role in the nervous system.' and 'Understand the role of sphingolipids in multiple sclerosis.' Practice 9.4 and the Practice Problems do not ask about multiple sclerosis. The Professor Tip says ceramide and ganglioside will not be asked, although the objective lists 'subclasses'.",
+   "fix": "Suggested objectives: (1) Identify a sphingolipid by its sphingosine backbone and amide bond. (2) Tell sphingomyelin from a cerebroside. (3) State the role of sphingomyelin in the myelin sheath.",
+   "author_call": true
+  },
+  {
+   "page": "597148",
+   "section": "9.5",
+   "severity": "Moderate",
+   "issue": "The COR item on membrane transport is taught and tested here with no objective. The page has no printed worked example or exercise.",
+   "evidence": "COR: 'Cell membranes / Diffusion, facilitated, and active transports'. Professor Tip: 'On exams, sort membrane transport into the three types below'. Practice Problems 9.7, 9.42 to 9.44, 9.50 and 9.72 test it. The two objectives are about membrane lipids and how the parts are arranged. Osmosis and IV fluids are also taught with no objective and no problem.",
+   "fix": "Add: 'Classify the movement of a substance across a membrane as diffusion, facilitated transport or active transport, and say whether it needs a protein or ATP.' Add one printed exercise.",
+   "author_call": true
+  },
+  {
+   "page": "597149",
+   "section": "9.6",
+   "severity": "Moderate",
+   "issue": "One objective about steroid functions sits on a page that also holds a COR item (fat-soluble vitamins), the lipid recognition table and a lipid panel calculation. The only worked example tests the calculation.",
+   "evidence": "Objective: 'To identify the functions of steroids produced in mammals.' COR: 'Fat-soluble vitamins'. Example 1 'Read Rosa's lipid panel' uses LDL = total cholesterol − HDL − triglycerides/5. Practice Problems 9.41, 9.55, 9.56, 9.58 and 9.69 test vitamins, the panel and lipid recognition.",
+   "fix": "Suggested objectives: (1) Recognize the steroid nucleus and state the roles of cholesterol, bile salts, sex hormones and corticosteroids. (2) Name the fat-soluble vitamins and one function of each. (3) Classify a lipid from its structure and say whether it is hydrolyzable. (4) Read a lipid panel.",
+   "author_call": true
+  },
+  {
+   "page": "597154",
+   "section": "10.1",
+   "severity": "Moderate",
+   "issue": "Two of the three COR sub-items for this page are taught and tested with no objective: abbreviations and D/L.",
+   "evidence": "Objective: 'To recognize amino acids and classify them based on the characteristics of their side chains.' COR: 'Abbreviations: 1- and 3-letters / Stereochemistry / D- and L- notation'. The page says 'you should know the codes'. Practice Problems 10.9, 10.10, 10.14 to 10.26 and 10.78 test them.",
+   "fix": "Add: (1) Give the three-letter and one-letter codes of the 20 amino acids. (2) Label an amino acid as D or L from its Fischer projection and explain why glycine is not chiral.",
+   "author_call": true
+  },
+  {
+   "page": "597155",
+   "section": "10.2",
+   "severity": "Moderate",
+   "issue": "The one objective does not mention the isoelectric point or drawing the forms at different pH values, which are two COR sub-items and most of the practice.",
+   "evidence": "Objective: 'To explain how an amino acid can act as both an acid and a base.' COR: 'Zwitterion form / Isoelectric point / Structure above, below, and at pI'. The Lecture Connection calls this 'the draw it at three pH values section'. Practice Problems 10.3, 10.27 to 10.35, 10.56 and 10.59 test pI, charge and electrophoresis.",
+   "fix": "Add: (1) Draw the zwitterion of an amino acid. (2) Define the isoelectric point and draw the main form below, at and above the pI. (3) Predict the net charge of an amino acid at a given pH and the way it moves in electrophoresis.",
+   "author_call": true
+  },
+  {
+   "page": "597156",
+   "section": "10.3",
+   "severity": "Moderate",
+   "issue": "The biuret test is taught and tested with no objective. It is the COR lab test that tells amino acids from proteins.",
+   "evidence": "Objective: 'Explain what the ninhydrin test detects.' Practice 10.3 d and Practice Problem 10.54 use the biuret test. COR lab: 'Test to distinguish between amino acids and peptides/proteins'.",
+   "fix": "Reword: 'Explain what the ninhydrin and biuret tests detect and use them to tell free amino acids from proteins.'",
+   "author_call": true
+  },
+  {
+   "page": "597157",
+   "section": "10.4",
+   "severity": "Moderate",
+   "issue": "The skills the page names as its own (draw, name, count peptide bonds) and two COR items (naming peptides, hydrolysis) have no objective. The sequence objective is not practiced on the page.",
+   "evidence": "Objectives: 'Explain how a peptide is formed from individual amino acids.' and 'Explain why the sequence of amino acids in a protein is important.' Lecture Connection: 'The lecture skills are to draw a peptide from its name, name it from its structure, and count its peptide bonds.' COR: 'Hydrolysis of peptide linkage / Naming peptides'. Practice Problems 10.4, 10.11, 10.37 to 10.40, 10.60, 10.70, 10.73 to 10.76.",
+   "fix": "Add: (1) Draw a di- or tripeptide at pH 7.4 from its name and mark the peptide bonds and the N- and C-terminus. (2) Name a peptide and write it in three-letter and one-letter form. (3) Write the products of hydrolysis of a peptide.",
+   "author_call": true
+  },
+  {
+   "page": "597158",
+   "section": "10.5",
+   "severity": "Moderate",
+   "issue": "Two of the four objectives (denaturation) are not practiced on this page and repeat the objectives of 10.10. Two tested skills have no objective.",
+   "evidence": "Objectives 3 and 4: 'Explain what happens when proteins are denatured.' and 'Identify how a protein can be denatured.' Practice 10.5 has no denaturation item and the page has no Try It. Fibrous or globular (Practice 10.5 c; Practice Problem 10.63) and surface or interior (Example 1; Practice 10.5 d; Practice Problem 10.12) have no objective.",
+   "fix": "Move the two denaturation objectives to 10.10, or add one denaturation item to Practice 10.5. Add: 'Classify a protein as fibrous or globular and predict whether a segment lies on the surface or in the interior.'",
+   "author_call": true
+  },
+  {
+   "page": "597159",
+   "section": "10.6",
+   "severity": "Minor",
+   "issue": "Peptide naming and hydrolysis are taught again here after 10.4, and the net charge of a peptide is practiced with no objective on either page.",
+   "evidence": "'Naming peptides' and Example 1 repeat 10.4. Example 2 finds the net charge of KGDAF at pH 7.4. Practice Problems 10.74 and 10.81 test peptide charge.",
+   "fix": "Keep one full treatment of naming (10.4) and point to it. Add a peptide charge objective to 10.4 or 10.6.",
+   "author_call": true
+  },
+  {
+   "page": "597160",
+   "section": "10.7",
+   "severity": "Minor",
+   "issue": "The objective uses 'understand', which cannot be measured.",
+   "evidence": "Objective: 'Define the secondary structure of proteins and understand the structural features of major secondary structures, including α-helix, β-pleated sheet, random coil, and triple helix structures.'",
+   "fix": "Reword: 'Define secondary structure, describe the α-helix, β-pleated sheet and triple helix, and name the interaction that holds them together.'",
+   "author_call": false
+  },
+  {
+   "page": "597161",
+   "section": "10.8",
+   "severity": "Minor",
+   "issue": "The objective uses 'understand', which cannot be measured. The page's own skill statement is better.",
+   "evidence": "Objective: 'Define the tertiary structure of proteins and understand the interactions that form and maintain the tertiary structure.' Lecture Connection: 'given two side chains, name the interaction between them'.",
+   "fix": "Reword: 'Define tertiary structure and name the interaction (hydrophobic, hydrogen bond, salt bridge or disulfide bond) between two given side chains.'",
+   "author_call": false
+  },
+  {
+   "page": "597162",
+   "section": "10.9",
+   "severity": "Moderate",
+   "issue": "The second half of the objective is not taught or practiced.",
+   "evidence": "Objective: 'Define the quaternary structure of proteins and explain why some proteins need more than one chain.' The page says some proteins 'require more than one polypeptide' and that hemoglobin subunits 'work cooperatively', but gives no reason. Practice 10.9 and Practice Problems 10.8, 10.49 and 10.79 do not ask why.",
+   "fix": "Reword: 'Define quaternary structure, decide whether a protein has it, and name what holds the subunits together.' Or add two sentences on why hemoglobin needs four subunits and one item on it.",
+   "author_call": true
+  },
+  {
+   "page": "597163",
+   "section": "10.10",
+   "severity": "Moderate",
+   "issue": "Misfolding has an objective but no practice or assessment. Protein hydrolysis, a COR item that the page says is always on the exam, has no objective.",
+   "evidence": "Objective 1: 'Describe protein misfolding and the diseases associated with it.' No example, exercise or Practice Problem covers misfolding, amyloid or prions. COR: 'Protein Hydrolysis and Denaturation'. Lecture Connection: 'the exam always asks you to tell them apart'. Practice Problems 10.7, 10.76 and 10.80 test denaturation against hydrolysis.",
+   "fix": "Add: (1) Tell denaturation from hydrolysis and state which levels of structure each destroys. (2) Match a denaturing agent to the interactions it breaks. Add one or two items on misfolding to 10.12, or mark misfolding as background.",
+   "author_call": true
+  },
+  {
+   "page": "597110",
+   "section": "6.2 and others",
+   "severity": "Minor",
+   "issue": "Some objectives start with 'To', while most start with the verb. The boxes read unevenly.",
+   "evidence": "Objectives that start with 'To': 6.2, 6.7, 7.6, 7.7, 8.1, 8.3, 8.5, 8.7, 9.1, 9.6, 10.1, 10.2. Example: 'To describe the preparation of carboxylic acids.'",
+   "fix": "Drop the leading 'To' so every objective starts with its verb.",
+   "author_call": false
+  },
+  {
+   "page": "work/learning_objectives.json",
+   "section": "6.7, 6.10, 7.2, 7.11, 8.7",
+   "severity": "Minor",
+   "issue": "The audit's learning_objectives.json file has no entry for five section pages that do have a Learning Objectives box. This is a problem in the audit work file, not in the book.",
+   "evidence": "Pages 597115 (6.7), 597118 (6.10), 597122 (7.2), 597131 (7.11) and 597140 (8.7) each show a Learning Objectives box in the review text. Objectives for these pages in this report were taken from the page text.",
+   "fix": "Rebuild the JSON from the page text before other tools rely on it.",
+   "author_call": false
+  }
+ ],
+ "not_reviewed": [
+  "Chapter landing pages 597044, 597045, 597046, 597047 and 597048 were not read in full.",
+  "Chapter Guide pages 6.11, 7.12, 8.8, 9.7 and 10.11 were not read in full.",
+  "Practice Games pages 6.13, 7.14, 8.10, 9.9 and 10.13 were not read.",
+  "Practice Problems pages 6.12, 7.13, 8.9, 9.8 and 10.12: every problem stem was read. The answers and the board-style case sets were not read.",
+  "The online Try It sets, Hands-on Labs and embedded videos were not opened. Only their titles and one-line descriptions on each page were read.",
+  "The lab manual was not read. Its source was searched by keyword only, to check the lab rows.",
+  "Print-only duplicate answer keys on section pages were skipped."
+ ]
+}

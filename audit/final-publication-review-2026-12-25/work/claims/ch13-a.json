@@ -1,0 +1,272 @@
+[
+ {
+  "page": "597051",
+  "section": "13",
+  "kind": "credit",
+  "text": "Chapter opener photo 'Running woman during 21 km' by Peter van der Sluijs",
+  "source_given": "Wikimedia Commons, https://commons.wikimedia.org/wiki/File:Running_woman_during_21_km.JPG, CC0 1.0",
+  "status": "credit complete",
+  "note": "Checked through the Commons API today: author Peter van der Sluijs, license CC0."
+ },
+ {
+  "page": "597051",
+  "section": "13",
+  "kind": "credit",
+  "text": "Rosa's Story illustration rosa-13.jpg",
+  "source_given": "'Illustration created with ChatGPT (OpenAI); released under CC0'",
+  "status": "credit complete",
+  "note": "AI origin is disclosed."
+ },
+ {
+  "page": "597051",
+  "section": "13",
+  "kind": "credit",
+  "text": "Embedded video 'What is ATP?' (Amoeba Sisters, YouTube)",
+  "source_given": "'Video by the Amoeba Sisters on YouTube, embedded here. It is not covered by this book's Creative Commons license.' https://www.youtube.com/watch?v=23ZzI6WZS28",
+  "status": "credit complete",
+  "note": "Video not watched; length (5:52) and captions not verified."
+ },
+ {
+  "page": "597051",
+  "section": "13",
+  "kind": "claim",
+  "text": "Hypoglycemia is blood glucose below 70 mg/dL; treat with 15 g of fast-acting carbohydrate (four glucose tablets) and recheck in 15 minutes",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Matches the American Diabetes Association level 1 threshold and the '15-15 rule'. Four tablets is right for the common 4 g tablet. A source line may be on the Chapter Guide page (outside this packet)."
+ },
+ {
+  "page": "597188",
+  "section": "13.1",
+  "kind": "credit",
+  "text": "Section text adapted from Malik, Introduction to Organic and Biochemistry, 9.1 Basics of metabolism",
+  "source_given": "Link to the LibreTexts source page; 'public domain' with link to the Public Domain Mark",
+  "status": "credit complete",
+  "note": "The ethanol and acetyl-ACP reaction images come from this source and are covered by this line."
+ },
+ {
+  "page": "597188",
+  "section": "13.1",
+  "kind": "credit",
+  "text": "Digestive system illustration (in the Stage 1 heading)",
+  "source_given": "'Image: National Cancer Institute, public domain, via Wikimedia Commons'",
+  "status": "credit incomplete",
+  "note": "No link to the source file. Credit is in the running text, not a caption."
+ },
+ {
+  "page": "597188",
+  "section": "13.1",
+  "kind": "credit",
+  "text": "Animal cell diagram",
+  "source_given": "'Image: National Human Genome Research Institute, Public domain', https://www.genome.gov/genetics-glossary/Cell",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597188",
+  "section": "13.1",
+  "kind": "credit",
+  "text": "Mitochondrion cutaway diagram",
+  "source_given": "'Diagram: LadyofHats, public domain, via Wikimedia Commons'",
+  "status": "credit incomplete",
+  "note": "No link to the source file."
+ },
+ {
+  "page": "597188",
+  "section": "13.1",
+  "kind": "credit",
+  "text": "Figure 13.1.5, malate dehydrogenase active site",
+  "source_given": "'(Malate Dehydrogenase Active Site.jpg: Pssangderivative work:Miguelferig, CC0, via Wikimedia Commons)'",
+  "status": "credit incomplete",
+  "note": "Run-together credit and no link. Commons API today: 'Malate dehydrogenase active site.svg', Miguelferig, CC0, derived from the JPG by Pssang (public domain). License is fine; wording needs repair (finding gives new text)."
+ },
+ {
+  "page": "597188",
+  "section": "13.1",
+  "kind": "claim",
+  "text": "A person makes about their own body mass of ATP each day, while the body holds only a small pool (a few hundred grams at most)",
+  "source_given": "Törnroth-Horsefield and Neutze, 'Opening and closing the metabolite gate', https://pmc.ncbi.nlm.nih.gov/articles/PMC2604989/",
+  "status": "sourced",
+  "note": "Opened today: 'On any given day you turn over your body weight equivalent in ATP'. The pool size ('a few hundred grams at most') is not in that article; it is a commonly quoted estimate (about 50 to 250 g)."
+ },
+ {
+  "page": "597188",
+  "section": "13.1",
+  "kind": "claim",
+  "text": "Glucose oxidation releases 2808 kJ/mol; photosynthesis needs the same",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard enthalpy of combustion of glucose is about 2803 to 2808 kJ/mol, so the value is right as a heat. (The free-energy change, about 2870 kJ/mol or 686 kcal/mol, is a different number; no conflict found inside this packet.)"
+ },
+ {
+  "page": "597188",
+  "section": "13.1",
+  "kind": "claim",
+  "text": "ATP hydrolysis: 30.5 kJ/mol (7.3 kcal/mol); ADP to AMP: -30.5 kJ/mol",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "ATP value is the standard one and matches CONVENTIONS.md. For ADP to AMP, references give about -30.5 to -32.8 kJ/mol."
+ },
+ {
+  "page": "597188",
+  "section": "13.1",
+  "kind": "claim",
+  "text": "Thiamine is given before or with IV dextrose in a patient suspected of deficiency; poor intake occurs in alcohol use disorder, after bariatric surgery and with severely restricted diets",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard current practice, worded with the qualifier 'suspected of deficiency'. No source line in the box."
+ },
+ {
+  "page": "597188",
+  "section": "13.1",
+  "kind": "claim",
+  "text": "Glossitis and angular cheilitis suggest riboflavin and niacin deficiency",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard teaching (other causes such as iron, folate and B12 deficiency exist; the text says 'thinks of', which is fair)."
+ },
+ {
+  "page": "597188",
+  "section": "13.1",
+  "kind": "claim",
+  "text": "Some diseases, such as type 2 diabetes and cancer, disrupt normal metabolism, and the differences allow therapeutic interventions",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "General statement from the source text; acceptable without a citation."
+ },
+ {
+  "page": "597189",
+  "section": "13.2",
+  "kind": "credit",
+  "text": "Section text, table and uncaptioned images adapted from Ball, Hill and Scott, The Basics of GOB Chemistry, 20.1",
+  "source_given": "Link to the LibreTexts source page; CC BY-NC-SA 3.0 with link; 'This page is licensed CC BY-NC-SA 4.0'",
+  "status": "credit complete",
+  "note": "A second statement at the page bottom says the original material is CC BY 4.0; see LICENSE finding."
+ },
+ {
+  "page": "597189",
+  "section": "13.2",
+  "kind": "credit",
+  "text": "Figure 13.2.1, Hydrolysis of ATP to Form ADP",
+  "source_given": "'(Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0.)'",
+  "status": "credit complete",
+  "note": "No link in the caption itself; the link is in the page attribution line."
+ },
+ {
+  "page": "597189",
+  "section": "13.2",
+  "kind": "claim",
+  "text": "ATP concentration in the cell is 0.5 to 2.5 mg/mL",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "From the source text. Equals about 1 to 5 mM (molar mass 507 g/mol), which is the usual range."
+ },
+ {
+  "page": "597189",
+  "section": "13.2",
+  "kind": "claim",
+  "text": "Table 13.2.1: energies of hydrolysis of phosphate compounds",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "No source for the values. Three rows differ from current biochemistry texts (ATP to AMP + PPi, acetyl phosphate, arginine phosphate); the rows used in examples agree. The ATP to ADP row (-7.5) differs from the 7.3 the page tells students to use."
+ },
+ {
+  "page": "597189",
+  "section": "13.2",
+  "kind": "claim",
+  "text": "Muscle holds a few seconds' worth of creatine phosphate as an ATP buffer",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard physiology (roughly 10 seconds of maximal effort)."
+ },
+ {
+  "page": "597189",
+  "section": "13.2",
+  "kind": "claim",
+  "text": "CK-MB rises within hours of a myocardial infarction and was the standard marker for decades; troponin is more specific and is drawn first today",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Current and correct."
+ },
+ {
+  "page": "597189",
+  "section": "13.2",
+  "kind": "claim",
+  "text": "CK is ordered to follow rhabdomyolysis after crush injuries, prolonged immobility, extreme exertion, heat stroke or statin side effects; heat stroke is a risk for farmworkers and others who work outdoors in Valley summers",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct. The Central Valley reference is general and not a statistic."
+ },
+ {
+  "page": "597191",
+  "section": "13.3",
+  "kind": "credit",
+  "text": "Section text adapted from Ball, Hill and Scott, The Basics of GOB Chemistry, 20.2",
+  "source_given": "Link to the LibreTexts source page; CC BY-NC-SA 3.0 with link; 'This page is licensed CC BY-NC-SA 4.0'",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597191",
+  "section": "13.3",
+  "kind": "credit",
+  "text": "Figure 13.3.2, The Principal Events and Sites of Carbohydrate Digestion",
+  "source_given": "'(Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0; redrawn with the disaccharidases and the two kinds of absorption added.)'",
+  "status": "credit complete",
+  "note": "Changes are stated, as the license requires."
+ },
+ {
+  "page": "597191",
+  "section": "13.3",
+  "kind": "credit",
+  "text": "Embedded video 'Digestive System' (Amoeba Sisters, YouTube)",
+  "source_given": "'Video by the Amoeba Sisters on YouTube, embedded here. It is not covered by this book's Creative Commons license.' https://www.youtube.com/watch?v=1UvuBYUbFk0",
+  "status": "credit complete",
+  "note": "Video not watched; length (8:43) and captions not verified."
+ },
+ {
+  "page": "597191",
+  "section": "13.3",
+  "kind": "claim",
+  "text": "In about 65% of people, lactase declines after early childhood",
+  "source_given": "MedlinePlus Genetics, Lactose intolerance, https://medlineplus.gov/genetics/condition/lactose-intolerance/",
+  "status": "sourced",
+  "note": "Opened today: 'Approximately 65 percent of the human population has a reduced ability to digest lactose after infancy.' The book presents this as the usual human pattern, not a disease, and does not tie it to race."
+ },
+ {
+  "page": "597191",
+  "section": "13.3",
+  "kind": "claim",
+  "text": "Undigested lactose is fermented by colon bacteria to gas and short-chain acids; symptoms within an hour or two of dairy",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard; MedlinePlus (already cited in the box) gives 30 minutes to 2 hours."
+ },
+ {
+  "page": "597191",
+  "section": "13.3",
+  "kind": "claim",
+  "text": "Lactose-free infant formula is used for a baby who cannot tolerate standard formula after gastroenteritis has temporarily stripped the brush border",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Secondary lactase deficiency is real, and the sentence is limited to babies who cannot tolerate standard formula. Most infants with gastroenteritis do not need a formula change; a source would help. Wording 'does the same job' is addressed in a finding."
+ },
+ {
+  "page": "597191",
+  "section": "13.3",
+  "kind": "claim",
+  "text": "Galactosemia requires avoiding all milk sugar; milk-protein allergy is an immune reaction to casein or whey",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct."
+ },
+ {
+  "page": "597191",
+  "section": "13.3",
+  "kind": "claim",
+  "text": "Pepsin works at pH 1 to 2; glucose and galactose are absorbed by active transport and fructose by facilitated diffusion; monosaccharides go to the liver by the portal vein",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard physiology; correct."
+ }
+]

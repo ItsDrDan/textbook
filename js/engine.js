@@ -228,7 +228,7 @@ const MK='Markovnikov’s rule: the H adds to the C=C carbon that already has mo
 const TPL={
  combustion(){const u=Math.random();const c=u<.12?{f:C('C1CCCCC1','cyclohexane'),C:6,H:12,O:0}:u<.35?(n=>({f:alcohol(n,1),C:n,H:2*n+2,O:1}))(rnd(1,3)):(n=>({f:alkane(n),C:n,H:2*n+2,O:0}))(rnd(1,8));
   let a=1,o=(2*c.C+c.H/2-c.O)/2,co=c.C,w=c.H/2;if(o%1){a*=2;o*=2;co*=2;w*=2}
-  return {type:'Combustion',cls:'Combustion',set:'hydrocarbon',reactants:[{...c.f,coef:a>1?a:''},T(`${o} O₂`)],cond:'spark',products:[T(`${co} CO₂`),T(`${w} H₂O`)],draw:null,rev:null,
+  return {type:'Combustion',cls:'Combustion',excl:['Oxidation'],set:'hydrocarbon',reactants:[{...c.f,coef:a>1?a:''},T(`${o} O₂`)],cond:'spark',products:[T(`${co} CO₂`),T(`${w} H₂O`)],draw:null,rev:null,
    rule:`Combustion: ${c.O?'an alcohol':'a hydrocarbon'} burns in O₂ to make CO₂ and H₂O and releases energy. Every C–H and C–C bond is broken, so the carbon chain does not survive.`,hint:'Look at the products: only CO₂ and H₂O, made from an organic compound and oxygen.'}},
  substitution(){const X=pick(['Cl','Br']);const r=pick([[alkane(1),halo(1,1,X)],[alkane(2),halo(2,1,X)],[CY.ane,CY[X]]]);
   return {type:'Halogenation (substitution)',cls:'Substitution',set:'hydrocarbon',reactants:[r[0],T(X+'₂')],cond:'light (hν)',products:[r[1],T('H'+X)],draw:[0],rev:{idx:[0],prompt:`Draw the alkane that reacted with ${X}₂ in light to give ${r[1].name}.`},

@@ -1,0 +1,452 @@
+[
+ {
+  "page": "597138",
+  "section": "8.5",
+  "kind": "credit",
+  "text": "Adapted text (from Ball, Hill and Scott 16.5)",
+  "source_given": "Adapted from 16.5: Properties of Monosaccharides ... CC BY-NC-SA 3.0; page licensed CC BY-NC-SA 4.0; edits described",
+  "status": "credit complete",
+  "note": "Source title, authors, link and license all present. A second line at the page bottom says the original material is CC BY 4.0; the two statements are consistent."
+ },
+ {
+  "page": "597138",
+  "section": "8.5",
+  "kind": "credit",
+  "text": "Figure 8.5.1 Benedict's test photo (three test tubes)",
+  "source_given": "(Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0.)",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597138",
+  "section": "8.5",
+  "kind": "credit",
+  "text": "Uncaptioned reaction scheme (Tollens' and Benedict's oxidation of an aldose), lt-file 128187",
+  "source_given": "Page-level line: 'Adapted from 16.x ... (Ball, Hill and Scott), CC BY-NC-SA 3.0 ... This page is licensed CC BY-NC-SA 4.0'",
+  "status": "credit complete",
+  "note": "Third-party figure with no caption, so it has no credit of its own; it is covered only by the page-level adaptation line. Acceptable, but the bottom line 'Captioned figures: Daniel Kwasniewski ... unless noted' does not speak to uncaptioned figures."
+ },
+ {
+  "page": "597138",
+  "section": "8.5",
+  "kind": "credit",
+  "text": "Video 'Oxidation and Reduction of Carbohydrates' (YouTube pwyW-X99GI8)",
+  "source_given": "Video by Daniel Kwasniewski on the ItsDrDan YouTube channel",
+  "status": "credit complete",
+  "note": "Author's own video. Captions are said to be available via CC; not verified in this review."
+ },
+ {
+  "page": "597138",
+  "section": "8.5",
+  "kind": "claim",
+  "text": "Clinitest: green = very little sugar; brick-red = more than 2 g/100 mL of urine",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "From the source textbook; historical product. Plausible (Clinitest top of scale is 2%)."
+ },
+ {
+  "page": "597138",
+  "section": "8.5",
+  "kind": "claim",
+  "text": "Glucose dissolves at roughly 900 g/L at room temperature; sucrose more",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Checked from memory of reference data: about 909 g/L at 25 C for glucose, about 2000 g/L for sucrose. Correct."
+ },
+ {
+  "page": "597138",
+  "section": "8.5",
+  "kind": "claim",
+  "text": "Melting points: glucose about 146 C, sucrose about 186 C; hexane boils at 69 C",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (alpha-D-glucose 146 C, also given in Section 8.4)."
+ },
+ {
+  "page": "597138",
+  "section": "8.5",
+  "kind": "claim",
+  "text": "Relative sweetness: fructose 170, glucose 75, maltose 30, lactose 15 (table values 173, 74, 32, 16); xylitol about 100, sorbitol about 60; sucralose about 600 times",
+  "source_given": "Points to the table in Section 8.3",
+  "status": "sourced",
+  "note": "Matches the Section 8.3 table (173, 74, 32, 16; sucralose 60,000 on the sucrose = 100 scale). Sugar alcohol values have no source."
+ },
+ {
+  "page": "597138",
+  "section": "8.5",
+  "kind": "claim",
+  "text": "Renal threshold for glucose typically about 180 mg/dL",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard value; qualified with 'though it varies'."
+ },
+ {
+  "page": "597138",
+  "section": "8.5",
+  "kind": "claim",
+  "text": "Clinitest was used to screen infants' urine for galactose (galactosemia)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct historically (urine reducing substances)."
+ },
+ {
+  "page": "597138",
+  "section": "8.5",
+  "kind": "claim",
+  "text": "Newborn jaundice is mostly unconjugated bilirubin: low glucuronosyltransferase and shorter red-cell life span",
+  "source_given": "MSD Manual Professional Version, Neonatal Hyperbilirubinemia, https://www.msdmanuals.com/professional/pediatrics/metabolic-electrolyte-and-toxic-disorders-in-neonates/neonatal-hyperbilirubinemia, accessed 2026",
+  "status": "sourced",
+  "note": "Link returned 200 in the audit link check."
+ },
+ {
+  "page": "597138",
+  "section": "8.5",
+  "kind": "claim",
+  "text": "Glucuronidation of bilirubin and of drugs such as acetaminophen",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct."
+ },
+ {
+  "page": "597138",
+  "section": "8.5",
+  "kind": "claim",
+  "text": "IV mannitol is an osmotic diuretic; oral sorbitol is an osmotic laxative",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct; stated as fact, not as advice."
+ },
+ {
+  "page": "597138",
+  "section": "8.5",
+  "kind": "claim",
+  "text": "Plaque bacteria ferment sorbitol slowly and xylitol almost not at all; xylitol enters Streptococcus mutans and slows its growth; chewing raises saliva flow",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct as far as I know; needs a dental source."
+ },
+ {
+  "page": "597138",
+  "section": "8.5",
+  "kind": "claim",
+  "text": "Yeast ferments glucose, fructose, sucrose and maltose but not lactose or starch; galactose slowly if at all",
+  "source_given": "Lab manual Experiment 8 (linked)",
+  "status": "sourced",
+  "note": "Matches the linked lab experiment topic; lab manual text itself not opened in this review."
+ },
+ {
+  "page": "597139",
+  "section": "8.6",
+  "kind": "credit",
+  "text": "Adapted text (from Ball, Hill and Scott 16.6)",
+  "source_given": "Adapted from 16.6: Disaccharides ... CC BY-NC-SA 3.0; page licensed CC BY-NC-SA 4.0",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597139",
+  "section": "8.6",
+  "kind": "credit",
+  "text": "Figure 8.6.1 Equilibrium mixture of maltose isomers",
+  "source_given": "(Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0.)",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597139",
+  "section": "8.6",
+  "kind": "credit",
+  "text": "Five uncaptioned source figures: maltose formation, lactose hydrolysis, sucrose formation, Example and Exercise trisaccharides",
+  "source_given": "Page-level line: 'Adapted from 16.x ... (Ball, Hill and Scott), CC BY-NC-SA 3.0 ... This page is licensed CC BY-NC-SA 4.0'",
+  "status": "credit complete",
+  "note": "No captions, so no per-figure credit; covered by the page-level adaptation line only."
+ },
+ {
+  "page": "597139",
+  "section": "8.6",
+  "kind": "credit",
+  "text": "Video 'Dehydration Synthesis and Hydrolysis' (Amoeba Sisters, YouTube ALFE2tNIY5c)",
+  "source_given": "Video by the Amoeba Sisters on YouTube, embedded here. It is not covered by this book's Creative Commons license.",
+  "status": "credit complete",
+  "note": "Embedded, not copied; license status stated."
+ },
+ {
+  "page": "597139",
+  "section": "8.6",
+  "kind": "claim",
+  "text": "Lactose supplies about 40% of the energy a fully breast-fed infant takes in",
+  "source_given": "B. Grenov et al., Undernourished Children and Milk Lactose, Food and Nutrition Bulletin, 2016, https://doi.org/10.1177/0379572116629024",
+  "status": "sourced",
+  "note": "DOI returned 403 to the automated link check (publisher bot block); not opened."
+ },
+ {
+  "page": "597139",
+  "section": "8.6",
+  "kind": "claim",
+  "text": "Human milk about 7% lactose; cow's milk about 4.5-5%; lactose about one-sixth as sweet as sucrose; maltose about 30%",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard values; sweetness matches the Section 8.3 table."
+ },
+ {
+  "page": "597139",
+  "section": "8.6",
+  "kind": "claim",
+  "text": "Lactose is important 'in the production of penicillin'",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Dated (early fermentation practice). See findings."
+ },
+ {
+  "page": "597139",
+  "section": "8.6",
+  "kind": "claim",
+  "text": "Most adults worldwide make less lactase after childhood",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Supported by NIDDK (about 68% of the world's population has lactose malabsorption), which the Valley Connection cites further down."
+ },
+ {
+  "page": "597139",
+  "section": "8.6",
+  "kind": "claim",
+  "text": "'The most common treatment for lactose intolerance ... is the use of lactase preparations (e.g., Lactaid)'",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "NIDDK treatment page puts diet change first; lactase products 'can help some people'. https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance/treatment (fetched 2026-12-25). See findings."
+ },
+ {
+  "page": "597139",
+  "section": "8.6",
+  "kind": "claim",
+  "text": "Classic galactosemia occurs in about 1 in 30,000 to 60,000 newborns; U.S. newborns are screened; lifelong galactose-restricted diet",
+  "source_given": "MedlinePlus Genetics, Galactosemia, https://medlineplus.gov/genetics/condition/galactosemia/",
+  "status": "sourced",
+  "note": "Link 200. The frequency matches MedlinePlus as I recall it; page not re-opened."
+ },
+ {
+  "page": "597139",
+  "section": "8.6",
+  "kind": "claim",
+  "text": "About 68 lb of refined cane and beet sugar per person available in 2023, down from about 102 lb in 1972",
+  "source_given": "USDA Economic Research Service, https://www.ers.usda.gov/data-products/charts-of-note/110515",
+  "status": "sourced",
+  "note": "Fetched 2026-12-25: 68.4 lb in 2023 and 102.3 lb in 1972. Correct."
+ },
+ {
+  "page": "597139",
+  "section": "8.6",
+  "kind": "claim",
+  "text": "Widespread use of sucrose is a contributing factor to obesity and tooth decay",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "General statement from the source text."
+ },
+ {
+  "page": "597139",
+  "section": "8.6",
+  "kind": "claim",
+  "text": "Tulare County ranked first of U.S. counties in milk sales, about $2.8 billion (2022 Census of Agriculture)",
+  "source_given": "USDA NASS, 2022 Census of Agriculture County Profile: Tulare County, California (PDF link), 2024",
+  "status": "sourced",
+  "note": "Link 200; figure not re-checked against the PDF."
+ },
+ {
+  "page": "597139",
+  "section": "8.6",
+  "kind": "claim",
+  "text": "Dairy is California's most valuable farm commodity ($8.6 billion in 2024); the state leads the nation in dairy production",
+  "source_given": "California Department of Food and Agriculture, Value of California Ag Production Tops $60 Billion for First Time, 2025",
+  "status": "sourced",
+  "note": "Link 200; figure not re-checked."
+ },
+ {
+  "page": "597139",
+  "section": "8.6",
+  "kind": "claim",
+  "text": "About 68% of people worldwide and about 36% in the U.S. have trouble digesting lactose; more common among African American, American Indian, Asian American and Hispanic/Latino people; least common with European ancestry; symptoms within a few hours",
+  "source_given": "NIDDK, Definition & Facts for Lactose Intolerance and Symptoms & Causes of Lactose Intolerance (both linked)",
+  "status": "sourced",
+  "note": "Both pages fetched 2026-12-25. Numbers and groups match. NIDDK's numbers are for lactose malabsorption; the page's 'trouble digesting lactose' is a fair paraphrase, but the heading 'Lactose intolerance' blurs the two (see findings)."
+ },
+ {
+  "page": "597139",
+  "section": "8.6",
+  "kind": "claim",
+  "text": "More than half of Fresno County residents are Hispanic or Latino",
+  "source_given": "(U.S. Census), no link or year",
+  "status": "unsourced",
+  "note": "Named source only. Correct as far as I know (about 54 to 55%). Add the QuickFacts link and year."
+ },
+ {
+  "page": "597139",
+  "section": "8.6",
+  "kind": "claim",
+  "text": "S. mutans is considered the major bacterial cause of tooth decay; its glucosyltransferases use only sucrose and build glucans for plaque",
+  "source_given": "Zhang Q et al., Int J Oral Sci 2021, https://pmc.ncbi.nlm.nih.gov/articles/PMC8481554/",
+  "status": "sourced",
+  "note": "Link 200; not re-read."
+ },
+ {
+  "page": "597139",
+  "section": "8.6",
+  "kind": "claim",
+  "text": "Plaque bacteria turn sugars into acids that demineralize enamel",
+  "source_given": "NIDCR, Tooth Decay, https://www.nidcr.nih.gov/health-info/tooth-decay/more-info",
+  "status": "sourced",
+  "note": "Link redirects to https://www.nidcr.nih.gov/health-info/tooth-decay (200). Consider updating the URL."
+ },
+ {
+  "page": "597139",
+  "section": "8.6",
+  "kind": "claim",
+  "text": "ADA suggests eating sweets with meals and rinsing with water afterward; sticky foods stay on teeth longer",
+  "source_given": "American Dental Association MouthHealthy, How to Avoid Cavities During the Holiday Season (linked)",
+  "status": "sourced",
+  "note": "Link 200; not re-read."
+ },
+ {
+  "page": "597139",
+  "section": "8.6",
+  "kind": "claim",
+  "text": "Lactulose: galactose beta(1->4) fructose; not hydrolyzed by human enzymes; laxative; traps ammonia as ammonium; used in liver failure",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Chemistry checked (4-O-beta-D-galactopyranosyl-D-fructose). Clinical use is standard; needs a source line."
+ },
+ {
+  "page": "597139",
+  "section": "8.6",
+  "kind": "claim",
+  "text": "Critical pH about 5.5; saliva needs roughly 20 to 60 minutes to restore pH (Stephan curve); bedtime bottles and sucrose-sweetened liquid medicines cause early childhood caries",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard dental teaching; needs a source line."
+ },
+ {
+  "page": "597139",
+  "section": "8.6",
+  "kind": "claim",
+  "text": "Sucrose is 'the most abundant disaccharide in nature'; cane and beet juices are 14-20% sucrose",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Commonly stated; fine."
+ },
+ {
+  "page": "597140",
+  "section": "8.7",
+  "kind": "credit",
+  "text": "Adapted text (from Ball, Hill and Scott 16.7)",
+  "source_given": "Adapted from 16.7: Polysaccharides ... CC BY-NC-SA 3.0; page licensed CC BY-NC-SA 4.0",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597140",
+  "section": "8.7",
+  "kind": "credit",
+  "text": "Figure 8.7.1 Amylose",
+  "source_given": "(Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0.)",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597140",
+  "section": "8.7",
+  "kind": "credit",
+  "text": "Figure 8.7.3 Cellulose (structure and electron micrograph)",
+  "source_given": "(Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0.)",
+  "status": "credit complete",
+  "note": "The micrograph inside the figure may have its own original credit in the source book; only the Ball, Hill and Scott credit is given."
+ },
+ {
+  "page": "597140",
+  "section": "8.7",
+  "kind": "credit",
+  "text": "Career Focus photo (diabetes educator at Naval Medical Center Portsmouth)",
+  "source_given": "(Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0.)",
+  "status": "credit complete",
+  "note": "The picture looks like a U.S. Navy photo that the source book reused; the page credits the source book only. Author or librarian may wish to add the original credit if the source book gives one."
+ },
+ {
+  "page": "597140",
+  "section": "8.7",
+  "kind": "credit",
+  "text": "Figures 8.7.2, 8.7.4, 8.7.5, 8.7.6 (author's own)",
+  "source_given": "Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.",
+  "status": "credit complete",
+  "note": "Figure 8.7.2 replaces the source book's branching figure with the author's own drawing and keeps the source caption title; fine."
+ },
+ {
+  "page": "597140",
+  "section": "8.7",
+  "kind": "claim",
+  "text": "Starch is more than 50% of our carbohydrate intake; potatoes 15%, wheat 55%, corn 65%, rice 75% starch; natural starch 10-30% amylose",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "From the source textbook."
+ },
+ {
+  "page": "597140",
+  "section": "8.7",
+  "kind": "claim",
+  "text": "Liver glycogen 4-8% by weight, skeletal muscle 0.5-1.0%; about three-quarters of body glycogen is in muscle; glycogen covers the first day of fasting",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "From the source textbook; consistent with standard physiology (muscle is often given as 1 to 2%)."
+ },
+ {
+  "page": "597140",
+  "section": "8.7",
+  "kind": "claim",
+  "text": "Cellulose is over 50% of the carbon in the plant kingdom; cotton about 95% cellulose, wood about 50%",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "From the source textbook."
+ },
+ {
+  "page": "597140",
+  "section": "8.7",
+  "kind": "claim",
+  "text": "In 2024 polyester was about 59% of world fiber production, cotton about 19%, cellulose-based fibers about 6%",
+  "source_given": "Textile Exchange, Materials Market Report 2025, https://www.textileexchange.org/resources/materials-market-report-2025/",
+  "status": "sourced",
+  "note": "The audit link check reported that this URL starts a file download instead of opening a page; my own check got a 403 (bot block), so I could not confirm either the behavior or the numbers. They match my memory of the report."
+ },
+ {
+  "page": "597140",
+  "section": "8.7",
+  "kind": "claim",
+  "text": "Certified diabetes educators were renamed certified diabetes care and education specialists in 2020",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (CBDCE name change, 2020)."
+ },
+ {
+  "page": "597140",
+  "section": "8.7",
+  "kind": "claim",
+  "text": "Heparin is a sulfated polysaccharide of uronic acids and amino sugars; too large and charged to be absorbed by mouth",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct."
+ },
+ {
+  "page": "597140",
+  "section": "8.7",
+  "kind": "claim",
+  "text": "Alginate impression material gels with calcium ions; carboxymethylcellulose thickens toothpaste and artificial saliva",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct."
+ },
+ {
+  "page": "597140",
+  "section": "8.7",
+  "kind": "claim",
+  "text": "Amylose up to about 4000 units; cellulose often 5000 or more units; glycogen 'smaller' than amylopectin",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Reasonable ranges; sizes vary by source."
+ }
+]

@@ -1,0 +1,137 @@
+[
+ {
+  "page": "597132",
+  "section": "7.12",
+  "kind": "claim",
+  "text": "Amine drugs (lidocaine, diphenhydramine, dopamine, morphine) are dispensed as ammonium salts because the salt dissolves and the free amine often does not",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct and standard (hydrochlorides; morphine as sulfate). Section 7.3 gives DailyMed labels for the anesthetics."
+ },
+ {
+  "page": "597132",
+  "section": "7.12",
+  "kind": "claim",
+  "text": "Local anesthetics are amides (lidocaine, articaine) or esters (benzocaine), and the link decides how they are metabolized",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Articaine is the exception: amide-type but hydrolyzed mostly by blood and tissue esterases at its ester side group. https://en.wikipedia.org/wiki/Articaine ; Oertel et al., Clin Pharmacokinet 1997. See findings."
+ },
+ {
+  "page": "597132",
+  "section": "7.12",
+  "kind": "claim",
+  "text": "Amide-type local anesthetics are broken down mainly in the liver (Case Question 7.2)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "True for lidocaine, mepivacaine, prilocaine, bupivacaine; not for articaine."
+ },
+ {
+  "page": "597132",
+  "section": "7.12",
+  "kind": "claim",
+  "text": "Putrescine and cadaverine, diamines made by bacteria in periodontal pockets, add to periodontal odor",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Repeats Section 7.2, which also gives no source. Plausible (volatile sulfur compounds are the main cause; diamines contribute); a citation in 7.2 would help."
+ },
+ {
+  "page": "597132",
+  "section": "7.12",
+  "kind": "claim",
+  "text": "Chlorhexidine and cetylpyridinium chloride work as cations",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Section 7.3 gives one further-reading link (ChemistryViews, The Chemistry of Dental Care, Part 3). Correct."
+ },
+ {
+  "page": "597132",
+  "section": "7.12",
+  "kind": "claim",
+  "text": "Opioids and nicotine are alkaloids",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Too broad: Section 7.9 itself says fentanyl is not an alkaloid. See findings."
+ },
+ {
+  "page": "597132",
+  "section": "7.12",
+  "kind": "claim",
+  "text": "Dopamine is low in Parkinson disease; SSRI antidepressants block serotonin reuptake",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard textbook facts; taught in Section 7.11 without a citation."
+ },
+ {
+  "page": "597132",
+  "section": "7.12",
+  "kind": "claim",
+  "text": "Lidocaine works less well in acidic, inflamed tissue because more of it is the charged ammonium ion",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard pharmacology; Section 7.3 cites DailyMed labels for the cartridge pH range (about 3.3–6.8)."
+ },
+ {
+  "page": "597132",
+  "section": "7.12",
+  "kind": "claim",
+  "text": "A dental cartridge contains lidocaine hydrochloride at pH 4.5 (Exercise 7)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Inside the range Section 7.3 cites (3.3–6.8); fine as an exercise value."
+ },
+ {
+  "page": "597132",
+  "section": "7.12",
+  "kind": "claim",
+  "text": "Hydrochloride salts are 'more stable on the shelf' (Case Question 7.1 answer)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "General statement; acceptable but not supported on the page."
+ },
+ {
+  "page": "597132",
+  "section": "7.12",
+  "kind": "claim",
+  "text": "Boiling points: propanamide 213 °C (a solid); N,N-dimethylmethanamide 153 °C",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Agree with standard reference values and with the tables in Sections 7.2 and 7.5."
+ },
+ {
+  "page": "597132",
+  "section": "7.12",
+  "kind": "claim",
+  "text": "Polyglycolic acid sutures dissolve (ester links hydrolyze); nylon and Kevlar are polyamides",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Sourced in Section 7.10 (Szabelski and Karpiński 2024; Melega et al. 2021)."
+ },
+ {
+  "page": "597132",
+  "section": "7.12",
+  "kind": "credit",
+  "text": "Captioned figures on the page (Figures 7.12.1 and 7.12.2, concept map, roadmap, worked-example and exercise structures)",
+  "source_given": "Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.",
+  "status": "credit complete",
+  "note": "All captioned figures are the author's own drawings; none is third-party."
+ },
+ {
+  "page": "597132",
+  "section": "7.12",
+  "kind": "credit",
+  "text": "Drawn reaction examples (four uncaptioned reaction pictures in the 'Show a drawn example' box)",
+  "source_given": "Reaction examples drawn with the Bond Voyage! engine (ItsDrDan), CC BY 4.0.",
+  "status": "credit incomplete",
+  "note": "Names the author by handle, not 'Daniel Kwasniewski' as the book's credit rule asks. See findings."
+ },
+ {
+  "page": "597132",
+  "section": "7.12",
+  "kind": "credit",
+  "text": "Page text (summary, key terms, worked examples, exercises)",
+  "source_given": "",
+  "status": "credit incomplete",
+  "note": "No authorship or license line for the text on this page; section pages have one. See findings."
+ }
+]

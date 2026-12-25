@@ -1,0 +1,272 @@
+[
+ {
+  "page": "597071",
+  "section": "2.7",
+  "kind": "claim",
+  "text": "Carbon monoxide poisoning 'still kills hundreds of people in the United States every year, most often in winter'",
+  "source_given": "CDC, MMWR, 2017, https://www.cdc.gov/mmwr/volumes/66/wr/mm6608a9.htm",
+  "status": "sourced",
+  "note": "Fetched: QuickStats, 2,244 unintentional CO deaths 2010-2015 (393 in 2015), highest in winter months. Supports the sentence."
+ },
+ {
+  "page": "597071",
+  "section": "2.7",
+  "kind": "claim",
+  "text": "Clinical note: CO binds hemoglobin far more tightly than O2; a standard pulse oximeter cannot tell COHb from O2Hb; CO-oximetry confirms poisoning",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct, standard clinical teaching. A source (for example CDC clinical guidance on CO poisoning) would be easy to add."
+ },
+ {
+  "page": "597071",
+  "section": "2.7",
+  "kind": "claim",
+  "text": "'paraffins', from Latin parum affinis, 'little affinity'",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard etymology; from the Ball source text."
+ },
+ {
+  "page": "597071",
+  "section": "2.7",
+  "kind": "claim",
+  "text": "Unburned fuel adds VOCs; heat of burning makes NOx; ground-level ozone forms from NOx + VOCs in sunlight; stratospheric ozone protects",
+  "source_given": "1. U.S. EPA, Ground-level Ozone Basics; 2. U.S. EPA, Basic Information about NO2 (links on page)",
+  "status": "sourced",
+  "note": "Not re-fetched; matches EPA's standard description."
+ },
+ {
+  "page": "597071",
+  "section": "2.7",
+  "kind": "claim",
+  "text": "More than 85% of the Valley's NOx comes from mobile sources; NOx is the major ingredient for ozone and fine-particle pollution",
+  "source_given": "3. San Joaquin Valley APCD, Comments on CARB's Revised Draft 2020 Mobile Source Strategy, 2021 (ww2.arb.ca.gov PDF)",
+  "status": "sourced",
+  "note": "Read the PDF: 'over 85% of emissions of oxides of nitrogen (NOx), the major precursor for both ozone and PM2.5 formation in the Valley, comes from mobile sources.' Letter is dated May 14, 2021; figure will age."
+ },
+ {
+  "page": "597071",
+  "section": "2.7",
+  "kind": "claim",
+  "text": "ALA 2026 State of the Air (2022-2024 data): Visalia 2nd, Bakersfield 3rd, Fresno 5th worst for ozone",
+  "source_given": "4. American Lung Association, 'State of the Air' 2026 California press release, https://www.lung.org/media/press-releases/fy26-sota-california",
+  "status": "sourced",
+  "note": "Fetched: Visalia 2nd (92.7 days), Bakersfield 3rd (75), Fresno 5th (54.5); data 2022-2024. Needs a yearly update."
+ },
+ {
+  "page": "597071",
+  "section": "2.7",
+  "kind": "claim",
+  "text": "Ozone inflames airways, worsens asthma; children, older adults, people with asthma and outdoor workers at highest risk",
+  "source_given": "5. U.S. EPA, Health Effects of Ozone Pollution",
+  "status": "sourced",
+  "note": "Not re-fetched; consistent with EPA's page. 'including farmworkers' is the author's example of outdoor workers."
+ },
+ {
+  "page": "597071",
+  "section": "2.7",
+  "kind": "claim",
+  "text": "What respiratory therapists do",
+  "source_given": "6. U.S. BLS, Occupational Outlook Handbook: Respiratory Therapists",
+  "status": "sourced",
+  "note": "Not re-fetched."
+ },
+ {
+  "page": "597071",
+  "section": "2.7",
+  "kind": "credit",
+  "text": "Section text adapted from Ball, Hill and Scott, 12.7 Chemical Properties of Alkanes",
+  "source_given": "Adapted-from note with link and CC BY-NC-SA 3.0; page licensed CC BY-NC-SA 4.0",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597072",
+  "section": "2.8",
+  "kind": "claim",
+  "text": "Table 2.8.1 uses of halogenated hydrocarbons (CFC-11 foaming plastics, CFC-12 refrigerant, methylchloroform chip cleaning, CH3Cl refrigerant)",
+  "source_given": "none (from the Ball source text)",
+  "status": "doubtful",
+  "note": "Dated: these uses were phased out (Montreal Protocol; U.S. production of CFCs and methyl chloroform ended 1996). Presented in the present tense. See findings."
+ },
+ {
+  "page": "597072",
+  "section": "2.8",
+  "kind": "claim",
+  "text": "Many chlorinated hydrocarbons are suspected carcinogens and cause liver damage; CCl4 forms phosgene with water at high temperature",
+  "source_given": "none (Ball source text)",
+  "status": "unsourced",
+  "note": "Consistent with standard toxicology references."
+ },
+ {
+  "page": "597072",
+  "section": "2.8",
+  "kind": "claim",
+  "text": "Ethyl chloride spray is an external local anesthetic that works by cooling",
+  "source_given": "none",
+  "status": "unsourced",
+  "note": "Correct (vapocoolant)."
+ },
+ {
+  "page": "597072",
+  "section": "2.8",
+  "kind": "claim",
+  "text": "U.S. production of halons ended in 1994; only recycled halons are used today",
+  "source_given": "U.S. EPA, Halons Program, https://www.epa.gov/ozone-layer-protection/halons-program",
+  "status": "sourced",
+  "note": "Fetched: 'On January 1, 1994, production and import of virgin halons were phased out in the United States'; recycled halons are the only supply."
+ },
+ {
+  "page": "597072",
+  "section": "2.8",
+  "kind": "claim",
+  "text": "CFCs release Cl in the stratosphere and destroy ozone; HCFCs being phased out; HFCs are strong greenhouse gases being cut back; HFOs break down quickly",
+  "source_given": "none",
+  "status": "unsourced",
+  "note": "Correct to my knowledge (Montreal Protocol, Kigali Amendment). A single source such as the EPA ozone-layer or HFC phasedown page would support the paragraph."
+ },
+ {
+  "page": "597072",
+  "section": "2.8",
+  "kind": "claim",
+  "text": "Ozone holes occur mainly over Antarctica, grow from late August through early October, and usually close in December",
+  "source_given": "Copernicus Atmosphere Monitoring Service, ozone hole report, 2025 (link on page)",
+  "status": "sourced",
+  "note": "Fetched page summary supports closure around late November-December (2025 closed 1 December) and says a maximum in early September is 'fairly typical'; the exact 'late August through early October' wording was not confirmed from that page."
+ },
+ {
+  "page": "597072",
+  "section": "2.8",
+  "kind": "claim",
+  "text": "Image shows 24 September 2006; 2006 hole is the largest on record averaged over September-October; largest single-day area 9 September 2000",
+  "source_given": "NASA Earth Observatory (two links on page)",
+  "status": "sourced",
+  "note": "Not re-fetched; matches NASA Ozone Watch records as I know them."
+ },
+ {
+  "page": "597072",
+  "section": "2.8",
+  "kind": "credit",
+  "text": "Figure 2.8.1 ozone-hole image",
+  "source_given": "'Image courtesy of NASA Ozone Watch; see NASA Earth Observatory, Ozone Hole Reaches Record Size' with link",
+  "status": "credit incomplete",
+  "note": "Source named and linked, but no license or public-domain statement in the caption."
+ },
+ {
+  "page": "597072",
+  "section": "2.8",
+  "kind": "claim",
+  "text": "Halothane was a standard anesthetic for decades; replaced in the U.S. by sevoflurane and similar drugs; still used in some parts of the world",
+  "source_given": "none in this box (OpenAnesthesia cited lower on the page)",
+  "status": "unsourced",
+  "note": "Correct."
+ },
+ {
+  "page": "597072",
+  "section": "2.8",
+  "kind": "claim",
+  "text": "Sevoflurane C4H3F7O and isoflurane C3H2ClF5O boil near 59 °C and 49 °C; not flammable; largely exhaled unchanged",
+  "source_given": "none",
+  "status": "unsourced",
+  "note": "Formulas checked by atom count; boiling points match reference values (58.6 and 48.5 °C)."
+ },
+ {
+  "page": "597072",
+  "section": "2.8",
+  "kind": "claim",
+  "text": "Chloroform introduced 1847, caused liver damage and dangerous heart rhythms; halothane adopted 1956, later linked to a rare hepatitis",
+  "source_given": "OpenAnesthesia, Halothane, https://www.openanesthesia.org/keywords/halothane/",
+  "status": "sourced",
+  "note": "Fetched: halothane 'entered clinical practice in 1956'; halothane hepatitis 1/6000 to 1/35,000. The source does not cover the chloroform date or its toxic effects; those are correct but unsourced."
+ },
+ {
+  "page": "597072",
+  "section": "2.8",
+  "kind": "credit",
+  "text": "Section text adapted from Ball, Hill and Scott, 12.8 Halogenated Hydrocarbons",
+  "source_given": "Adapted-from note with link and license",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597073",
+  "section": "2.9",
+  "kind": "claim",
+  "text": "Cyclopropane boils at −33 °C; potent quick-acting anesthetic; no longer used because it forms explosive mixtures with air and oxygen",
+  "source_given": "none (Ball source text)",
+  "status": "unsourced",
+  "note": "Correct (bp −32.9 °C)."
+ },
+ {
+  "page": "597073",
+  "section": "2.9",
+  "kind": "credit",
+  "text": "Figure 2.9.1 ball-and-spring model of cyclopropane",
+  "source_given": "'Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0.'",
+  "status": "credit complete",
+  "note": "Source and license named; no link in the caption, but the page's adapted-from note links the source."
+ },
+ {
+  "page": "597073",
+  "section": "2.9",
+  "kind": "credit",
+  "text": "Uncaptioned figure cycloalkanes.jpg (CH2 rings 'or' polygons) from the Ball source",
+  "source_given": "covered by the page's adapted-from note",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597073",
+  "section": "2.9",
+  "kind": "credit",
+  "text": "Section text adapted from Ball, Hill and Scott, 12.9 Cycloalkanes",
+  "source_given": "Adapted-from note with link and license",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597074",
+  "section": "2.10",
+  "kind": "claim",
+  "text": "Petrolatum and mineral oil are mixtures of long-chain alkanes used as skin barriers; paraffin wax is solid alkanes of roughly 20-40 carbons used in dental wax-ups, bite registration and floss coatings",
+  "source_given": "none",
+  "status": "unsourced",
+  "note": "Chemically sound; carbon range matches common references for paraffin wax."
+ },
+ {
+  "page": "597074",
+  "section": "2.10",
+  "kind": "claim",
+  "text": "For patients on supplemental oxygen, petroleum-based products on the face are discouraged as a fire risk; water-based products are used instead",
+  "source_given": "MedlinePlus, Oxygen safety, https://medlineplus.gov/ency/patientinstructions/000049.htm",
+  "status": "sourced",
+  "note": "Fetched: 'Do not use Vaseline or other petroleum-based creams and lotions on your face or upper part of your body unless you talk to your respiratory therapist or health care provider first'; water-based products listed as safe."
+ },
+ {
+  "page": "597074",
+  "section": "2.10",
+  "kind": "claim",
+  "text": "CO binds hemoglobin far more tightly than O2 (Case Question 2.3)",
+  "source_given": "none",
+  "status": "unsourced",
+  "note": "Correct; same claim as 2.7."
+ },
+ {
+  "page": "597074",
+  "section": "2.10",
+  "kind": "credit",
+  "text": "Reaction drawings",
+  "source_given": "'Reaction examples drawn with the Bond Voyage! engine (ItsDrDan), CC BY 4.0'",
+  "status": "credit complete",
+  "note": "Uses 'ItsDrDan' where the book's rule is 'Daniel Kwasniewski'."
+ },
+ {
+  "page": "597074",
+  "section": "2.10",
+  "kind": "credit",
+  "text": "Two embedded YouTube videos",
+  "source_given": "Title, length, 'Daniel Kwasniewski (ItsDrDan)'",
+  "status": "credit complete",
+  "note": "Author's own videos."
+ }
+]

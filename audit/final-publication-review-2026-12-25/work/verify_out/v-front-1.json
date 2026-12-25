@@ -1,0 +1,284 @@
+{
+ "batch": "v-front-1",
+ "results": [
+  {
+   "id": "front-a-F001",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted frames to listen.html in pages/live: 125 pages, one each, none on the front matter pages. Read listen.html in the repo: audio element with controls and preload=\"none\", a Speed menu, the note \"N minutes, computer voice.\" and a \"Read the words\" link. The report row 1.2.1 still says \"The book has no audio-only media.\"",
+   "reason": "The report's sentence is now false, and the proposed wording matches what I found in the player. But this is a conformance rating in the accessibility report: the author should test the player (keyboard, screen reader, the words link) and then set the wording for 1.2.1, Scope, 1.4.2 and 2.1.2 together.",
+   "audio": false
+  },
+  {
+   "id": "front-a-F002",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the report text (last full scan November 20, 199 pages; 1,407 images; 194 tables; 274 frames). Counted the 201 repo page copies: 426 frames (all titled), 214 tables (2 with no caption), 2,984 img tags (312 print QR codes, 2,672 others, 71 with empty alt). Git log shows releases on December 23, 24 and 25 after the last test dates.",
+   "reason": "The report describes an older book and its counts no longer match. Rerunning the scan and restating the counts, dates and book version is the author's job; nothing here can be fixed by a text swap.",
+   "audio": false
+  },
+  {
+   "id": "front-a-F003",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the report rows against the pages. The exam-prep table on How to Use This Book has header cells but no caption. Bare web addresses are used as link text on the home page, About This Book, For Instructors, Course Outline Alignment and the report itself, and the lab table has 17 links all named \"Open\". Scope says the games had no keyboard or screen-reader test while rows 2.2.1 and 2.5.1 make claims that cover them. I did not retest contrast, text spacing or 200% zoom.",
+   "reason": "Several \"Supports\" ratings say more than the tests behind them, and rows 1.3.1 and 2.4.4 are contradicted by the front matter. Each rating is the author's call: add the test, or lower the rating and say what was tested.",
+   "audio": false
+  },
+  {
+   "id": "front-a-F004",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the report page: the only date is \"Last tested: November 20, 2026\", no book version is named, and the attribution line has no AI wording. About This Book and For Instructors do have it.",
+   "reason": "Only the author knows whether AI tools helped write this report, so the attribution wording is his to set. He should also add a report date and the book version when the report is updated.",
+   "audio": false
+  },
+  {
+   "id": "front-a-F005",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Compared the two pages. About This Book says the Try It widgets and games \"work from the keyboard\" and the games have no required timed mode. The report's Scope says the games have had no full scan, no keyboard-only play-through and no screen-reader test. Counted 17 Hands-on Lab boxes that frame game parts inside section pages.",
+   "reason": "The statement claims more than the report supports. The proposed text is reasonable, but this is the public accessibility statement, so the author should approve the wording (or test the games and keep the claim).",
+   "audio": false
+  },
+  {
+   "id": "front-a-F006",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted pictures in the repo page copies: of 2,672 pictures that are not QR codes, 556 sit outside any figure element and 66 more are in a figure with no caption, so about 620 have no visible caption (for example the small structure drawings inside exercises in 7.1). The reviewer's 1,162 looks too high: the Lewis diagrams in 1.1 that the reviewer names do have captions. The report rates 6 criteria \"Partially supports\". I could not check the figure 875.",
+   "reason": "\"Every figure ... a visible caption\" is not true for several hundred inline drawings, and \"built to meet\" reads stronger than the report. Rewording the accessibility statement is the author's decision; if he uses the reviewer's text he should not rely on the 1,162 count.",
+   "audio": false
+  },
+  {
+   "id": "front-a-F007",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the report: \"Last tested: November 20, 2026 (every page) ... the full automated scan was not repeated.\" About This Book says every page was scanned before publication. Git log shows page changes on December 23 to 25.",
+   "reason": "The sentence implies the current version was scanned. The author must either rescan the release version or give the date of the last full scan.",
+   "audio": false
+  },
+  {
+   "id": "front-a-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read both pages and the code. About This Book says \"nothing is graded or tracked\". How to Use This Book says answers are counted anonymously and that Do Not Track or Global Privacy Control turns this off. practice.html line 22 loads games/track.js; I read that script: it posts practice counts to a Google Apps Script address, says it sends no names, emails or student IDs, and switches off for Do Not Track and Global Privacy Control. The old text occurs once, inside one list item, and the new text has no tags.",
+   "reason": "The two pages contradict each other and the code shows the How to Use wording is the true one. The new sentence only repeats what the book already says on the other page. It is privacy wording, so the author may want to glance at it, but it adds no new claim.",
+   "audio": false
+  },
+  {
+   "id": "front-a-F009",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched Education Code 66406.9 from california.public.law: campuses must highlight in the online schedule the courses that \"exclusively use digital course materials that are free of charge to students\", with a low-cost print option allowed. The audit's STANDARDS_RESEARCH.md quotes the Chancellor's Office FAQ: a section that requires a paid homework system is not a zero-textbook-cost section.",
+   "reason": "Whether a section qualifies depends on everything the instructor requires and on the college's own marking, so the flat \"qualify\" is too strong. This is a legal and policy statement, so the author (with the OER liaison) should choose the wording.",
+   "audio": false
+  },
+  {
+   "id": "front-a-F010",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the review text of Section 6.1 (page 597109). Exercise 6.1.1 and 6.1.2 (4-bromo-5-methylhexanoic acid, 2-bromo-4-methylpentanoic acid) sit in the adapted source text, above the note \"Adapted from 15.1: Carboxylic Acids - Structures and Names\" (Ball, Hill and Scott). I did not open the source book page to match the exercises word for word.",
+   "reason": "\"All practice problems and examples are original\" is too broad, because adapted sections keep source examples and exercises. This sentence is part of the sources and licence statement, so the author should set the wording.",
+   "audio": false
+  },
+  {
+   "id": "front-a-F011",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted the credit wordings in the 201 page copies. \"Figure: ItsDrDan\" appears only on About This Book itself. \"Diagram: Daniel Kwasniewski\" is on 4 other pages and \"Bond Voyage! engine\" on 8. The line \"Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.\" is on 145 pages.",
+   "reason": "The bullet names caption wordings the book mostly no longer uses. But it is the licence statement, and the proposed text says the line is \"at the foot of each page\" when it is on 145 of 201 pages. The author should word it, together with the redraw question in F012.",
+   "audio": false
+  },
+  {
+   "id": "front-a-F012",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Section 7.1 (page 597121): Figure 1 keeps the source caption (\"The Structure of Amines Compared to Water, an Alcohol, and an Ether\"), the picture is a redraw (figures/batchGG/p597121-586.svg), the page is adapted from Ball, Hill and Scott (CC BY-NC-SA 3.0), and the foot says \"Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.\" Many inline pictures have no caption, so the foot line does not name them.",
+   "reason": "The licensing statement is silent on uncaptioned pictures and on figures redrawn from a source figure on a CC BY-NC-SA page. That is a licence question for the author and the OER librarian.",
+   "audio": false
+  },
+  {
+   "id": "front-a-F013",
+   "verdict": "AUTHOR",
+   "valid": "could not check",
+   "severity_ok": true,
+   "check": "Confirmed the two statements on About This Book (state-funded OER award; games and Try It widgets all rights reserved) and 144 Try It frames. LICENSE.md in the repo says the bank questions are CC BY 4.0 and the widget code is not. I could not see the award terms, so I cannot say whether they require CC BY.",
+   "reason": "Only the author and the OER liaison can check the award's licence condition. Note that the CC BY-NC-SA pages are required by the source books' ShareAlike terms, so the award could not change those.",
+   "audio": false
+  },
+  {
+   "id": "front-a-F014",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the paragraph. Two lines below, the same section says both source books are \"CC BY-NC-SA 3.0\" and that their ShareAlike terms require the adapted pages to \"stay under a NonCommercial-ShareAlike license\", so each carries a CC BY-NC-SA 4.0 notice. I did not fetch the LibreTexts source pages again.",
+   "reason": "The sentence tells readers the adapted pages stay NonCommercial-ShareAlike and carry version 4.0. That is correct, and the page states the 3.0 source licence right below. This is a wording preference in a licence statement, below the bar for a publication fix. If the author does want it, the same change must be made on the home page.",
+   "audio": false
+  },
+  {
+   "id": "front-a-F015",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the home page licence note. It does not say the sources were version 4.0. It tells readers which licence the adapted pages carry and to follow the licence shown on each page.",
+   "reason": "Same as F014: the note is correct about what a reader must do. Changing \"stay\" is a wording preference in a licence statement, so leave it unless the author asks, and then change both pages together.",
+   "audio": false
+  },
+  {
+   "id": "front-a-F016",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched the front matter pages (About, How to Use, report, alignment, For Instructors, home, title page, Licensing, InfoPage) for \"Listen\", \"listen.html\" and \"recording\": no matches. 125 section pages have the Listen frame, and listen.html prints \"computer voice\".",
+   "reason": "The front matter never mentions the recordings or that the voice is computer made. Adding a bullet to the AI statement, a line in How to Use and a version history entry is new author wording, and he should name the tool himself.",
+   "audio": false
+  },
+  {
+   "id": "front-a-F017",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Git log shows published batches on December 24 and 25 (redrawn figures, credit line, Listen boxes, wording corrections on 26 pages). About This Book says \"last updated December 23, 2026\" and the version history stops at 1.4.",
+   "reason": "The date is stale, but the right date is the day the audit fixes are published, which may not be December 25, and the version history needs a new entry in the author's words. Set both at publish time.",
+   "audio": false
+  },
+  {
+   "id": "front-a-F018",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the course outline (item \"Isomers and Conformers\": single bonds rotate to give conformations of the same molecule), tools/CONVENTIONS.md (\"no conformers\"), and tools/ISSUE_LEDGER.md line 98 (\"Out-of-scope source removed: ... 5.5 conformers\"). Opened the earliest repo copy of Section 5.5: the removed source text was a passage on conformational isomers (energy minima, energy barriers, butane conformers). It has no Newman projections, chair flips, staggered or eclipsed wording.",
+   "reason": "The outline does name conformers, so the reviewer has a point about the label. But the replacement is not right: what was cut was the conformer passage in 5.5, not Newman projections or chair flips, so the new text would state something the history does not support. The current words match the author's convention record and \"removed or shortened\" is accurate.",
+   "audio": false
+  },
+  {
+   "id": "front-a-F019",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the report row 1.2.2: every one of the 78 embedded videos has English captions; 4 have only automatic captions. Counted 78 video frames and 75 different videos in the page copies. I could not check caption status on YouTube.",
+   "reason": "\"Every video has captions\" is true as written, in a study tip for students, and the report and its known issues list already give the automatic-caption detail. Adding it here is optional, not a correction.",
+   "audio": false
+  },
+  {
+   "id": "front-a-F020",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted the \"Tell Dr. Dan (no name is sent)\" link to report.html: on 155 pages, none of them front matter. The front matter pages give only \"tell your instructor\" and the GitHub issues link, and contain no email address.",
+   "reason": "Readers outside the author's class have no way to report a barrier without a public GitHub account. Which contact to publish (the report link, a college email, a department address) is the author's choice.",
+   "audio": false
+  },
+  {
+   "id": "front-a-F021",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read pages/live/598377.html as it is now: it has the \"Review games and exam prep\" heading, both paragraphs, the five-row table and the print note. Commit fece02b (December 25, 13:36) says it synced this page with the live book. I did not fetch the live page myself.",
+   "reason": "This was true when the reviewer looked, but the repo copy was synced after that, so there is nothing left to fix. The edits for this page still match once each.",
+   "audio": false
+  },
+  {
+   "id": "front-a-F023",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted box titles that start \"Hands-on Lab:\" in the page copies: 17, in 1.3, 1.5, 1.7, 3.2, 4.1, 5.5, 6.10, 8.2, 9.2, 10.2 (two), 10.4, 10.9, 11.3, 11.4, 12.2 and 15.5. The old text occurs once; only the number word changes.",
+   "reason": "The count is wrong (eleven) and 17 is confirmed from the pages.",
+   "audio": false
+  },
+  {
+   "id": "front-a-F024",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted frames to practice.html: 144, on 123 pages, and 144 box titles that start \"Try It\". The old text occurs once.",
+   "reason": "\"About 120\" is out of date. \"About 140\" is true for 144 boxes and keeps the author's rounded style.",
+   "audio": false
+  },
+  {
+   "id": "front-a-F025",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted the print QR images by file name: 144 for Try It boxes, 18 for Hands-on Labs and 35 for virtual labs, 197 in all. The page says 162. The old text occurs once and the sentence still reads correctly without the number.",
+   "reason": "The number is wrong. Dropping it fixes the sentence and stops it going stale again.",
+   "audio": false
+  },
+  {
+   "id": "front-a-F028",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the attribution box on How to Use This Book: no AI wording. About This Book and For Instructors have \"with AI assistance; reviewed by the author\".",
+   "reason": "Only the author knows whether AI tools helped draft this page, so he should set the attribution line.",
+   "audio": false
+  },
+  {
+   "id": "front-a-F029",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the course outline lab list (\"Lipids: Saponification - Making Soaps; Properties of soaps\"). Read the 9.2 In the Lab box: Experiment 9 is solubility, the bromine test and a hand lotion, and it links \"Making and Testing Soap (simulation) (a new lab, not in the lab manual yet)\". In the lab manual repo, exp09.js has no soap or saponification; the soap lab exists only as a draft (draft_soap.js). Experiment 6 Part C saponifies methyl salicylate, which is not soap making.",
+   "reason": "The page says one outline lab topic is missing from the manual, and there are two. This is the course-outline map, so the author should word it. The next sentence on this page (\"a simulation for each of these topics\") and the matching sentence on For Instructors (\"simulated-urine analysis is not yet in the manual. Both topics have a virtual lab\") need the same change, and the proposed edit does not cover them.",
+   "audio": false
+  },
+  {
+   "id": "front-a-F031",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Opened the three sections. 13.7 has its own heading \"Regulation: one switch, two enzymes\" (insulin and glucagon on glycogen synthase and phosphorylase). 13.8 has its own heading \"Reciprocal regulation\". 13.9 covers the wider hormone picture (fed and fasting, stress, diabetes).",
+   "reason": "The reviewer says regulation is taught mainly in 13.9, but each listed section already teaches the regulation of its own pathway. The rows are not wrong. Adding 13.9 is an optional extra to the outline map, which is the author's choice.",
+   "audio": false
+  },
+  {
+   "id": "front-a-F034",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Listed the 30 In the Lab box titles by page. Every section in the lab table has a box except 3.4, which only says \"(Experiment 3 – Hydrocarbons; In the Lab, Section 3.7)\" in a sentence. The old text occurs once. The table caption makes the same claim and is not in the reviewer's edit.",
+   "reason": "The sentence is slightly wrong for one table cell, and the new wording is true and keeps the useful 3.4 link. I added the table caption so the two agree.",
+   "extra_edits": [
+    {
+     "file": "pages/live/597272.html",
+     "old": "the book sections whose &ldquo;In the Lab&rdquo; boxes point to them</caption>",
+     "new": "the book sections that point to them</caption>"
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "front-a-F035",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read For Instructors: the remix paragraph covers pages written for the book and pages adapted from the two CC BY-NC-SA books only. About This Book lists 20 Malik pages. A Malik page foot (for example 9.4) says the adapted text is public domain and \"the original material on this page ... is CC BY 4.0; the adapted text keeps its source license\".",
+   "reason": "The gap is real but small. The proposed text says Malik pages \"are CC BY 4.0\", while the pages themselves say the Malik text stays public domain and only the new material is CC BY 4.0. Licence guidance for adopters is the author's wording to set.",
+   "audio": false
+  },
+  {
+   "id": "front-a-F037",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the title page source: the QR script is hard coded to the /Workbench/ address and the canvas has no label. Page 488223 is the book's home page in the snapshot list. I did not test that the @go/page address opens from a QR scan, and I could not check where LibreTexts will place the released book.",
+   "reason": "Where the released book lives is for the author and LibreTexts to decide, and LibreTexts may rebuild this title page when the book moves. The canvas label is also not in the proposed edit.",
+   "audio": false
+  }
+ ],
+ "new_findings": [],
+ "not_checked": []
+}

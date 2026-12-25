@@ -1,0 +1,146 @@
+[
+ {
+  "page": "597075",
+  "section": "2.11",
+  "kind": "claim",
+  "text": "ADAPT homework: each student gets 40 questions drawn from a bank of 75, 100 points, three attempts, hint after a wrong answer; questions public under CC BY 4.0",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Platform statement, not a science claim. The bank size agrees with the two local Chapter 2 QTI exports (54 + 21 = 75 items). The 40-question draw, points, attempts and the public CC BY setting were not checked in ADAPT."
+ },
+ {
+  "page": "597075",
+  "section": "2.11",
+  "kind": "claim",
+  "text": "Problem 2.61: boiling points pentane 36 C, 2-methylbutane 28 C, 2,2-dimethylpropane 10 C, hexane 69 C, 2,2-dimethylbutane about 50 C",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Values agree with standard reference data (36.1, 27.8, 9.5, 68.7, 49.7 C) and with the table in Section 2.6. Basic data; no source needed on a problem page."
+ },
+ {
+  "page": "597075",
+  "section": "2.11",
+  "kind": "claim",
+  "text": "Problem 2.62: boiling points butane -1 C, 1-chlorobutane 78 C, 1-bromobutane 102 C",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Agree with reference data (-0.5, 78.4, 101.4 C)."
+ },
+ {
+  "page": "597075",
+  "section": "2.11",
+  "kind": "claim",
+  "text": "Problem 2.65: isoflurane is an inhaled anesthetic, C3H2ClF5O, CF3CHCl-O-CHF2, bp 49 C; a vaporizer passes carrier gas over the liquid",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Formula and structure confirmed (RDKit); bp 48.5 C in reference data. Section 2.8 makes the same statements, also without a source. Vaporizer description is a fair simplification."
+ },
+ {
+  "page": "597075",
+  "section": "2.11",
+  "kind": "claim",
+  "text": "Problem 2.66: before in-office tooth bleaching the hygienist coats the lips with petroleum jelly; gums are protected with a light-cured resin barrier; the gel is hydrogen peroxide in water; petroleum jelly chains are roughly C25 and longer",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Consistent with usual dental practice and with the usual description of petrolatum (hydrocarbons mainly above C25). Not checked against a dental source. Chapter opener says the same about C25."
+ },
+ {
+  "page": "597075",
+  "section": "2.11",
+  "kind": "claim",
+  "text": "Problem 2.67: hospital policy calls for a water-based lip product, not a petroleum-based one, for a patient on oxygen by nasal cannula",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "No source on this page. The chapter opener (597040) cites MedlinePlus, Oxygen safety, https://medlineplus.gov/ency/patientinstructions/000049.htm, for the same advice; a short 'see the chapter opener' would cover it."
+ },
+ {
+  "page": "597075",
+  "section": "2.11",
+  "kind": "claim",
+  "text": "Problem 2.67(b): hexadecane, C16H34, is 'a representative component of petroleum jelly'",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Contradicts Problem 2.66 and the chapter (petroleum jelly is about C25 and longer; C16 is a liquid in the Section 2.6 table). See finding."
+ },
+ {
+  "page": "597075",
+  "section": "2.11",
+  "kind": "claim",
+  "text": "Problem 2.77: propane is grill and heating fuel stored under pressure; decane is in gasoline and kerosene and is a solvent; triacontane is a waxy solid like paraffin wax (candles, coatings, dental wax)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Reasonable general statements; decane (bp 174 C) is more typical of kerosene than gasoline but is present in both."
+ },
+ {
+  "page": "597075",
+  "section": "2.11",
+  "kind": "claim",
+  "text": "Cumulative 2.3: 2-methylpropane boils at -12 C and butane at -0.5 C; isobutane is the propellant in many aerosol cans; butane is the fuel in lighters",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Boiling points correct (-11.7, -0.5 C). Uses are common knowledge. Butane is written -1 C elsewhere on the page (see finding)."
+ },
+ {
+  "page": "597075",
+  "section": "2.11",
+  "kind": "claim",
+  "text": "Cumulative 2.4: CO binds hemoglobin about 200 times more tightly than O2; a few hundred parts per million in air can be fatal; homes need CO detectors",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Both figures are in the accepted range (affinity usually given as 200 to 250 times). CPSC: death is possible at sustained levels above 150 to 200 ppm, https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Carbon-Monoxide-Questions-and-Answers . Section 2.7 cites CDC for CO poisoning deaths."
+ },
+ {
+  "page": "597075",
+  "section": "2.11",
+  "kind": "claim",
+  "text": "Cumulative 2.4 stem: 'butane and propane themselves are not poisonous'",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Too absolute; deaths from breathing butane and propane are documented (https://pubmed.ncbi.nlm.nih.gov/9290881/). See finding."
+ },
+ {
+  "page": "597075",
+  "section": "2.11",
+  "kind": "claim",
+  "text": "Cumulative 2.6: halothane, CF3CHClBr, is an inhaled general anesthetic; chloroform was one of the first; carbon tetrachloride is not used in medicine; about 0.8 g chloroform dissolves per 100 mL water; CCl4 almost insoluble; halothane is chiral",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Chemistry correct (chloroform about 0.8 g/100 mL, CCl4 about 0.08 g/100 mL at 20 C; halothane carbon bears H, Cl, Br, CF3). 'Is an anesthetic' is dated for the U.S.; Section 2.8 says it has been replaced there. See finding."
+ },
+ {
+  "page": "597075",
+  "section": "2.11",
+  "kind": "credit",
+  "text": "All 9 figures on the page (8 isomer drawings in the answers to Problems 2.13 and 2.71, and Problem figure 2.1): author's own line drawings",
+  "source_given": "Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.",
+  "status": "credit complete",
+  "note": "No third-party figures, tables or adapted text found on this page."
+ },
+ {
+  "page": "597231",
+  "section": "2.12",
+  "kind": "credit",
+  "text": "Embedded games and practice sets (Organic Origins, Functional Group Flashcards, Bond Voyage!, Carbon Cosmos!, Trail Mixture!, two Try It sets)",
+  "source_given": "Games and practice sets by ItsDrDan (Daniel Kwasniewski, Fresno City College): Dr. Dan's Chemistry Study Hub, https://itsdrdan.github.io/games/. Game design and chemistry by ItsDrDan; code written with AI assistance and checked by the author.",
+  "status": "credit complete",
+  "note": "Author's own material, with AI assistance disclosed. The page does not state a license for the games themselves; an OER librarian may want one line (author's call)."
+ },
+ {
+  "page": "597231",
+  "section": "2.12",
+  "kind": "credit",
+  "text": "Two small card icons (rocket for Carbon Cosmos!, mountains for Trail Mixture!)",
+  "source_given": "",
+  "status": "credit complete",
+  "note": "Decorative, uncaptioned, alt text empty on purpose, served from the author's own figure folder. This page has no 'Captioned figures' line, and needs none since nothing is captioned."
+ },
+ {
+  "page": "597231",
+  "section": "2.12",
+  "kind": "claim",
+  "text": "Functional Group Flashcards covers '16 functional groups'",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "The live game says 17 (fetched 2026-12-25). See finding."
+ }
+]

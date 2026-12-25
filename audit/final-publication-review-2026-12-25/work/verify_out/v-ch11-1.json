@@ -1,0 +1,689 @@
+{
+ "batch": "v-ch11-1",
+ "results": [
+  {
+   "id": "ch11-a-F003",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Table 11.1.2 in pages/live/597166.html. Checked against the IUBMB rule from my own knowledge: the fourth figure of an EC number is only the serial number of the enzyme in its sub-subclass. Checked that the file already uses &rsquo; and that 'subgroup' is the page's own word.",
+   "reason": "The row is a known error carried over from the source text. The new sentence is correct and short.",
+   "audio": true
+  },
+  {
+   "id": "ch11-a-F004",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the lyases row in Table 11.1.1. The sentence can be read as 'without ... addition of groups to a double bond', which is the opposite of the IUBMB meaning and of the fumarase example lower on the page.",
+   "reason": "The problem is real. I dropped the added '(often leaving a double bond)' so the change only splits the two halves and adds no new claim.",
+   "audio": true,
+   "new": [
+    "reactions in which groups are removed without hydrolysis, or in which groups are added to a double bond"
+   ]
+  },
+  {
+   "id": "ch11-a-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence in 597166. Several thousand enzymes have EC entries and solved structures (my own knowledge), so 'Hundreds' is out of date.",
+   "reason": "One word, safe, and correct.",
+   "audio": true
+  },
+  {
+   "id": "ch11-a-F006",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the lyase cue in 597166, Problem 11.68 in 597174 and Example 4 in 597173. The EC facts are right (adenosine deaminase is a hydrolase), but the book's own deaminase example, threonine deaminase in 11.6, is a lyase, and 11.9 already gives the caution.",
+   "reason": "The cue is a fair simplification and is not wrong. The proposed words ('if water is used instead') are unclear and would re-teach inside a table cell.",
+   "audio": false
+  },
+  {
+   "id": "ch11-a-F008",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the objectives box and the whole page in 597167. The page has one objective left from the source text and it does not name specificity or the two models.",
+   "reason": "Rewriting learning objectives is the author's call. He must decide whether to replace the one objective with the three proposed.",
+   "audio": true
+  },
+  {
+   "id": "ch11-a-F009",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Listed the headings in 597167: h3 Example, then h5 Exercise. Then counted across pages/live: 39 pages use an h5 box-legend and 34 'Exercise 1' headings are h5, so this is the platform's box template and not a slip on this page.",
+   "reason": "The skipped level is real, but fixing one page would leave 38 others. The author should decide this once for the whole book.",
+   "audio": false
+  },
+  {
+   "id": "ch11-a-F010",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Equation 2 and the Lecture Connection in 597167. The adapted text writes the second step one way and the lecture figure writes it both ways. Both are standard ways to write the scheme.",
+   "reason": "Neither form is wrong, and the Lecture Connection says plainly that it gives the lecture version. The proposed bridge adds a new explanation ('the product usually moves on') that would itself need support.",
+   "audio": false
+  },
+  {
+   "id": "ch11-a-F011",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the Specificity list in 597167. Common GOB textbooks give exactly this kind of example for linkage specificity (a protease that cuts one kind of peptide bond).",
+   "reason": "The bullet is correct as written. This is a wording preference.",
+   "audio": false
+  },
+  {
+   "id": "ch11-a-F014",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the objectives box and the page in 597168. One legacy objective; the blood test table and Example 3 have no matching objective.",
+   "reason": "Rewriting learning objectives is the author's call. He must decide whether to add the graph and blood test objectives.",
+   "audio": true
+  },
+  {
+   "id": "ch11-a-F015",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Web search of the 2021 AHA/ACC chest pain guideline (PubMed 34709879) and the AAFP summary: with troponin available, CK-MB and myoglobin are not useful for diagnosing acute myocardial injury. Also read bank item fb-3B-0199, where the author already writes 'CK-MB is an older enzyme marker'. Read Example 3(a): it still works.",
+   "reason": "Confirmed from the current guideline, and it matches the author's own wording in the question bank. The change is a short note in one table cell.",
+   "audio": true
+  },
+  {
+   "id": "ch11-a-F016",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the ALT and AST row in 597168. The AASLD 2019 practice guidance is titled for 'Alcohol-Associated Liver Diseases' and the 2023 liver nomenclature uses the same term (my own knowledge; not looked up again today). Searched all pages: this is the only place the old term appears.",
+   "reason": "This is the current clinical name. One word changes.",
+   "audio": true
+  },
+  {
+   "id": "ch11-a-F017",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Example 3(b) in 597168. The stem is accurate and the solution does not depend on who the patient is.",
+   "reason": "Nothing is wrong in the chemistry. Whether 'A student who took far too much' reads as self-harm is a judgment for the author. If he agrees, changing 'A student' to 'A patient' is enough; the proposed text adds a new scenario.",
+   "audio": true
+  },
+  {
+   "id": "ch11-a-F018",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Example 2 in 597168. Part (e) explains the pH 6 to 9 loss by changed charges, and the Check then files 'pH far from optimum' with damage that is not undone. The same Check wording is in Practice 11.3 (both copies), where it is right for pepsin at pH 8.",
+   "reason": "The mismatch is real, but the fix says lactase at pH 9 recovers, which has no source, and it re-teaches the reversible and permanent cases. The author should decide how to split them.",
+   "audio": true
+  },
+  {
+   "id": "ch11-a-F019",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Web search of turnover number tables: lysozyme about 0.5 per second, chymotrypsin about 100, carbonic anhydrase 400,000 to 600,000, catalase up to 40,000,000. The printed range of 10 to 10,000,000 leaves out both ends.",
+   "reason": "The printed range is too narrow. The new range is correct and the edit is a few words.",
+   "audio": true
+  },
+  {
+   "id": "ch11-a-F020",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Web search: an NEJM review and the Merck Manual define heat stroke as a core temperature above 40 °C with central nervous system dysfunction. I could not find a source for 41 to 42 °C as the point where human proteins begin to unfold.",
+   "reason": "The 40 °C definition is confirmed, but the proposed sentence defines hyperthermia as above 40 °C and treats it as the same thing as heat stroke, which is not right. This is clinical wording in a nursing box, so the author should choose it. One safe option: keep the sentence and add '(heat stroke is defined as a core temperature above about 40 °C with confusion)'.",
+   "audio": true
+  },
+  {
+   "id": "ch11-a-F021",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the chemistry: catalase gives water and oxygen (2 H2O2 to 2 H2O + O2). Web search (PMC8134873) confirms salivary peroxidase uses H2O2 to oxidize thiocyanate to hypothiocyanite and makes no O2. I did not find a source today for the added reason about gum irritation.",
+   "reason": "The product error is real. My text fixes only the products and keeps the author's own reason for isolating the gel, because the added clinical reason was not confirmed.",
+   "audio": true,
+   "new": [
+    "is broken down by salivary <em>peroxidase</em> (to water) and tissue <em>catalase</em> (to water and oxygen), both oxidoreductases, which is why gel must be isolated from saliva and soft tissue."
+   ]
+  },
+  {
+   "id": "ch11-a-F024",
+   "verdict": "AUTHOR",
+   "valid": "could not check",
+   "severity_ok": true,
+   "check": "Opened Slide69.png, Slide68.png and Slide26.png. They are raster slide images with serif labels and look different from the book's own SVG figures. I could not find where they came from.",
+   "reason": "Only the author knows whether he drew these three slides. He should confirm that, or swap them for the SVG twins already on the same pages.",
+   "audio": false
+  },
+  {
+   "id": "ch11-a-F025",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the Noncompetitive row in 597169: it says the inhibitor binds 'at a site other than the active site' and then gives cyanide at the O2 site as the only example. Web search: Cooper and Brown (2008 review) report that cyanide inhibition of cytochrome oxidase does not depend on oxygen level, which supports 'behaves like noncompetitive'. Sources differ on the exact binding site and on how reversible the binding is.",
+   "reason": "The row does contradict itself, but the author has already hedged it on purpose ('behaves like'). Whether to keep cyanide with a caveat or swap the example changes what is taught, and the proposed 'tightly but reversibly' was not confirmed. Author's call.",
+   "audio": true
+  },
+  {
+   "id": "ch11-a-F026",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the Irreversible row in 597169. Nearly all mercury in fish is methylmercury, not the Hg2+ ion (EPA and FDA fish advice; my own knowledge). The bullet above the table already says 'mercury from contaminated fish'.",
+   "reason": "The ion is wrong for fish. I shortened the fix to 'mercury from fish' so it matches the bullet above and avoids a parenthesis inside a parenthesis.",
+   "audio": true,
+   "new": [
+    "mercury from fish"
+   ]
+  },
+  {
+   "id": "ch11-a-F027",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the Lecture Connection opening and the Practice 11.4 Check in 597169. One question cannot separate noncompetitive from irreversible, and the page's own Check uses two questions. Checked the em tags are balanced and that the phrase is not repeated in 11.8.",
+   "reason": "The page contradicts itself here. The new text matches the Practice 11.4 Check and the heavy metal convention.",
+   "audio": true
+  },
+  {
+   "id": "ch11-a-F028",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the paragraph in 597169. Extra substrate fails because the inhibitor is at a different site, as the same paragraph and the Lecture Connection bullet say. Not looking like the substrate is not the cause.",
+   "reason": "The stated cause is wrong. The new clause is correct and the same length.",
+   "audio": true
+  },
+  {
+   "id": "ch11-a-F029",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Web search: DFP is widely used as a laboratory stand-in for the G-series nerve agents and is structurally related to sarin. It is not one of the standard military agents, so 'especially DIFP' overstates it. Read the sentence and the Valley Connection that refers back to DIFP; both still read correctly.",
+   "reason": "The sentence is a carried-over error of emphasis. The new wording is accurate. The other two uses of 'nerve gases' on the page can stay.",
+   "audio": true
+  },
+  {
+   "id": "ch11-a-F031",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence in 597169: 'However, ... , but most of them ...' has two contrast words.",
+   "reason": "A small grammar fix that changes no meaning.",
+   "audio": true
+  },
+  {
+   "id": "ch11-a-F032",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched the 11.4 page text: THF appears once and is never spelled out there. Section 11.5 gives 'Tetrahydrofolate (THF)' and says folate is turned into THF in the body, so the added words agree with the book.",
+   "reason": "An undefined abbreviation in a table students must learn. The fix is short and consistent with 11.5.",
+   "audio": true
+  },
+  {
+   "id": "ch11-a-F033",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence in 597169.",
+   "reason": "A style preference. The sentence is correct and clear, and the proposed 'amoxicillin and clavulanate (Augmentin) adds clavulanate' repeats itself.",
+   "audio": false
+  },
+  {
+   "id": "ch11-b-F001",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the objectives box and the page in 597170. One legacy objective that does not match what the page tests.",
+   "reason": "Rewriting learning objectives is the author's call, even though the proposed four match the page well.",
+   "audio": true
+  },
+  {
+   "id": "ch11-b-F002",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "The NIH ODS page blocks automated reading (HTTP 403), so I confirmed the fact elsewhere: the Linus Pauling Institute page says 'Vitamin K functions as a cofactor for the enzyme, gamma-glutamylcarboxylase', and review articles found by web search say the same. By this book's own definition (an organic helper is a coenzyme) vitamin K is a coenzyme. Read all four places: 597170 (two) and 597173 (two). Searched the bank: no item keys on 'fat-soluble vitamins are not coenzymes'.",
+   "reason": "The science is confirmed, but 'fat-soluble vitamins are not coenzymes' is the author's stated lecture rule, already hedged once ('in the usual sense'). Changing it changes what is taught. If he agrees, the four proposed texts (b-F002, b-F003, b-F023, b-F024) are accurate and must go in together.",
+   "audio": true
+  },
+  {
+   "id": "ch11-b-F003",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "The NIH ODS page blocks automated reading (HTTP 403), so I confirmed the fact elsewhere: the Linus Pauling Institute page says 'Vitamin K functions as a cofactor for the enzyme, gamma-glutamylcarboxylase', and review articles found by web search say the same. By this book's own definition (an organic helper is a coenzyme) vitamin K is a coenzyme. Read all four places: 597170 (two) and 597173 (two). Searched the bank: no item keys on 'fat-soluble vitamins are not coenzymes'.",
+   "reason": "The science is confirmed, but 'fat-soluble vitamins are not coenzymes' is the author's stated lecture rule, already hedged once ('in the usual sense'). Changing it changes what is taught. If he agrees, the four proposed texts (b-F002, b-F003, b-F023, b-F024) are accurate and must go in together.",
+   "audio": true
+  },
+  {
+   "id": "ch11-b-F004",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Web search of the NIH ODS vitamin B12 consumer sheet: the body stores 1,000 to 2,000 times the daily amount, so deficiency can take several years to appear. MedlinePlus says the liver can store B12 for years (my own knowledge). The B6 limit of 100 mg a day and the niacin limit of 35 mg a day were confirmed from the National Academies reference intakes.",
+   "reason": "The storage rule is too absolute for B12. I kept only the B12 exception, because 'unlikely to be toxic' is already hedged and the niacin and B6 sentence would add new teaching. This also matches the Key Terms fix (b-F025).",
+   "audio": true,
+   "new": [
+    "are mostly eliminated in the urine instead of being stored (the exception is B<sub>12</sub>, which the liver stores for years), must be replenished regularly, and are unlikely to be toxic."
+   ]
+  },
+  {
+   "id": "ch11-b-F005",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence in 597170. NIH ODS (via web search) says metformin might reduce B12 absorption, and plant foods have B12 only if fortified. So 'all lead to deficiency' is too strong.",
+   "reason": "The overstatement is real. 'Can all lead to' fixes it; I left out the long added parenthesis about fortified foods, which reads awkwardly and is not needed once 'can' is there.",
+   "audio": true,
+   "new": [
+    "a strict vegan diet (no animal foods) can all lead to deficiency, which is treated with injections or supplements."
+   ]
+  },
+  {
+   "id": "ch11-b-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched the CDC folic acid page: it says folic acid 'can help prevent' these birth defects, not that it prevents them. Read the sentence in 597170.",
+   "reason": "The absolute word is softened to match CDC. Short and safe.",
+   "audio": true
+  },
+  {
+   "id": "ch11-b-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the bullet in 597170, headed 'Metal-ion cofactors'. Selenium is a nonmetal and sits in enzymes as the amino acid selenocysteine, not as a bound ion (my own chemistry). Searched Chapters 10 and 11: Se is mentioned nowhere else.",
+   "reason": "Selenium does not fit the bullet or the course definition of a cofactor. Dropping it is the smallest fix.",
+   "audio": true
+  },
+  {
+   "id": "ch11-b-F008",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the bullet in 597170. The term is correct chemistry and is standard general chemistry vocabulary.",
+   "reason": "The text is not wrong. This is a 'could be clearer' rewording and does not conflict with the conventions record.",
+   "audio": false
+  },
+  {
+   "id": "ch11-b-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence in 597170: the comma that closes 'as well as ...' is missing.",
+   "reason": "A punctuation fix only.",
+   "audio": false
+  },
+  {
+   "id": "ch11-b-F010",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched the CDC page cited in the box. It gives the risk sentence as quoted and lists reasons: low blood folate, less folic acid from fortified foods or multivitamins, genetic variation and others. So the proposed clause is accurate.",
+   "reason": "The current sentence is accurate and cited. Which of the CDC reasons to add, if any, is a framing choice about an ethnic group that the author should make.",
+   "audio": true
+  },
+  {
+   "id": "ch11-b-F011",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the Professor Tip in 597171. It calls the inside of the shoe the allosteric site and then calls the shoe the active site, so the two sites are mixed.",
+   "reason": "The analogy is muddled, but it is the author's own teaching picture. He should choose the new picture; the laces version offered is one workable option.",
+   "audio": true
+  },
+  {
+   "id": "ch11-b-F012",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Web search (review of E. coli ATCase, PMC3428212): ATP and CTP compete for and bind to the same sites on the regulatory chains. Read Practice 11.6 and its answers: parts (a) to (c) and the Check do not depend on 'another' site.",
+   "reason": "'Another regulatory site' is wrong for ATCase. The new wording is correct and leaves the answers untouched.",
+   "audio": true
+  },
+  {
+   "id": "ch11-b-F015",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence in 597172 and compared with 11.1 ('nearly all of them are proteins') and 11.8 ('almost always a globular protein').",
+   "reason": "The book contradicts itself. One word fixes it.",
+   "audio": true
+  },
+  {
+   "id": "ch11-b-F016",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched all Chapter 12 page texts for cAMP and cyclic AMP: no hits. Hits are in Chapter 13 (597196, 597197) and Chapter 15 (597212).",
+   "reason": "The cross-reference is wrong. The new one is right and still points to Chapter 12 for nucleotides.",
+   "audio": true
+  },
+  {
+   "id": "ch11-b-F017",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence in 597172. Arginine's positive group is guanidinium, not an NH3+ group, as the 11.2 exercise answer itself says.",
+   "reason": "A small accuracy fix that keeps both amino acids.",
+   "audio": true
+  },
+  {
+   "id": "ch11-b-F018",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read step 3 in 597172 and Section 13.7 (597196), which says 'Protein kinase A, directly and through a helper kinase, adds phosphate groups to both enzymes.' Protein kinase A acts on glycogen phosphorylase through phosphorylase kinase (my own biochemistry).",
+   "reason": "The two sections should agree. I changed 'or' to 'and' so the words match Section 13.7 exactly.",
+   "audio": true,
+   "new": [
+    "(protein kinase A in the figure), which, directly and through a helper kinase, phosphorylates glycogen phosphorylase"
+   ]
+  },
+  {
+   "id": "ch11-b-F019",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched the review texts: 10.6 says 'Insulin is a small protein of 51 amino acids', 10.10 and 13.4 say protein. The conventions record sets protein at more than 40 amino acids.",
+   "reason": "The word breaks the book's own size rule. One word fixes it.",
+   "audio": true
+  },
+  {
+   "id": "ch11-b-F020",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence in 597172. 'CYP3A, an enzyme family that clears many drugs' already tells the reader what it is.",
+   "reason": "Clear enough as written. The proposed text also calls CYP3A 'the cytochrome P450 enzymes', but CYP3A is only one subfamily of them.",
+   "audio": false
+  },
+  {
+   "id": "ch11-b-F023",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "The NIH ODS page blocks automated reading (HTTP 403), so I confirmed the fact elsewhere: the Linus Pauling Institute page says 'Vitamin K functions as a cofactor for the enzyme, gamma-glutamylcarboxylase', and review articles found by web search say the same. By this book's own definition (an organic helper is a coenzyme) vitamin K is a coenzyme. Read all four places: 597170 (two) and 597173 (two). Searched the bank: no item keys on 'fat-soluble vitamins are not coenzymes'.",
+   "reason": "The science is confirmed, but 'fat-soluble vitamins are not coenzymes' is the author's stated lecture rule, already hedged once ('in the usual sense'). Changing it changes what is taught. If he agrees, the four proposed texts (b-F002, b-F003, b-F023, b-F024) are accurate and must go in together.",
+   "audio": false
+  },
+  {
+   "id": "ch11-b-F024",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "The NIH ODS page blocks automated reading (HTTP 403), so I confirmed the fact elsewhere: the Linus Pauling Institute page says 'Vitamin K functions as a cofactor for the enzyme, gamma-glutamylcarboxylase', and review articles found by web search say the same. By this book's own definition (an organic helper is a coenzyme) vitamin K is a coenzyme. Read all four places: 597170 (two) and 597173 (two). Searched the bank: no item keys on 'fat-soluble vitamins are not coenzymes'.",
+   "reason": "The science is confirmed, but 'fat-soluble vitamins are not coenzymes' is the author's stated lecture rule, already hedged once ('in the usual sense'). Changing it changes what is taught. If he agrees, the four proposed texts (b-F002, b-F003, b-F023, b-F024) are accurate and must go in together.",
+   "audio": false
+  },
+  {
+   "id": "ch11-b-F025",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same source as b-F004 (NIH ODS B12 sheet through web search: stores last years). Read the Key Terms row in 597173. Found the identical definition in the Glossary page 488232, once.",
+   "reason": "The 'not stored' rule is wrong for B12. I added the same edit for the Glossary so the two definitions stay the same. If the Glossary is built by a script, its source list needs the same change.",
+   "audio": false,
+   "extra_edits": [
+    {
+     "file": "pages/live/488232.html",
+     "old": "Vitamin C and the B vitamins: not stored, excreted in urine, needed regularly;",
+     "new": "Vitamin C and the B vitamins: mostly not stored (B<sub>12</sub> is the exception), excreted in urine, needed regularly;"
+    }
+   ]
+  },
+  {
+   "id": "ch11-b-F026",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Key Idea 7 in 597173 and the 11.3 table, which says troponin is 'not an enzyme'.",
+   "reason": "The summary lists troponin as an enzyme, against 11.3. The fix is short and correct. The Health Career bullet ('diagnostic enzymes: high troponin and CK-MB') has the same loose label but is not covered by an edit.",
+   "audio": false
+  },
+  {
+   "id": "ch11-b-F027",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Web search (PMC4933207 and related papers): the human trypsinogen activation peptide is 8 amino acids long. Six is the cow value. The stem is about a patient.",
+   "reason": "The number is wrong for humans and is not needed. Dropping it is safe.",
+   "audio": false
+  },
+  {
+   "id": "ch11-b-F028",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Worked it out: lactate CH3-CH(OH)-COO- to pyruvate CH3-C(=O)-COO- loses one H from carbon 2 and one from the O. Opened lactate-hl.svg: the shaded box covers HO, C and H.",
+   "reason": "The caption says the carbon loses two H, which is not right. The new caption is correct and matches the picture.",
+   "audio": false
+  },
+  {
+   "id": "ch11-b-F032",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the concept map: the bottom row is shaded purple, the middle row is white, and the top box is purple too. The same sentence is on all 15 chapter guides.",
+   "reason": "Color alone picks out the boxes, and the top box is purple as well. The new wording is right for this map. The caller may want one wording for all 15 guides.",
+   "audio": false
+  },
+  {
+   "id": "ch11-b-F033",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the line in 597173. Case Question 11.3 is about ALT, which is taught in 11.3 (page 597168). The new link uses the same form as the two existing links.",
+   "reason": "The list of sections leaves out the one that teaches the third case question.",
+   "audio": false
+  },
+  {
+   "id": "ch11-b-F034",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence in 597173. The same sentence is on three chapter guides (597164, 597173, 597184).",
+   "reason": "A style preference. 'Now' does not mislead anyone.",
+   "audio": false
+  },
+  {
+   "id": "ch11-c-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the figure. Curve B ends below curve A and is still rising; curve C is flat just under the lower guide line, at about half the height of curve A. The current alt text says B 'eventually reaches the same maximum rate' and C 'never catches up', which answers parts (a) and (b) and describes something the picture does not show. Checked the new text against the picture, that it has no quote marks, and that the old text occurs once (the aria-label uses only the first sentence).",
+   "reason": "The alt text gives the answer to screen-reader users. The new text describes only what is drawn and keeps every label.",
+   "audio": false
+  },
+  {
+   "id": "ch11-c-F002",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Could not read the Johnston 2007 abstract directly (PubMed blocked), so I used web search summaries. Sources disagree near neutral pH: the Worthington enzyme manual says pepsin is irreversibly denatured above pH 7; Johnston 2007 and the Wikipedia summary of it say human pepsin is stable up to pH 8.0 and regains most activity after pH 7; Sigma says pH 8.5 to 11. All of them agree that pepsin at pH 9 is permanently denatured. Read the problem, both answer copies and the table (it has a pH 9.0 column).",
+   "reason": "The keyed 'Probably not' at pH 7.5 is doubtful, because good sources split there. At pH 9 every source agrees, and the table already has that column. The three edits (c-F002, c-F003, c-F004) must go in together.",
+   "audio": false
+  },
+  {
+   "id": "ch11-c-F003",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Could not read the Johnston 2007 abstract directly (PubMed blocked), so I used web search summaries. Sources disagree near neutral pH: the Worthington enzyme manual says pepsin is irreversibly denatured above pH 7; Johnston 2007 and the Wikipedia summary of it say human pepsin is stable up to pH 8.0 and regains most activity after pH 7; Sigma says pH 8.5 to 11. All of them agree that pepsin at pH 9 is permanently denatured. Read the problem, both answer copies and the table (it has a pH 9.0 column).",
+   "reason": "The keyed 'Probably not' at pH 7.5 is doubtful, because good sources split there. At pH 9 every source agrees, and the table already has that column. The three edits (c-F002, c-F003, c-F004) must go in together.",
+   "audio": false
+  },
+  {
+   "id": "ch11-c-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Could not read the Johnston 2007 abstract directly (PubMed blocked), so I used web search summaries. Sources disagree near neutral pH: the Worthington enzyme manual says pepsin is irreversibly denatured above pH 7; Johnston 2007 and the Wikipedia summary of it say human pepsin is stable up to pH 8.0 and regains most activity after pH 7; Sigma says pH 8.5 to 11. All of them agree that pepsin at pH 9 is permanently denatured. Read the problem, both answer copies and the table (it has a pH 9.0 column).",
+   "reason": "The keyed 'Probably not' at pH 7.5 is doubtful, because good sources split there. At pH 9 every source agrees, and the table already has that column. The three edits (c-F002, c-F003, c-F004) must go in together.",
+   "audio": false
+  },
+  {
+   "id": "ch11-c-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Cumulative Problem 11.3(c) (both copies) and the 11.4 table. The answer says a noncompetitive inhibitor binds 'somewhere else' and that cyanide 'acts this way', but 11.4 says cyanide binds the iron at the O2 site. Web search: Cooper and Brown (2008 review) report that cyanide inhibition of cytochrome oxidase does not depend on oxygen level, so 'more O2 does not reverse it' holds. StatPearls was blocked, so I did not read a clinical source.",
+   "reason": "The answer contradicts Section 11.4. The new sentence only repeats what 11.4 already says and stays true whatever the author decides about a-F025.",
+   "audio": false
+  },
+  {
+   "id": "ch11-c-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Cumulative Problem 11.3(c) (both copies) and the 11.4 table. The answer says a noncompetitive inhibitor binds 'somewhere else' and that cyanide 'acts this way', but 11.4 says cyanide binds the iron at the O2 site. Web search: Cooper and Brown (2008 review) report that cyanide inhibition of cytochrome oxidase does not depend on oxygen level, so 'more O2 does not reverse it' holds. StatPearls was blocked, so I did not read a clinical source.",
+   "reason": "The answer contradicts Section 11.4. The new sentence only repeats what 11.4 already says and stays true whatever the author decides about a-F025.",
+   "audio": false
+  },
+  {
+   "id": "ch11-c-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the stem and the answer in 597174. 'Can be stored in the body and taken in excess' can be read as 'safe to take in excess', the opposite of the keyed answer. Read the full new sentence in place; it still asks for the structural reason.",
+   "reason": "The stem could teach the wrong safety message. The new wording matches the answer and the B12 fixes (b-F004, b-F025).",
+   "audio": false
+  },
+  {
+   "id": "ch11-c-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Worked it out: pyruvate (3 C) + CO2 gives oxaloacetate (4 C); pyruvate gives acetaldehyde (2 C) + CO2. Reversing the second gives pyruvate, not oxaloacetate, so the reactions are not reverses. The keyed choice A (ligase and lyase) is right. 'Mirror image' means enantiomers elsewhere in this book.",
+   "reason": "'Almost mirror images' is wrong chemistry and reuses a term with a set meaning. The new text is correct. Both answer copies are covered by c-F008 and c-F009.",
+   "audio": false
+  },
+  {
+   "id": "ch11-c-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Worked it out: pyruvate (3 C) + CO2 gives oxaloacetate (4 C); pyruvate gives acetaldehyde (2 C) + CO2. Reversing the second gives pyruvate, not oxaloacetate, so the reactions are not reverses. The keyed choice A (ligase and lyase) is right. 'Mirror image' means enantiomers elsewhere in this book.",
+   "reason": "'Almost mirror images' is wrong chemistry and reuses a term with a set meaning. The new text is correct. Both answer copies are covered by c-F008 and c-F009.",
+   "audio": false
+  },
+  {
+   "id": "ch11-c-F010",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Case Set Question 11.3, the 11.5 table ('needed to make prothrombin and the other blood-clotting zymogens'), Problems 11.51 and 11.74(d), and bank item fb-3B-0286 ('needed to make clotting factors'). Vitamin K works while the factors are made in the liver; activation in clotting is by cutting (11.7). Many clinical sources do say 'activate', so the old word is loose, not false.",
+   "reason": "The chapter uses 'activate' for zymogen cutting and 'make' for vitamin K everywhere else. One word in the choice and two in the answers bring this question in line. Choice A stays the only right answer.",
+   "audio": false
+  },
+  {
+   "id": "ch11-c-F011",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Case Set Question 11.3, the 11.5 table ('needed to make prothrombin and the other blood-clotting zymogens'), Problems 11.51 and 11.74(d), and bank item fb-3B-0286 ('needed to make clotting factors'). Vitamin K works while the factors are made in the liver; activation in clotting is by cutting (11.7). Many clinical sources do say 'activate', so the old word is loose, not false.",
+   "reason": "The chapter uses 'activate' for zymogen cutting and 'make' for vitamin K everywhere else. One word in the choice and two in the answers bring this question in line. Choice A stays the only right answer.",
+   "audio": false
+  },
+  {
+   "id": "ch11-c-F012",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Case Set Question 11.3, the 11.5 table ('needed to make prothrombin and the other blood-clotting zymogens'), Problems 11.51 and 11.74(d), and bank item fb-3B-0286 ('needed to make clotting factors'). Vitamin K works while the factors are made in the liver; activation in clotting is by cutting (11.7). Many clinical sources do say 'activate', so the old word is loose, not false.",
+   "reason": "The chapter uses 'activate' for zymogen cutting and 'make' for vitamin K everywhere else. One word in the choice and two in the answers bring this question in line. Choice A stays the only right answer.",
+   "audio": false
+  },
+  {
+   "id": "ch11-c-F013",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Problem 11.69 and its answer.",
+   "reason": "The instruction repeats itself, but no student is misled. A style preference.",
+   "audio": false
+  },
+  {
+   "id": "ch11-c-F014",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read Problem 11.52(c) and its key. Read either way ('which curve would stay the same' or 'which curve would the new one look like'), the answer is curve C, which is the key.",
+   "reason": "Both readings give the keyed answer, so the wording cannot make a student get it wrong.",
+   "audio": false
+  },
+  {
+   "id": "ch11-c-F015",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted 14 topics and n=12 in the iframe address, so one set cannot hold every topic. I did not read widget.js. The same boilerplate sentence is on 14 pages.",
+   "reason": "The sentence is loose, not false: questions are drawn from the pool of all topics and spread evenly. Changing one page of 14 would only make the boxes differ.",
+   "audio": false
+  },
+  {
+   "id": "ch11-c-F016",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the table HTML in 597174: the row label is a plain td. Checked the page's own table style block: it treats th and td the same on phones. Two other pages (597179, 597184) already use th scope=\"row\" in the same kind of table.",
+   "reason": "A real screen-reader gap with a safe, standard fix.",
+   "audio": false
+  },
+  {
+   "id": "ch11-c-F017",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Problem 11.63 (both copies) and the 11.5 nursing box. TPP is a coenzyme and is reused, so 'is consumed' is loose chemistry. But clinical sources commonly explain Wernicke risk as glucose using up the last thiamine. I did not look up a source today.",
+   "reason": "Two instructors could word this either way, and it is a clinical explanation. The author should choose; the proposed 'cannot keep up' wording is safe if he wants it. Both copies (c-F017, c-F018) must match.",
+   "audio": false
+  },
+  {
+   "id": "ch11-c-F018",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Problem 11.63 (both copies) and the 11.5 nursing box. TPP is a coenzyme and is reused, so 'is consumed' is loose chemistry. But clinical sources commonly explain Wernicke risk as glucose using up the last thiamine. I did not look up a source today.",
+   "reason": "Two instructors could word this either way, and it is a clinical explanation. The author should choose; the proposed 'cannot keep up' wording is safe if he wants it. Both copies (c-F017, c-F018) must match.",
+   "audio": false
+  },
+  {
+   "id": "ch11-c-F019",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read Cumulative Problem 11.6(c) and the dental boxes in 11.1 and 11.3. The question asks only how enolase inhibition protects enamel, and the answer gives that, then adds the mineral effect.",
+   "reason": "The answer fits the question asked and does not say enolase is the main effect, so it does not contradict 11.1. Not an error.",
+   "audio": false
+  },
+  {
+   "id": "ch11-c-F020",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read Cumulative Problem 11.6(c) and the dental boxes in 11.1 and 11.3. The question asks only how enolase inhibition protects enamel, and the answer gives that, then adds the mineral effect.",
+   "reason": "The answer fits the question asked and does not say enolase is the main effect, so it does not contradict 11.1. Not an error.",
+   "audio": false
+  },
+  {
+   "id": "ch11-c-F022",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the game's source in the local clone (github/enzymes/index.html, commit 19bfd02). Its six categories are Enzyme Basics, Classify Enzymes, Enzyme Activity, Inhibitors & Control, Cofactors & Vitamins, Health & Clinic. 'Read the graph' and 'Spot the inhibitor' are topic labels. 'Classify the Enzyme' and 'Read the Plot' do not occur.",
+   "reason": "Two of the three menu names in the line do not exist in the game. The new line uses the game's own labels.",
+   "audio": false
+  }
+ ],
+ "new_findings": [],
+ "not_checked": []
+}

@@ -1,0 +1,10 @@
+{
+ "packet": "bank-metabolism-1",
+ "questions_total": 72,
+ "questions_solved": 72,
+ "cards_viewed": 17,
+ "cards_total": 17,
+ "not_reviewed": [],
+ "limits": "The first packet text and all card images marked choice 1 as keyed for the 17 calculator items (tool read the flag k); I solved from choice 0, read x[1] for those items from bank/metabolism.json, and re-read the corrected packet. The 'KEYED ANSWER' label on those cards was ignored. Card images are the audit rendering; the figure findings were confirmed in the widget source (js/fbx.js) but not in a live browser, and no screen reader was run. Section tags were checked against the review text of the Chapter 13-15 pages, not every sentence of them.",
+ "summary": "All 72 questions solved before reading the key; all 72 keyed answers (choice 0) are right, each with one best answer. Every ATP count was redone with the book's values and matches (10 per acetyl CoA, 12.5 per pyruvate, 32 per glucose, palmitate 106, C20 134, C24 162, C10 64). Pathway steps, coenzymes, locations and regulation directions are correct. No Critical or Major findings. Seven Moderate: a wrong-answer explanation in fb-3B-0155 that misstates aspartate transamination; fb-3B-0159 and 0179 served in 15.4 although 15.4 defers ketone body structures and ketoacidosis to 15.5; the urea cycle figure label 'Carbamoyl phosphate' is cut off; arrows on the left half of cycle figures point the wrong way to the eye; pathway and cycle figures have only a two-word aria-label; and in 7 of 8 ATP-total items the key is the lowest choice. Thirteen Minor: 'Latin' for Greek roots (0468), 'The last choice' in shuffled feedback (0324), 0301 repeats the 14.5 worked example numbers, five hints that state the answer, weak distractors in 0156, unit and spelling consistency, repeated templates. Clinical and equity wording is sound throughout."
+}

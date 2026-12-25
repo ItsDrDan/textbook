@@ -1,0 +1,10 @@
+{
+ "packet": "bank-amines-1",
+ "questions_total": 59,
+ "questions_solved": 59,
+ "cards_viewed": 25,
+ "cards_total": 25,
+ "not_reviewed": [],
+ "limits": "Card images are audit renderings, not the live widget: on them the reaction arrow is not drawn and the labels above and below it run together ('H2O, HClheat'), and the '+' between reactants sits low. I read js/fbx.js (the arrow is an empty span with no spoken text) but did not open the live widget, so the on-screen layout there is unverified. Spoken structure descriptions were judged from the packet text only. Boiling points and molar masses were checked from memory of standard reference values, not looked up. One web check was made (amphetamine salt forms).",
+ "summary": "All 59 questions solved before reading the key; all 25 card images opened. Every keyed answer is correct and every question has one best answer (58 correct, 1 partly correct). No Critical or Major findings.\n5 Moderate: fb-3B-0383 gives a false reason for its 1° distractor in both w and x[1] (the 'alcohol rule' gives 2° here, not 1°); fb-3B-0710 says amphetamine is sold as the hydrochloride (it is sold as sulfate and other salts); the spoken descriptions for fb-3B-0712 (isopropyl vs propyl not distinguished, so two choices fit) and fb-3B-0591 (labels a and b never spoken) do not let a screen-reader user answer.\n20 Minor: four hints that state the answer (0708, 0709, 0710, 0714); 'as shown' with nothing shown (0524); amine names that are not in the book's two styles (0086, 0387, 0522, 0610); nitric acid 'from vehicle exhaust' (2124); alkaloid feedback vs caffeine (0088); nylon hyphen (0089); stem wording (2079); spoken-label gaps (pyridine C=N, ring-N charge, reaction arrow); two small drawing clarity items (0708, 0713); near-duplicate pairs (0086/0522, 0383/0593, 0087/0523).\nDrawn structures: valence, charges, carbon counts and ring positions are right on every card (lidocaine, DEET, nicotine, diphenhydramine, pseudoephedrine, acetylcholine all correct). Feedback lines agree with sections 7.1–7.11 and with the conventions (no pKa, H2/Pt only for C=C, body-pH charges). Clinical and drug wording is neutral."
+}

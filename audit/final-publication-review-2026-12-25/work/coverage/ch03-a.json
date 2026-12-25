@@ -1,0 +1,23 @@
+{
+ "packet": "ch03-a",
+ "pages_reviewed": [
+  "597041",
+  "597078",
+  "597079",
+  "597080",
+  "597081",
+  "597082"
+ ],
+ "images_viewed": 63,
+ "images_total": 63,
+ "assessment_items": 76,
+ "not_reviewed": [
+  "Try It 3.4 'Addition to alkenes': questions are generated in the browser; I checked the reaction data in the local js/engine.js but did not run the live widget.",
+  "Card images, feedback text and hints of the 23 bank questions embedded in 3.1 and 3.2: stems and keys were solved from the bank source only (bank packets cover the rest).",
+  "Read-aloud recordings (5 'Listen to this section' players) and the 3 YouTube videos were not played; captions and audio-to-text match not checked.",
+  "Hands-on Lab iframe (Chirality Pilot level 18) was not played.",
+  "Source PDFs for the 3.3 and 3.4 ethylene claims (Saltveit; Crisosto; Cantin; Palou) and the NOAA page were not opened; only that the links answer."
+ ],
+ "limits": "The review text omits each page's Learning Objectives box, so I read those from the raw HTML. Link-color contrast in the Valley Connection boxes uses the link color measured in the coordinator's axe run, not my own rendering. Physical-property values were checked against handbook values from memory, not a fresh lookup. Wikimedia Commons license pages were not opened.",
+ "summary": "No Critical or Major findings. 31 findings: 6 Moderate, 25 Minor.\nAll 76 assessed items have correct keys (75 solved; 1 generated Try It set checked at the template level only). Every name, formula, product and ranking I worked matched the book.\nAll 63 images viewed; every structure is chemically correct and matches its text and alt text. Table values (14 mp/bp in 3.1, 8 bp in 3.3) are right.\nModerate: 3.2 Hands-on Lab teaches E/Z without saying it is optional (conflicts with the no-E/Z convention); 3.4 learning objective omits HX, Markovnikov, elimination and Zaitsev; 3.4 model equations leave catalysts off the arrow; 3.5 'no double bonds left' is false for polystyrene and PMMA; Valley Connection source links in 3.4 and 3.5 fail AA contrast (4.1:1).\nMinor: heading levels jump h3 to h5 in 3.1, 3.2, 3.4; a few alt-text slips; dated hip-implant materials; vague cross-references; lycopene image too small; duplicated polypropylene question in 3.5; 'not IUPAC names' wording in 3.1.\nSources: both clinical claims I could open are supported (CDC gum disease, JBJS joint replacements). The CDC link returns 403 to link checkers but works in a browser.\nThird-party credits are complete on all six pages.\nGeneral state: these pages are scientifically sound and close to release; the fixes are small text edits plus three figure touch-ups."
+}

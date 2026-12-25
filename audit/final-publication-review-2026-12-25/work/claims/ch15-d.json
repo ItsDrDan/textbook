@@ -1,0 +1,200 @@
+[
+ {
+  "page": "597219",
+  "section": "15.13",
+  "kind": "claim",
+  "text": "ADAPT homework: each student gets 25 questions drawn from a bank of 62, 100 points, three attempts, hint after a wrong answer",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Internal fact. Agrees with the repo record adapt/README.md (Ch15 62 questions; 25 drawn for Ch 13-15; 3 attempts; hints on). Not checked in ADAPT itself."
+ },
+ {
+  "page": "597219",
+  "section": "15.13",
+  "kind": "claim",
+  "text": "Health-care licensing exams such as the National Board Dental Hygiene Examination use case sets",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "True in general (the NBDHE has a case-based component). No source needed on a practice page, but none is given."
+ },
+ {
+  "page": "597219",
+  "section": "15.13",
+  "kind": "claim",
+  "text": "Problem 15.51: DKA picture (glucose 480 mg/dL, pH 7.12, low bicarbonate, deep rapid breathing, fruity breath)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard and consistent with ADA criteria for DKA. Taught in Section 15.5."
+ },
+ {
+  "page": "597219",
+  "section": "15.13",
+  "kind": "claim",
+  "text": "Problem 15.51(c)(d): urine ketone strips detect acetoacetate, not β-hydroxybutyrate; β-hydroxybutyrate is the main ketone in DKA; urine ketones can rise while the patient improves",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (nitroprusside test). Same statement is in Section 15.5, where a source should sit."
+ },
+ {
+  "page": "597219",
+  "section": "15.13",
+  "kind": "claim",
+  "text": "Problem 15.52(b): ALT and AST fall toward normal in end-stage cirrhosis because few liver cells remain",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard clinical teaching."
+ },
+ {
+  "page": "597219",
+  "section": "15.13",
+  "kind": "claim",
+  "text": "Problem 15.52(c): lactulose is fermented to acids in the colon, trapping NH3 as NH4+",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard mechanism."
+ },
+ {
+  "page": "597219",
+  "section": "15.13",
+  "kind": "claim",
+  "text": "Problem 15.53: nutritional ketosis (normal glucose, well) needs routine advice; fruity breath with thirst, frequent urination and weight loss needs same-day referral",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Reasonable and safely worded (refers, does not diagnose)."
+ },
+ {
+  "page": "597219",
+  "section": "15.13",
+  "kind": "claim",
+  "text": "Problem 15.54: OTC deficiency is managed with protein restriction; PKU with a low-phenylalanine diet plus tyrosine",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard."
+ },
+ {
+  "page": "597219",
+  "section": "15.13",
+  "kind": "claim",
+  "text": "Problem 15.47: glycogen about 400-500 g with 2-3 g water per gram; fat about 12 kg, about 100,000 kcal; fat stores six to seven times more energy per gram of tissue; 75 kg of hydrated glycogen",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Individual numbers are standard (Section 15.2 gives the same, also without a source), but 'six to seven times' and 75 kg fit 2 g water per gram only. See findings."
+ },
+ {
+  "page": "597219",
+  "section": "15.13",
+  "kind": "claim",
+  "text": "Problems 15.9, 15.36-15.39, 15.49: nitrogen balance is positive in growth, pregnancy and recovery, negative in burns, fasting, and bed rest with corticosteroids",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard nutrition teaching; taught in Section 15.7."
+ },
+ {
+  "page": "597219",
+  "section": "15.13",
+  "kind": "claim",
+  "text": "Cumulative Problem 15.4(c): high BUN usually means poor kidney clearance or excess protein breakdown; very low BUN can mean liver damage",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard; taught in Section 15.9."
+ },
+ {
+  "page": "597219",
+  "section": "15.13",
+  "kind": "claim",
+  "text": "Problem 15.25 and Cumulative 15.6: the brain uses ketone bodies after a few days of fasting; liver glycogen is largely gone within about 12 to 24 hours",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard."
+ },
+ {
+  "page": "597219",
+  "section": "15.13",
+  "kind": "claim",
+  "text": "Problems 15.22 and 15.48: glucagon and epinephrine trigger fat release from adipose tissue through hormone-sensitive lipase",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Common textbook statement and matches Section 15.2. In humans, glucagon at normal levels has little direct effect on fat cells; epinephrine/norepinephrine and the fall in insulin do most of the work. A qualifier in Section 15.2 would be enough; no change needed on this page."
+ },
+ {
+  "page": "597219",
+  "section": "15.13",
+  "kind": "claim",
+  "text": "Problem 15.26: heavy alcohol use raises ketone body production",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (alcoholic ketoacidosis)."
+ },
+ {
+  "page": "597219",
+  "section": "15.13",
+  "kind": "claim",
+  "text": "Problem 15.34: ten essential amino acids, arginine conditionally essential",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Book convention (CONVENTIONS.md); the answer explains why arginine is counted."
+ },
+ {
+  "page": "597219",
+  "section": "15.13",
+  "kind": "credit",
+  "text": "Captioned figures on the page (24 structure drawings from figures/batchFM)",
+  "source_given": "Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.",
+  "status": "credit complete",
+  "note": "All are the author's own drawings; none is third-party."
+ },
+ {
+  "page": "597219",
+  "section": "15.13",
+  "kind": "credit",
+  "text": "Board-style case set 'Fruity breath'",
+  "source_given": "Case set by Daniel Kwasniewski, Fresno City College, CC BY 4.0.",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597219",
+  "section": "15.13",
+  "kind": "credit",
+  "text": "ADAPT question set",
+  "source_given": "every question is public in ADAPT under CC BY 4.0 (author Daniel Kwasniewski)",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597245",
+  "section": "15.14",
+  "kind": "claim",
+  "text": "'a short session every day beats one long one before the exam'",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Supported by the research on spaced (distributed) practice; study advice, no source needed."
+ },
+ {
+  "page": "597245",
+  "section": "15.14",
+  "kind": "claim",
+  "text": "Game descriptions: Carbon Cosmos planets Ketona (Unit 16) and Ureon (Unit 17); Trail Mixture Day Hike to Beta-Oxidation Peak; Final Boss Topic Training 'Metabolism' and 'Amino Acids & Proteins'; Daily 5 Organic and Biochemistry panels",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Checked against the game source in the author's repos: names and unit numbers match. The Metabolic Marathon mode names do not match (see findings). 'cover 100 miles to the next stop' in Trail Mixture could not be confirmed from the source."
+ },
+ {
+  "page": "597245",
+  "section": "15.14",
+  "kind": "credit",
+  "text": "Games and practice sets",
+  "source_given": "Games and practice sets by ItsDrDan (Daniel Kwasniewski, Fresno City College): Dr. Dan's Chemistry Study Hub (https://itsdrdan.github.io/games/). Game design and chemistry by ItsDrDan; code written with AI assistance and checked by the author.",
+  "status": "credit complete",
+  "note": "Author's own work; author and link given. No license is stated for the games themselves (not third-party, so not required)."
+ },
+ {
+  "page": "597245",
+  "section": "15.14",
+  "kind": "credit",
+  "text": "Two game card icons (figures/cards/carboncosmos.svg, trailmixture.svg)",
+  "source_given": "",
+  "status": "credit complete",
+  "note": "Uncaptioned decorative icons from the author's own repo; alt is empty, which is right for decoration."
+ }
+]

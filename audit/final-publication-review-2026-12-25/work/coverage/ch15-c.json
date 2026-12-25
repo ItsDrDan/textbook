@@ -1,0 +1,20 @@
+{
+ "packet": "ch15-c",
+ "pages_reviewed": [
+  "597208",
+  "597216",
+  "597210",
+  "597217",
+  "597218"
+ ],
+ "images_viewed": 46,
+ "images_total": 46,
+ "assessment_items": 60,
+ "not_reviewed": [
+  "The figures that belong to four embedded bank questions (fb-3B-0321, 0494, 0495, 0496: 'the urea cycle shown') were not opened; their text was checked against the page. They are bank-packet items.",
+  "Read-aloud recordings (listen.html iframes) were not played.",
+  "External pages behind links (Rosa's Case Files in Metabolic Marathon, game hub, cited papers) were not opened, except a web search to confirm current protein guidance in hepatic encephalopathy."
+ ],
+ "limits": "The pages were read from the review text and raw HTML, not in a live browser, so on-screen layout, MathJax rendering and the print layout were not seen. The 10-question sample of the 15.10 Try It set was reproduced by re-running the widget's filter and hash in Python on the local bank file; it was not confirmed in the live widget. Twelve small structure images on the Chapter Guide were viewed on three contact sheets at 700 px height (fully legible) rather than one by one. Clinical statements were checked against my own knowledge and one web search; no other outside sources were consulted.",
+ "summary": "No Critical findings. One Major: the 15.9 nursing box says hepatic encephalopathy is managed partly by limiting dietary protein, which current liver guidelines no longer recommend (still true for urea cycle disorders). Moderate: 15.8 says aminotransferases appear in blood 'only' when cells are damaged, and that failed transamination raises blood ammonia; 15.9 states 'high BUN with normal ammonia has a kidney problem' as a diagnosis; 15.10 and the Chapter Guide say the body 'cannot oxidize nitrogen-containing compounds' right beside the oxidative deamination of glutamate; the 15.10 Try It set is picked by a keyword search and shows one glucogenic/ketogenic question, six urea-cycle repeats and three off-topic items; Chapter Guide Exercise 8 has a circular answer ('only glucose can be made into glucose'). The chemistry itself is sound: every amino acid / α-keto acid pair, every urea cycle structure and step (enzyme class, location, ATP), the overall urea equation, the glucogenic/ketogenic table and figure for all 20 amino acids, the essential/nonessential lists, and every worked example and exercise calculation checked out. All 46 images were opened; structures are correct, with only minor figure notes (arrow styles, a crowded label, an unbalanced O2 → H2O panel for tyrosine). The Chapter Guide agrees with Sections 15.1–15.11 except for 'about 10%' of energy from protein (sections say 10 to 15%) and two wordings of nitrogen balance. Alt text is generally good; credits and licenses are complete. Several clinical statements (ALT/AST, B6, gout diet, phenylbutyrate, PKU, calculus/caries) are correct but carry no source."
+}

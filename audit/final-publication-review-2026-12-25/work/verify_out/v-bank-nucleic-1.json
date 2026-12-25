@@ -1,0 +1,151 @@
+{
+ "batch": "v-bank-nucleic-1",
+ "results": [
+  {
+   "id": "bank-nucleic-1-F001",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read js/fbx.js (skelSVG, molDesc, fPath, fPlot, structBlock, qHTML) and ran the widget code under Node on this item to capture the exact aria-label. The drawing is one SVG with role=\"img\"; its aria-label comes from molDesc(m). molDesc builds its atom list from fields 0 to 4 only (label, x, y, lone pairs, charge). The letter tag is field 5; skelSVG draws it as a circle but molDesc never reads it. The label I got starts \"skeletal structure, 10 carbons, 5-membered ring containing N and N, 5-membered ring containing O, 6-membered ring containing N and N, NH2 on a ring carbon, ...\" and has no a, b, c or d in it. The choices are the bare letters a to d, and the stem, hint and choices give no other clue to where the letters sit.",
+   "reason": "Confirmed: a screen-reader user is never told where labels a to d are, so fb-3B-0844 cannot be answered without sight. It needs a change to molDesc in js/fbx.js and its inline copies (the file header names carbohydrates, aminoacids, functionalgroups and organicreactions), so it is the author's code change. Major is right: the item is unusable for that student. Items 0844, 0845 and 0846 share this one cause, so one code fix covers all three, and also fb-3B-0646 and 0647 in the chirality bank.",
+   "audio": false
+  },
+  {
+   "id": "bank-nucleic-1-F002",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read js/fbx.js (skelSVG, molDesc, fPath, fPlot, structBlock, qHTML) and ran the widget code under Node on this item to capture the exact aria-label. The drawing is one SVG with role=\"img\"; its aria-label comes from molDesc(m). molDesc builds its atom list from fields 0 to 4 only (label, x, y, lone pairs, charge). The letter tag is field 5; skelSVG draws it as a circle but molDesc never reads it. The label I got starts \"skeletal structure, 10 carbons, 5-membered ring containing N and N, 5-membered ring containing O, 6-membered ring containing N and N, NH2 on a ring carbon, ...\" and has no a, b, c or d in it. The choices are the bare letters a to d, and the stem, hint and choices give no other clue to where the letters sit.",
+   "reason": "Confirmed: a screen-reader user is never told where labels a to d are, so fb-3B-0845 cannot be answered without sight. It needs a change to molDesc in js/fbx.js and its inline copies (the file header names carbohydrates, aminoacids, functionalgroups and organicreactions), so it is the author's code change. Major is right: the item is unusable for that student. Items 0844, 0845 and 0846 share this one cause, so one code fix covers all three, and also fb-3B-0646 and 0647 in the chirality bank.",
+   "audio": false
+  },
+  {
+   "id": "bank-nucleic-1-F003",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read js/fbx.js (skelSVG, molDesc, fPath, fPlot, structBlock, qHTML) and ran the widget code under Node on this item to capture the exact aria-label. The drawing is one SVG with role=\"img\"; its aria-label comes from molDesc(m). molDesc builds its atom list from fields 0 to 4 only (label, x, y, lone pairs, charge). The letter tag is field 5; skelSVG draws it as a circle but molDesc never reads it. The label I got starts \"skeletal structure, 10 carbons, 5-membered ring containing N and N, 5-membered ring containing O, 6-membered ring containing N and N, NH2 on a ring carbon, ...\" and has no a, b, c or d in it. The choices are the bare letters a to d, and the stem, hint and choices give no other clue to where the letters sit.",
+   "reason": "Confirmed: a screen-reader user is never told where labels a to d are, so fb-3B-0846 cannot be answered without sight. It needs a change to molDesc in js/fbx.js and its inline copies (the file header names carbohydrates, aminoacids, functionalgroups and organicreactions), so it is the author's code change. Major is right: the item is unusable for that student. Items 0844, 0845 and 0846 share this one cause, so one code fix covers all three, and also fb-3B-0646 and 0647 in the chirality bank.",
+   "audio": false
+  },
+  {
+   "id": "bank-nucleic-1-F004",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read js/fbx.js (skelSVG, molDesc, fPath, fPlot, structBlock, qHTML) and ran the widget code under Node on this item to capture the exact aria-label. fPath ends with a fixed string: role=\"img\" aria-label=\"metabolic pathway\". The node names, step labels and title are drawn as SVG text inside that element, and role=\"img\" hides child text from a screen reader. The label I got was exactly \"metabolic pathway\". The item's f data is title \"Protein synthesis\", nodes DNA, mRNA, Polypeptide, steps step 1, step 2.",
+   "reason": "Confirmed: all a screen reader gets is \"metabolic pathway\", which also names the wrong kind of picture for a DNA to mRNA to polypeptide chart. The fix is a change to fPath in js/fbx.js and its inline copies, so it is the author's. Major is right: the audit scale lists alt text that describes the wrong picture as Major, and the stem depends on the diagram. One code fix covers F004 and F005.",
+   "audio": false
+  },
+  {
+   "id": "bank-nucleic-1-F005",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read js/fbx.js (skelSVG, molDesc, fPath, fPlot, structBlock, qHTML) and ran the widget code under Node on this item to capture the exact aria-label. fPath ends with a fixed string: role=\"img\" aria-label=\"metabolic pathway\". The node names, step labels and title are drawn as SVG text inside that element, and role=\"img\" hides child text from a screen reader. The label I got was exactly \"metabolic pathway\". The item's f data is title \"Gene to protein\", nodes DNA, pre-mRNA, mature mRNA, Protein, steps step 1, step 2, step 3.",
+   "reason": "Confirmed, same cause as F004: only \"metabolic pathway\" is spoken, so the listener cannot know which arrow is step 1, 2 or 3. Needs the fPath code change; author's. Major is right, because the question (which step removes introns) cannot be answered without the diagram.",
+   "audio": false
+  },
+  {
+   "id": "bank-nucleic-1-F006",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read js/fbx.js (skelSVG, molDesc, fPath, fPlot, structBlock, qHTML) and ran the widget code under Node on this item to capture the exact aria-label. fPlot ends with a fixed string: role=\"img\" aria-label=\"graph\". Axis labels, tick values and the curve labels 1 and 2 are SVG text or lines inside the image, so none is spoken. The label I got was exactly \"graph\". I also read the stored points: curve 1 passes 50% at 76 °C and curve 2 at 88 °C, which is the fact the answer needs.",
+   "reason": "Confirmed: a screen reader is given only the word \"graph\". The answer depends on which curve reaches 50% at the higher temperature, so the item cannot be answered without sight. Needs a code change in fPlot (and a per-item description, which is new wording for the author to approve). Major is right.",
+   "audio": false
+  },
+  {
+   "id": "bank-nucleic-1-F007",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read js/fbx.js (skelSVG, molDesc, fPath, fPlot, structBlock, qHTML) and ran the widget code under Node on this item to capture the exact aria-label. Labels I got for fb-3B-0842: I (thymine) = \"skeletal structure, 5 carbons, 6-membered ring containing NH and NH, 2 × O double-bonded to a ring carbon, carbon–carbon double bond in the ring, 3 ring substituents, spaced 1-2-3 around the ring\"; II (uracil) = the same with \"4 carbons\" and \"two ring substituents one ring atom apart\". molDesc only describes atoms that are not C or H, so a methyl is never named. For IV (guanine) the two rings are listed but the word fused is not used, and the shared atoms are counted as ring substituents. Same wording comes out for fb-3B-0770, 0772, 0841 and 0843.",
+   "reason": "Confirmed. The description is weak, not empty: a careful listener can tell I from II by the carbon count, so Moderate is right. Naming a methyl and saying \"fused\" needs a change to molDesc, which is the author's code change.",
+   "audio": false
+  },
+  {
+   "id": "bank-nucleic-1-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the item and Section 12.2 (page 597176). The book says: \"Chargaff's rules apply only to double-stranded DNA; in a single strand of DNA or in RNA nothing forces A to equal T (or U).\" The sister item fb-3B-0459 already says double-stranded. Reworked the answer: A = T = 20%, G = C = 30%; key unchanged. old occurs once in q.",
+   "reason": "The stem leaves out a condition the book itself says the rule needs. Adding two words is the smallest fix and changes nothing else.",
+   "audio": false
+  },
+  {
+   "id": "bank-nucleic-1-F009",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched every chapter's review text and the live pages for snRNA and \"small nuclear\": no hits. 12.5 (page 597183) says only \"the spliceosome, a complex of small RNAs and proteins\". Read the item: snRNA appears in c[3], in w and in x[3]; the proposed edit changes only c[3].",
+   "reason": "The term is not in the book, but it is a wrong choice, it is a correct name, and the feedback says what snRNA does. That is below the bar for a publication fix. The edit as written would also leave w and x[3] saying snRNA while the choice says something else.",
+   "audio": false
+  },
+  {
+   "id": "bank-nucleic-1-F010",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched every chapter's review text and the live pages for snRNA and \"small nuclear\": no hits. 12.5 (page 597183) says only \"the spliceosome, a complex of small RNAs and proteins\". Read the item: the four choices are rRNA, mRNA, tRNA, snRNA, and x[3] explains snRNA.",
+   "reason": "Same as F009. The distractor is a real RNA type and its feedback explains it. \"spliceosome RNA\" would break the matching short form of the four choices and make the wrong choice stand out.",
+   "audio": false
+  },
+  {
+   "id": "bank-nucleic-1-F011",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the item and 12.1 (page 597175), which gives \"Pure As Gold\" as a lecture mnemonic. The hint quotes the mnemonic; the student still has to decode it to adenine and guanine.",
+   "reason": "The hint is correct and is the book's own memory aid for a recall question. How strong a hint should be is a style choice, not an error. The proposed hint tells the student to recall the mnemonic without giving it, which helps less.",
+   "audio": false
+  },
+  {
+   "id": "bank-nucleic-1-F012",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the item. The hint links the name helicase to the helix. It does not state the answer.",
+   "reason": "A name clue is a fair hint for an easy recall item. The proposed hint only repeats the stem as a question, so it gives no help. Style preference.",
+   "audio": false
+  },
+  {
+   "id": "bank-nucleic-1-F013",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the item. w ends \"the reverse of the statement given\"; choices are shuffled and w is shown after the item ends, so \"the statement given\" has nothing clear to point to. Checked the science of the new text: reverse transcriptase makes DNA from an RNA template. old occurs once in w.",
+   "reason": "Unclear reference in the explanation; the replacement says the same thing directly and is correct.",
+   "audio": false
+  },
+  {
+   "id": "bank-nucleic-1-F014",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the item. c[3] says \"ribose has five atoms\", which is not a ring-size statement and is not true of ribose in any sense; x[3] answers in terms of ring size. With the fix the choice is still wrong (deoxyribose is a five-membered ring too), so there is still one right answer. old occurs once in c[3].",
+   "reason": "Sloppy wording in a choice every student reads. The fix makes the two halves parallel and matches the feedback line. The key is not affected.",
+   "audio": false
+  },
+  {
+   "id": "bank-nucleic-1-F015",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the item and 12.1 (page 597175): \"Pyrimidines are heterocyclic amines ... \". The item's own w says \"the bases are heterocyclic amines\". \"nitrogen-containing amines\" says the same thing twice. Checked that the key is still the only fit: only nucleic acids have phosphodiester links in the backbone. old occurs once in q; the <b> tags are outside the changed part.",
+   "reason": "A redundant phrase replaced by the term the book and the item's own explanation use. Small and safe.",
+   "audio": false
+  },
+  {
+   "id": "bank-nucleic-1-F016",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted in pages/live/597182.html: 6 uses of Coccidioides, all 6 inside <em>. Checked that stems are inserted as HTML (qHTML returns q.q into innerHTML) and that the bank already uses <i> in stems and choices (for example fb-3B-0646), and never <em>. old occurs once in q.",
+   "reason": "A genus name should be italic and the book does it every time. <i> is the tag the bank already uses, and it is opened and closed.",
+   "audio": false
+  }
+ ],
+ "new_findings": [],
+ "not_checked": []
+}

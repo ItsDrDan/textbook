@@ -1,0 +1,896 @@
+{
+ "batch": "v-ch12-1",
+ "results": [
+  {
+   "id": "ch12-a-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the opener source. The three readiness questions are numbered 1, 2, 3 and the print key labels them (a), (b), (c). The old text occurs once.",
+   "reason": "Real mismatch and a small fix. The same labels are on all 15 chapter openers. Reviewers of other chapters proposed three different wordings (this one for Chapters 3, 4 and 12, 'readiness check 1' for 7, 9 and 10). Use one wording in the whole book.",
+   "audio": false
+  },
+  {
+   "id": "ch12-a-F003",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read 12.1. The one objective does not name the naming skill that the example and practice test.",
+   "reason": "Rewriting or adding learning objectives is the author's decision under the brief. The proposed objectives match the page if he wants them.",
+   "audio": false
+  },
+  {
+   "id": "ch12-a-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Viewed Figure 12.1.4. Adenine has one NH2. Guanine has one C=O and one NH2. Cytosine has one NH2 and one C=O. Thymine has two C=O and a CH3. Uracil has two C=O and no CH3. The new alt text matches the picture.",
+   "reason": "The alt text now carries what the picture shows. No quote marks inside the new text, so the attribute stays valid.",
+   "audio": false
+  },
+  {
+   "id": "ch12-a-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the page source: the caption has no credit and the page footer credits captioned figures to the author unless noted. Fetched the Ball 19.2 page on LibreTexts: it has Figure 4, 'Difference in Widths of Possible Base Pairs', file 19.8a.jpg, id 139714, the same file this page uses, under CC BY-NC-SA 3.0.",
+   "reason": "The figure comes from the Ball text and needs its own credit and license. The wording matches the credit already used on other Chapter 12 figures. The caption is already in italics, so the book title is not set apart, which is fine.",
+   "audio": false
+  },
+  {
+   "id": "ch12-a-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the raw HTML: both strands sit in one paragraph with only a space between them. Checked the pairs by hand. 5' ATGCGACTA 3' pairs with 3' TACGCTGAT 5'. Five A-T pairs and four G-C pairs give 22 hydrogen bonds, as the answer says. I did not view the live page in a browser, so I did not see how the site styles these spans.",
+   "reason": "A line break puts one strand above the other. If the site already shows each span on its own line, the break only adds a little space.",
+   "audio": false
+  },
+  {
+   "id": "ch12-a-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as a-F007. 5' CGATGAGCC 3' pairs with 3' GCTACTCGG 5'. Six G-C pairs and three A-T pairs give 24 hydrogen bonds. Not viewed in a browser.",
+   "reason": "Same fix as a-F007.",
+   "audio": false
+  },
+  {
+   "id": "ch12-a-F010",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Viewed Figure 12.2.4. The pyrimidine pair is drawn joined and narrower than the purine with pyrimidine pair.",
+   "reason": "The alt text said the opposite of the picture.",
+   "audio": false
+  },
+  {
+   "id": "ch12-a-F011",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Viewed the answer picture. There is one dotted oval. It surrounds the sugar and phosphate backbone and the three bases are outside it.",
+   "reason": "The new alt text matches the picture.",
+   "audio": false
+  },
+  {
+   "id": "ch12-a-F012",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Viewed the answer picture. The 5' end is at the top with a phosphate on C5'. The 3' end is at the bottom with a free OH. The bases from top to bottom are A, C, U, so the sequence written 5' to 3' is ACU.",
+   "reason": "Parts a and b were only in the picture. The added words are correct. Low priority.",
+   "audio": false
+  },
+  {
+   "id": "ch12-a-F013",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the page. Section 12.1 already says RNA has uracil in place of thymine, and the Figure 12.2.1 caption says so again before this exercise.",
+   "reason": "A student can answer from what has been taught. This is a teaching preference, not an error.",
+   "audio": false
+  },
+  {
+   "id": "ch12-a-F014",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the table under the sentence. Of its rows only the sugar and the stability follow from the 2'-OH. The bases and the number of strands do not.",
+   "reason": "'Most of their differences' is not true of the table. The read-aloud script says the same sentence.",
+   "audio": true
+  },
+  {
+   "id": "ch12-a-F015",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence. 'Width' is used twice.",
+   "reason": "Plain wording fix. The read-aloud script already says it the short way.",
+   "audio": false
+  },
+  {
+   "id": "ch12-a-F016",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the caption and its figure description. The phosphate at the 5' end forms one ester bond, and the caption itself calls it a free phosphate.",
+   "reason": "One word makes the caption agree with itself.",
+   "audio": false
+  },
+  {
+   "id": "ch12-a-F018",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the caption and alt text of the central dogma figure in 12.3. Both say only retroviruses run the dashed step. A review article on PubMed Central confirms hepatitis B virus copies its RNA into DNA with a reverse transcriptase. I did not open the figure file to read its printed label, and I did not look up telomerase.",
+   "reason": "The claim is too strong, but the label is inside the picture, so the figure must be redrawn. That is the author's call. A simple fix is 'reverse transcription (retroviruses, for example)' in the label, caption and alt text.",
+   "audio": false
+  },
+  {
+   "id": "ch12-a-F019",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read 12.3. The page says twice that transcription makes mRNA, rRNA and tRNA. The table cell says DNA to mRNA.",
+   "reason": "The table now agrees with the page.",
+   "audio": false
+  },
+  {
+   "id": "ch12-a-F020",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read 12.3. The Professor Tip names four enzymes and five terms that no objective covers.",
+   "reason": "Rewriting or adding learning objectives is the author's decision under the brief.",
+   "audio": false
+  },
+  {
+   "id": "ch12-a-F022",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read 12.3. The Lecture Connection that explains the three enzymes is right below the Summary.",
+   "reason": "Nothing is wrong. A pointer is a preference.",
+   "audio": false
+  },
+  {
+   "id": "ch12-a-F025",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read 12.4. The sentence says the polymerase reaches a stop signal on the template DNA. Stop codons are described later as codons in mRNA.",
+   "reason": "The text is correct as written. 'Might confuse' is below the bar.",
+   "audio": false
+  },
+  {
+   "id": "ch12-a-F026",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence. It can be read as rRNA being one of several RNAs that make ribosomes.",
+   "reason": "Two short sentences remove the misreading. Facts unchanged.",
+   "audio": false
+  },
+  {
+   "id": "ch12-a-F027",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence. An article is missing, a stem is listed as a loop, and the primes are typewriter marks. The new text uses &prime; like the rest of the book.",
+   "reason": "Grammar and consistency fix. No science change.",
+   "audio": false
+  },
+  {
+   "id": "ch12-a-F028",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the source. The anchor id above the heading is a separate span and is not changed. No other page links to this heading.",
+   "reason": "Heading capitalization fix. Safe.",
+   "audio": false
+  },
+  {
+   "id": "ch12-a-F029",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read both objectives. Both start with 'Understand' and the second is hard to read.",
+   "reason": "Rewriting or adding learning objectives is the author's decision under the brief. The proposed three objectives are accurate.",
+   "audio": false
+  },
+  {
+   "id": "ch12-a-F031",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Viewed the second strip of the figure. It prints the sentence about the ester bond storing energy. The alt attribute uses double quotes, so the plain 3' mark is safe.",
+   "reason": "The alt text now includes the second sentence printed in the picture.",
+   "audio": false
+  },
+  {
+   "id": "ch12-b-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the box in 12.5. Checked CDC. The CDC Guidelines for Infection Control in Dental Health-Care Settings (2003, still the base document) say handpieces and ultrasonic scalers make a spray that holds saliva, blood and microorganisms, that the spray may contain aerosols, and that aerosols can be inhaled. They name influenza as a disease that may need added precautions. The current CDC dental infection control page on protective equipment says the same about the spray and names no virus. I found no CDC statement that influenza or SARS-CoV-2 has been shown to spread through scaler aerosols.",
+   "reason": "'Both spread in the aerosols' states more than CDC does. 'Can be carried' and 'lowering that risk' match the CDC wording. The read-aloud script says the old sentence.",
+   "audio": true
+  },
+  {
+   "id": "ch12-b-F002",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Did the arithmetic from the numbers on the page. RNA virus copying makes one error in 5,000 to 100,000 bases. DNA replication makes fewer than one in a billion. The ratio is at least 10,000.",
+   "reason": "'Thousands of times' is too low by the page's own numbers.",
+   "audio": false
+  },
+  {
+   "id": "ch12-b-F003",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence and the reaction. The amino group of the next amino acid attacks the ester and makes an amide. Water is not a reactant, so 'hydrolysis' is wrong. The reviewer's 'breaking it later pays for' breaks the book rule that bond breaking costs energy.",
+   "reason": "The error is real. My wording follows the sentence already printed in Figure 12.4.2, which says the ester bond stores the energy used later to make the peptide bond. The read-aloud script says 'its hydrolysis'.",
+   "new": [
+    "This is a high-energy ester; the energy stored in it later pays for making the peptide bond."
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch12-b-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched for the approval. The mRNA vaccine for RSV (mRESVIA) was approved in the United States on May 31, 2024. This came from news and drug reference pages that report the FDA approval, not from the FDA page itself.",
+   "reason": "The spike protein is now one example. Small accurate change.",
+   "audio": false
+  },
+  {
+   "id": "ch12-b-F005",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the box. The reviewer is right that the main lipid is an ionizable lipid and that the particle is taken up in a vesicle. I did not look this up in this session.",
+   "reason": "This is a teaching simplification that the author chose. The proposed wording is accurate if he wants it.",
+   "audio": false
+  },
+  {
+   "id": "ch12-b-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched the CDC page on trivalent flu vaccines. It says the composition of U.S. flu vaccines is reviewed annually and is updated for most seasons. Example 3 on this page already says 'most years'.",
+   "reason": "The new wording matches CDC and the page's own example.",
+   "audio": false
+  },
+  {
+   "id": "ch12-b-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted the bases in 5'-GGCAUCUUCGGAUGCC-3'. UUCG is bases 7 to 10. The stem pairs are G1 with C16, G2 with C15, C3 with G14, A4 with U13, U5 with A12 and C6 with G11.",
+   "reason": "A screen reader does not announce underlining. Naming the bases fixes that.",
+   "audio": false
+  },
+  {
+   "id": "ch12-b-F008",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "The largest human rRNA is about 5,000 nucleotides, so 'over 3,000' is true. Not looked up in this session.",
+   "reason": "The table is not wrong. Optional precision.",
+   "audio": false
+  },
+  {
+   "id": "ch12-b-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the list. The lead-in says two changes in the monomers and three bullets follow. The third is not a change in a monomer.",
+   "reason": "The lead-in now matches the list, and 'every difference' is softened. The read-aloud script says the old sentence.",
+   "audio": true
+  },
+  {
+   "id": "ch12-b-F011",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the dates. The National Library of Medicine profile of Nirenberg says his first result was announced in 1961 and that he had worked out the codons for all twenty amino acids by 1966. The NHGRI education page is titled '1966: Genetic code cracked'.",
+   "reason": "1966 is the right end date. 'Scientists' is safer than 'geneticists' for this group. The read-aloud script says 1961 to 1964.",
+   "audio": true
+  },
+  {
+   "id": "ch12-b-F012",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Viewed Figure 12.6.1. It prints 'ATP to AMP + PPi' under the arrow.",
+   "reason": "The caption said the drawing left this out. It does not.",
+   "audio": false
+  },
+  {
+   "id": "ch12-b-F014",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the objectives box. The list has no lead-in sentence, so the lower-case start is an error.",
+   "reason": "Capitalize only. Adding a new skill to an objective is the author's decision.",
+   "new": [
+    "<li>Describe the characteristics of the genetic code.</li>"
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch12-b-F015",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as b-F014.",
+   "reason": "Capitalize only. Adding the four stages to the objective is the author's decision.",
+   "new": [
+    "<li>Describe how a protein is synthesized from mRNA.</li>"
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch12-b-F016",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the headings in 12.6: h2, h3 for the example, then h5 for the exercise. Counted the same h5 exercise heading on 39 pages of the book, including two in 12.3 that no one flagged. I could not check how the site styles h3 and h5 in these boxes.",
+   "reason": "The skip is real and the fix is simple, but it is a book-wide pattern. Changing one page makes it differ from the other 38. Do it for all pages in one pass after viewing one changed page.",
+   "audio": false
+  },
+  {
+   "id": "ch12-b-F018",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the three places. They say 'in many proteins', 'often' and 'usually'.",
+   "reason": "All three are true and none contradicts another. Wording preference.",
+   "audio": false
+  },
+  {
+   "id": "ch12-b-F019",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the example. The title says pH 7. The solution and the figure caption say pH 7.4.",
+   "reason": "One number in the title now agrees with the solution.",
+   "audio": false
+  },
+  {
+   "id": "ch12-b-F020",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the page. The full codon table is given as a real HTML table in the Lecture Connection.",
+   "reason": "The alt text now tells a screen reader user where the full table is.",
+   "audio": false
+  },
+  {
+   "id": "ch12-b-F022",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched the MedlinePlus Genetics page on whether all variants affect health. It says only a small percentage of variants cause genetic disorders, most have no impact on health or development, and a very small percentage have a positive effect.",
+   "reason": "'Most of them are detrimental' is wrong. I reordered the reviewer's sentence so it ends on 'harmful', because the next sentence starts 'For example' and gives a harmful case. The read-aloud script says most are harmful.",
+   "new": [
+    "Most mutations have little or no effect and a few are beneficial, but some are harmful."
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch12-b-F023",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched the MedlinePlus Genetics page on xeroderma pigmentosum. It describes extreme sensitivity to ultraviolet rays from sunlight, variants in at least nine DNA repair genes, and a risk of skin cancer thousands of times higher.",
+   "reason": "The new wording is accurate and does not call other people 'normal'. The read-aloud script uses the old wording.",
+   "audio": true
+  },
+  {
+   "id": "ch12-b-F024",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched the MedlinePlus Genetics pages for the HPRT1 gene and Lesch-Nyhan syndrome. Loss of this enzyme causes Lesch-Nyhan syndrome with gouty arthritis. A partial lack causes a milder form with high uric acid. Ordinary gout is not listed as caused by this enzyme. Checked the table: its rows are in alphabetical order.",
+   "reason": "The point is right. The reviewer's wording moves the row out of alphabetical order (it would start with L between Gaucher and hemophilia). My wording keeps the row where it is.",
+   "new": [
+    "gout (a rare inherited form) and Lesch-Nyhan syndrome</td>"
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch12-b-F025",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence. It says dimers that escape repair cause skin cancer.",
+   "reason": "A dimer leads to a mutation and mutations over time can lead to cancer. The new wording says that. The read-aloud script already says 'can cause'.",
+   "audio": false
+  },
+  {
+   "id": "ch12-b-F026",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read 12.7. The one objective does not cover classifying mutations.",
+   "reason": "Rewriting or adding learning objectives is the author's decision under the brief.",
+   "audio": false
+  },
+  {
+   "id": "ch12-b-F027",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence and the table below it. A substitution can be silent, missense or nonsense, so 'changes only a single amino acid' is not always true.",
+   "reason": "A substitution changes exactly one codon, so 'at most a single codon' is odd. 'Only a single codon' is exact and reads well. The read-aloud script says 'a single amino acid'.",
+   "new": [
+    "which changes only a single codon."
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch12-b-F028",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched the page. Every other use is 'frameshift'.",
+   "reason": "Spelling consistency.",
+   "audio": false
+  },
+  {
+   "id": "ch12-b-F029",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked sources. The MedlinePlus encyclopedia says there is no treatment for the disease itself, only ways to make the person more comfortable. The NHS based page says there is no cure and care aims at comfort. The current NINDS page refused my request, so I did not read it.",
+   "reason": "'No cure, care is supportive' is accurate and tells a nursing student that care is still given. The current wording is not false, so this is low priority. The read-aloud script says 'no treatment'.",
+   "audio": true
+  },
+  {
+   "id": "ch12-b-F030",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched the MedlinePlus Genetics page on PKU. It says classic PKU comes from very low or no enzyme activity and milder forms keep some activity.",
+   "reason": "'Absence, or very low activity' is accurate. The read-aloud script says 'absence'.",
+   "audio": true
+  },
+  {
+   "id": "ch12-b-F031",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "The Wilson disease protein is the copper-transporting protein ATP7B. This is from my own knowledge, not looked up in this session.",
+   "reason": "The old entry is an older real name, so it is not wrong, but it names the disease as its own cause. The new entry is correct and tells the student something. Low priority.",
+   "audio": false
+  },
+  {
+   "id": "ch12-b-F032",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the codons by hand. 5'-CCT GAG GAG-3' on the coding strand gives Pro-Glu-Glu. 5'-CCT GTG GAG-3' gives Pro-Val-Glu. The sentence called three codons 'the middle codon'.",
+   "reason": "The new sentence is correct and keeps the 5' and 3' labels.",
+   "audio": false
+  },
+  {
+   "id": "ch12-b-F033",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Worked all four panels by hand, template read 3' to 5'. Normal: AAA ATG CTT CTC gives mRNA UUU UAC GAA GAG, Phe-Tyr-Glu-Glu. Substitution gives Phe-Tyr-Lys-Glu. Insertion: AAA ATG CCT TCT gives UUU UAC GGA AGA, Phe-Tyr-Gly-Arg. Deletion: AAA TGC TTC TCC gives UUU ACG AAG AGG, Phe-Thr-Lys-Arg. The last C in the deletion panel is a twelfth base that the normal panel does not show.",
+   "reason": "The added caption sentence is true and explains the extra base.",
+   "audio": false
+  },
+  {
+   "id": "ch12-b-F036",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the paragraph and the Lecture Connection lower on the page, which says RNA viruses bring RNA that is copied by a viral RNA polymerase. The sentence here says the virus makes the cell copy the RNA.",
+   "reason": "The host cell does not copy viral RNA, so the fix is needed. My version makes the same correction in one sentence and leaves out the added claim about what human cells cannot do. The read-aloud script says the old sentence.",
+   "new": [
+    "work much as DNA viruses do: the virus enters a host cell, where the viral nucleic acid (here RNA) is copied by a viral RNA polymerase and the host's ribosomes build viral proteins."
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch12-b-F037",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence against the bullet list above it, which says viral RNA is copied by a viral polymerase.",
+   "reason": "'Viral and host enzymes' is true for all three kinds of virus. The read-aloud script says 'the host's enzymes'.",
+   "audio": true
+  },
+  {
+   "id": "ch12-b-F038",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched the CDC page About HIV. It says HIV attacks the immune system, that without treatment it can lead to AIDS, and that AIDS is stage 3, the most severe stage.",
+   "reason": "The new wording matches CDC and the section text above it about treatment. The read-aloud script says the old sentence.",
+   "audio": true
+  },
+  {
+   "id": "ch12-b-F039",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched the CDC page About Folic Acid. It says 400 micrograms daily before and during early pregnancy helps prevent neural tube defects, which happen in the first few weeks, often before a woman knows she is pregnant.",
+   "reason": "'Before and during early pregnancy' matches CDC. The read-aloud script says 'in early pregnancy'.",
+   "audio": true
+  },
+  {
+   "id": "ch12-b-F040",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read 12.8. The one objective does not cover the three groups of viruses or reverse transcriptase.",
+   "reason": "Rewriting or adding learning objectives is the author's decision under the brief.",
+   "audio": false
+  },
+  {
+   "id": "ch12-b-F041",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the mechanism against the Retrovir (zidovudine) prescribing information, found by search. Cells add three phosphates to zidovudine. Reverse transcriptase builds the triphosphate into viral DNA, and the chain stops because there is no 3'-OH. I read the label text in search results, not the full label.",
+   "reason": "The old sentence has the drug itself replacing a triphosphate, which does not fit the figure. The new text is correct and well formed. The read-aloud script follows the old sentence.",
+   "audio": true
+  },
+  {
+   "id": "ch12-b-F042",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Influenza and measles have negative-sense RNA that must be copied into mRNA before translation. This is from my own knowledge, not looked up in this session.",
+   "reason": "'Translated directly' is false for two of the four viruses in the bullet. The new wording is true for all four. The read-aloud script says 'translated directly'.",
+   "audio": true
+  },
+  {
+   "id": "ch12-b-F043",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the Lecture Connection. The book's glossary defines the central dogma as DNA to RNA to protein.",
+   "reason": "'Breaks the central dogma' is the author's lecture phrase. The softer wording is more exact if he wants it.",
+   "audio": false
+  },
+  {
+   "id": "ch12-b-F044",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the two sentences. A whole killed or weakened virus is called a piece.",
+   "reason": "Small accurate wording fix. The read-aloud script says the old sentences.",
+   "audio": true
+  },
+  {
+   "id": "ch12-c-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked each host from label or CDC text. Factor VIII: the Advate, Recombinate and Xyntha labels say it is made in Chinese hamster ovary cells. Epoetin alfa: the Procrit label on DailyMed says it is produced by mammalian cells. Hepatitis B vaccine: the CDC Pink Book says the gene is put into yeast. HPV vaccine: the Gardasil 9 product information says the L1 proteins are made in yeast. Insulin: the Humulin label says E. coli and Novolin label text found by search says baker's yeast. Growth hormone: the Humatrope label says E. coli. I did not find a growth hormone made in yeast, so 'bacteria or yeast' is true for the two products taken together.",
+   "reason": "Bacteria and yeast do not make factor VIII or erythropoietin. The new sentences are correct.",
+   "audio": false
+  },
+  {
+   "id": "ch12-c-F002",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same sources as c-F001. The next bullet lists factor VIII and two vaccines.",
+   "reason": "'Host cells (bacteria, yeast or cultured mammalian cells)' is correct. The read-aloud script says 'host bacteria'.",
+   "audio": true
+  },
+  {
+   "id": "ch12-c-F003",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Factor VIII labels checked as in c-F001: made in cultured hamster cells. Factor VIII treats hemophilia A. The table in 12.7 gives factor IX for hemophilia B.",
+   "reason": "Correct and person-first. The read-aloud script says 'for hemophilia'.",
+   "audio": true
+  },
+  {
+   "id": "ch12-c-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched the National Cancer Institute fact sheet on BRCA. Inherited harmful changes in BRCA1 and BRCA2 raise the risk of breast and ovarian cancer, and testing uses a blood or saliva sample. Read the old paragraph: the first sentence is broken and 'congenital' is the wrong word. Tags in the new text are balanced.",
+   "reason": "The new paragraph is accurate and readable. The read-aloud script follows the old wording.",
+   "audio": true
+  },
+  {
+   "id": "ch12-c-F005",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the paragraph, the figure and the Lecture Connection. The figure and the Lecture Connection both name DNA ligase.",
+   "reason": "The sentence is a correct overview. Adding the enzyme here is a preference.",
+   "audio": false
+  },
+  {
+   "id": "ch12-c-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Did the arithmetic. 20 doublings give about a million copies and 30 give about a billion. The NHGRI fact sheet says the cycle is repeated 30 or 40 times.",
+   "reason": "'Several times' cannot give millions. '20 to 40 times' is right.",
+   "audio": false
+  },
+  {
+   "id": "ch12-c-F007",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence. 'A DNA from' is wrong and the species name is not in italics. The reviewer's 'plasmid DNA' uses a word the page defines one section later.",
+   "reason": "Smallest fix: drop the article and add italics.",
+   "new": [
+    "and DNA from <em>Escherichia coli</em> (<em>E. coli</em>) cut using"
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch12-c-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Listed every 'E. coli' on the page. Four are plain and one is in italics. With c-F007 to c-F010 all five are in italics.",
+   "reason": "Species names are set in italics.",
+   "audio": false
+  },
+  {
+   "id": "ch12-c-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Listed every 'E. coli' on the page. Four are plain and one is in italics. With c-F007 to c-F010 all five are in italics.",
+   "reason": "Species names are set in italics.",
+   "audio": false
+  },
+  {
+   "id": "ch12-c-F010",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Listed every 'E. coli' on the page. Four are plain and one is in italics. With c-F007 to c-F010 all five are in italics.",
+   "reason": "Species names are set in italics.",
+   "audio": false
+  },
+  {
+   "id": "ch12-c-F011",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence. A gene is not resistant to a herbicide. The plant tolerates it.",
+   "reason": "Correct wording. The read-aloud script has the old wording.",
+   "audio": true
+  },
+  {
+   "id": "ch12-c-F012",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the bullet. It is about growth hormone.",
+   "reason": "Names the hormone.",
+   "audio": false
+  },
+  {
+   "id": "ch12-c-F013",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence.",
+   "reason": "Stray article removed.",
+   "audio": false
+  },
+  {
+   "id": "ch12-c-F014",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence. The list is not parallel.",
+   "reason": "Clearer sentence, same meaning.",
+   "audio": false
+  },
+  {
+   "id": "ch12-c-F015",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read both objectives. Both start with 'Understand'.",
+   "reason": "Rewriting or adding learning objectives is the author's decision under the brief.",
+   "audio": false
+  },
+  {
+   "id": "ch12-c-F016",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Checked the sequence. The partner of 5'-GAATTC-3' read 5' to 3' is also GAATTC, so 'palindrome' is used correctly. The word appears only here in the book.",
+   "reason": "Nothing is wrong. 'Consider adding' is below the bar.",
+   "audio": false
+  },
+  {
+   "id": "ch12-c-F017",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence. A person with sickle cell trait is the carrier.",
+   "reason": "Correct wording. The read-aloud script says 'carriers of sickle cell trait'.",
+   "audio": true
+  },
+  {
+   "id": "ch12-c-F018",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the question and its answer. The stem lists paste, express, cut, copy. The answer gives the enzymes for cut and paste.",
+   "reason": "'The first two steps' can be read as paste and express. Naming the steps removes the doubt. The read-aloud script reads the old question.",
+   "audio": true
+  },
+  {
+   "id": "ch12-c-F022",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the caption and alt text.",
+   "reason": "The caption is correct and the alt text explains the match. Preference.",
+   "audio": false
+  },
+  {
+   "id": "ch12-c-F025",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same sources as c-F001: insulin and growth hormone in bacteria (some insulin in yeast), hepatitis B and HPV vaccine proteins in yeast, factor VIII in cultured mammalian cells.",
+   "reason": "Bacteria do not make factor VIII or these vaccine proteins. The new line is correct.",
+   "audio": false
+  },
+  {
+   "id": "ch12-c-F026",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the guide. Items 6 and 7 on the same page say the peptide bond forms on the ribosome.",
+   "reason": "'Only base pairing happens on the ribosome' is false. The new wording keeps the point being made.",
+   "audio": false
+  },
+  {
+   "id": "ch12-c-F027",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as a-F018. Hepatitis B virus also copies RNA into DNA.",
+   "reason": "Dropping 'Only' makes the sentence true. This text change does not depend on the figure.",
+   "audio": false
+  },
+  {
+   "id": "ch12-c-F028",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Six bases is two amino acids, so 'a multiple of three: one amino acid' is right only for three bases. F508del is a loss of three bases and one amino acid.",
+   "reason": "The reviewer's text puts brackets inside brackets. My version says the same thing without them.",
+   "new": [
+    "a multiple of three: one or more amino acids gained or lost, as in F508del"
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch12-c-F029",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the summary and 12.7. Both say one or two bases. Found the same definition once in the Glossary page.",
+   "reason": "The definition now agrees with the chapter. The Glossary has the same sentence and needs the same change.",
+   "extra_edits": [
+    {
+     "file": "pages/live/488232.html",
+     "old": "A mutation from inserting or deleting a base, which shifts the reading frame",
+     "new": "A mutation from inserting or deleting one or two bases (any number that is not a multiple of three), which shifts the reading frame"
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch12-c-F030",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "The 3' to 5' phosphodiester link is the standard name for this bond, and 12.5 uses the same phrase.",
+   "reason": "Not wrong. Wording preference.",
+   "audio": false
+  },
+  {
+   "id": "ch12-c-F031",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched the book. The same sentence is on three chapter guides.",
+   "reason": "Book-wide wording. The reviewer also marked it as the author's call. The proposed sentence is fine.",
+   "audio": false
+  },
+  {
+   "id": "ch12-c-F032",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the guide. Item 7 covers the code and points to Section 12.6.",
+   "reason": "The pointer is already on the page. Optional.",
+   "audio": false
+  },
+  {
+   "id": "ch12-c-F033",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "61 codons code for the 20 amino acids and 3 are stop codons, as 12.6 says.",
+   "reason": "'64 codons for 20 amino acids' is loose, and a student who learns it from the guide can miss a question on how many codons code for amino acids. Small exact fix.",
+   "audio": false
+  },
+  {
+   "id": "ch12-c-F034",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read both places.",
+   "reason": "The guide is a short list and what it says is true. Optional.",
+   "audio": false
+  },
+  {
+   "id": "ch12-c-F035",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the guide and Sections 12.7 and 12.8, which spell the terms out.",
+   "reason": "A guide may use short forms taught in the sections. Preference.",
+   "audio": false
+  },
+  {
+   "id": "ch12-c-F036",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Numbered the bases: A1 T2 G3 C4 C5 A6 G7 T8 T9 T10 G11 and so on. Removing base 8, 9 or 10 gives the same strand, ATG CCA GTT GGT AA, which reads Met-Pro-Val-Gly. The solution said the first T of the third codon is gone, but the third codon looks unchanged.",
+   "reason": "The new wording matches what the student sees and is correct.",
+   "audio": false
+  },
+  {
+   "id": "ch12-c-F037",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the solution.",
+   "reason": "The solution is correct. Adding the word 'missense' is optional.",
+   "audio": false
+  },
+  {
+   "id": "ch12-c-F038",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "30% A means 30% T, so G + C is 40% and G is 20%. This works only for double-stranded DNA, as the same page warns.",
+   "reason": "The stem must say double-stranded.",
+   "audio": false
+  },
+  {
+   "id": "ch12-c-F040",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Viewed the Chapter 12 concept map. The center box and the bottom row are both purple. The same sentence is on 15 chapter guides, and reviewers proposed several wordings.",
+   "reason": "Book-wide wording. Use one sentence in all 15 guides. 'Cover the bottom row of boxes (shaded purple)' fits this map.",
+   "audio": false
+  }
+ ],
+ "new_findings": [],
+ "not_checked": []
+}

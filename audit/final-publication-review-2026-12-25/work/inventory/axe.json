@@ -1,0 +1,1571 @@
+{
+ "488223": [],
+ "488225": [],
+ "488226": [],
+ "488227": [],
+ "488228": [],
+ "488229": [],
+ "488230": [],
+ "488231": [],
+ "488232": [],
+ "488233": [],
+ "597039": [],
+ "597040": [],
+ "597041": [],
+ "597042": [],
+ "597043": [],
+ "597044": [],
+ "597045": [],
+ "597046": [],
+ "597047": [],
+ "597048": [],
+ "597049": [],
+ "597050": [],
+ "597051": [],
+ "597052": [],
+ "597053": [],
+ "597054": [
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 2,
+   "nodes": [
+    {
+     "html": "<h5 class=\"box-legend editable\">Exercise \\(\\PageIndex{1}\\)</h5>",
+     "sum": "Fix any of the following:\n  Heading order invalid"
+    },
+    {
+     "html": "<h5 class=\"box-legend editable\">Exercise \\(\\PageIndex{2}\\)</h5>",
+     "sum": "Fix any of the following:\n  Heading order invalid"
+    }
+   ]
+  }
+ ],
+ "597055": [],
+ "597056": [],
+ "597057": [],
+ "597058": [
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 2,
+   "nodes": [
+    {
+     "html": "<h5 class=\"box-legend editable\">Exercise \\(\\PageIndex{1}\\)</h5>",
+     "sum": "Fix any of the following:\n  Heading order invalid"
+    },
+    {
+     "html": "<h5 class=\"box-legend editable\">Exercise \\(\\PageIndex{3}\\)</h5>",
+     "sum": "Fix any of the following:\n  Heading order invalid"
+    }
+   ]
+  }
+ ],
+ "597059": [],
+ "597060": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 3,
+   "nodes": [
+    {
+     "html": "<figure role=\"group\">",
+     "sum": "Fix any of the following:\n  ARIA role group is not allowed for given element"
+    },
+    {
+     "html": "<figure role=\"group\">",
+     "sum": "Fix any of the following:\n  ARIA role group is not allowed for given element"
+    },
+    {
+     "html": "<figure role=\"group\">",
+     "sum": "Fix any of the following:\n  ARIA role group is not allowed for given element"
+    }
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<h5 class=\"box-legend editable\">Example \\(\\PageIndex{2}\\)</h5>",
+     "sum": "Fix any of the following:\n  Heading order invalid"
+    }
+   ]
+  }
+ ],
+ "597061": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "n": 6,
+   "nodes": [
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.weather.gov/lmk/fog_tutorial\" rel=\"noopener\" target=\"_blank\">Fog Tutorial</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://science.nasa.gov/earth/earth-observatory/an-unrelenting-tule-fog\" rel=\"noopener\" target=\"_blank\">An Unrelenting Tule Fog</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.atmos.albany.edu/daes/atmclasses/atm100/Notes_files/Chapter4_DewFogClouds.pdf\" rel=\"noopener\" target=\"_blank\">Dew, Fog, and Clouds (ATM 100 notes)</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.usgs.gov/special-topics/water-science-school/science/condensation-and-water-cycle\" rel=\"noopener\" target=\"_blank\">Condensation and the Water Cycle</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://archive.valleyair.org/newsed/ca_primer/bigpicture/IIIA4a.html\" rel=\"noopener\" target=\"_blank\">Clean Air Primer: Inversions</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://abc30.com/post/150-vehicle-pileup-forces-total-closure-highway-99-tulare-county-officials-say/18516483/\" rel=\"noopener\" target=\"_blank\">Highway 99 in Tulare County reope",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    }
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<h5 class=\"box-legend editable\">Exercise \\(\\PageIndex{4}\\)</h5>",
+     "sum": "Fix any of the following:\n  Heading order invalid"
+    }
+   ]
+  }
+ ],
+ "597062": [],
+ "597063": [],
+ "597065": [],
+ "597066": [],
+ "597067": [],
+ "597068": [],
+ "597069": [
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<h5 class=\"box-legend editable\">Exercise \\(\\PageIndex{1}\\)</h5>",
+     "sum": "Fix any of the following:\n  Heading order invalid"
+    }
+   ]
+  }
+ ],
+ "597070": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "n": 2,
+   "nodes": [
+    {
+     "html": "<a target=\"_blank\" href=\"https://science.nasa.gov/earth/earth-observatory/oil-slick-in-the-gulf-of-mexico-44006/\" rel=\"external noopener nofollow\" class=\"link external\">NASA.gov, Topics, Earth Features, Oil Spill</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 12.0pt (16px), font weight: normal). Expected contrast rat"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://censusreporter.org/data/table/?table=B25040&amp;geo_ids=05000US06019,04000US06&amp;primary_geo_id=05000US06019\" rel=\"noopener\" target=\"_blank\">Census Reporter</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    }
+   ]
+  }
+ ],
+ "597071": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "n": 6,
+   "nodes": [
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.epa.gov/ground-level-ozone-pollution/ground-level-ozone-basics\" rel=\"noopener\" target=\"_blank\">Ground-level Ozone Basics</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.epa.gov/no2-pollution/basic-information-about-no2\" rel=\"noopener\" target=\"_blank\">Basic Information about NO<sub>2</sub></a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://ww2.arb.ca.gov/sites/default/files/2021-05/8-SJVAPCD_Comment_RevisedDraft2020MobileSourceStrategy.pdf\" rel=\"noopener\" target=\"_blank\">Comments on CARB’s Revised Draft 20",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.lung.org/media/press-releases/fy26-sota-california\" rel=\"noopener\" target=\"_blank\">“State of the Air” 2026 California press release</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.epa.gov/ground-level-ozone-pollution/health-effects-ozone-pollution\" rel=\"noopener\" target=\"_blank\">Health Effects of Ozone Pollution</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.bls.gov/ooh/healthcare/respiratory-therapists.htm\" rel=\"noopener\" target=\"_blank\">Occupational Outlook Handbook: Respiratory Therapists</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    }
+   ]
+  }
+ ],
+ "597072": [
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<h5 class=\"box-legend editable\">Exercise \\(\\PageIndex{1}\\)</h5>",
+     "sum": "Fix any of the following:\n  Heading order invalid"
+    }
+   ]
+  }
+ ],
+ "597073": [
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<h5 class=\"box-legend editable\">Exercise \\(\\PageIndex{1}\\)</h5>",
+     "sum": "Fix any of the following:\n  Heading order invalid"
+    }
+   ]
+  }
+ ],
+ "597074": [],
+ "597075": [],
+ "597078": [
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<h5 class=\"box-legend editable\">Exercise \\(\\PageIndex{1}\\)</h5>",
+     "sum": "Fix any of the following:\n  Heading order invalid"
+    }
+   ]
+  }
+ ],
+ "597079": [
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<h5 class=\"box-legend editable\">Exercise \\(\\PageIndex{1}\\)</h5>",
+     "sum": "Fix any of the following:\n  Heading order invalid"
+    }
+   ]
+  }
+ ],
+ "597080": [],
+ "597081": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "n": 5,
+   "nodes": [
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://webarchive.library.unt.edu/eot2008/20090305020046/http:/www.ba.ars.usda.gov/hb66/020ethylene.pdf\" rel=\"noopener\" target=\"_blank\">Ethylene Effects</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.ucanr.edu/program/uc-small-farms-network/kiwifruit\" rel=\"noopener\" target=\"_blank\">Kiwifruit</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://ucanr.edu/sites/default/files/2011-10/123689.pdf\" rel=\"noopener\" target=\"_blank\">Central Valley Postharvest Newsletter, Vol. 9, No. 2</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://crisosto.ucdavis.edu/sites/g/files/dgvnsk6166/files/inline-files/139-Cantin-et-al_2011a_1-MCP-on-kiwifruit_AH913_621-6.pdf\" rel=\"noopener\" target=\"_blank\">Postharvest Ap",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://crisosto.ucdavis.edu/sites/g/files/dgvnsk6166/files/inline-files/081-03-Stone-Fruit-Grape-Effect-of-continuous-exposure-to-exogenous-ethylene-during-cold-storage%281%29.",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    }
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<h5 class=\"box-legend editable\">Exercise \\(\\PageIndex{1}\\)</h5>",
+     "sum": "Fix any of the following:\n  Heading order invalid"
+    }
+   ]
+  }
+ ],
+ "597082": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://montereybay.noaa.gov/resourcepro/resmanissues/agricultural-field-plastics.html\" rel=\"noopener\" target=\"_blank\">Agricultural Field Plastics</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    }
+   ]
+  }
+ ],
+ "597083": [],
+ "597084": [],
+ "597085": [
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<h5 class=\"box-legend editable\">Exercise \\(\\PageIndex{1}\\)</h5>",
+     "sum": "Fix any of the following:\n  Heading order invalid"
+    }
+   ]
+  }
+ ],
+ "597086": [],
+ "597087": [],
+ "597090": [],
+ "597091": [
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<h5 class=\"box-legend editable\">Exercise \\(\\PageIndex{1}\\)</h5>",
+     "sum": "Fix any of the following:\n  Heading order invalid"
+    }
+   ]
+  }
+ ],
+ "597092": [],
+ "597093": [
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<h5 class=\"box-legend editable\">Exercise \\(\\PageIndex{1}\\)</h5>",
+     "sum": "Fix any of the following:\n  Heading order invalid"
+    }
+   ]
+  }
+ ],
+ "597094": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "n": 6,
+   "nodes": [
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.nass.usda.gov/statistics-by-state/california/publications/specialty-and-other-releases/grapes/crush/reports\" rel=\"noopener\" target=\"_blank\">Final Grape Crush Report,",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://ww2.valleyair.org/media/5ffhlo0h/rule-4694-analysis-summary.pdf\" rel=\"noopener\" target=\"_blank\">Rule 4694 (Wine Fermentation and Storage Tanks) Analysis Summary</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC6527027/\" rel=\"noopener\" target=\"_blank\">Overview: How Is Alcohol Metabolized by the Body?</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.niaaa.nih.gov/publications/alcohol-flush-reaction\" rel=\"noopener\" target=\"_blank\">Alcohol Flush Reaction: Does Drinking Alcohol Make Your Face Red?</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC3860438/\" rel=\"noopener\" target=\"_blank\">Variations in ADH and ALDH in Southwest California Indians</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/harmful-interactions-mixing-alcohol-with-medicines\" rel=\"noopener\" target=\"_blank\">Harmful Interactions: Mixing ",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    }
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<h5 class=\"box-legend editable\">Exercise \\(\\PageIndex{1}\\)</h5>",
+     "sum": "Fix any of the following:\n  Heading order invalid"
+    }
+   ]
+  }
+ ],
+ "597095": [],
+ "597096": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<figure role=\"group\">",
+     "sum": "Fix any of the following:\n  ARIA role group is not allowed for given element"
+    }
+   ]
+  }
+ ],
+ "597097": [
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<h5 class=\"box-legend editable\">Exercise \\(\\PageIndex{1}\\)</h5>",
+     "sum": "Fix any of the following:\n  Heading order invalid"
+    }
+   ]
+  }
+ ],
+ "597098": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "n": 3,
+   "nodes": [
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.cdfa.ca.gov/Statistics/PDFs/2023-2024_california_agricultural_statistics_review.pdf\" rel=\"noopener\" target=\"_blank\">California Agricultural Statistics Review 2023–20",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.cdfa.ca.gov/Statistics/PDFs/2023-2024_california_agricultural_statistics_review.pdf\" rel=\"noopener\" target=\"_blank\">California Agricultural Statistics Review 2023–20",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.fresnocountyca.gov/files/sharedassets/county/v/1/agricultural-commissioner/ag-crop-reports/ag-crop-and-livestock-report_2024.pdf\" rel=\"noopener\" target=\"_blank\">2024",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    }
+   ]
+  }
+ ],
+ "597099": [],
+ "597100": [],
+ "597101": [],
+ "597102": [
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<h5 class=\"box-legend editable\">Exercise \\(\\PageIndex{1}\\)</h5>",
+     "sum": "Fix any of the following:\n  Heading order invalid"
+    }
+   ]
+  }
+ ],
+ "597103": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "n": 6,
+   "nodes": [
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://archive.valleyair.org/recent_news/Media_releases/2020/HC-Creek-Fire-09-08-20.pdf\" rel=\"noopener\" target=\"_blank\">Health caution: Creek Fire smoke</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://document.airnow.gov/wildfire-smoke-guide-revised-2019-chapters-1-3.pdf\" rel=\"noopener\" target=\"_blank\">Wildfire Smoke: A Guide for Public Health Officials</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://wwwn.cdc.gov/TSP/MMG/MMGDetails.aspx?mmgid=216&amp;toxid=39\" rel=\"noopener\" target=\"_blank\">Medical Management Guidelines for Formaldehyde</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://wwwn.cdc.gov/TSp/ToxFAQs/ToxFAQsDetails.aspx?faqid=555&amp;toxid=102\" rel=\"noopener\" target=\"_blank\">ToxFAQs for Acrolein</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.cancer.gov/about-cancer/causes-prevention/risk/substances/formaldehyde/formaldehyde-fact-sheet\" rel=\"noopener\" target=\"_blank\">Formaldehyde and Cancer Risk</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://doi.org/10.1021/acs.est.0c04497\" rel=\"noopener\" target=\"_blank\">Hazardous Air Pollutants in Fresh and Aged Western US Wildfire Smoke and Implications for Long-Term Expos",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    }
+   ]
+  }
+ ],
+ "597104": [],
+ "597105": [],
+ "597106": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<figure role=\"group\">",
+     "sum": "Fix any of the following:\n  ARIA role group is not allowed for given element"
+    }
+   ]
+  }
+ ],
+ "597107": [],
+ "597108": [],
+ "597109": [
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<h5 class=\"box-legend editable\">Exercise \\(\\PageIndex{1}\\)</h5>",
+     "sum": "Fix any of the following:\n  Heading order invalid"
+    }
+   ]
+  }
+ ],
+ "597110": [],
+ "597111": [],
+ "597112": [
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<h5 class=\"box-legend editable\">Exercise \\(\\PageIndex{1}\\)</h5>",
+     "sum": "Fix any of the following:\n  Heading order invalid"
+    }
+   ]
+  }
+ ],
+ "597113": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "n": 7,
+   "nodes": [
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://cityofselma.com/departments/economic_development/economic_profile.php\" rel=\"noopener\" target=\"_blank\">Economic Profile</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.ams.usda.gov/sites/default/files/media/2024RaisinHearing_Exhibit7.pdf\" rel=\"noopener\" target=\"_blank\">California Raisin Industry overview (USDA AMS 2024 raisin heari",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.frontiersin.org/articles/10.3389/fpls.2021.643024/full\" rel=\"noopener\" target=\"_blank\">Biosynthesis and Cellular Functions of Tartaric Acid in Grapevines</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.cdfa.ca.gov/Statistics/PDFs/2023-2024_california_agricultural_statistics_review.pdf\" rel=\"noopener\" target=\"_blank\">California Agricultural Statistics Review 2023–20",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://doi.org/10.3390/horticulturae9030382\" rel=\"noopener\" target=\"_blank\">The Construction of Volatile Profiles of Eight Popular Peach Cultivars Produced in Shanghai Using GC",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC3382205\" rel=\"noopener\" target=\"_blank\">A Non-Targeted Approach Unravels the Volatile Network in Peach Fruit</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    }
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<h5 class=\"box-legend editable\">Exercise \\(\\PageIndex{1}\\)</h5>",
+     "sum": "Fix any of the following:\n  Heading order invalid"
+    }
+   ]
+  }
+ ],
+ "597114": [],
+ "597115": [],
+ "597116": [
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<h5 class=\"box-legend editable\">Exercise \\(\\PageIndex{1}\\)</h5>",
+     "sum": "Fix any of the following:\n  Heading order invalid"
+    }
+   ]
+  }
+ ],
+ "597117": [],
+ "597118": [],
+ "597119": [],
+ "597120": [],
+ "597121": [
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<h5 class=\"box-legend editable\">Exercise \\(\\PageIndex{1}\\)</h5>",
+     "sum": "Fix any of the following:\n  Heading order invalid"
+    }
+   ]
+  }
+ ],
+ "597122": [],
+ "597123": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "n": 6,
+   "nodes": [
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://ww2.arb.ca.gov/sites/default/files/2023-04/AmmoniaSupplementalInformation.pdf\" rel=\"noopener\" target=\"_blank\">Ammonia: Supplemental Information for EPA in Support of 15 ",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.epa.gov/no2-pollution/basic-information-about-no2\" rel=\"noopener\" target=\"_blank\">Basic Information about NO<sub>2</sub></a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://archive.valleyair.org/Workshops/postings/2019/04-15-19_rules/nh3.pdf\" rel=\"noopener\" target=\"_blank\">Demonstration of NH<sub>3</sub> Precursor Contributions to PM2.5 in ",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://archive.valleyair.org/Workshops/postings/2019/04-15-19_rules/nh3.pdf\" rel=\"noopener\" target=\"_blank\">Demonstration of NH<sub>3</sub> Precursor Contributions to PM2.5 in ",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.epa.gov/pm-pollution/particulate-matter-pm-basics\" rel=\"noopener\" target=\"_blank\">Particulate Matter (PM) Basics</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.epa.gov/pm-pollution/health-and-environmental-effects-particulate-matter-pm\" rel=\"noopener\" target=\"_blank\">Health and Environmental Effects of Particulate Matter</a",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    }
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<h5 class=\"box-legend editable\">Exercise \\(\\PageIndex{1}\\)</h5>",
+     "sum": "Fix any of the following:\n  Heading order invalid"
+    }
+   ]
+  }
+ ],
+ "597124": [
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<h5 class=\"box-legend editable\">Exercise \\(\\PageIndex{1}\\)</h5>",
+     "sum": "Fix any of the following:\n  Heading order invalid"
+    }
+   ]
+  }
+ ],
+ "597125": [],
+ "597126": [],
+ "597127": [
+  {
+   "id": "empty-table-header",
+   "impact": "minor",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<th></th>",
+     "sum": "Fix any of the following:\n  Element does not have text that is visible to screen readers\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+    }
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<h5 class=\"box-legend editable\">Exercise \\(\\PageIndex{1}\\)</h5>",
+     "sum": "Fix any of the following:\n  Heading order invalid"
+    }
+   ]
+  }
+ ],
+ "597128": [],
+ "597129": [],
+ "597130": [],
+ "597131": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "n": 4,
+   "nodes": [
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://spraydays.cdpr.ca.gov/Home/CommunityHealth\" rel=\"noopener\" target=\"_blank\">SprayDays California: Community Health Tips</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 12.0pt (16px), font weight: normal). Expected contrast rat"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://calepa.ca.gov/2019/10/09/press-release-agreement-reached-to-end-sale-of-chlorpyrifos-in-ca-by-feb-2020/\" rel=\"noopener\" target=\"_blank\">“Agreement Reached to End Sale of",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.cdpr.ca.gov/chlorpyrifos/\" rel=\"noopener\" target=\"_blank\">Chlorpyrifos</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.cdpr.ca.gov/docs/whs/pdf/medical_supervision_program.pdf\" rel=\"noopener\" target=\"_blank\">Medical Supervision Program</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    }
+   ]
+  }
+ ],
+ "597132": [],
+ "597133": [],
+ "597134": [
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<h5 class=\"box-legend editable\">Exercise \\(\\PageIndex{1}\\)</h5>",
+     "sum": "Fix any of the following:\n  Heading order invalid"
+    }
+   ]
+  }
+ ],
+ "597135": [
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<h5 class=\"box-legend editable\">Exercise \\(\\PageIndex{1}\\)</h5>",
+     "sum": "Fix any of the following:\n  Heading order invalid"
+    }
+   ]
+  }
+ ],
+ "597136": [],
+ "597137": [],
+ "597138": [],
+ "597139": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "n": 8,
+   "nodes": [
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance/definition-facts\" rel=\"noopener\" target=\"_blank\">Definition &amp; Facts for Lactose Intoleran",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance/symptoms-causes\" rel=\"noopener\" target=\"_blank\">Symptoms &amp; Causes of Lactose Intolerance<",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/County_Profiles/California/cp06107.pdf\" rel=\"noopener\" target=\"_blank\">2022 Census of A",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://plantingseedsblog.cdfa.ca.gov/index.php/2025/09/10/value-of-california-ag-production-tops-60-billion-for-first-time/\" rel=\"noopener\" target=\"_blank\">Value of California ",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.nidcr.nih.gov/health-info/tooth-decay/more-info\" rel=\"noopener\" target=\"_blank\">Tooth Decay</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC8481554/\" rel=\"noopener\" target=\"_blank\">Molecular mechanisms of inhibiting glucosyltransferases for biofilm formation in <em>Streptococ",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    }
+   ]
+  },
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<h5 class=\"box-legend editable\">Exercise \\(\\PageIndex{1}\\)</h5>",
+     "sum": "Fix any of the following:\n  Heading order invalid"
+    }
+   ]
+  }
+ ],
+ "597140": [],
+ "597141": [],
+ "597142": [],
+ "597144": [],
+ "597145": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "n": 7,
+   "nodes": [
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.almonds.org/sites/default/files/2025-12/Digital-Almanac-2025.pdf\" rel=\"noopener\" target=\"_blank\">Almond Almanac 2025</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.fresnocountyca.gov/files/sharedassets/county/v/1/agricultural-commissioner/ag-crop-reports/ag-crop-and-livestock-report_2024.pdf\" rel=\"noopener\" target=\"_blank\">2024",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/County_Profiles/California/cp06107.pdf\" rel=\"noopener\" target=\"_blank\">2022 Census of A",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://agris.fao.org/search/en/records/6473b0ce96fdec8b71b5aadb\" rel=\"noopener\" target=\"_blank\">Influence of Region and Variety on Fatty Acid and Tocopherol Concentration of Al",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.almonds.org/sites/default/files/2021-07/Tree%20Nut%20Nutrient%20Comparison%20Chart_28g_2021.pdf\" rel=\"noopener\" target=\"_blank\">Tree Nut Nutrient Comparison (data fr",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://doi.org/10.3168/jds.2014-7919\" rel=\"noopener\" target=\"_blank\">Invited Review: Palmitic and Stearic Acid Metabolism in Lactating Dairy Cows</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    }
+   ]
+  }
+ ],
+ "597146": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 3,
+   "nodes": [
+    {
+     "html": "<figure role=\"group\">",
+     "sum": "Fix any of the following:\n  ARIA role group is not allowed for given element"
+    },
+    {
+     "html": "<figure role=\"group\">",
+     "sum": "Fix any of the following:\n  ARIA role group is not allowed for given element"
+    },
+    {
+     "html": "<figure role=\"group\">",
+     "sum": "Fix any of the following:\n  ARIA role group is not allowed for given element"
+    }
+   ]
+  }
+ ],
+ "597147": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<figure role=\"group\">",
+     "sum": "Fix any of the following:\n  ARIA role group is not allowed for given element"
+    }
+   ]
+  }
+ ],
+ "597148": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<figure role=\"group\">",
+     "sum": "Fix any of the following:\n  ARIA role group is not allowed for given element"
+    }
+   ]
+  }
+ ],
+ "597149": [],
+ "597150": [],
+ "597151": [],
+ "597154": [],
+ "597155": [
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<h5 class=\"box-legend editable\">Exercise \\(\\PageIndex{1}\\)</h5>",
+     "sum": "Fix any of the following:\n  Heading order invalid"
+    }
+   ]
+  }
+ ],
+ "597156": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.cdfa.ca.gov/Statistics/PDFs/2022-2023_california_agricultural_statistics_review.pdf\" rel=\"noopener\" target=\"_blank\">California Agricultural Statistics Review 2022–20",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    }
+   ]
+  }
+ ],
+ "597157": [],
+ "597158": [],
+ "597159": [],
+ "597160": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<figure role=\"group\">",
+     "sum": "Fix any of the following:\n  ARIA role group is not allowed for given element"
+    }
+   ]
+  }
+ ],
+ "597161": [],
+ "597162": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "n": 5,
+   "nodes": [
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://ccfruitandnuts.ucanr.edu/sites/default/files/2014-12/202721.pdf\" rel=\"noopener\" target=\"_blank\">Identifying Sources of Groundwater Nitrate Contamination in the San Joaqu",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://aesm.assembly.ca.gov/sites/aesm.assembly.ca.gov/files/SBX2%201%20Main%20Report%20FINAL.pdf\" rel=\"noopener\" target=\"_blank\">Addressing Nitrate in California’s Drinking Wa",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://archive.cdc.gov/www_atsdr_cdc_gov/csem/nitrate-nitrite/who_risk.html\" rel=\"noopener\" target=\"_blank\">Nitrate/Nitrite Toxicity: Who Is at Most Risk</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://deohs.washington.edu/sites/default/files/documents/Nitrates_Methemoblobinemia_and_Drinking_Water_Health_Professionals_Factsheet_July_2014.pdf\" rel=\"noopener\" target=\"_bl",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://hhs.iowa.gov/epi-manual-guide-surveillance-investigation-and-reporting/environmental-disease/methemoglobinemia\" rel=\"noopener\" target=\"_blank\">Methemoglobinemia (EPI man",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    }
+   ]
+  }
+ ],
+ "597163": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<figure role=\"group\">",
+     "sum": "Fix any of the following:\n  ARIA role group is not allowed for given element"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "n": 5,
+   "nodes": [
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.weather.gov/media/hnx/Number%20of%20Days%20at%20FresnoTemps.pdf\" rel=\"noopener\" target=\"_blank\">Number of Days (Temperature) at Fresno</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.cdc.gov/mmwr/preview/mmwrhtml/mm5724a1.htm\" rel=\"noopener\" target=\"_blank\">Heat-Related Deaths Among Crop Workers—United States, 1992–2006</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC12620711/\" rel=\"noopener\" target=\"_blank\">Molecular Mechanisms of Heatstroke: Pathophysiology and Cell Death Pathways</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.dir.ca.gov/title8/3395.html\" rel=\"noopener\" target=\"_blank\">Title 8, §3395, Heat Illness Prevention in Outdoor Places of Employment</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.cdc.gov/niosh/heat-stress/about/illnesses.html\" rel=\"noopener\" target=\"_blank\">Heat-Related Illnesses</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    }
+   ]
+  }
+ ],
+ "597164": [],
+ "597165": [],
+ "597166": [],
+ "597167": [
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<h5 class=\"box-legend editable\">Exercise \\(\\PageIndex{1}\\)</h5>",
+     "sum": "Fix any of the following:\n  Heading order invalid"
+    }
+   ]
+  }
+ ],
+ "597168": [],
+ "597169": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "n": 4,
+   "nodes": [
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://calepa.ca.gov/2019/10/09/press-release-agreement-reached-to-end-sale-of-chlorpyrifos-in-ca-by-feb-2020/\" rel=\"noopener\" target=\"_blank\">“Agreement Reached to End Sale of",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.ncbi.nlm.nih.gov/books/NBK470430/\" rel=\"noopener\" target=\"_blank\">Organophosphate Toxicity</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.sandiegocounty.gov/content/dam/sdc/common_components/images/awm/Docs/prp_medical_supervision.pdf\" rel=\"noopener\" target=\"_blank\">Employer Guidelines for Medical Supe",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://oehha.ca.gov/pesticides/california-medical-supervision-program\" rel=\"noopener\" target=\"_blank\">California Medical Supervision Program</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    }
+   ]
+  }
+ ],
+ "597170": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "n": 7,
+   "nodes": [
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.almonds.org/sites/default/files/2025-12/Digital-Almanac-2025.pdf\" rel=\"noopener\" target=\"_blank\">2025 Almond Almanac (world share and production by county)</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://in.almonds.org/why-almonds/health-benefits/nutritional-facts/vitamin-e\" rel=\"noopener\" target=\"_blank\">Vitamin E</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://ods.od.nih.gov/factsheets/VitaminE-Consumer/\" rel=\"noopener\" target=\"_blank\">Vitamin E fact sheet</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://publications.mgcafe.uky.edu/files/FCS3644.pdf\" rel=\"noopener\" target=\"_blank\">Vitamin E (FCS3-644)</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.cdc.gov/folic-acid/improving-intake/index.html\" rel=\"noopener\" target=\"_blank\">Improving Folic Acid Intake</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.cdc.gov/folic-acid/about/intake-and-sources.html\" rel=\"noopener\" target=\"_blank\">Folic Acid: Sources and Recommended Intake</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    }
+   ]
+  }
+ ],
+ "597171": [],
+ "597172": [],
+ "597173": [],
+ "597174": [],
+ "597175": [],
+ "597176": [],
+ "597177": [
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 2,
+   "nodes": [
+    {
+     "html": "<h5 class=\"box-legend editable\">Exercise \\(\\PageIndex{1}\\)</h5>",
+     "sum": "Fix any of the following:\n  Heading order invalid"
+    },
+    {
+     "html": "<h5 class=\"box-legend editable\">Exercise \\(\\PageIndex{2}\\)</h5>",
+     "sum": "Fix any of the following:\n  Heading order invalid"
+    }
+   ]
+  }
+ ],
+ "597178": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<figure role=\"group\">",
+     "sum": "Fix any of the following:\n  ARIA role group is not allowed for given element"
+    }
+   ]
+  }
+ ],
+ "597179": [
+  {
+   "id": "heading-order",
+   "impact": "moderate",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<h5 class=\"box-legend editable\">Exercise \\(\\PageIndex{1}\\)</h5>",
+     "sum": "Fix any of the following:\n  Heading order invalid"
+    }
+   ]
+  }
+ ],
+ "597180": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "n": 2,
+   "nodes": [
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.cdph.ca.gov/Programs/CFH/DGDS/Pages/nbs/default.aspx\" rel=\"noopener\" target=\"_blank\">California Newborn Screening Program</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.cdph.ca.gov/Programs/CFH/DGDS/Pages/nbs/NBS-Disorders-Detectable.aspx\" rel=\"noopener\" target=\"_blank\">NBS Program Disorders Detectable</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    }
+   ]
+  }
+ ],
+ "597181": [],
+ "597182": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "n": 5,
+   "nodes": [
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.cdph.ca.gov/Programs/OPA/Pages/NR25-010.aspx\" rel=\"noopener\" target=\"_blank\">News Release NR25-010: Valley fever cases continue to rise in 2025 following record high",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.cdc.gov/valley-fever/hcp/clinical-overview/index.html\" rel=\"noopener\" target=\"_blank\">Clinical Overview of Valley Fever</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.genome.gov/about-genomics/fact-sheets/Polymerase-Chain-Reaction-Fact-Sheet\" rel=\"noopener\" target=\"_blank\">Polymerase Chain Reaction (PCR) Fact Sheet</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.genome.gov/genetics-glossary/Polymerase-Chain-Reaction-PCR\" rel=\"noopener\" target=\"_blank\">Polymerase Chain Reaction (PCR), Talking Glossary of Genomic and Genetic T",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://doi.org/10.1148/rg.344130134\" rel=\"noopener\" target=\"_blank\">Pulmonary Coccidioidomycosis: Pictorial Review of Chest Radiographic and CT Findings</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    }
+   ]
+  }
+ ],
+ "597183": [],
+ "597184": [],
+ "597185": [],
+ "597188": [],
+ "597189": [],
+ "597191": [],
+ "597192": [],
+ "597193": [],
+ "597194": [],
+ "597195": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "n": 6,
+   "nodes": [
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://data.cdc.gov/500-Cities-Places/PLACES-Local-Data-for-Better-Health-County-Data-20/swc5-untb\" rel=\"noopener\" target=\"_blank\">PLACES: Local Data for Better Health, County ",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://fresnocountyca.gov/files/assets/county/v/1/public-health/epidemiology-surveillance-and-data-management/other-reports/fresno-county-chronic-diseases-overview_2024.pdf\" re",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.fresnocountyca.gov/files/assets/county/v/1/public-health/epidemiology-surveillance-and-data-management/vital-statistics/2023-lcod-final.pdf\" rel=\"noopener\" target=\"_",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.cdc.gov/diabetes/diabetes-testing/index.html\" rel=\"noopener\" target=\"_blank\">Diabetes Testing</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC3292132/\" rel=\"noopener\" target=\"_blank\">Glucose Biosensors: An Overview of Use in Clinical Practice</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.ncbi.nlm.nih.gov/books/NBK555976/\" rel=\"noopener\" target=\"_blank\">Blood Glucose Monitoring</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    }
+   ]
+  }
+ ],
+ "597196": [],
+ "597197": [],
+ "597198": [],
+ "597199": [],
+ "597200": [],
+ "597201": [],
+ "597202": [],
+ "597203": [
+  {
+   "id": "aria-allowed-role",
+   "impact": "minor",
+   "tags": [
+    "best-practice"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<figure role=\"group\">",
+     "sum": "Fix any of the following:\n  ARIA role group is not allowed for given element"
+    }
+   ]
+  },
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "n": 8,
+   "nodes": [
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.cdc.gov/carbon-monoxide/about/index.html\" rel=\"noopener\" target=\"_blank\">About Carbon Monoxide Poisoning</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/index.html\" rel=\"noopener\" target=\"_blank\">Clinical Guidance for Carbon Monoxide (CO) Poisoning</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC11899572/\" rel=\"noopener\" target=\"_blank\">Carbon Monoxide Poisoning: Diagnosis, Prognostic Factors, Treatment Strategies, and Future Per",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC3058018/\" rel=\"noopener\" target=\"_blank\">Cyanide Intoxication as Part of Smoke Inhalation</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.trackingcalifornia.org/topics/carbon-monoxide\" rel=\"noopener\" target=\"_blank\">Carbon Monoxide</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&amp;sectionNum=17926\" rel=\"noopener\" target=\"_blank\">Health and Safety Code §17926</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    }
+   ]
+  }
+ ],
+ "597204": [],
+ "597205": [],
+ "597206": [],
+ "597207": [],
+ "597208": [],
+ "597209": [],
+ "597210": [],
+ "597211": [],
+ "597212": [],
+ "597213": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "n": 4,
+   "nodes": [
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.cdc.gov/diabetes/about/diabetic-ketoacidosis.html\" rel=\"noopener\" target=\"_blank\">Diabetic Ketoacidosis</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC151994/\" rel=\"noopener\" target=\"_blank\">Diagnosis and treatment of diabetic ketoacidosis and the hyperglycemic hyperosmolar state</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://data.cdc.gov/d/swc5-untb\" rel=\"noopener\" target=\"_blank\">PLACES: Local Data for Better Health, County Data, 2025 release</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    },
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://doi.org/10.2337/dci24-0032\" rel=\"noopener\" target=\"_blank\">Hyperglycemic Crises in Adult Patients With Diabetes: A Consensus Report</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    }
+   ]
+  }
+ ],
+ "597214": [],
+ "597215": [
+  {
+   "id": "color-contrast",
+   "impact": "serious",
+   "tags": [
+    "wcag2aa",
+    "wcag143"
+   ],
+   "n": 1,
+   "nodes": [
+    {
+     "html": "<a style=\"text-decoration:underline\" href=\"https://www.fao.org/4/t0395e/T0395E0c.htm\" rel=\"noopener\" target=\"_blank\">Maize in Human Nutrition, Chapter 8: Improvement of maize diets</a>",
+     "sum": "Fix any of the following:\n  Element has insufficient color contrast of 4.11 (foreground color: #127bc4, background color: #eef7ee, font size: 10.8pt (14.4px), font weight: normal). Expected contrast r"
+    }
+   ]
+  }
+ ],
+ "597216": [],
+ "597217": [],
+ "597218": [],
+ "597219": [],
+ "597231": [],
+ "597232": [],
+ "597233": [],
+ "597234": [],
+ "597235": [],
+ "597236": [],
+ "597237": [],
+ "597238": [],
+ "597239": [],
+ "597240": [],
+ "597241": [],
+ "597242": [],
+ "597243": [],
+ "597244": [],
+ "597245": [],
+ "597270": [],
+ "597271": [],
+ "597272": [],
+ "597396": [],
+ "598376": [],
+ "598377": []
+}

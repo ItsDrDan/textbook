@@ -1,0 +1,704 @@
+{
+ "batch": "v-ch13-1",
+ "results": [
+  {
+   "id": "ch13-a-F001",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the chapter page text (597051): the 13.2 summary says 'releases around 7.4 kcal/mol'. Sections 13.1 and 13.2 and CONVENTIONS.md use 7.3 kcal/mol (30.5 kJ/mol). 30.5 / 4.184 = 7.29. The string is not in 597051.html (count 0), so it comes from the page summary of 597189.",
+   "reason": "Real and the suggested summary text is right. It cannot be applied as a page edit: someone must change the page summary (overview) property of page 597189. No other decision is needed.",
+   "audio": false
+  },
+  {
+   "id": "ch13-a-F002",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the chapter page text (597051): the 13.3 summary calls digestion 'catabolism, occurring in three stages'. Section 13.3 itself says digestion is one part of stage I.",
+   "reason": "Real and the suggested summary text is right. It is a page summary (overview) property of page 597191, not page HTML, so it must be changed by hand. No other decision is needed.",
+   "audio": false
+  },
+  {
+   "id": "ch13-a-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the raw HTML: the img with its alt text sits inside <h4 class=\"editable\">...Stage 1</h4>. The new HTML keeps the same img tag and moves it to the start of the next paragraph; tags stay balanced.",
+   "reason": "A picture inside a heading puts the whole alt text into the heading name. Moving it into the paragraph is safe and keeps the float.",
+   "audio": false
+  },
+  {
+   "id": "ch13-a-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": false,
+   "severity": "Minor",
+   "check": "Read the box and the next box, which says oxidation and reduction always happen together. Reducing O2 to water is part of the energy-releasing oxidation of glucose, so 'reduction reactions gain energy' is not true as a general rule. Searched the question bank for the old sentence: no item depends on it. Checked the read-aloud script: the sentence is not spoken.",
+   "reason": "The new sentence keeps the same teaching point and limits it to fuel molecules and biosynthesis, which is what is meant. This is a common textbook simplification, so I rate it Minor.",
+   "audio": false
+  },
+  {
+   "id": "ch13-a-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read item 2 in the raw HTML and the glucose + ATP figure above it (viewed the picture: ATP to ADP, no free phosphate). Item 2 as written describes hydrolysis (item 1 again), not transfer. Checked the new text: ATP gives its phosphate to another molecule and becomes ADP. HTML and MathJax are intact.",
+   "reason": "Real. The new wording describes a transfer and points to the example the page already shows.",
+   "audio": false
+  },
+  {
+   "id": "ch13-a-F009",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the Lecture Connection and its practice question: catabolism is called exothermic and anabolism endothermic, while the same page and 13.2 quote free-energy values and say favorable. Searched Chapters 11, 13 and 14 text: 'exergonic' and 'endergonic' are not used anywhere.",
+   "reason": "The wording is the lecture's own. Whether to add one bridging sentence about free energy is the author's choice.",
+   "audio": false
+  },
+  {
+   "id": "ch13-a-F011",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked against Section 15.8, which lists where amino acid skeletons go: pyruvate, acetyl CoA, acetoacetyl CoA, alpha-ketoglutarate (5 C), succinyl CoA, fumarate and oxaloacetate (4 C). 'Four-carbon carboxylate groups' leaves out the 5-carbon one and they are not groups.",
+   "reason": "Small, correct rewording that agrees with Chapter 15.",
+   "audio": false
+  },
+  {
+   "id": "ch13-a-F012",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Carbon count for one turn of the citric acid cycle: 2 C in as acetyl, 2 CO2 out. Four-carbon intermediates that enter are not oxidized to CO2 by the cycle itself.",
+   "reason": "Correct and minimal. It also keeps this sentence in step with the Stage 2 fix.",
+   "audio": false
+  },
+  {
+   "id": "ch13-a-F013",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Compared with 13.3 ('Glucose and galactose cross into the intestinal cell by active transport') and with the figure caption on this page (carrier proteins; fats by way of the lymph). 'Diffuse' is wrong for most of these.",
+   "reason": "'Are absorbed' is true for all the products and is a one-word change.",
+   "audio": false
+  },
+  {
+   "id": "ch13-a-F014",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Section 13.4 writes 'type 1' and 'type 2' throughout; this page has 'type II'. The read-aloud already says 'type 2'.",
+   "reason": "Simple consistency fix.",
+   "audio": false
+  },
+  {
+   "id": "ch13-a-F015",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the raw MathJax: '&lt;-&gt;' inside \\ce{}. In mhchem '<->' draws the resonance arrow and '<=>' draws the equilibrium arrow. The Figure 1 caption on this page already uses '&lt;=&gt;'.",
+   "reason": "Correct arrow for a reversible reaction. Only the two characters change.",
+   "audio": false
+  },
+  {
+   "id": "ch13-a-F016",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence in the raw HTML: it has two verbs and no connector. The new text is grammatical and the chemistry is unchanged (C-H replaced by C-O is oxidation). MathJax pieces are kept.",
+   "reason": "Grammar repair in the optional box.",
+   "audio": false
+  },
+  {
+   "id": "ch13-a-F017",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence: same broken grammar. Checked the chemistry of the repair: the ketone carbon goes from +2 to +3 when a C-C bond is replaced by C-S (Pauling values C 2.55, S 2.58), so 'slightly more electronegative' and 'counts as an oxidation' are right.",
+   "reason": "The repair fixes the grammar without changing the example. The author may still prefer to delete this second example; that is optional.",
+   "audio": false
+  },
+  {
+   "id": "ch13-a-F018",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence in the raw HTML.",
+   "reason": "Grammar fix only.",
+   "audio": false
+  },
+  {
+   "id": "ch13-a-F019",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the paragraph: Ac is called 'an acyl group' and then used only for acetyl ('Acetyl CoA (Ac-S-CoA)'). Ac is the standard short form for acetyl.",
+   "reason": "Correct and short.",
+   "audio": false
+  },
+  {
+   "id": "ch13-a-F020",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Viewed the figure at 4x. The H of the OH is drawn on His195 (which carries a +) with a dashed line back to O; the H on the carbon is bonded to the ring carbon with a dashed line back to the substrate; the ring is drawn in the reduced pattern with no + on N; the C-O bond has a partial second bond. So the drawing is part-way through the reaction and the dashed lines are not explained. Checked the credit at Wikimedia Commons (API, today): 'File:Malate dehydrogenase active site.svg' exists, uploader Miguelferig, licence CC0, derived from 'Malate Dehydrogenase Active Site.jpg' by Pssang. The link in the new credit is that file page.",
+   "reason": "The new caption matches the drawing and the body text, and the credit is the confirmed one with the run-together words fixed. HTML is well formed (span closes as before).",
+   "audio": false
+  },
+  {
+   "id": "ch13-a-F021",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Viewed the figure (see the caption finding): the H is already drawn on the ring and the ring has no + charge, so 'ready to accept the hydrogen' describes an earlier moment. The proposed new text starts with a capital letter after a comma ('...and His195, The drawing...'), so it needs a small change.",
+   "reason": "Real. My text joins on correctly after the comma and says the same thing.",
+   "new": [
+    "and the nicotinamide ring of the coenzyme sits below it. The drawing catches the reaction part-way: dashed bonds show the H of the OH group passing to His195 and the H on the same carbon passing to the nicotinamide ring."
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch13-a-F022",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Viewed the picture: the right side shows only acetyl ACP; HS-CoA is missing. The alt text already says '(not shown)'.",
+   "reason": "One short clause tells sighted readers what the alt text already tells screen-reader users.",
+   "audio": false
+  },
+  {
+   "id": "ch13-a-F023",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Viewed the picture: it shows ATP to ADP on a curved arrow, 'hexokinase' under the arrow, the label 'Step 1' and a key for the phosphate symbol. The current alt text leaves out ADP and the enzyme. The new alt text matches the picture and has no quotation marks inside it.",
+   "reason": "The new alt text gives everything the picture shows. Note: the same picture in Section 13.5 keeps its own alt text, which is fine there because the step text names the enzyme.",
+   "audio": false
+  },
+  {
+   "id": "ch13-a-F024",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence and the page CSS (the float is removed on narrow screens).",
+   "reason": "Dropping the word 'right' costs nothing and is true on every screen.",
+   "audio": false
+  },
+  {
+   "id": "ch13-a-F025",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "The page's own NAD+ example is ethanol (a primary alcohol) to ethanal. The table clue names only secondary alcohols.",
+   "reason": "Correct and short. The read-aloud says 'a secondary alcohol going to a ketone', so it changes too.",
+   "audio": true
+  },
+  {
+   "id": "ch13-a-F026",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Compared with CONVENTIONS.md (11.5: coenzyme = organic, usually vitamin-derived) and with the next sentence in the box, which says the four B vitamins 'become' coenzymes. Vitamins A, D, E and K are not coenzyme parts in this sense.",
+   "reason": "'Vitamins are coenzymes' is false as written. The new lead-in matches what the box goes on to say.",
+   "audio": true
+  },
+  {
+   "id": "ch13-a-F027",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Compared with Stage 3ii and 3iii on the same page: NADH and FADH2 are oxidized back to NAD+ and FAD, and the energy released makes ATP from ADP. The carriers are not turned into ATP.",
+   "reason": "Real, and the new wording is accurate and plain. The read-aloud has the same sentence.",
+   "audio": true
+  },
+  {
+   "id": "ch13-a-F028",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Counted steps that use a coenzyme pair from the table: glycolysis 5 of 10, citric acid cycle 6 of 8, and most steps of beta-oxidation.",
+   "reason": "Across the unit 'most' is defensible. 'Many' against 'most' is a preference, not an error.",
+   "audio": false
+  },
+  {
+   "id": "ch13-a-F029",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "The tip tells students to use the Greek roots and gives literal meanings for the others, but 'glyco- = glucose or glycogen' is not the root's meaning (Greek glykys, sweet), and gluco- is used in the next sentence without being listed.",
+   "reason": "The new text gives the meaning, keeps the practical gloss and covers gluco-. The read-aloud says 'Glyco means glucose or glycogen'.",
+   "audio": true
+  },
+  {
+   "id": "ch13-a-F030",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the caption in the raw HTML; the MathJax piece is kept unchanged in the new text.",
+   "reason": "Grammar repair of the caption.",
+   "audio": false
+  },
+  {
+   "id": "ch13-a-F040",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the question and both copies of the answer in the raw HTML, and the Lecture Connection on the same page ('Breaking the bond itself costs energy; the overall reaction releases energy because ADP + Pi are much more stable'). CONVENTIONS.md has the same rule. The answer 'The energy is in the phosphoanhydride bonds' says the opposite. The answer text occurs twice (tap-to-open answer and print key); I wrote two extra edits whose old strings each occur exactly once (they differ in the closing tag after the Check paragraph) and tested them on the page file.",
+   "reason": "Real, and it breaks the book's ATP wording rule. I changed the proposed question because 'the high-energy steps' is not defined anywhere; my question keeps the lecture's 'stored energy' ranking and asks which bond's hydrolysis releases the energy. The new answer uses the page's own sentence about bond breaking. The read-aloud speaks this question and answer.",
+   "new": [
+    "Rank AMP, ADP and ATP from least to most stored energy. Hydrolysis of which type of bond releases that energy?"
+   ],
+   "extra_edits": [
+    {
+     "file": "pages/live/597189.html",
+     "old": "AMP &lt; ADP &lt; ATP. The energy is in the phosphoanhydride bonds between phosphates: AMP has none, ADP has one and ATP has two.</li></ol><p><strong>Check.</strong> The answers agree with the table. Glycerol 3-phosphate sits below ATP, so ATP can phosphorylate glycerol. 1,3-Bisphosphoglycerate sits above ATP, so it can phosphorylate ADP. In both sums the water and the free phosphate cancel, and each answer is smaller in size than the larger number that went in.</p></div></details>",
+     "new": "AMP &lt; ADP &lt; ATP. Hydrolysis of the phosphoanhydride bonds between phosphates releases the energy: AMP has none of these bonds, ADP has one and ATP has two. The energy is not held inside the bond. Breaking the bond itself costs energy; the overall reaction releases energy because the products are more stable.</li></ol><p><strong>Check.</strong> The answers agree with the table. Glycerol 3-phosphate sits below ATP, so ATP can phosphorylate glycerol. 1,3-Bisphosphoglycerate sits above ATP, so it can phosphorylate ADP. In both sums the water and the free phosphate cancel, and each answer is smaller in size than the larger number that went in.</p></div></details>"
+    },
+    {
+     "file": "pages/live/597189.html",
+     "old": "AMP &lt; ADP &lt; ATP. The energy is in the phosphoanhydride bonds between phosphates: AMP has none, ADP has one and ATP has two.</li></ol><p><strong>Check.</strong> The answers agree with the table. Glycerol 3-phosphate sits below ATP, so ATP can phosphorylate glycerol. 1,3-Bisphosphoglycerate sits above ATP, so it can phosphorylate ADP. In both sums the water and the free phosphate cancel, and each answer is smaller in size than the larger number that went in.</p></div></div>",
+     "new": "AMP &lt; ADP &lt; ATP. Hydrolysis of the phosphoanhydride bonds between phosphates releases the energy: AMP has none of these bonds, ADP has one and ATP has two. The energy is not held inside the bond. Breaking the bond itself costs energy; the overall reaction releases energy because the products are more stable.</li></ol><p><strong>Check.</strong> The answers agree with the table. Glycerol 3-phosphate sits below ATP, so ATP can phosphorylate glycerol. 1,3-Bisphosphoglycerate sits above ATP, so it can phosphorylate ADP. In both sums the water and the free phosphate cancel, and each answer is smaller in size than the larger number that went in.</p></div></div>"
+    }
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch13-a-F041",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Table 13.2.1: ATP to ADP and ADP to AMP both release 7.5; AMP to adenosine releases 3.4. So one hydrolysis step does not rank ATP > ADP. Totals down to adenosine: ATP 18.4, ADP 10.9, AMP 3.4 kcal/mol, which does rank ATP > ADP > AMP. ATP has two phosphoanhydride bonds, ADP one, AMP none.",
+   "reason": "Real contradiction with the table on the same page. The new sentence is correct and says why. The read-aloud says 'ATP stores the most energy, then ADP, then AMP', which is still fine.",
+   "audio": false
+  },
+  {
+   "id": "ch13-a-F042",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Worked the problem as written: with the table value, -10.3 + 7.5 = -2.8 kcal/mol. The book's answer is -10.3 + 7.3 = -3.0. The instruction to use 7.3 only appears inside the solution. Practice 13.2 on the same page already tells students up front to use 7.3.",
+   "reason": "Real. Moving the instruction into the problem makes the book's answer reachable. Whether to change the table entry itself is a separate choice for the author. The read-aloud does not say 'use the table'.",
+   "audio": false
+  },
+  {
+   "id": "ch13-a-F043",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "30.5 / 4.184 = 7.29, which rounds to 7.3 only; 7.5 x 4.184 = 31.4 kJ/mol. So 7.4 and 7.5 are not the same value rounded differently. I could not confirm why each outside table prints its value, so I would not state a cause.",
+   "reason": "Real. I changed the new text so it does not claim a reason I could not check.",
+   "new": [
+    "tables that print 7.4 or 7.5 use slightly different measured values."
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch13-a-F045",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the table in the raw HTML: the footnote is a <th colspan=\"3\" scope=\"colgroup\"> in tfoot, and every body cell carries data-th text ending in '*PPi is the pyrophosphate ion.' Changing th to td is valid HTML. I could not test the phone layout, and I could not confirm that the site rebuilds the data-th labels when the page is saved.",
+   "reason": "A footnote should not be a header cell. The change is safe either way. After saving, someone should look at the table on a phone to see that the labels no longer carry the footnote.",
+   "audio": false
+  },
+  {
+   "id": "ch13-a-F047",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read Example 1: the symbol is glossed as 'an energy change' and the next clause explains the plus sign.",
+   "reason": "The text already explains the symbol well enough for this course. The added words would crowd the sentence.",
+   "audio": false
+  },
+  {
+   "id": "ch13-a-F048",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the problem and the paragraph above it ('the enzyme hexokinase runs the two as a single reaction'). The problem says hexokinase makes the reaction go 'by using ATP'.",
+   "reason": "The sentence credits ATP, not the enzyme, with the energy. It is not wrong and the rewrite is a preference.",
+   "audio": false
+  },
+  {
+   "id": "ch13-a-F049",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked glycolysis: phosphoglycerate kinase (step 7) and pyruvate kinase (step 10) make ATP. Practice 13.2(b) on this page is one of them. So 'every kinase step' does not fit.",
+   "reason": "Correct and minimal. The read-aloud has the same sentence.",
+   "audio": true
+  },
+  {
+   "id": "ch13-a-F050",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the table order: creatine phosphate, arginine phosphate, PPi, ATP to AMP + PPi, then ATP to ADP + Pi. Three rows sit in between.",
+   "reason": "'Just' is not true. Dropping it is enough.",
+   "audio": false
+  },
+  {
+   "id": "ch13-a-F051",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Compared the single objective with the Lecture Connection, the two examples and Practice 13.2.",
+   "reason": "The page teaches more than its one objective says. Rewriting learning objectives is the author's decision.",
+   "audio": true
+  },
+  {
+   "id": "ch13-a-F054",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the table on the page (lactase is in it) and Section 8.6, which teaches that lactose is joined by a beta-1,4 bond and that lactase hydrolyzes it. So 'none of the enzymes in the table above can hydrolyze a beta link' is false. Checked the new text: humans make no enzyme for the beta(1->4) glucose-glucose links of cellulose; lactase cuts the galactose-glucose link of lactose. Entities match the ones already used in the sentence.",
+   "reason": "Real error that contradicts Chapter 8. The new clause is correct. The read-aloud says 'none of these enzymes can hydrolyze a beta bond'.",
+   "audio": true
+  },
+  {
+   "id": "ch13-a-F055",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the table and the sentence after it: pancreatic amylase leaves maltotriose and small branched dextrins, but no listed enzyme finishes them, and amylases cut only alpha(1->4) bonds. The enzyme that cuts alpha(1->6) branch points is isomaltase (part of sucrase-isomaltase).",
+   "reason": "Real gap. The author must choose: drop 'maltotriose, small branched dextrins' from the table, or add isomaltase, which is new content.",
+   "audio": true
+  },
+  {
+   "id": "ch13-a-F056",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Viewed the figure: the box after the salivary amylase arrow lists what is present (polysaccharides, dextrins, sucrose, lactose, maltose). Amylase does not make sucrose or lactose; the page text says they are not digested until the small intestine.",
+   "reason": "The alt text states something false that the picture does not say. The new sentence is right and still lists everything in the box.",
+   "audio": false
+  },
+  {
+   "id": "ch13-a-F057",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the raw HTML: a one-line paragraph sits right after the figure caption and repeats the paragraph above. It is not in the read-aloud.",
+   "reason": "A left-over caption line. Deleting it is safe.",
+   "audio": false
+  },
+  {
+   "id": "ch13-a-F059",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read 13.3 and the Chapter 9 transport text (9.5 and the 9.8 problems: glucose by facilitated transport, moving down its gradient). Both statements are true for the cells they describe.",
+   "reason": "The text is correct. The extra clause is new teaching, not a fix.",
+   "audio": false
+  },
+  {
+   "id": "ch13-a-F061",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence: 'does the same job' follows 'pre-treated with lactase, so the glucose and galactose are already free', so it can be read as lactase-treated formula. Checked the new clause with a web search today: an American Family Physician review of infant formula describes lactose-free formulas as made with a corn-based carbohydrate, and the American Academy of Pediatrics parent page says soy formulas use glucose or sucrose. I read the search summaries, not the full articles. Section 13.6 of this book says the same.",
+   "reason": "The new wording removes the wrong reading and agrees with the rest of the book. The read-aloud has 'does the same job'.",
+   "audio": true
+  },
+  {
+   "id": "ch13-a-F062",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the two objectives.",
+   "reason": "Only a style difference ('To describe' against 'List'). Not a publication fix.",
+   "audio": false
+  },
+  {
+   "id": "ch13-b-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the bullet and Example 1 on the same page ('O2 supply cannot keep up'). The limit in hard exercise is delivery of O2 to the working muscle and its use there, not how much air is breathed in.",
+   "reason": "The old wording teaches a common wrong idea. The new wording agrees with the page's own example. The read-aloud does not say 'inhaled'.",
+   "audio": false
+  },
+  {
+   "id": "ch13-b-F002",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched the raw HTML: 'BPG' is used on this page and 'bisphosphoglycerate' never is. Table 13.2.1 writes '1,3-bisphosphoglycerate (BPG)'.",
+   "reason": "Defines the abbreviation at first use, in the same form the book uses in 13.2.",
+   "audio": false
+  },
+  {
+   "id": "ch13-b-F003",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the paragraph and the 'Steps in Glycolysis' paragraph above it, which already says there are two glyceraldehyde 3-phosphates per glucose.",
+   "reason": "There is something to recall, and BPG is defined once the table fix is in. The rest is a preference.",
+   "audio": false
+  },
+  {
+   "id": "ch13-b-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the American Diabetes Association Standards of Care wording with a web search today (search summaries of the published text): screening for presymptomatic type 1 diabetes is by autoantibodies to insulin, GAD, IA-2 or ZnT8, and the antibodies are described as evidence of the autoimmune attack on the beta cells.",
+   "reason": "'The antibodies that attack' gives the antibodies the wrong role. The new wording is accurate and just as short. This box is not in the read-aloud.",
+   "audio": false
+  },
+  {
+   "id": "ch13-b-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the raw HTML: 'NAD+' with a plain plus sign in the Summary.",
+   "reason": "Typo-level fix.",
+   "audio": false
+  },
+  {
+   "id": "ch13-b-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the raw HTML: an empty <ol> inside div.answer after the Summary.",
+   "reason": "Empty left-over block. Removing it is safe.",
+   "audio": false
+  },
+  {
+   "id": "ch13-b-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the problem (severe infection) and the solution, which opens with 'Poor perfusion' with nothing before it. The Clinical Connection box on the same page gives the link (in sepsis tissues do not get enough oxygen), and sepsis guidelines use the term sepsis-induced hypoperfusion.",
+   "reason": "The solution uses a term it never introduced. One short sentence, consistent with the page's own box, closes the gap. The read-aloud already says 'Blood flow is poor', so it does not need to change.",
+   "audio": false
+  },
+  {
+   "id": "ch13-b-F009",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the raw HTML: the sentence ends '(Diagrams: Daniel Kwasniewski, CC BY 4.0.)'. The two yeast figures have no caption, and the page-bottom line covers 'Captioned figures' only. Section 13.1 uses the same kind of inline credit for an uncaptioned figure.",
+   "reason": "Removing the credit could leave two figures with no credit at all. How to credit uncaptioned figures is the author's rule to set.",
+   "audio": false
+  },
+  {
+   "id": "ch13-b-F012",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked step 6: the aldehyde C=O is already there and the carbon gains a C-O single bond to phosphate, so no C=O appears. The table on the same page says 'Aldehyde gained a bond to O (more C-O bonds)'.",
+   "reason": "The clue did not fit the only oxidation in glycolysis. The new clue matches the table and the book's definition of oxidation. The read-aloud says only 'NAD+ became NADH: oxidation'.",
+   "audio": false
+  },
+  {
+   "id": "ch13-b-F013",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Compared the two objectives with the page: the ten-step table, Example 1 and the Regulation section are not covered by them.",
+   "reason": "Rewriting learning objectives is the author's decision.",
+   "audio": true
+  },
+  {
+   "id": "ch13-b-F014",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the raw MathJax: '2Pi' is typed inside \\ce{}, which prints a full-size i. I did not render the page myself. Section 13.1 already uses \\ce{P_{i}} on the live page, so that form is known to work in this book.",
+   "reason": "Real but small. I changed the fix to the form the book already uses. Section 13.1 types \\ce{...Pi} the same way in five places; those are outside this batch.",
+   "new": [
+    "2ADP + 2P_{i} -&gt;"
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch13-b-F015",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the ten steps: every step except 6 opens with its enzyme name, and step 6 goes on to say 'The enzyme first bonds...' with no enzyme named. The name in the fix matches the table and the figure.",
+   "reason": "Small and correct. The read-aloud reads this sentence.",
+   "audio": true
+  },
+  {
+   "id": "ch13-b-F016",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read step 2 and the alt text of its figure (ring forms). The sentence is correct for the open-chain forms.",
+   "reason": "The text is right and step 4 explains the open chain. This is a 'could be clearer' note.",
+   "audio": false
+  },
+  {
+   "id": "ch13-b-F017",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the table: the notes in that column ('requires energy', 'releases energy') are the lecture's ATP bookkeeping, and the lecture question is 'Does it take or release energy?'",
+   "reason": "In the table's own terms 'no energy change' means no ATP in or out. Changing one cell would not match the others.",
+   "audio": false
+  },
+  {
+   "id": "ch13-b-F018",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted the names on the page: text and table say phosphofructokinase, Figure 13.5.2 says phosphofructokinase-1. Section 13.6 defines 'phosphofructokinase-1 (PFK-1, step 3)' where it first uses it.",
+   "reason": "The edit would change one of five mentions on the page and leave the rest. The later sections define PFK-1 themselves, so nothing is broken. Which name to use chapter-wide is optional for the author.",
+   "audio": false
+  },
+  {
+   "id": "ch13-b-F019",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the raw HTML: G6P is used twice in the regulation section and never defined on the page.",
+   "reason": "Defines the abbreviation at first use.",
+   "audio": false
+  },
+  {
+   "id": "ch13-b-F021",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence and the stage numbering in 13.1 and 13.4.",
+   "reason": "The sentence is clear. Arabic against Roman numerals for the stages is a style choice.",
+   "audio": false
+  },
+  {
+   "id": "ch13-b-F028",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the page: the text says mannose 'is beyond this course', but Learning Objective 1, the Summary, Exercise 1(b) and Exercise 7(c) all include it.",
+   "reason": "The page contradicts itself. The author must decide whether mannose is tested, then change either the sentence or the objective and exercises.",
+   "audio": true
+  },
+  {
+   "id": "ch13-b-F029",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched the CPIC G6PD guideline (Gammal et al., Clin Pharmacol Ther 2023, PMC10281211) today. Table 2 rates dapsone, methylene blue, pegloticase, primaquine (standard dose), rasburicase, tafenoquine and toluidine blue as high risk, and sulfamethoxazole, sulfadiazine and sulfisoxazole as low-to-no risk ('the evidence linking it to AHA is weak').",
+   "reason": "The reviewer is right about the current guideline. The box and Exercise 6 must change together, and swapping the example drug in a problem is the author's call. Older sulfonamides and some drug labels still carry the warning, so instructors may differ.",
+   "audio": false
+  },
+  {
+   "id": "ch13-b-F030",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched the CPIC G6PD guideline (Gammal et al., Clin Pharmacol Ther 2023, PMC10281211) today. Table 2 rates dapsone, methylene blue, pegloticase, primaquine (standard dose), rasburicase, tafenoquine and toluidine blue as high risk, and sulfamethoxazole, sulfadiazine and sulfisoxazole as low-to-no risk ('the evidence linking it to AHA is weak'). The chemistry asked for in Exercise 6 is right for any oxidant drug.",
+   "reason": "Changing the drug in the exercise is the author's call. Decide it with the box finding.",
+   "audio": true
+  },
+  {
+   "id": "ch13-b-F031",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the inline answer in the raw HTML. It must follow the question if the drug changes.",
+   "reason": "Goes with the Exercise 6 decision.",
+   "audio": false
+  },
+  {
+   "id": "ch13-b-F032",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the print answer in the raw HTML. It must follow the question if the drug changes.",
+   "reason": "Goes with the Exercise 6 decision.",
+   "audio": false
+  },
+  {
+   "id": "ch13-b-F033",
+   "verdict": "AUTHOR",
+   "valid": "could not check",
+   "severity_ok": true,
+   "check": "Read the box: the G6PD sentences have no source. I did not check a source for the proposed added claims (malaria protection, 'most people feel well').",
+   "reason": "The fix adds new clinical statements and a source. Both are for the author to choose and cite.",
+   "audio": true
+  },
+  {
+   "id": "ch13-b-F034",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted phosphates: UDP-glucose (2) + galactose-1-phosphate (1) gives UDP-galactose (2) + glucose-1-phosphate (1). If the whole UDP were handed to galactose-1-phosphate the product would have three. What moves is uridine with one phosphate. The new sentence (the galactose phosphate goes onto the uridine nucleotide, the glucose phosphate comes off) is exactly that, and it matches the figure caption 'GALT is a trade'.",
+   "reason": "Real miscount in the old wording. The new sentence is right and plain, and both bold terms are kept. The read-aloud says 'hands the UDP to galactose'.",
+   "audio": true
+  },
+  {
+   "id": "ch13-b-F035",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read two headings down on the same page: 'hexokinase can phosphorylate fructose directly to fructose-6-phosphate', and hexokinase also takes mannose. Hexokinase is the step 1 glycolysis enzyme.",
+   "reason": "The page contradicts itself. The softer wording is true. The read-aloud does not have the old clause.",
+   "audio": false
+  },
+  {
+   "id": "ch13-b-F036",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Compared with 13.5, which teaches that pyruvate kinase (step 10) is inhibited by high ATP. The fructose carbons still pass step 10, so 'no matter how much ATP' is too broad. The proposed 'switched off' is stronger than the page's own verb ('PFK-1, which slows').",
+   "reason": "Real but small. I kept the reviewer's idea and used 'slowed' to match the sentence before it.",
+   "new": [
+    "keeps pouring carbon into the bottom of glycolysis even when high ATP has slowed PFK-1"
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch13-b-F037",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Answered the exercise myself: fructokinase gives fructose-1-phosphate, hexokinase gives fructose-6-phosphate, both transferases; the liver route enters below PFK-1. The last clause 'no high-energy signal can stop it' conflicts with 13.5 (pyruvate kinase is inhibited by ATP). The Summary says 'escapes the main control point'.",
+   "reason": "The new clause is correct and matches the Summary. The read-aloud speaks this answer.",
+   "audio": true
+  },
+  {
+   "id": "ch13-b-F038",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the print answer key: same sentence as the inline answer, different closing tags, so each old string is unique.",
+   "reason": "Print copy of the same fix.",
+   "audio": false
+  },
+  {
+   "id": "ch13-b-F039",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Compared with the Clinical Connection box on the same page, which says a sugar-heavy diet 'can raise blood triglycerides' and gives a source. I did not re-read the cited review myself.",
+   "reason": "The body text states as fact what the sourced box states with 'can'. Matching the box is the safe wording.",
+   "audio": true
+  },
+  {
+   "id": "ch13-b-F041",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the raw HTML: one plain <p> runs from muscle hexokinase straight into hereditary fructose intolerance, which Learning Objective 3 names. The new HTML closes and reopens a plain <p>.",
+   "reason": "A paragraph break at a change of topic. Safe and no words change.",
+   "audio": false
+  },
+  {
+   "id": "ch13-b-F042",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted the oxidative phase: G6PD, hydrolysis of the lactone, 6-phosphogluconate dehydrogenase. That is three reactions, but the list numbers two. The proposed text puts brackets inside a sentence that is already in brackets.",
+   "reason": "Real. Same words as the reviewer, set off with commas instead of nested brackets.",
+   "new": [
+    "an oxidative stage of three reactions, the two oxidations below plus the ring opening by water between them, that takes"
+   ],
+   "audio": false
+  }
+ ],
+ "new_findings": [],
+ "not_checked": []
+}

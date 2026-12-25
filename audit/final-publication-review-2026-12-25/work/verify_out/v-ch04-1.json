@@ -1,0 +1,795 @@
+{
+ "batch": "v-ch04-1",
+ "results": [
+  {
+   "id": "ch04-a-F001",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the chapter page text: the 4.10 blurb says 'the pKa scale'. Searched pages/live/597099.html for 'pKa': 0 hits. Searched 597042.html: the blurb is not in the page HTML, so it comes from the saved summary of page 597099. CONVENTIONS.md says no pKa.",
+   "reason": "Real. The blurb promises a pKa scale that the book does not teach. Nothing in the page HTML can be edited, so someone must change the summary (overview) of page 597099. The reviewer's wording is fine.",
+   "audio": false
+  },
+  {
+   "id": "ch04-a-F003",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the raw HTML of 597042: the three readiness questions are an ordered list (1, 2, 3) and the print key labels them (a), (b), (c).",
+   "reason": "Real mismatch in the print key. The edit covers only item (a), so I added the other two. This is a template: the same labels are on all 15 chapter pages, so fix it in the build script too.",
+   "extra_edits": [
+    {
+     "file": "pages/live/597042.html",
+     "old": "Your Route Through Chapter 4 (b)",
+     "new": "Your Route Through Chapter 4, question 2"
+    },
+    {
+     "file": "pages/live/597042.html",
+     "old": "Your Route Through Chapter 4 (c)",
+     "new": "Your Route Through Chapter 4, question 3"
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch04-a-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Queried the Wikimedia Commons API for File:Hand_Sanitizer_(50826859471).jpg: 3684 x 4912 px (portrait), author ajay_suresh, CC BY 2.0. Opened the book image: a 1100 x 618 landscape strip that cuts off the label. So it is a crop.",
+   "reason": "Real. CC BY asks that changes be noted, and the picture is a crop. Adding the one word is true and safe.",
+   "audio": false
+  },
+  {
+   "id": "ch04-a-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the raw table in 597090: the footnote is a th with scope=colgroup inside tfoot, and the data-th labels of the body cells end with the footnote text. The page CSS hides those labels, so sighted readers do not see them.",
+   "reason": "Real. A footnote should be a data cell, not a header. The edit is well formed. The data-th labels on the 36 body cells still hold the footnote text and need a clean-up pass after saving.",
+   "audio": false
+  },
+  {
+   "id": "ch04-a-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read 4.1: the table just above the sentence has only Alcohol, Phenol, Ether, Thiol. The aldehyde, ketone and carboxylic acid endings are in Table 4.1.1 near the top of the page.",
+   "reason": "Real. 'The table above' points to the wrong table. The read-aloud does not mention a table here, so no re-record.",
+   "audio": false
+  },
+  {
+   "id": "ch04-a-F007",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the objectives and the Lecture Connection of 4.1. The one objective does not name the sorting skill the page practices.",
+   "reason": "Plausible, but adding and rewording learning objectives is the author's call. The author must decide whether to add the second objective.",
+   "audio": false
+  },
+  {
+   "id": "ch04-a-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": false,
+   "severity": "Minor",
+   "check": "Searched every page for 'aliphatic': the first use in the book is this sentence (later hits are in 5.x, 7.x and 10.x). It is not defined in Chapters 1 to 3. Section 4.1 already says 'OH on a carbon that has only single bonds'.",
+   "reason": "Real. The key definition of the chapter uses a word the book has not taught. The new wording says the same thing in the words 4.1 uses and is correct. I would call this Minor, not Moderate.",
+   "audio": true
+  },
+  {
+   "id": "ch04-a-F010",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": false,
+   "severity": "Minor",
+   "check": "Opened the picture p597091-358.svg and named the compound myself: 6,8-dimethyl-3-decanol, which matches the solution. The visible caption states 'ten carbons' and gives the left-to-right positions 3, 5 and 8, the numbering the solution then rejects.",
+   "reason": "Real. The caption is a leftover picture description and gives away the first step. The neutral caption is safe. I added one extra edit so the alt text no longer counts the chain; it still says where the branches and the OH are drawn. Because this is a worked example with the solution right below, I rate it Minor.",
+   "extra_edits": [
+    {
+     "file": "pages/live/597091.html",
+     "old": "alt=\"A ten-carbon chain CH3CH2CHCH2CHCH2CH2CHCH2CH3 with",
+     "new": "alt=\"The chain CH3CH2CHCH2CHCH2CH2CHCH2CH3 with"
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch04-a-F011",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened p597091-362.svg: a plain pentagon with OH and CH3 on one corner. The exercise asks for the IUPAC name and the answer is 1-methylcyclopentanol.",
+   "reason": "Real. The alt text names the ring that sighted students must work out. The new alt describes the same picture without the name.",
+   "audio": false
+  },
+  {
+   "id": "ch04-a-F013",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the alt text in the raw HTML: '(2-isopropyl-5-methylphenol)' appears twice in the last sentence. Checked the name against the description (OH on C1, isopropyl on C2, CH3 on C5, which is across from C2): correct.",
+   "reason": "Real duplicate. The edit only deletes the second copy.",
+   "audio": false
+  },
+  {
+   "id": "ch04-a-F014",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked each prefix: n-butyl and isobutyl are attached through an end carbon, so 'attached through a middle carbon' is false for them. The same sentence calls n- 'unbranched'.",
+   "reason": "Real. The opening clause is wrong for two of the four prefixes it introduces. The new clause is true and short. The last sentence of the paragraph still says these are common names only.",
+   "audio": true
+  },
+  {
+   "id": "ch04-a-F015",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read 4.2: Table 4.2.1 is the only table on the page, and it does list the common names with these prefixes.",
+   "reason": "The pointer is not wrong. With one table on the page 'the table' can only mean Table 4.2.1. This is a clarity preference.",
+   "audio": false
+  },
+  {
+   "id": "ch04-a-F016",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted the C4H10O isomers by hand and with RDKit: four alcohols and three ethers, seven in all. The figure shows five. Section 4.8 already says 'five of the seven'.",
+   "reason": "Real. The caption can be read as the full count, and 'how many isomers' is a common question. The new caption agrees with 4.8. The read-aloud says 'shows five isomers', so it should gain the same two words.",
+   "audio": true
+  },
+  {
+   "id": "ch04-a-F018",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read 4.3 and 4.8 side by side. 4.3 says an ether is 'less soluble than an alcohol with a similar alkyl group'; the tip on the same page and 4.8 say diethyl ether dissolves 'about as well as' 1-butanol. Looked up the ICSC cards: at 20 C diethyl ether is 6.9 and 1-butanol is 7.7 g per 100 mL. 1-Propanol is miscible and ethyl methyl ether is not.",
+   "reason": "The tension is real, but it is partly wording: 'similar alkyl group' compares diethyl ether with ethanol, while 4.8 compares isomers. How to state the rule in both sections is a teaching choice. The author should decide this together with ch04-b-F028. The two proposed sentences agree with each other and with the data.",
+   "audio": true
+  },
+  {
+   "id": "ch04-a-F019",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the picture and counted: two ethanol molecules, three water molecules, four dotted hydrogen bonds. The caption also says 'Ethanol Molecules'.",
+   "reason": "Real. The alt text gives the wrong count.",
+   "audio": false
+  },
+  {
+   "id": "ch04-a-F020",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the table header in the raw HTML: 'Molar Mass' with no unit. The second table on the page has 'Molar mass (g/mol)'. Spot-checked the values (16, 18, 30, 32, 44, 46, 58, 60): correct in g/mol.",
+   "reason": "Real and trivial. A number column needs its unit. The data-th labels are hidden by the page CSS, so the header edit is enough.",
+   "audio": false
+  },
+  {
+   "id": "ch04-a-F021",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the lab manual source (chem3b-lab-manual/source/src/exp04.js): it writes 't-butyl alcohol' throughout. The box is about that lab.",
+   "reason": "Not an error. 't-butyl' is a standard short form of tert-butyl and it is what the lab manual and the bottle say. Changing it would make the box differ from the manual.",
+   "audio": false
+  },
+  {
+   "id": "ch04-a-F022",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence in 4.3. H-O-H and R-O-H are each two bonds, so 'the H-O-H bond is bent' is loose. The Lecture Connection on the same page says it correctly.",
+   "reason": "Real but small. The reviewer's wording ('Like the H-O-H shape of water') is awkward. My version says the same thing more plainly. The read-aloud already uses different words here.",
+   "new": [
+    "Like water (H&ndash;O&ndash;H), an alcohol (R&ndash;O&ndash;H) is bent at the oxygen"
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch04-a-F023",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the page text before the example: the 60% figure is not given. It appears only inside the hidden solution. A web-fetch of the CDC hand sanitizer page confirmed 'use a hand sanitizer with at least 60% alcohol'.",
+   "reason": "Real. The question cannot be answered without the number. The added sentence is true and the solution still cites the source. The read-aloud already states the advice in the problem, so no re-record.",
+   "audio": false
+  },
+  {
+   "id": "ch04-a-F025",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Checked the formula: HC2H3O2 is a correct formula for acetic acid and is the form students used in general chemistry.",
+   "reason": "Style only. The formula is right. This is a preference for the condensed form.",
+   "audio": false
+  },
+  {
+   "id": "ch04-a-F026",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read both bullets against the equation as written (alkene + water on the left). The first bullet calls water a reactant; the second calls the alkene and water products.",
+   "reason": "Real. Two bullets in a row use opposite labels for the same substances. Naming what is removed fixes it and is correct by Le Chatelier's principle.",
+   "audio": true
+  },
+  {
+   "id": "ch04-a-F030",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Searched the book for 'Krebs cycle': it is given as the other name in 14.3 and is in the Glossary.",
+   "reason": "A synonym the book itself teaches. The link goes to the right page. Not a publication fix.",
+   "audio": false
+  },
+  {
+   "id": "ch04-a-F031",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened fermentation.jpg: the starch formula is printed with the subscript x.",
+   "reason": "Real and trivial. The alt text should match what is printed.",
+   "audio": false
+  },
+  {
+   "id": "ch04-a-F032",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "A web-fetch of the cited CDC Chemical Disinfectants page confirmed the Alcohol section: the action of alcohol is 'denaturation of proteins', and absolute alcohol is less bactericidal 'because proteins are denatured more quickly in the presence of water'. It says nothing about water helping alcohol enter cells.",
+   "reason": "Real. The sentence cites a source for a claim the source does not make. The new wording keeps only what the CDC page says, and it also matches the worked example lower on the page. Note for the author: this drops the 'enter bacterial cells' idea; if he wants to keep it, it needs its own source.",
+   "audio": true
+  },
+  {
+   "id": "ch04-a-F033",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the raw HTML after the Summary paragraph of 597093: an ordered list with no items.",
+   "reason": "Real and harmless to remove. The same empty list is on four more Chapter 4 pages, so I added those as extra edits.",
+   "extra_edits": [
+    {
+     "file": "pages/live/597090.html",
+     "old": "organic compound families.</p>\n\n<ol>\n</ol>\n\n",
+     "new": "organic compound families.</p>\n\n"
+    },
+    {
+     "file": "pages/live/597092.html",
+     "old": "<ol start=\"3\">\n</ol>\n\n",
+     "new": ""
+    },
+    {
+     "file": "pages/live/597097.html",
+     "old": "</div></details></div></section>\n\n<ol start=\"1\" style=\"list-style-type: lower-alpha;\">\n</ol>\n\n",
+     "new": "</div></details></div></section>\n\n"
+    },
+    {
+     "file": "pages/live/597098.html",
+     "old": "common in biological compounds.</p>\n\n<ol>\n</ol>\n\n",
+     "new": "common in biological compounds.</p>\n\n"
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch04-b-F001",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the three objectives and the page. Zaitsev's rule, the 3-degree rule and combustion are taught and practiced but not named in an objective.",
+   "reason": "Real gap, but adding learning objectives is the author's call. The three proposed lines match the page.",
+   "audio": false
+  },
+  {
+   "id": "ch04-b-F002",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Worked it out: 3-pentanol loses H from C2 or C4 and gives 2-pentene either way, and 2-pentene has cis and trans forms (taught in Chapter 3). A caption on this page notes that 2-butene is 'drawn in its trans form'.",
+   "reason": "Real. 'Only one alkene' is not strictly true. The new words are exact and just as short. Problem 4.48 on the practice page still says 'only ONE alkene'; that is acceptable at this level but could be matched later.",
+   "audio": true
+  },
+  {
+   "id": "ch04-b-F003",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence: it already says the flame is 'clean', and that is the reason given by the reviewer.",
+   "reason": "Over-strict reading. The sentence is not wrong, and the fix adds a new safety instruction that the page does not need.",
+   "audio": false
+  },
+  {
+   "id": "ch04-b-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the box: its first sentence and the Valley Connection on the same page give the aldehyde-to-acid step to aldehyde dehydrogenase. The ADH sentence then gives both steps to ADH.",
+   "reason": "Real. Alcohol dehydrogenase makes the aldehyde only. The split sentence is correct and reads well with the next sentence.",
+   "audio": true
+  },
+  {
+   "id": "ch04-b-F007",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the heading order in 597094. Counted the pattern book-wide: 100 box legends are h5, on 39 pages.",
+   "reason": "The skip is real, but it is a book-wide template pattern. Changing it on one page would make this page differ from the rest. The author should decide once for the whole book.",
+   "audio": false
+  },
+  {
+   "id": "ch04-b-F009",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched the NIAAA flush page (source 4 on the page): the variants are 'more common among people of East Asian ancestry' and 'people of other races and ethnicities, however, can also carry these variations'. Source 5 is cited for the 40% figure.",
+   "reason": "The present sentence is accurate and sourced. The addition is a fair equity refinement and source 4 supports it, but it is optional. The author decides.",
+   "audio": false
+  },
+  {
+   "id": "ch04-b-F010",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the Nursing box in 4.5: it has no source line, while the Valley Connection on the same page has six.",
+   "reason": "Real gap. I believe the statements are standard toxicology, but the author must choose and check the sources.",
+   "audio": false
+  },
+  {
+   "id": "ch04-b-F012",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the objective and searched the page: 'polyhydric' appears only in the objective.",
+   "reason": "Real, but rewriting learning objectives is the author's call.",
+   "audio": false
+  },
+  {
+   "id": "ch04-b-F014",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked against the four-step pathway in Example 1 on this page and against 4.5: alcohol dehydrogenase does the alcohol-to-aldehyde step only. The adapted text on this page says 'liver enzymes' (plural).",
+   "reason": "Real. One enzyme is credited with the whole pathway. The new sentence is correct and agrees with 4.5 and with the adapted text above it.",
+   "audio": true
+  },
+  {
+   "id": "ch04-b-F015",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the box. From my own knowledge, large or long IV doses of propylene glycol (for example lorazepam infusions) can cause acidosis and high osmolality. I did not check a current source.",
+   "reason": "A fair clinical caution, but it is new clinical wording with no source. The author should decide whether to add it and cite it.",
+   "audio": false
+  },
+  {
+   "id": "ch04-b-F017",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Computed molar masses: ethanol 46, ethylene glycol 62, glycerol 92 g/mol. The steps are 16 and 30 g/mol, not 'a few grams'. Compared with alkanes: butane to pentane adds 14 g/mol and only 36 C.",
+   "reason": "Real but small. 'Few grams per mole' is not true. The reviewer's fix adds a new comparison and gives away part of Practice 4.6. Dropping the wrong quantity is enough.",
+   "new": [
+    "far more than the added mass alone could explain"
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch04-b-F018",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched 4.6 for a source line: none. The freezing point of 60% ethylene glycol comes from the adapted text; I did not check it against a table.",
+   "reason": "Real gap. Choosing sources and stating whether 60% is by mass or volume is the author's work.",
+   "audio": false
+  },
+  {
+   "id": "ch04-b-F020",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the objective and the first line of the Lecture Connection, which names two tested skills the objective omits.",
+   "reason": "Real, but adding learning objectives is the author's call.",
+   "audio": false
+  },
+  {
+   "id": "ch04-b-F021",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Queried the Wikimedia Commons API: File:Phenol-3D-balls.png, author Benjah-bmm27, public domain; File:Air-oxidized_phenol.jpg, author Alit Variatos, CC0. Both files exist and match the credit.",
+   "reason": "The names and licences are right; only the source links are missing. Adding them matches the other credits in the chapter. The new HTML is well formed.",
+   "audio": false
+  },
+  {
+   "id": "ch04-b-F022",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the raw HTML: the alt text and the visible caption are the same sentence.",
+   "reason": "Real. A screen reader reads the sentence twice. The short caption is true and gives nothing away for the 'Your turn' question.",
+   "audio": false
+  },
+  {
+   "id": "ch04-b-F023",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the raw HTML: a span with class 'mw-mmv-title' wraps half the caption.",
+   "reason": "Real leftover markup. Removing the span changes nothing a reader sees.",
+   "audio": false
+  },
+  {
+   "id": "ch04-b-F024",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read 4.2: two practice pictures come before the slide picture in the Lecture Connection. The picture with thymol is captioned 'Figure 4.2.2'.",
+   "reason": "Real. The pointer says 'first figure' and it is not the first. The figure number is exact. The read-aloud does not include this pointer.",
+   "audio": false
+  },
+  {
+   "id": "ch04-b-F025",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence and the adapted text on the same page ('The parent compound, C6H5OH, is itself called phenol').",
+   "reason": "Real but small. Phenol names the ring with its OH, not the OH. The new sentence is correct. The read-aloud already says 'Phenol is the parent name'.",
+   "audio": false
+  },
+  {
+   "id": "ch04-b-F026",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the structure: chlorhexidine has two biguanide groups, not simple amines. Section 7.3 of this book calls it 'a bis-biguanide, a molecule rich in amine-like nitrogens'. Section 4.10 also says 'an amine-based antiseptic'.",
+   "reason": "'Amine-containing' is a simplification. The same idea is on two pages (4.7 and 4.10) and the edit covers one. The author should pick one phrase for both, for example the 'amine-like nitrogens' wording of 7.3.",
+   "audio": true
+  },
+  {
+   "id": "ch04-b-F028",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read 4.8 and 4.3 side by side (see ch04-a-F018). The 4.8 rule holds for the C4 pair. For C2 and C3 the alcohol is miscible and the ether is not, as this page itself says.",
+   "reason": "Same teaching choice as ch04-a-F018. Decide the two together. The proposed sentence is correct.",
+   "audio": false
+  },
+  {
+   "id": "ch04-b-F029",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the heading order in 597097. Same book-wide pattern as ch04-b-F007 (100 legends on 39 pages).",
+   "reason": "Book-wide template choice. Decide once for the whole book.",
+   "audio": false
+  },
+  {
+   "id": "ch04-b-F030",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as ch04-b-F029.",
+   "reason": "Second half of the same heading-level item. Book-wide template choice.",
+   "audio": false
+  },
+  {
+   "id": "ch04-b-F032",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Queried the Wikimedia Commons API for File:Morton_Ether_1846.jpg: painting by Ernest Board, about 1920, 'Illustrates the first use of ether as an anaesthetic in 1846 by the dental surgeon W.T.G. Morton'. Opened the picture: one patient in a chair, not an operating theater.",
+   "reason": "Real. The painting does not show the public demonstration at the hospital. The new phrase matches the catalogue description.",
+   "audio": false
+  },
+  {
+   "id": "ch04-b-F033",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened p597097-412.svg: a plain square joined to OCH2CH3. The answer is cyclobutyl ethyl ether.",
+   "reason": "Real. The alt text names the ring. The new alt describes the same picture without the name.",
+   "audio": false
+  },
+  {
+   "id": "ch04-b-F034",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the tip: it already says the gap is small and that diethyl ether and pentane are within a degree. The same rule is in 4.3 and in the chapter guide.",
+   "reason": "The tip already handles the near tie. Changing the rule here only would make it disagree with 4.3 and 4.11, and it is the lecture's rule.",
+   "audio": false
+  },
+  {
+   "id": "ch04-b-F035",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Compared the three places on the page: 'about 8' twice and 'about 7-8' once. Looked up the ICSC cards (0355 and 0111): at 20 C diethyl ether is 6.9 and 1-butanol is 7.7 g per 100 mL.",
+   "reason": "A small number mismatch on one page. 'About 7 to 8' fits both compounds better than 'about 8' and matches the example and 4.3.",
+   "audio": true
+  },
+  {
+   "id": "ch04-b-F036",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as ch04-b-F035.",
+   "reason": "Second copy of the same number. The read-aloud does not give the number in this paragraph.",
+   "audio": false
+  },
+  {
+   "id": "ch04-b-F037",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read how the chapter uses the word: 'oxidize' means reaction with [O]; burning is taught as a separate reaction. The same words are in 4.2 and in the chapter guide.",
+   "reason": "Correct in the chapter's own terms. Peroxide formation is beyond the course. Changing one of three matching statements would make them disagree.",
+   "audio": false
+  },
+  {
+   "id": "ch04-b-F038",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the header in the raw HTML. Checked the six molar masses (44, 46, 46, 72, 74, 74): correct in g/mol.",
+   "reason": "Same small fix as ch04-a-F020. The header edit is well formed.",
+   "audio": false
+  },
+  {
+   "id": "ch04-b-F040",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the three solution pictures: each prints a name and a boiling point (pentane 36, diethyl ether 35, 1-butanol 118 C). None of the alt texts has the number.",
+   "reason": "Real. Text printed in a picture belongs in its alt text. The edit covers pentane only, so I added the other two.",
+   "extra_edits": [
+    {
+     "file": "pages/live/597097.html",
+     "old": "alt=\"Skeletal structure of diethyl ether, CH3CH2OCH2CH3. Its O is shaded; there is no O-H.\"",
+     "new": "alt=\"Skeletal structure of diethyl ether, CH3CH2OCH2CH3. Its O is shaded; there is no O-H. Boiling point 35 &deg;C.\""
+    },
+    {
+     "file": "pages/live/597097.html",
+     "old": "alt=\"Skeletal structure of 1-butanol, CH3CH2CH2CH2OH. Its O-H group is shaded.\"",
+     "new": "alt=\"Skeletal structure of 1-butanol, CH3CH2CH2CH2OH. Its O-H group is shaded. Boiling point 118 &deg;C.\""
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch04-b-F041",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read 4.2: Figure 4.2.4 is inside the Lecture Connection, so the present pointer is correct.",
+   "reason": "Not wrong, only less exact. A clarity preference.",
+   "audio": false
+  },
+  {
+   "id": "ch04-c-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the chemistry: phenol is a very weak acid (it does not react with NaHCO3, as the page's own table shows). Its burns come from crossing membranes and denaturing protein, which the Nursing box on this page says.",
+   "reason": "Real. The opening sentence gives a false reason for phenol burns and disagrees with the Nursing box. Deleting three words fixes it.",
+   "audio": true
+  },
+  {
+   "id": "ch04-c-F002",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched the cited ADA mouthrinse page: 'since alcohol can be drying, it may be prudent to recommend an alcohol-free mouthrinse'. It has no label warning about phenols. The chapter opener already says the mouthwash contains ethanol.",
+   "reason": "Real. The sentence joins two unrelated points, overstates the source, and 'alcohol-free' can be read as menthol. I kept the reviewer's fix and removed the repeated word 'also'.",
+   "new": [
+    "Phenols can also irritate oral tissue. Many of these rinses contain ethanol as a solvent, and because alcohol can be drying, an alcohol-free rinse may be recommended for patients with <em>xerostomia</em> (dry mouth) (Source:"
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch04-c-F003",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "The ADA page lists all four essential oils together as antimicrobials. Section 9.5 of this book says all four dissolve into the bacterial membrane.",
+   "reason": "Real but small. 'The antiseptic part' shuts out the other oils. The reviewer's 'do much of the antiseptic work' is a new claim about amounts. My wording makes no such claim.",
+   "new": [
+    "The phenols are antiseptics:"
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch04-c-F004",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the whole box: no sentence shows how mild acidity makes phenols common in drugs. The antiseptic example depends on phenol staying un-ionized.",
+   "reason": "The clause is unsupported but not plainly false, and the replacement is just as vague. The author should either drop the clause or say what he means.",
+   "audio": false
+  },
+  {
+   "id": "ch04-c-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read 4.10: the page calls the compound 2-methyl-2-propanol everywhere else, and says 'iron(III) chloride test' two sentences above the box. Read the lab manual source: 't-butyl alcohol (2-methyl-2-propanol)'. Sections 4.3, 4.7 and 4.12 say 'ferric chloride'.",
+   "reason": "Real. One compound and one test each have two names on this page with nothing to link them. The edit gives both names once and matches the lab manual.",
+   "audio": true
+  },
+  {
+   "id": "ch04-c-F006",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the paragraph and opened Figure 4.10.2: the text says 'moderately soluble (about 8 g per 100 mL)' and the figure label says 'poorly soluble'.",
+   "reason": "The mismatch is real but mild. A full fix needs the figure label changed too. Changing only the text would make it differ from the figure. The author should pick one phrase for both.",
+   "audio": true
+  },
+  {
+   "id": "ch04-c-F008",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the objectives: the second is a statement of fact, carried over from the source text.",
+   "reason": "Real, but rewriting a learning objective is the author's call. The proposed wording is sound.",
+   "audio": false
+  },
+  {
+   "id": "ch04-c-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "From my own knowledge: LP gas (LPG) stands for liquefied petroleum gas, and in the United States it is mostly propane. Not checked on the web.",
+   "reason": "Real. The expansion of LP is wrong. The new words are correct and keep the link to propane that the Valley Connection uses.",
+   "audio": true
+  },
+  {
+   "id": "ch04-c-F010",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the box: two of the three compounds it lists (H2S and dimethyl sulfide) are not thiols, and the page says H2S 'is not a thiol'.",
+   "reason": "Real. The page contradicts its own lead-in. One word fixes it.",
+   "audio": true
+  },
+  {
+   "id": "ch04-c-F011",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Dipole moments as I recall them: ethanethiol about 1.6 D, ethanol about 1.7 D, so thiols are not weakly polar. But the same phrase is in 4.3 ('thiols are weak even at dipole-dipole') and its table ('dipole-dipole (weak)').",
+   "reason": "The point is fair, but this is the author's own simplification, used in two sections. Changing 4.9 alone would make it disagree with 4.3. The author should change both or neither.",
+   "audio": true
+  },
+  {
+   "id": "ch04-c-F012",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read 4.10: 'Thiols therefore do react with NaOH to give sodium thiolate salts', and Example 1(d) and Exercise 4(c) ask for it.",
+   "reason": "Real. 'One reaction' is contradicted by the next section. 'Main reaction' is true.",
+   "audio": true
+  },
+  {
+   "id": "ch04-c-F014",
+   "verdict": "AUTHOR",
+   "valid": "could not check",
+   "severity_ok": true,
+   "check": "Did the arithmetic: 63% of $312 million is about $197 million, well below the county figure of $281 million. The page's source 2 is described as county commissioners' data. I did not open the cited PDFs.",
+   "reason": "The numbers do look like two data sets mixed. The proposed qualifier states something I could not confirm. The author should recheck the five figures against the cited pages and then choose the wording.",
+   "audio": true
+  },
+  {
+   "id": "ch04-d-F001",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the table intro ('Every reaction in this chapter that you are expected to write') and the 4.10 objective ('write the neutralization equation'). The table has no NaOH row. Checked the proposed equation: correct and balanced.",
+   "reason": "Real gap. But what students are expected to write is the instructor's list, and the 'drawn example of each reaction' block below would then need a new drawing. The author decides. The proposed row is correct and well formed.",
+   "audio": false
+  },
+  {
+   "id": "ch04-d-F002",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Compared with 4.3 ('As in water (about 105), ... the C-O-H (or C-O-C) angle is close to 109.5') and CONVENTIONS.md (water about 105). In the guide the bracket sits right after 'water'.",
+   "reason": "Real. The sentence reads as if water's angle is 109.5. The new text agrees with 4.3 and the conventions. Saying the sulfur of a thiol is also bent is true and makes no claim about its angle.",
+   "audio": false
+  },
+  {
+   "id": "ch04-d-F003",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked against the book's force list (1.8) and the key to Problem 4.62, which lists 'dispersion and dipole-dipole' for a thiol pair and an ether pair.",
+   "reason": "Real. 'Only dipole-dipole' leaves out dispersion and disagrees with the practice page. The new clause is correct.",
+   "audio": false
+  },
+  {
+   "id": "ch04-d-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same pathway check as ch04-b-F014: alcohol dehydrogenase does the first step only.",
+   "reason": "Real. Matches the fix in 4.6. The new sentence is correct.",
+   "audio": false
+  },
+  {
+   "id": "ch04-d-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read 4.4 and 4.5: 'Fomepizole blocks the enzyme, and ethanol itself is a competitive substrate that keeps ADH busy'.",
+   "reason": "Real. 'Keeping the enzyme busy' fits ethanol only. The new clause covers both antidotes.",
+   "audio": false
+  },
+  {
+   "id": "ch04-d-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the intro ('in the order they are taught') and the row order. Checked by script that the new block is the same five rows in a new order, with nothing else changed. Read the Glossary: both terms point to Section 4.5.",
+   "reason": "Real. The page breaks the order it states. I added two Glossary edits so both pages point to 4.2; the Glossary belongs to another batch, so check for overlap. ch04-d-F007 edits text inside this block; I rejected it, so there is no clash.",
+   "extra_edits": [
+    {
+     "file": "pages/live/488232.html",
+     "old": "alcohol secundario (2&deg;)</span></td><td data-th=\"Image\">&nbsp;</td><td data-th=\"Caption\">&nbsp;</td><td data-th=\"Link\"><a href=\"/@go/page/597094\">Section 4.5</a>",
+     "new": "alcohol secundario (2&deg;)</span></td><td data-th=\"Image\">&nbsp;</td><td data-th=\"Caption\">&nbsp;</td><td data-th=\"Link\"><a href=\"/@go/page/597091\">Section 4.2</a>"
+    },
+    {
+     "file": "pages/live/488232.html",
+     "old": "alcohol terciario (3&deg;)</span></td><td data-th=\"Image\">&nbsp;</td><td data-th=\"Caption\">&nbsp;</td><td data-th=\"Link\"><a href=\"/@go/page/597094\">Section 4.5</a>",
+     "new": "alcohol terciario (3&deg;)</span></td><td data-th=\"Image\">&nbsp;</td><td data-th=\"Caption\">&nbsp;</td><td data-th=\"Link\"><a href=\"/@go/page/597091\">Section 4.2</a>"
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch04-d-F007",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read 4.5: Figure 4.5.1 shows the ether route ('At 140 degrees C with excess alcohol, two ethanol molecules lose one water and give an ether'), and the read-aloud for 4.5 says it too.",
+   "reason": "The reviewer's claim that ether formation appears nowhere in the book is wrong. It is in Figure 4.5.1, so the key term matches the section.",
+   "audio": false
+  },
+  {
+   "id": "ch04-d-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the question and answer: the answer restates the question. Section 4.9 gives the reason (no hydrogen bonding, so small thiols evaporate easily, and the nose is very sensitive to them).",
+   "reason": "Real. The answer does not explain. The new answer uses the reasoning of 4.9 and is correct. The print key has a second copy, so I added it.",
+   "extra_edits": [
+    {
+     "file": "pages/live/597100.html",
+     "old": "<strong>Case Question 4.1</strong></p><div>It is a thiol (an &ndash;SH group on a carbon). Thiols have strong, unpleasant odors that the nose detects at extremely low concentrations, which is why a small amount of bacterial methanethiol causes noticeable bad breath.</div>",
+     "new": "<strong>Case Question 4.1</strong></p><div>It is a thiol (an &ndash;SH group on a carbon). Small thiols cannot hydrogen bond with each other, so they evaporate easily and reach the nose, and the nose detects their strong, unpleasant odor at extremely low concentrations. That is why a small amount of bacterial methanethiol causes noticeable bad breath.</div>"
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch04-d-F009",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the four objectives and summary paragraph 5 (acidity) and Exercise 6.",
+   "reason": "Real gap, but adding a learning objective is the author's call.",
+   "audio": false
+  },
+  {
+   "id": "ch04-d-F010",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the Chapter 4 concept map: the center box and the five bottom boxes are purple; the middle row is white. The boxes to cover are the bottom row.",
+   "reason": "Real. The instruction relies on color alone and is not exact. 'Bottom row' is right for this map. The same sentence is on all 15 guide pages; check each map before copying the fix.",
+   "audio": false
+  }
+ ],
+ "new_findings": [],
+ "not_checked": []
+}

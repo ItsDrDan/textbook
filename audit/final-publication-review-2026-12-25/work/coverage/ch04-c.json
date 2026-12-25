@@ -1,0 +1,13 @@
+{
+ "packet": "ch04-c",
+ "pages_reviewed": [
+  "597098",
+  "597099"
+ ],
+ "images_viewed": 44,
+ "images_total": 44,
+ "assessment_items": 26,
+ "not_reviewed": [],
+ "limits": "The 13 Try It questions embedded in 4.9 were checked from the bank source file (bank/alcohols.json), not in the rendered widget. The read-aloud recordings (listen.html iframes) were not played, so audio accuracy and any captions/transcript are unverified. The two CDFA and Fresno County crop-report PDFs cited in the 4.9 Valley Connection were too large to open; the garlic figures were only cross-checked against USDA NASS and press coverage. The review text for 597098 left out the Learning Objectives block; I read it from the raw HTML. 44 image slots = 35 different pictures (9 repeat in the print answer keys or solutions); every different picture was opened.",
+ "summary": "Both pages are in good shape: no Critical or Major findings. All 26 assessed items (2 on 4.9 plus its 13 embedded Try It questions, 3 worked examples and 8 exercises on 4.10) have correct keys; every structure drawing (ring positions, charges, counter-ions, carbon counts) is right and no alt text leaks an answer. Moderate (2), both on 4.10: the opening line says phenol is 'acidic enough to burn skin' (burns are not from its acidity; the page's own Nursing box gives the real cause), and the Dental Hygiene box ties phenol irritation and the alcohol-free advice for dry mouth together as 'the same chemistry' with a 'label warning' the ADA source does not support. Minor (12): 4.9 objective written as a statement; 'liquid propane (LP) gas'; 'Halitosis is thiol chemistry' although H2S and dimethyl sulfide are not thiols; 'weak even at dipole–dipole'; 'their one reaction' against the thiol + NaOH reaction in 4.10; an alt text that calls a condensed formula skeletal; garlic statistics from two data sets that do not fit together; on 4.10 'the phenols are the antiseptic part', an unsupported 'mild acidity is part of why', lab names (t-butyl alcohol, ferric chloride) that differ from the rest of the page, mixed solubility wording for phenol, and table row headers. The ranking of acids matches CONVENTIONS (carboxylic acid > phenol ≈ thiol > alcohol ≈ water) with no pKa values; [O]/[H] notation is used correctly. The In the Lab box matches the lab manual. Suzuki 2018 and the ADA page were opened and exist."
+}

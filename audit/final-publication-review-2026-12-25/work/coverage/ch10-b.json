@@ -1,0 +1,22 @@
+{
+ "packet": "ch10-b",
+ "pages_reviewed": [
+  "597158",
+  "597159",
+  "597160",
+  "597161",
+  "597162"
+ ],
+ "images_viewed": 57,
+ "images_total": 57,
+ "assessment_items": 56,
+ "not_reviewed": [
+  "Read-aloud recordings (listen.html) on all five pages: link answers, audio not played or compared with the text.",
+  "Video 'Understanding Protein Structure' on 10.5: not watched; captions not confirmed.",
+  "Rotating insulin animation (10.7) and the Equilibrium Park hemoglobin lab (10.9): pages answer 200, not operated. The print still of the animation was viewed.",
+  "Try It sets: the 24 embedded questions were solved from the bank source file (bank/proteins.json), not from the rendered widget, so drawn cards and plots (fb-3B-0862, 0872, 0873) were checked from their data, not as pictures.",
+  "QR codes: not scanned (brief says to ignore)."
+ ],
+ "limits": "Clinical statements were checked against my own knowledge and, for the nitrate box, against three of the five cited sources that I opened (Lockhart 2013, Harter 2012, ATSDR). The UW fact sheet would not open from this machine and the two ChemistryViews links refuse automated requests. The carbon monoxide 'looks pink' finding and the Gly-His-Lys finding were not checked against a web source. Wikimedia Commons matches for three uncredited images on 10.7 were made by downloading two of the files and comparing by eye (the antiparallel drawing was matched by its Commons listing and its style, not downloaded).",
+ "summary": "Five pages, 57 images, 56 assessed items (55 correct, 1 partly correct). No Critical and no Major findings: 9 Moderate, 32 Minor.\nEvery worked example, practice answer and embedded Try It key is correct. Every author-drawn structure checked out (insulin sequence and all three disulfides, peptides, side chains, aspartame, cystine).\nSickle cell disease: no statement about race or ancestry anywhere in the packet. The Lecture Connection account is accurate; the adapted paragraph above it is outdated in mechanism and name and should be brought into line (10.6).\nClinical wording to fix: 'Malfunctioning of insulin causes diabetes' and 'must be injected' (10.6); enamel 'cannot repair itself' for the wrong reason (10.5); CO patient 'looks pink' (10.9); Gly-His-Lys wound-healing claim is unsourced (10.6).\nScience to fix: 10.5 calls all three insulin disulfides intrachain; 10.7 says beta-sheet residues usually have short side chains (true of silk only) and that collagen's X and Y are 'usually' Pro and Hyp.\nCredits: three third-party images on 10.7 have no credit; I matched them to public-domain Wikimedia Commons files, so this is a missing credit, not a license problem. Sickle cell picture (10.6) carries its credit only inside the image.\nOne drawing needs a small redraw: the valine-phenylalanine figure in 10.8 hides the CH2 of phenylalanine.\nNitrate 'Valley Connection' box (10.9): numbers confirmed in the cited UC Davis reports and ATSDR page. Scurvy and collagen statements are correct but unsourced.\nHeading order, table header cells and link text are sound apart from one 'previously' link and one empty list on 10.5."
+}

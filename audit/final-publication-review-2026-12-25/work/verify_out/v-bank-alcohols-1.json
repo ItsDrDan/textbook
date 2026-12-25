@@ -1,0 +1,118 @@
+{
+ "batch": "v-bank-alcohols-1",
+ "results": [
+  {
+   "id": "bank-alcohols-1-F001",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Ran the widget's own molDesc() on the stored structures. Alcohol II reads 'skeletal structure, 6 carbons, 5-membered ring, OH on a ring carbon'. Alcohol III adds 'two ring substituents on neighboring ring atoms'. Nothing says the CH3 in II is on the OH carbon. In fb-3B-0673 choice C (1-methylcyclopentanol) reads the same way.",
+   "reason": "A screen-reader user cannot tell that II is tertiary. The fix is a change to molDesc() in js/fbx.js, so it goes to the author.",
+   "audio": false
+  },
+  {
+   "id": "bank-alcohols-1-F002",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Built the drawn structure from the stored atoms and bonds: the OH carbon holds an ethyl and an isopropyl group, 2-methyl-3-pentanol. RDKit: 3-ethyl-2-butanol is CH3CH(OH)CH(CH2CH3)CH3, which is 3-methyl-2-pentanol, a different C6H14O compound (canonical SMILES differ). So the feedback that calls it a short-chain name of this molecule is wrong. Checked every claim in the new text. Each old string occurs once in its field.",
+   "reason": "The feedback tells the student something false about the distractor. The new text is correct. I added the matching edit for the right-answer line, which the reviewer described but did not list.",
+   "extra_edits": [
+    {
+     "file": "bank/alcohols.json",
+     "item": "fb-3B-0902",
+     "field": "w",
+     "old": "3-Ethyl-2-butanol uses a shorter chain, and",
+     "new": "3-Ethyl-2-butanol has a four-carbon parent and is a different compound (3-methyl-2-pentanol), and"
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "bank-alcohols-1-F003",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "In the drawn molecule the OH is on C3 from either end of the five-carbon chain, so the hint as written cannot separate the key from choice 1 (4-methyl-3-pentanol). The added sentence is the standard tie-break rule and matches the feedback for choice 1.",
+   "reason": "A student who follows the hint exactly is left between two choices. The added sentence is correct and short.",
+   "audio": false
+  },
+  {
+   "id": "bank-alcohols-1-F004",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read 4.9 (page 597098): 'the disulfide bonds in the hair are first reduced to thiols, the hair is wrapped on curlers, and the thiols are then oxidized'. The waving solution is the reducing step, so the stem ties the oxidation to the wrong step.",
+   "reason": "The problem is real. I dropped the word 'neutralizer': the book does not use it, and in a chapter that teaches acid-base neutralization it could mislead.",
+   "new": [
+    "as happens in the last step of a hair permanent wave,"
+   ],
+   "audio": false
+  },
+  {
+   "id": "bank-alcohols-1-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read 4.9: the book writes '2 R–SH + [O] → R–S–S–R + H2O'. The bank line shows loose H atoms as a product. Atoms balance in the new equation with [O] as the book uses it.",
+   "reason": "The new equation is the book's own form and follows the [O] convention.",
+   "audio": false
+  },
+  {
+   "id": "bank-alcohols-1-F006",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read 4.10 (page 597099). It says phenolic antiseptics rely on phenol's ability to pass through cell membranes ('it is only weakly ionized') and denature proteins. The same page also says of the phenol group in drugs that 'its mild acidity is part of why', and lists mouthwash phenols as 'slightly acidic, membrane-penetrating, and protein-denaturing'.",
+   "reason": "The bank sentence can be read as 'acids are antiseptics', which is not the mechanism. But the book itself links mild acidity to the story, so the author should decide whether to keep the link or use the proposed sentence, which is accurate.",
+   "audio": false
+  },
+  {
+   "id": "bank-alcohols-1-F007",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the item. The choices are four skeletal drawings. The hint states the rule (1° alcohol to aldehyde, same number of carbons). The student still has to see that 1-hexanol is 1° and tell the aldehyde drawing from the acid and the ketone.",
+   "reason": "The hint gives the rule, not the choice. That is a normal hint on a difficulty 1 item. The author can tighten it if he wants; the proposed hint is accurate.",
+   "audio": false
+  },
+  {
+   "id": "bank-alcohols-1-F008",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the item. The hint gives the general rule for a primary alcohol. The student still has to classify the drawn alcohol and read four skeletal drawings.",
+   "reason": "Same as fb-3B-0671: the hint gives the rule, not the choice. Below the bar.",
+   "audio": false
+  },
+  {
+   "id": "bank-alcohols-1-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the item. The hint says the reaction 'joins the two sulfur atoms' and only one drawing has S–S, so nothing is left to work out. The new hint is word for word the hint already used on fb-3B-2272, and it is correct.",
+   "reason": "The hint describes the product outright. The replacement is the bank's own wording for the sister question.",
+   "audio": false
+  },
+  {
+   "id": "bank-alcohols-1-F010",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "RDKit: OH on C1, Cl on C3, CH3 on C4 is the same compound as toluene numbering with Cl on C2 and OH on C4. So all four choices describe the drawn compound and three break naming rules.",
+   "reason": "Asking for the correct IUPAC name makes the stem match what the feedback grades. Small and safe.",
+   "audio": false
+  },
+  {
+   "id": "bank-alcohols-1-F011",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read 4.9: the class is taught as 'thioether'; 'sulfide' appears only inside the name dimethyl sulfide. Counted the bank: nine alcohol-topic items use 'sulfide' as the class word, two use 'thioether', one uses both.",
+   "reason": "The wording is not wrong, and each line explains itself. Changing this one line would leave the other lines as they are, so it would not make the set consistent. The author should pick one term and change all the lines in one pass.",
+   "audio": false
+  }
+ ],
+ "new_findings": [],
+ "not_checked": []
+}

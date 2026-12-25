@@ -1,0 +1,840 @@
+{
+ "batch": "v-ch06-1",
+ "results": [
+  {
+   "id": "ch06-a-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the question and its key on the chapter page. Searched every live page for 'complete oxidation': the book uses it for glucose and acetyl CoA going to CO2 (13.x, 14.x). Section 6.2 also says acetic acid can be oxidized on to CO2 and water. Sections 4.5 and 6.2 use the wording 'excess [O]' for the alcohol to acid ladder.",
+   "reason": "The question has two defensible answers (acetic acid, or CO2 and water). The new wording matches Practice 6.2(a) and still fits the keyed answer and the print key. The chapter page has no recording.",
+   "audio": false
+  },
+  {
+   "id": "ch06-a-F002",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the summary shown under the 6.10 link on the chapter page. Searched pages/live/597118.html for 'pKa' and for the summary text: zero hits, so the summary is a page setting of 597118 and not page HTML. CONVENTIONS.md: no pKa, no mechanisms.",
+   "reason": "Real: the 6.10 summary describes pKa and reaction steps that the page does not teach. It cannot be fixed with a text edit; someone must change the page summary in the 6.10 page settings. The reviewer's replacement sentence matches what 6.10 covers.",
+   "audio": false
+  },
+  {
+   "id": "ch06-a-F004",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read both boxes. Aspirin has a COOH group and an ester group, so both sentences are true. Section 6.8 states both groups plainly.",
+   "reason": "Nothing is wrong here. Each box names the group that matters for its own point, and Section 6.8 teaches both groups. This is a clarity preference, below the bar for a publication fix.",
+   "audio": false
+  },
+  {
+   "id": "ch06-a-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Listed every heading in the raw page file. The Example 1 box is an h3 with the same class, so the box style comes from the class and not from the heading level. The old string occurs once.",
+   "reason": "Real skipped heading level (h3 box followed by h5 boxes with no h4). Changing the tag to h3 matches Example 1 on the same page and keeps the opening and closing tags paired.",
+   "audio": false
+  },
+  {
+   "id": "ch06-a-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Listed every heading in the raw page file. The Example 1 box is an h3 with the same class, so the box style comes from the class and not from the heading level. The old string occurs once.",
+   "reason": "Real skipped heading level (h3 box followed by h5 boxes with no h4). Changing the tag to h3 matches Example 1 on the same page and keeps the opening and closing tags paired.",
+   "audio": false
+  },
+  {
+   "id": "ch06-a-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Listed every heading in the raw page file. The Example 1 box is an h3 with the same class, so the box style comes from the class and not from the heading level. The old string occurs once.",
+   "reason": "Real skipped heading level (h3 box followed by h5 boxes with no h4). Changing the tag to h3 matches Example 1 on the same page and keeps the opening and closing tags paired.",
+   "audio": false
+  },
+  {
+   "id": "ch06-a-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the figure (15.2A.jpg). Carbons are light blue, oxygens red, hydrogens green. Also opened Figure 6.3.1, where light blue balls are hydrogens. Neither picture nor caption has a key.",
+   "reason": "Real: atom identity is shown by color only, and the two ball-and-stick figures in this chapter use clashing color schemes. The added sentence matches the picture. Captions are not read in the recording.",
+   "audio": false
+  },
+  {
+   "id": "ch06-a-F010",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence in the raw page. A carboxylic acid is the parent, not a derivative of itself; the derivatives are the ester, amide and acid chloride. Checked the glossary entry for acyl group ('a carboxylic acid or its derivatives') and searched the pages and bank: no other text depends on the old wording.",
+   "reason": "The old sentence calls the acid one of its own derivatives. The new sentence is correct, the same length, and keeps the em tags. The recording reads the old sentence, so 6.1 needs that line re-recorded.",
+   "audio": true
+  },
+  {
+   "id": "ch06-a-F011",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the image: skeletal acetic acid (a line for CH3, C=O, OH). The caption defines the acyl unit as CH3-C(=O)-, so the CH3 is inside the acyl group. The other three panels say 'an acyl group carrying ...'.",
+   "reason": "The alt text places the CH3 outside the acyl group, which is wrong. The new alt text matches the caption and the other panels and has no quotation marks inside it.",
+   "audio": false
+  },
+  {
+   "id": "ch06-a-F013",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the bullet in the raw page and the body text it summarizes ('to designate the position of substituent groups in acids').",
+   "reason": "The bullet says the letters give the position of 'substituted acids', which is not what is meant. The new sentence says what the body text says. The recording already says 'Common names use Greek letters for position', so no re-record is needed.",
+   "audio": false
+  },
+  {
+   "id": "ch06-a-F014",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the paragraph and the table row. The paragraph is about the acid itself. The table row is about its calcium salt.",
+   "reason": "There is no contradiction: the free acid is rarely met, and its salts are common. The added parenthesis is not needed.",
+   "audio": false
+  },
+  {
+   "id": "ch06-a-F015",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted across all live pages: 'acetyl CoA' 456 times, 'acetyl-CoA' 54 times. CONVENTIONS.md writes 'acetyl CoA'. The old string occurs once.",
+   "reason": "Spelling fix to the book's own form. Note: 53 other hyphenated uses remain in the book (one in Section 6.7); a book-wide replace is the author's call. The recording already says it the same way.",
+   "audio": false
+  },
+  {
+   "id": "ch06-a-F016",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the objective and the page credit line. The credit line on 6.2 says the adapted text is reproduced unchanged, and my comparison with the stored source copy agrees.",
+   "reason": "The objective is correct. Starting with 'To' is a style point. Rewriting it would also make the 'reproduced unchanged' credit on this page false.",
+   "audio": false
+  },
+  {
+   "id": "ch06-a-F017",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the bullet and the adapted equation above it, which already shows the enzyme over each arrow and 'oxidizing agent' under it.",
+   "reason": "Saying an enzyme 'does the oxidizing' is common shorthand for 'catalyzes the oxidation' and the page's own equation separates the enzyme from the oxidizing agent. Over-strict for this level.",
+   "audio": false
+  },
+  {
+   "id": "ch06-a-F018",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the three bullets together. The second bullet is about reduction running the ladder backward. 'No carbonyl to come from' means no aldehyde or ketone is reduced to give a 3 degree alcohol, which is true.",
+   "reason": "The reviewer misread the sentence. The proposed text ('no carbonyl compound forms from it') only repeats 'not oxidized' and drops the reduction point. If the author wants it plainer, this keeps both points: 'so it cannot be oxidized, and no aldehyde or ketone is reduced to make it.'",
+   "audio": false
+  },
+  {
+   "id": "ch06-a-F019",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the bullets in the raw page.",
+   "reason": "This only moves a correct sentence to another bullet and rewords it. Reordering is a style preference.",
+   "audio": false
+  },
+  {
+   "id": "ch06-a-F020",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the table and the page. The table row gives the condensed formula, and the Lecture Connection on the same page ties the names to carbon counts ('five-carbon valeric acid ... six-carbon caproic acid').",
+   "reason": "The row is correct and the page already links the common name to the carbon count and formula. Adding the IUPAC name is a nice extra, not a publication fix.",
+   "audio": false
+  },
+  {
+   "id": "ch06-a-F021",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the table and the page. The table row gives the condensed formula, and the Lecture Connection on the same page ties the names to carbon counts ('five-carbon valeric acid ... six-carbon caproic acid').",
+   "reason": "The row is correct and the page already links the common name to the carbon count and formula. Adding the IUPAC name is a nice extra, not a publication fix.",
+   "audio": false
+  },
+  {
+   "id": "ch06-a-F022",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the figure (15.3.jpg). Carbons are purple, oxygens orange, hydrogens light blue, and green dotted lines are labeled 'Hydrogen bond'. In Figure 6.1.2 light blue balls are carbons.",
+   "reason": "Real: color alone tells the atoms apart and the scheme clashes with Figure 6.1.2. The added sentence matches the picture. Captions are not read in the recording.",
+   "audio": false
+  },
+  {
+   "id": "ch06-a-F023",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the tip and Table 6.3.1. Butyric acid is listed as miscible, so 'the same chemistry' does not fit the 'only slightly soluble' argument. I know of no source for the saliva explanation. The reviewer's replacement also gives an unsourced reason (the acids 'do not rinse away easily').",
+   "reason": "The explanation in the tip is doubtful, but the replacement is a new explanation of its own. The author should decide whether to keep the volatility point only, or to cut the 'why it lingers' reasoning.",
+   "audio": true
+  },
+  {
+   "id": "ch06-a-F024",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the ranking myself: butane (dispersion) < propanal (dipole-dipole) < 1-propanol (hydrogen bonding) < acetic acid (dimer); boiling points about -1, 49, 97, 118 C. The key is right. Read literally, the second sentence says dispersion is one of 'the strongest forces'.",
+   "reason": "The answer needs 'in the same order' to be read correctly. The author's own recording already says 'in that same order'. Both copies (tap-to-open and print key) are covered by F024 and F025. No re-record needed.",
+   "audio": false
+  },
+  {
+   "id": "ch06-a-F025",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the ranking myself: butane (dispersion) < propanal (dipole-dipole) < 1-propanol (hydrogen bonding) < acetic acid (dimer); boiling points about -1, 49, 97, 118 C. The key is right. Read literally, the second sentence says dispersion is one of 'the strongest forces'.",
+   "reason": "The answer needs 'in the same order' to be read correctly. The author's own recording already says 'in that same order'. Both copies (tap-to-open and print key) are covered by F024 and F025. No re-record needed.",
+   "audio": false
+  },
+  {
+   "id": "ch06-a-F026",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the trend line and the example. Esters are introduced in Figure 6.1.3 and the example labels methyl formate as an ester.",
+   "reason": "A forward pointer would be nice but nothing is wrong. 'Consider adding' is below the bar.",
+   "audio": false
+  },
+  {
+   "id": "ch06-a-F027",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the objective and the solubility text. Alkanes are not named in the solubility paragraph.",
+   "reason": "The sentence is correct as written. That alkanes do not dissolve in water is Chapter 2 knowledge. Adding one word to match the objective is optional and would change recorded text.",
+   "audio": false
+  },
+  {
+   "id": "ch06-a-F028",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Listed every heading in the raw page file: Example 1 is an h3, the other box headings are h5. Same class on all of them. The old string occurs once.",
+   "reason": "Real skipped heading level (h3 box followed by h5 boxes with no h4). Changing the tag to h3 matches Example 1 on the same page and keeps the opening and closing tags paired.",
+   "audio": false
+  },
+  {
+   "id": "ch06-a-F029",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Listed every heading in the raw page file: Example 1 is an h3, the other box headings are h5. Same class on all of them. The old string occurs once.",
+   "reason": "Real skipped heading level (h3 box followed by h5 boxes with no h4). Changing the tag to h3 matches Example 1 on the same page and keeps the opening and closing tags paired.",
+   "audio": false
+  },
+  {
+   "id": "ch06-a-F030",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Listed every heading in the raw page file: Example 1 is an h3, the other box headings are h5. Same class on all of them. The old string occurs once.",
+   "reason": "Real skipped heading level (h3 box followed by h5 boxes with no h4). Changing the tag to h3 matches Example 1 on the same page and keeps the opening and closing tags paired.",
+   "audio": false
+  },
+  {
+   "id": "ch06-a-F031",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Listed every heading in the raw page file: Example 1 is an h3, the other box headings are h5. Same class on all of them. The old string occurs once.",
+   "reason": "Real skipped heading level (h3 box followed by h5 boxes with no h4). Changing the tag to h3 matches Example 1 on the same page and keeps the opening and closing tags paired.",
+   "audio": false
+  },
+  {
+   "id": "ch06-a-F032",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Compared the live adapted text with the stored earlier copy (sections/src_597112.html), which carried the same 'unchanged' line. The Example 2 solution was reworded and answers were added to both exercises. tools/ISSUE_LEDGER.md states the rule: every edited page says 'The text was edited for CHEM 3B ... (corrections, course conventions and scope, and wording)'; only unedited pages say 'reproduced unchanged'.",
+   "reason": "The 'reproduced unchanged' line is no longer true for this page. The replacement is the author's own standard sentence, already used on 92 pages.",
+   "audio": false
+  },
+  {
+   "id": "ch06-a-F033",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the box. Checked that Section 6.8 covers saponification, soap and micelles, and that Section 9.2 covers soap making and how soap works.",
+   "reason": "'Elsewhere' is a leftover from the source book and points nowhere in this book. The two section numbers are right. The recording does not read this sentence.",
+   "audio": false
+  },
+  {
+   "id": "ch06-a-F034",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Found the empty ordered list in the raw page, inside the second Key Takeaways bullet. The new text closes the list item correctly.",
+   "reason": "Empty list removed; the li stays well formed. The same empty list is on 597109, 597111 and 597113 (see new_findings).",
+   "audio": false
+  },
+  {
+   "id": "ch06-a-F035",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Saw the &nbsp; at the start of the heading text in the raw page. Other pages have none.",
+   "reason": "Stray non-breaking space in a heading. Safe to remove.",
+   "audio": false
+  },
+  {
+   "id": "ch06-a-F036",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the objectives and the page. The page teaches salt naming and the Try It set asks for salt names, and no objective covers it.",
+   "reason": "Adding a learning objective is the author's decision. It also changes the adapted objectives box.",
+   "audio": true
+  },
+  {
+   "id": "ch06-a-F037",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence. It gives the whole rule itself ('metal first, then the acid name with -ic acid changed to -ate').",
+   "reason": "The sentence is correct and complete without the ester comparison. The order of topics is a teaching choice, not an error.",
+   "audio": false
+  },
+  {
+   "id": "ch06-a-F038",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Web search for sodium salicylate injection. The UK NHS medicines dictionary lists 'Sodium salicylate 100mg/20ml solution for injection ampoules' (https://dmd-browser.nhsbsa.nhs.uk/vmp/view/26719) and Japan markets sodium salicylate intravenous injections.",
+   "reason": "Intravenous sodium salicylate products do exist, so the sentence is not wrong. The reviewer said they could not confirm it; I could.",
+   "audio": false
+  },
+  {
+   "id": "ch06-a-F039",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence. In ibuprofen lysine the drug is the carboxylate ion, so it has lost H+. The sentence also breaks off ('is unchanged; only its charge has').",
+   "reason": "The old sentence says the molecule is unchanged and then says its charge changed. The new sentence states exactly what changed and keeps the sup tags and entities. The recording does not read this sentence.",
+   "audio": false
+  },
+  {
+   "id": "ch06-a-F040",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence in the raw page: the article title, authors and journal come right before the two links.",
+   "reason": "The link purpose is clear from its sentence, which is what WCAG 2.4.4 asks. The fix would print the article title three times in one line.",
+   "audio": false
+  },
+  {
+   "id": "ch06-a-F041",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence in the raw page: the article title, authors and journal come right before the two links.",
+   "reason": "The link purpose is clear from its sentence, which is what WCAG 2.4.4 asks. The fix would print the article title three times in one line.",
+   "audio": false
+  },
+  {
+   "id": "ch06-b-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Listed every heading in the raw page file: Example 1 is an h3, the other box headings are h5. Same class on all of them. The old string occurs once.",
+   "reason": "Real skipped heading level (h3 box followed by h5 boxes with no h4). Changing the tag to h3 matches Example 1 on the same page and keeps the opening and closing tags paired.",
+   "audio": false
+  },
+  {
+   "id": "ch06-b-F002",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Listed every heading in the raw page file: Example 1 is an h3, the other box headings are h5. Same class on all of them. The old string occurs once.",
+   "reason": "Real skipped heading level (h3 box followed by h5 boxes with no h4). Changing the tag to h3 matches Example 1 on the same page and keeps the opening and closing tags paired.",
+   "audio": false
+  },
+  {
+   "id": "ch06-b-F003",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Listed every heading in the raw page file: Example 1 is an h3, the other box headings are h5. Same class on all of them. The old string occurs once.",
+   "reason": "Real skipped heading level (h3 box followed by h5 boxes with no h4). Changing the tag to h3 matches Example 1 on the same page and keeps the opening and closing tags paired.",
+   "audio": false
+  },
+  {
+   "id": "ch06-b-F004",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Compared the live adapted text with the stored earlier copy (sections/src_597113.html): answers were added to both exercises (one with a new sentence) and Exercise 3 was renumbered. tools/ISSUE_LEDGER.md gives the author's rule and standard sentence for edited pages.",
+   "reason": "The 'reproduced unchanged' line is no longer true. Use the author's own standard sentence (the one on 6.1, 6.3, 6.7, 6.9 and 92 pages in all) instead of the reviewer's new wording, so the book stays uniform.",
+   "new": [
+    "The text was edited for CHEM 3B by Daniel Kwasniewski, Fresno City College (corrections, course conventions and scope, and wording); the figure descriptions (alt text) were rewritten for accessibility by Daniel Kwasniewski, Fresno City College."
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch06-b-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the caption. A double bond cannot be bonded to an atom; the carbonyl carbon holds the second oxygen.",
+   "reason": "The caption sentence is chemically garbled. The new sentence is correct and the author's recording already describes the ester this way. Captions are not read aloud.",
+   "audio": false
+  },
+  {
+   "id": "ch06-b-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the figure (15.4.jpg). Carbons are blue, hydrogens green, oxygens red. No key in the picture or caption.",
+   "reason": "Real: color alone tells the atoms apart. The added sentence matches the picture. It does not overlap the F005 edit (next sentence in the same caption).",
+   "audio": false
+  },
+  {
+   "id": "ch06-b-F008",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the example. Its title is 'Ester names with substituents on both halves', and the Check line teaches that the alkyl group is numbered from the carbon bonded to oxygen. 1-Methylethyl is what shows that point. The solution explains the name.",
+   "reason": "Using the systematic name here is a deliberate teaching choice and the solution explains it. It is not an error. The loose phrase in the solution is fixed under F009.",
+   "audio": false
+  },
+  {
+   "id": "ch06-b-F009",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the solution, Table 6.5.1 and Example 6.5.1. The page lists isopropyl in the IUPAC column and says isopropyl benzoate is 'both the common name and the IUPAC name', then calls 1-methylethyl 'the IUPAC spelling of isopropyl'. IUPAC keeps isopropyl as an accepted name; 1-methylethyl (propan-2-yl) is the systematic form.",
+   "reason": "The phrase contradicts the table on the same page. Keep the problem as written (see F008) and change only the phrase. If the author does switch the problem to isopropyl, use the reviewer's wording instead.",
+   "new": [
+    "The first word, 1-methylethyl (a systematic name for the isopropyl group), is attached"
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch06-b-F010",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the solution. Part (a) and the Check line use 'acyl word' and 'acyl chain' in the same loose way.",
+   "reason": "A fine point of wording that would not lead a student to a wrong structure. The fix changes one of three places, so the page would not become consistent.",
+   "audio": false
+  },
+  {
+   "id": "ch06-b-F012",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Opened the cited source (Burbidge et al. 2021, https://www.frontiersin.org/articles/10.3389/fpls.2021.643024/full). It says 'the acid forms a stable salt of potassium bitartrate, which is sequestered in the vacuole' and '4 to 8 grams of TA per L of grape juice, contributing in large part to a pH of 2.9 to 3.8'.",
+   "reason": "The page matches its source. Potassium bitartrate still has one COOH, so a potassium salt and an acidic juice do not conflict. 'Part of it' is not what the source says.",
+   "audio": false
+  },
+  {
+   "id": "ch06-b-F013",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the box. It supports the claim only for restorative and denture resins. Gloves (nitrile), syringes and suction tips (polypropylene, polyethylene, PVC) and barrier film are not esters.",
+   "reason": "'Most of the plastics in a dental operatory' is too broad to be true. The new sentence is true for the materials the box goes on to describe. The recording reads this sentence.",
+   "audio": true
+  },
+  {
+   "id": "ch06-b-F014",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened two dental materials papers. Rashid, Sheikh and Vohra, 'Allergic effects of the residual monomer used in denture base acrylic resins', Eur J Dent 2015 (https://pmc.ncbi.nlm.nih.gov/articles/PMC4745248): unreacted monomer 'may leach out into the oral cavity, and results in toxic effects and allergic reactions'; burning and soreness are the common complaints, and poor fit and hygiene can cause the same symptoms; heat-cured bases 'should be stored in water for 1-2 days'; residual monomer 'is inevitable'. A second paper (https://pmc.ncbi.nlm.nih.gov/articles/PMC3536452) advises a 24 hour soak before delivery. Neither says how much monomer leaves in one day.",
+   "reason": "The two absolute statements need softening. I could confirm 'can cause' and that soaking lowers the monomer, but not 'much of', so use 'some of'. Still open for the author: the box has no source. The Rashid review above would serve.",
+   "new": [
+    "the ester monomer can cause the burning sensation or contact sensitivity some patients report; soaking the appliance in water for a day lets some of the residual monomer leach out."
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch06-b-F015",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked Table 6.6.1 against the 6.3 table: pentyl acetate 148 C, octyl acetate 210 C and benzyl acetate 215 C all boil higher than acetic acid (118 C), the acid they came from; pentyl butyrate 185 C is higher than butyric acid 163 C. The rule holds only for an acid of about the same molar mass, which is what the page's figure, Practice 6.6 and bank items fb-3B-2005 and fb-3B-2344 compare. The numbers in the new text match the tables.",
+   "reason": "The 'always' rule is false for three of the five esters students make in Experiment 6. The new tip is correct and uses the page's own numbers. I added one companion edit: the first sentence of the Lecture Connection says the same thing ('well below the acids they came from'). The recording reads both, so 6.6 needs a re-record.",
+   "extra_edits": [
+    {
+     "file": "pages/live/597114.html",
+     "old": "puts them well below the acids they came from in boiling point",
+     "new": "puts them well below carboxylic acids of similar molar mass in boiling point"
+    }
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch06-b-F016",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence against Sections 6.1 and 6.3, which describe small acids as strong smelling (butyric acid, the C5 to C10 acids). Butanoic acid (bp 163 C) is less volatile than its isomer ethyl acetate (77 C) but it does evaporate.",
+   "reason": "'Stay in the liquid' overstates it. Keep the fix to the one needed point and leave out the extra clause about sour and rancid smells.",
+   "new": [
+    "A carboxylic acid of the same size hydrogen bonds to itself, so it evaporates less easily."
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch06-b-F017",
+   "verdict": "AUTHOR",
+   "valid": "could not check",
+   "severity_ok": true,
+   "check": "Read Experiment 6 Part B in the lab manual source. It uses 3 mL alcohol to 1 mL acid and says 'For a stronger odor, pour the mixture into about 15 mL of hot water'. It does not say what else students smell. Leftover acetic acid is likely, because the reaction stops at equilibrium, but I cannot confirm what is noticed at the bench.",
+   "reason": "Only the instructor knows whether students also smell vinegar in Part B. If they do, the reviewer's two sentences are accurate and can go in as written.",
+   "audio": true
+  },
+  {
+   "id": "ch06-b-F018",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the lab manual table B.2: the five esters made are methyl salicylate, propyl acetate, octyl acetate, benzyl acetate and pentyl acetate. Of the seven esters in the sentence, three are made (pentyl acetate, octyl acetate, benzyl acetate). The In the Lab box on the same page agrees.",
+   "reason": "The sentence contradicts the In the Lab box just below it. The new wording is right: pear, orange and jasmine. The recording skips this sentence.",
+   "audio": false
+  },
+  {
+   "id": "ch06-b-F019",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the two sentences in context.",
+   "reason": "Loose wording, but not wrong: esters are moderately polar and have no O-H. This is a clarity preference.",
+   "audio": false
+  },
+  {
+   "id": "ch06-b-F020",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the Summary. Sentence one says esters 'do not engage in hydrogen bonding'; sentence two says they 'can engage in hydrogen bonding with water'. The author's recording already says 'do not hydrogen bond with each other'.",
+   "reason": "Real contradiction inside the Summary. Fix it with the smallest change (add 'with one another', drop the doubled 'therefore') instead of rewriting both sentences. No re-record needed.",
+   "new": [
+    "Esters have polar bonds but do not engage in hydrogen bonding with one another and are therefore intermediate in boiling points between the nonpolar alkanes and the alcohols, which engage in hydrogen bonding. Ester molecules can engage in hydrogen bonding with water, so esters of low molar mass are somewhat soluble in water."
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch06-b-F021",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the raw table. The Molar Mass header has no unit while the other number columns do. The eleven body cells carry data-th=\"Molar Mass\", which is the label phones show in place of the header row.",
+   "reason": "Missing unit in a data table header. I added the eleven matching phone labels as extra edits so small screens show the unit too; each old string occurs once. The blank Aroma cells and the source note inside one cell are left for the author. The recording already says 'grams per mole'.",
+   "extra_edits": [
+    {
+     "file": "pages/live/597114.html",
+     "old": "methyl formate</td>\n            <td data-th=\"Molar Mass\"",
+     "new": "methyl formate</td>\n            <td data-th=\"Molar Mass (g/mol)\""
+    },
+    {
+     "file": "pages/live/597114.html",
+     "old": ">ethyl formate</td>\n            <td data-th=\"Molar Mass\"",
+     "new": ">ethyl formate</td>\n            <td data-th=\"Molar Mass (g/mol)\""
+    },
+    {
+     "file": "pages/live/597114.html",
+     "old": "methyl acetate</td>\n            <td data-th=\"Molar Mass\"",
+     "new": "methyl acetate</td>\n            <td data-th=\"Molar Mass (g/mol)\""
+    },
+    {
+     "file": "pages/live/597114.html",
+     "old": ">ethyl acetate</td>\n            <td data-th=\"Molar Mass\"",
+     "new": ">ethyl acetate</td>\n            <td data-th=\"Molar Mass (g/mol)\""
+    },
+    {
+     "file": "pages/live/597114.html",
+     "old": ";\">methyl butyrate</td>\n            <td data-th=\"Molar Mass\"",
+     "new": ";\">methyl butyrate</td>\n            <td data-th=\"Molar Mass (g/mol)\""
+    },
+    {
+     "file": "pages/live/597114.html",
+     "old": "e;\">ethyl butyrate</td>\n            <td data-th=\"Molar Mass\"",
+     "new": "e;\">ethyl butyrate</td>\n            <td data-th=\"Molar Mass (g/mol)\""
+    },
+    {
+     "file": "pages/live/597114.html",
+     "old": "e;\">pentyl acetate</td>\n            <td data-th=\"Molar Mass\"",
+     "new": "e;\">pentyl acetate</td>\n            <td data-th=\"Molar Mass (g/mol)\""
+    },
+    {
+     "file": "pages/live/597114.html",
+     "old": ">isopentyl acetate</td>\n            <td data-th=\"Molar Mass\"",
+     "new": ">isopentyl acetate</td>\n            <td data-th=\"Molar Mass (g/mol)\""
+    },
+    {
+     "file": "pages/live/597114.html",
+     "old": "benzyl acetate</td>\n            <td data-th=\"Molar Mass\"",
+     "new": "benzyl acetate</td>\n            <td data-th=\"Molar Mass (g/mol)\""
+    },
+    {
+     "file": "pages/live/597114.html",
+     "old": "entyl butyrate</td>\n            <td data-th=\"Molar Mass\"",
+     "new": "entyl butyrate</td>\n            <td data-th=\"Molar Mass (g/mol)\""
+    },
+    {
+     "file": "pages/live/597114.html",
+     "old": "ign-center\" data-th=\"Molar Mass\"",
+     "new": "ign-center\" data-th=\"Molar Mass (g/mol)\""
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch06-b-F022",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the page for any ester versus alcohol solubility statement. There is none. The page compares esters with alkanes, carboxylic acids, aldehydes and ketones.",
+   "reason": "The objective names a comparison the page does not make. Whether to change the objective or add the comparison is the author's call.",
+   "audio": true
+  },
+  {
+   "id": "ch06-b-F023",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 4.5 and the glossary. 4.5: an alcohol loses OH and H 'in the same molecule' to give an alkene. Glossary: dehydration is 'a reaction that removes water; an alcohol ... loses H2O to give an alkene'. That reaction is not a condensation, so dehydration cannot be 'the subset of condensations'. No later chapter uses 'dehydration' for a joining reaction. 'Dehydration Synthesis' is the title of the video embedded in 6.8 and 8.x.",
+   "reason": "The definition is wrong and clashes with 4.5 and the glossary. The new text is correct and warns about the 4.5 meaning. Note for the author: the glossary has no entry for 'dehydration synthesis'. The recording reads the old definition, so 6.7 needs that line re-recorded.",
+   "audio": true
+  },
+  {
+   "id": "ch06-b-F024",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the whole page. There is no worked example and no question with an answer on the page; the only practice is the online Try It set and the video.",
+   "reason": "Real gap for print readers. Adding a practice box is new content, so it is the author's decision. The reviewer's sample answers are correct (methyl propanoate; OH from the acid and H from the alcohol; excess methanol or remove water).",
+   "audio": true
+  },
+  {
+   "id": "ch06-b-F025",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the objective and the first sentence of the text ('Some esters'). The objective says 'most esters' and does not cover drawing or naming the product.",
+   "reason": "Rewriting learning objectives belongs to the author.",
+   "audio": true
+  },
+  {
+   "id": "ch06-b-F026",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened both equations. The colors are as the reviewer says (OH and H blue, OR' green). The same bookkeeping is stated in words in the Lecture Connection ('The water comes from the -OH of the acid plus the H of the alcohol's -OH') and in the alt text.",
+   "reason": "The information is not carried by color alone; the page says it in words. An extra key sentence is optional, and it would change recorded text.",
+   "audio": false
+  },
+  {
+   "id": "ch06-c-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Compared the live adapted text with the stored earlier copy (sections/src_597116.html). 'catalyzed by either an acid or a base' became 'sped up by either an acid or a base, but the two do different jobs ...'; the Example 2 solution was rewritten; answers were added. tools/ISSUE_LEDGER.md gives the author's rule for edited pages.",
+   "reason": "The 'reproduced unchanged' line is no longer true. The replacement is the author's own standard sentence.",
+   "audio": false
+  },
+  {
+   "id": "ch06-c-F002",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the figure (p597116-564.svg). In the products the acid's O is dark and only its H is blue; ethanol's O is dark, not green. The sentence above says the OH of water joins the carbonyl carbon and the H joins the O of the OR part, so the acid's whole OH should be blue and ethanol's O should be green, as in the page's general figure.",
+   "reason": "Real: the colors do not follow the sentence above the figure. The figure must be redrawn and the alt text ending changed to match. That is the author's job.",
+   "audio": false
+  },
+  {
+   "id": "ch06-c-F004",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 15.1: 'In the intestine this hydrolysis is incomplete: it removes the two outer fatty acids and leaves a monoacylglycerol.' Read Section 9.2: it covers hydrolysis of fats by acid, base and lipases, as well as soap. The 'Looking ahead' note on this page already says 'pancreatic lipase usually cuts only the two outer esters'.",
+   "reason": "Real mismatch with 15.1. But 9.2 does cover enzyme hydrolysis, so do not narrow that pointer to 'soap making'. Add 'complete' and the two-cut note in the page's own words. The recording reads the first sentence.",
+   "new": [
+    "complete enzyme hydrolysis of a fat gives glycerol and fatty acid anions. You will see this for fats in Section 9.2 and for digestion in Section 15.1, where pancreatic lipase usually cuts only the two outer esters."
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch06-c-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "The book's own Section 7.7 says 'Amide drugs are then cleared mainly by enzymes in the liver ... lidocaine is broken down by liver enzymes. Ester drugs, by contrast, are hydrolyzed quickly by esterases in plasma.' A web search of anesthesia references agrees (esters: plasma cholinesterase; amides: liver) and notes tetracaine is hydrolyzed about five times more slowly than procaine, which fits its known long action.",
+   "reason": "Both changes bring this box into line with Section 7.7 and standard pharmacology: not every ester anesthetic is short-acting, and amides are cleared mainly by the liver. The reviewer marked this as an author call; because the book already says it in 7.7, I think it can go in. The recording reads both sentences.",
+   "audio": true
+  },
+  {
+   "id": "ch06-c-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched all live pages for 'equivalent' as a reagent amount: only 'ATP-equivalents' in Chapter 13. The term is never defined. Figure 6.8.2 on this page says the same idea plainly: 'One NaOH is used up for each ester.'",
+   "reason": "Undefined term in a summary table. The plain wording is also more exact for the triester examples on this page (three NaOH for three ester groups). The recording reads 'one full equivalent'.",
+   "audio": true
+  },
+  {
+   "id": "ch06-c-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Listed every heading in the raw page file: Example 1 is an h3, the other box headings are h5. Same class on all of them. The old string occurs once.",
+   "reason": "Real skipped heading level (h3 box followed by h5 boxes with no h4). Changing the tag to h3 matches Example 1 on the same page and keeps the opening and closing tags paired.",
+   "audio": false
+  },
+  {
+   "id": "ch06-c-F010",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Listed every heading in the raw page file: Example 1 is an h3, the other box headings are h5. Same class on all of them. The old string occurs once.",
+   "reason": "Real skipped heading level (h3 box followed by h5 boxes with no h4). Changing the tag to h3 matches Example 1 on the same page and keeps the opening and closing tags paired.",
+   "audio": false
+  },
+  {
+   "id": "ch06-c-F011",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Listed every heading in the raw page file: Example 1 is an h3, the other box headings are h5. Same class on all of them. The old string occurs once.",
+   "reason": "Real skipped heading level (h3 box followed by h5 boxes with no h4). Changing the tag to h3 matches Example 1 on the same page and keeps the opening and closing tags paired.",
+   "audio": false
+  },
+  {
+   "id": "ch06-c-F012",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the figure: HO on carbon 1, OH on carbon 2, carbon 3 bonded to O, that O bonded to P, and P with one double-bonded O and two OH groups. The label under it says 'drawn in the un-ionized form'.",
+   "reason": "The old alt text names the molecule but does not give the C-O-P link the section asks students to recognize. The new description matches the drawing atom for atom and has no quotation marks inside.",
+   "audio": false
+  },
+  {
+   "id": "ch06-c-F013",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched the Chapter 9 pages: none names glycerol 3-phosphate. Section 9.3 shows glycerol with two fatty acids and a phosphate (a phospholipid backbone). Chapter 15 pages name glycerol 3-phosphate itself.",
+   "reason": "'This exact molecule' is not what Chapter 9 shows. The new sentence is exact for both chapters. The recording reads this sentence.",
+   "audio": true
+  },
+  {
+   "id": "ch06-c-F014",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Listed the headings: h3 Nitroglycerin, then h4 Exercise 1. The exercise is not part of the nitroglycerin box.",
+   "reason": "The h4 nests the exercise under the nitroglycerin box in the outline. h3 puts it at the right level. Tags stay paired.",
+   "audio": false
+  },
+  {
+   "id": "ch06-c-F015",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the objective.",
+   "reason": "Changing an objective's verb is a small rewrite of a learning objective, which the brief leaves to the author. It would also need a re-record of 6.9.",
+   "audio": true
+  },
+  {
+   "id": "ch06-c-F017",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the page. The only amine equation is amine + water. The amine + acid reaction is sent to Section 7.3 in so many words.",
+   "reason": "The page defers amine and acid reactions to 7.3 on purpose. Adding an equation and two sentences here is new content, so the author should decide (or trim objective 2 and the summary bullet instead). The proposed equation itself is correct.",
+   "audio": true
+  },
+  {
+   "id": "ch06-c-F018",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Both statements are true (weak acid in water; more than 99% ionized at pH 7.4). The proposed explanation (buffers hold the pH, so the acid can keep giving up H+) is sound chemistry.",
+   "reason": "This adds three sentences of new teaching to the page. Whether to add it, and in what words, is the author's call.",
+   "audio": true
+  },
+  {
+   "id": "ch06-c-F019",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the MSD Manual Professional page on aspirin and other salicylate poisoning (https://www.msdmanuals.com/professional/injuries-poisoning/poisoning/aspirin-and-other-salicylate-poisoning): salicylates 'stimulate respiratory centers in the medulla, causing primary respiratory alkalosis'; blood gases 'show primary respiratory alkalosis during the first few hours after ingestion'; metabolic acidosis becomes the main finding later.",
+   "reason": "The reviewer is right: the box leaves out the early respiratory alkalosis. The proposed sentence agrees with the source. It is clinical content added to a nursing box, so the author should approve the wording. I recommend he accept it.",
+   "audio": true
+  },
+  {
+   "id": "ch06-c-F020",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the page: no worked example and no question with an answer on the page. Looked up the 14 Try It items in the bank: thirteen are tagged 6.4 and one (fb-3B-0078) is tagged 6.10; the bank has only that one 6.10 item.",
+   "reason": "Real gap for objective 3. New examples and new bank items are the author's decision.",
+   "audio": true
+  },
+  {
+   "id": "ch06-c-F021",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence. Five acids are named, four ions follow, and salicylate is not the ion of aspirin itself (that would be acetylsalicylate). Section 6.8 on aspirin says the ester is hydrolyzed to salicylate, which 'is measured in a serum salicylate level'.",
+   "reason": "The two lists do not match and the sentence implies salicylate is aspirin's carboxylate. The new sentence is correct and agrees with 6.8. The recording reads the old list.",
+   "audio": true
+  },
+  {
+   "id": "ch06-c-F022",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the heading and first paragraph. 'Physiological' is used on about 25 pages of the book, including the glossary, without a definition. Here the sentence right under the heading says 'Body fluids are close to neutral (blood is at pH 7.4), and at that pH'.",
+   "reason": "The meaning is given by the sentence itself. A definition would be a nice extra, not a publication fix, and it would change recorded text.",
+   "audio": false
+  }
+ ],
+ "new_findings": [
+  {
+   "id": "v-ch06-1-N001",
+   "severity": "Minor",
+   "category": "TECHNICAL",
+   "page": "597109, 597111, 597113",
+   "section": "6.1, 6.3, 6.5",
+   "where": "Key Takeaways lists",
+   "issue": "The same empty ordered list that ch06-a-F034 removes from 6.4 is also on three sibling pages. Some screen readers announce it as a list with 0 items.",
+   "evidence": "Found with a search for an ol element with no items in each Chapter 6 page file.",
+   "fix": "Delete the empty list on each page.",
+   "author_call": false,
+   "confidence": "high",
+   "edits": [
+    {
+     "file": "pages/live/597109.html",
+     "old": "the word <em>acid</em>.\n    <ol start=\"1\" style=\"list-style-type: lower-alpha;\">\n    </ol>\n    </li>",
+     "new": "the word <em>acid</em>.</li>"
+    },
+    {
+     "file": "pages/live/597111.html",
+     "old": "Solubility decreases with molar mass.</li>\n</ul>\n\n<ol start=\"3\">\n</ol>",
+     "new": "Solubility decreases with molar mass.</li>\n</ul>"
+    },
+    {
+     "file": "pages/live/597113.html",
+     "old": "group attached to the carbon atom of a carbonyl group.\n\n    <ol start=\"1\" style=\"list-style-type: lower-alpha;\">\n    </ol>\n    </li>",
+     "new": "group attached to the carbon atom of a carbonyl group.</li>"
+    }
+   ]
+  }
+ ],
+ "not_checked": []
+}

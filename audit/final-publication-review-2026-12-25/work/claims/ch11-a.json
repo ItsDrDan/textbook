@@ -1,0 +1,398 @@
+[
+ {
+  "page": "597049",
+  "section": "11",
+  "kind": "credit",
+  "text": "Chapter photo 'Vitamin supplement pills' by Raysonho",
+  "source_given": "Wikimedia Commons https://commons.wikimedia.org/wiki/File:VitaminSupplementPills2.jpg, CC0 1.0",
+  "status": "credit complete",
+  "note": "Link responds (HTTP 200). Photo shows commercial brand packaging; fine under CC0 but trademarks are visible."
+ },
+ {
+  "page": "597049",
+  "section": "11",
+  "kind": "credit",
+  "text": "Rosa illustration",
+  "source_given": "Illustration created with ChatGPT (OpenAI); released under CC0",
+  "status": "credit complete",
+  "note": "AI origin is disclosed."
+ },
+ {
+  "page": "597049",
+  "section": "11",
+  "kind": "credit",
+  "text": "Video 'Enzymes' (Amoeba Sisters), embedded",
+  "source_given": "Stated as not covered by the book's CC license; captions via CC button",
+  "status": "credit complete",
+  "note": "Video itself not watched."
+ },
+ {
+  "page": "597049",
+  "section": "11",
+  "kind": "claim",
+  "text": "Pharmacists counsel patients on safe use, side effects and interactions",
+  "source_given": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook: Pharmacists https://www.bls.gov/ooh/healthcare/pharmacists.htm",
+  "status": "sourced",
+  "note": "Link returned 403 to an automated check (bot blocking); not opened."
+ },
+ {
+  "page": "597049",
+  "section": "11",
+  "kind": "claim",
+  "text": "Many of the most-prescribed drugs are enzyme inhibitors (statins, ACE inhibitors, many antibiotics)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate (atorvastatin and lisinopril are among the most-prescribed U.S. drugs)."
+ },
+ {
+  "page": "597049",
+  "section": "11",
+  "kind": "claim",
+  "text": "Rosa's Story: atorvastatin blocks HMG-CoA reductase; lisinopril blocks ACE; low-dose doxycycline slows zinc-dependent collagenases; ALT checked before a statin",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "All accurate and consistent with 11.4; fictional patient with disclaimer."
+ },
+ {
+  "page": "597166",
+  "section": "11.1",
+  "kind": "credit",
+  "text": "Adapted text: Ball, Hill and Scott, 18.5 Enzymes",
+  "source_given": "Title, authors, CC BY-NC-SA 3.0 link, LibreTexts link; page relicensed CC BY-NC-SA 4.0",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597166",
+  "section": "11.1",
+  "kind": "credit",
+  "text": "Figure 11.1.1 alcohol dehydrogenase ribbon model",
+  "source_given": "RCSB PDB, CC0, PDB entry 1CDO; Ramaswamy et al., Protein Science 5, 663–671, 1996; link to RCSB 3-D view",
+  "status": "credit complete",
+  "note": "Citation is correct for 1CDO; link responds."
+ },
+ {
+  "page": "597166",
+  "section": "11.1",
+  "kind": "credit",
+  "text": "Uncaptioned reaction image in Table 11.1.2 (Table.jpg)",
+  "source_given": "Covered by the page-level 'Adapted from 18.5' line",
+  "status": "credit complete",
+  "note": "From the Ball source page."
+ },
+ {
+  "page": "597166",
+  "section": "11.1",
+  "kind": "credit",
+  "text": "Figure 11.1.2 (Slide69.png)",
+  "source_given": "Page-bottom line: Captioned figures: Daniel Kwasniewski, CC BY 4.0",
+  "status": "credit incomplete",
+  "note": "Provenance of the lecture-slide figure could not be confirmed; see LICENSE finding."
+ },
+ {
+  "page": "597166",
+  "section": "11.1",
+  "kind": "claim",
+  "text": "Enzymes speed reactions 10^6 to 10^12 times; one carbonic anhydrase hydrates about a million CO2 per second",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard textbook values; accurate."
+ },
+ {
+  "page": "597166",
+  "section": "11.1",
+  "kind": "claim",
+  "text": "Today's HIV drugs block reverse transcriptase, integrase and protease and let people with HIV live long, healthy lives",
+  "source_given": "Points to Section 12.8",
+  "status": "unsourced",
+  "note": "Accurate; source should be on 12.8."
+ },
+ {
+  "page": "597166",
+  "section": "11.1",
+  "kind": "claim",
+  "text": "Dental box: salivary amylase, lysozyme, peroxidases; S. mutans glucosyltransferase; MMPs zinc-dependent; fluoride acts mainly by remineralization and fluorapatite; monofluorophosphate releases F− by hydrolysis",
+  "source_given": "Further reading: Epple and Enax, 'The Chemistry of Dental Care', ChemistryViews, Parts 1 and 3 (links)",
+  "status": "sourced",
+  "note": "Content is accurate. Links returned 403 to an automated check (bot blocking); not opened."
+ },
+ {
+  "page": "597166",
+  "section": "11.1",
+  "kind": "claim",
+  "text": "EC 1.1.1.1 fourth digit means 'first enzyme isolated, characterized, and named'",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Fourth digit is a serial number only; see finding."
+ },
+ {
+  "page": "597167",
+  "section": "11.2",
+  "kind": "credit",
+  "text": "Adapted text: Ball, Hill and Scott, 18.6 Enzyme Action",
+  "source_given": "Title, authors, CC BY-NC-SA 3.0 link",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597167",
+  "section": "11.2",
+  "kind": "credit",
+  "text": "Figures 11.2.1, 11.2.2, 11.2.3",
+  "source_given": "Each caption: 'Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0.'",
+  "status": "credit complete",
+  "note": "Source and license named; no link in the caption, but the page-level line links to the source."
+ },
+ {
+  "page": "597167",
+  "section": "11.2",
+  "kind": "credit",
+  "text": "Uncaptioned urease reaction image (urease.jpg)",
+  "source_given": "Covered by the page-level 'Adapted from 18.6' line",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597167",
+  "section": "11.2",
+  "kind": "credit",
+  "text": "Figure 11.2.4 (Slide26.png)",
+  "source_given": "Page-bottom line: Captioned figures: Daniel Kwasniewski, CC BY 4.0",
+  "status": "credit incomplete",
+  "note": "Simple text scheme; provenance not confirmed; see LICENSE finding."
+ },
+ {
+  "page": "597167",
+  "section": "11.2",
+  "kind": "claim",
+  "text": "Lock-and-key model: Emil Fischer, 1894; induced fit: Daniel Koshland, 1958",
+  "source_given": "Koshland, Angewandte Chemie, 1995, https://doi.org/10.1002/anie.199423751",
+  "status": "sourced",
+  "note": "Dates are right. DOI returned 403 to an automated check; not opened."
+ },
+ {
+  "page": "597167",
+  "section": "11.2",
+  "kind": "claim",
+  "text": "Urease has absolute specificity; hexokinase phosphorylates glucose, fructose and mannose; trypsin cuts after Lys or Arg",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard and accurate."
+ },
+ {
+  "page": "597168",
+  "section": "11.3",
+  "kind": "credit",
+  "text": "Adapted text: Ball, Hill and Scott, 18.7 Enzyme Activity",
+  "source_given": "Title, authors, CC BY-NC-SA 3.0 link",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597168",
+  "section": "11.3",
+  "kind": "credit",
+  "text": "Figure 11.3.4 (Slide68.png)",
+  "source_given": "Page-bottom line: Captioned figures: Daniel Kwasniewski, CC BY 4.0",
+  "status": "credit incomplete",
+  "note": "Provenance of the lecture-slide figure could not be confirmed; see LICENSE finding."
+ },
+ {
+  "page": "597168",
+  "section": "11.3",
+  "kind": "claim",
+  "text": "A 10 °C rise roughly doubles rate; many proteins denature between 45 and 55 °C; boiling disinfects, autoclave at 121 °C sterilizes",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard; accurate at this level."
+ },
+ {
+  "page": "597168",
+  "section": "11.3",
+  "kind": "claim",
+  "text": "Turnover numbers range 'from 10 to 10,000,000' per second",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Range too narrow (lysozyme about 0.5; catalase about 4 × 10^7); see finding."
+ },
+ {
+  "page": "597168",
+  "section": "11.3",
+  "kind": "claim",
+  "text": "Blood enzyme test table: troponin, CK-MB, ALT/AST, ALP, lipase/amylase, LDH and what each rises in",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Clinical content with no source. Accurate except that CK-MB is presented as current (2021 AHA/ACC chest pain guideline says it is not useful where troponin is available). Suggest citing one clinical laboratory reference."
+ },
+ {
+  "page": "597168",
+  "section": "11.3",
+  "kind": "claim",
+  "text": "Fever of 39 °C does not denature enzymes; above 41–42 °C they begin to unfold (heat stroke); donor organs kept near 4 °C last hours",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Heat stroke threshold is about 40 °C; see finding. Organ preservation statement is accurate."
+ },
+ {
+  "page": "597168",
+  "section": "11.3",
+  "kind": "claim",
+  "text": "Dental box: chlorhexidine denatures bacterial proteins and membranes; peroxidase and catalase decompose H2O2 to water and oxygen; fluoride inhibits enolase; critical pH about 5.5",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Peroxidase product is wrong (water, not O2); the rest is accurate. No source given."
+ },
+ {
+  "page": "597168",
+  "section": "11.3",
+  "kind": "claim",
+  "text": "Experiment 13 parts A–D (amylase, iodine and Benedict's tests; NaCl, ethanol, Ag+)",
+  "source_given": "Links to the lab manual PDF and virtual lab",
+  "status": "sourced",
+  "note": "Both links respond (HTTP 200). Lab manual content not compared line by line."
+ },
+ {
+  "page": "597169",
+  "section": "11.4",
+  "kind": "credit",
+  "text": "Adapted text: Ball, Hill and Scott, 18.8 Enzyme Inhibition",
+  "source_given": "Title, authors, CC BY-NC-SA 3.0 link",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597169",
+  "section": "11.4",
+  "kind": "credit",
+  "text": "Uncaptioned DIFP reaction image and penicillin structure table (imageedit files)",
+  "source_given": "Covered by the page-level 'Adapted from 18.8' line",
+  "status": "credit complete",
+  "note": "Both come from the source page."
+ },
+ {
+  "page": "597169",
+  "section": "11.4",
+  "kind": "credit",
+  "text": "Video 'Enzyme Examples, Cofactors/Coenzymes, Inhibitors, and Feedback Inhibition' (Amoeba Sisters)",
+  "source_given": "Stated as not covered by the book's CC license; captions via CC button",
+  "status": "credit complete",
+  "note": "Video not watched."
+ },
+ {
+  "page": "597169",
+  "section": "11.4",
+  "kind": "claim",
+  "text": "Chlorpyrifos used on alfalfa, almonds, citrus, cotton, grapes, walnuts; sales to California growers ended Feb 6, 2020; possession and use ended after Dec 31, 2020",
+  "source_given": "CalEPA press release, October 9, 2019 (link)",
+  "status": "sourced",
+  "note": "Matches the press release as I know it. Link redirected (HTTP 302) in an automated check; final page not confirmed."
+ },
+ {
+  "page": "597169",
+  "section": "11.4",
+  "kind": "claim",
+  "text": "SLUDGE signs, pinpoint pupils, wheezing, slow heart rate; death from respiratory failure; atropine blocks receptors; pralidoxime reactivates AChE before aging",
+  "source_given": "Robb, Regina, Baker, Organophosphate Toxicity, StatPearls (link)",
+  "status": "sourced",
+  "note": "Accurate. Link responds."
+ },
+ {
+  "page": "597169",
+  "section": "11.4",
+  "kind": "claim",
+  "text": "California medical supervision: more than six days in any 30-day period; removal at red-cell 70% or plasma 60% of baseline; return at 80%",
+  "source_given": "3 CCR §6728 via County of San Diego Employer Guidelines (PDF link); OEHHA program page (link)",
+  "status": "sourced",
+  "note": "Thresholds match 3 CCR 6728. Both links respond. A direct link to the regulation text would be stronger than a county summary."
+ },
+ {
+  "page": "597169",
+  "section": "11.4",
+  "kind": "claim",
+  "text": "Penicillin discovered by Fleming in 1928; produced in large amounts in the 1940s",
+  "source_given": "Gaynes, Emerging Infectious Diseases, 2017 (PMC link)",
+  "status": "sourced",
+  "note": "Link responds."
+ },
+ {
+  "page": "597169",
+  "section": "11.4",
+  "kind": "claim",
+  "text": "About 10% of U.S. patients report a penicillin allergy; more than 9 in 10 of them can take penicillin safely",
+  "source_given": "CDC, Clinical Features of Penicillin Allergy (link); AAAAI, Penicillin Allergy (link)",
+  "status": "sourced",
+  "note": "Figures match both sources. CDC link returned 403 to an automated check (bot blocking); AAAAI link responds."
+ },
+ {
+  "page": "597169",
+  "section": "11.4",
+  "kind": "claim",
+  "text": "Amoxicillin is a first-choice antibiotic for a dental infection that needs one",
+  "source_given": "American Dental Association and CDC, Antibiotics for dental pain and swelling (PDF link)",
+  "status": "sourced",
+  "note": "Matches the 2019 ADA guideline. CDC link returned 403 to an automated check."
+ },
+ {
+  "page": "597169",
+  "section": "11.4",
+  "kind": "claim",
+  "text": "Methicillin is no longer used in the US; penicillin G by injection, penicillin V, ampicillin and amoxicillin by mouth",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate."
+ },
+ {
+  "page": "597169",
+  "section": "11.4",
+  "kind": "claim",
+  "text": "Lead poisoning in California traced to some imported candies, spices, glazed pottery, and remedies such as greta and azarcón",
+  "source_given": "CDPH, Lead Poisoning Overview and Lead in Traditional Remedies (links)",
+  "status": "sourced",
+  "note": "Both links respond. Neutral wording; no group is named."
+ },
+ {
+  "page": "597169",
+  "section": "11.4",
+  "kind": "claim",
+  "text": "Mercury 'Hg2+ from fish' binds cysteine –SH",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Mercury in fish is methylmercury, not Hg2+; see finding."
+ },
+ {
+  "page": "597169",
+  "section": "11.4",
+  "kind": "claim",
+  "text": "Cyanide is a tight, non-covalent, noncompetitive inhibitor at cytochrome oxidase's O2 site",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Binding site is the active-site iron; Fe–CN is a coordinate bond; see finding."
+ },
+ {
+  "page": "597169",
+  "section": "11.4",
+  "kind": "claim",
+  "text": "Statins and methotrexate are competitive inhibitors; fomepizole is first choice and ethanol an older alternative for methanol poisoning; aspirin acetylates a serine of COX",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "All accurate and current."
+ },
+ {
+  "page": "597169",
+  "section": "11.4",
+  "kind": "claim",
+  "text": "Sub-antimicrobial-dose doxycycline inhibits host MMPs by binding Zn2+; warfarin blocks vitamin K recycling; INR reviewed, dose usually not changed before dental procedures",
+  "source_given": "American Dental Association, Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (link) for the warfarin part",
+  "status": "sourced",
+  "note": "ADA link responds. The doxycycline statement has no source but is accurate."
+ },
+ {
+  "page": "597169",
+  "section": "11.4",
+  "kind": "claim",
+  "text": "'Noncompetitive inhibitor' link to Jakubowski and Flatt, Fundamentals of Biochemistry, Enzyme Activity chapter",
+  "source_given": "bio.libretexts.org link",
+  "status": "sourced",
+  "note": "Link responds; link text is meaningful."
+ }
+]

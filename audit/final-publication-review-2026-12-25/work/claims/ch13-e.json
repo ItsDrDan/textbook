@@ -1,0 +1,146 @@
+[
+ {
+  "page": "597199",
+  "section": "13.11",
+  "kind": "claim",
+  "text": "ADAPT homework: each student gets 25 random questions from a bank of 58, 100 points, three attempts per question, a hint after a wrong answer; every question public in ADAPT under CC BY 4.0",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Not checkable from the page. The project's own adapt/README.md records Chapter 13 at 58 questions with a draw of 25, which agrees. Attempts, hint and license settings were not verified in ADAPT."
+ },
+ {
+  "page": "597199",
+  "section": "13.11",
+  "kind": "claim",
+  "text": "Problem 13.24: ATP hydrolysis releases about 7.3 kcal/mol",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard textbook value; matches the book convention (Section 13.2)."
+ },
+ {
+  "page": "597199",
+  "section": "13.11",
+  "kind": "claim",
+  "text": "Problem 13.50: reference values lactate < 2 mmol/L, bicarbonate 22–28 mEq/L; HbA1c 5.3% is normal; HbA1c reflects the past 2–3 months",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Values are standard and agree with Section 13.9 (HbA1c normal below 5.7%, which cites the ADA Standards of Care). No source on this page; acceptable for a practice problem if Section 13.9 carries it."
+ },
+ {
+  "page": "597199",
+  "section": "13.11",
+  "kind": "claim",
+  "text": "Problem 13.50: stress hyperglycemia from epinephrine, cortisol and cytokine-driven insulin resistance; recheck after recovery",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Agrees with Section 13.9, which cites the ADA hospital standards."
+ },
+ {
+  "page": "597199",
+  "section": "13.11",
+  "kind": "claim",
+  "text": "Problem 13.51 and Cumulative 13.6: plaque pH falls within minutes, recovers in about 30–60 minutes, critical pH about 5.5; xylitol is not fermented by plaque bacteria",
+  "source_given": "Points to Section 13.5 (which cites Dentalcare 'Stephan Curve' and Hurlbutt, Novy and Young, CDHA Journal 2010)",
+  "status": "sourced",
+  "note": "Source is on the Section 13.5 page, not here; the cross-reference is given."
+ },
+ {
+  "page": "597199",
+  "section": "13.11",
+  "kind": "claim",
+  "text": "Problem 13.51: a xylitol-sweetened drink keeps plaque pH above 5.5",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "True only if the drink itself is not acidic. Most sodas, including sugar-free ones, have pH below 4 (Reddy et al., JADA 2016, https://pmc.ncbi.nlm.nih.gov/articles/PMC4808596). See findings."
+ },
+ {
+  "page": "597199",
+  "section": "13.11",
+  "kind": "claim",
+  "text": "Problem 13.52: thiamine must be given before IV dextrose; a dextrose load can precipitate or worsen Wernicke encephalopathy",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Traditional teaching; evidence that a glucose dose given first precipitates Wernicke encephalopathy is weak (Schabelman and Kuo, J Emerg Med 2012, doi 10.1016/j.jemermed.2011.05.076). Sections 13.1 and 13.4 say 'before or with'. See findings."
+ },
+ {
+  "page": "597199",
+  "section": "13.11",
+  "kind": "claim",
+  "text": "Problem 13.53(c): in classic galactosemia galactose-1-phosphate accumulates; treatment is lactose-free formula and lifelong galactose restriction",
+  "source_given": "Points to Section 13.6",
+  "status": "unsourced",
+  "note": "Standard and correct; agrees with Section 13.6."
+ },
+ {
+  "page": "597199",
+  "section": "13.11",
+  "kind": "claim",
+  "text": "Problem 13.49: G6PD inhibition lowers NADPH; red cells hemolyze because glutathione stays oxidized",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard and correct, except the phrase 'only defense' (see findings)."
+ },
+ {
+  "page": "597199",
+  "section": "13.11",
+  "kind": "claim",
+  "text": "Cumulative 13.6(c): fluoride inhibits bacterial enolase and converts enamel to fluorapatite",
+  "source_given": "Points to Section 13.5",
+  "status": "unsourced",
+  "note": "Standard and correct; stated the same way in Section 13.5."
+ },
+ {
+  "page": "597199",
+  "section": "13.11",
+  "kind": "claim",
+  "text": "Case set intro: licensing exams such as the National Board Dental Hygiene Examination use case sets",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate (the NBDHE has a case-based component); no source given, low risk."
+ },
+ {
+  "page": "597199",
+  "section": "13.11",
+  "kind": "claim",
+  "text": "Case set: insulin taken without food causes hypoglycemia with shakiness, sweating, confusion; a conscious patient who can swallow is given glucose gel or juice",
+  "source_given": "Points to Section 13.9",
+  "status": "unsourced",
+  "note": "Standard and correct; consistent with Section 13.9."
+ },
+ {
+  "page": "597199",
+  "section": "13.11",
+  "kind": "credit",
+  "text": "Figure in Problem 13.51 answer (plaque-ph.svg), captioned, author's own",
+  "source_given": "Page foot: 'Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.'",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597199",
+  "section": "13.11",
+  "kind": "credit",
+  "text": "Board-Style Case Set",
+  "source_given": "'Case set by Daniel Kwasniewski, Fresno City College, CC BY 4.0.'",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597243",
+  "section": "13.12",
+  "kind": "credit",
+  "text": "Embedded games and Try It practice sets",
+  "source_given": "'Games and practice sets by ItsDrDan (Daniel Kwasniewski, Fresno City College) ... code written with AI assistance and checked by the author.'",
+  "status": "credit complete",
+  "note": "No license is stated on this page; the front matter (About This Book, Source Attributions) says the games and widgets are free to play but all rights reserved and not part of the licensed text. That is consistent. Note the ADAPT box on 13.11 says the same questions are CC BY 4.0 in ADAPT; the author may want one sentence that reconciles the two statements."
+ },
+ {
+  "page": "597243",
+  "section": "13.12",
+  "kind": "credit",
+  "text": "Game card icons (carboncosmos.svg, trailmixture.svg, periodicpursuit.svg), decorative, no caption",
+  "source_given": "",
+  "status": "credit complete",
+  "note": "Uncaptioned decorative icons served from the author's site; no third-party marks seen."
+ }
+]

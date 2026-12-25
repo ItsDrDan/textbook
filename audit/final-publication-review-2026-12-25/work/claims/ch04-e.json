@@ -1,0 +1,155 @@
+[
+ {
+  "page": "597101",
+  "section": "4.12",
+  "kind": "claim",
+  "text": "ADAPT homework: random 40 of a bank of 64 questions, 100 points, three attempts, hint after a wrong answer; all questions public under CC BY 4.0",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Could not be checked from the page; needs the author's confirmation against the live ADAPT assignment."
+ },
+ {
+  "page": "597101",
+  "section": "4.12",
+  "kind": "claim",
+  "text": "Phenol dissolves in water to about 8 g/100 mL (Problem 4.46)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Agrees with the usual literature value (about 8.3 g/100 mL at 20 °C)."
+ },
+ {
+  "page": "597101",
+  "section": "4.12",
+  "kind": "claim",
+  "text": "Ethanol boils at 78 °C, ethanethiol at 35 °C (Problem 4.51)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Both correct."
+ },
+ {
+  "page": "597101",
+  "section": "4.12",
+  "kind": "claim",
+  "text": "Problem 4.53 table: pentane 72 g/mol, 36 °C; diethyl ether 74, 35 °C, about 8 g/100 mL; 1-butanol 74, 118 °C, about 8 g/100 mL; 1,3-propanediol 76, 214 °C, miscible",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Molar masses checked with RDKit. Boiling points correct. 'About 8 g/100 mL' is the rounding used in the adapted Ball/Hill/Scott text; literature gives about 6 to 7.5 g/100 g (ether) and 6.3 to 7.7 (1-butanol) at 20–25 °C, e.g. https://www.csustan.edu/sites/default/files/groups/Chemistry/Drake/documents/properties_of_common_organic_solvents.pdf . Section 4.8 says 'about 7–8 g/100 mL'; close enough, but the two pages could use the same wording."
+ },
+ {
+  "page": "597101",
+  "section": "4.12",
+  "kind": "claim",
+  "text": "Methanol poisoning: methanol itself only mildly toxic; formaldehyde and especially formic acid cause the acidosis and optic nerve damage; fomepizole inhibits alcohol dehydrogenase; ethanol competes for the same enzyme, which prefers ethanol (Problem 4.55, Cumulative 4.6)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard toxicology; I believe it is accurate. A clinical claim with no source on this page; one citation (e.g. a poison-control or StatPearls reference) would serve both problems. Both answers avoid dosing advice."
+ },
+ {
+  "page": "597101",
+  "section": "4.12",
+  "kind": "claim",
+  "text": "Plaque bacteria cannot ferment xylitol to acid; enamel begins to demineralize below a critical pH of about 5.5 (Problem 4.56)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accepted values. Section 4.6 teaches the same point; no source on this page."
+ },
+ {
+  "page": "597101",
+  "section": "4.12",
+  "kind": "claim",
+  "text": "Thymol (a phenol) and eucalyptol (an ether) are active ingredients of one mouthrinse; phenols cross membranes, denature proteins and irritate oral tissue (Problem 4.57)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Section 4.10 gives the ADA mouthrinse page for the same statements; nothing cited here."
+ },
+ {
+  "page": "597101",
+  "section": "4.12",
+  "kind": "claim",
+  "text": "The ferric chloride test 'would respond to thymol' (Problem 4.57)",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Not confirmed: thymol is a crowded, barely water-soluble phenol and may give little or no color; no source found either way (see finding)."
+ },
+ {
+  "page": "597101",
+  "section": "4.12",
+  "kind": "claim",
+  "text": "Permanent wave: reducing agent breaks keratin disulfide bonds, oxidizing agent re-forms them (Problem 4.59)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard and correct."
+ },
+ {
+  "page": "597101",
+  "section": "4.12",
+  "kind": "claim",
+  "text": "1-Propanol boils at 97 °C; diethyl ether at 35 °C (Problem 4.62)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Both correct."
+ },
+ {
+  "page": "597101",
+  "section": "4.12",
+  "kind": "claim",
+  "text": "Boiling points: ethanol 78 °C, dimethyl ether −24 °C, propane −42 °C (Cumulative 4.1)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "All correct."
+ },
+ {
+  "page": "597101",
+  "section": "4.12",
+  "kind": "claim",
+  "text": "'This is why ethers are volatile anesthetics and alcohols are not' (Cumulative 4.1)",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Overgeneral; see Minor finding."
+ },
+ {
+  "page": "597101",
+  "section": "4.12",
+  "kind": "claim",
+  "text": "1-Butanol about 8 g/100 mL in water, 1-octanol barely soluble; diethyl ether boils at 35 °C, vapor heavier than air and extremely flammable; modern inhaled anesthetics are nonflammable halogenated ethers (Cumulative 4.4)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct. Section 4.8's 'To Your Health' box covers the anesthetic history with a source."
+ },
+ {
+  "page": "597101",
+  "section": "4.12",
+  "kind": "credit",
+  "text": "All 25 structure and arrow figures on the page (gh:figures/batchFJ/*.svg)",
+  "source_given": "Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.",
+  "status": "credit complete",
+  "note": "All are the author's own drawings; no third-party figure on the page."
+ },
+ {
+  "page": "597234",
+  "section": "4.13",
+  "kind": "claim",
+  "text": "Games are free, work on a phone, and keep score in the browser",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "All game and practice addresses answered HTTP 200 on 2026-12-25; phone behavior and score saving were not tested in this review."
+ },
+ {
+  "page": "597234",
+  "section": "4.13",
+  "kind": "credit",
+  "text": "Embedded games and practice sets",
+  "source_given": "Games and practice sets by ItsDrDan (Daniel Kwasniewski, Fresno City College): Dr. Dan's Chemistry Study Hub. Game design and chemistry by ItsDrDan; code written with AI assistance and checked by the author.",
+  "status": "credit incomplete",
+  "note": "Author and AI assistance are stated; no license is given for the games (see finding)."
+ },
+ {
+  "page": "597234",
+  "section": "4.13",
+  "kind": "credit",
+  "text": "Three Review Games card icons (carboncosmos.svg, trailmixture.svg, periodicpursuit.svg)",
+  "source_given": "",
+  "status": "credit complete",
+  "note": "Uncaptioned decorative icons from the author's own repository, alt text empty (correct for decoration)."
+ }
+]

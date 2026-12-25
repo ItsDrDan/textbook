@@ -1,0 +1,173 @@
+[
+ {
+  "page": "597120",
+  "section": "6.12",
+  "kind": "claim",
+  "text": "ADAPT box: homework set draws 40 questions from a bank of 69, 100 points, three attempts, hint after a wrong answer; every question public in ADAPT under CC BY 4.0 (author Daniel Kwasniewski)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Could not be checked from the page; no ADAPT link is given. The Try It bank for this chapter also has 69 items (tryit_check.json), which agrees with 'bank of 69'."
+ },
+ {
+  "page": "597120",
+  "section": "6.12",
+  "kind": "claim",
+  "text": "6.9: only about 1% of carboxylic acid molecules are ionized in water",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Reasonable: 0.1 M acetic acid is about 1.3% ionized. Basic chemistry; no source needed."
+ },
+ {
+  "page": "597120",
+  "section": "6.12",
+  "kind": "claim",
+  "text": "6.54: pentanoic acid dissolves about 5 g per 100 mL; bp 187 C vs 99 C for ethyl propanoate; both 102 g/mol",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Checked: molar mass 102.13 for both (calculated); solubility 4.97 g/100 mL at 25 C and bp 186-187 C in standard tables (https://www.sciencemadness.org/smwiki/index.php/Pentanoic_acid)."
+ },
+ {
+  "page": "597120",
+  "section": "6.12",
+  "kind": "claim",
+  "text": "6.56 table: ethyl ethanoate 88 g/mol, 77 C; pentanal 86, 103 C; 1-pentanol 88, 138 C; butanoic acid 88, 163 C; methyl propanoate 80 C",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Molar masses calculated (88.11, 86.13, 88.15, 88.11). Boiling points agree with standard handbook values."
+ },
+ {
+  "page": "597120",
+  "section": "6.12",
+  "kind": "claim",
+  "text": "6.69 and Cumulative 6.4: propanoic acid 141 C, methyl propanoate 80 C, 1-pentanol 138 C, butanoic acid 163 C",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Agree with standard handbook values."
+ },
+ {
+  "page": "597120",
+  "section": "6.12",
+  "kind": "claim",
+  "text": "6.57(d) and Cumulative 6.6(b): salicylic acid is more irritating to the stomach lining than aspirin; a vinegar smell is the standard sign that aspirin has degraded",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard textbook statements, but a health claim with no source on the page. Suggest a source line or soften to 'salicylic acid irritates the stomach'."
+ },
+ {
+  "page": "597120",
+  "section": "6.12",
+  "kind": "claim",
+  "text": "6.58: normal blood lactate is under 2 mmol/L; pH below 7.35 is acidosis; lactic acidosis in septic shock",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Consistent with standard clinical reference ranges and the Sepsis-3 definition (lactate above 2 mmol/L). No source on the page."
+ },
+ {
+  "page": "597120",
+  "section": "6.12",
+  "kind": "claim",
+  "text": "6.59: residual methyl methacrylate monomer in a new acrylic denture can irritate the palate; usual advice is to soak the denture in water for 24 hours; monomer solubility about 1.5 g per 100 mL",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Solubility figure matches handbook values (about 1.5 g/100 mL at 20 C). The 24-hour soak advice is common dental-materials teaching but has no source here."
+ },
+ {
+  "page": "597120",
+  "section": "6.12",
+  "kind": "claim",
+  "text": "6.60: enamel critical pH about 5.5; sports drinks with citric acid about pH 3; plaque bacteria make lactic acid; xylitol is not fermented to acid",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Critical pH is sourced in Section 4.10 (Dawes, JCDA) but not on this page; the other statements have no source. All agree with standard dental teaching."
+ },
+ {
+  "page": "597120",
+  "section": "6.12",
+  "kind": "claim",
+  "text": "6.62: benzocaine and procaine are esters of 4-aminobenzoic acid (PABA); PABA is the usual trigger of true allergy to ester anesthetics; lidocaine is an amide and does not give PABA; procaine no longer in common use",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Structures verified (benzocaine C9H11NO2). The allergy statements are standard pharmacology teaching; no source on the page."
+ },
+ {
+  "page": "597120",
+  "section": "6.12",
+  "kind": "claim",
+  "text": "6.62(d): nitroglycerin is the triester of glycerol with nitric acid",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct; also stated in Section 6.9."
+ },
+ {
+  "page": "597120",
+  "section": "6.12",
+  "kind": "claim",
+  "text": "6.61(b): ethyl butanoate is the pineapple-scented ester; 6.68(c): isobutyl formate has a raspberry-like smell; Cumulative 6.1: butanoic acid is the smell of rancid butter",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard flavor-chemistry statements."
+ },
+ {
+  "page": "597120",
+  "section": "6.12",
+  "kind": "claim",
+  "text": "6.70: CH3CH(OH)CH2COOCH2CH=CH2 is 'a flavor molecule'",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "No record found of allyl 3-hydroxybutanoate as a flavor compound (web search 2026-12-25; only the ethyl ester and other allyl esters are listed). See findings."
+ },
+ {
+  "page": "597120",
+  "section": "6.12",
+  "kind": "claim",
+  "text": "6.71(c): polylactic acid is the polyester used in absorbable sutures",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct in general (lactide and glycolide polymers are used in absorbable sutures)."
+ },
+ {
+  "page": "597120",
+  "section": "6.12",
+  "kind": "claim",
+  "text": "Cumulative 6.5: the body makes and uses only the L form of lactic acid; lactate to pyruvate is run by lactate dehydrogenase in the liver",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Acceptable simplification; trace D-lactate also forms in the body and from gut bacteria."
+ },
+ {
+  "page": "597120",
+  "section": "6.12",
+  "kind": "claim",
+  "text": "Cumulative 6.6(c): aspirin is formulated as a sodium or calcium salt in some products so it dissolves and is absorbed faster",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Consistent with soluble/dispersible aspirin products; no source on the page."
+ },
+ {
+  "page": "597120",
+  "section": "6.12",
+  "kind": "credit",
+  "text": "Captioned figures on 6.12 (36 answer figures, all from the author's figures/batchFJ set)",
+  "source_given": "Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.",
+  "status": "credit complete",
+  "note": "Covered by the page-bottom line 'Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.' No third-party figure on the page."
+ },
+ {
+  "page": "597236",
+  "section": "6.13",
+  "kind": "credit",
+  "text": "Embedded games and practice sets on 6.13 (Bond Voyage!, Organic Origins, Proton Patrol, Final Boss, Carbon Cosmos!, Trail Mixture!, Periodic Pursuit!, two Try It sets)",
+  "source_given": "Games and practice sets by ItsDrDan (Daniel Kwasniewski, Fresno City College): Dr. Dan's Chemistry Study Hub (https://itsdrdan.github.io/games/). Game design and chemistry by ItsDrDan; code written with AI assistance and checked by the author.",
+  "status": "credit incomplete",
+  "note": "Author and AI-assistance disclosure are given, but no license. The For Instructors page says the games are not openly licensed (all rights reserved); this page does not say so. See findings."
+ },
+ {
+  "page": "597236",
+  "section": "6.13",
+  "kind": "credit",
+  "text": "Three game card icons on 6.13 (carboncosmos.svg, trailmixture.svg, periodicpursuit.svg)",
+  "source_given": "",
+  "status": "credit complete",
+  "note": "Author's own icons from the book's figures/cards folder, used as decoration (alt empty); no caption, no third-party source."
+ }
+]

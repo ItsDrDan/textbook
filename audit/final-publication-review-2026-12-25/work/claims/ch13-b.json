@@ -1,0 +1,308 @@
+[
+ {
+  "page": "597192",
+  "section": "13.4",
+  "kind": "claim",
+  "text": "Diabetes is the leading cause of non-injury lower-limb amputations, a leading cause of blindness in working-age adults, and the leading cause of kidney failure in the U.S.",
+  "source_given": "Centers for Disease Control and Prevention, About Diabetes, https://www.cdc.gov/diabetes/about/index.html",
+  "status": "sourced",
+  "note": "Consistent with CDC wording."
+ },
+ {
+  "page": "597192",
+  "section": "13.4",
+  "kind": "claim",
+  "text": "Diabetes doubles the risk of heart disease and raises the risk of stroke.",
+  "source_given": "CDC, Diabetes and Your Heart, https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-your-heart.html",
+  "status": "sourced",
+  "note": ""
+ },
+ {
+  "page": "597192",
+  "section": "13.4",
+  "kind": "claim",
+  "text": "About 90-95% of people with diagnosed diabetes have type 2.",
+  "source_given": "Centers for Disease Control and Prevention, About Diabetes, https://www.cdc.gov/diabetes/about/index.html",
+  "status": "sourced",
+  "note": ""
+ },
+ {
+  "page": "597192",
+  "section": "13.4",
+  "kind": "claim",
+  "text": "40.1 million Americans, 12.0% of the population, had diabetes in 2023.",
+  "source_given": "CDC, National Diabetes Statistics Report, https://www.cdc.gov/diabetes/php/data-research/index.html",
+  "status": "sourced",
+  "note": "Checked against the CDC page on 2026-12-25: it gives 40.1 million and 12.0% for 2023."
+ },
+ {
+  "page": "597192",
+  "section": "13.4",
+  "kind": "claim",
+  "text": "Type 1 diabetes: autoimmune loss of beta cells; most often found in children and young adults; antibody blood test can show high risk years before symptoms.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard; wording 'antibodies that attack' is slightly off (Minor finding)."
+ },
+ {
+  "page": "597192",
+  "section": "13.4",
+  "kind": "claim",
+  "text": "Drug facts: metformin usually first; sulfonylureas raise insulin release and can cause low blood glucose; GLP-1 receptor agonists (semaglutide); SGLT2 inhibitors.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate and general; no dosing or personal advice. A single source line (for example the ADA Standards of Care) would cover the paragraph."
+ },
+ {
+  "page": "597192",
+  "section": "13.4",
+  "kind": "claim",
+  "text": "Normal fasting blood glucose is 70-99 mg/dL.",
+  "source_given": "points to Section 13.9",
+  "status": "unsourced",
+  "note": "Standard reference range; 13.9 repeats it."
+ },
+ {
+  "page": "597192",
+  "section": "13.4",
+  "kind": "claim",
+  "text": "ATP stores 7.3 kcal/mol; complete oxidation of glucose releases about 670 kcal/mol.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard textbook values from the source text; 14.5 uses the same 670 kcal."
+ },
+ {
+  "page": "597192",
+  "section": "13.4",
+  "kind": "claim",
+  "text": "Only about 12%-30% of the energy in gasoline moves a car down the road.",
+  "source_given": "U.S. Department of Energy, Where the Energy Goes: Gasoline Vehicles, https://www.fueleconomy.gov/feg/atv.shtml",
+  "status": "sourced",
+  "note": "Direct fetch returned HTTP 503 on 2026-12-25; a web search summary of the live page reports the same 12-30% range."
+ },
+ {
+  "page": "597192",
+  "section": "13.4",
+  "kind": "claim",
+  "text": "Glycolysis was the first metabolic pathway to be worked out, in the first part of the 20th century.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "History statement from the source text (Ball et al.); accurate."
+ },
+ {
+  "page": "597192",
+  "section": "13.4",
+  "kind": "claim",
+  "text": "Serum lactate above about 2 mmol/L is a red flag for poor tissue perfusion (sepsis, shock).",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Consistent with sepsis guidance; no source on the page."
+ },
+ {
+  "page": "597192",
+  "section": "13.4",
+  "kind": "claim",
+  "text": "Lactated Ringer's contains sodium lactate, which a working liver converts to bicarbonate.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate."
+ },
+ {
+  "page": "597192",
+  "section": "13.4",
+  "kind": "claim",
+  "text": "Thiamine (TPP) is needed by pyruvate dehydrogenase; deficiency gives beriberi and Wernicke encephalopathy; thiamine is given with IV dextrose in alcohol use disorder.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate; clinical practice statement without a source."
+ },
+ {
+  "page": "597192",
+  "section": "13.4",
+  "kind": "claim",
+  "text": "Muscle soreness a day or two after exercise comes from small injuries to muscle fibers, not from lactate.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate (current exercise physiology)."
+ },
+ {
+  "page": "597192",
+  "section": "13.4",
+  "kind": "credit",
+  "text": "Adapted text: 20.5 Stage II of Carbohydrate Catabolism, The Basics of GOB Chemistry (Ball, Hill and Scott), CC BY-NC-SA 3.0; page licensed CC BY-NC-SA 4.0",
+  "source_given": "Adapted from 20.5: Stage II of Carbohydrate Catabolism ... (Ball, Hill and Scott), CC BY-NC-SA 3.0, with links",
+  "status": "credit complete",
+  "note": "Title, authors, source link, license and a description of changes are all present."
+ },
+ {
+  "page": "597192",
+  "section": "13.4",
+  "kind": "credit",
+  "text": "Video: The Link Reaction Explained (Aerobic Respiration), BioMan Biology, YouTube (embedded)",
+  "source_given": "Video: ... (BioMan Biology on YouTube, embedded by link; not covered by this book's license).",
+  "status": "credit complete",
+  "note": "Embed, not a copy. No captions note (Minor finding)."
+ },
+ {
+  "page": "597192",
+  "section": "13.4",
+  "kind": "credit",
+  "text": "Figures (sulfonylureas, Figure 13.4.1, four reaction figures, pyruvate and lactate structures): author's own",
+  "source_given": "Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.",
+  "status": "credit complete",
+  "note": "An extra '(Diagrams: Daniel Kwasniewski, CC BY 4.0.)' sits in the running text (Minor finding)."
+ },
+ {
+  "page": "597193",
+  "section": "13.5",
+  "kind": "claim",
+  "text": "Stephan curve: plaque pH falls within minutes of a sugar rinse, drops below the critical pH of about 5.5, returns to normal over about 30-60 minutes.",
+  "source_given": "Dentalcare (Procter & Gamble) CE course ce713, https://www.dentalcare.com/en-us/ce-courses/ce713/stephan-curve ; Hurlbutt, Novy and Young, CDHA Journal, Winter 2010 (PDF link)",
+  "status": "sourced",
+  "note": "Sources not re-opened; values are the standard ones. One source is a company education site."
+ },
+ {
+  "page": "597193",
+  "section": "13.5",
+  "kind": "claim",
+  "text": "Fluoride enters bacteria as HF at low pH and inhibits enolase; less PEP means less sugar uptake and acid.",
+  "source_given": "Further reading: Epple and Enax, The Chemistry of Dental Care, ChemistryViews (3 links)",
+  "status": "unsourced",
+  "note": "Accurate (enolase inhibition and the PEP-dependent sugar uptake system); the further-reading line is not tied to this claim."
+ },
+ {
+  "page": "597193",
+  "section": "13.5",
+  "kind": "claim",
+  "text": "Xylitol is taken up but not fermented by plaque bacteria; sucrose is used to build sticky glucans.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate."
+ },
+ {
+  "page": "597193",
+  "section": "13.5",
+  "kind": "claim",
+  "text": "Dry mouth (xerostomia) from some antidepressants, antihistamines and beta blockers raises caries risk.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate in general; no source."
+ },
+ {
+  "page": "597193",
+  "section": "13.5",
+  "kind": "credit",
+  "text": "Adapted text: 9.3 Oxidation of glucose - the glycolysis, Introduction to Organic and Biochemistry (Malik), public domain",
+  "source_given": "Adapted from 9.3 ... (Malik), public domain, with links; bottom line names Muhammad Arif Malik",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597193",
+  "section": "13.5",
+  "kind": "credit",
+  "text": "Video: Fermentation, Amoeba Sisters, YouTube (embedded)",
+  "source_given": "Video by the Amoeba Sisters on YouTube, embedded here. It is not covered by this book's Creative Commons license. Turn on captions with the CC button.",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597193",
+  "section": "13.5",
+  "kind": "credit",
+  "text": "Video: Glycolysis (and Exploding Sugar Demo!), BioMan Biology, YouTube (embedded)",
+  "source_given": "Video: ... (BioMan Biology on YouTube, embedded by link; not covered by this book's license).",
+  "status": "credit complete",
+  "note": "No captions note (Minor finding)."
+ },
+ {
+  "page": "597193",
+  "section": "13.5",
+  "kind": "credit",
+  "text": "Figures 13.5.1, 13.5.2, ten step figures, control figure: author's own",
+  "source_given": "Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597194",
+  "section": "13.6",
+  "kind": "claim",
+  "text": "Galactosemia is on every U.S. state's newborn screening panel.",
+  "source_given": "Pyhtila BM, et al., Newborn Screening for Galactosemia in the United States, JIMD Reports, 2014, https://pmc.ncbi.nlm.nih.gov/articles/PMC4413015/",
+  "status": "sourced",
+  "note": "Source opened 2026-12-25: title, first author and journal match; it says 'essentially all infants born in the USA were screened for galactosemia'."
+ },
+ {
+  "page": "597194",
+  "section": "13.6",
+  "kind": "claim",
+  "text": "Classic galactosemia: vomiting, poor feeding, jaundice, enlarged liver, E. coli sepsis within days; galactitol causes cataracts; lifelong galactose-restricted diet.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate; the Pyhtila source could be cited here too."
+ },
+ {
+  "page": "597194",
+  "section": "13.6",
+  "kind": "claim",
+  "text": "Hereditary fructose intolerance: aldolase B missing; fructose-1-phosphate traps phosphate and ATP; hypoglycemia, vomiting, liver damage; treated by diet.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate."
+ },
+ {
+  "page": "597194",
+  "section": "13.6",
+  "kind": "claim",
+  "text": "G6PD deficiency is X-linked and common in people whose ancestry traces to Africa, the Mediterranean, the Middle East, and South and Southeast Asia.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate and respectfully worded (ancestry by region, not race). Needs a source; adding the malaria reason would help (Minor finding)."
+ },
+ {
+  "page": "597194",
+  "section": "13.6",
+  "kind": "claim",
+  "text": "Triggers of hemolysis in G6PD deficiency: some antimalarials, sulfonamide antibiotics, fava beans, infections.",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Sulfonamide antibiotics are 'low-to-no risk' in the CPIC 2022 guideline (https://pmc.ncbi.nlm.nih.gov/articles/PMC10281211/). Primaquine, dapsone, rasburicase are the high-risk examples (Moderate finding)."
+ },
+ {
+  "page": "597194",
+  "section": "13.6",
+  "kind": "claim",
+  "text": "A diet heavy in sugar-sweetened drinks pushes the liver toward lipogenesis and can raise blood triglycerides.",
+  "source_given": "ter Horst and Serlie, Fructose Consumption, Lipogenesis, and Non-Alcoholic Fatty Liver Disease, https://pmc.ncbi.nlm.nih.gov/articles/PMC5622741/",
+  "status": "sourced",
+  "note": "Source opened 2026-12-25: title and authors match (Nutrients, 2017); abstract supports the claim. Citation on the page omits journal and year."
+ },
+ {
+  "page": "597194",
+  "section": "13.6",
+  "kind": "claim",
+  "text": "A soda sweetened with high-fructose corn syrup keeps plaque below pH 5.5 as long as one sweetened with sucrose; sorbitol and erythritol are fermented slowly if at all.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Plausible and consistent with cariology texts; no source on the page."
+ },
+ {
+  "page": "597194",
+  "section": "13.6",
+  "kind": "claim",
+  "text": "Soy formulas and lactose-free products often use sucrose or corn-syrup solids as the carbohydrate.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate in general."
+ },
+ {
+  "page": "597194",
+  "section": "13.6",
+  "kind": "credit",
+  "text": "Whole page written by the author with AI assistance; all figures author's own",
+  "source_given": "Written by Daniel Kwasniewski, Fresno City College, for CHEM 3B, with AI assistance; reviewed by the author. Licensed CC BY 4.0. Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.",
+  "status": "credit complete",
+  "note": "No third-party text or figures found on this page."
+ }
+]

@@ -1,0 +1,658 @@
+{
+ "batch": "v-ch05-1",
+ "results": [
+  {
+   "id": "ch05-a-F001",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the chapter page text (597043): the line under the 5.3 link is the quoted sentence. Searched pages/live/597104.html: 'cyanohydrin' 0 hits, no hydrate section. The sentence is not in 597043.html, so it is the page summary of 597104.",
+   "reason": "Real. The summary promises mechanisms, cyanohydrins and hydrates that Section 5.3 does not teach, and the book has a no-mechanisms rule. No page edit exists for it: the summary (overview) field of page 597104 must be rewritten by hand. The reviewer's suggested wording matches the section.",
+   "audio": false
+  },
+  {
+   "id": "ch05-a-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened 597102.html lines 88 to 100. The question list of Exercise 5.1.1 is a bare <ol> (numbers), the answer list is lower-alpha, and every other question list on the page is lower-alpha. The string <ol> occurs once.",
+   "reason": "Real mismatch between 1, 2, 3 in the question and a, b, c in both answer copies. The edit only adds the list style.",
+   "audio": false
+  },
+  {
+   "id": "ch05-a-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened ketone.jpg: in all three formulas the C, the double bond and the O are green; R and Ar are black.",
+   "reason": "The alt text names the wrong green part. The new wording matches the picture.",
+   "audio": false
+  },
+  {
+   "id": "ch05-a-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened aldehyde.jpg: the C, the =O and the right-hand H with its bond are green; the left-hand H, R and Ar are black.",
+   "reason": "The alt text is incomplete about what is green. The new wording matches the picture.",
+   "audio": false
+  },
+  {
+   "id": "ch05-a-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Slide14.png: the heading 'Ketone' sits over acetone, and formaldehyde and benzaldehyde are in a second row directly under it, far from the 'Aldehydes' heading.",
+   "reason": "The layout really does put two aldehydes under the Ketone heading. The caption note is short, true and needs no redraw. Moving the two structures on the slide stays the author's option. The recording only paraphrases this caption and does not need the layout note.",
+   "audio": false
+  },
+  {
+   "id": "ch05-a-F009",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the three objectives and the Lecture Connection: the page teaches and tests priority naming (Practice 5.1, the priority table) and no objective names it.",
+   "reason": "Real gap, but adding a learning objective is the author's decision. The proposed objective is accurate if he wants it.",
+   "audio": true
+  },
+  {
+   "id": "ch05-a-F010",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Looked up all 17 ids of the Try It set in bank/carbonyls.json, isomers.json and structure.json. All are naming, classifying, isomer or priority questions, all tagged sec 5.1. None is a reaction question.",
+   "reason": "The description promises reactions the set does not have. The new line describes what is in the set.",
+   "audio": false
+  },
+  {
+   "id": "ch05-a-F011",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the caption in 597103.html. Fetched commons.wikimedia.org/wiki/File:Silvering.jpg today: author Krebs Glas Lauscha, licence 'Creative Commons Attribution 3.0 Unported'. The new credit uses the same pattern as the other Commons credits in the book (for example the cassia bark photo on the chapter page).",
+   "reason": "A third-party photo had no licence named. I confirmed CC BY 3.0 at the source. Two notes for the author: the Commons page also asks that a copy of any publication be sent to the glass maker, and the page-bottom line on 5.2 says the source text is 'reproduced unchanged except for one added source citation', which this credit change slightly outdates.",
+   "audio": false
+  },
+  {
+   "id": "ch05-a-F012",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the photo: a worker in green gloves holds a bunch of silvered ornaments on stems over a tank of water; a rack of finished ornaments stands behind. There is no rack in the worker's hands.",
+   "reason": "The old alt text describes the photo wrongly. The new one matches the picture and the caption.",
+   "audio": false
+  },
+  {
+   "id": "ch05-a-F013",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked PubChem solubility records. 2-Hexanone: 1.72 x 10^4 mg/L at 20 C, 1.4 g/100 mL (ICSC), 17.5 mg/mL. Hexanal: 5.64 g/L at 30 C, 6.0 g/L at 20 C. So the pair spans about 0.56 to 1.75 g per 100 mL.",
+   "reason": "'A few grams per liter' fits hexanal but is 3 to 5 times too low for 2-hexanone. The new range is right for both and uses the page's own unit.",
+   "audio": true
+  },
+  {
+   "id": "ch05-a-F015",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the heading order of 5.2 and its Summary. Oxidation has its own heading mid-page, but the section's closing Summary also ends with the oxidation sentence.",
+   "reason": "The pointer is loose, not wrong: the section does end on oxidation in its Summary. Below the bar for a publication fix.",
+   "audio": false
+  },
+  {
+   "id": "ch05-a-F016",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened 597103.html: the alt text and the figcaption of the glutaraldehyde figure are the same sentence. Opened the image: a zigzag of five carbons with a red double-bonded O at each end.",
+   "reason": "A screen reader reads the same sentence twice. The new alt text describes the drawing and the caption still names the compound.",
+   "audio": false
+  },
+  {
+   "id": "ch05-a-F017",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the table header in 597103.html: 'Molar Mass' has no unit. The table is part of the Ball, Hill and Scott text.",
+   "reason": "The unit is missing but the meaning is clear, and the Lecture Connection table on the same page gives g/mol. The page states that the source text is reproduced unchanged, so a cosmetic edit to it is not worth it.",
+   "audio": false
+  },
+  {
+   "id": "ch05-a-F019",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": false,
+   "severity": "Minor",
+   "check": "Opened glucose_ring.svg (rendered). Left: the aldehyde O and H and the C-5 OH are highlighted. Right: only the new OH on C-1 is highlighted; the ring O is plain. The note under the figure explains only the left highlights. The ring and the Fischer chain are drawn correctly.",
+   "reason": "The picture is as described. A reader following the colour could think the C-5 OH becomes the C-1 OH. Fixing it needs a redraw or a change to the note inside the figure, so it is the author's call. I rate it Minor, because the figure also says 'the new OH on C-1'.",
+   "audio": false
+  },
+  {
+   "id": "ch05-a-F021",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Exercise 1 in 597104.html. A six-membered ring with one O has two carbons bonded to the O, so 'the ring carbon next to the ring O' is not one carbon. Checked that the answers still hold with the new wording: (a) hemiacetal from 5-hydroxypentanal, (b) acetal, (c) plain ring ether with an alcohol.",
+   "reason": "The wording is ambiguous in (c), where the second neighbour is left open. 'One of' and 'both' fix it and do not change the answers. The question text exists once; the print key holds only the answer.",
+   "audio": true
+  },
+  {
+   "id": "ch05-a-F022",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Exercise 1: three sentences, no drawings. The box title is 'Exercise 1', while 5.1 uses 'Practice 5.1' and 'Exercise 5.1.1'.",
+   "reason": "True as described. Adding three drawings and renaming the box is new content and needs figures, so it is the author's decision.",
+   "audio": false
+  },
+  {
+   "id": "ch05-a-F023",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Listed the headings of all Chapter 5 section pages. In 5.3 the first body heading is an h3 with only the h2 'Learning Objectives' above it; in 5.1, 5.2, 5.4 and 5.5 the first body headings are h2. The h3 sits in its own top-level section div, so changing the tag does not break nesting.",
+   "reason": "The main text of 5.3 hangs under the objectives box in the heading outline, and a reader who jumps by h2 skips it. The tag change is safe.",
+   "audio": false
+  },
+  {
+   "id": "ch05-a-F024",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the captions in 597104.html: Figures 5.3.1 to 5.3.6 are numbered and the cyclic acetal figure that follows is not. Searched all pages: no other 'Figure 5.3.7' exists. On these pages the main-text figures are numbered and only the small figures inside examples and answers are not.",
+   "reason": "A main-text figure missed its number. 5.3.7 is the next free number and nothing refers to it yet.",
+   "audio": false
+  },
+  {
+   "id": "ch05-a-F026",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the link text in 597104.html. Every other chapter label in both video lists starts with a capital.",
+   "reason": "A capital letter typo in a link label. The edit only fixes that. Whether to reword the '1st Step ... Heterocyclic Ring' label is left to the author.",
+   "audio": false
+  },
+  {
+   "id": "ch05-b-F001",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the 'Keep the two notations apart' paragraph and the 3-pentenal figure alt text in 597105, and the Professor Tip lower on the page. Atom count of the figure balances (C5H8O + 2 H2 = C5H12O).",
+   "reason": "Real tension. The page says H2 with a metal is for C=C and [H] is for C=O, and the next sentence shows H2/Ni reducing both. The chemistry is not false, but students need to know what to write on an exam. Keeping, qualifying or removing the example changes what is taught, so the author decides.",
+   "audio": false
+  },
+  {
+   "id": "ch05-b-F002",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": false,
+   "severity": "Moderate",
+   "check": "Opened Slide15.png. The five practice structures carry no names: CH3C(=O)CH2CH3, CH3C(=O)H, CH3CH2C(=O)CH2CH3, CH3C(=O)CH2C(=O)H and CH3-C(=O)-S-CoA. The alt text adds 'butanone', 'ethanal', 'an aldehyde on C1 (3-oxobutanal)' and 'a thioester', and the caption asks which give a mirror. Checked each formula in the new text against the picture.",
+   "reason": "The alt text tells a screen-reader user which structures are aldehydes, which is the answer. The new text gives the five formulas as drawn and nothing more. I rate it Moderate, not Major: it is a practice set, and a formula such as CH3CHO shows the group anyway.",
+   "audio": false
+  },
+  {
+   "id": "ch05-b-F003",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted the source notes in 597105.html: two (Allen, Lamb and Westerblad; DailyMed disulfiram). The glucose-meter, ALDH2, Clinitest, fomepizole and breath-tester statements have none. I did not check each clinical statement against a source.",
+   "reason": "The statements read as standard and I found nothing wrong, but choosing and adding sources is the author's job. The glucose-meter sentence is the one most worth a source.",
+   "audio": false
+  },
+  {
+   "id": "ch05-b-F004",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Opened the figure: skeletal propanal, [H] over the arrow, skeletal 1-propanol, with name labels. The caption directly under it already says 'propanal to 1-propanol, with [H] over the arrow'.",
+   "reason": "The alt text is short but correct, and the caption carries the rest. A longer alt would mostly repeat the caption. Below the bar.",
+   "audio": false
+  },
+  {
+   "id": "ch05-b-F005",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Opened the figure: skeletal propanone, [H] over the arrow, skeletal 2-propanol, with name labels. The caption under it already names both compounds and the [H].",
+   "reason": "Same as b-F004: correct alt text plus a full caption. Below the bar.",
+   "audio": false
+  },
+  {
+   "id": "ch05-b-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the Benedict picture. Left to right: light blue 0%, blue-green 0-0.5%, green 0.6-1.0%, yellow-green 1.1-1.5%, yellow 1.6-2.5%, orange 2.6-3.5%, red 3.6-4.0%, brown >4.0%. The old alt text lists green second and 'red-orange' sixth, so six of the eight colours are one tube off.",
+   "reason": "The alt text gives the wrong colour for most tubes. The new list matches the picture and adds the printed ranges.",
+   "audio": false
+  },
+  {
+   "id": "ch05-b-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched every page and bank file for 'carbinol': the only hit is this sentence.",
+   "reason": "An undefined term used once. The replacement uses the words the section already uses for the same carbon.",
+   "audio": false
+  },
+  {
+   "id": "ch05-b-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Listed the headings of 597105.html. Under the h2 'Oxidation of alcohols and aldehydes' the three sibling boxes have h3, h4 and h5 legends. Each legend sits in its own section.box-note, so the tag change does not affect nesting.",
+   "reason": "Three sibling boxes should share one heading level. Making this one h3 matches the first box.",
+   "audio": false
+  },
+  {
+   "id": "ch05-b-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as b-F008: the thiol box legend is an h5 two levels below its real parent. The MathJax in the heading text is unchanged by the edit.",
+   "reason": "Same fix as b-F008 for the third box.",
+   "audio": false
+  },
+  {
+   "id": "ch05-b-F010",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the heading in 597105.html. Searched all pages for links to its anchor: none outside the page itself.",
+   "reason": "Grammar slip in a heading ('reducing sugar', missing 'the'). The edit changes only the visible words and no link depends on the old anchor.",
+   "audio": false
+  },
+  {
+   "id": "ch05-b-F012",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the box in 5.4 and the trans fat passage in Section 3.2 (597079), which says partially hydrogenated oils were removed from the U.S. food supply and cites the FDA. The 5.4 figure alt text and the 5.4 recording already mention cis to trans; the box text does not.",
+   "reason": "The box is chemically right but reads as current practice. The proposed sentence is accurate and agrees with 3.2, but it adds content to the section, so the author should decide whether 5.4 repeats that point.",
+   "audio": true
+  },
+  {
+   "id": "ch05-b-F013",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the paragraph. With alcohol dehydrogenase blocked, methanol does leave the body unchanged through the lungs and kidneys; the sentence does not say this is fast. I did not look up a current toxicology source.",
+   "reason": "The sentence is correct at this level. The fix adds a new clinical claim (dialysis) with no source. Not a publication fix.",
+   "audio": false
+  },
+  {
+   "id": "ch05-b-F015",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the order of the Lecture Connection in 597106: the subsection that uses Fischer projections W to Z and assigns D and L comes before 'Reading a Fischer projection: D and L'.",
+   "reason": "Real ordering problem. The fix adds two sentences of teaching (or moves a subsection), which is the author's choice. The proposed sentences are correct.",
+   "audio": true
+  },
+  {
+   "id": "ch05-b-F016",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Worked it on the page's own Figure 5.5.6: swapping H and OH on C2 of W gives Y, which the page calls a diastereomer of W, not its mirror image. So the sentence is true only when the molecule has one chiral carbon.",
+   "reason": "The sentence is false for the sugars this chapter leads to and contradicts the page two subsections later. The new wording is true in every case.",
+   "audio": true
+  },
+  {
+   "id": "ch05-b-F017",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence, Figure 5.5.1 and the Diastereomers box on the same page. The figure and the box keep cis-trans isomers as their own category 'in this course'; this sentence, placed right after the cis/trans example, gives only two categories.",
+   "reason": "The page contradicts itself here. The new sentence matches Figure 5.5.1 and keeps the page's MathJax figure reference.",
+   "audio": false
+  },
+  {
+   "id": "ch05-b-F018",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence in the Chirality box.",
+   "reason": "Awkward but correct and understandable. A style change only.",
+   "audio": false
+  },
+  {
+   "id": "ch05-b-F019",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence and the table below it. The sentence says C3 of citric acid 'can also qualify' and then 'Count them'; the table gives citric acid 0 chiral carbons.",
+   "reason": "Read literally, the sentence counts a carbon the table says is not chiral. The new wording says the carbon must be checked and points to the table.",
+   "audio": false
+  },
+  {
+   "id": "ch05-b-F021",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the alt text and the visible label in 597106.html: the alt says 'ethyl methyl ether' and 'propanol', the label and the text say methoxyethane and propan-1-ol. Both names are the same compound, CH3CH2OCH3.",
+   "reason": "A screen-reader user hears a different name from the one printed beside the figure. The new alt text leads with the page's name.",
+   "audio": false
+  },
+  {
+   "id": "ch05-c-F001",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched 597107.html for 'iodoform': 0 hits. Problems 5.7, 5.36 and 5.55 on the 5.7 page test it. Section 5.4 teaches it only in the lab box, for 'a methyl ketone'.",
+   "reason": "Real gap between the Guide and the problems. Adding the test to the summary (or dropping the problems) changes what the Guide teaches, so the author decides. If he adds the sentence, 'any compound that has a CH3-C=O group' is too wide (acetic acid and esters do not react); 'methyl ketones and ethanal' is safer.",
+   "audio": false
+  },
+  {
+   "id": "ch05-c-F002",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Compared the Guide's video list with the section pages. The missing video is the one in the 'More Videos' box of 5.4. Checked Chapter 1: its Guide also leaves out most of the 'More Videos' extras of its sections.",
+   "reason": "The list covers the main lesson videos and does not claim to be complete. Leaving out a background video matches what other Chapter Guides do. Adding it is optional.",
+   "audio": false
+  },
+  {
+   "id": "ch05-c-F003",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": false,
+   "severity": "Minor",
+   "check": "Opened the picture: CH3-C(=O)-CH2-CH(OH)-CH3, drawn left to right. The alt text gives 'C=O on the second carbon and OH on the fourth', which are the two numbers in the answer, 4-hydroxy-2-pentanone. Checked the condensed formula in the new alt against the drawing.",
+   "reason": "The alt text hands over the numbering that the example is about. The condensed formula gives a screen-reader user the same information a sighted student has, without the numbers. I rate it Minor: it is a worked example with the solution right below.",
+   "audio": false
+  },
+  {
+   "id": "ch05-c-F004",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the picture: CH3-C(=O)-CH2-CH=O, drawn left to right with the CHO at the right. The alt text gives 'a C=O on the third carbon', the number in the answer 3-oxobutanal.",
+   "reason": "Real, same kind of leak as c-F003. I changed the formula to CH3COCH2CHO so it reads in the same direction as the drawing and is easier to hear than OHCCH2COCH3.",
+   "new": [
+    "alt=\"Skeletal structure of compound (b), CH3COCH2CHO: a four-carbon chain with a CHO at one end and a second C=O inside the chain.\""
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch05-c-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 5.5 (597106): the mirror image of natural menthol 'cools only about a quarter as strongly', with a source. The Guide says only one hand cools.",
+   "reason": "The Guide contradicts the section it cites. The new wording agrees with 5.5.",
+   "audio": false
+  },
+  {
+   "id": "ch05-c-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Web search today: hospital lab notices (2013, 2019) say the maker no longer sells Clinitest, and the NHS medicines list marks it discontinued. Inside the book, Section 8.x (597138) calls Clinitest 'an older test' in the past tense, and Case Question 5.2 on this page says 'the old urine tablets'.",
+   "reason": "The present tense disagrees with the rest of the book and with current practice. The past tense is safe. Note: the Nursing box in Section 5.4 still says the tablets 'detect any reducing sugar' in the present tense; the author may want the same small change there.",
+   "audio": false
+  },
+  {
+   "id": "ch05-c-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read summary paragraph 7 and Section 5.3, which says '(counting the carbonyl carbon as C1)'. Checked the ketone case: fructose has its C=O on C2 and closes from the OH on C5 or C6, so 'C4 or C5' is only right when counting starts at the C=O carbon.",
+   "reason": "Without the qualifier the rule is wrong for ketones. The added words are the section's own.",
+   "audio": false
+  },
+  {
+   "id": "ch05-c-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the caption and Section 5.3: a sugar ring closes in one hemiacetal-forming step.",
+   "reason": "'The first step' implies later steps in ring formation that do not exist. The new words are accurate.",
+   "audio": false
+  },
+  {
+   "id": "ch05-c-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the raw HTML: '<strong>Oxidation</strong>: Oxidation of an aldehyde: the H ...'. The third label under the same figure is '<strong>Hemiacetal formation (addition):</strong>', so the new form matches it.",
+   "reason": "A doubled label. The edit removes the repeat and keeps the tags balanced.",
+   "audio": false
+  },
+  {
+   "id": "ch05-c-F010",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the raw HTML: '<strong>Reduction:</strong> Reduction of a carbonyl: [H] ...'.",
+   "reason": "A doubled label, same fix as c-F009.",
+   "audio": false
+  },
+  {
+   "id": "ch05-c-F011",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Atom count: CH3CH(OH)OCH3 (C3H8O2) = CH3CHO (C2H4O) + CH3OH (CH4O), no water on either side. Summary paragraph 6 on the same page says 'with no water needed'. The table row is titled 'Hydrolysis of an acetal or hemiacetal' and opens with H2O.",
+   "reason": "Under a 'hydrolysis' title a student is likely to write water as a reactant for the hemiacetal. The short note agrees with the page's own paragraph 6.",
+   "audio": false
+  },
+  {
+   "id": "ch05-c-F013",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Found the same sentence on six Chapter Guides (597074, 597086, 597100, 597107, 597119, 597132). The reviewer brief says credit lines use 'Daniel Kwasniewski'.",
+   "reason": "This is the author's own credit and the same line is on six pages. He should decide once whether the engine credit names him or the ItsDrDan account, and then change all six together.",
+   "audio": false
+  },
+  {
+   "id": "ch05-c-F016",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the Chapter 5 concept map: the five boxes in the bottom row and the centre box are filled purple; the five middle boxes are white.",
+   "reason": "The instruction picks out boxes by colour alone. The new wording adds position and is right for this map. The same sentence is on all 15 Chapter Guides, so each map's layout should be checked before the wording is reused.",
+   "audio": false
+  },
+  {
+   "id": "ch05-c-F017",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the Key Terms table order: by section 5.1, 5.3, 5.4, 5.5, and A to Z inside each section.",
+   "reason": "The terms do follow the order of the sections that teach them. The A to Z order inside a section does not make the sentence wrong. The same sentence is on every Chapter Guide.",
+   "audio": false
+  },
+  {
+   "id": "ch05-c-F018",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the chemistry: for an amino acid D or L is read from the NH2 on the alpha carbon. Threonine and isoleucine have a second chiral carbon farther from the carboxyl group, so 'the chiral carbon farthest from the carbonyl' points to the wrong carbon for them. The Glossary (488232) has the same sentence, and finding back-a-F004 in batch v-back-1 fixes it there.",
+   "reason": "Real. The fix is correct. I changed only the spelling to 'alpha-carbon' with a hyphen (28 uses in the book against 9 without) so the Key Terms line and the Glossary fix read the same. Apply the two together.",
+   "new": [
+    "the &ndash;OH on the chiral carbon farthest from the carbonyl (for an amino acid, the &ndash;NH<sub>2</sub> on the &alpha;-carbon) points right in D and left in L."
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch05-c-F019",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the problem figure: the picture labels the two carbons only C2 and C3. The alt text says 'a chiral carbon' twice, and part (a) asks how many chiral carbons there are (answer: two). Checked the new alt against the picture: C2 has HO left and H right, C3 has H left and OH right.",
+   "reason": "The alt text gives a screen-reader user the answer to part (a). The new text uses the labels that are in the picture and hides nothing a sighted student sees.",
+   "audio": false
+  },
+  {
+   "id": "ch05-c-F020",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Problem 5.55 and its answer, the 5.4 lab box and Problem 5.7. The book teaches the iodoform test only for 'a methyl ketone'. With that rule both butanal and ethanal fit all three observations. The key (B) is chemically right, because ethanal does give iodoform.",
+   "reason": "Real: one wrong choice cannot be ruled out with what the book teaches. The author should choose between teaching 'methyl ketones and ethanal' in 5.4, adding a hint to the question, or swapping choice C. The proposed hint, 'any compound with a CH3-C=O group', is too wide (acetic acid and esters do not react).",
+   "audio": false
+  },
+  {
+   "id": "ch05-c-F021",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read Problem 5.22 and both answer copies. The answer already lists 1-phenylethanone and methyl phenyl ketone beside acetophenone.",
+   "reason": "The answer is correct and already gives the two names a student can build. Which name comes first, and whether acetophenone is 'a name you do not need to know', is a preference about what is tested, not an error.",
+   "audio": false
+  },
+  {
+   "id": "ch05-c-F022",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Same check as c-F021, for the print answer key copy.",
+   "reason": "Same as c-F021.",
+   "audio": false
+  },
+  {
+   "id": "ch05-c-F023",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked PubChem solubility records. 2-Pentanone: 43 g/L at 25 C, 4 g/100 mL at 20 C, one entry of 6%. 2-Pentanol: 44.6 g/L at 25 C, and one outlier of 16.6 g/100 mL. So the two are equal within the spread, and the matched 25 C values slightly favour the alcohol, as the answer says.",
+   "reason": "The answer is not clearly wrong, but 'slightly more soluble because the OH donates and accepts' rests on a difference smaller than the spread in the data, and the same argument fails for butanone against the butanols. The question asks 'which is more soluble', so softening the answer changes the item. The author should decide. The reviewer's wording is accurate if he wants it.",
+   "audio": false
+  },
+  {
+   "id": "ch05-c-F024",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as c-F023, for the print answer key copy.",
+   "reason": "Same as c-F023. The two copies must change together or not at all.",
+   "audio": false
+  },
+  {
+   "id": "ch05-c-F025",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Web search today confirms Clinitest tablets are discontinued (lab notices 2013 and 2019; NHS list). A replacement tablet is still sold for non-clinical use. The chemistry in the problem and its answer is correct.",
+   "reason": "The scenario is dated, but rewriting a clinical case in a problem is the author's call. I could not confirm 'no longer sold' for every copper tablet, only for Clinitest.",
+   "audio": false
+  },
+  {
+   "id": "ch05-c-F026",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked PubChem solubility records. 1-Butanol: 63 to 68 g/L at 25 C, 7.7 g/100 mL at 20 C. Butanal: 71 g/L at 25 C, 7 g/100 mL (ICSC). The order in the answer agrees with the ICSC pair (7.7 against 7) and is reversed in the 25 C values.",
+   "reason": "The printed order is supported by one data set and not by another, so it is fragile rather than wrong. Turning a ranking into a tie changes the answer to a 'rank these' question. The author should decide. The reviewer's wording is accurate if he wants it.",
+   "audio": false
+  },
+  {
+   "id": "ch05-c-F027",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as c-F026, for the print answer key copy.",
+   "reason": "Same as c-F026. The two copies must change together or not at all.",
+   "audio": false
+  },
+  {
+   "id": "ch05-c-F028",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the general claim with a counter-example: the mirror image of the meso-tartaric acid Fischer projection becomes the original after a half turn in the page, so mirror-image projections are not always different molecules. For P and Q the ends differ (CHO and CH3), so a half turn cannot make them match and they are enantiomers.",
+   "reason": "The sentence states a rule that is false in general. The new ending says the same thing about this pair only, and the answer (enantiomers, P is L, Q is D) is unchanged. The print key copy is covered by c-F029.",
+   "audio": false
+  },
+  {
+   "id": "ch05-c-F029",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as c-F028, for the print answer key copy.",
+   "reason": "Same fix as c-F028 so the two copies stay the same.",
+   "audio": false
+  },
+  {
+   "id": "ch05-c-F030",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "CH3CH(OCH2CH3)2 is 1,1-diethoxyethane, so the carbon with the two OR groups is C1 by its name, not C2. Problem 5.38 on the same page calls the same kind of carbon 'the CH carbon'.",
+   "reason": "'C2' is wrong by the compound's own numbering. 'CH carbon' is clear and matches Problem 5.38. The print key copy is covered by c-F031.",
+   "audio": false
+  },
+  {
+   "id": "ch05-c-F031",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as c-F030, for the print answer key copy.",
+   "reason": "Same fix as c-F030 so the two copies stay the same.",
+   "audio": false
+  },
+  {
+   "id": "ch05-c-F032",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Problem 5.10: the four choices are condensed formulas (C6H5CHO, HCHO, CH3CHO, CH3COCH3), not types of structure.",
+   "reason": "The stem names the wrong thing to match. A two-word fix; the answer is unchanged.",
+   "audio": false
+  },
+  {
+   "id": "ch05-c-F033",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read Problem 5.64 and its answer part by part. The answer does say where each group sits (the chain ends in CHO, the CO between two carbons, an O between two carbons, a 2-degree alcohol) and adds each name in parentheses.",
+   "reason": "The answer does cover position, loosely. Changing the stem to 'name it' changes what the problem asks. Not a clear error.",
+   "audio": false
+  },
+  {
+   "id": "ch05-c-F034",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the stem in 597108.html: 'Tollens test' without the apostrophe. The page writes Tollens&rsquo; test 8 other times.",
+   "reason": "A typo. The edit adds the apostrophe with the entity the page already uses.",
+   "audio": false
+  },
+  {
+   "id": "ch05-c-F035",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the stem: 'a sign of uncontrolled diabetes'.",
+   "reason": "'A sign of' does not claim it is the only cause. The wording is already correct. A style change only.",
+   "audio": false
+  },
+  {
+   "id": "ch05-c-F036",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the table markup: a simple table with one header row of th cells inside thead and a caption. Counted scope attributes: none in any Chapter 5 section or problem page, two in the Chapter Guide.",
+   "reason": "A simple table with th cells in thead is already read correctly by screen readers. Adding scope to this one table would not match the other section tables. If wanted, it should be done for the whole book in one pass.",
+   "audio": false
+  },
+  {
+   "id": "ch05-c-F038",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the game source in the local clone of organicreactions (index.html): the menu option is 'Alcohols, aldehydes &amp; ketones', and the set map puts oxAldAcid, reduction, hemiacetal and acetal in that set. I did not load the live game page.",
+   "reason": "Real: the game has no set called 'Alcohol set', and aldehyde oxidation was left out. I only changed 'choose' to 'Choose', because every other 'For this chapter' line starts with a capital. The sister pages for Chapters 3, 4, 6 and 7 use the same short set names.",
+   "new": [
+    "Choose the set &ldquo;Alcohols, aldehydes &amp; ketones&rdquo;: aldehyde oxidation, reduction, and hemiacetal/acetal formation."
+   ],
+   "audio": false
+  }
+ ],
+ "new_findings": [],
+ "not_checked": []
+}

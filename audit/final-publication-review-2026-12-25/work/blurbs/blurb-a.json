@@ -1,0 +1,492 @@
+{
+ "name": "blurb-a",
+ "entries": [
+  {
+   "page": "597054",
+   "title": "1.1: Covalent Bonds",
+   "current_blurb": "This page explains covalent bonding and the octet rule, highlighting the difference between covalent and ionic bonds. It uses examples like H₂ and F₂ to demonstrate electron sharing for stable valence shells and includes Lewis diagrams for visual aid. The text also addresses exceptions to the octet rule, particularly regarding hydrogen and transition elements, using examples like OF₂ and NCl₃ to illustrate bond counting and octet conformity.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "How atoms share electrons to form covalent bonds, and how the octet rule predicts the number of bonds: carbon 4, nitrogen 3, oxygen 2, hydrogen and halogens 1. Also how bonds and lone pairs show which atom carries a charge."
+  },
+  {
+   "page": "597055",
+   "title": "1.2: Covalent Compounds: Formulas and Names",
+   "current_blurb": "This page explains the differences between covalent and ionic compounds, detailing bond formation, polyatomic ion structure, and characteristics like melting points and conductivity. It also discusses naming conventions for simple covalent compounds, highlighting specific examples such as water, ammonia, and methane, while noting the distinct nomenclature system for organic compounds. The content emphasizes the relationship between a compound's name and its chemical formula.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "How to tell covalent compounds from ionic compounds, and how to write the formula or the name of a simple covalent compound using number prefixes. Also compares the properties of molecular and ionic compounds."
+  },
+  {
+   "page": "597056",
+   "title": "1.3: Drawing Lewis Structures",
+   "current_blurb": "This page details the process for creating Lewis structures and recognizing molecules with multiple covalent bonds. It offers a step-by-step guide that includes calculating valence electrons, atom arrangement, and electron distribution to satisfy the octet rule. Examples like OF₂, HCN, and CO₂ demonstrate these principles.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "The steps for drawing Lewis structures: count the valence electrons first, then place bonds and lone pairs to complete octets. Covers double and triple bonds and a quick formal charge check."
+  },
+  {
+   "page": "597057",
+   "title": "1.4: Characteristics of Covalent Bonds",
+   "current_blurb": "This page covers covalent bond characteristics, emphasizing bond length, polarity, and electronegativity. It explains how bond lengths vary with bond type and strength, decreasing with increased strength. Electronegativity measures an atom's electron attraction, classifying bonds as nonpolar, polar, or ionic based on differences in electronegativity (EN). The overall molecular polarity results from bond polarity and geometry, impacting properties like boiling points.",
+   "verdict": "partly wrong",
+   "problems": [
+    "Minor: \"It explains how bond lengths vary with bond type and strength, decreasing with increased strength.\" The page never ties bond length to bond strength. It says that as the number of covalent bonds between two atoms increases (single, double, triple), the bond length decreases."
+   ],
+   "proposed": "How bond length changes from single to double to triple bonds, and how electronegativity differences make a bond nonpolar, polar or ionic. Lists the bonds treated as polar in this course."
+  },
+  {
+   "page": "597058",
+   "title": "1.5: Characteristics of Molecules",
+   "current_blurb": "This page explains molecular mass, shape, and polarity of covalent molecules, emphasizing molecular mass calculation and VSEPR theory for determining molecular geometry. It highlights that a molecule is polar if polar bonds do not cancel, using water as an example of polarity due to its bent shape, in contrast to nonpolar CO₂ and BF₃.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "How to find molecular mass, predict the shape and bond angles around an atom with VSEPR theory, and decide whether a molecule is polar. Also compares the properties of ionic and molecular compounds."
+  },
+  {
+   "page": "597059",
+   "title": "1.6: Introduction to Organic Chemistry",
+   "current_blurb": "This page covers organic chemistry, emphasizing carbon compounds and their bonding properties, including hydrocarbons and functional groups like hydroxyl and carboxyl. It explains how these factors affect molecule reactivity and health. Additionally, it addresses the role of forensic chemists, who analyze materials and testify in court, requiring effective communication and a solid chemistry foundation.",
+   "verdict": "partly wrong",
+   "problems": [
+    "Outdated: \"Additionally, it addresses the role of forensic chemists, who analyze materials and testify in court, requiring effective communication and a solid chemistry foundation.\" The page has no forensic chemist text. Its career box is \"Career Focus: Clinical Laboratory Scientist\".",
+    "Unsupported: \"It explains how these factors affect molecule reactivity and health.\" The page says a functional group gives a molecule its characteristic reactions and has a health box on saturated and unsaturated fats, but it does not link bonding to health in general."
+   ],
+   "proposed": "What organic chemistry is and why carbon forms so many compounds. Introduces alkanes, alkenes, alkynes, alcohols and carboxylic acids, then the full table of functional groups to recognize in drugs and biological molecules."
+  },
+  {
+   "page": "597060",
+   "title": "1.7: Representing Organic Compounds",
+   "current_blurb": "Organic molecules contain chains and rings of carbons with single, double, or triple bonds connecting the carbons. As described in this chapter, the organic molecules are represented in multiple ways, including Lewis, condensed, and skeletal formulae.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "How to read and draw molecular, Lewis, condensed and skeletal (line) formulas of organic compounds. In a line structure, every corner and line end is a carbon, and the hydrogens on carbon are not drawn."
+  },
+  {
+   "page": "597061",
+   "title": "1.8: Intermolecular Interactions",
+   "current_blurb": "This page explores phases of matter (solid, liquid, gas) and their dependence on temperature and pressure, highlighting the influence of intermolecular forces on melting and boiling points. It discusses polar and nonpolar molecules, with hydrogen bonding as a significant factor in boiling points, especially in substances like water. The page also details DNA's double-helix structure, emphasizing hydrogen bonds' role in replication.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "The three intermolecular forces: dispersion forces, dipole-dipole forces and hydrogen bonding. Shows how they set melting points, boiling points and solubility in water, and how hydrogen bonds hold the two strands of DNA together."
+  },
+  {
+   "page": "597062",
+   "title": "1.9: Chapter Guide - Bonding Review - Lewis Structures and Intermolecular Forces",
+   "current_blurb": "Study guide for Chapter 1: objectives, key ideas, worked examples, clinical connections for nursing and dental hygiene, video lessons and Try It practice.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Study guide for Chapter 1: learning objectives, chapter summary, concept map, video lessons, key terms, worked examples, common mistakes, nursing and dental hygiene connections, Rosa's story and practice."
+  },
+  {
+   "page": "597063",
+   "title": "1.10: Practice Problems",
+   "current_blurb": "",
+   "verdict": "empty",
+   "problems": [],
+   "proposed": "Ungraded practice problems for Chapter 1, with answers: Lewis structures and charges, shapes and polarity, intermolecular forces, functional groups and clinical questions. The graded homework for the chapter is in ADAPT."
+  },
+  {
+   "page": "597232",
+   "title": "1.11: Practice Games",
+   "current_blurb": "[div.showprint answer-key] ## Answers",
+   "verdict": "wrong",
+   "problems": [
+    "\"[div.showprint answer-key] ## Answers\" is leftover page markup, not a description. It says nothing about the games on the page."
+   ],
+   "proposed": "Free practice games for Chapter 1: Lewis Structure Studio, Organic Origins, Functional Group Flashcards, Sticky Molecules and Final Boss. Also three review games and quick check question sets from the chapter."
+  },
+  {
+   "page": "597065",
+   "title": "2.1: Organic versus Inorganic Compounds",
+   "current_blurb": "This page distinguishes between organic and inorganic compounds, detailing their historical development. Organic compounds are carbon-based and initially linked to living organisms, while inorganic compounds include other elements. It mentions Friedrich Wöhler's synthesis of urea, which challenged the idea of a unique \"vital force.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "How chemists came to define organic compounds as compounds of carbon, starting with Wöhler's synthesis of urea. Compares typical organic and inorganic properties, which are better read as molecular versus ionic."
+  },
+  {
+   "page": "597066",
+   "title": "2.2: Structures and Names of Alkanes",
+   "current_blurb": "This page defines alkanes as simple organic compounds made exclusively of carbon and hydrogen with single bonds. It describes their saturated characteristics and presents methane, ethane, and propane as examples. The text explains the homologous series principle, where each compound varies by a CH₂ unit, and mentions the general formula for alkanes (CₙH₂ₙ₊₂), which aids in organizing organic chemistry and predicting properties of related compounds.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Alkanes are saturated hydrocarbons with only single bonds. Covers the homologous series that starts with methane, the parent names for one to ten carbons, and the general formulas for open chains and for rings."
+  },
+  {
+   "page": "597067",
+   "title": "2.3: Branched-Chain Alkanes",
+   "current_blurb": "This page discusses the structure of alkanes, focusing on butane (C₄H₁₀) and its branched isomer isobutane, illustrating isomerism. It explains that lower alkanes like methane, ethane, and propane lack isomers due to simpler structures. The text also presents pentane and its isomers, isopentane and neopentane, emphasizing their unique properties despite having the same molecular formula. Straight-chain alkanes are noted, with butane referred to as n-butane, though the prefix is often omitted.",
+   "verdict": "partly wrong",
+   "problems": [
+    "Minor: \"with butane referred to as n-butane, though the prefix is often omitted.\" The page does not say the prefix is often omitted. It says either form is accepted, but the n- is not part of the IUPAC name."
+   ],
+   "proposed": "How four or more carbons can form branched chains, giving isomers such as butane and 2-methylpropane. Tells skeletal isomers from positional isomers, and isomers from conformations of the same molecule."
+  },
+  {
+   "page": "597068",
+   "title": "2.4: Condensed Structural and Line-Angle Formulas",
+   "current_blurb": "This page describes three types of chemical formulas for organic compounds: molecular formulas indicate atom types and numbers; structural formulas show atom arrangement and bonding; and condensed formulas simplify this by aligning hydrogen with carbon atoms. Line-angle formulas further condense the representation by suggesting carbon at line ends and corners, with hydrogen atoms implicitly included to fulfill carbon's bonding needs.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "How to write and read condensed structural formulas and line-angle formulas for alkanes, including the hydrogens that are not drawn. Also how to classify each carbon as primary, secondary, tertiary or quaternary."
+  },
+  {
+   "page": "597069",
+   "title": "2.5: IUPAC Nomenclature",
+   "current_blurb": "This page explains the IUPAC naming system for alkanes, detailing key concepts like the longest continuous chain (LCC) principle, alkyl group nomenclature, and numbering rules for substituents. It highlights the complexities of naming isomers as carbon count increases and offers simplified rules and examples for practical application, aiming to ensure that each unique compound is assigned a distinct name.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "The IUPAC recipe for naming alkanes: find the longest chain, number it, then name, locate and alphabetize the branches. Includes common alkyl groups such as isopropyl and tert-butyl, and drawing a structure from its name."
+  },
+  {
+   "page": "597070",
+   "title": "2.6: Physical Properties of Alkanes",
+   "current_blurb": "This page covers the physical properties of alkanes, emphasizing their nonpolarity, low density, and boiling point trends with molar mass. It notes their insolubility in water and effectiveness as solvents for low-polarity substances. The significance of alkanes extends to petroleum products, lipid studies, and cell membranes, along with safety concerns regarding fire hazards related to gas leaks.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Why alkanes are nonpolar, do not dissolve in water and are less dense than water. Shows how boiling point rises with chain length and falls with branching, and why leaked propane or butane gas is a fire hazard."
+  },
+  {
+   "page": "597071",
+   "title": "2.7: Chemical Properties of Alkanes",
+   "current_blurb": "This page discusses alkanes, nonpolar hydrocarbons known for their low reactivity and classified as paraffins. They primarily undergo two reactions: combustion, which produces carbon dioxide, water, and heat (with incomplete combustion potentially generating carbon monoxide), and halogenation, where they react with chlorine or bromine in the presence of ultraviolet light or heat, resulting in halogenated compounds.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Alkanes undergo few reactions. Covers the two important ones, combustion and halogenation, the danger of carbon monoxide from incomplete combustion, and the three reaction types: addition, elimination and substitution."
+  },
+  {
+   "page": "597072",
+   "title": "2.8: Halogenated Hydrocarbons",
+   "current_blurb": "This page discusses halogenated hydrocarbons, formed through halogen-alkane reactions, and their naming conventions. It lists examples and uses, emphasizing health risks associated with chlorinated hydrocarbons, particularly toxicity and cancer concerns. The text also addresses the effects of chlorofluorocarbons on the ozone layer and highlights the transition to safer alternatives.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "How to name halogenated hydrocarbons (haloalkanes) and how a halogen changes the properties of an alkane. Covers their uses and health risks, anesthetics such as halothane, and how chlorofluorocarbons destroy ozone."
+  },
+  {
+   "page": "597073",
+   "title": "2.9: Cycloalkanes",
+   "current_blurb": "This page explains cycloalkanes, cyclic hydrocarbons made of carbon rings, starting with cyclopropane (C₃H₆), formerly used as an anesthetic but now avoided due to explosiveness. Cycloalkanes are named with \"cyclo-\" as a prefix, and share properties with noncyclic alkanes; cyclopentane and cyclohexane are notably stable. Cyclopropane exhibits strain in its ring structure due to small bond angles.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "How to name and draw cycloalkanes, rings of carbon atoms with only single bonds. Explains why the cyclopropane ring is strained and why rings of four or more carbons are not flat."
+  },
+  {
+   "page": "597074",
+   "title": "2.10: Chapter Guide - Alkanes and Cycloalkanes",
+   "current_blurb": "Study guide for Chapter 2: objectives, key ideas, worked examples, clinical connections for nursing and dental hygiene, video lessons and Try It practice.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Study guide for Chapter 2: learning objectives, chapter summary, concept map, reactions at a glance, video lessons, key terms, worked examples, common mistakes, nursing and dental hygiene connections, Rosa's story and practice."
+  },
+  {
+   "page": "597075",
+   "title": "2.11: Practice Problems",
+   "current_blurb": "",
+   "verdict": "empty",
+   "problems": [],
+   "proposed": "Ungraded practice problems for Chapter 2, with answers: naming and drawing alkanes and haloalkanes, formulas and isomers, combustion and halogenation, clinical questions, and a cumulative review of Chapters 1 and 2."
+  },
+  {
+   "page": "597231",
+   "title": "2.12: Practice Games",
+   "current_blurb": "[div.showprint answer-key] ## Answers",
+   "verdict": "wrong",
+   "problems": [
+    "\"[div.showprint answer-key] ## Answers\" is leftover page markup, not a description. It says nothing about the games on the page."
+   ],
+   "proposed": "Free practice games for Chapter 2: Organic Origins, Functional Group Flashcards and Bond Voyage! Also the review games Carbon Cosmos! and Trail Mixture!, and quick check question sets from the chapter."
+  },
+  {
+   "page": "597078",
+   "title": "3.1: Alkenes: Structures and Names",
+   "current_blurb": "This page covers alkenes, unsaturated hydrocarbons with carbon-to-carbon double bonds. It explains IUPAC naming conventions, emphasizing the longest carbon chain and the lowest numbering for double bonds. Notable alkenes such as ethene and propene are discussed, along with their industrial importance. Additionally, cycloalkenes are introduced, and examples are provided for naming and structure representation of various alkenes.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "How to name alkenes, hydrocarbons with a carbon-to-carbon double bond: pick the longest chain that contains the double bond, give the double bond the lowest number and end the name in -ene. Also covers cycloalkenes."
+  },
+  {
+   "page": "597079",
+   "title": "3.2: Cis-Trans Isomers (Geometric Isomers)",
+   "current_blurb": "This page explains cis-trans isomerism in alkenes, which arises from restricted rotation around carbon-carbon double bonds and depends on the positions of substituents. It covers how to identify and classify these isomers, providing examples like 1,2-dichloroethene and 2-butene, while noting that not all alkenes exhibit this property.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Why a double bond cannot rotate, and how that gives cis and trans isomers. Shows how to tell whether an alkene can have cis and trans isomers, and how to name and draw them."
+  },
+  {
+   "page": "597080",
+   "title": "3.3: Physical Properties of Alkenes",
+   "current_blurb": "This page discusses the physical properties of alkenes, including their boiling points, solubility, and role in nature. It highlights ethylene's significance in fruit ripening and notes that artificial ripening can alter taste.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Alkenes have physical properties much like alkanes: they are nonpolar, do not dissolve in water, and boil at higher temperatures as they get larger. Also describes alkenes in nature, such as ethylene, which ripens fruit."
+  },
+  {
+   "page": "597081",
+   "title": "3.4: Chemical Properties of Alkenes",
+   "current_blurb": "This page discusses the significance of alkenes in addition reactions, highlighting how their double bonds facilitate the attachment of new atoms or groups. Key reactions include hydrogenation, halogenation, and hydration, leading to products like alkanes and alcohols while preserving the alkene's carbon skeleton. Mastering the equations for these reactions is crucial for a deeper understanding of alkene chemistry.",
+   "verdict": "partly wrong",
+   "problems": [
+    "Minor, unsupported: \"Mastering the equations for these reactions is crucial for a deeper understanding of alkene chemistry.\" The page makes no such statement. Its objective is only to write equations for the addition reactions.",
+    "Incomplete rather than false: the list \"hydrogenation, halogenation, and hydration\" leaves out hydrohalogenation, Markovnikov's rule, and elimination with Zaitsev's rule, which the page now teaches."
+   ],
+   "proposed": "Addition reactions of alkenes: hydrogenation, halogenation, hydrohalogenation and hydration, with Markovnikov's rule for the major product. Also covers elimination, the reverse of addition, and Zaitsev's rule."
+  },
+  {
+   "page": "597082",
+   "title": "3.5: Polymers",
+   "current_blurb": "This page discusses addition polymerization, detailing how monomers like ethylene transform into polymers through carbon-to-carbon double bond reactions. It highlights the production of polyethylene for plastic bags and various addition polymers, showcasing their applications in everyday products and significant uses in healthcare, including medical devices like artificial joints and heart valves.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "How alkene monomers such as ethylene join by addition polymerization to make polymers such as polyethylene. Shows how to draw the repeating unit from the monomer, with everyday and medical uses of polymers."
+  },
+  {
+   "page": "597083",
+   "title": "3.6: Alkynes",
+   "current_blurb": "This page discusses alkynes, hydrocarbons featuring carbon-to-carbon triple bonds, with acetylene (C₂H₂) as the simplest form. Acetylene is mainly used in welding and as a precursor for chemical intermediates in plastics and fibers. It shares properties and naming conventions with alkenes, following the IUPAC system where alkynes usually end in \"-yne.\"",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Alkynes are hydrocarbons with a carbon-to-carbon triple bond, such as ethyne (acetylene). Covers how to name them with the ending -yne, their linear shape, and their addition reactions, which match those of alkenes."
+  },
+  {
+   "page": "597084",
+   "title": "3.7: Aromatic Compounds: Benzene",
+   "current_blurb": "This page discusses benzene, a key aromatic hydrocarbon (C₆H₆) known for its unique bonding that prevents it from undergoing typical addition reactions. Despite having a high degree of unsaturation, it remains relatively unreactive. Benzene is vital in manufacturing plastics and chemicals, yet carries health risks such as leukemia and aplastic anemia due to its toxicity. The compound's stability and distinct properties arise from its structure, characterized by delocalized electrons.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "The bonding in benzene, where six electrons are shared by the whole ring, and why benzene reacts by substitution, not addition. Covers halogenation, nitration and sulfonation, and the health hazards of benzene."
+  },
+  {
+   "page": "597085",
+   "title": "3.8: Structure and Nomenclature of Aromatic Compounds",
+   "current_blurb": "This page covers the identification, naming, and formula writing of aromatic compounds, particularly those with benzene rings. It includes historical insights on their definition by scent, representative compounds, IUPAC naming conventions, and features of disubstituted benzenes. The text introduces polycyclic aromatic hydrocarbons (PAHs) and their cancer risks while also highlighting the importance of benzene-containing compounds in nutrition and medicine.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "How to recognize and name aromatic compounds: common names such as toluene and phenol, ortho, meta and para for two groups, and the phenyl group. Also polycyclic aromatic hydrocarbons and benzene rings in amino acids, vitamins and drugs."
+  },
+  {
+   "page": "597086",
+   "title": "3.9: Chapter Guide - Alkenes, Alkynes, and Aromatic Compounds",
+   "current_blurb": "Study guide for Chapter 3: objectives, key ideas, worked examples, clinical connections for nursing and dental hygiene, video lessons and Try It practice.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Study guide for Chapter 3: learning objectives, chapter summary, concept map, reactions at a glance, video lessons, key terms, worked examples, common mistakes, nursing and dental hygiene connections, Rosa's story and practice."
+  },
+  {
+   "page": "597087",
+   "title": "3.10: Practice Problems",
+   "current_blurb": "",
+   "verdict": "empty",
+   "problems": [],
+   "proposed": "Ungraded practice problems for Chapter 3, with answers: naming alkenes, alkynes and aromatic compounds, cis and trans isomers, addition and elimination reactions, clinical questions, and a cumulative review of Chapters 1 to 3."
+  },
+  {
+   "page": "597233",
+   "title": "3.11: Practice Games",
+   "current_blurb": "[div.showprint answer-key] ## Answers",
+   "verdict": "wrong",
+   "problems": [
+    "\"[div.showprint answer-key] ## Answers\" is leftover page markup, not a description. It says nothing about the games on the page."
+   ],
+   "proposed": "Free practice games for Chapter 3: Bond Voyage!, Organic Origins, Mirror Match and Final Boss. Also the review games Carbon Cosmos!, Trail Mixture! and Periodic Pursuit!, and quick check question sets from the chapter."
+  },
+  {
+   "page": "597090",
+   "title": "4.1: Organic Compounds with Functional Groups",
+   "current_blurb": "This page explores functional groups in organic chemistry, emphasizing their role in determining the reactivity and properties of organic compounds. It defines functional groups as specific atom arrangements that influence chemical behavior, and offers a systematic overview of organic compound families categorized by common functional groups, particularly those with oxygen and nitrogen. Additionally, a table is included that lists different families, their general formulas, and suffixes.",
+   "verdict": "partly wrong",
+   "problems": [
+    "False: \"organic compound families categorized by common functional groups, particularly those with oxygen and nitrogen.\" The page says each family in this chapter is based on a functional group \"that contains an oxygen atom or a sulfur atom\". Nitrogen groups are not covered here."
+   ],
+   "proposed": "How a functional group gives a family of organic compounds its typical properties. Introduces the four families of this chapter (alcohols, phenols, ethers and thiols), their name endings, and how to sort a molecule into the right family."
+  },
+  {
+   "page": "597091",
+   "title": "4.2: Alcohols: Nomenclature and Classification",
+   "current_blurb": "This page explains that alcohols are organic compounds identified by a hydroxyl (OH) group, classified as primary, secondary, or tertiary based on carbon attachment. They are named according to IUPAC rules, which modify the parent alkane name with the suffix -ol. It highlights the difference between common names and systematic IUPAC names, providing examples like methanol and ethanol. Understanding these principles is crucial for recognizing and naming alcohols in organic chemistry.",
+   "verdict": "partly wrong",
+   "problems": [
+    "Minor, unsupported: \"Understanding these principles is crucial for recognizing and naming alcohols in organic chemistry.\" This is filler. The page does not say it.",
+    "Incomplete rather than false: the blurb leaves out the three kinds of constitutional isomers of alcohols (positional, skeletal and functional group), which the page now teaches."
+   ],
+   "proposed": "How to name alcohols with IUPAC and common names, and how to classify them as primary, secondary or tertiary by counting the carbons on the OH carbon. Also the three kinds of constitutional isomers of alcohols."
+  },
+  {
+   "page": "597092",
+   "title": "4.3: Physical Properties of Alcohols",
+   "current_blurb": "This page explains that alcohols have higher boiling points than ethers and alkanes with similar molar masses because of hydrogen bonding from their OH groups. This stronger interaction demands more energy for separation, raising boiling points. Alcohols with four or fewer carbon atoms are water-soluble due to their ability to form hydrogen bonds, while longer alcohols behave more like hydrocarbons, resulting in decreased solubility.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Why alcohols boil at higher temperatures than ethers and alkanes of similar molar mass: hydrogen bonding. Also why alcohols with four or fewer carbons dissolve in water, while those with longer chains do not."
+  },
+  {
+   "page": "597093",
+   "title": "4.4: Reactions that Form Alcohols",
+   "current_blurb": "This page discusses the preparation of alcohols from alkenes via hydration processes, particularly focusing on methanol and ethanol. Methanol can be produced from hydrogen gas and carbon monoxide, while ethanol is obtained from ethylene or sugar fermentation. Both methanol and ethanol pose health risks; methanol is highly toxic and can result in blindness or death, and ethanol can impair respiratory control and cognitive functions.",
+   "verdict": "partly wrong",
+   "problems": [
+    "Minor: \"the preparation of alcohols from alkenes via hydration processes, particularly focusing on methanol and ethanol.\" On the page methanol is not made by hydration of an alkene. It is made from hydrogen gas and carbon monoxide. The alcohols made by hydration are ethanol (from ethylene) and isopropyl alcohol (from propene)."
+   ],
+   "proposed": "How alcohols are made by adding water to alkenes (hydration), with Markovnikov's rule to predict the product. Also how methanol and ethanol are made, how the body oxidizes them, and why methanol is poisonous."
+  },
+  {
+   "page": "597094",
+   "title": "4.5: Reactions of Alcohols",
+   "current_blurb": "This page discusses the reactions of alcohols, primarily dehydration and oxidation. Dehydration leads to alkenes or ethers depending on conditions, while oxidation converts primary alcohols to aldehydes and secondary to ketones, with tertiary alcohols resistant to oxidation. These processes are crucial in biological metabolism. Understanding the functional groups of alcohols is essential for grasping their potential reactions.",
+   "verdict": "partly wrong",
+   "problems": [
+    "False: \"Dehydration leads to alkenes or ethers depending on conditions.\" The page shows dehydration giving alkenes only (with Zaitsev's rule for the major product). It does not teach ether formation from alcohols.",
+    "Minor, unsupported: \"Understanding the functional groups of alcohols is essential for grasping their potential reactions.\" This is filler. The page does not say it.",
+    "Incomplete rather than false: the blurb leaves out combustion and the further oxidation of aldehydes to carboxylic acids, which the page teaches."
+   ],
+   "proposed": "The reactions of alcohols: combustion, dehydration to alkenes with Zaitsev's rule, and oxidation. Primary alcohols give aldehydes and then carboxylic acids, secondary alcohols give ketones, and tertiary alcohols are not oxidized."
+  },
+  {
+   "page": "597095",
+   "title": "4.6: Glycols and Glycerol",
+   "current_blurb": "This page discusses common polyhydric alcohols, focusing on glycols such as ethylene glycol and propylene glycol, along with glycerol. Ethylene glycol is shown to be toxic and used in antifreeze, while propylene glycol is nontoxic and used as a solvent and food moisturizer. Glycerol is also low in toxicity and linked to fat metabolism. The text emphasizes their structures, applications, and health impacts.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Glycols have two OH groups and glycerol has three, so they hydrogen bond strongly and mix completely with water. Covers their uses and why ethylene glycol is toxic while propylene glycol and glycerol are essentially nontoxic."
+  },
+  {
+   "page": "597096",
+   "title": "4.7: Phenols",
+   "current_blurb": "This page discusses phenols, which are characterized by an OH group attached to an aromatic ring, making them slightly acidic. The notable phenol, C₆H₅OH, has antiseptic qualities but is toxic and can cause burns. Safer alternatives like 4-hexylresorcinol are now preferred for antiseptic use in products such as mouthwashes and skin preparations due to their effectiveness and lower side effects.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Phenols have an OH group attached directly to an aromatic ring. Covers how to name them, why they are weak acids while alcohols are neutral, and their use as antiseptics."
+  },
+  {
+   "page": "597097",
+   "title": "4.8: Ethers",
+   "current_blurb": "This page discusses the structural differences between alcohols and ethers, including their effects on physical properties and reactivity. Ethers lack the OH group, which results in lower boiling points due to no hydrogen bonding. It includes naming conventions, examples, and applications in general anesthesia, particularly diethyl ether, which has been replaced by safer alternatives. Ethers also share similar water solubility with their corresponding alcohols.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "How to name ethers by common and IUPAC names. Explains why ethers boil at low temperatures like alkanes but dissolve in water about as well as alcohols, and tells the story of ethers as anesthetics."
+  },
+  {
+   "page": "597098",
+   "title": "4.9: Organic Sulfur Compounds",
+   "current_blurb": "This page discusses the chemical properties of thiols and thioethers, noting the significance of disulfides in protein structure. It also highlights the role of paramedics, who undergo 2-4 years of training, including EMT experience, to provide emergency medical treatment. Their education covers anatomy, physiology, and chemistry, preparing them to handle traumatic injuries while working under medical directors in various employment settings.",
+   "verdict": "partly wrong",
+   "problems": [
+    "Outdated: \"It also highlights the role of paramedics, who undergo 2-4 years of training, including EMT experience, to provide emergency medical treatment.\" The page's \"Career Spotlight: Paramedic\" box no longer says anything about years of training or EMT experience.",
+    "Outdated: \"Their education covers anatomy, physiology, and chemistry, preparing them to handle traumatic injuries while working under medical directors in various employment settings.\" None of this is on the page. The box now says paramedics treat burns from fuel and solvent fires and alcohol and drug overdoses, and that knowing functional groups helps predict how a substance burns, dissolves and acts in the body.",
+    "Incomplete rather than false: two of the three sentences are about a career box, and the blurb leaves out thiol naming, odors and the oxidation of thiols to disulfides."
+   ],
+   "proposed": "Thiols contain an SH group. Covers how to name thiols, their strong odors, their mild oxidation to disulfides, the disulfide bonds that help hold proteins in shape, and thioethers."
+  },
+  {
+   "page": "597099",
+   "title": "4.10: Acidity of Alcohols and Phenols",
+   "current_blurb": "Why alcohols are essentially neutral while phenols (and thiols) are weak acids, the pKa scale, and how NaOH distinguishes a phenol from an alcohol in the lab.",
+   "verdict": "partly wrong",
+   "problems": [
+    "False: \"the pKa scale\". The page does not use pKa anywhere. It ranks acid strength in words (alcohols and water, then thiols and phenols, then carboxylic acids), which matches the author's \"No pKa\" rule in CONVENTIONS.md."
+   ],
+   "proposed": "Why alcohols are treated as neutral while phenols and thiols are weak acids. Ranks acid strength from alcohols up to carboxylic acids, and shows how sodium hydroxide (NaOH) tells a phenol from an alcohol."
+  },
+  {
+   "page": "597100",
+   "title": "4.11: Chapter Guide - Alcohols, Phenols, Ethers, and Thiols",
+   "current_blurb": "Study guide for Chapter 4: objectives, key ideas, worked examples, clinical connections for nursing and dental hygiene, video lessons and Try It practice.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Study guide for Chapter 4: learning objectives, chapter summary, concept map, reactions at a glance, video lessons, key terms, worked examples, common mistakes, nursing and dental hygiene connections, Rosa's story and practice."
+  },
+  {
+   "page": "597101",
+   "title": "4.12: Practice Problems",
+   "current_blurb": "",
+   "verdict": "empty",
+   "problems": [],
+   "proposed": "Ungraded practice problems for Chapter 4, with answers: naming and classifying alcohols, phenols, ethers and thiols, their reactions, properties and isomers, clinical questions, and a cumulative review of Chapters 1 to 4."
+  },
+  {
+   "page": "597234",
+   "title": "4.13: Practice Games",
+   "current_blurb": "[div.showprint answer-key] ## Answers",
+   "verdict": "wrong",
+   "problems": [
+    "\"[div.showprint answer-key] ## Answers\" is leftover page markup, not a description. It says nothing about the games on the page."
+   ],
+   "proposed": "Free practice games for Chapter 4: Bond Voyage!, Organic Origins, Sticky Molecules and Final Boss. Also the review games Carbon Cosmos!, Trail Mixture! and Periodic Pursuit!, and quick check question sets from the chapter."
+  },
+  {
+   "page": "597102",
+   "title": "5.1: Aldehydes and Ketones: Structure and Names",
+   "current_blurb": "This page covers the structure, naming conventions, and properties of aldehydes and ketones, organic compounds with a carbonyl group (C=O). Aldehydes have one hydrogen atom bonded to the carbonyl carbon, while ketones have two carbon groups. It describes IUPAC naming rules, where aldehydes end in -al and ketones in -one, along with examples and classification methods, highlighting their importance in biological molecules.",
+   "verdict": "partly wrong",
+   "problems": [
+    "Minor, unsupported: \"This page covers the structure, naming conventions, and properties of aldehydes and ketones\". The page covers structure and names only. Boiling points, solubility and reactions are in Section 5.2.",
+    "Minor: \"Aldehydes have one hydrogen atom bonded to the carbonyl carbon\". The page says at least one of the attached groups must be a hydrogen atom (methanal has two)."
+   ],
+   "proposed": "How to tell an aldehyde from a ketone by what is attached to the carbonyl group (C=O), and how to name both with common and IUPAC names. Aldehyde names end in -al and ketone names end in -one."
+  },
+  {
+   "page": "597103",
+   "title": "5.2: Properties of Aldehydes and Ketones",
+   "current_blurb": "This page discusses aldehydes and ketones, highlighting their higher boiling points compared to ethers and alkanes, but lower than alcohols due to dipole-dipole interactions. It notes that aldehydes and lower-chain ketones are water-soluble, with solubility decreasing with longer carbon chains. Aldehydes can oxidize to carboxylic acids, differentiating them from ketones.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Why aldehydes and ketones boil higher than alkanes and ethers but lower than alcohols, and which ones dissolve in water. Covers the easy oxidation of aldehydes and common examples such as formaldehyde and acetone."
+  },
+  {
+   "page": "597104",
+   "title": "5.3: Adding Alcohols to Aldehydes and Ketones: Hemiacetals and Acetals",
+   "current_blurb": "Nucleophilic addition reaction mechanisms under base-promoted and acid-catalyzed conditions are described and applied to cyanohydrin, hydrates, hemiacetals, and acetals formation.",
+   "verdict": "wrong",
+   "problems": [
+    "False: \"Nucleophilic addition reaction mechanisms under base-promoted and acid-catalyzed conditions are described\". The page shows no mechanisms and never mentions base-promoted conditions. It names the reaction type once (\"nucleophilic addition\") and teaches the overall reaction with an acid catalyst.",
+    "False: \"applied to cyanohydrin, hydrates, hemiacetals, and acetals formation.\" Cyanohydrins and hydrates are not on the page. It covers hemiacetals, acetals, hydrolysis of acetals and cyclic hemiacetals as a preview of sugars."
+   ],
+   "proposed": "How an alcohol adds to an aldehyde or ketone to form a hemiacetal, and how a second alcohol gives an acetal. Also how water and acid split an acetal (hydrolysis), and how cyclic hemiacetals preview the ring forms of sugars."
+  },
+  {
+   "page": "597105",
+   "title": "5.4: Reduction and Oxidation (Redox) Reactions",
+   "current_blurb": "The redox process is defined, and examples of organic redox reactions, including reduction of alkenes, carbonyl compounds, thiols, and oxidation of alcohols, aldehydes, and disulfide are described.",
+   "verdict": "partly wrong",
+   "problems": [
+    "False: \"reduction of alkenes, carbonyl compounds, thiols, and oxidation of alcohols, aldehydes, and disulfide\". The blurb has thiols and disulfides the wrong way round. On the page the disulfide (S-S) bond is reduced to thiols, and thiols (-SH) are oxidized to a disulfide.",
+    "Incomplete rather than false: the blurb leaves out the Tollens' and Benedict's tests and NAD+/NADH, which are learning objectives of the page."
+   ],
+   "proposed": "How to spot oxidation and reduction in organic molecules. Covers adding hydrogen to alkenes, reducing aldehydes and ketones to alcohols, oxidizing alcohols, aldehydes and thiols, and the Tollens' and Benedict's tests."
+  },
+  {
+   "page": "597106",
+   "title": "5.5: Introduction to Stereochemistry",
+   "current_blurb": "Isomerism and the basic classification of isomers are described.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "The kinds of isomers: constitutional isomers and stereoisomers. Shows how to find chiral carbons, count the possible stereoisomers, tell enantiomers from diastereomers, and read D or L from a Fischer projection."
+  },
+  {
+   "page": "597107",
+   "title": "5.6: Chapter Guide - Aldehydes and Ketones",
+   "current_blurb": "Study guide for Chapter 5: objectives, key ideas, worked examples, clinical connections for nursing and dental hygiene, video lessons and Try It practice.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Study guide for Chapter 5: learning objectives, chapter summary, concept map, reactions at a glance, video lessons, key terms, worked examples, common mistakes, nursing and dental hygiene connections, Rosa's story and practice."
+  },
+  {
+   "page": "597108",
+   "title": "5.7: Practice Problems",
+   "current_blurb": "",
+   "verdict": "empty",
+   "problems": [],
+   "proposed": "Ungraded practice problems for Chapter 5, with answers: naming aldehydes and ketones, their reactions, hemiacetals and acetals, chirality, clinical questions, and a cumulative review of Chapters 1 to 5."
+  },
+  {
+   "page": "597235",
+   "title": "5.8: Practice Games",
+   "current_blurb": "[div.showprint answer-key] ## Answers",
+   "verdict": "wrong",
+   "problems": [
+    "\"[div.showprint answer-key] ## Answers\" is leftover page markup, not a description. It says nothing about the games on the page."
+   ],
+   "proposed": "Free practice games for Chapter 5: Mirror Match, Bond Voyage!, Organic Origins and Final Boss. Also the review games Carbon Cosmos!, Trail Mixture! and Periodic Pursuit!, and quick check question sets from the chapter."
+  }
+ ],
+ "not_reviewed": []
+}

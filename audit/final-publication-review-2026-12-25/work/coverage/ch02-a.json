@@ -1,0 +1,24 @@
+{
+ "packet": "ch02-a",
+ "pages_reviewed": [
+  "597040",
+  "597065",
+  "597066",
+  "597067",
+  "597068",
+  "597069",
+  "597070"
+ ],
+ "images_viewed": 62,
+ "images_total": 62,
+ "assessment_items": 66,
+ "not_reviewed": [
+  "Four embedded YouTube videos (gSKpPWYVnTU, kEkvxf6e-Ro, 9lxWINhQtUc, OxLTA0CZrd4): not watched; captions not checked.",
+  "Six \"Listen to this section\" audio recordings (2.1 to 2.6): not played, so not compared with the page text.",
+  "The Organic Origins game, the two virtual labs (Experiments 2 and 3) and the two lab-manual PDFs linked from 2.1 and 2.4: not opened.",
+  "The 33 Try It items embedded in 2.3, 2.4 and 2.5: every stem, key, right-answer feedback and all 10 card images were read and solved (all keys correct), but the wrong-answer feedback and hints were only skimmed; they belong to the question-bank packets.",
+  "Print layout (PDF) and QR codes: not checked."
+ ],
+ "limits": "The review text supplied for these pages leaves out the Learning Objectives boxes; I read them from the raw HTML. Table data were checked against reference values from memory (not re-fetched), except the Fresno County census figures, the CAS count, the MedlinePlus page, the Santana 2024 paper and the Wikimedia photo license, which were fetched on 2026-12-25. The Bonn Agreement PDF was not opened (only the arithmetic was checked). Whether the table footnote header cells are announced badly by a real screen reader was not tested; the finding rests on the markup. Keyboard and screen-reader behavior of the Answer/Solution buttons was not tested.",
+ "summary": "No Critical or Major findings. 44 findings: 7 Moderate, 37 Minor. All 66 assessed items (worked examples, exercises, practice, concept checks and 33 embedded Try It questions) have correct keys; every structure drawing and name in the packet was checked and is right.\nModerate science/teaching: 2.1 says flammability is \"the one property\" that makes hydrocarbons dangerous (ignores toxicity); 2.3 gives a naming shortcut for skeletal vs positional isomers that misfiles 2-methylpentane / 3-methylpentane; 2.4 Professor Tip says \"look to the left of the parentheses\", which fails for (CH3)2CH- formulas used on the same page; 2.5 recipe lacks the tie rule (equal chains: pick the one with more branches) that its own names need.\nModerate other: 2.4 objectives omit the 1°/2°/3°/4° skill that fills half the page; 2.6 NASA photo caption has no license statement; 2.6 dental citation (Santana 2024) does not mention petroleum jelly on lips.\nMinor data error: propane melting point -190 should be -188 °C (Table 2.6.1). All other table values, boiling points and the Fresno County census figures check out.\nAccessibility: heading levels jump in 2.5 (h3 to h5) and are uneven in 2.6; table footnotes in 2.5 and 2.6 are coded as header cells; five alt texts in Figure 2.3.3 only repeat the name; one alt text has the wrong color. No alt text leaks an answer.\nStructure: in 2.6 the core boiling-point paragraph is trapped inside a side box; Figure 2.3.2 sits under the wrong subheading; Figure 2.4.2 gives away Example 2; two \"Example 1\" on page 2.5.\nEquity: nothing to flag in these pages. Credits: Ball/Hill/Scott attribution, link and license present on every adapted page; chapter photo license verified CC0.\nGeneral state: scientifically sound and close to ready; the fixes are small text edits, most supplied as exact old/new strings (34 of 44)."
+}

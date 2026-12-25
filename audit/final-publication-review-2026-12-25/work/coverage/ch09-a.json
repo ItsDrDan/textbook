@@ -1,0 +1,18 @@
+{
+ "packet": "ch09-a",
+ "pages_reviewed": [
+  "597047",
+  "597144",
+  "597145"
+ ],
+ "images_viewed": 49,
+ "images_total": 49,
+ "assessment_items": 59,
+ "not_reviewed": [
+  "Interactive content was not opened or played: the two listen.html read-aloud players, the five YouTube videos (content, length, caption quality), the Lipid Lab hands-on iframe, the two virtual-lab links and the lab manual PDF.",
+  "The three Try It widgets were not opened in a browser. I read all 40 embedded bank items from bank/lipids.json, solved each, and checked the stored structure data (carbon counts, C=C positions, cis/trans) for the 15 items with drawings, but I did not view the rendered question cards; the bank packets cover those.",
+  "The Learning Objectives boxes are missing from the review text files; I read them from the raw HTML instead."
+ ],
+ "limits": "Sources I could open and check: the 2025-2030 Dietary Guidelines PDF, the Harvard Nutrition Source article, the USDA Tulare County profile. Sources I could not open (PDF over the 10 MB fetch limit): Almond Almanac 2025 and the Fresno County 2024 crop report, so the 73%, 7,600, 21% and $1.46 billion figures are unverified; a news search gave $1.45 billion for almonds. Not opened: Penn State Extension, FDA page, Zhu et al., Almond Board nutrient chart, Loften et al. Journal references I give as evidence in findings (Mensink and Katan 1990, Mozaffarian 2006, Carson 2020, Barnes 2006, O'Shaughnessy 1993, Dworski 1994, Rajan 2015, Dietschy 1998, ADA Specification 24) are from my own knowledge and were not re-fetched; check them before any is printed in the book. The one citation I propose adding to the page (Sacks et al. 2017, doi 10.1161/CIR.0000000000000510) was confirmed to resolve and match. The section summaries shown on the chapter page are not in the raw HTML (they come from page properties), so no exact old/new strings are given for them. Heading order, link text and table markup were checked in the raw HTML; color contrast and keyboard behavior were not tested.",
+ "summary": "No Critical findings. The chemistry of these three pages is sound: I counted carbons and checked double-bond position and cis/trans geometry in every fatty acid, triacylglycerol, soap, wax, prostaglandin, thromboxane and leukotriene drawing (several from the SVG source), and all match their names, captions and the text; all melting points and both fatty acid tables check; every worked example and practice answer is chemically right. One Major finding: in 9.2 the advice 'replace saturated and trans fats with unsaturated oils' is cited to the 2025-2030 Dietary Guidelines, which do not say that (I read the PDF); only the 10% saturated fat limit is supported. Twelve Moderate findings, mostly dated or overstated health statements left from the 2011 source or added in the Lecture Connection: dietary cholesterol as a heart-disease factor, margarine by partial hydrogenation in the present tense, trans fats 'act like saturated fats' (they also lower HDL), leukotriene drugs 'treat the cause', corticosteroids as 'the chemical reason'; plus learning objectives that do not match what 9.1 and 9.2 teach, two practice-figure alt texts that name the chains, a weak alt on the stearic acid figure, missing row headers in Table 9.2.1, and wrong or garbled section summaries on the chapter page. Twenty-one Minor findings (wording, a 55/56 slip, 'a 18-carbon' in seven alts, unnamed linoleate in two answers, a slide with no arrow, small raster slides, one Try It stem that conflicts with the page). Credits and licenses on all three pages are complete. Trans fat regulation and omega-3/omega-6 statements are current."
+}

@@ -1,0 +1,439 @@
+{
+ "batch": "v-ch01-2",
+ "results": [
+  {
+   "id": "ch01-d-F001",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched the OpenStax Chemistry 2e Section 10.1 page and compared it with the page text. Example 10.1 (CH4 to SnH4, with the same graph sentence), its Check Your Learning (C2H6, C3H8, C4H10), the N2 or CO example, ICl or Br2, the dimethyl ether, ethanol and propane example, ethane and methylamine, Table 10.1 with the astatine row, Hydrogen Bonding and DNA and the gecko box are all there in the same words. The OpenStax page states CC BY-NC-SA 4.0. I did not check the reviewer's two other guesses (Averill and Eldredge, CK-12).",
+   "reason": "The page does reuse a large amount of OpenStax 10.1 text and names only Ball, Hill and Scott as the text source. The wording of a text attribution line is for the author and the OER librarian. They must decide how to credit OpenStax here and whether the LibreTexts source page lists more contributors.",
+   "audio": false
+  },
+  {
+   "id": "ch01-d-F002",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Downloaded OpenStax Figure 10.9 and put it beside the page image. They are the same picture. The file name on the page is the OpenStax asset name CNX_Chem_10_01_DipDip.jpg and the caption is word for word the Figure 10.9 caption. The OpenStax page states CC BY-NC-SA 4.0. The new credit has the same form as the credits for Figures 1.8.10 and 1.8.11 on this page. Tags in the new text are balanced.",
+   "reason": "The figure is an OpenStax figure and the caption credits the wrong book and the wrong licence version. The origin is proven, so this is a plain credit fix.",
+   "audio": false
+  },
+  {
+   "id": "ch01-d-F003",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Downloaded OpenStax Figure 10.10 and compared it with figures/batchFB/water-network.jpg. Same five water molecules, same labels and layout. Only the dotted lines at the lower right differ, which matches the note about the correction. The caption sentence is the Figure 10.10 caption. The form of the new credit matches Figure 1.8.11 on this page, which already ends with a correction note that names the author.",
+   "reason": "The picture is OpenStax Figure 10.10 with a correction, so the credit to Ball, Hill and Scott is wrong. figures/CREDITS.md line 51 lists water-network.jpg as an edited Ball figure under CC BY-NC-SA 3.0 and needs the same correction. That file is not a page, so I left it as a note.",
+   "audio": false
+  },
+  {
+   "id": "ch01-d-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read OpenStax Example 10.1 on the fetched page. It has the same question, the same solution and the same sentence that introduces a boiling point graph titled Carbon Family. Viewed the redrawn graph. Its points are right: CH4 about -162, SiH4 -112, GeH4 -88, SnH4 -52 degrees C.",
+   "reason": "The graph was redrawn from the OpenStax example, so OpenStax is the right source to name. figures/CREDITS.md line 51 lists carbon-family-bp.svg as redrawn from Ball and should be changed to match.",
+   "audio": false
+  },
+  {
+   "id": "ch01-d-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Section 1.4 of this book uses N = 3.0 and Cl = 3.0 (read in page 597057), and the 1.9 Key Terms table says F, O, N and Cl are the most electronegative atoms in this course. On the Pauling scale Cl (3.16) is above N (3.04). The body of 1.8 already says 'a small, highly electronegative atom'. The read-aloud takeaway says only 'bonded to F, O, or N', so the recording is not affected.",
+   "reason": "The takeaway contradicts the book's own numbers. The new wording repeats the definition already used in the body of the section.",
+   "audio": false
+  },
+  {
+   "id": "ch01-d-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as the Key Takeaways finding. Read the Lecture Connection sentence in the page source. The rest of the sentence ('so they pull electron density away from the H and leave it almost bare') still reads correctly after the change. This sentence is not in the read-aloud script.",
+   "reason": "Same false claim as in the takeaway. The fix is three words and gives the right reason.",
+   "audio": false
+  },
+  {
+   "id": "ch01-d-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read CONVENTIONS.md: alcohols up to 4 C, carboxylic acids up to about 5 C, amines up to about 5 or 6 C. Read Section 7.2 (page 597122): 'Amines with up to about five or six carbons dissolve in water.' The new sentence matches the fix proposed for the same sentence in Section 1.5 (ch01-b-F002). The read-aloud script for 1.8 says 'One O to H or N to H can carry only about four carbons into water', so that line needs a new recording.",
+   "reason": "The tip gives amines the four carbon limit, which goes against the settled solubility cut-offs and Chapter 7.",
+   "audio": true
+  },
+  {
+   "id": "ch01-d-F008",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the objectives box, the four exercises, the Lecture Connection examples and the 1.9 objectives. The page does teach and test more than the two listed objectives.",
+   "reason": "Rewriting learning objectives is the author's choice. The author must decide whether to replace 'Identify the types of interactions between molecules' with objectives on hydrogen bonding and on boiling point and solubility. The read-aloud reads the objectives, so a change means a new recording.",
+   "audio": true
+  },
+  {
+   "id": "ch01-d-F009",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Listed every heading in the page source by script. The order and levels are exactly as the reviewer gives them: 'Hydrogen Bonding and DNA' is h2, 'London Dispersion Forces' is an h3 under it, 'Boiling Points and Bonding Types' is h2, Example 4 is h3 while Examples 1 to 3 are h4.",
+   "reason": "The outline is wrong as described. No edit was supplied. The three tag changes the reviewer lists are sound, but LibreTexts rebuilds its section wrappers from heading levels, so whoever applies them should do it in the editor and check the page outline afterward.",
+   "audio": false
+  },
+  {
+   "id": "ch01-d-F010",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the box, the inline answer and the print key copy. Both name only the O of the OH and the carbonyl O as acceptors. The Lecture Connection rule on the same page is 'a lone pair on N, O, or F (an acceptor)', and the amide N has a lone pair. The key is chemically fine, since an amide N is a poor acceptor. Problem 1.57 in Section 1.10 already says so in one clause.",
+   "reason": "A student who follows the page's own rule will list the N and find it missing from the key. Whether to add a sentence, and how much amide chemistry to bring forward from Chapter 7, is the author's choice. If added, it must go in both the inline answer and the print key, and the read-aloud answer would change.",
+   "audio": true
+  },
+  {
+   "id": "ch01-d-F011",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the source. The alt text and the figcaption are the same sentence. The text above the figure already names the phenol O-H and the amide group, so the short caption loses nothing. A script count found the same doubling on 7 figures across the book. Captions next to this one on the page use 'line structures'.",
+   "reason": "A screen reader reads the same long sentence twice. The short caption fixes that and the full description stays in the alt text.",
+   "audio": false
+  },
+  {
+   "id": "ch01-d-F013",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the paragraph and the one before it, which says substances with the highest melting and boiling points have covalent network bonding. Covalent bonds are as strong as ionic attractions or stronger, so 'the strongest force between any two particles' is false. The read-aloud does not use this phrase.",
+   "reason": "The sentence is an overstatement that the page itself contradicts one paragraph earlier. The fix is small and correct.",
+   "audio": false
+  },
+  {
+   "id": "ch01-d-F014",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the table source. There are two caption elements in a row. The second one, 'Table 1.8.2: Melting and Boiling Points of the Halogens', is the one the text refers to and matches the OpenStax table title. The old string occurs once.",
+   "reason": "A table may have one caption. Removing the extra one leaves the numbered caption that the text cites.",
+   "audio": false
+  },
+  {
+   "id": "ch01-d-F015",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the astatine article on Wikipedia: no solid sample has ever been seen, the melting and boiling points are predicted values, and evidence for At2 is called sparse and inconclusive. The row comes from OpenStax Table 10.1 unchanged. The sentence above the table says 'observed melting and boiling points'.",
+   "reason": "The astatine numbers are estimates shown as measured data. The short label is accurate and changes nothing else. The read-aloud stops at iodine, so it is not affected.",
+   "audio": false
+  },
+  {
+   "id": "ch01-d-F016",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the caption and alt text. The caption has no color key and the alt text does.",
+   "reason": "Nothing in the caption is wrong and no question depends on telling the ions apart. This is an optional addition, below the bar for a publication fix. The proposed sentence is correct if the author wants it.",
+   "audio": false
+  },
+  {
+   "id": "ch01-d-F017",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched 8 CCR 3395 at the Cornell copy the page cites. Subsection (a)(1) applies the rule to all outdoor workplaces but says other employers need not comply with subsection (e). Subsection (a)(2) lists the industries subject to (e): agriculture, construction, landscaping, oil and gas extraction, and certain transport and delivery. Subsection (e) starts at 95 degrees F. Shade above 80 degrees F is in (d)(1). The read-aloud mentions only the shade rule.",
+   "reason": "The sentence makes the 95 degree procedures sound universal. The rule limits them to listed industries. The added words are accurate.",
+   "audio": false
+  },
+  {
+   "id": "ch01-d-F018",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the paragraph, the table row and the gecko caption. OpenStax 10.1 itself defines van der Waals forces as all attractions between neutral molecules, which is the wider sense.",
+   "reason": "Many organic chemistry courses use 'van der Waals forces' to mean dispersion forces, and this paragraph is the author's lecture language. Two instructors would differ. The author must decide whether to keep the name as a synonym or mark it as loose usage, here and in the table row.",
+   "audio": false
+  },
+  {
+   "id": "ch01-d-F019",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the exercise, both copies of the answer and OpenStax, where the wording is the same. Worked it myself: higher than ethane because of N-H hydrogen bonding, real values -93 and -6 degrees C. A student who writes 'both are higher than ethane's' matches the key.",
+   "reason": "The key answers the question in the form a student can give, and says plainly that exact values are hard to predict. The wording is workable and comes from the source. This is a style preference.",
+   "audio": false
+  },
+  {
+   "id": "ch01-d-F020",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence in the source. 'the particles of substances and the kinetic energies (KE) of its molecules' has no singular noun for 'its'. The new text keeps both bold tags. The read-aloud words this sentence differently.",
+   "reason": "Plain grammar slip. The fix is minimal.",
+   "audio": false
+  },
+  {
+   "id": "ch01-d-F021",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence. The two parentheses do repeat each other.",
+   "reason": "The text is clumsy but correct. The fix also moves the bold off 'London forces'. This is a style edit, below the bar.",
+   "audio": false
+  },
+  {
+   "id": "ch01-d-F027",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the question, the alt text and the answer (amide, phenol, aromatic ring). Viewed the figure: a ring with alternating double bonds, OH at the bottom, NH at the top bonded to a carbon with a double bond to O and one more line end (the methyl). The new alt text describes every atom label the picture shows and names no functional group. It has no quote marks that would break the attribute.",
+   "reason": "The alt text names the amide group and the benzene ring in a problem that asks the student to name the functional groups. The new alt text gives the same structure without the answers.",
+   "audio": false
+  },
+  {
+   "id": "ch01-d-F029",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Viewed the image: methylamine with six bonds, no lone pair, and the label '6 bonds = 12 e-'. The caption says 'after steps 1 and 2'. The next image is the finished structure with the lone pair of step 3.",
+   "reason": "The alt text says steps 1 to 3 but the picture stops before the lone pair. The fix makes it match the caption.",
+   "audio": false
+  },
+  {
+   "id": "ch01-d-F030",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the Key Terms row. Chloroform is the polar example in Worked Example 3 on this page and is only slightly soluble in water, and Chapter 2 says haloalkanes do not dissolve in water. The same definition is in the Glossary (page 488232, once) and in tools/glossary_terms.py, which builds both. The back matter batch has a finding on the Glossary copy (back-a-F003) with different words: 'polar molecules attract each other, and small ones tend to dissolve in water.'",
+   "reason": "The claim is too absolute and the book contradicts it. Two reviewers proposed two wordings for text that must stay identical in the Key Terms table and the Glossary. I matched this one to the Glossary proposal. Apply it only together with back-a-F003 and the same change in tools/glossary_terms.py.",
+   "new": [
+    "polar molecules attract each other, and small ones tend to dissolve in water"
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch01-d-F031",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the Key Terms row, the Glossary copy and Section 1.5 ('Most, but not all, ionic compounds are quite soluble in water').",
+   "reason": "The entry defines the rule of thumb 'like dissolves like', and it states that rule correctly. A rule of thumb has exceptions, and Section 1.5 already says so. The change would also have to be made in the Glossary and in tools/glossary_terms.py for little gain.",
+   "audio": false
+  },
+  {
+   "id": "ch01-d-F032",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Viewed the concept map. The top box and the five bottom boxes are shaded purple and the middle row is white. The sentence 'Cover the purple boxes' is the same on all 15 chapter guides.",
+   "reason": "The instruction points to boxes by color alone, which WCAG 1.3.3 does not allow, and here the color also fits the top box. The new wording is right for this map. The other 14 chapter guides carry the same sentence and need their own check.",
+   "audio": false
+  },
+  {
+   "id": "ch01-d-F033",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Compared the video block with those in 1.8. The running time and the captions line are missing here. 8 of the 52 pages with an embedded video lack the captions line, so this is not a one-off slip. I did not play the video, so I did not confirm that it has captions.",
+   "reason": "Nothing in the block is wrong, and no rule requires a captions note. The proposed line states that captions exist, which nobody has confirmed. Optional consistency work for the author.",
+   "audio": false
+  },
+  {
+   "id": "ch01-d-F034",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read both boxes. They name the 1.11 Practice Games page correctly and do not link it. Page 597232 is 1.11 Practice Games.",
+   "reason": "The reference is correct, only unlinked. That is a convenience, not an error. The proposed link is right and safe if the author wants it. The second mention in Keep Practicing has no edit in the finding.",
+   "audio": false
+  },
+  {
+   "id": "ch01-e-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched the Chapter 1 text: 2,2-dimethylpropane is not drawn or named before this problem, and branched names are taught in Chapter 2. Checked the formula: C(CH3)4 is 2,2-dimethylpropane, C5H12, and the book writes it this way in Chapter 2. Boiling points 36 and 9.5 degrees C, so the key (pentane) is right. The Chapter Guide exercise on hexane gives both formulas in the same way.",
+   "reason": "A Chapter 1 student cannot tell from the name alone that the second compound is branched. Adding the two formulas lets the student reason about surface contact, and it changes nothing in the key.",
+   "audio": false
+  },
+  {
+   "id": "ch01-e-F002",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the answer and the Section 1.8 nursing box, which says alcohol kills microbes by acting on membranes and proteins and that pure alcohol evaporates too fast. So 'works partly because the liquid evaporates quickly' gives a wrong reason. The reviewer's sentence adds two clinical claims I could not confirm ('has to dry within seconds', 'clean and dry for the needle'). The same answer is repeated in the print key.",
+   "reason": "The problem is real, but the proposed sentence brings in new clinical wording. My version says only what the table supports: rubbing alcohol evaporates and leaves the skin dry. I added the matching edit for the print key copy.",
+   "new": [
+    "(c) After a swab, rubbing alcohol evaporates and leaves the skin dry. A boiling point of 197 &deg;C means ethylene glycol's molecules are held together far too strongly to evaporate off skin, so it would stay wet and sticky (it is also toxic, but the table alone tells you it is not volatile).</div></details>"
+   ],
+   "extra_edits": [
+    {
+     "file": "pages/live/597063.html",
+     "old": "(c) An antiseptic swab works partly because the liquid evaporates quickly. A boiling point of 197 &deg;C means ethylene glycol's molecules are held together far too strongly to evaporate off skin, so it would stay wet and sticky (it is also toxic, but the table alone tells you it is not volatile).</div></div>",
+     "new": "(c) After a swab, rubbing alcohol evaporates and leaves the skin dry. A boiling point of 197 &deg;C means ethylene glycol's molecules are held together far too strongly to evaporate off skin, so it would stay wet and sticky (it is also toxic, but the table alone tells you it is not volatile).</div></div>"
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch01-e-F003",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked solubility values on Wikipedia: phenol 8.3 g per 100 mL at 20 degrees C, hydroquinone 5.9 g per 100 mL at 15 degrees C. Hydroquinone has one more O-H on the same skeleton and is less soluble, so 'always' is false. The numbers in the problem itself (118 and 230 degrees C, about 7 g per 100 mL) are right. The sentence is repeated in the print key.",
+   "reason": "The absolute claim has a real counter-example. 'Almost always' keeps the teaching point. I added the matching edit for the print key copy.",
+   "extra_edits": [
+    {
+     "file": "pages/live/597063.html",
+     "old": "Adding polar O&ndash;H groups to a fixed carbon skeleton always pushes both properties up.</div></div>",
+     "new": "Adding polar O&ndash;H groups to a fixed carbon skeleton almost always pushes both properties up.</div></div>"
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch01-e-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the answer to Problem 1.65 on the same page ('Nearly every organic compound is molecular') and the 1.9 summary, which names organic salts such as sodium acetate as the exception. The sentence is repeated in the print key.",
+   "reason": "'Organic happens to mean molecular' is not true and the page says otherwise one problem earlier. The new sentence agrees with the rest of the chapter. I added the matching edit for the print key copy.",
+   "extra_edits": [
+    {
+     "file": "pages/live/597063.html",
+     "old": "&quot;Organic&quot; happens to mean molecular, but inorganic molecular compounds such as water and CO<sub>2</sub> also melt at low temperatures.</div></div>",
+     "new": "Most organic compounds happen to be molecular, but inorganic molecular compounds such as water and CO<sub>2</sub> also melt at low temperatures.</div></div>"
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch01-e-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the Section 1.6 table row ('R-X, X = F, Cl, Br, I') and the Chapter 2 key term ('a halogen (F, Cl, Br or I)'). Both include F, and this problem leaves it out.",
+   "reason": "The formula in the problem disagrees with the definition taught in 1.6 and Chapter 2. Adding F makes them agree.",
+   "audio": false
+  },
+  {
+   "id": "ch01-e-F006",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read Section 1.7, which says a string such as '(CH2)4CHOH' for a ring 'is not acceptable', and the 1.9 list of common mistakes ('Condensing a ring into a chain'). The keyed answer is correct.",
+   "reason": "By the rule this book teaches, the student's formula is wrong, so the question matches the book. The reviewer's point that chemists do write (CH2)4O is fair, but the change is a wording preference.",
+   "audio": false
+  },
+  {
+   "id": "ch01-e-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched the chapter: no drawing of pantothenic acid anywhere, and no drawing on this page. Figure 1.6.7 is aspartame with its five groups labeled. Pantothenic acid and aspartame each contain an amide, and aspartame has a methyl ester, so both parts of the key stand.",
+   "reason": "The stem says both molecules 'are drawn' when no drawing is given. The new wording removes that and points to the one figure that exists.",
+   "audio": false
+  },
+  {
+   "id": "ch01-e-F008",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the answers to 1.3, 1.29 and 1.75(a), the bank items fb-3B-0228 ('bent, about 109 degrees') and fb-3B-0558 ('about 109.5 degrees; the real value is a bit larger'), and CONVENTIONS.md, which fixes about 105 degrees for water only. The measured angles I gave are from memory and were not looked up again: about 108.5 degrees in methanol and about 112 degrees in dimethyl ether.",
+   "reason": "The answer says 'a little less than 109.5 in the VSEPR model', which is what the simple model predicts, but the bank keys the same atom as about 109 with the real value larger. The other Chapter 1 batch has the same question for the Section 1.5 table (ch01-b-F003, ch01-b-F004). The author must pick one value for the O of an alcohol or ether, then make 1.5, Problems 1.3, 1.29 and 1.75(a) and the two bank items agree. Any change here must also go in the print key.",
+   "audio": false
+  },
+  {
+   "id": "ch01-e-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched Chapter 1: cis and trans appear only as names pointing ahead to Chapter 3, and oleic acid appears only in this problem. The keyed answer to (a) depends on the double bond being cis, and says a trans bond would leave the chain nearly straight. Oleic acid is the cis isomer. The book uses cis and trans (not E/Z), so the added words fit the conventions.",
+   "reason": "Without knowing the double bond is cis, the student cannot work out the bend that the key expects. The added clause gives that fact in plain words and leaves the key as it is.",
+   "audio": false
+  },
+  {
+   "id": "ch01-e-F010",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the table source. It has a caption and a header row of th cells in a thead. Counted by script: 142 of the 214 tables in the book use th without scope.",
+   "reason": "For a simple table, th cells in the header row are enough for screen readers and for WCAG. The markup is the book-wide pattern, and the edit covers only the column headers, not the row headers the finding is about.",
+   "audio": false
+  },
+  {
+   "id": "ch01-e-F011",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the inline answer and the print key entry for Problem 1.9. The key has only 'True.' The proposed text is the inline answer, character for character.",
+   "reason": "The print key is out of step with the on-screen answer. The fix copies the inline answer into the key. Re-running tools/answerkey.js would do the same.",
+   "audio": false
+  },
+  {
+   "id": "ch01-e-F012",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the inline answer and the print key entry for Problem 1.22. The key has only the number. The proposed text is the inline answer, character for character. The formal charge working is right: 5 minus 4 minus 2 is minus 1.",
+   "reason": "Same drift as Problem 1.9. The fix copies the inline answer into the key.",
+   "audio": false
+  },
+  {
+   "id": "ch01-e-F013",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the local copy of the game source (github/organic/index.html). It says '17 functional groups' three times and lists 17 cards, alkane through amide, with sulfide and disulfide. The same '16' is on page 597231 (2.12 Practice Games), which is in the Chapter 2 batch.",
+   "reason": "The page gives the wrong count. 17 is right.",
+   "audio": false
+  },
+  {
+   "id": "ch01-e-F014",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Confirmed in the game source that the deck has Sulfide and Disulfide cards, and that the Section 1.6 table does not list them.",
+   "reason": "The line is not wrong: it points to where the groups are taught, and 15 of the 17 cards are there. The note is an optional addition. The proposed words are accurate if the author wants them.",
+   "audio": false
+  },
+  {
+   "id": "ch01-e-F015",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted the tags in bank/properties.json: 68 questions, 50 from Chapter 1 and 18 from Chapters 2, 3, 4, 6 and 7. Found one of the later items in the Final Boss 3B bank (github/finalexam/data/bank-3B.json), and the topic name is in the game. The later items are not only acid and base questions. Several are alkane and alcohol boiling point and melting point questions.",
+   "reason": "A Chapter 1 student will meet later-chapter questions in this topic. Whether to warn students, and how, is the author's choice about his own game. The proposed note is also not accurate as written, because it says the later questions are 'the acid-base ones'.",
+   "audio": false
+  },
+  {
+   "id": "ch01-e-F016",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the source. Two links on the page have the same text and go to two different practice sets. The box titles are plain paragraphs, not headings, so the only heading above both links is 'Quick Checks from This Chapter'. The new link text matches the box title 'Try It: Bonding and shape'. The same link text is used 144 times on 123 pages.",
+   "reason": "Two links with the same words and different targets cannot be told apart in a list of links, which falls short of WCAG 2.4.4 that the book says it meets. The fix names the set. The 1.9 Chapter Guide (597062) has the same two links and was not flagged.",
+   "audio": false
+  },
+  {
+   "id": "ch01-e-F017",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as the Bonding and shape link. The new link text matches the box title 'Try It: Intermolecular forces'.",
+   "reason": "Second of the two links with the same words. The fix names the set.",
+   "audio": false
+  },
+  {
+   "id": "ch01-e-F018",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the page-end credit and the Lewis Structure Studio credit. Only the second states that the game is not part of the licensed text. Read the book's LICENSE.md, which says the bank questions are CC BY 4.0 and the games are not. I did not open each game repo's licence file.",
+   "reason": "The gap is real, but this is a licence statement. The author must confirm the wording before it goes on the page.",
+   "audio": false
+  }
+ ],
+ "new_findings": [],
+ "not_checked": []
+}

@@ -1,0 +1,187 @@
+{
+ "batch": "v-ch09-2",
+ "results": [
+  {
+   "id": "ch09-d-F001",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Worked Problem 9.51: the key (B) is right. Read the answer. It says nothing about aspirin or NSAIDs making asthma worse. That caution is well known, but I did not look up a current source for the wording 'check with their provider'.",
+   "reason": "The answer is correct as it stands. The fix adds new patient-care advice, which is the author's call. If he adds it, the print answer key has a second copy of this answer that needs the same sentence. Decide it together with ch09-a-F023.",
+   "audio": false
+  },
+  {
+   "id": "ch09-d-F002",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Problem 9.64 and its answer. It gives pure trilaurin 46 C and coconut oil 24 C, and says the 24 C is 'because its chains are short'. Chain length cannot explain why coconut oil melts 22 degrees below the fat called its main fat. Table 9.2.1 lists coconut oil as mostly lauric acid, and its footnote says it has an unusually high share of the low-melting C8, C10 and C12 saturated acids. So the new text agrees with the book: lauric acid is the main fatty acid, and the oil is a mixture that melts lower than pure trilaurin.",
+   "reason": "The two sentences do not fit together and the reason given is not the reason. The new text is correct and agrees with Table 9.2.1. I added the same change for the copy in the print answer key.",
+   "extra_edits": [
+    {
+     "file": "pages/live/597151.html",
+     "old": "It is the main fat of coconut oil; because its chains are short, coconut oil melts near 24 &deg;C, just below normal room temperature (25 &deg;C), which is why it is solid in a cool kitchen and liquid on a warm day.</div></div>",
+     "new": "Lauric acid is the main fatty acid of coconut oil. Coconut oil is a mixture of triacylglycerols with short and medium saturated chains, and a mixture melts lower than pure trilaurin: near 24 &deg;C, just below normal room temperature (25 &deg;C), which is why it is solid in a cool kitchen and liquid on a warm day.</div></div>"
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch09-d-F003",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Cumulative Problem 9.6(c) and its answer. The answer puts both 'greasy' and 'pale' down to unabsorbed fat. From my own knowledge, stool is pale in a blocked bile duct because the bile pigments do not reach the gut. I did not look this up in a current source today.",
+   "reason": "The point is right, but the book does not teach bile pigments, so the fix adds new clinical content. The author should decide. The print answer key has a second copy of this answer.",
+   "audio": false
+  },
+  {
+   "id": "ch09-d-F004",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the table in Problem 9.55 and Section 9.6, which says HDL is low below 40 for men or below 50 for women. The problem does not give the patient's sex. The answer (HDL of 38 is low) is right either way. Opened MedlinePlus 'Cholesterol Levels': it says 60 or higher 'is best' and does not say 'protective'.",
+   "reason": "The cell gives the men's number only. I kept the reviewer's fix and also changed 'protective' to 'best', so the cell matches Section 9.6 after ch09-b-F029. The table is not repeated in the print key.",
+   "new": [
+    "<td>40 or higher for men, 50 or higher for women (60 or higher is best)</td>"
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch09-d-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Problem 9.71 and the sphingomyelin structure in 9.4. The fatty acid is held by an amide, but the phosphate is joined to sphingosine and to choline by phosphate ester links. So 'has no ester' is too broad. The answer (False) stays right.",
+   "reason": "A small fix that makes the sentence true. I added the same change for the copy in the print answer key.",
+   "extra_edits": [
+    {
+     "file": "pages/live/597151.html",
+     "old": "<strong>Problem 9.71</strong></p><div>False. Sphingomyelin has no ester, but",
+     "new": "<strong>Problem 9.71</strong></p><div>False. Sphingomyelin has no fatty acid ester, but"
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch09-d-F006",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the answer to Cumulative Problem 9.2(c). The sentence repeats the Section 9.2 lecture line that trans fats act like saturated fats in the body. The American Heart Association says trans fats raise LDL, so the proposed wording is accurate.",
+   "reason": "The current sentence is the author's own lecture wording and is not false. Decide it together with ch09-a-F004 so the section and the problem say the same thing. The print answer key has a second copy.",
+   "audio": false
+  },
+  {
+   "id": "ch09-d-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Cumulative Problem 9.5(c). Sections 9.1 and 9.2 say fish oil supplies EPA and DHA, and name flaxseed as the source of alpha-linolenic acid. So the answer credits fish oil's behavior to an acid it has very little of. The new text keeps the point (many cis double bonds keep an oil liquid) and names the right acids.",
+   "reason": "The answer disagrees with Section 9.1. The new text is correct. I added the same change for the copy in the print answer key.",
+   "extra_edits": [
+    {
+     "file": "pages/live/597151.html",
+     "old": "which is why fish and flaxseed oils stay fluid in cold water and why fish-oil capsules can go rancid: the C=C bonds are easily oxidized by air.</div></div>",
+     "new": "which is why flaxseed oil stays liquid in the refrigerator. Fish oils, rich in the longer omega-3 acids EPA and DHA, stay fluid in cold water for the same reason, and fish-oil capsules can go rancid because the C=C bonds are easily oxidized by air.</div></div>"
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch09-d-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the answer to Cumulative Problem 9.3(c). Water is not an ion, so 'interact ionically with water' is loose; the book teaches ion-dipole attraction in Chapter 1. Section 9.5 says glucose crosses on a carrier protein (GLUT), not through a channel.",
+   "reason": "Both phrases disagree with what the book teaches elsewhere. The new text is correct. I added the same change for the copy in the print answer key.",
+   "extra_edits": [
+    {
+     "file": "pages/live/597151.html",
+     "old": "(c) The heads hydrogen bond and interact ionically with water while the tails avoid it, so the molecules line up tail-to-tail in a double layer, the <strong>lipid bilayer</strong>, with heads facing the water on both sides. The nonpolar middle is why ions and glucose need protein channels to cross while small nonpolar molecules (O<sub>2</sub>, CO<sub>2</sub>, steroids, anesthetics) pass through directly.</div></div>",
+     "new": "(c) The charged heads attract water strongly (ion&ndash;dipole attractions and hydrogen bonds) while the tails avoid it, so the molecules line up tail-to-tail in a double layer, the <strong>lipid bilayer</strong>, with heads facing the water on both sides. The nonpolar middle is why ions and glucose need protein channels or carriers to cross while small nonpolar molecules (O<sub>2</sub>, CO<sub>2</sub>, steroids, anesthetics) pass through directly.</div></div>"
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch09-d-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Worked Problem 9.69. My answers match the key: a prostaglandin, not hydrolyzable, from arachidonic acid by COX, blocked by NSAIDs. A prostaglandin made from arachidonic acid with a ring C=O and OH (PGE2, drawn in Figure 9.1.5) has two C=C bonds, one cis and one trans. 'Several' fits arachidonic acid (four) better. The ring still gives the answer away, so the key does not change.",
+   "reason": "'Two' is exact and agrees with the figure in 9.1. A one-word fix. The stem is not repeated in the print key.",
+   "audio": false
+  },
+  {
+   "id": "ch09-d-F010",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Problem 9.48 and Section 9.2, which says partially hydrogenated oils left U.S. foods between 2018 and 2021. The stem shows such a label as if it were on the shelf today. The answer (C) is right and does not change.",
+   "reason": "The stem disagrees with what Section 9.2 tells students. The added words are true and do not change the question.",
+   "audio": false
+  },
+  {
+   "id": "ch09-d-F011",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Problem 9.24. There is no structure to label, and the answer is a sentence: 'The carbon next to the COOH carbon (C2)'.",
+   "reason": "The new wording asks the question the answer answers. The answer does not change.",
+   "audio": false
+  },
+  {
+   "id": "ch09-d-F012",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Cumulative Problem 9.5 and its answer. Part (a) cites Chapter 6 for numbering from the carboxyl carbon. The tag lists Chapters 2, 3 and 9.",
+   "reason": "The tag should list every chapter the answer cites. I added the same change for the heading in the print answer key.",
+   "extra_edits": [
+    {
+     "file": "pages/live/597151.html",
+     "old": "(Chapters 2, 3 and 9)</strong>",
+     "new": "(Chapters 2, 3, 6 and 9)</strong>"
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch09-d-F013",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Cumulative Problem 9.4 and its answer. The answer cites Chapter 6 for esterification. The tag lists Chapters 2, 3, 4 and 9.",
+   "reason": "Same fix as ch09-d-F012. I added the same change for the heading in the print answer key.",
+   "extra_edits": [
+    {
+     "file": "pages/live/597151.html",
+     "old": "(Chapters 2, 3, 4 and 9)</strong>",
+     "new": "(Chapters 2, 3, 4, 6 and 9)</strong>"
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch09-d-F014",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence. The chapters are in brackets after the problem number. The same sentence is on 14 chapter practice pages.",
+   "reason": "'Under its number' is understood and causes no error. If the author wants 'after', it should change on all 14 pages, not on this one.",
+   "audio": false
+  },
+  {
+   "id": "ch09-d-F019",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the local copy of the Lipid Lab game (last commit 9b1830b, no local changes). Its four topics are titled 'Fatty Acids', 'Fat Reactions', 'Lipid Families' and 'Membranes & Health'. The old names 'Fatty Acid ID', 'Build & Break' and 'Lipid Line-up' are not in the file; old links are mapped to the new topics. I read the local copy only. I did not open the live game.",
+   "reason": "The page names modes the game no longer has. The new line uses the game's own titles. If the live game is behind the local copy, check the names there before this goes out.",
+   "audio": false
+  }
+ ],
+ "new_findings": [],
+ "not_checked": []
+}

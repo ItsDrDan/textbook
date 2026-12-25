@@ -1,0 +1,820 @@
+{
+ "batch": "v-ch14-1",
+ "results": [
+  {
+   "id": "ch14-a-F001",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the section list on the chapter page (review text of 597052): the 14.1 summary says thiolase cleaves acetyl-CoA to form acyl-CoA and that glycolysis makes acetyl-CoA. Checked the chemistry: thiolase splits a beta-ketoacyl CoA and releases acetyl CoA; glycolysis ends at pyruvate. Searched the raw HTML of all nine Chapter 14 pages: 'thiolase' occurs 0 times, so the text is the stored page summary, not page content. Section 14.1 never mentions thiolase.",
+   "reason": "The summary is wrong and is shown to readers, but it lives in the page settings of 597200, so no text edit can be applied here. The proposed replacement summary is accurate; someone with page-settings access must enter it.",
+   "audio": false
+  },
+  {
+   "id": "ch14-a-F002",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the 14.2 summary in the section list (review text of 597052): it says 2.5 to 3 ATP per NADH and 1.5 to 2 per FADH2. CONVENTIONS.md and the first box of 14.2 say 2.5 and 1.5. The string is not in any Chapter 14 page HTML.",
+   "reason": "Real conflict with the course values, but the text is the stored page summary of 597201. It has to be changed in page settings; the proposed wording (about 2.5 and about 1.5) matches the book.",
+   "audio": false
+  },
+  {
+   "id": "ch14-a-F004",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the opener micrograph. The dark features are regular bars crossing each fibril (Z lines) and fine dark granules. I could not pick out oval mitochondria packed between the fibrils. I did not check the source page of the image.",
+   "reason": "The alt text describes mitochondria that the cropped picture does not plainly show. The author should choose between a new picture and a corrected alt text and caption.",
+   "audio": false
+  },
+  {
+   "id": "ch14-a-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Compared the three numbered readiness questions (1, 2, 3) with the print key labels (a), (b), (c) in the raw HTML. Each label string occurs once.",
+   "reason": "Real mismatch; the new labels match the page. I added the edits for (b) and (c). Note: all 18 chapter opener pages use the same (a)(b)(c) labels, so make the same change in the others (or in the tool that builds the key) to keep the book consistent.",
+   "audio": false,
+   "extra_edits": [
+    {
+     "file": "pages/live/597052.html",
+     "old": "<strong>Your Route Through Chapter 14 (b)</strong>",
+     "new": "<strong>Readiness check 2</strong>"
+    },
+    {
+     "file": "pages/live/597052.html",
+     "old": "<strong>Your Route Through Chapter 14 (c)</strong>",
+     "new": "<strong>Readiness check 3</strong>"
+    }
+   ]
+  },
+  {
+   "id": "ch14-a-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 13.8 (597197): it says fatty acids cannot become glucose and lists glycerol from triacylglycerols as a starting material for gluconeogenesis. A Chapter 15 problem also asks which part of a fat can become glucose. The 14.1 sentence says 'fat' cannot.",
+   "reason": "The sentence contradicts Section 13.8, which it cites. The replacement is correct at this level and is one clause long.",
+   "audio": true
+  },
+  {
+   "id": "ch14-a-F007",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "The pyruvate dehydrogenase complex uses five coenzymes (thiamine pyrophosphate, lipoic acid, CoA, FAD, NAD+). Searched the whole book: lipoic acid is never mentioned, so the three-coenzyme list is the book's chosen scope here and in the Figure 14.1.3 alt text.",
+   "reason": "The sentence reads as a full list, which is a small overstatement. The reviewer's bracket ('the complex uses others too') adds a claim the book never explains. A shorter wording removes the 'full list' reading without adding anything new.",
+   "audio": true,
+   "new": [
+    "The coenzymes to know are ones you have already met:"
+   ]
+  },
+  {
+   "id": "ch14-a-F009",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Compared the one objective with the page: the Lecture Connection, Example 1 and both practice items are about pyruvate to acetyl CoA and the carbon count.",
+   "reason": "The gap is real, but adding learning objectives is the author's decision (they should match the course outline).",
+   "audio": true
+  },
+  {
+   "id": "ch14-a-F010",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the thiamine box in 14.1: it has no source line or link. I did not check the clinical statements against an outside source.",
+   "reason": "Clinical statements without a source. The author should choose and add the source.",
+   "audio": true
+  },
+  {
+   "id": "ch14-a-F012",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the caption and opened the alt text of Figure 14.1.2.",
+   "reason": "The caption is the source's 'title, then sentence' style. It repeats itself but it is correct. This is a wording preference, not a publication fix.",
+   "audio": false
+  },
+  {
+   "id": "ch14-a-F014",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Searched for 'link reaction': Section 13.4 (597192) defines it in bold ('because it links glycolysis to the citric acid cycle') before Section 14.3 uses it.",
+   "reason": "The term is already defined in 13.4, so nothing is undefined. Naming it again in 14.1 is an optional addition; the 14.1 text is correct without it.",
+   "audio": true
+  },
+  {
+   "id": "ch14-a-F015",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read 14.2: it says the eight steps are taught in 14.3, and its example and practice item are about oxidized and reduced coenzymes.",
+   "reason": "The first objective does not match the page, but replacing an objective is the author's decision.",
+   "audio": true
+  },
+  {
+   "id": "ch14-a-F016",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Table 14.2.1 on the same page says step 5 produces 1 mol GTP, and the Lecture Connection says 1 GTP (= 1 ATP). The Key Takeaways bullet says 1 molecule of ATP.",
+   "reason": "The page contradicts itself. 'GTP (counted as 1 ATP)' matches the rest of the chapter.",
+   "audio": true
+  },
+  {
+   "id": "ch14-a-F017",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the raw HTML: the caption title is only 'Respiration.' and the sentence that belongs with it sits in a blockquote under the figure. The figure is a labeled mitochondrion. The new string keeps the credit and closes figcaption and figure correctly.",
+   "reason": "A block quote used for a loose caption line is wrong markup, and the caption title says nothing. The fix moves the sentence into the caption and changes no facts.",
+   "audio": true
+  },
+  {
+   "id": "ch14-a-F018",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Found 'chain.NDSU' in the raw HTML.",
+   "reason": "Typo: missing space between two sentences.",
+   "audio": false
+  },
+  {
+   "id": "ch14-a-F020",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "The shape-change (binding change) mechanism of ATP synthase was the subject of the 1997 Nobel Prize in Chemistry, so it is not current research.",
+   "reason": "The phrase is left over from the 2011 source and dates the text. Removing four words changes nothing else.",
+   "audio": true
+  },
+  {
+   "id": "ch14-a-F022",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened nad-hl.svg: one H on the top ring carbon, in a shaded circle.",
+   "reason": "The alt text says 'H atoms' for one H. The singular is right.",
+   "audio": false
+  },
+  {
+   "id": "ch14-a-F023",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Compared the paragraph with step 5 on the same page ('GTP then hands its phosphate to ADP'). The step that makes GTP does not run backward; GTP gives a phosphate to ADP in a separate reaction. Also saw the stray hyphen in '(GTP) -another'. Checked that the new text keeps every MathJax span intact.",
+   "reason": "The old sentence is misleading and has a punctuation error. The new text is correct, shorter, and agrees with step 5.",
+   "audio": true
+  },
+  {
+   "id": "ch14-a-F024",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked against the reaction list on the page: reaction 1 makes citrate, so citrate does not go through eight reactions; the two-carbon piece is the acetyl group, not acetyl CoA. Checked the MathJax spans and the bold tag in the new text.",
+   "reason": "Three small inaccuracies in one inherited paragraph. The rewrite is accurate, about the same length, and keeps the three names of the cycle.",
+   "audio": true
+  },
+  {
+   "id": "ch14-a-F025",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Worked the structures: isocitrate is -OOC-CH2-CH(COO-)-CH(OH)-COO-. After oxidation, the carboxylate bonded to the C=O carbon stays (alpha-ketoglutarate is an alpha-keto acid). The one that leaves is on the neighboring CH carbon, the middle one. The step 3 figure agrees.",
+   "reason": "'Next to the new ketone' most naturally points to the wrong carboxylate. The new wording names the right one in plain words.",
+   "audio": true
+  },
+  {
+   "id": "ch14-a-F026",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Recomputed with the book's values: 6 x 2.5 + 2 x 1.5 + 2 = 15 + 3 + 2 = 20. The overall equation above the box ends in GTP.",
+   "reason": "The box says 2 ATP where the page says GTP, and the sentence has no period. The number 20 is right and is kept.",
+   "audio": true
+  },
+  {
+   "id": "ch14-a-F027",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Answered the question myself: in step 3 NAD+ is used and NADH + H+ is formed, so both listed choices are 'involved'. The key accepts only NAD+. With the new wording only NAD+ fits, and the printed answer still matches.",
+   "reason": "Two of the four choices can be defended as written. Asking which coenzyme accepts the hydrogens leaves one answer and tests the same idea.",
+   "audio": true
+  },
+  {
+   "id": "ch14-a-F028",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the raw link: the text 'the Krebs cycle' opens a YouTube video. The audit standard asks for link text that describes where the link goes. The new HTML is well formed and keeps href, target and rel.",
+   "reason": "Small but real: the link text names a topic, not the video. I did not add the 'turn on captions' note the reviewer mentions, because I could not confirm that this video has captions.",
+   "audio": true
+  },
+  {
+   "id": "ch14-a-F029",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "The page calls NADH and FADH2 high-energy molecules that carry energy to the chain, and they are made directly in steps 3, 4, 6 and 8.",
+   "reason": "'The only step that makes an energy carrier directly' is not true as written. Naming GTP fixes it in a few words.",
+   "audio": true
+  },
+  {
+   "id": "ch14-a-F030",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Coenzyme A is C21H36N7O16P3S, about 767 g/mol; citrate is about 189 g/mol. CoA-SH is not a small molecule.",
+   "reason": "The cell calls CoA-SH a small molecule. 'CoA-SH was released' is accurate and shorter.",
+   "audio": true
+  },
+  {
+   "id": "ch14-a-F031",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Found \\ce{ATPs} in the raw HTML.",
+   "reason": "Plural 'ATPs' is a slip; 'ATP' matches the rest of the book.",
+   "audio": true
+  },
+  {
+   "id": "ch14-a-F032",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Standard biochemistry texts list three regulated enzymes (citrate synthase, isocitrate dehydrogenase, alpha-ketoglutarate dehydrogenase), and some name isocitrate dehydrogenase and alpha-ketoglutarate dehydrogenase as the key two. The page teaches citrate synthase and isocitrate dehydrogenase.",
+   "reason": "The text states a course choice as a fact. But 'two main control points' adds a ranking that not all texts support. The author should decide the wording, for example 'two control points to know in this course'.",
+   "audio": true
+  },
+  {
+   "id": "ch14-a-F033",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the objective and the Professor Tip, Practice 14.3 and the Try It list on the page.",
+   "reason": "The objective is vague and leaves out enzyme classes and regulation, but rewriting objectives is the author's decision.",
+   "audio": true
+  },
+  {
+   "id": "ch14-a-F038",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened step1.svg and read it atom by atom. Oxaloacetate: COO-, C=O, CH2, COO-. In: acetyl CoA + H2O; out: CoA-SH; enzyme citrate synthase. Citrate: COO-, CH2, central C with HO and COO-, CH2, COO-. The last sentence (the C=O carbon becomes the central C-OH carbon) is correct chemistry.",
+   "reason": "The old alt text gave no structures, and this figure is the only place the structures appear. Other structure figures in the chapter list the groups the same way. The shading is not described, but the change it marks is stated in words.",
+   "audio": false
+  },
+  {
+   "id": "ch14-a-F039",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened step2.svg. Citrate: COO-, CH2, central C with HO and COO-, CH2, COO-. Isocitrate: COO-, CH2, H-C-COO-, HO-C-H, COO-. Enzyme aconitase. All match the proposed text.",
+   "reason": "The old alt text gave no structures, and this figure is the only place the structures appear. Other structure figures in the chapter list the groups the same way.",
+   "audio": false
+  },
+  {
+   "id": "ch14-a-F040",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened step3.svg. Isocitrate: COO-, CH2, H-C-COO-, HO-C-H, COO- (6 C). Product: COO-, CH2, CH2, C=O, COO- (5 C). CO2 leaves. The figure shows 'NADH + H+', not just NADH. The carboxylate on the middle carbon is the one lost (that carbon becomes CH2).",
+   "reason": "The old alt text gave no structures, and this figure is the only place the structures appear. Other structure figures in the chapter list the groups the same way. One change: the picture shows NADH + H+, and the step 8 alt text says so, so this one should too.",
+   "audio": false,
+   "new": [
+    "alt=\"Citric acid cycle step 3, isocitrate dehydrogenase. Isocitrate (6 C): COO minus, CH2, a CH that holds a COO minus, a CH that holds an OH, COO minus. NAD+ becomes NADH + H+ and CO2 leaves. The product is alpha-ketoglutarate (5 C): COO minus, CH2, CH2, C=O, COO minus. The CH-OH became a C=O, and the COO minus on the middle carbon left as CO2.\""
+   ]
+  },
+  {
+   "id": "ch14-a-F041",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened step4.svg. alpha-Ketoglutarate: COO-, CH2, CH2, C=O, COO-. In: CoA-SH; out: CO2; NAD+ to NADH + H+. Succinyl CoA: COO-, CH2, CH2, C=O, S-CoA. The carbon counts (5 C, 4 C) match the table on the page.",
+   "reason": "The old alt text gave no structures, and this figure is the only place the structures appear. Other structure figures in the chapter list the groups the same way. One change: the picture shows NADH + H+, so the alt text should say so, as in step 8.",
+   "audio": false,
+   "new": [
+    "alt=\"Citric acid cycle step 4, alpha-ketoglutarate dehydrogenase. alpha-Ketoglutarate (5 C): COO minus, CH2, CH2, C=O, COO minus. CoA-SH goes in, NAD+ becomes NADH + H+ and CO2 leaves. The product is succinyl CoA (4 C): COO minus, CH2, CH2, then a C=O bonded to S-CoA, a thioester. The COO minus beside the C=O left as CO2.\""
+   ]
+  },
+  {
+   "id": "ch14-a-F042",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened step5.svg. Succinyl CoA: COO-, CH2, CH2, C=O, S-CoA. GDP + Pi to GTP; CoA-SH comes off; enzyme succinyl CoA synthetase. Succinate: COO-, CH2, CH2, COO-.",
+   "reason": "The old alt text gave no structures, and this figure is the only place the structures appear. Other structure figures in the chapter list the groups the same way. The small key under the figure (P = phosphate group) is not needed because the alt text says 'phosphate'.",
+   "audio": false
+  },
+  {
+   "id": "ch14-a-F043",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened step6.svg. Succinate: COO-, CH2, CH2, COO-. FAD to FADH2. Fumarate: COO-, H-C=C-H, COO-, with the two H atoms drawn on opposite sides (trans). The page text also calls fumarate the trans isomer.",
+   "reason": "The old alt text gave no structures, and this figure is the only place the structures appear. Other structure figures in the chapter list the groups the same way.",
+   "audio": false
+  },
+  {
+   "id": "ch14-a-F044",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened step7.svg. Fumarate with trans H atoms; H2O goes in; enzyme fumarase. Malate: COO-, HO-C-H, CH2, COO-.",
+   "reason": "The old alt text gave no structures, and this figure is the only place the structures appear. Other structure figures in the chapter list the groups the same way.",
+   "audio": false
+  },
+  {
+   "id": "ch14-a-F045",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened step8.svg. Malate: COO-, HO-C-H, CH2, COO-. NAD+ to NADH + H+. Oxaloacetate: COO-, C=O, CH2, COO-. Enzyme malate dehydrogenase.",
+   "reason": "The old alt text gave no structures, and this figure is the only place the structures appear. Other structure figures in the chapter list the groups the same way.",
+   "audio": false
+  },
+  {
+   "id": "ch14-b-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the box: it teaches two targets (CO on hemoglobin means less oxygen delivered, and CO on Complex IV) and the Nursing box on the page says the same. The answer gives only the Complex IV cause. Found the second copy in the print answer key; it ends with different tags, so each copy can be matched once.",
+   "reason": "The key leaves out the cause the box itself gives first, so a correct student answer is not accepted. The new answer gives both. I added the edit for the print answer key copy.",
+   "audio": true,
+   "extra_edits": [
+    {
+     "file": "pages/live/597203.html",
+     "old": "The lactate is high because CO also binds Complex IV. Electrons can&rsquo;t reach O<sub>2</sub>, the proton gradient and ATP synthesis fall, and cells rely on anaerobic glycolysis, reducing pyruvate to lactate to regenerate NAD<sup>+</sup>.</div></div>",
+     "new": "The lactate is high for two reasons: much less O<sub>2</sub> reaches his tissues, and CO also binds Complex IV, so the O<sub>2</sub> that does arrive is used poorly. Too few electrons reach O<sub>2</sub>, the proton gradient and ATP synthesis fall, and cells rely on anaerobic glycolysis, reducing pyruvate to lactate to regenerate NAD<sup>+</sup>.</div></div>"
+    }
+   ]
+  },
+  {
+   "id": "ch14-b-F002",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the numbers: 8 H+ per turn and 3 ATP per turn is 2.7 H+ per ATP through the rotor (about 3). The bookkeeping box adds about 1 H+ for bringing ADP and phosphate in, about 4 in all. The equation and the small ATP synthase figure (label and alt text) put about 4 H+ through FO itself.",
+   "reason": "The conflict is real. The proposed sentence is correct, but applying it alone would make the text ('about three through ATP synthase') disagree more sharply with the figure beside it ('about 4 H+ through FO'). The sentence, equation and figure label should be settled together by the author.",
+   "audio": true
+  },
+  {
+   "id": "ch14-b-F003",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence and the equation, which is written with a two-way arrow.",
+   "reason": "'Equilibrium reaction' is used here in the general chemistry sense of a reversible reaction, and the rest of the sentence explains the reversal. The wording is acceptable; this is a preference.",
+   "audio": true
+  },
+  {
+   "id": "ch14-b-F004",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the objectives, the Lecture Connection and the Professor Tip, which make students responsible for regulation, inhibitors and uncouplers.",
+   "reason": "The objectives miss tested content, but writing objectives is the author's decision.",
+   "audio": true
+  },
+  {
+   "id": "ch14-b-F005",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the objective.",
+   "reason": "Vague verb, but rewriting objectives is the author's decision.",
+   "audio": true
+  },
+  {
+   "id": "ch14-b-F006",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted in the raw HTML: F with letter O 7 times, F with zero 4 times. The Professor Tip tells students they will see both and that they mean the same part. The upper text says ATP synthase has several subunits and two major parts; the same sentence under review starts 'The enzyme has two parts'.",
+   "reason": "Calling FO and F1 'subunits' contradicts the page, so 'part' is right. I kept the zero: the reviewer's edit changes one of three zeros in the paragraph, and the page already explains the two spellings. Whether to use the letter O everywhere is the author's choice.",
+   "audio": true,
+   "new": [
+    "the <strong>F<sub>0</sub></strong> part is the channel for proton flow, and the <strong>F<sub>1</sub></strong> part is the site"
+   ]
+  },
+  {
+   "id": "ch14-b-F007",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Found 'two shuttles' three times (opening line and heading in 14.4, item 5 of the 14.6 summary). The page also names the carriers 'mobile electron carriers'.",
+   "reason": "This is the author's lecture picture (stations, shuttles, turbine), used on purpose and consistently. It might confuse, but it is not wrong, and the edit would change only one of the three places.",
+   "audio": true
+  },
+  {
+   "id": "ch14-b-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the 14.5 headings: 'Malate-aspartate shuttle (heart, liver, kidney)' and 'Glycerol-3-phosphate shuttle (skeletal muscle, brain)'.",
+   "reason": "Heart is muscle and gives 32, so 'skeletal muscle' is the accurate word and matches 14.5.",
+   "audio": true
+  },
+  {
+   "id": "ch14-b-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Found F<sub>O,</sub> in the raw HTML.",
+   "reason": "The comma is inside the subscript. Moving it out is a pure typo fix.",
+   "audio": false
+  },
+  {
+   "id": "ch14-b-F010",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 13.1: it names the sub-stages Stage 3i, 3ii and 3iii, and its exam note repeats those names. The 14.4 sentence lacks the comma after 'complex V'.",
+   "reason": "Missing comma, and the stage name now matches where the stages are defined.",
+   "audio": true
+  },
+  {
+   "id": "ch14-b-F011",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 13.1 ('Stage 3ii: electron transport'). 'In this part 2 of stage 3' is not grammatical.",
+   "reason": "The new opening is correct, reads cleanly, and uses the name from Section 13.1.",
+   "audio": true
+  },
+  {
+   "id": "ch14-b-F012",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence in the raw HTML.",
+   "reason": "Grammar fix (missing article); the bold term is kept.",
+   "audio": true
+  },
+  {
+   "id": "ch14-b-F013",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence in the raw HTML.",
+   "reason": "Grammar fix: three complexes need the plural.",
+   "audio": true
+  },
+  {
+   "id": "ch14-b-F014",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence: its grammar says the animals are brown. Brown fat is brown because of its many mitochondria, which hold iron-containing cytochromes.",
+   "reason": "The old sentence states the wrong thing by accident. The rewrite is accurate, and the comma moves out of the bold term.",
+   "audio": true
+  },
+  {
+   "id": "ch14-b-F015",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Compared with the other equations on the page, which type P_{i} inside \\ce{}. I could not render MathJax here, so the check is by reading the source only.",
+   "reason": "The i of Pi is not a subscript in this one equation. The fix matches the page's other equations.",
+   "audio": false
+  },
+  {
+   "id": "ch14-b-F016",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence before the figure, the caption and the sentence after.",
+   "reason": "The sentence repeats the caption but is correct. Removing repetition is a style choice.",
+   "audio": true
+  },
+  {
+   "id": "ch14-b-F017",
+   "verdict": "AUTHOR",
+   "valid": "could not check",
+   "severity_ok": true,
+   "check": "Read the box: no source is given. I did not check the 10% figure or current post-arrest temperature guidance against an outside source.",
+   "reason": "The sentence explains a mechanism and does not claim routine use, so it is not clearly wrong. Clinical wording and the choice of a source belong to the author.",
+   "audio": true
+  },
+  {
+   "id": "ch14-b-F019",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": false,
+   "check": "Recomputed: 28 / 32 = 87.5% is the share from oxidative phosphorylation (the page's own Exercise 1). Without oxygen the cycle stops too (the page says so and gives 2 ATP, one-sixteenth), so the loss is 30 / 32 = 93.75%, about 94%.",
+   "reason": "'Nearly 90%' understates the loss the same page describes. The new text gives the right number and the reason. I would rate this Minor: the old figure is the correct share for oxidative phosphorylation.",
+   "audio": true,
+   "severity": "Minor"
+  },
+  {
+   "id": "ch14-b-F020",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Recomputed: 30 x 4 + 8 x 4 + 12 x 9 = 260 Calories. 260 / 140 x 30 = 55.7, which rounds to 56 minutes. 140 / 30 = 4.67 (about 4.7). The key's 55 comes from rounding the rate first (260 / 4.7 = 55.3). '55 minutes' occurs once in the page.",
+   "reason": "The printed answer carries an early rounding error. The new line gets 56 in one step and keeps the 4.7 figure.",
+   "audio": true
+  },
+  {
+   "id": "ch14-b-F021",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the 14.5 heading 'Glycerol-3-phosphate shuttle (skeletal muscle, brain)'; the same bullet lists heart under the other shuttle.",
+   "reason": "'Skeletal muscle' matches the section heading.",
+   "audio": true
+  },
+  {
+   "id": "ch14-b-F022",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Web search: muscle biopsies before and after a 30-second all-out sprint show glycogen down by about 25%. So 'much of its glycogen within a minute' overstates it.",
+   "reason": "The claim has no source and is too strong. The softer wording keeps the point and needs no number.",
+   "audio": true
+  },
+  {
+   "id": "ch14-c-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read 14.3, Carbon balance: the two CO2 released in a turn are not the two carbons that just came in as acetyl. The guide says the acetyl carbons are gone as CO2.",
+   "reason": "The guide states what 14.3 corrects. 'Two carbons have left as CO2' is true and just as short.",
+   "audio": false
+  },
+  {
+   "id": "ch14-c-F002",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read both sentences.",
+   "reason": "The second sentence repeats the first but states the course value in its standard form (30 to 32 ATP per glucose). Nothing is wrong; cutting it is a style choice.",
+   "audio": false
+  },
+  {
+   "id": "ch14-c-F003",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the seven summary paragraphs: all but paragraph 4 end with a section link. Section 14.5 has the 'Energy in food' text and the label example (Example 4). The link uses the same form as the other links on the page.",
+   "reason": "The page promises a section pointer for every paragraph and one is missing. The added pointer is correct.",
+   "audio": false
+  },
+  {
+   "id": "ch14-c-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same paragraph lists heart under the malate-aspartate shuttle; the 14.5 heading says skeletal muscle.",
+   "reason": "'Skeletal muscle' is accurate. The concept map box still says 'muscle, brain: 30' and should be changed when the map is redrawn.",
+   "audio": false
+  },
+  {
+   "id": "ch14-c-F005",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the concept map: one top box, Acetyl CoA, with four arrows labeled 'enters', 'NADH, FADH2 go to', 'H+ flows back through' and 'total'. Only the first makes a true sentence starting from acetyl CoA.",
+   "reason": "The map's links do not read as true statements. It needs a redraw as a chain, which is the author's job.",
+   "audio": false
+  },
+  {
+   "id": "ch14-c-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "The page has no 'Key Idea' label; the heading is 'Chapter Summary' and item 3 is 'ATP from one glucose'.",
+   "reason": "Broken cross-reference. The new wording names the item as the page does.",
+   "audio": false
+  },
+  {
+   "id": "ch14-c-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Example 3: the problem asks for the coenzyme (if any); parts (a), (b) and (c) answer it and part (d) does not. Problem 14.40 answers the same step with the same sentence.",
+   "reason": "The solution skips one thing the problem asks for. The added sentence is correct and copies the book's own wording.",
+   "audio": false
+  },
+  {
+   "id": "ch14-c-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the list in the raw HTML.",
+   "reason": "Typo: 'and' appears twice in one list.",
+   "audio": false
+  },
+  {
+   "id": "ch14-c-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Section 14.3 teaches one NADH-inhibited control point, isocitrate dehydrogenase. Malate dehydrogenase is not an allosteric enzyme.",
+   "reason": "'NADH inhibits them allosterically' is too broad for all three dehydrogenases. The new wording matches what the chapter teaches.",
+   "audio": false
+  },
+  {
+   "id": "ch14-c-F011",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the question and the answer.",
+   "reason": "The answer is correct and complete; only its first two words are a loose lead-in. This is cosmetic.",
+   "audio": false
+  },
+  {
+   "id": "ch14-c-F012",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the question and the answer.",
+   "reason": "The answer is correct and complete; only its first two words are a loose lead-in. This is cosmetic.",
+   "audio": false
+  },
+  {
+   "id": "ch14-c-F013",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Checked 2 / 32 = 1/16.",
+   "reason": "'Roughly 16 times less' is informal but clear and numerically right. This is a wording preference.",
+   "audio": false
+  },
+  {
+   "id": "ch14-c-F014",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Checked 2 / 32 = 1/16.",
+   "reason": "'Roughly 16 times less' is informal but clear and numerically right. This is a wording preference.",
+   "audio": false
+  },
+  {
+   "id": "ch14-c-F016",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "The mitochondria are part of the cytoplasm, so choice A is not strictly wrong. CONVENTIONS.md uses 'cytosol'. The key (B) and its explanation are unchanged.",
+   "reason": "One word makes the distractor clearly wrong and matches the book's term.",
+   "audio": false
+  },
+  {
+   "id": "ch14-c-F017",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "The question asks why cyanide kills so rapidly; the answer gives the block but not the speed. The added facts are already in the book: 14.4 says cells store only seconds' worth of ATP and glycolysis alone cannot meet demand; Cumulative Problem 14.4 says death follows within minutes.",
+   "reason": "The answer does not address 'rapidly'. The addition uses only statements the book already makes.",
+   "audio": false
+  },
+  {
+   "id": "ch14-c-F018",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "The question asks why cyanide kills so rapidly; the answer gives the block but not the speed. The added facts are already in the book: 14.4 says cells store only seconds' worth of ATP and glycolysis alone cannot meet demand; Cumulative Problem 14.4 says death follows within minutes.",
+   "reason": "The answer does not address 'rapidly'. The addition uses only statements the book already makes.",
+   "audio": false
+  },
+  {
+   "id": "ch14-c-F019",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Section 14.3 lists two control points and does not rank them. Many texts call isocitrate dehydrogenase the main regulated step. Standard texts list three regulated enzymes, not two.",
+   "reason": "The existing phrase is defensible and does not contradict 14.3. The replacement ('one of the cycle's two regulated steps') would state as fact a count that general biochemistry does not support. See also ch14-a-F032.",
+   "audio": false
+  },
+  {
+   "id": "ch14-c-F020",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Section 14.3 lists two control points and does not rank them. Many texts call isocitrate dehydrogenase the main regulated step. Standard texts list three regulated enzymes, not two.",
+   "reason": "The existing phrase is defensible and does not contradict 14.3. The replacement ('one of the cycle's two regulated steps') would state as fact a count that general biochemistry does not support. See also ch14-a-F032.",
+   "audio": false
+  },
+  {
+   "id": "ch14-c-F021",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the table HTML: header cells have no scope and row labels are plain cells. The page's own CSS keeps th and td as table cells on phones, so a row header will not be hidden. Four other pages in the book already use scope=\"row\".",
+   "reason": "A small accessibility gain for a table that students must read row by row. The HTML is valid. Most tables in the book lack scope, so this fixes one table only.",
+   "audio": false
+  },
+  {
+   "id": "ch14-c-F022",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the stem: it asks for the ATP from each line and the total.",
+   "reason": "'Complete the tally' is understood as 'do the full tally'. The task is clear; this is a wording preference.",
+   "audio": false
+  },
+  {
+   "id": "ch14-c-F023",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Worked the case both ways. Every finding in the stem also fits carbon monoxide as Section 14.4 teaches it (a pulse oximeter reads falsely normal after smoke or exhaust exposure). The answer says the normal saturation shows oxygen is delivered normally. Carboxyhemoglobin is measured by a blood test, so the added clause is realistic. The answer text needs no change.",
+   "reason": "As written, a student who learned 14.4 can fairly answer carbon monoxide or distrust the oximeter. Ruling out CO in the stem makes cyanide the one answer and keeps the key correct.",
+   "audio": false
+  },
+  {
+   "id": "ch14-c-F024",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Sucrose is a disaccharide of glucose and fructose; 'the same glucose' had nothing to refer to.",
+   "reason": "The stem now names glucose in both halves, which part (a) needs.",
+   "audio": false
+  },
+  {
+   "id": "ch14-c-F025",
+   "verdict": "AUTHOR",
+   "valid": "could not check",
+   "severity_ok": true,
+   "check": "Read part (c) and its answer: no source, and the idea is not taught in the chapter. The 14.4 Dental Hygiene box says the caries streptococci lack an electron transport chain and that oxygen suppresses the anaerobes of deep gum pockets. I did not check the dental microbiology claim against an outside source.",
+   "reason": "The answer rests on an unsourced claim that sits uneasily with what the chapter teaches. The author should add a source or reword part (c).",
+   "audio": false
+  },
+  {
+   "id": "ch14-c-F026",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Section 14.4 says ATP synthase has several subunits and two major parts, FO and F1. The answer to 14.66 does not use the word 'subunit'.",
+   "reason": "FO and F1 are parts made of many subunits. 'Two parts' matches 14.4 and the answer.",
+   "audio": false
+  },
+  {
+   "id": "ch14-c-F028",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 11.4: its table files cyanide under noncompetitive ('adding more O2 does not reverse it, so it behaves like a noncompetitive inhibitor') and the 11.8 guide repeats it. The answer here never names that class. Web search: carbon monoxide binds the oxygen site of cytochrome c oxidase in competition with oxygen, and cyanide inhibition does not depend on oxygen level. The old last sentence says the blood is full of oxygen for both poisons, which is not true for carbon monoxide.",
+   "reason": "The question asks for Chapter 11 language and the answer does not give it. The new answer matches Section 11.4. I removed 'which is its main danger', a ranking the book does not source, and pointed to Section 14.4 instead.",
+   "audio": false,
+   "new": [
+    "y><div>(a) <strong>O<sub>2</sub></strong>, which accepts four electrons and four H<sup>+</sup> to become <strong>two H<sub>2</sub>O</strong>. (b) As electrons pass down the chain, the complexes pump H<sup>+</sup> out of the matrix, building a concentration gradient across the inner membrane. H<sup>+</sup> flows back in only through <strong>ATP synthase</strong>, and that flow turns the enzyme and drives ADP + P<sub>i</sub> &rarr; ATP (chemiosmosis, oxidative phosphorylation). (c) They bind tightly to the iron (and copper) of the heme a<sub>3</sub>&ndash;Cu<sub>B</sub> center of cytochrome c oxidase, the very site where O<sub>2</sub> is reduced. <strong>Carbon monoxide competes with O<sub>2</sub></strong> for that site, so it acts as a competitive inhibitor. <strong>Cyanide binds so tightly that more O<sub>2</sub> does not reverse it, so it behaves like a noncompetitive inhibitor</strong> (Section 11.4). It is not covalently bound, so it is still reversible, which is why the antidote hydroxocobalamin can pull it off (Problem 14.52). With complex IV blocked, electrons cannot reach O<sub>2</sub>, NADH piles up, the gradient collapses, and ATP production stops in every cell at once. With cyanide this happens even though the blood is full of oxygen; carbon monoxide also keeps hemoglobin from carrying O<sub>2</sub> (Section 14.4)."
+   ]
+  },
+  {
+   "id": "ch14-c-F029",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 11.4: its table files cyanide under noncompetitive ('adding more O2 does not reverse it, so it behaves like a noncompetitive inhibitor') and the 11.8 guide repeats it. The answer here never names that class. Web search: carbon monoxide binds the oxygen site of cytochrome c oxidase in competition with oxygen, and cyanide inhibition does not depend on oxygen level. The old last sentence says the blood is full of oxygen for both poisons, which is not true for carbon monoxide.",
+   "reason": "The question asks for Chapter 11 language and the answer does not give it. The new answer matches Section 11.4. I removed 'which is its main danger', a ranking the book does not source, and pointed to Section 14.4 instead.",
+   "audio": false,
+   "new": [
+    "p><div>(a) <strong>O<sub>2</sub></strong>, which accepts four electrons and four H<sup>+</sup> to become <strong>two H<sub>2</sub>O</strong>. (b) As electrons pass down the chain, the complexes pump H<sup>+</sup> out of the matrix, building a concentration gradient across the inner membrane. H<sup>+</sup> flows back in only through <strong>ATP synthase</strong>, and that flow turns the enzyme and drives ADP + P<sub>i</sub> &rarr; ATP (chemiosmosis, oxidative phosphorylation). (c) They bind tightly to the iron (and copper) of the heme a<sub>3</sub>&ndash;Cu<sub>B</sub> center of cytochrome c oxidase, the very site where O<sub>2</sub> is reduced. <strong>Carbon monoxide competes with O<sub>2</sub></strong> for that site, so it acts as a competitive inhibitor. <strong>Cyanide binds so tightly that more O<sub>2</sub> does not reverse it, so it behaves like a noncompetitive inhibitor</strong> (Section 11.4). It is not covalently bound, so it is still reversible, which is why the antidote hydroxocobalamin can pull it off (Problem 14.52). With complex IV blocked, electrons cannot reach O<sub>2</sub>, NADH piles up, the gradient collapses, and ATP production stops in every cell at once. With cyanide this happens even though the blood is full of oxygen; carbon monoxide also keeps hemoglobin from carrying O<sub>2</sub> (Section 14.4)."
+   ]
+  },
+  {
+   "id": "ch14-c-F030",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "DNP is C6H4N2O5, about 184 g/mol, with an OH and two polar nitro groups, so it is neither large nor simply nonpolar. Its anion crosses membranes because the charge is spread over the ring and the nitro groups. Chapter 4 already teaches that the ring spreads the charge of a phenoxide ion; 'electron-withdrawing' appears nowhere else in the book.",
+   "reason": "The old reason is wrong and uses an untaught term. The new reason is correct and uses an idea from Chapter 4.",
+   "audio": false
+  },
+  {
+   "id": "ch14-c-F031",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "DNP is C6H4N2O5, about 184 g/mol, with an OH and two polar nitro groups, so it is neither large nor simply nonpolar. Its anion crosses membranes because the charge is spread over the ring and the nitro groups. Chapter 4 already teaches that the ring spreads the charge of a phenoxide ion; 'electron-withdrawing' appears nowhere else in the book.",
+   "reason": "The old reason is wrong and uses an untaught term. The new reason is correct and uses an idea from Chapter 4.",
+   "audio": false
+  },
+  {
+   "id": "ch14-c-F032",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the topic labels in the local copy of the game (github/metabolism/index.html, commit 8441502): 'Put it in order', 'Coenzyme count', 'Name the reaction'. No topic is named 'Pathway Order' or 'Count the Coenzymes'.",
+   "reason": "The page sends students to topic names that do not exist in the game. The new names are the game's own. The Chapter 13 and 15 games pages use the same old names.",
+   "audio": false
+  }
+ ],
+ "new_findings": [
+  {
+   "severity": "Minor",
+   "category": "EDITORIAL",
+   "page": "597243, 597245",
+   "section": "13.x and 15.x Practice Games",
+   "issue": "The Metabolic Marathon lines on the Chapter 13 and Chapter 15 games pages use the same topic names that ch14-c-F032 corrects ('Pathway Order', 'Count the Coenzymes'). The game's labels are 'Put it in order' and 'Coenzyme count'.",
+   "evidence": "Review text of 597243 line 15 and 597245 line 15; labels read from github/metabolism/index.html. I did not check whether another batch already covers these two pages, or what the game calls 'Fuel Fates' at topic level (the category is 'Fuel Fates & Health').",
+   "fix": "Use the game's own labels on those two pages as well."
+  }
+ ],
+ "not_checked": []
+}

@@ -1,0 +1,17 @@
+{
+ "packet": "ch01-d",
+ "pages_reviewed": [
+  "597061",
+  "597062"
+ ],
+ "images_viewed": 52,
+ "images_total": 52,
+ "assessment_items": 34,
+ "not_reviewed": [
+  "Embedded 'Try It' question sets (43 intermolecular-force items on 1.8 and 1.9; 20 bonding-and-shape items on 1.9): the bank items were not solved here; they belong to the bank packets.",
+  "The five embedded YouTube videos, the read-aloud recording for 1.8, and the H-Bond Lab game were not played or opened, so their content, chapter time stamps and captions were not checked.",
+  "External source links were not opened, except the OpenStax Chemistry 2e Section 10.1 page (fetched) and a web search that confirmed the January 31, 2026 Highway 99 pileup."
+ ],
+ "limits": "52 image references = 42 different image files, all opened; 10 are repeats of the same file. The review text for 597061 left out the Learning Objectives box, so I read it from the raw HTML. The OpenStax license was taken from a machine summary of the live OpenStax page (it reported CC BY-NC-SA); Chemistry 2e was first released under CC BY 4.0, so a librarian should confirm which license applies to the copied figures and text. The origin of the '927 kJ' paragraph (Averill and Eldredge?) and of Table 1.8.3 (CK-12-based Introductory Chemistry?) is my recollection and was not confirmed. Cal/OSHA section 3395 industry limits are from my knowledge of the regulation; I did not open the cited page. Heading levels and table markup were read from the raw HTML, not tested with a screen reader. The assessment file has 34 entries: 31 items solved here and 3 entries that record the embedded bank sets as not checkable.",
+ "summary": "Both pages are scientifically sound: all 31 worked examples, exercises and case questions were solved independently; 30 keyed answers match fully and 1 (acetaminophen acceptors in 1.8) is right but incomplete by the page's own rule; every boiling point, molar mass and electron count checked out, and all structures (including the DNA base pairs and the author's diamond model) are drawn correctly. No Critical findings. Major 1: Section 1.8 credits only Ball, Hill and Scott for its text, but much of it (the HCl/F2 comparison, Examples and Exercises 1 to 3, the halogen table, the DNA passage and the gecko box) is OpenStax Chemistry 2e 10.1; three figures are also credited to Ball that are OpenStax figures. Major 2: in the 1.9 acetaminophen example the alt text of the question picture names the amide group and the benzene ring with OH, giving away the answer. Moderate: 'N, O and F are the three most electronegative elements' appears twice in 1.8 and contradicts the book's own values (Cl = N = 3.0 in 1.4); the Professor Tip gives N-H a four-carbon solubility limit while Chapter 7 says five or six (same sentence in 1.5); the 1.8 learning objectives do not match what the page teaches; the 1.8 heading levels put London dispersion forces under 'Hydrogen Bonding and DNA'; the acetaminophen acceptor answer leaves out N without comment. Minor items are a duplicate table caption, astatine values shown as measured, a drawing flaw in the acetaminophen figure (bond ends at H of NH), two over-absolute Key Terms definitions, and small wording and typography points. No equity concerns: the Valley Connection and outdoor-worker heat note are respectful and relevant. Any text edit to 1.8 means its read-aloud recording should be re-recorded."
+}

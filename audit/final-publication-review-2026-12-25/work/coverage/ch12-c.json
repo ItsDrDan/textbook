@@ -1,0 +1,18 @@
+{
+ "packet": "ch12-c",
+ "pages_reviewed": [
+  "597182",
+  "597184"
+ ],
+ "images_viewed": 4,
+ "images_total": 4,
+ "assessment_items": 29,
+ "not_reviewed": [
+  "\"Try It: From gene to protein\" set on 12.10: built by a keyword query on the nucleic bank, so the questions shown vary; not solved here (bank packets cover the nucleic bank).",
+  "Read-aloud recording for 12.9 (listen.html?s=12.9): link opens, audio not listened to, so it was not compared with the page text.",
+  "The two YouTube videos were not watched; titles and channel were confirmed, run times and captions were not.",
+  "Rendered page (MathJax, glossary pop-ups, mobile layout, print PDF) was not opened; review used the review text, the raw HTML and the image files."
+ ],
+ "limits": "Full-year 2025 California Valley fever count could not be read (CDPH dashboard is interactive). RadioGraphics DOI refused automated access (403). Public-domain status of the NHGRI fingerprint image was taken from the caption, not confirmed on NHGRI. Factor VIII and erythropoietin host cells rest on search results and standard knowledge, not on reading each product label.",
+ "summary": "No Critical or Major findings. 41 findings: 6 Moderate, 35 Minor. Every answer key is right; all 64 codons in the reference table were checked by script and are right; the four worked examples and six exercises solve as keyed.\nMain science issue (12.9 Lecture Connection step 4 and Summary, and 12.10 summary item 10): the text says bacteria make factor VIII, erythropoietin and the hepatitis B/HPV vaccine proteins. Factor VIII and erythropoietin are made in mammalian cells and the vaccine proteins in yeast. One-sentence fixes given.\n12.10 Common Mistakes says \"only base pairing happens on the ribosome\", which contradicts the page’s own statement that rRNA forms the peptide bond. 12.10 item 3 says \"Only retroviruses run transcription backward\" (too absolute).\n12.9 \"Genetic testing\" paragraph (kept from the source text) has a broken sentence, uses \"congenital\" for \"inherited\", and says \"defective gene\" four times; a replacement paragraph is given.\nCRISPR (Casgevy, FDA, December 8, 2023), Human Genome Project dates, and the CDC Valley fever statements were checked on the web and are current. The Valley fever \"kept rising in 2025\" sentence is from a mid-2025 release and should get the full-year number.\nFigures: all four are correct and match their text, captions and alt text (EcoRI cut and sticky ends, primer directions and 5′/3′ labels in PCR, the doubling panel, the NHGRI gel, the concept map). Alt texts are full descriptions; none leaks an answer.\nSmall assessment wording fixes: Practice 12.9(a) \"first two steps\", 12.9(d) closed list, Exercise 2 needs \"double-stranded\", Exercise 5 reason, Example 4(b) \"first T of the third codon\".\nEditorial: E. coli not italic in four places, a few awkward sentences in the adapted text, learning objectives that start with \"Understand\", undefined \"palindrome\", ALARA and HSV-1 in the guide.\nChapter Guide summary agrees with Sections 12.1 to 12.9 apart from the points above; all section links, the 35-term count and the cross-references (Pure As Gold, Chargaff example, DNA extraction lab, codon wheel in 12.4, UDP in Chapter 13) were checked."
+}

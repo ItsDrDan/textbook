@@ -1,0 +1,145 @@
+{
+ "batch": "v-bank-metabolism-1-1",
+ "results": [
+  {
+   "id": "bank-metabolism-1-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Worked the reaction: aspartate + α-ketoglutarate gives oxaloacetate + glutamate. Aspartate is a reactant there, so 'oxaloacetate and aspartate form' is wrong. The new sentence is right and leads into the sentence that follows it. Key (pyruvate and glutamate) is right. old occurs once in x[3].",
+   "reason": "The feedback states wrong chemistry. The new sentence is correct and plain.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-1-F002",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read 15.4 (597209): 'Their structures, ketosis and ketoacidosis are taught in Section 15.5'; 'acetoacetate' is not on the page. The 15.4 Try It frame ('β-Oxidation and ketone bodies') lists fb-3B-0159 by id, and so does the 15.5 frame. js/widget.js uses sec only for the chmax filter, by chapter number, so a retag inside one chapter changes no set.",
+   "reason": "The names of the ketone bodies are taught in 15.5, but the item is in the 15.4 frame. The real fix is to take it out of that frame, which is a page edit and the author's choice.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-1-F003",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as F002. Which ketone bodies are acids, and ketoacidosis, are 15.5 content. The 15.4 frame lists fb-3B-0179 by id.",
+   "reason": "Same decision as F002: take it out of the 15.4 frame or leave it.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-1-F004",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the item: the stem gives both structures, so it can be answered from redox ideas taught before 15.4. The 15.4 frame lists fb-3B-0309 by id.",
+   "reason": "Low priority. The item works in the 15.4 set as it is. The author can retag it with F002 and F003 or leave it.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-1-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Genesis and lysis are Greek words. Read 13.1 (597188): 'Use the Greek roots ... -lysis = loosening, splitting apart ... -gen- = birth, origin'. old occurs once in h.",
+   "reason": "'Latin' is a factual slip that the book contradicts.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-1-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read js/fbx.js: show() sets S.order to a shuffle of the four choices, so 'the last choice' on screen is usually not c[3]. The new sentence describes c[3] correctly. old occurs once in w.",
+   "reason": "A position reference breaks when choices are shuffled. The new sentence names the choice by what it says.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-1-F007",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the card picture for fb-3B-0321: the label reads '← Carbamoyl phospha'. Checked fCycle: the label starts near x = 305 and the viewBox ends at x = 490.",
+   "reason": "The label is cut off. The fix is in the drawing code (or the figure data), so it goes to the author.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-1-F008",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the cards for fb-3B-0313 and 0321: on the left side '→ NADH', '→ FADH2', '→ Urea' and '→ Fumarate' point at the ring and '← H2O' points away. fCycle writes '→ ' for every output and '← ' for every input on both sides. svgT writes a default fill before the custom one, and the labels are all drawn dark.",
+   "reason": "The arrows can be read the wrong way on the left half. This is a change to js/fbx.js, so the author decides.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-1-F009",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read js/fbx.js: fCycle returns aria-label=\"metabolic cycle\" and fPath returns aria-label=\"metabolic pathway\". figBlock adds no other text.",
+   "reason": "A screen-reader user gets two words for a figure the question depends on. Code change; author.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-1-F010",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Listed the choices: 0177 106/108/110/129, 0303 134/136/138/140, 0317 162/164/166/197, 0465 64/66/68/114, 0175 12.5/15/13.5/25, 0304 13/18/15/16, 0467 32/34/36/38. The key is the lowest number in all seven; only 0157 differs. Checked the proposed new distractors: 96, 124, 152 and 54 are right for the stated mistake.",
+   "reason": "The pattern is real. New distractors change what the items test, so the author decides.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-1-F012",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read 13.4 (597192): it says 'phase I (steps 1–5)'; 'energy-investment phase' is in 13.5 and in the Chapter 13 practice problems. The stem's term explains itself and the hint says which steps to count. The feedback lines x[2] and x[3] say 'payoff half' and 'investment half', so the new stem would no longer match them.",
+   "reason": "The stem is clear and correct as it is. The change is a wording preference and would leave the feedback out of step.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-1-F013",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Worked it: 2 × 12.5 = 25 ATP for the two pyruvates; one whole glucose gives 32 in this book. 'Two pyruvates, one whole glucose' can be read as one glucose = 25. The reviewer's new wording ('the number that one glucose gives') is still unclear. The explanation w has the same short form, so I added a matching edit. old occurs once in x[3] and in w.",
+   "reason": "Problem is real. I used the plainer wording that the reviewer's own fix note asks for.",
+   "new": [
+    "25 is the yield for the two pyruvates that come from one glucose."
+   ],
+   "extra_edits": [
+    {
+     "file": "bank/metabolism.json",
+     "item": "fb-3B-0175",
+     "field": "w",
+     "old": "25 is for two pyruvates (one glucose)",
+     "new": "25 is for the two pyruvates that come from one glucose"
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-1-F014",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence: the subject of 'leaving as fumarate' is aspartate, and the rest of aspartate does leave as fumarate. The chemistry is right.",
+   "reason": "The sentence is correct as written. The new wording is a little clearer but this is a style change.",
+   "audio": false
+  },
+  {
+   "id": "bank-metabolism-1-F019",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted in the bank files: the side-by-side form NH<sub>4</sub><sup>+</sup> is used 22 times (18 in metabolism.json) and the stacked form 15 times. Both show a correct NH4+.",
+   "reason": "This is typesetting only, and four edits would not make the bank consistent. A bank-wide pass is the author's choice.",
+   "audio": false
+  }
+ ],
+ "new_findings": [],
+ "not_checked": []
+}

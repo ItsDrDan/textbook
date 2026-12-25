@@ -1,0 +1,248 @@
+{
+ "batch": "v-bank-lipids-1",
+ "results": [
+  {
+   "id": "bank-lipids-1-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 9.2 (597145): 'pancreatic lipase in the small intestine stops partway: it releases 2 fatty acids and leaves a monoacylglycerol'. 15.1 (597211) objective says the same. Rebuilt the drawing with RDKit: C17H30O6, butanoyl on both outer glycerol carbons, hexanoyl on the middle one. So real pancreatic lipase would give choice 3, not the key. With the new stem (complete acid hydrolysis) the products are glycerol, two butanoic acids and one hexanoic acid: the keyed choice only. old occurs once in q.",
+   "reason": "The stem states something the book says is false, and it makes a distractor the true answer. The new stem fixes that and keeps the key the single right answer.",
+   "audio": false
+  },
+  {
+   "id": "bank-lipids-1-F002",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as F001. The hint repeats 'Lipase hydrolyzes every ester bond'. The new first sentence matches the new stem; the rest of the hint is kept. old occurs once in h.",
+   "reason": "Needed so the hint agrees with the corrected stem. Apply together with F001.",
+   "audio": false
+  },
+  {
+   "id": "bank-lipids-1-F003",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as F001. The two acids that choice 3 names would be the two butanoic acids, so 'the three chains are not all identical' does not bear on that choice. The new feedback is true and agrees with 9.2 and 15.1. old occurs once in x[3].",
+   "reason": "Needed so the feedback agrees with the corrected stem. It also tells the student why the lipase answer is tempting. Apply together with F001.",
+   "audio": false
+  },
+  {
+   "id": "bank-lipids-1-F004",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the s data: atoms 0, 1, 2 are C at (0,1), (0,0), (0,-1) with ester O atoms at (0,2) and (0,-2); angles at atoms 0 and 2 are 180 degrees. The card picture shows one carbon with three O atoms. Rebuilt with RDKit: C57H104O6, three 18-carbon chains, 3 C=C. Then I drew the proposed change myself with the widget's own code (FBX.structBlock in Chromium): all three glycerol carbons show as corners, angles are 127 degrees at each glycerol carbon, nothing overlaps (nearest atom 1.118 units) and the chains do not move.",
+   "reason": "The drawing is wrong and the coordinate change is right. Exact change, field s, first structure (s[0].a): atom index 0 from [\"C\",0,1,0,0] to [\"C\",0.5,1,0,0] and atom index 2 from [\"C\",0,-1,0,0] to [\"C\",0.5,-1,0,0]. Nothing else changes. The edit names no field; it is s.",
+   "new": [
+    "[\"C\",0.5,1,0,0],[\"C\",0,0,0,0],[\"C\",0.5,-1,0,0]"
+   ],
+   "audio": false
+  },
+  {
+   "id": "bank-lipids-1-F005",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as F004 on fb-3B-0854: same straight line in the data, C57H104O6 by RDKit, 3 C=C in all (one chain with 2, one with 1, one saturated). I drew the change with the widget code: three glycerol corners, no overlap. The explanation still fits the new picture (top chain 1 C=C, bottom chain 2, middle chain drawn to the left is saturated), so the key of 3 mol holds.",
+   "reason": "The drawing is wrong and the coordinate change is right. Exact change, field s, first structure (s[0].a): atom index 0 from [\"C\",0,1,0,0] to [\"C\",0.5,1,0,0] and atom index 2 from [\"C\",0,-1,0,0] to [\"C\",0.5,-1,0,0]. Nothing else changes. The edit names no field; it is s.",
+   "new": [
+    "[\"C\",0.5,1,0,0],[\"C\",0,0,0,0],[\"C\",0.5,-1,0,0]"
+   ],
+   "audio": false
+  },
+  {
+   "id": "bank-lipids-1-F006",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read molDesc in js/fbx.js: it maps each atom from fields 0 to 4 only; the letter is field 5 and is never read. skelSVG puts role=\"img\" and that label on the SVG, so the drawn letters are not spoken. No other spoken text is added in the mount code. Ran molDesc on fb-3B-0855: the text has no a, b, c or d.",
+   "reason": "A screen-reader user cannot answer this item. The fix is a change to js/fbx.js, so it goes to the author.",
+   "audio": false
+  },
+  {
+   "id": "bank-lipids-1-F007",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same code check as F006. Ran molDesc on fb-3B-0945: 'skeletal structure, 8 carbons, O double-bonded to an end carbon, OH on an end carbon'. No letters.",
+   "reason": "A screen-reader user cannot answer this item. The fix is a change to js/fbx.js, so it goes to the author.",
+   "audio": false
+  },
+  {
+   "id": "bank-lipids-1-F008",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same code check as F006. fb-3B-0946 uses the same drawing and gets the same spoken text with no letters.",
+   "reason": "A screen-reader user cannot answer this item. The fix is a change to js/fbx.js, so it goes to the author.",
+   "audio": false
+  },
+  {
+   "id": "bank-lipids-1-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Solved it: 0 + 1 + 2 = 3 C=C per molecule, 2.0 mol × 3 = 6.0 mol only if every C=C reacts. Food hydrogenation is often partial, and then '3.0 mol; melting point rises' can also be true. old occurs once in q.",
+   "reason": "One added word makes the key the single right answer and matches the other hydrogenation items.",
+   "audio": false
+  },
+  {
+   "id": "bank-lipids-1-F010",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Ran molDesc on fb-3B-0759: 'double bond with 6 and 12 carbons on its two sides ... double bond with 9 and 9 carbons'. The code sorts the two side counts and never says which side has the COOH. Worked it out: a 6,9-diene (omega-9) would be spoken the same way as the 9,12-diene drawn (omega-6).",
+   "reason": "The spoken text fits the key and a distractor equally. The fix is a change to js/fbx.js, so it goes to the author.",
+   "audio": false
+  },
+  {
+   "id": "bank-lipids-1-F011",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Ran molDesc on fb-3B-0760: sides '3 and 15', '6 and 12', '9 and 9'. Same sorting as F010, so a 3,6,9-triene (omega-9) reads the same as the 9,12,15-triene drawn (omega-3).",
+   "reason": "The spoken text fits the key and a distractor equally. Code change; author.",
+   "audio": false
+  },
+  {
+   "id": "bank-lipids-1-F012",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Ran molDesc on fb-3B-0851: sides '3 and 17', '6 and 14', '9 and 11', '8 and 12', '5 and 15'. Same sorting as F010, so the end that holds the COOH cannot be told.",
+   "reason": "The spoken text does not fix the omega number. Code change; author.",
+   "audio": false
+  },
+  {
+   "id": "bank-lipids-1-F013",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the s data of fb-3B-0761: two extra C atoms with no bonds at (-2.0,-1.299) and (3.6,1.299). Ran molDesc: 'skeletal structure, 4 carbons, longest carbon chain 2 ... double bond with 1 and 1 carbons on its two sides, groups on opposite sides'. The acid has 18 carbons.",
+   "reason": "The spoken text is wrong for this drawing. The two spacer atoms may be there to keep the long labels inside the picture, so the fix (code or data) is the author's call.",
+   "audio": false
+  },
+  {
+   "id": "bank-lipids-1-F014",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched the 9.6 text (597149): LDL and HDL are taught there; 'chylomicron' and 'VLDL' are not (they are in 15.1 and in the Chapter 9 glossary row for lipoprotein). The 9.6 Try It frame on page 597149 lists fb-3B-0433 by id. A move to 15.1 also changes which cumulative sets can show the item.",
+   "reason": "The key (LDL) is taught in 9.6, but two distractors come from Chapter 15. The author must choose: leave it, swap the two distractors, or move the item and edit the 9.6 frame.",
+   "audio": false
+  },
+  {
+   "id": "bank-lipids-1-F015",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": false,
+   "severity": "Minor",
+   "check": "Read 9.6 (597149): 'Lipoproteins are classified according to their density ... Lipids are less dense than proteins, so lipoproteins containing a greater proportion of lipid are less dense'. That is the idea the item tests, and the hint repeats it. The reviewer's claim that 9.6 gives no compositions is not right. Only the feedback names chylomicron and VLDL. The item is also in the 9.6 frame.",
+   "reason": "The tested idea is taught in 9.6, so the 9.6 tag is right. Moving it to 15.1 would put it where the book says density ranges are not assessed.",
+   "audio": false
+  },
+  {
+   "id": "bank-lipids-1-F018",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read 9.5 (597148): it says 'cholesterol tunes its fluidity (Section 9.6)'. The reviewer missed that line. 9.6 gives the full account. The item is in both the 9.5 and the 9.6 frames. js/widget.js uses sec only for the chmax filter, by chapter number, so a retag inside one chapter changes no set.",
+   "reason": "9.5 does state the idea, the item is listed in the 9.5 frame, and the retag would change nothing a student sees.",
+   "audio": false
+  },
+  {
+   "id": "bank-lipids-1-F019",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read 9.1 (597144): both tables and the worked problem give 69 °C for stearic acid. The page also notes that sources list 69 or 70. old occurs once in w.",
+   "reason": "A one-digit change that makes the bank agree with the book's tables.",
+   "audio": false
+  },
+  {
+   "id": "bank-lipids-1-F021",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read 9.6 (597149): 'Cholesterol occurs in plants only in trace amounts'. So 'made only by animals' is stronger than the book. The new sentence is true and keeps the sub tags. The explanation w of the same item says 'plant oils contain no cholesterol'; I added a matching edit so the item does not say two things. old occurs once in x[1] and in w.",
+   "reason": "Small softening that matches the book.",
+   "extra_edits": [
+    {
+     "file": "bank/lipids.json",
+     "item": "fb-3B-0114",
+     "field": "w",
+     "old": "plant oils contain no cholesterol",
+     "new": "plant oils contain almost no cholesterol"
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "bank-lipids-1-F022",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the item and 9.6. The book itself writes 'elevated blood cholesterol leads to coronary artery disease', and x[1] of the same item already says 'can lead to plaque'. That high LDL causes plaque is the accepted view.",
+   "reason": "The current sentence is correct and in the book's own register. This is a wording preference.",
+   "audio": false
+  },
+  {
+   "id": "bank-lipids-1-F023",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the stem: it opens 'Rank by chain length:' but the task is to pick one acid. The four choices and the key (stearic, 18 C) are not affected. old occurs once in q.",
+   "reason": "A leftover instruction that does not match the task. Deleting it is safe.",
+   "audio": false
+  },
+  {
+   "id": "bank-lipids-1-F024",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the stem and the four choices. The stem is awkward but its meaning is clear, and the choices give both the state and the reason.",
+   "reason": "Style only. The reworded stem is fine if the author wants it, but it is not a needed fix.",
+   "audio": false
+  },
+  {
+   "id": "bank-lipids-1-F025",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the item: the choice is 'Polyunsaturated, omega-6'. An omega number gives the position of the first C=C, not how many there are, so 'omega-6 needs two or more C=C' is false as written. 'polyunsaturated needs two or more C=C' is true. old occurs once in w.",
+   "reason": "Fixes a false statement in the explanation with one word.",
+   "audio": false
+  },
+  {
+   "id": "bank-lipids-1-F026",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the item: x[2] says 'Excess NaOH and heat break all three ester bonds', but the stem does not say excess. With less NaOH, choice 2 (one soap plus a diglyceride) could be argued. The key (glycerol + 3 sodium octanoate) stays right. old occurs once in q.",
+   "reason": "One added word makes the stem agree with its feedback and closes off the distractor.",
+   "audio": false
+  },
+  {
+   "id": "bank-lipids-1-F027",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched all chapter texts: 'secondary active' has no hit. 9.5 does teach osmosis. The proposed edit changes only c[3]; the feedback x[3] would still explain secondary active transport, so the edit as written would leave a wrong feedback line.",
+   "reason": "Swapping a distractor is the author's choice. If it is swapped, x[3] must be rewritten too.",
+   "audio": false
+  },
+  {
+   "id": "bank-lipids-1-F029",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the item: the hint says eicosanoids come from a 20-carbon fatty acid, and only the keyed choice names a 20-carbon fatty acid. Read 9.1: 'The chain is folded into a five-membered carbon ring'. The proposed hint asks 'what is added when the chain folds', which is loose wording for forming a ring.",
+   "reason": "The hint does point straight at the key. How strong a hint should be is the author's teaching choice, and the proposed wording needs work.",
+   "audio": false
+  }
+ ],
+ "new_findings": [],
+ "not_checked": []
+}

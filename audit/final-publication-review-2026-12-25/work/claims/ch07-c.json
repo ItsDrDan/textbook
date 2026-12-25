@@ -1,0 +1,254 @@
+[
+ {
+  "page": "597131",
+  "section": "7.11",
+  "kind": "claim",
+  "text": "Synaptic cleft is about 20 nm wide (Figure 7.11.1 label)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate (commonly given as 20 to 40 nm). Basic physiology."
+ },
+ {
+  "page": "597131",
+  "section": "7.11",
+  "kind": "claim",
+  "text": "Acetylcholine is the messenger at motor nerve to skeletal muscle and in the parasympathetic system; acetylcholinesterase hydrolyzes it to acetate and choline",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate. Standard physiology."
+ },
+ {
+  "page": "597131",
+  "section": "7.11",
+  "kind": "claim",
+  "text": "After acetylcholine is hydrolyzed 'the muscle relaxes within milliseconds'",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "The signal ends within about a millisecond; a muscle twitch lasts tens of milliseconds or more. See findings."
+ },
+ {
+  "page": "597131",
+  "section": "7.11",
+  "kind": "claim",
+  "text": "Catecholamines are built from tyrosine: tyrosine -> L-DOPA -> dopamine -> norepinephrine -> epinephrine, one enzyme step each",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate (hydroxylation, decarboxylation, side-chain hydroxylation, N-methylation)."
+ },
+ {
+  "page": "597131",
+  "section": "7.11",
+  "kind": "claim",
+  "text": "Dopamine governs movement, motivation and reward; norepinephrine and epinephrine raise heart rate and blood pressure and constrict skin vessels; epinephrine is an adrenal hormone; catecholamines are removed by reuptake and MAO",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate at this level (COMT also breaks them down; not needed here)."
+ },
+ {
+  "page": "597131",
+  "section": "7.11",
+  "kind": "claim",
+  "text": "Serotonin is made from tryptophan; affects mood, sleep, appetite, gut motility; most of the body's serotonin is in the intestine",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate (about 90% in the gut)."
+ },
+ {
+  "page": "597131",
+  "section": "7.11",
+  "kind": "claim",
+  "text": "Histamine comes from histidine by loss of CO2; mast cells release it in allergy; dilates vessels and makes them leaky; triggers stomach acid",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate. Its neurotransmitter role (wakefulness) is not stated; see findings."
+ },
+ {
+  "page": "597131",
+  "section": "7.11",
+  "kind": "claim",
+  "text": "Glutamate is the brain's main excitatory messenger (same glutamate as in MSG); glycine is inhibitory in the spinal cord; GABA is the main inhibitory messenger, made from glutamate by loss of CO2; many sedatives and anti-seizure drugs strengthen GABA's signal",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate."
+ },
+ {
+  "page": "597131",
+  "section": "7.11",
+  "kind": "claim",
+  "text": "Endorphins are peptides, the body's own pain relievers; opioids such as morphine act at the same receptors",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate."
+ },
+ {
+  "page": "597131",
+  "section": "7.11",
+  "kind": "claim",
+  "text": "Parkinson disease: dopamine is lacking in part of the brain; IV dopamine does not help; L-DOPA crosses the blood-brain barrier on an amino acid transporter and is decarboxylated to dopamine",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate (large neutral amino acid transporter). The stated reason dopamine cannot cross is incomplete; see findings."
+ },
+ {
+  "page": "597131",
+  "section": "7.11",
+  "kind": "claim",
+  "text": "'Charged ammonium ions cannot cross the blood-brain barrier' (Summary)",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Misleading as a general rule; many mostly-protonated amine drugs reach the brain. See findings."
+ },
+ {
+  "page": "597131",
+  "section": "7.11",
+  "kind": "claim",
+  "text": "Epinephrine is the drug in an EpiPen for anaphylaxis; reverses vessel leak and airway narrowing; supplied as a water-soluble salt",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate. Product labels list epinephrine with hydrochloric acid and sodium metabisulfite (FDA label: https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/019430Orig1s120lbl.pdf found by search; I did not open the PDF)."
+ },
+ {
+  "page": "597131",
+  "section": "7.11",
+  "kind": "claim",
+  "text": "Antihistamines such as diphenhydramine occupy histamine receptors; they do not remove histamine",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate."
+ },
+ {
+  "page": "597131",
+  "section": "7.11",
+  "kind": "claim",
+  "text": "SSRIs block the serotonin transporter; 'the full effect builds over weeks as receptors adjust'",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Delay is real; the cause is not settled (https://pmc.ncbi.nlm.nih.gov/articles/PMC7340170). Needs a qualifier; see findings."
+ },
+ {
+  "page": "597131",
+  "section": "7.11",
+  "kind": "claim",
+  "text": "Organophosphate insecticides and nerve agents inhibit acetylcholinesterase; cholinergic crisis: drooling, tearing, muscle twitching",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate. Section 11.4 cites StatPearls 'Organophosphate Toxicity' for the same facts."
+ },
+ {
+  "page": "597131",
+  "section": "7.11",
+  "kind": "claim",
+  "text": "Local anesthetics such as lidocaine block sodium channels and do not act on neurotransmitters",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate."
+ },
+ {
+  "page": "597131",
+  "section": "7.11",
+  "kind": "claim",
+  "text": "Farmworkers, handlers and families near treated fields can be exposed through skin, spray drift, or residue carried home on clothing",
+  "source_given": "California Department of Pesticide Regulation, SprayDays California: Community Health Tips, https://spraydays.cdpr.ca.gov/Home/CommunityHealth",
+  "status": "sourced",
+  "note": "Link works (200). The page supports this through its advice (protective clothing, shower before contact with family, keep work clothes separate, close windows during applications) but does not list the routes in these words."
+ },
+ {
+  "page": "597131",
+  "section": "7.11",
+  "kind": "claim",
+  "text": "Signs of organophosphate poisoning: drooling, tearing, sweating, vomiting, small pupils, muscle twitching, trouble breathing",
+  "source_given": "'see also the sources in Section 11.4'",
+  "status": "sourced",
+  "note": "Accurate. Source is by cross-reference only."
+ },
+ {
+  "page": "597131",
+  "section": "7.11",
+  "kind": "claim",
+  "text": "California requires medical supervision, with cholinesterase blood tests, for workers who regularly handle the most toxic organophosphate and carbamate pesticides",
+  "source_given": "California Code of Regulations, Title 3, section 6728; DPR 'Medical Supervision Program' https://www.cdpr.ca.gov/docs/whs/pdf/medical_supervision_program.pdf",
+  "status": "sourced",
+  "note": "Claim accurate (DPR: Type I Danger and Type II Warning OP and carbamate pesticides; blood cholinesterase monitoring). The PDF link is dead: it redirects to a general landing page. Replacement: https://www.cdpr.ca.gov/tracking-pesticide-illness/california-medical-supervision-program/ . See findings."
+ },
+ {
+  "page": "597131",
+  "section": "7.11",
+  "kind": "claim",
+  "text": "Chlorpyrifos: sales ended February 2020, use ended by the end of 2020, after regulators linked it to harm to children's developing brains",
+  "source_given": "CalEPA press release, Oct 9 2019, https://calepa.ca.gov/2019/10/09/press-release-agreement-reached-to-end-sale-of-chlorpyrifos-in-ca-by-feb-2020/ ; DPR Chlorpyrifos https://www.cdpr.ca.gov/chlorpyrifos/",
+  "status": "sourced",
+  "note": "Dates accurate (Feb 6 2020; Dec 31 2020). 'Taken off the state market' is slightly too absolute: granular products (under 1% of use) stayed. DPR link redirects to https://www.cdpr.ca.gov/active-ingredient/chlorpyrifos/ . The CalEPA page returned a redirect loop to my automated fetch; the book's own link check recorded 200, and a search result confirmed the wording."
+ },
+ {
+  "page": "597131",
+  "section": "7.11",
+  "kind": "claim",
+  "text": "Most dental anesthetic cartridges contain an amide-type anesthetic with a basic amine (tertiary in lidocaine) plus epinephrine, typically 1:100,000; epinephrine constricts vessels so the anesthetic stays longer and bleeding is reduced",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate. Supported by U.S. labels, e.g. Xylocaine Dental with epinephrine 1:100,000: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=14b55cf9-f7cd-4bb4-a7c5-aba61abadef1"
+ },
+ {
+  "page": "597131",
+  "section": "7.11",
+  "kind": "claim",
+  "text": "Epinephrine cartridges contain a sulfite preservative because the phenol groups oxidize; a sulfite-sensitive patient reacts to the sulfite, not the anesthetic",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate. Dental labels list potassium metabisulfite and carry a sulfite allergy warning (same DailyMed label as above)."
+ },
+ {
+  "page": "597131",
+  "section": "7.11",
+  "kind": "claim",
+  "text": "Epinephrine raises heart rate and blood pressure, so the health history asks about cardiovascular disease",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate and suitably general; not personal medical advice."
+ },
+ {
+  "page": "597131",
+  "section": "7.11",
+  "kind": "claim",
+  "text": "A dental cartridge holds 1.70 mL; 1:100,000 epinephrine",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate for U.S. cartridges (labeled 1.7 mL). The dose limit is in the linked game and is stated to be made up."
+ },
+ {
+  "page": "597131",
+  "section": "7.11",
+  "kind": "claim",
+  "text": "Epinephrine has one chiral carbon; the body makes and responds to one enantiomer",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate."
+ },
+ {
+  "page": "597131",
+  "section": "7.11",
+  "kind": "credit",
+  "text": "Page text: 'Written by Daniel Kwasniewski, Fresno City College, for CHEM 3B, with AI assistance; reviewed by the author. Licensed CC BY 4.0.'",
+  "source_given": "Attribution box, link to https://creativecommons.org/licenses/by/4.0/",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597131",
+  "section": "7.11",
+  "kind": "credit",
+  "text": "All 25 distinct images on the page (14 LibreTexts-hosted SVGs fig-p597131-1 to -14; 10 SVGs from itsdrdan.github.io/textbook/figures/batchFK; 1 QR code) appear to be the author's own drawings",
+  "source_given": "'Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.'",
+  "status": "credit complete",
+  "note": "No third-party figure found. The small-label structure images inside Figures 7.11.3 to 7.11.6 are covered by the figure captions."
+ },
+ {
+  "page": "597131",
+  "section": "7.11",
+  "kind": "credit",
+  "text": "Embedded read-aloud player (itsdrdan.github.io/textbook/listen.html?s=7.11) and linked dosage game (itsdrdan.github.io/dosage)",
+  "source_given": "none on the page",
+  "status": "credit complete",
+  "note": "Author's own tools; no third-party credit needed. Not opened as audio; game case checked in source."
+ }
+]

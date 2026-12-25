@@ -1,0 +1,21 @@
+{
+ "packet": "ch13-a",
+ "pages_reviewed": [
+  "597051",
+  "597188",
+  "597189",
+  "597191"
+ ],
+ "images_viewed": 42,
+ "images_total": 42,
+ "assessment_items": 39,
+ "not_reviewed": [
+  "Read-aloud recordings (listen.html?s=13.1, 13.2, 13.3): not listened to, so not checked against the page text.",
+  "The two YouTube videos (What is ATP?, Digestive System): not watched; stated lengths and the availability of captions not verified.",
+  "Try It widgets: the 25 bank items they draw from were read and solved from bank/*.json, but the widget was not run in a browser (shuffling, scoring, saved progress, keyboard use not tested).",
+  "Virtual lab and lab manual links in the 13.3 'In the Lab' box: text read, links not opened.",
+  "QR codes: ignored, as the brief says."
+ ],
+ "limits": "Pages were reviewed from the review text, the raw HTML and the picture files, not in a live browser, so MathJax rendering, the phone layout of Table 13.2.1 and the look of floated pictures were reasoned from the source and not seen. Chapter-page section summaries are not in 597051.html (they come from each child page's summary property), so no exact old/new could be given for them. Reference free energies used to judge Table 13.2.1 are from memory of standard biochemistry texts, not re-opened. Cross-references to Sections 13.4, 13.5, 13.6, 13.9, 15.1, 15.7 were checked only by section title or a text search, since those pages are outside this packet. Two source pages (PMC2604989 and MedlinePlus) and two Wikimedia Commons records were opened today.",
+ "summary": "62 findings: 0 Critical, 2 Major, 13 Moderate, 47 Minor. 39 assessment items recorded (14 on the pages, 25 Try It bank items): 37 correct, 1 partly correct, 1 ambiguous.\nMajor 1 (13.3): the cellulose paragraph says none of the enzymes in the table can hydrolyze a beta link, but lactase is in the table and cuts the beta(1→4) bond of lactose (as 8.6 teaches).\nMajor 2 (13.2): Practice 13.2(c) asks which bond 'holds' the energy and answers 'The energy is in the phosphoanhydride bonds', against the page's own text and CONVENTIONS.md. The answer text is in the HTML twice (screen and print key).\nEvery structure was checked and is right: ATP, ADP and Pi (charges 4-, 3-, 2-), NAD+/NADH (H added at C4), FAD/FADH2 (H on N1 and N5, five-carbon ribitol), coenzyme A (all five parts, 3'-phosphate), glucose, glucose 6- and 1-phosphate, malate, oxaloacetate, lactate, pyruvate, succinate, fumarate, citrate, creatine and creatine phosphate. The only structural note is that the ATP cycle picture leaves out the H+ needed to balance the drawn charges.\nEnergy values: 7.3 kcal/mol = 30.5 kJ/mol is used consistently in the worked answers, and all five calculations are right. Loose ends: the chapter page summary says 7.4; Table 13.2.1 lists -7.5 for ATP and Example 2 tells students to use the table; the Professor Tip calls 7.4 and 7.5 'rounding'; 'energy released on hydrolysis ranks ATP > ADP > AMP' contradicts the table.\nThermodynamics wording: 13.1 says 'oxidation reactions release energy, and reduction reactions gain energy', uses exothermic/endothermic for what the same page gives as ΔG, and Example 1 in 13.2 credits hexokinase with making the reaction go. The main ATP text follows the 'releases energy overall' rule.\nAccessibility: the digestive-system picture is inside the 'Stage 1' heading; the Table 13.2.1 footnote is coded as a header cell and is copied into every cell label; the malate dehydrogenase figure's caption and alt text describe a different moment from the one drawn.\nSources and credits: the two cited sources support their claims; three Commons-sourced pictures in 13.1 have credits without links (one is run together); clinical boxes in 13.1 and 13.2 have no source line. No equity problems found; the lactose box handles lactase decline well.\nGeneral state: sound and close to ready. The two Major items and most Moderate items are one-sentence text changes with exact replacements supplied; six figure items and the learning objectives need the author."
+}

@@ -1,0 +1,236 @@
+[
+ {
+  "page": "597042",
+  "section": "4",
+  "kind": "credit",
+  "text": "Chapter opener photo 'Hand Sanitizer' by ajay_suresh",
+  "source_given": "Image: \"Hand Sanitizer\" by ajay_suresh, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Hand_Sanitizer_(50826859471).jpg), CC BY 2.0",
+  "status": "credit complete",
+  "note": "Author, source link and license match the Commons page. The image is cropped and the credit does not say so."
+ },
+ {
+  "page": "597042",
+  "section": "4",
+  "kind": "credit",
+  "text": "Rosa's Story illustration (rosa-04.jpg)",
+  "source_given": "Illustration created with ChatGPT (OpenAI); released under CC0",
+  "status": "credit complete",
+  "note": "AI-made image; whether an AI image can be dedicated CC0 is a librarian or policy question, not a content error."
+ },
+ {
+  "page": "597042",
+  "section": "4",
+  "kind": "claim",
+  "text": "Bacteria in deep gum pockets break down proteins and release volatile sulfur compounds, mainly hydrogen sulfide and methanethiol",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate and standard in dental texts; no source on the page."
+ },
+ {
+  "page": "597042",
+  "section": "4",
+  "kind": "claim",
+  "text": "A strong mouthwash contains about 20% ethanol; an alcohol-free rinse is suggested for a dry mouth; thymol rinses; rinses that oxidize sulfur compounds",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Reasonable (essential-oil rinses are about 21 to 27% ethanol). Story is marked as fictional and not medical advice."
+ },
+ {
+  "page": "597042",
+  "section": "4",
+  "kind": "claim",
+  "text": "Infection preventionists, many with a nursing background, help choose disinfectants and hand rubs",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "General career statement; low risk."
+ },
+ {
+  "page": "597090",
+  "section": "4.1",
+  "kind": "credit",
+  "text": "Section text and Table 4.1.1 with its seven structure images, adapted from Ball, Hill and Scott 14.1",
+  "source_given": "Adapted from 14.1: Organic Compounds with Functional Groups in The Basics of General, Organic, and Biological Chemistry (Ball, Hill and Scott), CC BY-NC-SA 3.0, link to the LibreTexts source page",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597090",
+  "section": "4.1",
+  "kind": "claim",
+  "text": "Triclosan was once used in toothpaste; menthol is an alcohol on a cyclohexane ring; thymol is a phenol",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (triclosan left the main US toothpaste brand in 2019). Structures named correctly."
+ },
+ {
+  "page": "597091",
+  "section": "4.2",
+  "kind": "credit",
+  "text": "Section text, common-name figure and class figures, adapted from Ball, Hill and Scott 14.2",
+  "source_given": "Adapted from 14.2: Alcohols - Nomenclature and Classification ... CC BY-NC-SA 3.0, link",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597091",
+  "section": "4.2",
+  "kind": "credit",
+  "text": "Figures 4.2.2 and 4.2.3 'from the lecture slides'; Figure 4.2.4",
+  "source_given": "Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.",
+  "status": "credit complete",
+  "note": "Author's own slides, covered by the page line."
+ },
+ {
+  "page": "597092",
+  "section": "4.3",
+  "kind": "credit",
+  "text": "Figure 4.3.1 (methanol hydrogen bonding) and Figure 4.3.2 (ethanol and water)",
+  "source_given": "(Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0.)",
+  "status": "credit complete",
+  "note": "Authors, title and license are in each caption; the source link is in the page's 'Adapted from' line, not in the caption."
+ },
+ {
+  "page": "597092",
+  "section": "4.3",
+  "kind": "claim",
+  "text": "Boiling points and molar masses in Table 4.3.1 and the lecture table; melting points in Practice 4.3 (-188, -141, -114, 41, about -45 C); pentane 36, 1-methoxypropane 39, 1-butanol 118 C",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "All values checked against standard reference values: correct to the rounding shown."
+ },
+ {
+  "page": "597092",
+  "section": "4.3",
+  "kind": "claim",
+  "text": "1-Butanol: only about 7 to 8 g dissolves in 100 mL of water; alcohols with one to three carbons are miscible",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (about 7.3 to 7.7 g/100 mL near room temperature)."
+ },
+ {
+  "page": "597092",
+  "section": "4.3",
+  "kind": "claim",
+  "text": "Straight-chain alcohols with fewer than about 12 carbons are liquids at room temperature",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (1-dodecanol melts at 24 C)."
+ },
+ {
+  "page": "597092",
+  "section": "4.3",
+  "kind": "claim",
+  "text": "Phenol is too toxic and corrosive for a teaching lab, so salicylic acid is used; salicylic acid is only slightly soluble in cold water",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (about 2 g/L); matches the linked lab manual experiment."
+ },
+ {
+  "page": "597093",
+  "section": "4.4",
+  "kind": "credit",
+  "text": "Section text and reaction images, adapted from Ball, Hill and Scott 14.4",
+  "source_given": "Adapted from 14.4: Reactions that Form Alcohols ... CC BY-NC-SA 3.0, link",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597093",
+  "section": "4.4",
+  "kind": "claim",
+  "text": "Methanol made from H2 and CO at 200 atm, 350 C over ZnO and Cr2O3",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Dated: this is the old high-pressure process; current plants use Cu/ZnO/Al2O3 at about 50 to 100 atm and 200 to 300 C. Equation is right."
+ },
+ {
+  "page": "597093",
+  "section": "4.4",
+  "kind": "claim",
+  "text": "Methanol is used as a fuel in some racing cars and as a gasoline additive",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Still true for some racing classes; low risk."
+ },
+ {
+  "page": "597093",
+  "section": "4.4",
+  "kind": "claim",
+  "text": "As little as 4 to 10 mL of methanol can cause permanent blindness; lethal dose 300 to 1,000 mg/kg",
+  "source_given": "UK Health Security Agency, Methanol: toxicological overview, https://www.gov.uk/government/publications/methanol-properties-incident-management-and-toxicology/methanol-toxicological-overview",
+  "status": "sourced",
+  "note": "Checked the source: 'Ingestion of as little as 4 to 10mL methanol in adults may cause permanent blindness'; 'minimal lethal dose ... 300 to 1,000mg/kg'. The 30 to 90 mL figure is the page's own arithmetic and is right."
+ },
+ {
+  "page": "597093",
+  "section": "4.4",
+  "kind": "claim",
+  "text": "Formate is the main poison (acidosis, optic nerve damage); fomepizole is the first-line antidote and blocks alcohol dehydrogenase; ethanol was the older alternative",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct. The UKHSA page cited in the paragraph above says formic acid is 'the key toxicant' and that fomepizole 'may also be used'; 'first-line' follows US toxicology practice and has no source on the page."
+ },
+ {
+  "page": "597093",
+  "section": "4.4",
+  "kind": "claim",
+  "text": "Alcohol poisoning kills more than 2,000 people in the United States each year, usually after high-intensity binge drinking",
+  "source_given": "Kanny et al., Vital Signs: Alcohol Poisoning Deaths, MMWR, 2015, https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6353a2.htm",
+  "status": "sourced",
+  "note": "Checked: 'annual average of 2,221 alcohol poisoning deaths ... during 2010-2012'. The data are 2010 to 2012; the sentence would be more exact with '(2010 to 2012)'."
+ },
+ {
+  "page": "597093",
+  "section": "4.4",
+  "kind": "claim",
+  "text": "Ethanol depresses the respiratory control center; acts on receptor proteins in nerve-cell membranes",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard pharmacology; from the source textbook."
+ },
+ {
+  "page": "597093",
+  "section": "4.4",
+  "kind": "claim",
+  "text": "Rubbing alcohol is usually 70% isopropyl alcohol; toxic when ingested; absorbed through skin less readily than methanol",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard; from the source textbook."
+ },
+ {
+  "page": "597093",
+  "section": "4.4",
+  "kind": "claim",
+  "text": "70% isopropyl alcohol works better than pure because water helps the alcohol enter cells and denature proteins",
+  "source_given": "CDC, Chemical Disinfectants, https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/chemical-disinfectants.html",
+  "status": "doubtful",
+  "note": "The CDC page supports 'proteins are denatured more quickly in the presence of water' and 60 to 90% as the best range. It does not say water helps alcohol enter cells."
+ },
+ {
+  "page": "597093",
+  "section": "4.4",
+  "kind": "claim",
+  "text": "CDC advises a hand sanitizer with at least 60% alcohol when soap and water are not available",
+  "source_given": "CDC, Hand Sanitizer Guidelines and Recommendations, https://www.cdc.gov/clean-hands/about/hand-sanitizer.html",
+  "status": "sourced",
+  "note": "Checked: wording matches the CDC page."
+ },
+ {
+  "page": "597093",
+  "section": "4.4",
+  "kind": "claim",
+  "text": "Proof is twice the percent alcohol by volume (80 proof = 40%)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct for the United States; could say 'in the United States'."
+ },
+ {
+  "page": "597093",
+  "section": "4.4",
+  "kind": "claim",
+  "text": "Fumarate is hydrated to malate in the citric acid cycle; fermentation gives 2 ethanol + 2 CO2 per glucose",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Basic biochemistry; correct."
+ }
+]

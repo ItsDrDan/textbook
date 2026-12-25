@@ -1,0 +1,155 @@
+[
+ {
+  "page": "597087",
+  "section": "3.10",
+  "kind": "claim",
+  "text": "ADAPT homework: random 50 of 85 questions, 100 points, three attempts, hint after a wrong answer; all questions public under CC BY 4.0",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Platform facts; could not be checked from the page. Author to confirm the numbers still match the live ADAPT assignment."
+ },
+ {
+  "page": "597087",
+  "section": "3.10",
+  "kind": "claim",
+  "text": "Problem 3.58 table: boiling points 1-pentene 30, 1-hexene 63, 1-heptene 94, 1-octene 121, cyclohexene 83, benzene 80 C; 1-nonene 147 C",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "No source on the page. Values agree with standard reference data as I know them (30.0, 63.4, 93.6, 121.3, 83.0, 80.1, 146.9 C). A one-line source (for example the CRC Handbook or PubChem) would complete it."
+ },
+ {
+  "page": "597087",
+  "section": "3.10",
+  "kind": "claim",
+  "text": "Problem 3.59: benzocaine is the active ingredient in the topical anesthetic gel used in dental offices before injections",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct and common knowledge in dental practice; no source given."
+ },
+ {
+  "page": "597087",
+  "section": "3.10",
+  "kind": "claim",
+  "text": "Problem 3.59 answer: benzocaine would not decolorize Br2 without a catalyst; ring bromination needs FeBr3",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Wrong for an NH2-substituted ring. See the Critical finding. https://en.wikipedia.org/wiki/Bromine_test ; https://www.chemicalbook.com/synthesis/4-amino-3-5-dibromobenzoic-acid-ethyl-ester.htm"
+ },
+ {
+  "page": "597087",
+  "section": "3.10",
+  "kind": "claim",
+  "text": "Problem 3.60: vinyl chloride is a toxic gas; DEHP is a phthalate plasticizer, not bonded to PVC, that leaches into fat emulsions and blood products; DEHP-free sets are used for fat-emulsion infusions",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "No source on this page. Section 3.9 (Chapter Guide) gives sources for the same facts: DailyMed Nutrilipid label and U.S. FDA, 'PVC Devices Containing the Plasticizer DEHP', 2002. Content is correct."
+ },
+ {
+  "page": "597087",
+  "section": "3.10",
+  "kind": "claim",
+  "text": "Problem 3.61 and Cumulative 3.6: trans fats raise LDL and lower HDL cholesterol and raise the risk of atherosclerosis; they have been removed from most foods",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (FDA removed partially hydrogenated oils from the GRAS list in 2015). No source on this page; Section 3.2 states the same facts."
+ },
+ {
+  "page": "597087",
+  "section": "3.10",
+  "kind": "claim",
+  "text": "Cumulative 3.6(c): trans chains packing like saturated chains 'is also why' trans fats raise LDL",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Unsupported cause-and-effect. See the Moderate finding."
+ },
+ {
+  "page": "597087",
+  "section": "3.10",
+  "kind": "claim",
+  "text": "Problem 3.62: light-cured methacrylate sealant hardens in about 20 seconds under a blue curing light; an oxygen-inhibited layer of uncured resin remains; dentures and orthodontic retainers are poly(methyl methacrylate)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct as general dental-materials facts (typical cure time 20 s; denture bases and acrylic retainers are PMMA; some clear retainers are other plastics). No source given."
+ },
+ {
+  "page": "597087",
+  "section": "3.10",
+  "kind": "claim",
+  "text": "Problem 3.63: tobacco smoke contains benzo[a]pyrene, a five-ring polynuclear aromatic hydrocarbon; the body's enzymes oxidize it to intermediates that bond to DNA and can start a cancer",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (benzo[a]pyrene is C20H12, five fused rings; activated by cytochrome P450 to a diol epoxide). No source on this page; Section 3.8 covers it."
+ },
+ {
+  "page": "597087",
+  "section": "3.10",
+  "kind": "claim",
+  "text": "Problem 3.63(c): nicotine and smoke constrict gingival blood vessels, so bleeding on probing is reduced and gum disease is masked in smokers",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "The masking of bleeding in smokers is well documented. Vasoconstriction as the cause is the usual teaching explanation, but studies of gingival blood flow are mixed. Section 3.8 states the same and cites a CDC page. Wording such as 'are thought to reduce blood flow' would be safer; left to the author."
+ },
+ {
+  "page": "597087",
+  "section": "3.10",
+  "kind": "claim",
+  "text": "Problem 3.71: geraniol is 'the main scent molecule in rose oil' and a common fragrance in lotions and mouth rinses",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Citronellol is the largest component of rose oil (ISO 9842:2003: citronellol 20-34%, geraniol 15-22%; https://en.wikipedia.org/wiki/Rose_oil). 'A main scent molecule' is right. See the Minor finding."
+ },
+ {
+  "page": "597087",
+  "section": "3.10",
+  "kind": "claim",
+  "text": "Cumulative 3.3: trans-2-butene boils at 1 C and cis-2-butene at 4 C; trans is slightly less polar",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (0.9 C and 3.7 C). No source given."
+ },
+ {
+  "page": "597087",
+  "section": "3.10",
+  "kind": "credit",
+  "text": "Captioned figures on the page (benzocaine, geraniol, 3-ethylcyclopentene, cis-2-pentene, trans-3-hexene, 1,2-dichlorocyclohexane, 4-methyl-1-pentene, 4-methyl-2-pentanol)",
+  "source_given": "Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.",
+  "status": "credit complete",
+  "note": "All eight are simple line structures in the author's house style; none looks third-party."
+ },
+ {
+  "page": "597087",
+  "section": "3.10",
+  "kind": "credit",
+  "text": "ADAPT question bank credit",
+  "source_given": "every question is public in ADAPT under CC BY 4.0 (author Daniel Kwasniewski)",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597233",
+  "section": "3.11",
+  "kind": "claim",
+  "text": "'a short session every day beats one long one before the exam'",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Study advice in line with research on spaced practice; no source, and none is needed for a how-to-use note."
+ },
+ {
+  "page": "597233",
+  "section": "3.11",
+  "kind": "credit",
+  "text": "Embedded games and practice sets (Bond Voyage!, Organic Origins, Mirror Match, Final Boss, Carbon Cosmos!, Trail Mixture!, Periodic Pursuit!, two Try It sets)",
+  "source_given": "Games and practice sets by ItsDrDan (Daniel Kwasniewski, Fresno City College): Dr. Dan's Chemistry Study Hub. Game design and chemistry by ItsDrDan; code written with AI assistance and checked by the author.",
+  "status": "credit complete",
+  "note": "Author's own work, with an AI-assistance statement. The page says the games are free but names no license for them; an OER librarian may ask whether they are CC BY like the book."
+ },
+ {
+  "page": "597233",
+  "section": "3.11",
+  "kind": "credit",
+  "text": "Three game-card icons (rocket, mountains, magnifying glass)",
+  "source_given": "",
+  "status": "credit complete",
+  "note": "Decorative icons with empty alt text, no caption, so the page-bottom rule for captioned figures does not apply. They look like the author's own simple flat icons; origin not stated."
+ }
+]

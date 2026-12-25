@@ -1,0 +1,160 @@
+{
+ "batch": "v-bank-enzymes-1",
+ "results": [
+  {
+   "id": "bank-enzymes-1-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the card: panel I is a triangle above a square pocket, panel II is a rectangle seated in the pocket, III is an empty enzyme, IV shows products leaving. Read Section 11.2 (page 597167): it gives the reason for specificity as 'only a substrate with the right shape ... can bind'. That sentence describes panel II as well as panel I. The old string occurs once in q.",
+   "reason": "Two panels answer the stem as written, so the Major rating stands. The new stem keeps the key and the figure and leaves only panel I. After the change the hint says almost the same thing as the stem; that is harmless.",
+   "audio": false
+  },
+  {
+   "id": "bank-enzymes-1-F002",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched all pages/live/*.html, ignoring case, for apoenzyme, holoenzyme, isoenzyme and isozyme: no page has any of them. Section 11.5 teaches cofactor and coenzyme only.",
+   "reason": "The item tests a word the book never teaches. The author must choose: define apoenzyme and holoenzyme in 11.5 and the Glossary, or replace the question with one that uses taught terms.",
+   "audio": false
+  },
+  {
+   "id": "bank-enzymes-1-F003",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the item. The key is 'vitamin K: needed for blood clotting' and the hint says 'K is used for clotting'. The new hint names the three jobs and is accurate. The K memory aid still appears in the feedback for choice 3.",
+   "reason": "The hint states the keyed match in the same words. The new hint is correct and does not assign the jobs.",
+   "audio": false
+  },
+  {
+   "id": "bank-enzymes-1-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Compared the hint with table row II. They say the same thing in almost the same words. Checked the new hint against 11.2: lock-and-key is the rigid model, induced fit the flexible one.",
+   "reason": "The hint repeats the keyed description. The new hint points to the contrast with lock-and-key, as the hint on fb-3B-0128 already does.",
+   "audio": false
+  },
+  {
+   "id": "bank-enzymes-1-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Key is 'Coenzyme A'; the hint says 'as in acetyl CoA'. Checked the new hint against the choices: NADP+ and FMN carry hydrogen, pyridoxal phosphate carries amino groups, so the statement is true.",
+   "reason": "The hint contains the short name of the answer. The new hint is accurate and makes the student rule out the other three.",
+   "audio": false
+  },
+  {
+   "id": "bank-enzymes-1-F006",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the item. The hint says a covalent bond 'permanently inactivates the enzyme'. It does not use the word irreversible, and the stem already tells the student a covalent bond forms.",
+   "reason": "The hint leads to the answer but the student still has to link 'permanent' to the name of the inhibition type. That is what a hint is for on a recall question. Below the bar for a publication fix.",
+   "audio": false
+  },
+  {
+   "id": "bank-enzymes-1-F007",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the stem. It already asks for the line with 'the nutrient it hydrolyzes and the organ where it mainly works'. Only one line does that.",
+   "reason": "The stem is correct and clear without the word 'correctly'. Style preference.",
+   "audio": false
+  },
+  {
+   "id": "bank-enzymes-1-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Pathway stored as X to Y to Z to W with enzymes 1 to 3. W is the end product and X is the starting compound; neither is an intermediate. The keyed choice is about Z and W.",
+   "reason": "Small wording error. The new wording is exact and changes nothing else.",
+   "audio": false
+  },
+  {
+   "id": "bank-enzymes-1-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the card. Panels I and II each show a red inhibitor and a yellow rectangle. Panel III shows a yellow rectangle in the pocket. Panel IV shows a yellow triangle that does not fit. So 'a red inhibitor or a yellow substrate' misdescribes panels I and II. The new sentence matches all four panels.",
+   "reason": "The stem does not match the drawing. The new stem describes it correctly and does not point to the answer.",
+   "audio": false
+  },
+  {
+   "id": "bank-enzymes-1-F011",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the stored points and opened the card. Curve 1 ends at 78.26. Curve 2 is the line y = 4.6x and ends at 92. They cross near [S] = 17, so the reaction with no enzyme is drawn faster than the enzyme reaction on the right side.",
+   "reason": "The drawing shows an uncatalyzed reaction passing the enzyme reaction, which makes the distractor 'larger maximum rate' fit what the student sees. The fix is a redraw of curve 2 with a small slope, so it goes to the author.",
+   "audio": false
+  },
+  {
+   "id": "bank-enzymes-1-F012",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Opened the card and found the label in f[0].hlines[0].label (the finding had no field). The dashed line is at 100, the maximum of the uninhibited enzyme, so the label is true. Curves end at 97.6, 93.0 and 88.9.",
+   "reason": "The label is accurate and neutral. Cutting it to 'maximum rate' would tell the student that all three curves share one maximum, which is the thing the question asks them to work out. If the author wants the curves to end closer together, that is a redraw.",
+   "audio": false
+  },
+  {
+   "id": "bank-enzymes-1-F013",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read 11.4 (page 597169). The section text says a noncompetitive inhibitor 'can combine with either the free enzyme or the enzyme-substrate complex', and the Lecture Connection says the active site 'no longer works well'. The bank line says substrate 'cannot bind to the warped site at any concentration'.",
+   "reason": "The bank wording is stronger than the book. The same idea is in the feedback for choice 3 of this item, in fb-3B-0875, in the fb-3B-0884 stem and in the drawn cartoon, so one changed sentence would not make the set consistent. The author should decide whether to keep the simple picture (substrate no longer fits) or soften all of these lines together. The proposed sentence is accurate if he softens them.",
+   "audio": false
+  },
+  {
+   "id": "bank-enzymes-1-F014",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read 11.4. The table lists 'fomepizole (first choice) or ethanol (older alternative) as antidotes for methanol poisoning'. The stem says methanol poisoning 'can be treated with ethanol'.",
+   "reason": "The stem is true and agrees with the book, which lists ethanol as an antidote. It does not say ethanol is the first choice.",
+   "audio": false
+  },
+  {
+   "id": "bank-enzymes-1-F015",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the item. The key is right and is the only correct choice. The edit changes choice 1 only; the feedback for choice 1 ('Human cells have membranes too...') would then not match its choice.",
+   "reason": "Weak distractors are a quality preference, not an error, and the item works as keyed. The edit as given would also leave mismatched feedback.",
+   "audio": false
+  },
+  {
+   "id": "bank-enzymes-1-F016",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read js/fbx.js. Line 90 gives every plot the label 'graph', line 179 gives every pathway 'metabolic pathway', line 333 gives every enzyme panel 'enzyme diagram'. Counted the enzymes bank: 19 plot, 12 enzyme and 2 pathway figures, 33 items, fb-3B-0824 to fb-3B-0895. No figure has an alt field.",
+   "reason": "A screen-reader user gets no description of these 33 figures. The fix is new widget code or new description fields in the bank, so it goes to the author.",
+   "audio": false
+  },
+  {
+   "id": "bank-enzymes-1-F019",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read w and x[1]. Both say a noncompetitive inhibitor lowers 'the maximum rate at every' substrate concentration. The maximum rate is one value. Checked the new wording against 11.4 Figure 2: the noncompetitive curve levels off lower. Each old string occurs once in its field.",
+   "reason": "Small wording error in two places. I added the matching edit for x[1], which the reviewer described but did not list.",
+   "extra_edits": [
+    {
+     "file": "bank/enzymes.json",
+     "item": "fb-3B-0824",
+     "field": "x[1]",
+     "old": "A noncompetitive inhibitor lowers the maximum rate at every substrate concentration.",
+     "new": "A noncompetitive inhibitor lowers the maximum rate, so its curve stays below curve 1 however much substrate is added."
+    }
+   ],
+   "audio": false
+  }
+ ],
+ "new_findings": [],
+ "not_checked": []
+}

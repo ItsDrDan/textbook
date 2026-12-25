@@ -1,0 +1,326 @@
+[
+ {
+  "page": "597046",
+  "section": "8",
+  "kind": "credit",
+  "text": "Photo of a blood glucose meter reading 'Lo'",
+  "source_given": "“Low Blood Sugar - Glucose Monitor” by formulatehealth (Flickr), via Wikimedia Commons https://commons.wikimedia.org/wiki/File:Low_Blood_Sugar_-_Glucose_Monitor_-_50191694906.jpg, CC BY 2.0",
+  "status": "credit complete",
+  "note": "Link resolves (200)."
+ },
+ {
+  "page": "597046",
+  "section": "8",
+  "kind": "credit",
+  "text": "Rosa illustration (rosa-08.jpg)",
+  "source_given": "Illustration created with ChatGPT (OpenAI); released under CC0",
+  "status": "credit complete",
+  "note": "AI origin is disclosed."
+ },
+ {
+  "page": "597046",
+  "section": "8",
+  "kind": "credit",
+  "text": "Embedded video: Biomolecules (Amoeba Sisters)",
+  "source_given": "Video by the Amoeba Sisters on YouTube, embedded here. It is not covered by this book's Creative Commons license.",
+  "status": "credit complete",
+  "note": "Captions claim ('Turn on captions with the CC button') not tested."
+ },
+ {
+  "page": "597046",
+  "section": "8",
+  "kind": "claim",
+  "text": "Soluble fiber slows the rise in blood glucose after a meal; fiber including cellulose is not digested",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard nutrition statement; correct. Rosa box carries the 'not medical advice' line."
+ },
+ {
+  "page": "597046",
+  "section": "8",
+  "kind": "claim",
+  "text": "Streptococcus mutans, the main acid-making plaque bacterium, cannot ferment xylitol; chewing gum increases saliva",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct as stated."
+ },
+ {
+  "page": "597134",
+  "section": "8.1",
+  "kind": "credit",
+  "text": "Section text and uncaptioned structure images adapted from Ball, Hill and Scott 16.1",
+  "source_given": "Adapted from 16.1: Carbohydrates ... CC BY-NC-SA 3.0 ... 'The text is reproduced unchanged'",
+  "status": "credit incomplete",
+  "note": "Source, authors, link and license are given, but the 'reproduced unchanged' statement is false (diet statistic replaced, exercise answers added). See findings."
+ },
+ {
+  "page": "597134",
+  "section": "8.1",
+  "kind": "claim",
+  "text": "Carbohydrates supply about half of the calories in the average U.S. diet (47% for U.S. adults)",
+  "source_given": "USDA Agricultural Research Service, What We Eat in America, NHANES 2017–2018, https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/1718/Table_7_EIN_INC_17.pdf",
+  "status": "sourced",
+  "note": "Opened the PDF: carbohydrate = 47% of energy for adults 20 and over, 48% for ages 2 and over. Matches."
+ },
+ {
+  "page": "597134",
+  "section": "8.1",
+  "kind": "claim",
+  "text": "Photosynthesis needs 686 kcal per mole of glucose",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard value (inherited from source text); correct."
+ },
+ {
+  "page": "597135",
+  "section": "8.2",
+  "kind": "credit",
+  "text": "Figure 8.2.1 trioses (Ball, Hill and Scott; label spelling corrected)",
+  "source_given": "Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0; spelling of a label corrected.",
+  "status": "credit complete",
+  "note": "Change is noted; source link is in the page attribution line."
+ },
+ {
+  "page": "597135",
+  "section": "8.2",
+  "kind": "credit",
+  "text": "Figure 8.2.2 polarimeter",
+  "source_given": "Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0.",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597135",
+  "section": "8.2",
+  "kind": "credit",
+  "text": "Section text and uncaptioned images (glucose/fructose pair, example structures, polarized light diagram and photos) from Ball, Hill and Scott 16.2",
+  "source_given": "Adapted from 16.2: Classes of Monosaccharides ... CC BY-NC-SA 3.0. The text was edited for CHEM 3B by Daniel Kwasniewski ...",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597135",
+  "section": "8.2",
+  "kind": "credit",
+  "text": "Embedded video 417CUTR3H1E and Hands-on Lab (Chirality Pilot!)",
+  "source_given": "Video by Daniel Kwasniewski on the ItsDrDan YouTube channel",
+  "status": "credit complete",
+  "note": "Author's own."
+ },
+ {
+  "page": "597135",
+  "section": "8.2",
+  "kind": "claim",
+  "text": "Specific rotation of glyceraldehyde enantiomers is +8.7° and −8.7°",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard literature value; correct."
+ },
+ {
+  "page": "597135",
+  "section": "8.2",
+  "kind": "claim",
+  "text": "Naturally occurring sugars are almost always the D isomer",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct with the 'almost always' qualifier."
+ },
+ {
+  "page": "597136",
+  "section": "8.3",
+  "kind": "credit",
+  "text": "Figure 8.3.1 photos: grapes, Holstein cows, honey",
+  "source_given": "“Crimson seedless on the vine” by Bob Nichols, USDA ARS; “Holstein cows” by the U.S. Department of Agriculture; “Runny hunny” by Scott Bauer, USDA ARS; all public domain, via Wikimedia Commons (three links)",
+  "status": "credit complete",
+  "note": "Grapes link checked (200). Photographer names not checked against the Commons file pages."
+ },
+ {
+  "page": "597136",
+  "section": "8.3",
+  "kind": "credit",
+  "text": "Figure 8.3.2 Fischer projection of D-glucose",
+  "source_given": "Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0.",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597136",
+  "section": "8.3",
+  "kind": "credit",
+  "text": "Section text and sweetness table from Ball, Hill and Scott 16.3",
+  "source_given": "Adapted from 16.3: Important Hexoses ... CC BY-NC-SA 3.0. The text was edited for CHEM 3B ... Some source figures were replaced ...",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597136",
+  "section": "8.3",
+  "kind": "claim",
+  "text": "Normal fasting blood glucose about 70–99 mg/dL; prediabetes 100–125; diabetes 126 or higher; hypoglycemia below about 70",
+  "source_given": "American Diabetes Association, Standards of Care in Diabetes—2026, Section 2 https://doi.org/10.2337/dc26-S002 and Section 6 https://doi.org/10.2337/dc26-S006",
+  "status": "sourced",
+  "note": "Both DOIs resolve to the right articles (Diabetes Care 49, Suppl. 1, S27 and S132). Values match ADA criteria. The 2027 Standards are due about now; the cut-offs have not changed in years, so update the year at the next revision."
+ },
+ {
+  "page": "597136",
+  "section": "8.3",
+  "kind": "claim",
+  "text": "Normal urine glucose 0–15 mg/dL",
+  "source_given": "MedlinePlus, Glucose Urine Test https://medlineplus.gov/ency/article/003581.htm",
+  "status": "sourced",
+  "note": "Link resolves; MedlinePlus gives 0 to 0.8 mmol/L (0 to 15 mg/dL)."
+ },
+ {
+  "page": "597136",
+  "section": "8.3",
+  "kind": "claim",
+  "text": "Honey is 40% fructose; fructose specific rotation −92.4°; fructose 1.7 times as sweet as sucrose; relative sweetness table values",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Inherited from the source text; consistent with standard references and with each other (table: fructose 173)."
+ },
+ {
+  "page": "597136",
+  "section": "8.3",
+  "kind": "claim",
+  "text": "Sweetener history: saccharin 1879, banned early 1900s and ban lifted in World War I; cyclamate 1937, banned in the U.S. 1969; Canadian rat study 1977; Saccharin Study and Labeling Act 1977, warning no longer required; aspartame discovered 1965, approved 1981; acesulfame K 1967, approved 1988; sucralose approved April 1998",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Dates agree with FDA and standard histories. No source on the page for any of them."
+ },
+ {
+  "page": "597136",
+  "section": "8.3",
+  "kind": "claim",
+  "text": "Acesulfame K has no lingering aftertaste",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Usually described as slightly bitter at higher concentrations. See findings."
+ },
+ {
+  "page": "597136",
+  "section": "8.3",
+  "kind": "claim",
+  "text": "IARC listed aspartame as possibly carcinogenic to humans (2023); JECFA kept the acceptable daily intake of 40 mg/kg",
+  "source_given": "World Health Organization, Aspartame Hazard and Risk Assessment Results Released, 2023 https://www.who.int/news/item/14-07-2023-aspartame-hazard-and-risk-assessment-results-released",
+  "status": "sourced",
+  "note": "Link resolves (200); statement matches the WHO release."
+ },
+ {
+  "page": "597136",
+  "section": "8.3",
+  "kind": "claim",
+  "text": "Products with aspartame must carry a PKU warning; people with PKU lack the enzyme that metabolizes phenylalanine",
+  "source_given": "Link on 'phenylketonuria' to a LibreTexts Biology (Kimball) page",
+  "status": "sourced",
+  "note": "Old 'TextMaps' URL redirects and loads (200). Link text is a single word; acceptable."
+ },
+ {
+  "page": "597136",
+  "section": "8.3",
+  "kind": "claim",
+  "text": "Galactosemia: untreated infants develop cataracts and liver damage",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct."
+ },
+ {
+  "page": "597136",
+  "section": "8.3",
+  "kind": "claim",
+  "text": "D5W is 5 g dextrose per 100 mL, about 170 kcal/L, isotonic in the bag",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct for dextrose monohydrate (3.4 kcal/g); see finding about 4 kcal/g."
+ },
+ {
+  "page": "597136",
+  "section": "8.3",
+  "kind": "claim",
+  "text": "Glucose meters use glucose oxidase or glucose dehydrogenase to oxidize C1 of glucose",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct."
+ },
+ {
+  "page": "597136",
+  "section": "8.3",
+  "kind": "claim",
+  "text": "ABO antigens: H antigen core; type A adds N-acetylgalactosamine, type B adds galactose. In the U.S. type O is most common, type A second",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Chemistry correct. The U.S. frequency statement is correct but needs a source (see findings)."
+ },
+ {
+  "page": "597136",
+  "section": "8.3",
+  "kind": "claim",
+  "text": "High-fructose corn syrup is made by hydrolyzing corn starch to glucose and converting part of it to fructose with an enzyme",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct."
+ },
+ {
+  "page": "597137",
+  "section": "8.4",
+  "kind": "credit",
+  "text": "Figure 8.4.1 cyclization of D-glucose",
+  "source_given": "Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0.",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597137",
+  "section": "8.4",
+  "kind": "credit",
+  "text": "Figure 8.4.2 mutarotation (redrawn)",
+  "source_given": "Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0; redrawn.",
+  "status": "credit complete",
+  "note": "Change noted."
+ },
+ {
+  "page": "597137",
+  "section": "8.4",
+  "kind": "credit",
+  "text": "Section text and the uncaptioned hemiacetal scheme from Ball, Hill and Scott 16.4",
+  "source_given": "Adapted from 16.4 ... CC BY-NC-SA 3.0. 'The text is reproduced unchanged'; page bottom: 'Written by Daniel Kwasniewski ... with text adapted from ...'",
+  "status": "credit incomplete",
+  "note": "'Reproduced unchanged' is false (opening of the second paragraph was rewritten) and conflicts with the page-bottom line. See findings."
+ },
+ {
+  "page": "597137",
+  "section": "8.4",
+  "kind": "credit",
+  "text": "Figure 8.4.3 (figures/Slide36.png), formation of the cyclic hemiacetal",
+  "source_given": "none in caption; covered by 'Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted'",
+  "status": "credit incomplete",
+  "note": "Drawing style differs from the author's other figures and the file is a lecture slide; author should confirm it is his own drawing. See findings."
+ },
+ {
+  "page": "597137",
+  "section": "8.4",
+  "kind": "claim",
+  "text": "alpha-D-glucose mp 146 °C, +112°; beta mp 150 °C, +18.7°; equilibrium +52.7°, 36% alpha, 64% beta, less than 0.02% open chain",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard values (inherited from source); internally consistent: 0.36(112) + 0.64(18.7) = 52.3."
+ },
+ {
+  "page": "597137",
+  "section": "8.4",
+  "kind": "claim",
+  "text": "HbA1c: glucose attaches to the N-terminal valine of the hemoglobin beta chain; red cell life about 120 days; normal below 5.7%, prediabetes 5.7–6.4%, diabetes 6.5% or higher",
+  "source_given": "American Diabetes Association, Standards of Care in Diabetes—2026, Section 2 https://doi.org/10.2337/dc26-S002",
+  "status": "sourced",
+  "note": "DOI resolves; cut-offs match ADA."
+ },
+ {
+  "page": "597137",
+  "section": "8.4",
+  "kind": "credit",
+  "text": "Two embedded videos (5L0AmyTCyi4, xMjXa2mliZA); lab manual PDF and virtual lab links",
+  "source_given": "Video by Daniel Kwasniewski on the ItsDrDan YouTube channel",
+  "status": "credit complete",
+  "note": "Lab manual PDF and virtual lab links resolve (200)."
+ }
+]

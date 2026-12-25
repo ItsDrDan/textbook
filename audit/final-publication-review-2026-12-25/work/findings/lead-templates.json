@@ -1,0 +1,627 @@
+[
+ {
+  "page": "global",
+  "section": "",
+  "where": "Concept Map line on all 15 Chapter Guide pages",
+  "category": "ACCESSIBILITY",
+  "severity": "Minor",
+  "issue": "The study tip names the boxes by colour only (\"Cover the purple boxes\"). A reader who cannot tell the colours apart, or who prints in black and white, cannot tell which boxes are meant. Seven chapter reviewers raised it with seven different rewordings.",
+  "evidence": "The sentence is on 15 pages. All 15 maps are drawn by one script (tools/concept_maps.py): centre box in row 0, branch boxes in row 1.25, the shaded note boxes in the bottom row. Eight second checkers opened their chapter map and confirmed the purple boxes are the bottom row.",
+  "fix": "One sentence on all 15 pages: \"Cover the bottom row of boxes (shaded purple) and try to fill them in from memory.\"",
+  "author_call": false,
+  "confidence": "high",
+  "tolerant": true,
+  "edits": [
+   {
+    "file": "pages/live/597062.html",
+    "old": "Cover the purple boxes and try to fill them in from memory.",
+    "new": "Cover the bottom row of boxes (shaded purple) and try to fill them in from memory."
+   },
+   {
+    "file": "pages/live/597074.html",
+    "old": "Cover the purple boxes and try to fill them in from memory.",
+    "new": "Cover the bottom row of boxes (shaded purple) and try to fill them in from memory."
+   },
+   {
+    "file": "pages/live/597086.html",
+    "old": "Cover the purple boxes and try to fill them in from memory.",
+    "new": "Cover the bottom row of boxes (shaded purple) and try to fill them in from memory."
+   },
+   {
+    "file": "pages/live/597100.html",
+    "old": "Cover the purple boxes and try to fill them in from memory.",
+    "new": "Cover the bottom row of boxes (shaded purple) and try to fill them in from memory."
+   },
+   {
+    "file": "pages/live/597107.html",
+    "old": "Cover the purple boxes and try to fill them in from memory.",
+    "new": "Cover the bottom row of boxes (shaded purple) and try to fill them in from memory."
+   },
+   {
+    "file": "pages/live/597119.html",
+    "old": "Cover the purple boxes and try to fill them in from memory.",
+    "new": "Cover the bottom row of boxes (shaded purple) and try to fill them in from memory."
+   },
+   {
+    "file": "pages/live/597132.html",
+    "old": "Cover the purple boxes and try to fill them in from memory.",
+    "new": "Cover the bottom row of boxes (shaded purple) and try to fill them in from memory."
+   },
+   {
+    "file": "pages/live/597141.html",
+    "old": "Cover the purple boxes and try to fill them in from memory.",
+    "new": "Cover the bottom row of boxes (shaded purple) and try to fill them in from memory."
+   },
+   {
+    "file": "pages/live/597150.html",
+    "old": "Cover the purple boxes and try to fill them in from memory.",
+    "new": "Cover the bottom row of boxes (shaded purple) and try to fill them in from memory."
+   },
+   {
+    "file": "pages/live/597164.html",
+    "old": "Cover the purple boxes and try to fill them in from memory.",
+    "new": "Cover the bottom row of boxes (shaded purple) and try to fill them in from memory."
+   },
+   {
+    "file": "pages/live/597173.html",
+    "old": "Cover the purple boxes and try to fill them in from memory.",
+    "new": "Cover the bottom row of boxes (shaded purple) and try to fill them in from memory."
+   },
+   {
+    "file": "pages/live/597184.html",
+    "old": "Cover the purple boxes and try to fill them in from memory.",
+    "new": "Cover the bottom row of boxes (shaded purple) and try to fill them in from memory."
+   },
+   {
+    "file": "pages/live/597198.html",
+    "old": "Cover the purple boxes and try to fill them in from memory.",
+    "new": "Cover the bottom row of boxes (shaded purple) and try to fill them in from memory."
+   },
+   {
+    "file": "pages/live/597205.html",
+    "old": "Cover the purple boxes and try to fill them in from memory.",
+    "new": "Cover the bottom row of boxes (shaded purple) and try to fill them in from memory."
+   },
+   {
+    "file": "pages/live/597218.html",
+    "old": "Cover the purple boxes and try to fill them in from memory.",
+    "new": "Cover the bottom row of boxes (shaded purple) and try to fill them in from memory."
+   }
+  ]
+ },
+ {
+  "page": "global",
+  "section": "",
+  "where": "Empty lists left in the page code of 29 pages",
+  "category": "ACCESSIBILITY",
+  "severity": "Minor",
+  "issue": "An empty list (a list tag with no items) is left in the code of 29 pages. Nothing shows on screen, but some screen readers announce \"list with 0 items\".",
+  "evidence": "Scripted scan of all 201 page sources for a list tag with nothing between its open and close tags, 2026-12-25. Reviewers found it page by page on 4.1, 6.4 and others; the scan shows the full set.",
+  "fix": "Remove the empty list tags.",
+  "author_call": false,
+  "confidence": "high",
+  "tolerant": true,
+  "edits": [
+   {
+    "file": "pages/live/597070.html",
+    "old": "\n    <ol start=\"1\" style=\"list-style-type: lower-alpha;\">\n    </ol>",
+    "new": ""
+   },
+   {
+    "file": "pages/live/597071.html",
+    "old": "\n<ol>\n</ol>",
+    "new": ""
+   },
+   {
+    "file": "pages/live/597072.html",
+    "old": "\n<ol start=\"5\">\n</ol>",
+    "new": ""
+   },
+   {
+    "file": "pages/live/597073.html",
+    "old": "\n    <ol start=\"1\" style=\"list-style-type: lower-alpha;\">\n    </ol>",
+    "new": ""
+   },
+   {
+    "file": "pages/live/597078.html",
+    "old": "\n    <ol start=\"1\" style=\"list-style-type: lower-alpha;\">\n    </ol>",
+    "new": ""
+   },
+   {
+    "file": "pages/live/597083.html",
+    "old": "\n    <ol start=\"1\" style=\"list-style-type: lower-alpha;\">\n    </ol>",
+    "new": ""
+   },
+   {
+    "file": "pages/live/597085.html",
+    "old": "\n    <ol start=\"1\" style=\"list-style-type: lower-alpha;\">\n    </ol>",
+    "new": ""
+   },
+   {
+    "file": "pages/live/597090.html",
+    "old": "\n<ol>\n</ol>",
+    "new": ""
+   },
+   {
+    "file": "pages/live/597092.html",
+    "old": "\n<ol start=\"3\">\n</ol>",
+    "new": ""
+   },
+   {
+    "file": "pages/live/597093.html",
+    "old": "\n<ol>\n</ol>",
+    "new": ""
+   },
+   {
+    "file": "pages/live/597097.html",
+    "old": "\n<ol start=\"1\" style=\"list-style-type: lower-alpha;\">\n</ol>",
+    "new": ""
+   },
+   {
+    "file": "pages/live/597098.html",
+    "old": "\n<ol>\n</ol>",
+    "new": ""
+   },
+   {
+    "file": "pages/live/597109.html",
+    "old": "\n    <ol start=\"1\" style=\"list-style-type: lower-alpha;\">\n    </ol>",
+    "new": ""
+   },
+   {
+    "file": "pages/live/597111.html",
+    "old": "\n<ol start=\"3\">\n</ol>",
+    "new": ""
+   },
+   {
+    "file": "pages/live/597112.html",
+    "old": "\n    <ol start=\"1\" style=\"list-style-type: lower-alpha;\">\n    </ol>",
+    "new": ""
+   },
+   {
+    "file": "pages/live/597113.html",
+    "old": "\n    <ol start=\"1\" style=\"list-style-type: lower-alpha;\">\n    </ol>",
+    "new": ""
+   },
+   {
+    "file": "pages/live/597122.html",
+    "old": "\n<ol start=\"3\">\n</ol>",
+    "new": ""
+   },
+   {
+    "file": "pages/live/597125.html",
+    "old": "\n<ol start=\"3\">\n</ol>",
+    "new": ""
+   },
+   {
+    "file": "pages/live/597126.html",
+    "old": "\n<ol>\n</ol>",
+    "new": ""
+   },
+   {
+    "file": "pages/live/597134.html",
+    "old": "\n<ol>\n</ol>",
+    "new": ""
+   },
+   {
+    "file": "pages/live/597157.html",
+    "old": "\n<ol start=\"3\">\n</ol>",
+    "new": ""
+   },
+   {
+    "file": "pages/live/597158.html",
+    "old": "\n<ol start=\"7\">\n</ol>",
+    "new": ""
+   },
+   {
+    "file": "pages/live/597168.html",
+    "old": "\n<ol start=\"3\">\n</ol>",
+    "new": ""
+   },
+   {
+    "file": "pages/live/597169.html",
+    "old": "\n<ol>\n</ol>",
+    "new": ""
+   },
+   {
+    "file": "pages/live/597177.html",
+    "old": "\n<ol start=\"1\" style=\"list-style-type: lower-alpha;\">\n</ol>",
+    "new": ""
+   },
+   {
+    "file": "pages/live/597179.html",
+    "old": "\n<ol start=\"7\">\n</ol>",
+    "new": ""
+   },
+   {
+    "file": "pages/live/597181.html",
+    "old": "\n<ol>\n</ol>",
+    "new": ""
+   },
+   {
+    "file": "pages/live/597192.html",
+    "old": "\n<ol start=\"1\" style=\"list-style-type: lower-alpha;\">\n</ol>",
+    "new": ""
+   },
+   {
+    "file": "pages/live/597201.html",
+    "old": "\n<ol start=\"7\">\n</ol>",
+    "new": ""
+   }
+  ]
+ },
+ {
+  "page": "global",
+  "section": "",
+  "where": "Print answer key on all 15 chapter opening pages",
+  "category": "EDITORIAL",
+  "severity": "Minor",
+  "issue": "The three readiness questions are numbered 1, 2, 3 on the page, but the print answer key labels their answers (a), (b), (c). Fifteen chapter reviewers raised it with several wordings.",
+  "evidence": "Scripted read of all 15 pages: every key has the labels (a), (b), (c). They come from tools/answerkey.js line 51, which adds letters when a box title repeats.",
+  "fix": "One label on all 15 pages: \"Your Route Through Chapter N, question 1\" (2, 3). If tools/answerkey.js is run again it will bring the letters back.",
+  "author_call": false,
+  "confidence": "high",
+  "tolerant": true,
+  "edits": [
+   {
+    "file": "pages/live/597039.html",
+    "old": "<strong>Your Route Through Chapter 1 (a)</strong>",
+    "new": "<strong>Your Route Through Chapter 1, question 1</strong>"
+   },
+   {
+    "file": "pages/live/597039.html",
+    "old": "<strong>Your Route Through Chapter 1 (b)</strong>",
+    "new": "<strong>Your Route Through Chapter 1, question 2</strong>"
+   },
+   {
+    "file": "pages/live/597039.html",
+    "old": "<strong>Your Route Through Chapter 1 (c)</strong>",
+    "new": "<strong>Your Route Through Chapter 1, question 3</strong>"
+   },
+   {
+    "file": "pages/live/597040.html",
+    "old": "<strong>Your Route Through Chapter 2 (a)</strong>",
+    "new": "<strong>Your Route Through Chapter 2, question 1</strong>"
+   },
+   {
+    "file": "pages/live/597040.html",
+    "old": "<strong>Your Route Through Chapter 2 (b)</strong>",
+    "new": "<strong>Your Route Through Chapter 2, question 2</strong>"
+   },
+   {
+    "file": "pages/live/597040.html",
+    "old": "<strong>Your Route Through Chapter 2 (c)</strong>",
+    "new": "<strong>Your Route Through Chapter 2, question 3</strong>"
+   },
+   {
+    "file": "pages/live/597041.html",
+    "old": "<strong>Your Route Through Chapter 3 (a)</strong>",
+    "new": "<strong>Your Route Through Chapter 3, question 1</strong>"
+   },
+   {
+    "file": "pages/live/597041.html",
+    "old": "<strong>Your Route Through Chapter 3 (b)</strong>",
+    "new": "<strong>Your Route Through Chapter 3, question 2</strong>"
+   },
+   {
+    "file": "pages/live/597041.html",
+    "old": "<strong>Your Route Through Chapter 3 (c)</strong>",
+    "new": "<strong>Your Route Through Chapter 3, question 3</strong>"
+   },
+   {
+    "file": "pages/live/597042.html",
+    "old": "<strong>Your Route Through Chapter 4 (a)</strong>",
+    "new": "<strong>Your Route Through Chapter 4, question 1</strong>"
+   },
+   {
+    "file": "pages/live/597042.html",
+    "old": "<strong>Your Route Through Chapter 4 (b)</strong>",
+    "new": "<strong>Your Route Through Chapter 4, question 2</strong>"
+   },
+   {
+    "file": "pages/live/597042.html",
+    "old": "<strong>Your Route Through Chapter 4 (c)</strong>",
+    "new": "<strong>Your Route Through Chapter 4, question 3</strong>"
+   },
+   {
+    "file": "pages/live/597043.html",
+    "old": "<strong>Your Route Through Chapter 5 (a)</strong>",
+    "new": "<strong>Your Route Through Chapter 5, question 1</strong>"
+   },
+   {
+    "file": "pages/live/597043.html",
+    "old": "<strong>Your Route Through Chapter 5 (b)</strong>",
+    "new": "<strong>Your Route Through Chapter 5, question 2</strong>"
+   },
+   {
+    "file": "pages/live/597043.html",
+    "old": "<strong>Your Route Through Chapter 5 (c)</strong>",
+    "new": "<strong>Your Route Through Chapter 5, question 3</strong>"
+   },
+   {
+    "file": "pages/live/597044.html",
+    "old": "<strong>Your Route Through Chapter 6 (a)</strong>",
+    "new": "<strong>Your Route Through Chapter 6, question 1</strong>"
+   },
+   {
+    "file": "pages/live/597044.html",
+    "old": "<strong>Your Route Through Chapter 6 (b)</strong>",
+    "new": "<strong>Your Route Through Chapter 6, question 2</strong>"
+   },
+   {
+    "file": "pages/live/597044.html",
+    "old": "<strong>Your Route Through Chapter 6 (c)</strong>",
+    "new": "<strong>Your Route Through Chapter 6, question 3</strong>"
+   },
+   {
+    "file": "pages/live/597045.html",
+    "old": "<strong>Your Route Through Chapter 7 (a)</strong>",
+    "new": "<strong>Your Route Through Chapter 7, question 1</strong>"
+   },
+   {
+    "file": "pages/live/597045.html",
+    "old": "<strong>Your Route Through Chapter 7 (b)</strong>",
+    "new": "<strong>Your Route Through Chapter 7, question 2</strong>"
+   },
+   {
+    "file": "pages/live/597045.html",
+    "old": "<strong>Your Route Through Chapter 7 (c)</strong>",
+    "new": "<strong>Your Route Through Chapter 7, question 3</strong>"
+   },
+   {
+    "file": "pages/live/597046.html",
+    "old": "<strong>Your Route Through Chapter 8 (a)</strong>",
+    "new": "<strong>Your Route Through Chapter 8, question 1</strong>"
+   },
+   {
+    "file": "pages/live/597046.html",
+    "old": "<strong>Your Route Through Chapter 8 (b)</strong>",
+    "new": "<strong>Your Route Through Chapter 8, question 2</strong>"
+   },
+   {
+    "file": "pages/live/597046.html",
+    "old": "<strong>Your Route Through Chapter 8 (c)</strong>",
+    "new": "<strong>Your Route Through Chapter 8, question 3</strong>"
+   },
+   {
+    "file": "pages/live/597047.html",
+    "old": "<strong>Your Route Through Chapter 9 (a)</strong>",
+    "new": "<strong>Your Route Through Chapter 9, question 1</strong>"
+   },
+   {
+    "file": "pages/live/597047.html",
+    "old": "<strong>Your Route Through Chapter 9 (b)</strong>",
+    "new": "<strong>Your Route Through Chapter 9, question 2</strong>"
+   },
+   {
+    "file": "pages/live/597047.html",
+    "old": "<strong>Your Route Through Chapter 9 (c)</strong>",
+    "new": "<strong>Your Route Through Chapter 9, question 3</strong>"
+   },
+   {
+    "file": "pages/live/597048.html",
+    "old": "<strong>Your Route Through Chapter 10 (a)</strong>",
+    "new": "<strong>Your Route Through Chapter 10, question 1</strong>"
+   },
+   {
+    "file": "pages/live/597048.html",
+    "old": "<strong>Your Route Through Chapter 10 (b)</strong>",
+    "new": "<strong>Your Route Through Chapter 10, question 2</strong>"
+   },
+   {
+    "file": "pages/live/597048.html",
+    "old": "<strong>Your Route Through Chapter 10 (c)</strong>",
+    "new": "<strong>Your Route Through Chapter 10, question 3</strong>"
+   },
+   {
+    "file": "pages/live/597049.html",
+    "old": "<strong>Your Route Through Chapter 11 (a)</strong>",
+    "new": "<strong>Your Route Through Chapter 11, question 1</strong>"
+   },
+   {
+    "file": "pages/live/597049.html",
+    "old": "<strong>Your Route Through Chapter 11 (b)</strong>",
+    "new": "<strong>Your Route Through Chapter 11, question 2</strong>"
+   },
+   {
+    "file": "pages/live/597049.html",
+    "old": "<strong>Your Route Through Chapter 11 (c)</strong>",
+    "new": "<strong>Your Route Through Chapter 11, question 3</strong>"
+   },
+   {
+    "file": "pages/live/597050.html",
+    "old": "<strong>Your Route Through Chapter 12 (a)</strong>",
+    "new": "<strong>Your Route Through Chapter 12, question 1</strong>"
+   },
+   {
+    "file": "pages/live/597050.html",
+    "old": "<strong>Your Route Through Chapter 12 (b)</strong>",
+    "new": "<strong>Your Route Through Chapter 12, question 2</strong>"
+   },
+   {
+    "file": "pages/live/597050.html",
+    "old": "<strong>Your Route Through Chapter 12 (c)</strong>",
+    "new": "<strong>Your Route Through Chapter 12, question 3</strong>"
+   },
+   {
+    "file": "pages/live/597051.html",
+    "old": "<strong>Your Route Through Chapter 13 (a)</strong>",
+    "new": "<strong>Your Route Through Chapter 13, question 1</strong>"
+   },
+   {
+    "file": "pages/live/597051.html",
+    "old": "<strong>Your Route Through Chapter 13 (b)</strong>",
+    "new": "<strong>Your Route Through Chapter 13, question 2</strong>"
+   },
+   {
+    "file": "pages/live/597051.html",
+    "old": "<strong>Your Route Through Chapter 13 (c)</strong>",
+    "new": "<strong>Your Route Through Chapter 13, question 3</strong>"
+   },
+   {
+    "file": "pages/live/597052.html",
+    "old": "<strong>Your Route Through Chapter 14 (a)</strong>",
+    "new": "<strong>Your Route Through Chapter 14, question 1</strong>"
+   },
+   {
+    "file": "pages/live/597052.html",
+    "old": "<strong>Your Route Through Chapter 14 (b)</strong>",
+    "new": "<strong>Your Route Through Chapter 14, question 2</strong>"
+   },
+   {
+    "file": "pages/live/597052.html",
+    "old": "<strong>Your Route Through Chapter 14 (c)</strong>",
+    "new": "<strong>Your Route Through Chapter 14, question 3</strong>"
+   },
+   {
+    "file": "pages/live/597053.html",
+    "old": "<strong>Your Route Through Chapter 15 (a)</strong>",
+    "new": "<strong>Your Route Through Chapter 15, question 1</strong>"
+   },
+   {
+    "file": "pages/live/597053.html",
+    "old": "<strong>Your Route Through Chapter 15 (b)</strong>",
+    "new": "<strong>Your Route Through Chapter 15, question 2</strong>"
+   },
+   {
+    "file": "pages/live/597053.html",
+    "old": "<strong>Your Route Through Chapter 15 (c)</strong>",
+    "new": "<strong>Your Route Through Chapter 15, question 3</strong>"
+   }
+  ]
+ },
+ {
+  "page": "global",
+  "section": "",
+  "where": "Cumulative Review introduction on 14 Practice Problems pages",
+  "category": "EDITORIAL",
+  "severity": "Minor",
+  "issue": "The introduction says the chapters a problem draws on are \"listed under its number\". They are printed after the number, on the same line, for example \"Cumulative Problem 2.1 (Chapters 1 and 2)\".",
+  "evidence": "Scripted read of the 14 pages that carry the sentence.",
+  "fix": "Change \"under\" to \"after\" on all 14 pages.",
+  "author_call": false,
+  "confidence": "high",
+  "tolerant": true,
+  "edits": [
+   {
+    "file": "pages/live/597075.html",
+    "old": "listed under its number",
+    "new": "listed after its number"
+   },
+   {
+    "file": "pages/live/597087.html",
+    "old": "listed under its number",
+    "new": "listed after its number"
+   },
+   {
+    "file": "pages/live/597101.html",
+    "old": "listed under its number",
+    "new": "listed after its number"
+   },
+   {
+    "file": "pages/live/597108.html",
+    "old": "listed under its number",
+    "new": "listed after its number"
+   },
+   {
+    "file": "pages/live/597120.html",
+    "old": "listed under its number",
+    "new": "listed after its number"
+   },
+   {
+    "file": "pages/live/597133.html",
+    "old": "listed under its number",
+    "new": "listed after its number"
+   },
+   {
+    "file": "pages/live/597142.html",
+    "old": "listed under its number",
+    "new": "listed after its number"
+   },
+   {
+    "file": "pages/live/597151.html",
+    "old": "listed under its number",
+    "new": "listed after its number"
+   },
+   {
+    "file": "pages/live/597165.html",
+    "old": "listed under its number",
+    "new": "listed after its number"
+   },
+   {
+    "file": "pages/live/597174.html",
+    "old": "listed under its number",
+    "new": "listed after its number"
+   },
+   {
+    "file": "pages/live/597185.html",
+    "old": "listed under its number",
+    "new": "listed after its number"
+   },
+   {
+    "file": "pages/live/597199.html",
+    "old": "listed under its number",
+    "new": "listed after its number"
+   },
+   {
+    "file": "pages/live/597206.html",
+    "old": "listed under its number",
+    "new": "listed after its number"
+   },
+   {
+    "file": "pages/live/597219.html",
+    "old": "listed under its number",
+    "new": "listed after its number"
+   }
+  ]
+ },
+ {
+  "page": "global",
+  "section": "",
+  "where": "Source notes of 2.4 (597068) and 5.2 (597103)",
+  "category": "LICENSE",
+  "severity": "Minor",
+  "issue": "The source note says the text is \"reproduced unchanged\". Corrections in this batch change the text of these two pages, so the note would become false. (The same note was already false on eight other pages; see back-b-F011 to F017 and ch06-b-F004.)",
+  "evidence": "Scripted comparison of the page text before and after the batch.",
+  "fix": "Use the standard sentence already on 92 other pages.",
+  "author_call": false,
+  "confidence": "high",
+  "tolerant": true,
+  "edits": [
+   {
+    "file": "pages/live/597068.html",
+    "old": "The text is reproduced unchanged;",
+    "new": "The text was edited for CHEM 3B by Daniel Kwasniewski, Fresno City College (corrections, course conventions and scope, and wording);"
+   },
+   {
+    "file": "pages/live/597103.html",
+    "old": "The text is reproduced unchanged except for one added source citation;",
+    "new": "The text was edited for CHEM 3B by Daniel Kwasniewski, Fresno City College (corrections, course conventions and scope, and wording);"
+   }
+  ]
+ },
+ {
+  "page": "global",
+  "section": "",
+  "where": "Key Terms in the Chapter 8 and Chapter 15 Guides",
+  "category": "EDITORIAL",
+  "severity": "Minor",
+  "issue": "The Glossary entries for \"reducing sugar\" and \"urea\" are corrected in this batch. The same definitions in the Chapter Guides must match.",
+  "evidence": "Scripted comparison of 324 definitions that are word for word the same in the Glossary and a Chapter Guide.",
+  "fix": "Copy the corrected Glossary wording.",
+  "author_call": false,
+  "confidence": "high",
+  "tolerant": true,
+  "edits": [
+   {
+    "file": "pages/live/597141.html",
+    "old": "Glucose, maltose and lactose are reducing; sucrose is not.</td>",
+    "new": "Glucose, maltose and lactose are reducing, and so is the ketose fructose (it rearranges to an aldose in the basic test solution); sucrose is not.</td>"
+   },
+   {
+    "file": "pages/live/597218.html",
+    "old": "the water-soluble, nontoxic compound in which the body excretes nitrogen",
+    "new": "the water-soluble, relatively nontoxic compound in which the body excretes nitrogen"
+   }
+  ]
+ }
+]

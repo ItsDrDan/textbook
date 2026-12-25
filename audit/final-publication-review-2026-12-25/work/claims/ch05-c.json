@@ -1,0 +1,218 @@
+[
+ {
+  "page": "597107",
+  "section": "5.6",
+  "kind": "claim",
+  "text": "A1c measures how much hemoglobin carries glucose, attached through the aldehyde group of open-chain glucose",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Recap of the Chapter 5 opening page; no source on this page. Chemistry is standard (glycation)."
+ },
+ {
+  "page": "597107",
+  "section": "5.6",
+  "kind": "claim",
+  "text": "Acetone gives the fruity 'acetone breath' of diabetic ketoacidosis",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Points to Section 5.2. Standard clinical fact."
+ },
+ {
+  "page": "597107",
+  "section": "5.6",
+  "kind": "claim",
+  "text": "Benedict's-type copper tablets detect reducing sugars in urine",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Dated: Clinitest tablets are discontinued (https://dmd-browser.nhsbsa.nhs.uk/amp/view/2175; https://saintlukeskc.org/node/54162). Should be past tense."
+ },
+ {
+  "page": "597107",
+  "section": "5.6",
+  "kind": "claim",
+  "text": "Acetaldehyde from ethanol oxidation causes the flushing reaction",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Section 5.4 cites the DailyMed disulfiram label for this; no source repeated here."
+ },
+ {
+  "page": "597107",
+  "section": "5.6",
+  "kind": "claim",
+  "text": "Glutaraldehyde and formalin sterilize and fix by cross-linking proteins; camphorquinone (two ketone groups) starts the cure in dental composite resins",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Points to Section 5.2. Camphorquinone is a 1,2-diketone photoinitiator; statement is correct."
+ },
+ {
+  "page": "597107",
+  "section": "5.6",
+  "kind": "claim",
+  "text": "Levothyroxine, levodopa and esomeprazole are single enantiomers",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Points to Section 5.5. Correct."
+ },
+ {
+  "page": "597107",
+  "section": "5.6",
+  "kind": "claim",
+  "text": "Only one hand of menthol cools",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Contradicts Section 5.5, which says the enantiomer cools about a quarter as strongly (Cotton, Univ. of Bristol, Molecule of the Month)."
+ },
+ {
+  "page": "597107",
+  "section": "5.6",
+  "kind": "claim",
+  "text": "L-glucose is not recognized by the transporters and enzymes that use D-glucose",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard biochemistry; acceptable without a citation in an answer."
+ },
+ {
+  "page": "597107",
+  "section": "5.6",
+  "kind": "claim",
+  "text": "Boiling points: pentane 36 °C, butanal 75 °C, 1-butanol 118 °C",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Reference values; correct and the same as Section 5.2."
+ },
+ {
+  "page": "597107",
+  "section": "5.6",
+  "kind": "credit",
+  "text": "Captioned figures on the page (reaction figures, example structures, concept map)",
+  "source_given": "Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.",
+  "status": "credit complete",
+  "note": "All figures are the author's own drawings; none is third-party."
+ },
+ {
+  "page": "597107",
+  "section": "5.6",
+  "kind": "credit",
+  "text": "Reaction examples under Reactions at a Glance",
+  "source_given": "Reaction examples drawn with the Bond Voyage! engine (ItsDrDan), CC BY 4.0.",
+  "status": "credit incomplete",
+  "note": "Uses 'ItsDrDan' where the book's rule is 'Daniel Kwasniewski'; the fifth picture is not in the Bond Voyage style."
+ },
+ {
+  "page": "597107",
+  "section": "5.6",
+  "kind": "credit",
+  "text": "Five videos listed (embedded in Sections 5.3 to 5.5)",
+  "source_given": "",
+  "status": "credit complete",
+  "note": "Credits are on the section pages ('Video by Daniel Kwasniewski on the ItsDrDan YouTube channel'); YouTube oEmbed confirms the channel for all six chapter videos. A sixth video in 5.4 is missing from the list."
+ },
+ {
+  "page": "597108",
+  "section": "5.7",
+  "kind": "claim",
+  "text": "ADAPT homework: each student gets a random 50 of 93 questions, 100 points, three attempts, a hint after a wrong answer; public under CC BY 4.0",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Could not be checked from the page; confirm in ADAPT."
+ },
+ {
+  "page": "597108",
+  "section": "5.7",
+  "kind": "claim",
+  "text": "Boiling points: 2-pentanol about 119 °C, 2-pentanone about 102 °C, hexane 69, pentanal 103, 1-pentanol 138, butanone 80, 1-butanol 118, butanal 75, pentane 36, acetone 56 °C",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Reference values; all correct to the nearest degree."
+ },
+ {
+  "page": "597108",
+  "section": "5.7",
+  "kind": "claim",
+  "text": "Problem 5.56(b): 2-pentanol is slightly more soluble in water than 2-pentanone",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "2-Pentanone 6% (https://en.wikipedia.org/wiki/2-Pentanone), 72.6 g/L (Sigma-Aldrich product page, as reported by web search; product URL not confirmed); 2-pentanol 45 g/L (https://en.wikipedia.org/wiki/2-Pentanol) or 16.6 g/100 mL (https://www.inchem.org/documents/icsc/icsc/eics1428.htm). No clear order."
+ },
+ {
+  "page": "597108",
+  "section": "5.7",
+  "kind": "claim",
+  "text": "Cumulative 5.4: 1-butanol about 8 g/100 mL, butanal about 7 g/100 mL in water",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Values are in the published range, but the two are equal within the spread of sources, so the ranking is weak."
+ },
+ {
+  "page": "597108",
+  "section": "5.7",
+  "kind": "claim",
+  "text": "Problem 5.60: a nurse screens infant urine with a glucose-oxidase dipstick and a Clinitest tablet; galactose in a newborn's urine is one sign of galactosemia",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Chemistry correct; practice dated. Clinitest reagent discontinued (https://marshfieldlabs.org/sites/ltrm/Human/Newsletter%20Document%20Library/Laboratory%20News%20Vol%2036%20No%2017%20Dec%2031%202013.pdf; https://saintlukeskc.org/node/54162; https://www.munsonhealthcare.org/media/file/Physician%20Services/LabMed%20Report/Reducing%20Substances%20Urine%20__%20Magnesium%20Red%20Blood%20Cell%20--%20Volume%201%202019.pdf)."
+ },
+ {
+  "page": "597108",
+  "section": "5.7",
+  "kind": "claim",
+  "text": "Problem 5.61: dental offices soak heat-sensitive instruments in 2% glutaraldehyde; it cross-links proteins and irritates skin, eyes and mucous membranes",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Consistent with Section 5.2's glutaraldehyde box. 2% is a standard concentration."
+ },
+ {
+  "page": "597108",
+  "section": "5.7",
+  "kind": "claim",
+  "text": "Problem 5.62: in DKA the three ketone bodies are acetone, acetoacetic acid and beta-hydroxybutyric acid; acetone (bp 56 °C) is exhaled; the two acids lower blood pH",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard; consistent with Sections 5.1 and 5.2."
+ },
+ {
+  "page": "597108",
+  "section": "5.7",
+  "kind": "claim",
+  "text": "Problem 5.63: liver oxidizes ethanol to acetaldehyde to acetic acid (alcohol dehydrogenase, aldehyde dehydrogenase)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard; Section 5.4 covers it."
+ },
+ {
+  "page": "597108",
+  "section": "5.7",
+  "kind": "claim",
+  "text": "Cumulative 5.5: 3-methylbutanoic acid is responsible for the smell of sweaty feet and some cheeses",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (isovaleric acid)."
+ },
+ {
+  "page": "597108",
+  "section": "5.7",
+  "kind": "claim",
+  "text": "Cumulative 5.6: fruity, nail-polish breath is a sign of uncontrolled diabetes; acetone comes from fat breakdown when cells cannot use glucose",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Needs 'can be a sign'; ketosis has other causes."
+ },
+ {
+  "page": "597108",
+  "section": "5.7",
+  "kind": "credit",
+  "text": "Problem figures 5.1 to 5.3 and answer structures",
+  "source_given": "Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.",
+  "status": "credit complete",
+  "note": "All are the author's own drawings."
+ },
+ {
+  "page": "597235",
+  "section": "5.8",
+  "kind": "credit",
+  "text": "Seven games and two practice sets",
+  "source_given": "Games and practice sets by ItsDrDan (Daniel Kwasniewski, Fresno City College): Dr. Dan's Chemistry Study Hub. Game design and chemistry by ItsDrDan; code written with AI assistance and checked by the author.",
+  "status": "credit incomplete",
+  "note": "Author and source link are given, with an AI-assistance statement; no license is stated on this page for the games. The three game-card icons are decorative (empty alt) and carry no credit line."
+ }
+]

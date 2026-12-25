@@ -1,0 +1,371 @@
+[
+ {
+  "page": "597061",
+  "section": "1.8",
+  "kind": "claim",
+  "text": "Carbon dioxide has no liquid phase below about five times atmospheric pressure",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (triple point 5.1 atm). Basic reference fact."
+ },
+ {
+  "page": "597061",
+  "section": "1.8",
+  "kind": "claim",
+  "text": "Table 1.8.1: H2 -259/-253 degrees C; water 0/100; NaCl 801/1413",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Values correct; NaCl boiling point is quoted as 1413 to 1465 degrees C in different references."
+ },
+ {
+  "page": "597061",
+  "section": "1.8",
+  "kind": "claim",
+  "text": "Diamond does not melt; it vaporizes above 3,500 degrees C",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Acceptable at ordinary pressure (sublimes near 3,600 degrees C)."
+ },
+ {
+  "page": "597061",
+  "section": "1.8",
+  "kind": "claim",
+  "text": "927 kJ to break both O-H bonds in 1 mol of water; about 41 kJ to vaporize 1 mol at 100 degrees C",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (2 x 463.5; 40.7 kJ/mol)."
+ },
+ {
+  "page": "597061",
+  "section": "1.8",
+  "kind": "claim",
+  "text": "HCl boils at 188 K, F2 at 85 K; at 170 K HCl is liquid and F2 is gas",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct. The author's change from the OpenStax 150 K to 170 K is right: HCl freezes at 159 K."
+ },
+ {
+  "page": "597061",
+  "section": "1.8",
+  "kind": "claim",
+  "text": "Halogen table: molar mass, radius, melting and boiling points, including astatine 575 K / 610 K",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "F2 to I2 correct. Astatine values are estimates, not measurements (see findings)."
+ },
+ {
+  "page": "597061",
+  "section": "1.8",
+  "kind": "claim",
+  "text": "Table 1.8.3 boiling points (H2, Ne, O2, Cl2, HCl, HBr, H2S, NH3, HF, H2O)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "All ten values correct to the nearest degree."
+ },
+ {
+  "page": "597061",
+  "section": "1.8",
+  "kind": "claim",
+  "text": "Methylamine melts at -93 and boils at -6 degrees C; ethane -183 and -89",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct."
+ },
+ {
+  "page": "597061",
+  "section": "1.8",
+  "kind": "claim",
+  "text": "Autumn (2002): geckos adhere equally to polar SiO2 and nonpolar GaAs, showing van der Waals (dispersion) adhesion",
+  "source_given": "Autumn et al., PNAS, 2002, https://pmc.ncbi.nlm.nih.gov/articles/PMC129431/",
+  "status": "sourced",
+  "note": "Matches the paper as I know it; link not opened."
+ },
+ {
+  "page": "597061",
+  "section": "1.8",
+  "kind": "claim",
+  "text": "Hu and Greaney (Oregon State, 2014): geckos switch stickiness by changing seta angle",
+  "source_given": "AIP Publishing news item, https://publishing.aip.org/publications/latest-content/geckos-use-toe-hairs-to-turn-stickiness-on-off/",
+  "status": "sourced",
+  "note": "Link not opened."
+ },
+ {
+  "page": "597061",
+  "section": "1.8",
+  "kind": "claim",
+  "text": "Tule fog is a long-lasting radiation fog of the San Joaquin Valley; high pressure traps cool moist air",
+  "source_given": "NASA Earth Observatory, An Unrelenting Tule Fog, 2025",
+  "status": "sourced",
+  "note": "Link not opened."
+ },
+ {
+  "page": "597061",
+  "section": "1.8",
+  "kind": "claim",
+  "text": "Dew point definition; radiation fog forms on cool, clear, calm nights",
+  "source_given": "University at Albany ATM 100 notes",
+  "status": "sourced",
+  "note": "Standard meteorology; link not opened."
+ },
+ {
+  "page": "597061",
+  "section": "1.8",
+  "kind": "claim",
+  "text": "Condensation onto dust or smoke particles releases heat",
+  "source_given": "USGS, Condensation and the Water Cycle",
+  "status": "sourced",
+  "note": "Correct."
+ },
+ {
+  "page": "597061",
+  "section": "1.8",
+  "kind": "claim",
+  "text": "Winter temperature inversions in the Valley are stronger and last longer and trap pollution",
+  "source_given": "San Joaquin Valley APCD, Clean Air Primer: Inversions (archive link)",
+  "status": "sourced",
+  "note": "Link not opened; it is an archive.valleyair.org address, worth a link check."
+ },
+ {
+  "page": "597061",
+  "section": "1.8",
+  "kind": "claim",
+  "text": "January 31, 2026: pileup closed Highway 99 in Tulare County, visibility 100 to 200 feet, people hospitalized",
+  "source_given": "ABC30 Fresno, https://abc30.com/post/150-vehicle-pileup-forces-total-closure-highway-99-tulare-county-officials-say/18516483/",
+  "status": "sourced",
+  "note": "Confirmed by web search on 2026-12-25: CHP count 59 vehicles, visibility 100 to 200 feet, 10 people hospitalized."
+ },
+ {
+  "page": "597061",
+  "section": "1.8",
+  "kind": "claim",
+  "text": "NWS advice in fog: slow down and use low-beam headlights; radiation fog can cut visibility to near zero",
+  "source_given": "National Weather Service Louisville, Fog Tutorial",
+  "status": "sourced",
+  "note": ""
+ },
+ {
+  "page": "597061",
+  "section": "1.8",
+  "kind": "claim",
+  "text": "70% isopropyl alcohol works better than 100% because water speeds protein denaturation; isopropyl alcohol boils at 82 degrees C",
+  "source_given": "CDC, Chemical Disinfectants",
+  "status": "sourced",
+  "note": "Agrees with the CDC guideline text (optimum 60 to 90% in water)."
+ },
+ {
+  "page": "597061",
+  "section": "1.8",
+  "kind": "claim",
+  "text": "California heat rule: shade when over 80 degrees F; high-heat procedures at 95 degrees F",
+  "source_given": "8 CCR 3395 (Cornell LII copy)",
+  "status": "sourced",
+  "note": "High-heat procedures apply only to listed industries; qualifier missing (see findings)."
+ },
+ {
+  "page": "597061",
+  "section": "1.8",
+  "kind": "claim",
+  "text": "Acetaminophen is one of the most widely used medicines for pain and fever; only moderately soluble in water",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Reasonable (about 14 g/L at 25 degrees C)."
+ },
+ {
+  "page": "597061",
+  "section": "1.8",
+  "kind": "claim",
+  "text": "Eugenol is only slightly soluble in water; salivary mucins carry many O-H groups; xerostomia removes that protection",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Reasonable; eugenol about 2.5 g/L."
+ },
+ {
+  "page": "597061",
+  "section": "1.8",
+  "kind": "credit",
+  "text": "Adapted text of the section (Ball, Hill and Scott 8.1 via LibreTexts)",
+  "source_given": "Adapted from 8.1: Intermolecular Interactions ... (Ball, Hill and Scott), CC BY-NC-SA 3.0",
+  "status": "credit incomplete",
+  "note": "Large parts of the text are from OpenStax Chemistry 2e 10.1 and are not credited as text (Major finding). Possible further sources: Averill and Eldredge (927 kJ paragraph), CK-12-based LibreTexts Introductory Chemistry (Boiling Points and Bonding Types, Table 1.8.3); not confirmed."
+ },
+ {
+  "page": "597061",
+  "section": "1.8",
+  "kind": "credit",
+  "text": "Figure 1.8.1 phases (CNX_Chem_10_01_KMTPhases1)",
+  "source_given": "OpenStax, Chemistry 2e, Section 10.1, CC BY-NC-SA 4.0",
+  "status": "credit complete",
+  "note": "The OpenStax page currently states CC BY-NC-SA (fetched 2026-12-25, https://openstax.org/books/chemistry-2e/pages/10-1-intermolecular-forces). Chemistry 2e was first released under CC BY 4.0, so a librarian may want to record which license applied when the figures were copied. No source link in this caption (Figures 1.8.10 and 1.8.11 have one)."
+ },
+ {
+  "page": "597061",
+  "section": "1.8",
+  "kind": "credit",
+  "text": "Figure 1.8.2 rough diamond photo and diamond model",
+  "source_given": "USGS, public domain, via Wikimedia Commons (linked); model Daniel Kwasniewski, CC BY 4.0",
+  "status": "credit complete",
+  "note": "Model SVG checked: no atom has more than four bonds."
+ },
+ {
+  "page": "597061",
+  "section": "1.8",
+  "kind": "credit",
+  "text": "Figure 1.8.3 halite photo and NaCl model",
+  "source_given": "USGS, public domain; Ben Mills, public domain, via Wikimedia Commons (both linked)",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597061",
+  "section": "1.8",
+  "kind": "credit",
+  "text": "Figure 1.8.4 intramolecular vs intermolecular (HCl)",
+  "source_given": "OpenStax, Chemistry 2e, Section 10.1, CC BY-NC-SA 4.0",
+  "status": "credit complete",
+  "note": "OpenStax Figure 10.5."
+ },
+ {
+  "page": "597061",
+  "section": "1.8",
+  "kind": "credit",
+  "text": "Figure 1.8.5 HF dipole (redrawn)",
+  "source_given": "Ball, Hill and Scott, CC BY-NC-SA 3.0; redrawn",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597061",
+  "section": "1.8",
+  "kind": "credit",
+  "text": "Figure 1.8.6 CO2 and CCl4",
+  "source_given": "Ball, Hill and Scott, CC BY-NC-SA 3.0",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597061",
+  "section": "1.8",
+  "kind": "credit",
+  "text": "Figure 1.8.7 two arrangements of polar molecules",
+  "source_given": "Ball, Hill and Scott, CC BY-NC-SA 3.0",
+  "status": "credit incomplete",
+  "note": "Wrong source: this is OpenStax Chemistry 2e Figure 10.9 (see findings)."
+ },
+ {
+  "page": "597061",
+  "section": "1.8",
+  "kind": "credit",
+  "text": "Figure 1.8.8 water hydrogen-bond network",
+  "source_given": "Ball, Hill and Scott, CC BY-NC-SA 3.0; hydrogen bonds at the lower right corrected",
+  "status": "credit incomplete",
+  "note": "Appears to be OpenStax Figure 10.10 (see findings); figures/CREDITS.md repeats the Ball credit."
+ },
+ {
+  "page": "597061",
+  "section": "1.8",
+  "kind": "credit",
+  "text": "Figure 1.8.9 hydrogen bonding in methanol",
+  "source_given": "none in caption; covered by the page line 'Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted'",
+  "status": "credit complete",
+  "note": "Author's own drawing."
+ },
+ {
+  "page": "597061",
+  "section": "1.8",
+  "kind": "credit",
+  "text": "Figures 1.8.10 and 1.8.11 DNA helix and base pairs",
+  "source_given": "Chemistry 2e (Flowers et al., OpenStax), linked, CC BY-NC-SA 4.0; credit Jerome Walker, Dennis Myts; corrections by Daniel Kwasniewski",
+  "status": "credit complete",
+  "note": "Base-pair structures checked atom by atom: correct."
+ },
+ {
+  "page": "597061",
+  "section": "1.8",
+  "kind": "credit",
+  "text": "Figure 1.8.12 gecko, setae, spatulae",
+  "source_given": "OpenStax, Chemistry 2e, Section 10.1, CC BY-NC-SA 4.0; photo credit 'JC*+A!'/Flickr",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597061",
+  "section": "1.8",
+  "kind": "credit",
+  "text": "Example 1.8.3 group 14 boiling-point graph (redrawn)",
+  "source_given": "Ball, Hill and Scott, CC BY-NC-SA 3.0; redrawn",
+  "status": "credit incomplete",
+  "note": "Source is OpenStax Example 10.1 (see findings)."
+ },
+ {
+  "page": "597061",
+  "section": "1.8",
+  "kind": "credit",
+  "text": "Four embedded YouTube videos and the read-aloud recording",
+  "source_given": "Daniel Kwasniewski (ItsDrDan)",
+  "status": "credit complete",
+  "note": "Author's own; not played."
+ },
+ {
+  "page": "597062",
+  "section": "1.9",
+  "kind": "claim",
+  "text": "Lidocaine and articaine cartridges hold the protonated amine; some becomes neutral after injection and crosses nerve membranes",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct pharmacology (hydrochloride salts)."
+ },
+ {
+  "page": "597062",
+  "section": "1.9",
+  "kind": "claim",
+  "text": "Metformin is dispensed as metformin hydrochloride, which dissolves readily",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (freely soluble)."
+ },
+ {
+  "page": "597062",
+  "section": "1.9",
+  "kind": "claim",
+  "text": "Atorvastatin, even as the calcium salt, is only slightly soluble in water",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Agrees with the product label (very slightly soluble in water)."
+ },
+ {
+  "page": "597062",
+  "section": "1.9",
+  "kind": "claim",
+  "text": "Hexane boils at 69 degrees C, 2,3-dimethylbutane at 58 degrees C; propane -42, dimethyl ether -25, ethanol 78",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "All correct."
+ },
+ {
+  "page": "597062",
+  "section": "1.9",
+  "kind": "claim",
+  "text": "2-Methylbutane is a component of gasoline",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (isopentane)."
+ },
+ {
+  "page": "597062",
+  "section": "1.9",
+  "kind": "credit",
+  "text": "Concept map and all worked-example figures",
+  "source_given": "page line 'Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted'",
+  "status": "credit complete",
+  "note": "All author's own drawings."
+ },
+ {
+  "page": "597062",
+  "section": "1.9",
+  "kind": "credit",
+  "text": "Embedded video 'Basic Concepts behind Intermolecular Forces'",
+  "source_given": "Daniel Kwasniewski (ItsDrDan)",
+  "status": "credit complete",
+  "note": "Not played."
+ }
+]

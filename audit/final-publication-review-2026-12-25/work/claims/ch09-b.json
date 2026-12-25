@@ -1,0 +1,434 @@
+[
+ {
+  "page": "597146",
+  "section": "9.3",
+  "kind": "claim",
+  "text": "RDS is uncommon in babies born at 39 weeks or later; risk rises the earlier the birth.",
+  "source_given": "MedlinePlus, Neonatal Respiratory Distress Syndrome, https://medlineplus.gov/ency/article/001563.htm",
+  "status": "sourced",
+  "note": "Fetched 2026-12-25; the page says 'uncommon in babies born full-term or later (39 weeks or after)'."
+ },
+ {
+  "page": "597146",
+  "section": "9.3",
+  "kind": "claim",
+  "text": "L/S ratio of about 2 or more suggests mature lungs ('one older test').",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct as standard teaching; wording 'older test' is appropriately current."
+ },
+ {
+  "page": "597146",
+  "section": "9.3",
+  "kind": "claim",
+  "text": "Lung surfactant is mostly phospholipid with some protein; main component DPPC.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct basic physiology; no source needed beyond a textbook."
+ },
+ {
+  "page": "597146",
+  "section": "9.3",
+  "kind": "claim",
+  "text": "Natural surfactants beractant (Survanta), poractant alfa (Curosurf), calfactant (Infasurf), given through the endotracheal tube.",
+  "source_given": "DailyMed labels (three links)",
+  "status": "sourced",
+  "note": "Links not opened in this review; drug names and animal-lung origin are correct."
+ },
+ {
+  "page": "597146",
+  "section": "9.3",
+  "kind": "claim",
+  "text": "Betamethasone, two injections 24 hours apart, for a pregnant patient at risk of delivery within seven days between 24 and 34 weeks.",
+  "source_given": "CRICO OB Guideline 11, 2026 (rmfcd2-prod.rmf.harvard.edu link)",
+  "status": "sourced",
+  "note": "Fetched 2026-12-25; supports the text. The link uses a back-end host name; see finding."
+ },
+ {
+  "page": "597146",
+  "section": "9.3",
+  "kind": "claim",
+  "text": "Propofol: most common induction drug; emulsion of soybean oil, glycerol and egg lecithin; opened vials must be used promptly or discarded.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Believed correct (Diprivan label). Add a DailyMed source."
+ },
+ {
+  "page": "597146",
+  "section": "9.3",
+  "kind": "claim",
+  "text": "Venom of eastern diamondback rattlesnakes and Indian cobras contains phospholipases that remove the fatty acid on glycerol C2; lysophospholipids rupture red cell membranes.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "From the Malik source text; consistent with phospholipase A2 chemistry."
+ },
+ {
+  "page": "597146",
+  "section": "9.3",
+  "kind": "claim",
+  "text": "Bilayer layer thicknesses: heads 0.7–1.0 nm, transition about 0.3 nm, tail core 2.5–3.5 nm.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Values follow the Malik/Wikipedia hydration-profile figure; reasonable. Sum (4.5–6.1 nm) differs slightly from '4 to 5 nm' in 9.5."
+ },
+ {
+  "page": "597146",
+  "section": "9.3",
+  "kind": "credit",
+  "text": "Figure 9.3.1 (skeletal formula and space-filling model of POPC; condensed formula redrawn).",
+  "source_given": "Figure from Introduction to Organic and Biochemistry (Malik), public domain.",
+  "status": "credit complete",
+  "note": "The space-filling model probably came to Malik from Wikimedia Commons; the original creator is not named. Public domain either way if Malik's statement is right; not verified."
+ },
+ {
+  "page": "597146",
+  "section": "9.3",
+  "kind": "credit",
+  "text": "Figure 9.3.3 right panel (saturated vs mixed bilayers).",
+  "source_given": "MDougM, public domain, via Wikimedia Commons",
+  "status": "credit complete",
+  "note": "No link to the file page; a link would help."
+ },
+ {
+  "page": "597146",
+  "section": "9.3",
+  "kind": "credit",
+  "text": "Figure 9.3.3 middle (bilayer animation).",
+  "source_given": "drawn by Daniel Kwasniewski, CC BY 4.0, after a public-domain animation by Bensaccount",
+  "status": "credit complete",
+  "note": "Animation itself not run in this review; print still viewed."
+ },
+ {
+  "page": "597146",
+  "section": "9.3",
+  "kind": "credit",
+  "text": "Snake venom photo.",
+  "source_given": "Vassil, Wikimedia Commons (linked), CC0 (linked)",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597146",
+  "section": "9.3",
+  "kind": "credit",
+  "text": "Figure 9.3.4 (ventilator and alveolus).",
+  "source_given": "Drawn by Daniel Kwasniewski, CC BY 4.0, after a CC0 animation by Eleanor Lutz, Wikimedia Commons (linked)",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597146",
+  "section": "9.3",
+  "kind": "credit",
+  "text": "Lysophospholipid and phosphatidic acid structure images (uncaptioned, from Malik).",
+  "source_given": "Page-level line: adapted from Malik 6.4, public domain",
+  "status": "credit complete",
+  "note": "Covered by the page-level adaptation line."
+ },
+ {
+  "page": "597146",
+  "section": "9.3",
+  "kind": "credit",
+  "text": "Adapted text.",
+  "source_given": "Adapted from 6.4: Glycerophospholipids, Malik, public domain (linked)",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597147",
+  "section": "9.4",
+  "kind": "claim",
+  "text": "Nearly 1 million people in the US and about 2.9 million worldwide have multiple sclerosis.",
+  "source_given": "M. T. Wallin et al., Neurology, 2019; MS International Federation, Atlas of MS, 2023 update",
+  "status": "sourced",
+  "note": "Matches those sources as I know them (US estimate about 913,000 to 1 million; Atlas 2.9 million). No links given; adding links would help."
+ },
+ {
+  "page": "597147",
+  "section": "9.4",
+  "kind": "claim",
+  "text": "Studies indicate that vitamin D may lessen the severity of multiple sclerosis.",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Evidence is mixed (D-Lay MS 2025 positive on disease activity; 2026 systematic review found no consistent relapse benefit). See finding."
+ },
+ {
+  "page": "597147",
+  "section": "9.4",
+  "kind": "claim",
+  "text": "Sphingomyelin 'is the main lipid of the myelin sheath'.",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Overstated; see finding."
+ },
+ {
+  "page": "597147",
+  "section": "9.4",
+  "kind": "claim",
+  "text": "Multiple sclerosis is thought to be a disease in which the body's own immune cells attack the nervous system, destroying myelin.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct and carefully worded."
+ },
+ {
+  "page": "597147",
+  "section": "9.4",
+  "kind": "credit",
+  "text": "Figure 9.4.2 (three sphingomyelin drawings).",
+  "source_given": "Figure from Introduction to Organic and Biochemistry (Malik), public domain.",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597147",
+  "section": "9.4",
+  "kind": "credit",
+  "text": "Adapted text.",
+  "source_given": "Adapted from 6.5: Sphingolipids, Malik, public domain (linked)",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597148",
+  "section": "9.5",
+  "kind": "claim",
+  "text": "Na+/K+-ATPase pumps 3 Na+ out and 2 K+ in per ATP and uses a large share of a resting cell's ATP.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct standard physiology."
+ },
+ {
+  "page": "597148",
+  "section": "9.5",
+  "kind": "claim",
+  "text": "GLUT4 in muscle and fat cells 'only moves to the cell surface when insulin signals'.",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Exercise also moves GLUT4 to the surface; see finding."
+ },
+ {
+  "page": "597148",
+  "section": "9.5",
+  "kind": "claim",
+  "text": "0.9% NaCl is isotonic; D5W is isotonic in the bag but acts as free water once the glucose is used.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct; agrees with Section 8.3."
+ },
+ {
+  "page": "597148",
+  "section": "9.5",
+  "kind": "claim",
+  "text": "Dental box: essential-oil rinses and chlorhexidine disrupt bacterial membranes; chlorhexidine is the 'gold standard' and stains teeth with long use; only the uncharged base of a local anesthetic crosses the nerve membrane; acidic abscess makes anesthesia less reliable; inhaled corticosteroids can cause oral thrush, so rinse and spit.",
+  "source_given": "Further reading: Epple and Enax, 'The Chemistry of Dental Care', ChemistryViews (Part 3, linked)",
+  "status": "sourced",
+  "note": "The further-reading link plausibly covers the rinse chemistry; the anesthetic and inhaler statements are standard but not covered by that source. Link not opened."
+ },
+ {
+  "page": "597148",
+  "section": "9.5",
+  "kind": "claim",
+  "text": "Cell membrane about 4 to 5 nm thick (up to about 10 nm with proteins and carbohydrates).",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Reasonable; slightly different from the sum on Figure 9.3.3."
+ },
+ {
+  "page": "597148",
+  "section": "9.5",
+  "kind": "credit",
+  "text": "Figures 9.5.1, 9.5.2, 9.5.4.",
+  "source_given": "Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0.",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597148",
+  "section": "9.5",
+  "kind": "credit",
+  "text": "Figure 9.5.3 (membrane diagram, modified).",
+  "source_given": "Ball, Hill and Scott, CC BY-NC-SA 3.0; 'glycolipids removed from the inner side and a label corrected'",
+  "status": "credit complete",
+  "note": "Modification is stated, as the license requires. Checked: no carbohydrate left on the cytoplasm side."
+ },
+ {
+  "page": "597148",
+  "section": "9.5",
+  "kind": "credit",
+  "text": "Video: Cell Transport (Amoeba Sisters).",
+  "source_given": "Named, linked, stated as not covered by the book's license; captions noted",
+  "status": "credit complete",
+  "note": "Video not played in this review."
+ },
+ {
+  "page": "597148",
+  "section": "9.5",
+  "kind": "credit",
+  "text": "Adapted text; page license.",
+  "source_given": "Adapted from 17.3, Ball, Hill and Scott, CC BY-NC-SA 3.0; page licensed CC BY-NC-SA 4.0",
+  "status": "credit complete",
+  "note": "Page also says the Lecture Connection is CC BY 4.0; wording should be clarified (see finding)."
+ },
+ {
+  "page": "597149",
+  "section": "9.6",
+  "kind": "claim",
+  "text": "Heart disease is the leading cause of death in the US for men and women; roughly one in five deaths.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Believed correct (CDC). Add source."
+ },
+ {
+  "page": "597149",
+  "section": "9.6",
+  "kind": "claim",
+  "text": "2021–2023: about 11% of US adults had total cholesterol of 240 mg/dL or more; highest in men aged 40–59 (18%); no overall difference between men and women.",
+  "source_given": "CDC NCHS, Total and HDL Cholesterol in Adults, 2021–2023, https://www.cdc.gov/nchs/products/databriefs/db515.htm",
+  "status": "sourced",
+  "note": "Fetched 2026-12-25: 11.3% overall; men 40–59 18.3%; men 10.6% vs women 11.9%, not significant. Correct."
+ },
+ {
+  "page": "597149",
+  "section": "9.6",
+  "kind": "claim",
+  "text": "Lipid panel targets: total below 200; LDL below 100; HDL 60 or higher 'protective', below 40 (men) or 50 (women) low; triglycerides below 150; fasting 9–12 hours when ordered.",
+  "source_given": "MedlinePlus, Cholesterol Levels: What You Need to Know, https://medlineplus.gov/cholesterollevelswhatyouneedtoknow.html",
+  "status": "sourced",
+  "note": "Fetched 2026-12-25: numbers match. The source says HDL of 60 or more 'is best', not 'protective'; see finding."
+ },
+ {
+  "page": "597149",
+  "section": "9.6",
+  "kind": "claim",
+  "text": "High levels of HDL reduce a person's risk of heart disease.",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Dated causal claim from the source text; see findings."
+ },
+ {
+  "page": "597149",
+  "section": "9.6",
+  "kind": "claim",
+  "text": "About half of the body's cholesterol is in cell membranes; much of the rest is converted to cholic acid.",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "From the source text; mixes location and daily fate. See finding."
+ },
+ {
+  "page": "597149",
+  "section": "9.6",
+  "kind": "claim",
+  "text": "An adult body contains roughly 35 g of cholesterol; the body makes about 1 g each day.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Common textbook figures; some references give a higher body total. Acceptable."
+ },
+ {
+  "page": "597149",
+  "section": "9.6",
+  "kind": "claim",
+  "text": "Labs calculate LDL = total − HDL − triglycerides/5 and stop using it above 400 mg/dL triglycerides.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (Friedewald equation). 'Many labs' is fair; newer equations are replacing it."
+ },
+ {
+  "page": "597149",
+  "section": "9.6",
+  "kind": "claim",
+  "text": "Statins inhibit HMG-CoA reductase; warfarin blocks vitamin K recycling and leafy-green intake changes the INR.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct standard pharmacology."
+ },
+ {
+  "page": "597149",
+  "section": "9.6",
+  "kind": "claim",
+  "text": "Fat-soluble vitamin table (functions, deficiency, toxicity); newborns receive a vitamin K injection.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Entries are correct. A general source (NIH Office of Dietary Supplements fact sheets) would support the table."
+ },
+ {
+  "page": "597149",
+  "section": "9.6",
+  "kind": "claim",
+  "text": "Testosterone can speed the growth of prostate cancer, so treatment often lowers or blocks it (androgen deprivation therapy).",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct."
+ },
+ {
+  "page": "597149",
+  "section": "9.6",
+  "kind": "claim",
+  "text": "Sex hormones are used in gender-affirming hormone therapy for transgender people.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct and respectfully worded."
+ },
+ {
+  "page": "597149",
+  "section": "9.6",
+  "kind": "claim",
+  "text": "Dental box: low vitamin D is associated with periodontal bone loss and poorer healing after extractions; long-term corticosteroids (prednisone, inhalers) slow healing and cause bone loss.",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Plausible associations; 'inhalers' cause bone loss mainly at high doses. Add a source or soften."
+ },
+ {
+  "page": "597149",
+  "section": "9.6",
+  "kind": "claim",
+  "text": "Steroids occur in plants, animals, yeasts and molds but not in bacteria.",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Some bacteria make sterols; see finding."
+ },
+ {
+  "page": "597149",
+  "section": "9.6",
+  "kind": "credit",
+  "text": "Figure 9.6.1, Figure 9.6.2 (gallstones photo), Figure 9.6.3.",
+  "source_given": "Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0.",
+  "status": "credit complete",
+  "note": "The gallstone photo's original photographer is not named (credit passes through Ball)."
+ },
+ {
+  "page": "597149",
+  "section": "9.6",
+  "kind": "credit",
+  "text": "Table 9.6.1 structure images of aldosterone, cortisol and progesterone (from the source).",
+  "source_given": "Page-level line: adapted from Ball 17.4, CC BY-NC-SA 3.0",
+  "status": "credit complete",
+  "note": "Covered by the page-level line; the estradiol and testosterone images are the author's redraws."
+ },
+ {
+  "page": "597149",
+  "section": "9.6",
+  "kind": "credit",
+  "text": "Lipoprotein drawing in the To Your Health box.",
+  "source_given": "",
+  "status": "credit incomplete",
+  "note": "No caption or credit; probably the source's figure. See finding."
+ },
+ {
+  "page": "597149",
+  "section": "9.6",
+  "kind": "credit",
+  "text": "Figure 9.6.5 (lecture slide: fat, wax, cholesterol).",
+  "source_given": "Page-bottom line: captioned figures by Daniel Kwasniewski, CC BY 4.0",
+  "status": "credit complete",
+  "note": "Assumed to be the author's own slide."
+ },
+ {
+  "page": "597149",
+  "section": "9.6",
+  "kind": "credit",
+  "text": "Adapted text; page license.",
+  "source_given": "Adapted from 17.4, Ball, Hill and Scott, CC BY-NC-SA 3.0; page licensed CC BY-NC-SA 4.0",
+  "status": "credit complete",
+  "note": "Same mixed-license wording as 9.5."
+ }
+]

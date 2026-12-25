@@ -1,0 +1,121 @@
+{
+ "batch": "v-bank-isomers-1",
+ "results": [
+  {
+   "id": "bank-isomers-1-F001",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the key from the stored bonds and with RDKit: I is 1,2- and II is 1,3-dimethylcyclohexane, both C8H16. Searched the section text: 'enantiomer' and 'diastereomer' are first taught in 5.5 (page 597106) and are in no Chapter 2 page. The id fb-3B-0789 is listed in the practice frames on pages 597074 (2.10) and 597231 (2.12).",
+   "reason": "The item uses Chapter 5 words in Chapter 2. Because it is listed by id in two Chapter 2 practice sets, a retag alone would not remove it from them. The author must choose: retag to 5.5 and take the id out of both lists, or keep it in Chapter 2 and replace the two stereo choices.",
+   "audio": false
+  },
+  {
+   "id": "bank-isomers-1-F002",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the key from the stored bonds and with RDKit: I is cyclopentane-1,2-diol, II is the 1,3-diol, both C5H10O2. Section 4.6 text has no wedges, dashes or stereo terms. 5.5 (page 597106) first teaches enantiomers and diastereomers. Searched pages/live/*.html: the id is in no page. 61 other items already use sec 5.5. Read js/widget.js line 54: the cumulative mixes use sec to drop questions from later chapters.",
+   "reason": "The retag is right and no page list holds the id. After it, the Chapters 1 to 4 cumulative mix stops serving this question. One correction to the reviewer: the ADAPT export does not use sec for this item; adapt/more_by_chapter.json has it in the Chapter 2 extra set (see new finding).",
+   "audio": false
+  },
+  {
+   "id": "bank-isomers-1-F003",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Page 597102 (5.1) lists the id in its practice set and has no mention of enantiomers; they are first defined in 5.5. RDKit: butanal and butanone are both C4H8O, so the new feedback is true. 'different compounds, not isomers' is the wording nine other items in this bank use.",
+   "reason": "A choice uses a word taught four sections later. The swap keeps the key and uses a taught idea. I added the matching feedback edit, which the reviewer described but did not list.",
+   "extra_edits": [
+    {
+     "file": "bank/isomers.json",
+     "item": "fb-3B-0392",
+     "field": "x[3]",
+     "old": "Enantiomers are mirror images with identical connections. Here the atoms are connected differently.",
+     "new": "Count the atoms: both are C<sub>4</sub>H<sub>8</sub>O. Compounds with the same formula are isomers of some kind."
+    }
+   ],
+   "audio": false
+  },
+  {
+   "id": "bank-isomers-1-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched the 3.1 text (page 597078): no cis or trans. 3.2 is the cis-trans section. Searched pages/live/*.html: the id is in no page. Listed the alkenes with RDKit: 5 distinct C5H10 open-chain alkenes, so the key is right. Same chapter, so the cumulative mixes do not change.",
+   "reason": "The stem uses a term first taught for alkenes in 3.2. The retag is safe: no page list holds the id.",
+   "audio": false
+  },
+  {
+   "id": "bank-isomers-1-F006",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the item. The stem says the student 'writes 2-butanol two ways', and the key is 'the same compound'. The id is in the 4.2 practice set on page 597091.",
+   "reason": "The stem gives the answer away. I kept the reviewer's opening but kept the original closing question. 'How are the two compounds related?' wrongly suggests there are two compounds.",
+   "new": [
+    "A student writes two condensed formulas: CH<sub>3</sub>CH<sub>2</sub>CH(OH)CH<sub>3</sub> and CH<sub>3</sub>CH(OH)CH<sub>2</sub>CH<sub>3</sub>. How are these two formulas related?"
+   ],
+   "audio": false
+  },
+  {
+   "id": "bank-isomers-1-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Page 597067 (2.3) lists both fb-3B-0206 and fb-3B-2257 in one practice set. fb-3B-0206 asks how many C5H12 isomers there are (key 3), and this stem states 'three'. Worked the new stem: only 2-methylbutane has a longest chain of four, so the key 1 stands.",
+   "reason": "One question in the set gives away another. The new stem removes the count and is also more exact about pentane.",
+   "audio": false
+  },
+  {
+   "id": "bank-isomers-1-F008",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the item. The key (1-hexene, C6H12) is right and unique. The printed formulas let a student who has not met cyclohexene or benzene still judge those choices.",
+   "reason": "The item is correct. The edit changes one choice only and would leave 'cyclohexene' beside 'C6H6 (benzene)', which is less consistent. Swapping distractors is a preference for the author, not a publication fix.",
+   "audio": false
+  },
+  {
+   "id": "bank-isomers-1-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Compared the stored coordinates: every atom of II is the matching atom of I with x and y both reversed, a half turn on the page, not a left-to-right flip. A left-to-right flip of a wedge drawing gives the mirror image, which 5.5 teaches can be a different compound, and 2-pentanol has a chiral carbon.",
+   "reason": "The sentence says 'never' about something that is not always true later in the book, and it misnames what the drawing does. The new sentence is always true.",
+   "audio": false
+  },
+  {
+   "id": "bank-isomers-1-F010",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read fb-3B-0214 to 0217. Each choice reads 'unrelated (not isomers)'; the words in brackets say exactly what is meant. The edit changes c[0] only and would leave the bold text in the right-answer line saying 'unrelated (not isomers)'.",
+   "reason": "Style preference. The current wording is clear, and the edit as given would make the item disagree with its own explanation.",
+   "audio": false
+  },
+  {
+   "id": "bank-isomers-1-F011",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Ran the widget's molDesc() on both stem structures: each reads 'skeletal structure, 7 carbons, longest carbon chain 6'. Read js/fbx.js lines 431 to 433: the 'drawn as' text is added only for choice structures with matching labels, not for stem structures.",
+   "reason": "A screen-reader user gets the same words for both drawings and cannot answer. The fix is widget code, so it goes to the author. Note that the two 'drawn as' walks for this item come out identical, so the author should check that the fix does not hand over the answer.",
+   "audio": false
+  }
+ ],
+ "new_findings": [
+  {
+   "item": "adapt/CHEM3B_ADAPT_question_list.csv and adapt/more_by_chapter.json",
+   "file": "adapt/",
+   "category": "ASSESSMENT",
+   "severity": "Moderate",
+   "issue": "In the ADAPT export files, the Chapter 2 question sets hold isomer questions that need later chapters. The export script files old isomer items by topic, not by their sec tag.",
+   "evidence": "Compared each isomer item's chapter in the ADAPT list with its sec tag. Chapter 2 main set: 12 of 24 isomer items are tagged to Chapters 3, 4 or 5 (for example fb-3B-0212 alkenes 3.1, fb-3B-0393 2-butanol 4.2, fb-3B-0392 butanal and butanone 5.1). Chapter 2 extra set: 10 more (for example fb-3B-0792 tagged 4.6, fb-3B-0571 tagged 6.5). tools/adapt_export.py uses sec only for ids 2238 and later. I checked the export files in the repo only, not the live ADAPT course.",
+   "fix": "Author call: have the export place every item by the chapter of its sec tag, then re-export and re-sync ADAPT.",
+   "confidence": "medium",
+   "author_call": true
+  }
+ ],
+ "not_checked": []
+}

@@ -1,0 +1,90 @@
+{
+ "batch": "v-bank-hydrocarbons-1",
+ "results": [
+  {
+   "id": "bank-hydrocarbons-1-F001",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": false,
+   "severity": "Moderate",
+   "check": "Opened the card: A is 1-ethylcyclohexene, B is 3-ethylcyclohexene, C is vinylcyclohexane, D is 4-ethylcyclohexene; the stem shows 1-chloro-1-ethylcyclohexane. Worked the real chemistry: H adds to the CH2 of the vinyl group, the cation next to the ring takes a hydrogen from the ring carbon, and the halide ends up on the ring carbon that holds the ethyl group. Confirmed at the source: OpenStax Organic Chemistry 7.11, Problem 7-21, says vinylcyclohexane with HBr gives 1-bromo-1-ethylcyclohexane, and the same page says HCl with 3-methyl-1-butene gives about half rearranged product. I found no measured ratio for vinylcyclohexane with HCl. Then judged it at course level: 3.4 (page 597081) teaches Markovnikov's rule only, and no Chapter 3 page mentions carbocations or rearrangement. By the rule as taught, C gives (1-chloroethyl)cyclohexane and only A gives the stem product.",
+   "reason": "The reviewer's chemistry is right: in a real flask choice C also gives the stem product, in a large share. But a student using only what this course teaches reaches one answer, the key. So I rate it Moderate, not Major: the key is safe, and the weak point is a distractor that real chemistry does not rule out. Replacing choice C needs a new drawing, so it goes to the author. If he redraws, he should not use ethylidenecyclohexane: by Markovnikov's rule it gives the stem product too.",
+   "audio": false
+  },
+  {
+   "id": "bank-hydrocarbons-1-F002",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": false,
+   "severity": "Moderate",
+   "check": "Same working and source as the finding on cs[2]. The sentence in w and the feedback for choice C state the Markovnikov product as fact; real chemistry gives a large share of the rearranged product. The proposed new sentence is about 1,2-dimethylcyclohexene, which is not drawn in the item today.",
+   "reason": "The edit only makes sense after choice C is redrawn, so it cannot be applied on its own. It belongs with the author's decision on the redraw; the feedback for choice C must be rewritten in the same step. Rated Moderate for the same reason as the companion finding.",
+   "audio": false
+  },
+  {
+   "id": "bank-hydrocarbons-1-F003",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the item and checked the stored structure: six carbons, C=C between C3 and C4, both ethyl groups on the same side, so the key cis-3-hexene is right. The stem opens with 'cis-3-Hexen-1-ol' and only the key repeats 'cis-3-hex'. Read js/widget.js line 52: the chapter practice filter also reads the choices, so the item still matches 'cis' after the stem changes.",
+   "reason": "The stem gives the answer away by word matching. I shortened the reviewer's text to leave out the name 'leaf alcohol', which is a new fact the book does not use.",
+   "new": [
+    "One compound that gives freshly cut grass its smell is an alcohol. Its hydrocarbon part is drawn below without the OH. What is the name of the hydrocarbon drawn?"
+   ],
+   "audio": false
+  },
+  {
+   "id": "bank-hydrocarbons-1-F004",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read 2.7 (page 597071): 'unvented or poorly adjusted gas heaters, furnaces, stoves and generators can cause carbon monoxide poisoning'. The stem itself names a gas wall heater, an indoor appliance, so 'fuel-burning devices must never be run indoors' is too broad. Checked the CDC carbon monoxide page (cdc.gov/carbon-monoxide/about): never use a generator inside the home or garage; never burn charcoal indoors; make sure gas appliances are vented properly; have them serviced every year.",
+   "reason": "The safety sentence is too broad. I changed 'grill' to 'charcoal grill' and 'run' to 'used' so that each part matches what CDC says.",
+   "new": [
+    "which is why a generator or charcoal grill must never be used indoors, and why gas heaters and stoves must be vented and kept in good repair."
+   ],
+   "audio": false
+  },
+  {
+   "id": "bank-hydrocarbons-1-F005",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Ran the widget's molDesc() on the five stem structures. fb-3B-0533 and 2318 read '9 carbons, longest carbon chain 6'; 2316 reads '7 carbons, longest carbon chain 6'; 2317 reads '7 carbons, longest carbon chain 5'; 2323 reads '3 ring substituents, spaced 1-2-3 around the ring'. None says where the branches are.",
+   "reason": "A screen-reader user cannot name these structures from the spoken text. The fix is widget code or hand-written labels, so it goes to the author.",
+   "audio": false
+  },
+  {
+   "id": "bank-hydrocarbons-1-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the stored structure: C=C between C2 and C3, the CH3 and the CH2CH3 on opposite sides, so trans-2-pentene is right. Each double-bond carbon has one H and one carbon group, so the two H atoms are on opposite sides too. Looking at the H atoms would still give trans. Pairing the CH3 on one carbon with the H on the other is what gives 'cis'.",
+   "reason": "The explanation gives a reason that cannot produce the mistake. The new sentence gives one that can, and tells the student what to compare.",
+   "audio": false
+  },
+  {
+   "id": "bank-hydrocarbons-1-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched every page of the review text for 'richer': no match. The only other bank item that uses the phrase (fb-3B-0354) explains it. The new hint keeps the phrase and adds what it means; it matches the feedback for choice 3.",
+   "reason": "The hint points to a phrase the book never gives. The new hint is correct and keeps the author's memory aid.",
+   "audio": false
+  },
+  {
+   "id": "bank-hydrocarbons-1-F010",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Gasoline is a mixture of many hydrocarbons, roughly C4 to C12, and unbranched octane is a small part of it. Section 2.6 lists gasoline only as a liquid alkane mixture. Checked the balancing: 2 C8H18 + 25 O2 gives 16 CO2 + 18 H2O.",
+   "reason": "'Major component' overstates it. I kept the smallest change: the formula is already in the equation under the stem, so it does not need to be added to the sentence.",
+   "new": [
+    "Octane is one of the hydrocarbons in gasoline."
+   ],
+   "audio": false
+  }
+ ],
+ "new_findings": [],
+ "not_checked": []
+}

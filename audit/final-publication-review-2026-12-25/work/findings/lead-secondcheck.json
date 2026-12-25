@@ -1,0 +1,234 @@
+[
+ {
+  "page": "global",
+  "section": "",
+  "where": "adapt/CHEM3B_ADAPT_question_list.csv and adapt/more_by_chapter.json",
+  "category": "ASSESSMENT",
+  "severity": "Moderate",
+  "issue": "In the ADAPT export files, the Chapter 2 question sets hold isomer questions that need later chapters. The export script files old isomer items by topic, not by their sec tag.",
+  "evidence": "Compared each isomer item's chapter in the ADAPT list with its sec tag. Chapter 2 main set: 12 of 24 isomer items are tagged to Chapters 3, 4 or 5 (for example fb-3B-0212 alkenes 3.1, fb-3B-0393 2-butanol 4.2, fb-3B-0392 butanal and butanone 5.1). Chapter 2 extra set: 10 more (for example fb-3B-0792 tagged 4.6, fb-3B-0571 tagged 6.5). tools/adapt_export.py uses sec only for ids 2238 and later. I checked the export files in the repo only, not the live ADAPT course.",
+  "fix": "Author call: have the export place every item by the chapter of its sec tag, then re-export and re-sync ADAPT.",
+  "author_call": true,
+  "confidence": "medium",
+  "raised_by": "v-bank-isomers-1-N001",
+  "audio": false
+ },
+ {
+  "page": "597057",
+  "section": "1.4",
+  "where": "Exercise 1.4.1, Answer a",
+  "category": "TECHNICAL",
+  "severity": "Moderate",
+  "issue": "The letters EN (electronegativity, as the exercise itself defines them) are wrapped in an abbreviation tag whose expansion is \"Ethylenediamine\". Hover text and screen readers that expand abbreviations give the wrong meaning. This is the same kind of wrong tag as the two found on 1.6 (ch01-b-F021, ch01-b-F022).",
+  "evidence": "Raw HTML of 597057: <p>The <abbr title=\"Ethylenediamine\">EN</abbr> difference is 1.0, hence polar. The exercise stem says \"electronegativity (EN) difference\". No finding in verify_in mentions it.",
+  "fix": "Remove the abbreviation tag.",
+  "author_call": false,
+  "confidence": "high",
+  "raised_by": "v-ch01-1-N001",
+  "audio": false,
+  "edits": [
+   {
+    "file": "pages/live/597057.html",
+    "old": "<abbr title=\"Ethylenediamine\">EN</abbr>",
+    "new": "EN"
+   }
+  ]
+ },
+ {
+  "page": "597055",
+  "section": "1.2",
+  "where": "Example 1.2.3, part c",
+  "category": "ASSESSMENT",
+  "severity": "Minor",
+  "issue": "The example asks students to write the name of CO. The formula is wrapped in an abbreviation tag whose expansion is \"Carbon Monoxide\", so hovering over it, or a screen reader that expands abbreviations, gives the answer before the Solution button is opened.",
+  "evidence": "Raw HTML of 597055: <li><abbr title=\"Carbon Monoxide\">CO</abbr></li> in the list under \"Write the name for each compound.\" The Solution gives \"c. carbon monoxide\".",
+  "fix": "Remove the abbreviation tag.",
+  "author_call": false,
+  "confidence": "high",
+  "raised_by": "v-ch01-1-N002",
+  "audio": false,
+  "edits": [
+   {
+    "file": "pages/live/597055.html",
+    "old": "<li><abbr title=\"Carbon Monoxide\">CO</abbr></li>",
+    "new": "<li>CO</li>"
+   }
+  ]
+ },
+ {
+  "page": "597071",
+  "section": "2.7",
+  "where": "Reaction types table, Substitution row; and the Check line of Example 2",
+  "category": "SCIENCE",
+  "severity": "Minor",
+  "issue": "Section 2.7 teaches the loose phrase that Problem 2.69 was flagged for: 'the number of bonds to carbon does not change' as the mark of substitution. Carbon has four bonds before and after in addition and elimination too.",
+  "evidence": "Read 597071. The phrase is in the table row and in the Example 2 check. Both are spoken in the 2.7 read-aloud. This is the source of findings ch02-c-F002 to c-F004.",
+  "fix": "Say what really stays the same: the number of atoms attached to each carbon.",
+  "author_call": false,
+  "confidence": "high",
+  "raised_by": "v-ch02-1-N001",
+  "audio": true,
+  "edits": [
+   {
+    "file": "pages/live/597071.html",
+    "old": "the number of bonds to carbon does not change</td>",
+    "new": "the number of atoms attached to each carbon does not change</td>"
+   },
+   {
+    "file": "pages/live/597071.html",
+    "old": "and the number of bonds to carbon has not changed, which is the signature of substitution",
+    "new": "and the number of atoms attached to each carbon has not changed, which is the signature of substitution"
+   }
+  ]
+ },
+ {
+  "page": "597072",
+  "section": "2.8",
+  "where": "Clinical Connection: Nursing (sevoflurane and isoflurane)",
+  "category": "SCIENCE",
+  "severity": "Minor",
+  "issue": "The box says the anesthetic ethers 'cannot hydrogen bond'. They cannot hydrogen bond to one another, but an ether oxygen can accept a hydrogen bond from water, as Chapter 4 teaches. Same point as ch02-c-F013.",
+  "evidence": "Read 597072 and 597097 ('ethers cannot hydrogen bond to each other, but they can accept a hydrogen bond from water').",
+  "fix": "Use the same wording as the fix for Problem 2.65.",
+  "author_call": false,
+  "confidence": "high",
+  "raised_by": "v-ch02-1-N002",
+  "audio": true,
+  "edits": [
+   {
+    "file": "pages/live/597072.html",
+    "old": "so they cannot hydrogen bond, and their IMFs",
+    "new": "so their molecules cannot hydrogen bond to one another, and their IMFs"
+   }
+  ]
+ },
+ {
+  "page": "global",
+  "section": "6.1, 6.3, 6.5",
+  "where": "597109, 597111, 597113; Key Takeaways lists",
+  "category": "TECHNICAL",
+  "severity": "Minor",
+  "issue": "The same empty ordered list that ch06-a-F034 removes from 6.4 is also on three sibling pages. Some screen readers announce it as a list with 0 items.",
+  "evidence": "Found with a search for an ol element with no items in each Chapter 6 page file.",
+  "fix": "Delete the empty list on each page.",
+  "author_call": false,
+  "confidence": "high",
+  "raised_by": "v-ch06-1-N001",
+  "audio": false,
+  "edits": [
+   {
+    "file": "pages/live/597109.html",
+    "old": "the word <em>acid</em>.\n    <ol start=\"1\" style=\"list-style-type: lower-alpha;\">\n    </ol>\n    </li>",
+    "new": "the word <em>acid</em>.</li>"
+   },
+   {
+    "file": "pages/live/597111.html",
+    "old": "Solubility decreases with molar mass.</li>\n</ul>\n\n<ol start=\"3\">\n</ol>",
+    "new": "Solubility decreases with molar mass.</li>\n</ul>"
+   },
+   {
+    "file": "pages/live/597113.html",
+    "old": "group attached to the carbon atom of a carbonyl group.\n\n    <ol start=\"1\" style=\"list-style-type: lower-alpha;\">\n    </ol>\n    </li>",
+    "new": "group attached to the carbon atom of a carbonyl group.</li>"
+   }
+  ]
+ },
+ {
+  "page": "global",
+  "section": "",
+  "where": "597039 to 597053 (all 15 chapter landing pages)",
+  "category": "EDITORIAL",
+  "severity": "Minor",
+  "issue": "The print answer key on every chapter landing page labels the readiness answers (a), (b), (c) while the questions are numbered 1, 2, 3. The letters are added by tools/answerkey.js when a box title repeats. Reviewers flagged this chapter by chapter with different proposed wording (\"readiness check 1\", \"question 1\", \"Readiness check 1\", or a lettered question list).",
+  "evidence": "",
+  "fix": "Choose one label for all 15 pages, or change the label rule in tools/answerkey.js, so the chapters do not end up with different wording.",
+  "author_call": false,
+  "confidence": "high",
+  "raised_by": "v-ch07-1-N001",
+  "audio": false
+ },
+ {
+  "page": "597123",
+  "section": "7.3",
+  "where": "",
+  "category": "SCIENCE",
+  "severity": "Minor",
+  "issue": "The first paragraph of the Lecture Connection says \"nearly every amine drug on a hospital shelf is sold as a hydrochloride\". This is the same overstatement as ch07-a-F035 (\"Most amine drugs\") and is stronger. Many amine drugs are sulfates, citrates, tartrates or other salts.",
+  "evidence": "",
+  "fix": "If F035 is applied, soften this line too.",
+  "author_call": false,
+  "confidence": "high",
+  "raised_by": "v-ch07-1-N002",
+  "audio": false,
+  "edits": [
+   {
+    "file": "pages/live/597123.html",
+    "old": "explain why nearly every amine drug on a hospital shelf is sold as a",
+    "new": "explain why so many amine drugs on a hospital shelf are sold as a"
+   }
+  ]
+ },
+ {
+  "page": "597127",
+  "section": "7.7",
+  "where": "Clinical Connection: Dental Hygiene box, last sentence",
+  "category": "SCIENCE",
+  "severity": "Moderate",
+  "issue": "The box lists articaine with the amide anesthetics and then says amides are broken down 'mainly by enzymes in the liver'. Articaine is the exception: it also has an ester group and is broken down mostly by esterases in the blood and tissues. The first reviewer of 7.12 left this as a note for the 7.7 reviewer, and no finding in batch v-ch07-1 covers it.",
+  "evidence": "Oertel R, Rahn R, Kirch W, Clinical pharmacokinetics of articaine, Clin Pharmacokinet 1997 (https://rd.springer.com/content/pdf/10.2165%2F00003088-199733060-00002.pdf); https://pmc.ncbi.nlm.nih.gov/articles/PMC2042809 ; https://en.wikipedia.org/wiki/Articaine . Found by web search; I read the search summaries, not the full papers.",
+  "fix": "Author's call (clinical wording, and Section 7.7 has read-aloud audio that would need re-recording). Smallest fix: add one sentence after the liver sentence.",
+  "author_call": true,
+  "confidence": "high",
+  "raised_by": "v-ch07-2-N001",
+  "audio": true,
+  "edits": [
+   {
+    "file": "pages/live/597127.html",
+    "old": "Amides are broken down more slowly, mainly by enzymes in the liver, so liver disease matters in the health history.</p>",
+    "new": "Amides are broken down more slowly, mainly by enzymes in the liver, so liver disease matters in the health history. Articaine is the exception: it also has an ester group, so most of it is broken down by esterases in the blood and tissues.</p>"
+   }
+  ]
+ },
+ {
+  "page": "global",
+  "section": "",
+  "where": "global",
+  "category": "ALT",
+  "severity": "Minor",
+  "issue": "The alt text slip 'a 18-carbon chain' (should be 'an 18-carbon chain') is fixed by ch09-c-F019 to F022 only on page 597150. It is also in alt text on 597144 (5 times), 597145 (2 times) and 597151 (2 times). Some of those strings repeat, so each edit needs the image file name in its old string.",
+  "evidence": "",
+  "fix": "",
+  "author_call": false,
+  "confidence": "high",
+  "raised_by": "v-ch09-1-N001",
+  "audio": false
+ },
+ {
+  "page": "global",
+  "section": "",
+  "where": "597155, 597165",
+  "category": "SCIENCE",
+  "severity": "Moderate",
+  "issue": "The same above-the-pI / below-the-pI rule is stated in two more places that are not in this batch. (1) Section 10.2, first Professor Tip: 'at a pH below the pI the functional groups are protonated ... above the pI the functional groups are deprotonated' and 'Within a couple of pH units of the pI, draw the zwitterion'. The second sentence is safe only for neutral side chains: lysine at pH 7.4 is 2.3 units from its pI and is net +1, not net zero. (2) Section 10.12, Problem 10.3 answer: 'Below the pI ... the amino acid picks up H+ (COO- becomes COOH)', which is wrong for lysine at pH 7.4.",
+  "evidence": "",
+  "fix": "When the author settles the rule (findings ch10-a-F018 and ch10-c-F022), change these two places in the same pass, and re-record Section 10.2.",
+  "author_call": true,
+  "confidence": "high",
+  "raised_by": "v-ch10-1-N001",
+  "audio": false
+ },
+ {
+  "page": "global",
+  "section": "13.x and 15.x Practice Games",
+  "where": "597243, 597245",
+  "category": "EDITORIAL",
+  "severity": "Minor",
+  "issue": "The Metabolic Marathon lines on the Chapter 13 and Chapter 15 games pages use the same topic names that ch14-c-F032 corrects ('Pathway Order', 'Count the Coenzymes'). The game's labels are 'Put it in order' and 'Coenzyme count'.",
+  "evidence": "Review text of 597243 line 15 and 597245 line 15; labels read from github/metabolism/index.html. I did not check whether another batch already covers these two pages, or what the game calls 'Fuel Fates' at topic level (the category is 'Fuel Fates & Health').",
+  "fix": "Use the game's own labels on those two pages as well.",
+  "author_call": false,
+  "confidence": "high",
+  "raised_by": "v-ch14-1-N001",
+  "audio": false
+ }
+]

@@ -1,0 +1,21 @@
+{
+ "packet": "ch12-a",
+ "pages_reviewed": [
+  "597050",
+  "597175",
+  "597176",
+  "597177",
+  "597178"
+ ],
+ "images_viewed": 40,
+ "images_total": 40,
+ "assessment_items": 34,
+ "not_reviewed": [
+  "Try It: DNA structure on 12.2 (28 question-bank items, fb-3B-0139 ... fb-3B-0960): not solved here; they belong to the bank packets. I confirmed only that all 28 ids exist in bank/nucleic.json and that the practice page loads.",
+  "Hands-on Lab on 12.2 (Peptide Party, mode=na) and the Experiment 15 virtual lab linked from 12.3: links load (HTTP 200) but the activities were not played.",
+  "The two Amoeba Sisters videos (chapter page and 12.3): existence confirmed by YouTube oEmbed; content, running time and captions not watched.",
+  "Read-aloud audio (12.1 to 12.4): I read the four narration scripts (audio/12.x.json), which are paraphrases of the pages, and found no science errors; I did not listen to the recordings."
+ ],
+ "limits": "Rendering was checked on the live page only for 12.2 (Exercise 5-6 layout and the clipped labels in Figure 12.2.6); other pages were reviewed from the review text, the raw HTML and the picture files. The 40 pictures are 37 different files (three answer pictures in 12.1 repeat in the print key). Ball figures 12.3.1 and 12.3.2 are cartoons with base shapes too small to check pair by pair; strand directions and labels were checked. The lab manual PDF was not opened. If any page text is changed, the matching read-aloud recording needs to be made again.",
+ "summary": "Findings: 31 total (Critical 0, Major 1, Moderate 6, Minor 24). The chemistry on these five pages is sound. Every base, nucleoside and nucleotide structure was checked atom by atom (purines joined at N9, pyrimidines at N1, 2'-OH only on ribose, phosphate on C5', charges and valences) and all are right; strand directions, the right-handed helix, the A-T (2) and G-C (3) hydrogen bonds, the replication fork, the transcription figure and all 64 codons on the wheel are right. All 32 worked examples and exercises were solved independently (sequences also by script) and every keyed answer is correct. Main issues: Figure 12.2.4 (a Ball figure) has no source or license in its caption while the page credits captioned figures to the author (Major). Exercises 5 and 6 of 12.2 print the two DNA strands side by side on one line instead of stacked (Moderate). Figure 12.3.3 says reverse transcription is done by 'retroviruses only', which is false (hepatitis B virus, telomerase) (Moderate). Learning objectives on 12.1 and 12.3 do not cover what the page tests (naming nucleotides; the four replication enzymes) (Moderate). The alt text of the base figures in 12.1 does not say which groups each base carries (Moderate). The rest are small: clipped labels in Figure 12.2.6, empty canvas in Figure 12.3.3, a table row that says transcription makes only mRNA, a 'stop signal' sentence that can be confused with stop codons, heading and wording fixes in 12.4, stale section blurbs on the chapter page."
+}

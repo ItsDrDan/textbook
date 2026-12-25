@@ -1,0 +1,2873 @@
+{
+ "name": "cur-a",
+ "chapters": [
+  "ch01",
+  "ch02",
+  "ch03",
+  "ch04",
+  "ch05"
+ ],
+ "sections": [
+  {
+   "page": "597054",
+   "section": "1.1",
+   "title": "Covalent Bonds",
+   "objectives": [
+    {
+     "text": "To describe how a covalent bond forms.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Section text on electron sharing",
+     "practiced": "yes",
+     "practiced_where": "Example 1.1.1 and Exercise 1.1.1 (Lewis diagrams of Cl2, HBr, ClF, HI)",
+     "cor_items": [
+      "Content 1.1"
+     ]
+    },
+    {
+     "text": "To apply the octet rule to covalent compounds.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Section text on how many covalent bonds an atom forms",
+     "practiced": "yes",
+     "practiced_where": "Example 1.1.2 and Exercise 1.1.2 (OF2, NCl3)",
+     "cor_items": [
+      "Content 1.1"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Reading a positive or negative charge on C, N or O from its bonds and lone pairs (Lecture Connection, \"When an atom breaks the pattern\", Example 1; Practice Problems 1.2, 1.21 to 1.23, 1.55)"
+   ],
+   "cor_items_covered": [
+    "Content 1.1"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "No Try It set on this page. Both objectives start with \"To\"."
+  },
+  {
+   "page": "597055",
+   "section": "1.2",
+   "title": "Covalent Compounds: Formulas and Names",
+   "objectives": [
+    {
+     "text": "Identify covalent and ionic compounds.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Section text on covalent and ionic compounds",
+     "practiced": "yes",
+     "practiced_where": "Example 1.2.1 and Exercise 1.2.1; Practice Problems 1.65, 1.66 (properties)",
+     "cor_items": []
+    },
+    {
+     "text": "Determine the chemical formula of a simple covalent compound from its name.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Naming rules for simple covalent compounds",
+     "practiced": "yes",
+     "practiced_where": "Example 1.2.2 and Exercise 1.2.2 only. No Practice Problem in 1.10",
+     "cor_items": []
+    },
+    {
+     "text": "Determine the name of a simple covalent compound from its chemical formula.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Naming rules for simple covalent compounds",
+     "practiced": "yes",
+     "practiced_where": "Example 1.2.3 and Exercise 1.2.3 only. No Practice Problem in 1.10",
+     "cor_items": []
+    }
+   ],
+   "taught_but_no_objective": [],
+   "cor_items_covered": [],
+   "depth": "deeper than COR",
+   "depth_note": "Naming binary covalent compounds is CHEM 3A review and is not a CHEM 3B COR item.",
+   "prerequisites_assumed": [],
+   "notes": "The Professor Tip calls the prefix names CHEM 3A review. The chapter Practice Problems do not test objectives 2 and 3."
+  },
+  {
+   "page": "597056",
+   "section": "1.3",
+   "title": "Drawing Lewis Structures",
+   "objectives": [
+    {
+     "text": "To draw Lewis structures.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Step list for drawing Lewis structures",
+     "practiced": "yes",
+     "practiced_where": "Example 1.3.1 and Exercise 1.3.1; Hands-on Lab: Lewis Structure Builder; Try It: Lewis structures; Practice Problems 1.11, 1.13 to 1.20, 1.24, 1.70",
+     "cor_items": [
+      "Content 1.1"
+     ]
+    },
+    {
+     "text": "To recognize molecules that are likely to have multiple covalent bonds.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Multiple Bonds",
+     "practiced": "yes",
+     "practiced_where": "Example 1.3.2 and Exercise 1.3.2",
+     "cor_items": [
+      "Content 1.1"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Formal charge (box \"Formal charge in one line\" with its own check question; Practice Problems 1.21 to 1.23)",
+    "Finding the error in a Lewis structure (Lecture Connection Example 1; Practice Problem 1.70)"
+   ],
+   "cor_items_covered": [
+    "Content 1.1"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "Main page for the COR item \"Lewis structures\"."
+  },
+  {
+   "page": "597057",
+   "section": "1.4",
+   "title": "Characteristics of Covalent Bonds",
+   "objectives": [
+    {
+     "text": "Recognize bond characteristics of covalent compounds: bond length and bond polarity.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Tables 1.4.1 and 1.4.2 (bond length) and the text on bond polarity",
+     "practiced": "partly",
+     "practiced_where": "Bond polarity: Example 1.4.1, Exercise 1.4.1, Practice Problems 1.34, 1.67. Bond length is never practiced on the page or in the Practice Problems",
+     "cor_items": [
+      "Content 1.2"
+     ]
+    },
+    {
+     "text": "Use electronegativity values to predict bond polarity.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Electronegativity text and table",
+     "practiced": "partly",
+     "practiced_where": "Example 1.4.1 and Exercise 1.4.1 use values. The Practice Problems (1.34, 1.67) ask students to recognize polar bonds without values",
+     "cor_items": [
+      "Content 1.2"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Knowing which bonds count as polar in this course (Lecture Connection table)",
+    "Ranking bonds by polarity (Lecture Connection Example 1)"
+   ],
+   "cor_items_covered": [
+    "Content 1.2"
+   ],
+   "depth": "deeper than COR",
+   "depth_note": "The COR asks for \"Bond polarity\". Bond length and electronegativity arithmetic go past it.",
+   "prerequisites_assumed": [],
+   "notes": "The Professor Tip says: \"You will not be asked to look up electronegativity values on an exam; you will be asked to recognize these bonds.\" That works against objective 2. No Try It set on this page."
+  },
+  {
+   "page": "597058",
+   "section": "1.5",
+   "title": "Characteristics of Molecules",
+   "objectives": [
+    {
+     "text": "Determine the molecular mass of a molecule.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Molecular mass text",
+     "practiced": "yes",
+     "practiced_where": "Example 1.5.1 and Exercise 1.5.1; Practice Problem 1.74",
+     "cor_items": []
+    },
+    {
+     "text": "Predict the general shape of a simple covalent molecule.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "VSEPR text and the table of shapes and ideal angles",
+     "practiced": "yes",
+     "practiced_where": "Examples and Exercises 1.5.2 and 1.5.3; Lecture Connection Example 1; Hands-on Lab on 3-D shapes; Try It: Shapes and polarity; Practice Problems 1.3, 1.25 to 1.30, 1.75",
+     "cor_items": [
+      "Content 1.2"
+     ]
+    },
+    {
+     "text": "Predict the polarity of the molecule.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Polarity text; Lecture Connection Examples 2 and 3",
+     "practiced": "yes",
+     "practiced_where": "Example 1.5.3 and Exercise 1.5.3; Practice Problems 1.5, 1.31 to 1.35, 1.78",
+     "cor_items": [
+      "Content 1.2"
+     ]
+    },
+    {
+     "text": "Compare the properties of ionic and molecular compounds.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Table 1.5.2",
+     "practiced": "partly",
+     "practiced_where": "No item on this page. Practice Problems 1.65, 1.66",
+     "cor_items": [
+      "Objective 2"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Ideal bond angles (a COR item: taught in the table of shapes, tested in Practice Problems 1.4, 1.25, 1.26). The objective names only the \"general shape\""
+   ],
+   "cor_items_covered": [
+    "Content 1.2"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "Has the In the Lab box for Experiment 1. Molecular mass is CHEM 3A review and is not a COR item."
+  },
+  {
+   "page": "597059",
+   "section": "1.6",
+   "title": "Introduction to Organic Chemistry",
+   "objectives": [
+    {
+     "text": "Define organic chemistry.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Opening text",
+     "practiced": "partly",
+     "practiced_where": "No direct item on the page. Practice Problem 1.65 touches it",
+     "cor_items": [
+      "Objective 4"
+     ]
+    },
+    {
+     "text": "Identify organic molecules as alkanes, alkenes, alkynes, alcohols, or carboxylic acids.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Text on hydrocarbons and functional groups",
+     "practiced": "yes",
+     "practiced_where": "Example 1.6.1 and Exercise 1.6.1",
+     "cor_items": [
+      "Content 1.3",
+      "Objective 4"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Finding and naming every group in the full functional group table, 14 rows plus phenol (Lecture Connection table and Example 1 on acetaminophen; Practice Problems 1.53, 1.57, 1.62, 1.63, 1.68, 1.69, 1.76)"
+   ],
+   "cor_items_covered": [
+    "Content 1.3",
+    "Objective 4",
+    "SLO 1"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "The Professor Tip tells students to learn every row of the table because Chapter 1 exam questions ask for them. The objective lists only five families. No Try It set on this page."
+  },
+  {
+   "page": "597060",
+   "section": "1.7",
+   "title": "Representing Organic Compounds",
+   "objectives": [
+    {
+     "text": "Read and draw molecular, Lewis, condensed, and structural formulae of simple organic compounds.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Section text on each kind of formula",
+     "practiced": "yes",
+     "practiced_where": "Examples 1.7.1 to 1.7.3; Lecture Connection Example 1; Practice 1.7; Hands-on Lab; Try It: Structural formulas; Practice Problems 1.52, 1.71, 1.77",
+     "cor_items": [
+      "Content 1.1"
+     ]
+    },
+    {
+     "text": "Understand the mixed versions of and slight variations in drawing the formulae of simple organic compounds.",
+     "verb_measurable": false,
+     "taught": "yes",
+     "taught_where": "Box on variations in structural formulas",
+     "practiced": "partly",
+     "practiced_where": "The same examples. No item is tied to this objective",
+     "cor_items": [
+      "Content 1.1"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Line (skeletal) structures and expanded structural formulas. The page teaches and tests them under those names, but objective 1 says only \"structural formulae\"",
+    "Rotation about single bonds gives different conformations of one molecule (box and Figure 1.7.2). This is a COR item under Isomers and Conformers"
+   ],
+   "cor_items_covered": [
+    "Content 1.1",
+    "Content 2.3"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "Objective 2 uses \"Understand\", which cannot be measured."
+  },
+  {
+   "page": "597061",
+   "section": "1.8",
+   "title": "Intermolecular Interactions",
+   "objectives": [
+    {
+     "text": "Define phase.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "First paragraph",
+     "practiced": "no",
+     "practiced_where": "Not practiced on the page or in the Practice Problems",
+     "cor_items": []
+    },
+    {
+     "text": "Identify the types of interactions between molecules.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Text on dispersion forces, dipole-dipole forces and hydrogen bonding",
+     "practiced": "yes",
+     "practiced_where": "Example 1.8.4 and Exercise 1.8.4; Try It: Intermolecular forces; Practice Problems 1.6, 1.9, 1.10, 1.36 to 1.43, 1.72",
+     "cor_items": [
+      "Content 2.5",
+      "Objective 2"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Ranking boiling points and melting points by intermolecular forces (Examples 1.8.1 to 1.8.3, Lecture Connection Example 2; Practice Problems 1.7, 1.12, 1.44 to 1.48, 1.56, 1.58, 1.59)",
+    "Predicting water solubility (Lecture Connection Example 1; Practice Problems 1.49 to 1.51, 1.54, 1.73)"
+   ],
+   "cor_items_covered": [
+    "Content 2.5",
+    "Objective 2",
+    "SLO 2"
+   ],
+   "depth": "deeper than COR",
+   "depth_note": "Network solids, polarizability and DNA base pairing go past the three forces and the ranking the COR names.",
+   "prerequisites_assumed": [],
+   "notes": "This is the main page for the COR item \"Ranking molecules by relative: Melting points, Boiling points, Solubility\", yet no objective names ranking."
+  },
+  {
+   "page": "597065",
+   "section": "2.1",
+   "title": "Organic versus Inorganic Compounds",
+   "objectives": [
+    {
+     "text": "To recognize the composition and properties typical of organic and inorganic compounds.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Section text and Lecture Connection",
+     "practiced": "yes",
+     "practiced_where": "Practice 2.1 a to c; Practice Problem 2.6",
+     "cor_items": [
+      "Objective 2"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [],
+   "cor_items_covered": [
+    "Objective 2",
+    "Lab: Hydrocarbons (Observations of chemical and physical properties)"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "The Lecture Connection tells students to compare molecular and ionic compounds, but the objective still says organic and inorganic. Has the In the Lab box for Experiment 3 (Parts B to D). No Try It set."
+  },
+  {
+   "page": "597066",
+   "section": "2.2",
+   "title": "Structures and Names of Alkanes",
+   "objectives": [
+    {
+     "text": "To identify and name simple (straight-chain) alkanes given formulas and write formulas for straight-chain alkanes given their names.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Table 2.2.1",
+     "practiced": "partly",
+     "practiced_where": "Practice Problems 2.10, 2.26 (names) and 2.1, 2.37 to 2.39 (formulas). The on-page Practice 2.2 tests the general formula and saturation, not names",
+     "cor_items": [
+      "Content 2.4"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Saturated and unsaturated hydrocarbons and the saturation test (Lecture Connection \"Alkane formulas and the saturation test\", Example 1, Practice 2.2 b; Practice Problems 2.65, 2.74). This is a whole COR item"
+   ],
+   "cor_items_covered": [
+    "Content 2.2",
+    "Content 2.4"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "The on-page practice does not practice the objective. The source text is marked as reproduced unchanged."
+  },
+  {
+   "page": "597067",
+   "section": "2.3",
+   "title": "Branched-Chain Alkanes",
+   "objectives": [
+    {
+     "text": "To learn how alkane molecules can have branched chains and recognize compounds that are isomers.",
+     "verb_measurable": false,
+     "taught": "yes",
+     "taught_where": "Section text; Lecture Connection on isomers and conformations",
+     "practiced": "yes",
+     "practiced_where": "Lecture Connection Example 1; Try It: Isomers or the same molecule?; Practice Problems 2.5, 2.9, 2.13, 2.42 to 2.45, 2.59, 2.64, 2.71, 2.79",
+     "cor_items": [
+      "Content 2.3"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Telling skeletal isomers from positional isomers (a COR item)",
+    "Telling a conformation from an isomer (a COR item; Practice Problem 2.64)",
+    "Drawing every constitutional isomer of a formula (Lecture Connection Example 1; Practice Problems 2.13, 2.71)"
+   ],
+   "cor_items_covered": [
+    "Content 2.3"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "\"To learn\" cannot be measured. The second half of the objective (\"recognize compounds that are isomers\") can."
+  },
+  {
+   "page": "597068",
+   "section": "2.4",
+   "title": "Condensed Structural and Line-Angle Formulas",
+   "objectives": [
+    {
+     "text": "Write condensed structural formulas for alkanes given complete structural formulas.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Section text",
+     "practiced": "yes",
+     "practiced_where": "Practice 2.4 a; Try It; Practice Problems 2.8, 2.11, 2.29 to 2.36",
+     "cor_items": [
+      "Content 1.1"
+     ]
+    },
+    {
+     "text": "Draw line-angle formulas given structural formulas.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Section text",
+     "practiced": "yes",
+     "practiced_where": "Practice 2.4 d; Practice Problems 2.78, 2.82",
+     "cor_items": [
+      "Content 1.1"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Classifying carbons as primary, secondary, tertiary or quaternary (Lecture Connection \"Reading a structure\", Examples 1 and 2, Practice 2.4 c, Try It: Read and classify carbons; Practice Problems 2.4, 2.46, 2.47, 2.57, 2.68). This is a whole COR item"
+   ],
+   "cor_items_covered": [
+    "Content 1.1",
+    "Content 2.1"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "Has the In the Lab box for Experiment 2. No section page objective names the COR item \"Classification of Carbons\". The source text is marked as reproduced unchanged."
+  },
+  {
+   "page": "597069",
+   "section": "2.5",
+   "title": "IUPAC Nomenclature",
+   "objectives": [
+    {
+     "text": "To name alkanes by the IUPAC system and write formulas for alkanes given IUPAC names",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "IUPAC rules; Lecture Connection",
+     "practiced": "yes",
+     "practiced_where": "Examples and Exercises 2.5.1 and 2.5.2; Lecture Connection Example 1; Try It: Naming alkanes; Practice Problems 2.2, 2.14 to 2.22, 2.29, 2.30, 2.48, 2.49, 2.70, 2.75, 2.76, 2.83",
+     "cor_items": [
+      "Content 2.4",
+      "Objective 1"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [],
+   "cor_items_covered": [
+    "Content 2.4",
+    "Objective 1",
+    "SLO 1"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "Branched alkyl groups (isopropyl, sec-butyl, tert-butyl) are recognize only, which fits the COR wording \"Alkyl (unbranched)\". Practice Problems 2.3, 2.33, 2.36 and 2.73 use them and are flagged that way."
+  },
+  {
+   "page": "597070",
+   "section": "2.6",
+   "title": "Physical Properties of Alkanes",
+   "objectives": [
+    {
+     "text": "To identify the physical properties of alkanes and describe trends in these properties.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Section text; Lecture Connection",
+     "practiced": "yes",
+     "practiced_where": "Lecture Connection Example 1 (rank boiling points); Think about it question; Practice Problems 2.6, 2.61, 2.62, 2.66, 2.77",
+     "cor_items": [
+      "Content 2.5",
+      "Objective 2"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Ranking boiling points by using intermolecular forces. \"Describe trends\" covers it only loosely"
+   ],
+   "cor_items_covered": [
+    "Content 2.5",
+    "Objective 2"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "No Try It set. No melting point ranking is practiced here or in the Chapter 2 Practice Problems."
+  },
+  {
+   "page": "597071",
+   "section": "2.7",
+   "title": "Chemical Properties of Alkanes",
+   "objectives": [
+    {
+     "text": "To identify the main chemical properties of alkanes.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Section text; Lecture Connection",
+     "practiced": "yes",
+     "practiced_where": "Lecture Connection Examples 1 to 3; Try It: Alkane reactions; Practice Problems 2.7, 2.12, 2.50 to 2.56, 2.58, 2.63, 2.67, 2.81",
+     "cor_items": [
+      "Content 2.7",
+      "Objective 3"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Classifying a reaction as addition, substitution or elimination (a COR item; Lecture Connection table; Practice Problems 2.58, 2.81)",
+    "Writing balanced combustion equations (Practice Problems 2.12, 2.50 to 2.54)",
+    "Predicting halogenation products and counting monohalogenated products (Practice Problems 2.55, 2.56, 2.63, 2.81)"
+   ],
+   "cor_items_covered": [
+    "Content 2.6",
+    "Content 2.7",
+    "Objective 3"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "The objective is too general to guide study. The page is the first teaching of two COR items."
+  },
+  {
+   "page": "597072",
+   "section": "2.8",
+   "title": "Halogenated Hydrocarbons",
+   "objectives": [
+    {
+     "text": "To name halogenated hydrocarbons given formulas and write formulas for these compounds given names.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Section text; Lecture Connection",
+     "practiced": "yes",
+     "practiced_where": "Names: Examples and Exercises 2.8.1 and 2.8.2, Lecture Connection Example 1, Practice Problems 2.23 to 2.25. Formulas from names: only Practice Problems 2.31, 2.32, 2.35",
+     "cor_items": [
+      "Content 2.4",
+      "Objective 1"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Polarity and properties of haloalkanes (Practice Problem 2.62)"
+   ],
+   "cor_items_covered": [
+    "Content 2.4"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "No Try It set. The page has no item that asks for a formula from a name."
+  },
+  {
+   "page": "597073",
+   "section": "2.9",
+   "title": "Cycloalkanes",
+   "objectives": [
+    {
+     "text": "To name cycloalkanes given their formulas and write formulas for these compounds given their names.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Section text; Lecture Connection",
+     "practiced": "yes",
+     "practiced_where": "Example 2.9.1 and Exercise 2.9.1; Lecture Connection Example 1; Try It: Naming cycloalkanes; Practice Problems 2.27, 2.28, 2.34 to 2.36, 2.40, 2.41, 2.80",
+     "cor_items": [
+      "Content 2.4",
+      "Objective 1"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Rings of four or more carbons are not flat (heading \"Most rings are not flat\", Figure 2.9.3; Practice Problem 2.60). This is a COR item",
+    "Cis and trans on rings (recognize only; the COR marks it optional)"
+   ],
+   "cor_items_covered": [
+    "Content 2.4",
+    "Content 2.3"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "The page shows the chair form of cyclohexane. CONVENTIONS.md says \"no conformers\", so the wording of that convention needs a check."
+  },
+  {
+   "page": "597078",
+   "section": "3.1",
+   "title": "Alkenes: Structures and Names",
+   "objectives": [
+    {
+     "text": "To name alkenes given formulas and write formulas for alkenes given names.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "IUPAC rules; Lecture Connection \"Naming alkenes, lecture style\"",
+     "practiced": "yes",
+     "practiced_where": "Examples and Exercises 3.1.1 (name) and 3.1.2 (draw); Lecture Connection Example 1; Try It: Naming alkenes and alkynes; Practice Problems 3.14 to 3.16, 3.19, 3.20, 3.66, 3.75",
+     "cor_items": [
+      "Content 2.4",
+      "Objective 1"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Unsaturated hydrocarbons and the general formulas CnH2n and CnH2n-2 (a COR item; Practice Problem 3.67)",
+    "Naming cycloalkenes (the COR suffix \"-ene\" for cyclic hydrocarbons; Practice Problems 3.21, 3.72)",
+    "Naming alkynes and dienes (Try It; Practice Problems 3.1, 3.17 to 3.19). Alkyne naming has an objective only on 3.6"
+   ],
+   "cor_items_covered": [
+    "Content 2.2",
+    "Content 2.4",
+    "Objective 1"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "2-Pentene and pent-2-ene are both accepted, as the conventions say."
+  },
+  {
+   "page": "597079",
+   "section": "3.2",
+   "title": "Cis-Trans Isomers (Geometric Isomers)",
+   "objectives": [
+    {
+     "text": "Recognize alkenes that can exist as cis-trans isomers.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Section text",
+     "practiced": "yes",
+     "practiced_where": "Example 3.2.1 and Exercise 3.2.1; Lecture Connection Example 1; Try It: Cis and trans alkenes; Practice Problems 3.2, 3.26 to 3.32, 3.52",
+     "cor_items": [
+      "Content 2.3"
+     ]
+    },
+    {
+     "text": "Classify isomers as cis or trans.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Section text; Lecture Connection",
+     "practiced": "yes",
+     "practiced_where": "Lecture Connection Example 2 (sorbic acid); Try It",
+     "cor_items": [
+      "Content 2.3"
+     ]
+    },
+    {
+     "text": "Draw structures for cis-trans isomers given their names.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Section text",
+     "practiced": "yes",
+     "practiced_where": "Example 3.2.1; Lecture Connection Example 1; Practice Problem 3.66",
+     "cor_items": [
+      "Content 2.3"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Naming alkenes E or Z (Hands-on Lab: \"Cis, trans, and E or Z\")",
+    "Saying how two structures are related: stereoisomers, constitutional isomers or the same compound (Practice Problem 3.77)"
+   ],
+   "cor_items_covered": [
+    "Content 2.3"
+   ],
+   "depth": "deeper than COR",
+   "depth_note": "The Hands-on Lab teaches E and Z names. The COR stops at cis-trans isomers and CONVENTIONS.md says no E/Z.",
+   "prerequisites_assumed": [],
+   "notes": "Ring cis and trans is shown as recognize only, which fits the COR \"(optional)\". In Exercise 3.2.1 the fourth answer is labeled \"a.\" and repeats the text of answer a."
+  },
+  {
+   "page": "597080",
+   "section": "3.3",
+   "title": "Physical Properties of Alkenes",
+   "objectives": [
+    {
+     "text": "To identify the physical properties of alkenes and describe trends in these properties.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Section text; Lecture Connection \"Same rules as alkanes\"",
+     "practiced": "yes",
+     "practiced_where": "Lecture Connection Example 1; Practice 3.3 a to d; Practice Problem 3.58",
+     "cor_items": [
+      "Content 2.5",
+      "Objective 2"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Ranking alkynes and aromatic compounds by boiling point, melting point and solubility (Lecture Connection table; Practice 3.3 uses toluene, benzene, naphthalene). The objective names only alkenes"
+   ],
+   "cor_items_covered": [
+    "Content 2.5",
+    "Content 3.3",
+    "Objective 2"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "No Try It set. This page carries the whole COR item on physical properties of aromatic compounds, but its title and objective say alkenes."
+  },
+  {
+   "page": "597081",
+   "section": "3.4",
+   "title": "Chemical Properties of Alkenes",
+   "objectives": [
+    {
+     "text": "To write equations for the addition reactions of alkenes with hydrogen, halogens, and water",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Section text; Lecture Connection table \"Addition reactions of alkenes\"",
+     "practiced": "yes",
+     "practiced_where": "Example 3.4.1 and Exercise 3.4.1; Lecture Connection Examples 1 and 3; Try It: Addition to alkenes; Practice Problems 3.4, 3.10, 3.11, 3.33 to 3.35, 3.38, 3.39, 3.50, 3.53",
+     "cor_items": [
+      "Content 2.8",
+      "Content 2.6",
+      "Objective 3"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Hydrohalogenation, the addition of HCl, HBr or HI (a COR item; Practice Problems 3.36, 3.37, 3.42, 3.43, 3.51)",
+    "Markovnikov's rule (a COR item; the Professor Tip says students must predict the major product; Practice Problems 3.3, 3.8, 3.36 to 3.38, 3.53, 3.56, 3.65, 3.75, 3.78)",
+    "Elimination as the reverse of addition, and Zaitsev's rule (Lecture Connection Example 2; Practice Problems 3.13, 3.68 to 3.70, 3.74)",
+    "Combustion of alkenes and alkynes (a COR item; one sentence and one equation; Practice Problems 3.48, 3.49)",
+    "The bromine test for an alkene (Practice Problems 3.5, 3.57, 3.64)"
+   ],
+   "cor_items_covered": [
+    "Content 2.6",
+    "Content 2.8",
+    "Objective 3"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "The objective names three reagents. The page teaches four additions, two rules and combustion. Zaitsev's rule here previews the COR alcohol unit. The page has no In the Lab box, only a sentence that points to 3.7."
+  },
+  {
+   "page": "597082",
+   "section": "3.5",
+   "title": "Polymers",
+   "objectives": [
+    {
+     "text": "To draw structures for monomers that can undergo addition polymerization and for three-monomer-unit sections of an addition polymer.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Section text; Lecture Connection \"Addition polymers you should know\"",
+     "practiced": "yes",
+     "practiced_where": "Molecule in the Clinic \"Your turn\"; Valley Connection \"Think about it\"; Lecture Connection Example 1; Practice Problems 3.9, 3.47, 3.60, 3.62",
+     "cor_items": [
+      "Content 2.9"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Naming the polymer and its monomer and matching a polymer to its use (Lecture Connection table; Practice Problems 3.47, 3.60)"
+   ],
+   "cor_items_covered": [
+    "Content 2.9"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [
+    "Methyl methacrylate is an ester (Chapter 6). The page flags this as a forward reference"
+   ],
+   "notes": "No Try It set. The objective and the page match well."
+  },
+  {
+   "page": "597083",
+   "section": "3.6",
+   "title": "Alkynes",
+   "objectives": [
+    {
+     "text": "Describe the general physical and chemical properties of alkynes.",
+     "verb_measurable": true,
+     "taught": "partly",
+     "taught_where": "One sentence says alkynes are like alkenes. Lecture Connection gives addition (twice) and combustion. Physical properties are taught on 3.3",
+     "practiced": "partly",
+     "practiced_where": "Chemical properties: Practice 3.6 c, Try It: Alkynes, Practice Problems 3.40, 3.41, 3.48. Physical properties are not practiced here",
+     "cor_items": [
+      "Content 2.5",
+      "Content 2.8"
+     ]
+    },
+    {
+     "text": "Name alkynes given formulas and write formulas for alkynes given names.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Lecture Connection \"Alkyne naming and shape\"",
+     "practiced": "yes",
+     "practiced_where": "Lecture Connection Example 1 (b); Practice 3.6 a and b; Try It: Alkynes; Practice Problems 3.1, 3.17, 3.18",
+     "cor_items": [
+      "Content 2.4",
+      "Objective 1"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Linear shape at a triple bond and why alkynes have no cis-trans isomers (Practice 3.6 b and d; Practice Problems 3.32, 3.76)",
+    "Naming a cycloalkene (Lecture Connection Example 1 (a))"
+   ],
+   "cor_items_covered": [
+    "Content 2.4",
+    "Content 2.2"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "The source text was cut down to a short introduction. The Lecture Connection carries the page."
+  },
+  {
+   "page": "597084",
+   "section": "3.7",
+   "title": "Aromatic Compounds: Benzene",
+   "objectives": [
+    {
+     "text": "To describe the bonding in benzene and the way typical reactions of benzene differ from those of the alkenes.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Section text; Lecture Connection \"Why benzene is its own functional group\"",
+     "practiced": "yes",
+     "practiced_where": "Lecture Connection Example 1; Practice 3.7 c and d; Practice Problems 3.7, 3.57, 3.64",
+     "cor_items": [
+      "Content 3.1",
+      "Content 2.6"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Halogenation, nitration and sulfonation of benzene: reagents, catalysts and products (a whole COR item; table \"Substitution reactions of benzene\"; Practice 3.7 a and b; Try It: Reactions of benzene; Practice Problems 3.44 to 3.46, 3.55)",
+    "Lab tests that tell alkanes, alkenes and aromatic compounds apart: bromine and permanganate (In the Lab box, Figure 3.7.3; Practice Problems 3.5, 3.57, 3.64)"
+   ],
+   "cor_items_covered": [
+    "Content 3.1",
+    "Content 3.5",
+    "Content 2.6",
+    "Lab: Hydrocarbons (Chemical tests distinguishing alkanes and alkenes)",
+    "Objective 3"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "No mechanism is drawn, which fits the conventions. The terms \"conjugated\" and \"resonance structures\" are explained where they appear."
+  },
+  {
+   "page": "597085",
+   "section": "3.8",
+   "title": "Structure and Nomenclature of Aromatic Compounds",
+   "objectives": [
+    {
+     "text": "Recognize aromatic compounds from structural formulas.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Section text",
+     "practiced": "yes",
+     "practiced_where": "Example 3.8.1 and Exercise 3.8.1; Practice Problem 3.67",
+     "cor_items": [
+      "Content 3.1"
+     ]
+    },
+    {
+     "text": "Name aromatic compounds given formulas.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Section text; Lecture Connection checklist",
+     "practiced": "yes",
+     "practiced_where": "Example 3.8.2 and Exercise 3.8.2; Lecture Connection Example 1; Try It: Aromatic compounds; Practice Problems 3.6, 3.12, 3.22 to 3.25, 3.54, 3.59, 3.73",
+     "cor_items": [
+      "Content 3.2",
+      "Objective 1"
+     ]
+    },
+    {
+     "text": "Write formulas for aromatic compounds given their names.",
+     "verb_measurable": true,
+     "taught": "partly",
+     "taught_where": "Figures show structures beside names. No worked example goes from a name to a structure",
+     "practiced": "no",
+     "practiced_where": "No item on the page and none in the Practice Problems asks for the structure of an aromatic compound from its name",
+     "cor_items": [
+      "Content 3.2",
+      "SLO 1"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Naming a benzene ring as a substituent, phenyl (a COR item; Lecture Connection \"Phenyl and the polynuclear aromatics\"). The only practice is the online Try It set",
+    "Polynuclear aromatic hydrocarbons (a COR item; section text and Lecture Connection; Practice Problem 3.63)"
+   ],
+   "cor_items_covered": [
+    "Content 3.2",
+    "Content 3.4",
+    "Objective 1"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "In the review text, the solution to Example 3.8.1 is numbered 1, 2, 3, 2 and the answer to Exercise 3.8.1 is numbered 1, 1, 3. Check the live page."
+  },
+  {
+   "page": "597090",
+   "section": "4.1",
+   "title": "Organic Compounds with Functional Groups",
+   "objectives": [
+    {
+     "text": "To describe functional groups and explain why they are useful in the study of organic chemistry.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Section text and Table 4.1.1",
+     "practiced": "partly",
+     "practiced_where": "No item asks for the description. The lecture style practice and the Hands-on Lab: Spot the group test sorting instead",
+     "cor_items": [
+      "Content 1.3",
+      "Objective 4"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Sorting a molecule into alcohol, phenol, ether or thiol and knowing each name ending (Lecture Connection \"Sorting a molecule into the right family\"; lecture style practice; Hands-on Lab: Spot the group)"
+   ],
+   "cor_items_covered": [
+    "Content 1.3",
+    "Objective 4",
+    "SLO 1"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "Short page. The practice is good but it does not match the objective as written."
+  },
+  {
+   "page": "597091",
+   "section": "4.2",
+   "title": "Alcohols: Nomenclature and Classification",
+   "objectives": [
+    {
+     "text": "Identify the general structure for an alcohol.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Opening text",
+     "practiced": "partly",
+     "practiced_where": "No direct item. Used in every naming exercise",
+     "cor_items": [
+      "Content 4.1"
+     ]
+    },
+    {
+     "text": "Identify the structural feature that classifies alcohols as primary, secondary, or tertiary.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Classification of Alcohols; Lecture Connection \"Classifying alcohols\"",
+     "practiced": "yes",
+     "practiced_where": "Lecture Connection Example (b); Try It: Naming and classifying alcohols; Practice Problems 4.2, 4.14 to 4.19, 4.56, 4.69",
+     "cor_items": [
+      "Content 4.1"
+     ]
+    },
+    {
+     "text": "Name alcohols with both common names and IUPAC names.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Nomenclature of Alcohols; Lecture Connection \"The naming checklist\"",
+     "practiced": "yes",
+     "practiced_where": "Example 4.2.1 and Exercise 4.2.1; lecture style practice; Lecture Connection Example (a); Try It; Practice Problems 4.1, 4.14 to 4.21",
+     "cor_items": [
+      "Content 4.2",
+      "Objective 1"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Drawing an alcohol from its name (Example 4.2.2, Exercise 4.2.2, Lecture Connection Example (b); Practice Problem 4.61)",
+    "Sorting constitutional isomers as positional, skeletal or functional group isomers (a COR item; Lecture Connection \"Keep an eye out for isomers\", Figure 4.2.4; Practice Problems 4.13, 4.45, 4.68). The page has no practice item for it"
+   ],
+   "cor_items_covered": [
+    "Content 4.1",
+    "Content 4.2",
+    "Objective 1",
+    "SLO 1"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "Both number styles (2-butanol and butan-2-ol) are accepted. The Lecture Connection says naming, drawing and classifying are on every exam."
+  },
+  {
+   "page": "597092",
+   "section": "4.3",
+   "title": "Physical Properties of Alcohols",
+   "objectives": [
+    {
+     "text": "Explain why the boiling points of alcohols are higher than those of ethers and alkanes of similar molar masses.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Section text; Lecture Connection \"Boiling and melting points\"",
+     "practiced": "yes",
+     "practiced_where": "Practice 4.3 a to c; Try It: Boiling points and solubility; Practice Problems 4.8, 4.43, 4.44, 4.53",
+     "cor_items": [
+      "Content 4.3",
+      "Objective 2"
+     ]
+    },
+    {
+     "text": "Explain why alcohols and ethers of four or fewer carbon atoms are soluble in water while comparable alkanes are not soluble.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Section text; Lecture Connection \"Solubility in water\"",
+     "practiced": "yes",
+     "practiced_where": "Try It: Boiling points and solubility; Practice Problems 4.3, 4.42, 4.46",
+     "cor_items": [
+      "Content 4.3",
+      "Objective 2"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Ranking alkanes, ethers, alcohols and thiols by boiling point, melting point and solubility (the COR says \"rank\"; Practice 4.3; Try It; Practice Problems 4.3, 4.42, 4.53). The objectives say only \"Explain why\"",
+    "Naming the forces each family can use (Practice Problem 4.62)"
+   ],
+   "cor_items_covered": [
+    "Content 4.3",
+    "Objective 2",
+    "Lab: Alcohols and Phenols (Observations of physical properties)"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "Has the In the Lab box for Experiment 4. Melting points are practiced only in Practice 4.3 a and b."
+  },
+  {
+   "page": "597093",
+   "section": "4.4",
+   "title": "Reactions that Form Alcohols",
+   "objectives": [
+    {
+     "text": "To describe how to prepare alcohols from alkenes.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Section text on hydration",
+     "practiced": "yes",
+     "practiced_where": "Example 4.4.1 and Exercise 4.4.1; Lecture Connection Example \"Predict the alcohol\"; Practice Problems 4.40, 4.58",
+     "cor_items": [
+      "Content 2.8",
+      "Objective 3"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Hydration and dehydration as a reversible pair, with Le Chatelier's principle (a COR item; Lecture Connection \"Hydration and dehydration are reversible\"; Practice Problems 4.49, 4.66). The page has no practice item for it",
+    "Using Markovnikov's rule to choose the alcohol (Lecture Connection Example; the Professor Tip says exams ask this)",
+    "Reading percent and proof on alcohol labels (Lecture Connection Example \"Read the alcohol label\"; not a COR item)"
+   ],
+   "cor_items_covered": [
+    "Content 4.4",
+    "Content 2.8",
+    "Objective 3"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [
+    "Le Chatelier's principle and the word endothermic come from CHEM 3A and are used without review"
+   ],
+   "notes": "No Try It set. This is the only page that teaches the COR item \"Reversibility (Le Chatelier’s Principle)\", and its objective does not name it."
+  },
+  {
+   "page": "597094",
+   "section": "4.5",
+   "title": "Reactions of Alcohols",
+   "objectives": [
+    {
+     "text": "Give two major types of reactions of alcohols.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Opening text and Figure 4.5.1",
+     "practiced": "partly",
+     "practiced_where": "No item asks for it. Practice Problems 4.65 and 4.66 come close",
+     "cor_items": [
+      "Content 4.4"
+     ]
+    },
+    {
+     "text": "Describe the result of the oxidation of a primary alcohol.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Oxidation; Lecture Connection \"Oxidation: the class of the alcohol decides\"",
+     "practiced": "yes",
+     "practiced_where": "Example 4.5.1 and Exercise 4.5.1; Valley Connection \"Think about it\"; Try It: Alcohol reactions; Practice Problems 4.11, 4.29, 4.32, 4.34",
+     "cor_items": [
+      "Content 4.4",
+      "Objective 3"
+     ]
+    },
+    {
+     "text": "Describe the result of the oxidation of a secondary alcohol.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Oxidation; Lecture Connection",
+     "practiced": "yes",
+     "practiced_where": "Example 4.5.1 and Exercise 4.5.1; Try It; Practice Problems 4.4, 4.30, 4.31",
+     "cor_items": [
+      "Content 4.4",
+      "Objective 3"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Predicting the alkene from dehydration and using Zaitsev's rule (two COR items; Lecture Connection Examples on 2-butanol and 2-methylcyclohexanol; Try It; Practice Problems 4.12, 4.35 to 4.39, 4.48, 4.52, 4.67)",
+    "Tertiary alcohols do not oxidize (Example 4.5.1; Practice Problems 4.5, 4.33, 4.70)",
+    "Combustion of alcohols (Lecture Connection Example; Practice Problems 4.63, 4.64)",
+    "Picking the reagent from the product (Professor Tip; Practice Problem 4.65)",
+    "The chromate test and the Lucas test (In the Lab box; Practice Problem 4.54)"
+   ],
+   "cor_items_covered": [
+    "Content 4.4",
+    "Content 2.6",
+    "Objective 3",
+    "Lab: Alcohols and Phenols (Reactions)"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [
+    "Esterification appears in Figure 4.5.1 before Chapter 6. The page says it is covered later"
+   ],
+   "notes": "The objectives cover oxidation only. Dehydration and Zaitsev’s rule take up half of the Lecture Connection and many Practice Problems. Has the In the Lab box for Experiment 4."
+  },
+  {
+   "page": "597095",
+   "section": "4.6",
+   "title": "Glycols and Glycerol",
+   "objectives": [
+    {
+     "text": "To describe the structure and uses of some common polyhydric alcohols.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Section text; Lecture Connection",
+     "practiced": "partly",
+     "practiced_where": "Practice 4.6 c (toxicity). Practice Problems 4.20, 4.21 (names)",
+     "cor_items": [
+      "Content 4.2"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Ranking diols and triols by boiling point and solubility (Professor Tip; Practice 4.6 a and b; Practice Problem 4.43)",
+    "Naming diols and triols (Practice Problems 4.20, 4.21)",
+    "Stepwise oxidation of ethylene glycol to oxalic acid (Lecture Connection Example 1)"
+   ],
+   "cor_items_covered": [
+    "Content 4.2",
+    "Content 4.3"
+   ],
+   "depth": "deeper than COR",
+   "depth_note": "Glycol toxicity and sugar alcohols are enrichment that the COR does not list.",
+   "prerequisites_assumed": [],
+   "notes": "No Try It set."
+  },
+  {
+   "page": "597096",
+   "section": "4.7",
+   "title": "Phenols",
+   "objectives": [
+    {
+     "text": "To describe the structure and uses of some phenols.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Section text; Lecture Connection \"Phenols in health care\"",
+     "practiced": "partly",
+     "practiced_where": "Molecule in the Clinic \"Your turn\" (groups in eugenol)",
+     "cor_items": [
+      "Content 1.3"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Naming phenols (a COR item; Lecture Connection \"Naming phenols\", lecture style practice, Example, Practice 4.7 a to c; Try It: Phenols; Practice Problem 4.22)",
+    "Phenols are weak acids and alcohols are not (a COR item; Practice Problems 4.7, 4.50)",
+    "The ferric chloride test for a phenol (In the Lab box; Practice 4.7 d; Practice Problem 4.54)"
+   ],
+   "cor_items_covered": [
+    "Content 4.2",
+    "Content 4.3",
+    "Lab: Alcohols and Phenols (Chemical tests distinguishing alcohols and phenols)"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "The Lecture Connection says two things are tested: naming phenols and their acidity. The objective names neither. Has the In the Lab box for Experiment 4."
+  },
+  {
+   "page": "597097",
+   "section": "4.8",
+   "title": "Ethers",
+   "objectives": [
+    {
+     "text": "Describe the structural difference between an alcohol and an ether that affects physical characteristics and reactivity of each.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Section text; Lecture Connection \"Boiling point: like an alkane. Solubility: like an alcohol.\"",
+     "practiced": "yes",
+     "practiced_where": "Lecture Connection Example \"Comparing boiling points and solubility\"; Try It: Ethers; Practice Problems 4.8, 4.44, 4.53",
+     "cor_items": [
+      "Content 4.3",
+      "Objective 2"
+     ]
+    },
+    {
+     "text": "Name simple ethers.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Section text (common names); Lecture Connection \"Naming ethers two ways\"",
+     "practiced": "yes",
+     "practiced_where": "Example 4.8.1 and Exercise 4.8.1; lecture style practice; Lecture Connection Example; Try It: Ethers; Practice Problems 4.23 to 4.25, 4.47, 4.61",
+     "cor_items": [
+      "Content 4.2",
+      "Objective 1"
+     ]
+    },
+    {
+     "text": "Describe the structure and uses of some ethers.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Section text on anesthetics",
+     "practiced": "no",
+     "practiced_where": "No item on the page or in the Practice Problems",
+     "cor_items": []
+    }
+   ],
+   "taught_but_no_objective": [
+    "IUPAC alkoxy names and drawing an ether from its name (the COR lists IUPAC nomenclature of ethers; objective 2 says only \"simple ethers\")",
+    "Functional group isomers (a COR item; Lecture Connection \"Functional group isomers\"; Practice Problems 4.13, 4.45, 4.68)"
+   ],
+   "cor_items_covered": [
+    "Content 4.2",
+    "Content 4.3",
+    "Content 4.1",
+    "Objective 1"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "The page is consistent with 4.2 on the number of C4H10O isomers."
+  },
+  {
+   "page": "597098",
+   "section": "4.9",
+   "title": "Organic Sulfur Compounds",
+   "objectives": [
+    {
+     "text": "Identify thiols (mercaptans) by the presence of an SH group.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Section text",
+     "practiced": "yes",
+     "practiced_where": "Try It: Thiols and disulfides; Practice Problems 4.6, 4.10, 4.60",
+     "cor_items": [
+      "Content 1.3"
+     ]
+    },
+    {
+     "text": "The mild oxidation of thiols gives disulfides.",
+     "verb_measurable": false,
+     "taught": "yes",
+     "taught_where": "Section text; Lecture Connection \"Thiol oxidation and reduction\"",
+     "practiced": "yes",
+     "practiced_where": "Valley Connection \"Think about it\"; Try It; Practice Problems 4.9, 4.41, 4.51, 4.59",
+     "cor_items": [
+      "Content 4.4",
+      "Objective 3"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Naming thiols and drawing them from names (a COR item; Lecture Connection \"Naming thiols\" and Example; Try It; Practice Problems 4.26 to 4.28, 4.61)",
+    "Why thiols have weak forces and low boiling points (Practice Problems 4.51, 4.62)"
+   ],
+   "cor_items_covered": [
+    "Content 4.2",
+    "Content 4.3",
+    "Content 4.4",
+    "Objective 1",
+    "Objective 3"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "The second objective is a statement of fact, not an objective. It has no action verb."
+  },
+  {
+   "page": "597099",
+   "section": "4.10",
+   "title": "Acidity of Alcohols and Phenols",
+   "objectives": [
+    {
+     "text": "Explain, using the Brønsted–Lowry definition, what it means for an alcohol or a phenol to act as an acid.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Brønsted–Lowry acids: a short review",
+     "practiced": "yes",
+     "practiced_where": "Exercise 2; Exercise 8",
+     "cor_items": [
+      "Content 4.3"
+     ]
+    },
+    {
+     "text": "Rank water, alcohols, thiols, phenols, and carboxylic acids from least to most acidic.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Putting the acids side by side (table)",
+     "practiced": "yes",
+     "practiced_where": "Example 2; Exercises 1 and 5; Practice Problems 4.50, 4.51",
+     "cor_items": [
+      "Content 4.3",
+      "Objective 2"
+     ]
+    },
+    {
+     "text": "Explain in words why the phenoxide ion is more stable than an alkoxide ion.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Phenols are weak acids",
+     "practiced": "yes",
+     "practiced_where": "Exercise 3",
+     "cor_items": [
+      "Content 4.3"
+     ]
+    },
+    {
+     "text": "Predict whether a given compound reacts with aqueous sodium hydroxide, and write the neutralization equation when it does.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Reaction of phenol with sodium hydroxide: a bench test",
+     "practiced": "yes",
+     "practiced_where": "Examples 1 and 3; Exercise 4; Practice Problem 4.7",
+     "cor_items": [
+      "Content 4.3",
+      "Objective 3"
+     ]
+    },
+    {
+     "text": "Use the NaOH reaction to distinguish a phenol from an alcohol.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Reaction of phenol with sodium hydroxide: a bench test",
+     "practiced": "yes",
+     "practiced_where": "Exercises 6 and 7; Practice Problem 4.54",
+     "cor_items": [
+      "Content 4.3",
+      "Lab: Alcohols and Phenols (Chemical tests distinguishing alcohols and phenols)"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [],
+   "cor_items_covered": [
+    "Content 4.3",
+    "Lab: Alcohols and Phenols (Chemical tests distinguishing alcohols and phenols; Identifying an alcohol unknown based on physical properties and chemical properties)"
+   ],
+   "depth": "deeper than COR",
+   "depth_note": "The COR asks for \"Acidity: Alcohol vs. phenol\". The page adds thiols, carboxylic acids, bicarbonate, conjugate base stability and a separation scheme.",
+   "prerequisites_assumed": [
+    "The phrase \"delocalized π electron system (Chapter 3)\" is used, but Chapter 3 never uses the symbol π or the term"
+   ],
+   "notes": "Objectives, teaching and practice match well. No pKa values are used, as the conventions say. No Try It set. Has the In the Lab box for Experiment 4, including the unknown."
+  },
+  {
+   "page": "597102",
+   "section": "5.1",
+   "title": "Aldehydes and Ketones: Structure and Names",
+   "objectives": [
+    {
+     "text": "Identify the general structure for an aldehyde and a ketone.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Opening text; Lecture Connection \"Reading condensed formulas\"",
+     "practiced": "yes",
+     "practiced_where": "Example 5.1.1 and Exercise 5.1.1; Lecture Connection Example \"Aldehyde, ketone, alcohol or ether?\"; Try It: Aldehydes and ketones; Practice Problem 5.64",
+     "cor_items": [
+      "Content 5.1"
+     ]
+    },
+    {
+     "text": "Use common names to name aldehydes and ketones.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Naming Aldehydes and Ketones",
+     "practiced": "yes",
+     "practiced_where": "Example 5.1.1 and Exercise 5.1.1 (common names of ketones); Practice Problem 5.10",
+     "cor_items": [
+      "Content 5.2"
+     ]
+    },
+    {
+     "text": "Use the IUPAC system to name aldehydes and ketones.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "IUPAC rules; Lecture Connection \"Naming aldehydes and ketones\"",
+     "practiced": "yes",
+     "practiced_where": "Examples and Exercises 5.1.2 and 5.1.3; Practice 5.1; Try It; Practice Problems 5.1, 5.11, 5.14 to 5.26, 5.52, 5.61",
+     "cor_items": [
+      "Content 5.2",
+      "Objective 1"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Choosing the suffix by functional group priority and naming the other groups as prefixes: hydroxy, alkoxy, oxo (a COR item; Lecture Connection \"Naming molecules with more than one functional group\" and its table; Practice 5.1 a to d; Practice Problems 5.23 to 5.25, 5.52)",
+    "Drawing an aldehyde or ketone from its name (Example 5.1.3 and Exercise 5.1.3)"
+   ],
+   "cor_items_covered": [
+    "Content 5.1",
+    "Content 5.2",
+    "Objective 1",
+    "SLO 1"
+   ],
+   "depth": "deeper than COR",
+   "depth_note": "The priority table lists acids, esters, amides and amines, and the page teaches the oxo- prefix. The COR list for this unit is \"halogen, (unbranched) alkyl, hydroxy, or alkoxy substituents\".",
+   "prerequisites_assumed": [],
+   "notes": "The COR item \"Priority of functional groups for suffixes\" is well taught and tested but no objective names it. Alkoxy names are practiced only in Practice 5.1 a and b."
+  },
+  {
+   "page": "597103",
+   "section": "5.2",
+   "title": "Properties of Aldehydes and Ketones",
+   "objectives": [
+    {
+     "text": "Explain why the boiling points of aldehydes and ketones are higher than those of ethers and alkanes of similar molar masses but lower than those of comparable alcohols.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Section text and Table 5.2.1; Lecture Connection \"Geometry, forces and ranking\"",
+     "practiced": "yes",
+     "practiced_where": "Lecture Connection Example \"Ranking by boiling point and solubility\"; Try It: Carbonyl properties; Practice Problems 5.8, 5.56, 5.58, 5.68",
+     "cor_items": [
+      "Content 5.3",
+      "Objective 2"
+     ]
+    },
+    {
+     "text": "Compare the solubilities in water of aldehydes and ketones of four or fewer carbon atoms with the solubilities of comparable alkanes and alcohols.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Section text; Lecture Connection",
+     "practiced": "yes",
+     "practiced_where": "Lecture Connection Example (b); Valley Connection \"Think about it\"; Try It; Practice Problem 5.56",
+     "cor_items": [
+      "Content 5.3",
+      "Objective 2"
+     ]
+    },
+    {
+     "text": "Name the typical reactions that take place with aldehydes and ketones.",
+     "verb_measurable": true,
+     "taught": "partly",
+     "taught_where": "The page teaches only oxidation and the Tollens’ test. Reduction and the addition of alcohols are on 5.3 and 5.4",
+     "practiced": "no",
+     "practiced_where": "No item on this page. The reactions are practiced on 5.3 and 5.4",
+     "cor_items": [
+      "Content 5.4"
+     ]
+    },
+    {
+     "text": "Describe some of the uses of common aldehydes and ketones.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Some Common Carbonyl Compounds; clinical boxes",
+     "practiced": "partly",
+     "practiced_where": "Molecule in the Clinic \"Your turn\" on glutaraldehyde",
+     "cor_items": []
+    }
+   ],
+   "taught_but_no_objective": [
+    "Ranking alkane, ether, aldehyde or ketone, and alcohol by boiling point and solubility (the COR says \"rank\"; Lecture Connection Example; Try It; Practice Problems 5.56, 5.58)",
+    "Shape and bond angle at the carbonyl carbon (Try It)"
+   ],
+   "cor_items_covered": [
+    "Content 5.3",
+    "Content 5.4",
+    "Objective 2",
+    "Lab: Aldehydes and Ketones (Observations of physical properties)"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "Has the In the Lab box for Experiment 5. Melting points get one sentence and no practice. The source text is marked as reproduced unchanged except for one citation."
+  },
+  {
+   "page": "597104",
+   "section": "5.3",
+   "title": "Adding Alcohols to Aldehydes and Ketones: Hemiacetals and Acetals",
+   "objectives": [
+    {
+     "text": "Draw the hemiacetal formed when one alcohol adds to an aldehyde or ketone, and the acetal formed when a second alcohol adds.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Hemiacetals and acetals; Lecture Connection \"Hemiacetal, then acetal: two separate steps\"",
+     "practiced": "yes",
+     "practiced_where": "Lecture style practice (butanal and methanol); Try It: Hemiacetals and acetals; Practice Problems 5.12, 5.41, 5.72",
+     "cor_items": [
+      "Content 5.4",
+      "Objective 3"
+     ]
+    },
+    {
+     "text": "Recognize hemiacetals and acetals, including cyclic ones, in a structure.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Professor Tip on the carbon with two oxygens; Lecture Connection \"Cyclic hemiacetals: a preview of sugars\"",
+     "practiced": "yes",
+     "practiced_where": "Exercise 1 a to c; Try It; Practice Problems 5.4, 5.37 to 5.40, 5.57, 5.71",
+     "cor_items": [
+      "Content 5.4"
+     ]
+    },
+    {
+     "text": "Predict the products of hydrolyzing an acetal or hemiacetal.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Lecture Connection \"Hydrolysis of acetals: run the steps backward\"",
+     "practiced": "yes",
+     "practiced_where": "Lecture Connection Example \"Hydrolysis of an acetal\"; Try It; Practice Problems 5.42, 5.53",
+     "cor_items": [
+      "Content 5.4",
+      "Objective 3"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [],
+   "cor_items_covered": [
+    "Content 5.4",
+    "Objective 3"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [
+    "Glycosidic linkages and disaccharide rings (Chapter 8) appear in Figure 5.3.2 as a preview"
+   ],
+   "notes": "Objectives, teaching and practice match the COR item by item. The term \"nucleophilic addition\" is named once and no mechanism is drawn."
+  },
+  {
+   "page": "597105",
+   "section": "5.4",
+   "title": "Reduction and Oxidation (Redox) Reactions",
+   "objectives": [
+    {
+     "text": "Recognize an oxidation (more C–O bonds or fewer C–H bonds) and a reduction (the reverse) in an organic reaction.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "What are oxidation and reduction?; Professor Tip",
+     "practiced": "yes",
+     "practiced_where": "Lecture Connection Example 1 \"Count the bonds\"; Try It: Oxidation and reduction of carbonyls; Practice Problem 5.63",
+     "cor_items": [
+      "Content 5.4",
+      "Objective 3"
+     ]
+    },
+    {
+     "text": "Predict the products of hydrogenating an alkene and of reducing an aldehyde or ketone.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Examples of organic reduction reactions; Lecture Connection \"Reduction: [H] adds two hydrogens across the C=O\"",
+     "practiced": "yes",
+     "practiced_where": "Lecture style practice; Try It; Practice Problems 5.3, 5.31 to 5.34, 5.67. Hydrogenation of an alkene is practiced in Chapter 3, not here",
+     "cor_items": [
+      "Content 5.4",
+      "Content 2.8",
+      "Objective 3"
+     ]
+    },
+    {
+     "text": "Predict the products of oxidizing 1° and 2° alcohols and aldehydes, and explain why 3° alcohols and ketones are not oxidized.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Oxidation of alcohols and aldehydes; Lecture Connection \"Oxidation: aldehydes yes, ketones no\"",
+     "practiced": "yes",
+     "practiced_where": "Lecture style practice; Figure 5.4.4 practice set; Try It; Practice Problems 5.35, 5.63, 5.65",
+     "cor_items": [
+      "Content 5.4",
+      "Content 4.4",
+      "Objective 3"
+     ]
+    },
+    {
+     "text": "Describe the Tollens’ and Benedict’s tests, the role of NAD^{+}/NADH in the body, and the thiol/disulfide pair in proteins.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Tests for aldehydes; table \"Tollens’ and Benedict’s tests compared\"; boxes on NAD+ and disulfides",
+     "practiced": "partly",
+     "practiced_where": "Tollens’: Figure 5.4.4 practice set; Practice Problems 5.2, 5.27 to 5.30, 5.55, 5.65. Benedict’s: Practice Problems 5.55, 5.60, 5.66, 5.73. NAD+ and the disulfide pair have no item on this page",
+     "cor_items": [
+      "Content 5.4",
+      "Lab: Aldehydes and Ketones (Chemical tests distinguishing aldehydes and ketones)"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "The iodoform test for a methyl ketone (In the Lab box; Practice Problems 5.7, 5.36, 5.55)"
+   ],
+   "cor_items_covered": [
+    "Content 5.4",
+    "Content 4.4",
+    "Objective 3",
+    "Lab: Aldehydes and Ketones (Chemical tests distinguishing aldehydes and ketones; Identifying an aldehyde or ketone unknown based on physical properties and chemical properties)"
+   ],
+   "depth": "deeper than COR",
+   "depth_note": "NAD+ and NADH, hydrogenation of oils and breath testers go past \"Oxidation and reduction: Tollen’s Reagent, Benedict’s Reagent\". They preview later chapters.",
+   "prerequisites_assumed": [
+    "Triglycerides and esters (Chapters 6 and 9) are used in the box on vegetable oils. The box explains them briefly"
+   ],
+   "notes": "Objective 4 bundles three topics in one line. Has the In the Lab box for Experiment 5, including the unknown."
+  },
+  {
+   "page": "597106",
+   "section": "5.5",
+   "title": "Introduction to Stereochemistry",
+   "objectives": [
+    {
+     "text": "Identify isomers and tell constitutional isomers from stereoisomers.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Isomers; Figure 5.5.1",
+     "practiced": "partly",
+     "practiced_where": "No item on this page and none in the Chapter 5 Practice Problems. Earlier practice: Practice Problems 3.77, 4.45, 4.68",
+     "cor_items": [
+      "Content 6.3",
+      "Content 4.1",
+      "Content 2.3"
+     ]
+    },
+    {
+     "text": "Name the three kinds of constitutional isomers (skeletal, positional and functional group) and the kinds of stereoisomers used in this course (cis–trans isomers, enantiomers and diastereomers).",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Constitutional isomers; Stereoisomers",
+     "practiced": "partly",
+     "practiced_where": "No item on this page and none in the Chapter 5 Practice Problems. Earlier practice: Practice Problems 4.45, 4.68",
+     "cor_items": [
+      "Content 4.1",
+      "Content 6.3"
+     ]
+    },
+    {
+     "text": "Identify and count the chiral carbons in a molecule, and use 2^{n} to find the maximum number of stereoisomers.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Lecture Connection \"How to find and count chiral carbons\"",
+     "practiced": "yes",
+     "practiced_where": "Lecture Connection Example on ibuprofen and citric acid; Try It: Chirality; Hands-on Lab: Chirality Pilot!; Practice Problems 5.5, 5.43 to 5.49, 5.54, 5.59",
+     "cor_items": [
+      "Content 6.2"
+     ]
+    },
+    {
+     "text": "Tell whether two stereoisomers are enantiomers or diastereomers.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Lecture Connection \"Enantiomer, diastereomer or the same molecule?\"",
+     "practiced": "yes",
+     "practiced_where": "Lecture Connection Example on projections W to Z; Try It; Hands-on Lab; Practice Problems 5.9, 5.50, 5.69, 5.70",
+     "cor_items": [
+      "Content 6.3"
+     ]
+    },
+    {
+     "text": "Read a Fischer projection and assign D or L from the chiral carbon farthest from the C=O.",
+     "verb_measurable": true,
+     "taught": "yes",
+     "taught_where": "Lecture Connection \"Reading a Fischer projection: D and L\"",
+     "practiced": "yes",
+     "practiced_where": "Try It; Hands-on Lab; Practice Problems 5.13, 5.51, 5.59, 5.69, 5.70",
+     "cor_items": [
+      "Content 6.4"
+     ]
+    }
+   ],
+   "taught_but_no_objective": [
+    "Deciding whether an object or a molecule is chiral, which is the COR item \"Handedness\" (Lecture Connection \"Handedness: chiral or achiral?\"; Practice Problem 5.6). The Lecture Connection calls it the first of four skills"
+   ],
+   "cor_items_covered": [
+    "Content 6.1",
+    "Content 6.2",
+    "Content 6.3",
+    "Content 6.4",
+    "Content 4.1"
+   ],
+   "depth": "matches COR",
+   "depth_note": "",
+   "prerequisites_assumed": [],
+   "notes": "No R or S labels are used, as the conventions say. Has the In the Lab box for the Chirality Stations workshop. The page says conformations are not isomers, which agrees with Chapter 2."
+  }
+ ],
+ "cor_rows": [
+  {
+   "cor_item": "Content 1.1 (Organic Compounds: Introduction to Organic Chemistry: \"Representations of organic compounds\": \"Lewis structures\", \"Condensed structural formulae\", \"Expanded structural formulae\", \"Line structures\")",
+   "sections": [
+    "1.1",
+    "1.3",
+    "1.7",
+    "2.4"
+   ],
+   "coverage": "full",
+   "assessed_where": "Try It on 1.3, 1.7, 2.4; Practice Problems 1.11, 1.13 to 1.20, 1.24, 1.52, 1.70, 1.71, 1.77, 2.8, 2.11, 2.29 to 2.36, 2.78, 2.82",
+   "gap": "The 1.7 objective says \"structural formulae\" and does not name expanded or line structures."
+  },
+  {
+   "cor_item": "Content 1.2 (\"Shape and Polarity\": \"Shape of simple molecules (2-4 electron groups)\", \"Bond angles\", \"Bond polarity\", \"Molecular polarity\")",
+   "sections": [
+    "1.4",
+    "1.5"
+   ],
+   "coverage": "full",
+   "assessed_where": "Try It on 1.5; Practice Problems 1.3 to 1.5, 1.25 to 1.35, 1.67, 1.75, 1.78",
+   "gap": "No objective names bond angles. 1.4 has no Try It set."
+  },
+  {
+   "cor_item": "Content 1.3 (\"Functional groups\")",
+   "sections": [
+    "1.6",
+    "4.1"
+   ],
+   "coverage": "full",
+   "assessed_where": "Example and Exercise 1.6.1; Hands-on Lab on 4.1; Practice Problems 1.53, 1.57, 1.62, 1.63, 1.68, 1.69, 1.76, 4.10, 4.60",
+   "gap": "The 1.6 objective lists five families. The page and the problems use the full table."
+  },
+  {
+   "cor_item": "Content 2.1 (Alkanes, Alkenes, and Alkynes: \"Classification of Carbons (primary, secondary, tertiary, quaternary)\")",
+   "sections": [
+    "2.4"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice 2.4 c; Try It on 2.4; Practice Problems 2.4, 2.46, 2.47, 2.57, 2.68, 3.75",
+   "gap": "No section page objective names it. Only the 2.10 Chapter Guide does."
+  },
+  {
+   "cor_item": "Content 2.2 (\"Saturated and Unsaturated Hydrocarbons\")",
+   "sections": [
+    "1.6",
+    "2.2",
+    "3.1"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice 2.2; Practice Problems 2.65, 2.74, 3.67",
+   "gap": "No section page objective names it."
+  },
+  {
+   "cor_item": "Content 2.3 (\"Isomers and Conformers\": \"Constitutional (structural) isomers\": \"Skeletal\", \"Positional\")",
+   "sections": [
+    "2.3"
+   ],
+   "coverage": "full",
+   "assessed_where": "Try It on 2.3; Practice Problems 2.5, 2.9, 2.13, 2.42 to 2.45, 2.59, 2.71, 2.79",
+   "gap": "No section page objective names skeletal or positional isomers."
+  },
+  {
+   "cor_item": "Content 2.3 (\"Stereoisomers\": \"Cis-trans isomers\": \"Alkenes\", \"Cycloalkanes (optional)\")",
+   "sections": [
+    "3.2",
+    "2.9"
+   ],
+   "coverage": "full",
+   "assessed_where": "Try It on 3.2; Practice Problems 3.2, 3.26 to 3.32, 3.52, 3.66, 3.77",
+   "gap": "Ring cis and trans is recognize only, which fits \"(optional)\"."
+  },
+  {
+   "cor_item": "Content 2.3 (\"Recognizing single bonds can rotate to produce different conformations of the same molecule\")",
+   "sections": [
+    "1.7",
+    "2.3"
+   ],
+   "coverage": "full",
+   "assessed_where": "Try It on 2.3; Practice Problem 2.64",
+   "gap": "No section page objective names it. CONVENTIONS.md says \"no conformers\", which needs a wording check."
+  },
+  {
+   "cor_item": "Content 2.3 (\"Recognizing that cycloalkanes are not planar\")",
+   "sections": [
+    "2.9"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice Problem 2.60",
+   "gap": "One practice problem. No objective names it."
+  },
+  {
+   "cor_item": "Content 2.4 (\"IUPAC Nomenclature\": \"Unbranched hydrocarbons\", \"Suffixes: -ane, -ene, -yne\"; \"Cyclic hydrocarbons\", \"Suffixes: -ane, -ene\"; \"Mono-, di-, polysubstituted\"; \"Substituents\": \"Halogens\", \"Alkyl (unbranched)\")",
+   "sections": [
+    "2.2",
+    "2.5",
+    "2.8",
+    "2.9",
+    "3.1",
+    "3.6"
+   ],
+   "coverage": "full",
+   "assessed_where": "Try It on 2.5, 2.9, 3.1, 3.6; Practice Problems 2.2, 2.10, 2.14 to 2.36, 2.40, 2.41, 2.48, 2.49, 2.70, 2.75, 2.76, 2.80, 2.83, 3.1, 3.14 to 3.21, 3.66, 3.72, 3.75",
+   "gap": "Cycloalkene naming has no section page objective."
+  },
+  {
+   "cor_item": "Content 2.5 (\"Physical Properties\": \"Intermolecular forces\": \"Dispersion forces\", \"Dipole-dipole forces\", \"Hydrogen bonding\"; \"Ranking molecules by relative:\" \"Melting points\", \"Boiling points\", \"Solubility\")",
+   "sections": [
+    "1.8",
+    "2.6",
+    "3.3"
+   ],
+   "coverage": "full",
+   "assessed_where": "Try It on 1.8; Practice 3.3; Practice Problems 1.6, 1.7, 1.9, 1.10, 1.12, 1.36 to 1.51, 1.54, 1.56, 1.58, 1.59, 1.72, 1.73, 2.6, 2.61, 2.62, 2.66, 2.77, 3.58",
+   "gap": "No section page objective says \"rank\". Melting point ranking is practiced in 1.8 and Practice 3.3 only. Chapter 2 has none."
+  },
+  {
+   "cor_item": "Content 2.6 (\"Types of Reactions\": \"Addition\", \"Substitution\", \"Elimination\")",
+   "sections": [
+    "2.7",
+    "3.4",
+    "3.7",
+    "4.5"
+   ],
+   "coverage": "full",
+   "assessed_where": "Try It on 2.7; Practice Problems 2.58, 2.81, 3.68, 4.66",
+   "gap": "No section page objective names the three types."
+  },
+  {
+   "cor_item": "Content 2.7 (\"Reactions of Alkanes\": \"Combustion\", \"Halogenation\")",
+   "sections": [
+    "2.7"
+   ],
+   "coverage": "full",
+   "assessed_where": "Try It on 2.7; Practice Problems 2.7, 2.12, 2.50 to 2.56, 2.63, 2.67, 2.81",
+   "gap": "The 2.7 objective says only \"main chemical properties\"."
+  },
+  {
+   "cor_item": "Content 2.8 (\"Reactions of Alkenes\": \"Addition\": \"Hydrogenation\", \"Halogenation\", \"Hydrohalogenation and hydration\", \"Markovnikov’s Rule\")",
+   "sections": [
+    "3.4",
+    "4.4"
+   ],
+   "coverage": "full",
+   "assessed_where": "Try It on 3.4; Practice Problems 3.3, 3.4, 3.8, 3.10, 3.11, 3.33 to 3.43, 3.50, 3.51, 3.53, 3.56, 3.65, 3.75, 3.78, 4.40, 4.58",
+   "gap": "No section page objective names hydrohalogenation or Markovnikov’s rule."
+  },
+  {
+   "cor_item": "Content 2.8 (\"Reactions of Alkenes\": \"Combustion\")",
+   "sections": [
+    "3.4",
+    "3.6"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice Problems 3.48, 3.49",
+   "gap": "Taught in one sentence and one equation on 3.4 and one sentence on 3.6. No worked example. The alignment page row does not list it."
+  },
+  {
+   "cor_item": "Content 2.9 (\"Polymers\")",
+   "sections": [
+    "3.5"
+   ],
+   "coverage": "full",
+   "assessed_where": "Lecture Connection Example 1 on 3.5; Practice Problems 3.9, 3.47, 3.60, 3.62",
+   "gap": ""
+  },
+  {
+   "cor_item": "Content 3.1 (Aromatic Compounds: \"Structure of Benzene\")",
+   "sections": [
+    "3.7"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice 3.7; Practice Problems 3.7, 3.57, 3.64",
+   "gap": ""
+  },
+  {
+   "cor_item": "Content 3.2 (\"Nomenclature\": \"Naming polysubstituted benzenes\", \"Including ortho-, meta-, para- terminology for disubstituted\")",
+   "sections": [
+    "3.8",
+    "4.7"
+   ],
+   "coverage": "full",
+   "assessed_where": "Example and Exercise 3.8.2; Try It on 3.8; Practice Problems 3.6, 3.12, 3.22 to 3.25, 3.54, 3.59, 3.73, 4.22",
+   "gap": "No item asks for a structure from an aromatic name."
+  },
+  {
+   "cor_item": "Content 3.2 (\"Naming a benzene ring as a substituent\")",
+   "sections": [
+    "3.8"
+   ],
+   "coverage": "partial",
+   "assessed_where": "Try It on 3.8 (its description says it covers phenyl groups; the online set was not opened)",
+   "gap": "Taught with examples (2-phenylbutane) but no exercise on the page and no Practice Problem asks students to use phenyl."
+  },
+  {
+   "cor_item": "Content 3.3 (\"Physical Properties\": \"Use intermolecular forces to rank molecules by relative:\" \"Melting points\", \"Boiling points\", \"Solubility\")",
+   "sections": [
+    "3.3"
+   ],
+   "coverage": "full",
+   "assessed_where": "Lecture Connection Example 1 and Practice 3.3 a to d on 3.3; Practice Problem 3.58",
+   "gap": "It sits on a page titled \"Physical Properties of Alkenes\" whose objective names only alkenes. No Try It set. One Practice Problem."
+  },
+  {
+   "cor_item": "Content 3.4 (\"Overview of Polynuclear Aromatic Hydrocarbons\")",
+   "sections": [
+    "3.8"
+   ],
+   "coverage": "full",
+   "assessed_where": "Try It on 3.8; Practice Problem 3.63",
+   "gap": "No section page objective names it."
+  },
+  {
+   "cor_item": "Content 3.5 (\"Reactions of Benzene\": \"Overview of electrophilic aromatic substitution\": \"Halogenation\", \"Nitration\", \"Sulfonation\")",
+   "sections": [
+    "3.7"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice 3.7 a to c; Try It on 3.7; Practice Problems 3.7, 3.44 to 3.46, 3.55",
+   "gap": "No section page objective names the three reactions."
+  },
+  {
+   "cor_item": "Content 4.1 (Alcohols, Phenols, Thiols, and Ethers: \"Structure\": \"Classification of alcohols (primary, secondary, tertiary)\")",
+   "sections": [
+    "4.2"
+   ],
+   "coverage": "full",
+   "assessed_where": "Try It on 4.2; Practice Problems 4.2, 4.14 to 4.19, 4.56, 4.69",
+   "gap": ""
+  },
+  {
+   "cor_item": "Content 4.1 (\"Isomers\": \"Constitutional Isomers\": \"Skeletal\", \"Positional\", \"Functional\")",
+   "sections": [
+    "4.2",
+    "4.8",
+    "5.5"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice Problems 4.13, 4.45, 4.68",
+   "gap": "No practice item on 4.2, 4.8 or 5.5 themselves. Only the 5.5 objectives name it."
+  },
+  {
+   "cor_item": "Content 4.2 (\"Nomenclature\": \"IUPAC nomenclature\": \"Molecules may contain halogens or (unbranched) alkyl substituents\": \"Alcohols\", \"Phenols\", \"Ethers\", \"Thiols\")",
+   "sections": [
+    "4.2",
+    "4.6",
+    "4.7",
+    "4.8",
+    "4.9"
+   ],
+   "coverage": "full",
+   "assessed_where": "Try It on 4.2, 4.7, 4.8, 4.9; Practice Problems 4.1, 4.14 to 4.28, 4.47, 4.61",
+   "gap": "Phenol naming and thiol naming have no section page objective. The 4.8 objective says only \"simple ethers\"."
+  },
+  {
+   "cor_item": "Content 4.3 (\"Physical Properties\": \"Use intermolecular forces to rank molecules by relative:\" \"Melting points\", \"Boiling points\", \"Solubility\")",
+   "sections": [
+    "4.3",
+    "4.6",
+    "4.8",
+    "4.9"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice 4.3; Practice 4.6; Try It on 4.3; Practice Problems 4.3, 4.8, 4.42 to 4.44, 4.46, 4.53, 4.62",
+   "gap": "Melting points are practiced only in Practice 4.3 a and b. Objectives say \"Explain why\", not \"rank\"."
+  },
+  {
+   "cor_item": "Content 4.3 (\"Acidity\": \"Alcohol vs. phenol\")",
+   "sections": [
+    "4.7",
+    "4.10"
+   ],
+   "coverage": "full",
+   "assessed_where": "Examples 1 to 3 and Exercises 1 to 8 on 4.10; Practice 4.7 d; Practice Problems 4.7, 4.50, 4.51, 4.54",
+   "gap": "Deeper than the COR by design. No pKa values, as the conventions say."
+  },
+  {
+   "cor_item": "Content 4.4 (\"Reactions of Alcohols and Thiols\": \"Dehydration\", \"(Elimination) of alcohols\", \"Zaitsev’s Rule (Saytzeff’s Rule)\")",
+   "sections": [
+    "3.4",
+    "4.5"
+   ],
+   "coverage": "full",
+   "assessed_where": "Try It on 4.5; Practice Problems 3.13, 3.69, 3.74, 4.12, 4.35 to 4.39, 4.48, 4.52, 4.67",
+   "gap": "No section page objective names dehydration or Zaitsev’s rule."
+  },
+  {
+   "cor_item": "Content 4.4 (\"Reversibility (Le Chatelier’s Principle)\")",
+   "sections": [
+    "4.4"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice Problems 4.49, 4.66",
+   "gap": "Taught in the Lecture Connection of 4.4. No practice item on the page and no objective. Two Practice Problems touch it."
+  },
+  {
+   "cor_item": "Content 4.4 (\"Oxidation of alcohols and thiols\")",
+   "sections": [
+    "4.5",
+    "4.9",
+    "5.4"
+   ],
+   "coverage": "full",
+   "assessed_where": "Example and Exercise 4.5.1; Try It on 4.5 and 4.9; Practice Problems 4.4, 4.5, 4.9, 4.11, 4.29 to 4.34, 4.41, 4.59, 4.70",
+   "gap": ""
+  },
+  {
+   "cor_item": "Content 5.1 (Aldehydes and Ketones: \"Structures\": \"Carbonyl functional groups\")",
+   "sections": [
+    "5.1"
+   ],
+   "coverage": "full",
+   "assessed_where": "Example and Exercise 5.1.1; Try It on 5.1; Practice Problems 5.10, 5.64",
+   "gap": ""
+  },
+  {
+   "cor_item": "Content 5.2 (\"Nomenclature\": \"IUPAC nomenclature\": \"Molecules may have halogen, (unbranched) alkyl, hydroxy, or alkoxy substituents\": \"Aldehydes and ketones\")",
+   "sections": [
+    "5.1"
+   ],
+   "coverage": "full",
+   "assessed_where": "Examples and Exercises 5.1.2 and 5.1.3; Practice 5.1; Try It on 5.1; Practice Problems 5.1, 5.11, 5.14 to 5.26, 5.52, 5.61",
+   "gap": "Alkoxy substituents are practiced only in Practice 5.1 a and b. No Practice Problem stem uses one."
+  },
+  {
+   "cor_item": "Content 5.2 (\"Priority of functional groups for suffixes\")",
+   "sections": [
+    "5.1"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice 5.1 a to d; Practice Problems 5.23 to 5.25, 5.52",
+   "gap": "No section page objective names it. The table goes past the COR list (oxo-, amines, amides, esters)."
+  },
+  {
+   "cor_item": "Content 5.3 (\"Physical Properties\": \"Use intermolecular forces to rank molecules by relative:\" \"Melting points\", \"Boiling points\", \"Solubility\")",
+   "sections": [
+    "5.2"
+   ],
+   "coverage": "partial",
+   "assessed_where": "Lecture Connection Example on 5.2; Try It on 5.2; Practice Problems 5.8, 5.56, 5.58, 5.68",
+   "gap": "Boiling points and solubility are taught and tested. Melting points get one sentence on 5.2 and no practice anywhere in Chapter 5."
+  },
+  {
+   "cor_item": "Content 5.4 (\"Reactions\": \"Oxidation and reduction\": \"Tollen’s Reagent\", \"Benedict’s Reagent\")",
+   "sections": [
+    "5.2",
+    "5.4"
+   ],
+   "coverage": "full",
+   "assessed_where": "Try It on 5.4; Practice Problems 5.2, 5.3, 5.27 to 5.35, 5.55, 5.60, 5.63, 5.65 to 5.67, 5.73",
+   "gap": ""
+  },
+  {
+   "cor_item": "Content 5.4 (\"Addition of alcohol to aldehydes/ketones\": \"Hemiacetals\", \"Acetals\", \"Cyclic hemiacetals and acetals\")",
+   "sections": [
+    "5.3"
+   ],
+   "coverage": "full",
+   "assessed_where": "Exercise 1 and Try It on 5.3; Practice Problems 5.4, 5.12, 5.37 to 5.41, 5.57, 5.71, 5.72",
+   "gap": ""
+  },
+  {
+   "cor_item": "Content 5.4 (\"Hydrolysis of acetals and hemiacetals\")",
+   "sections": [
+    "5.3"
+   ],
+   "coverage": "full",
+   "assessed_where": "Lecture Connection Example and Try It on 5.3; Practice Problems 5.42, 5.53",
+   "gap": ""
+  },
+  {
+   "cor_item": "Content 6.1 (Chirality: \"Handedness\")",
+   "sections": [
+    "5.5"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice Problem 5.6; Hands-on Lab on 5.5",
+   "gap": "No 5.5 objective names it. One Practice Problem."
+  },
+  {
+   "cor_item": "Content 6.2 (\"Identifying and Counting Chiral Centers\")",
+   "sections": [
+    "5.5"
+   ],
+   "coverage": "full",
+   "assessed_where": "Try It and Hands-on Lab on 5.5; Practice Problems 5.5, 5.43 to 5.49, 5.54, 5.59",
+   "gap": ""
+  },
+  {
+   "cor_item": "Content 6.3 (\"Stereoisomers\": \"Enantiomers\", \"Diastereomers\")",
+   "sections": [
+    "5.5"
+   ],
+   "coverage": "full",
+   "assessed_where": "Try It and Hands-on Lab on 5.5; Practice Problems 5.9, 5.50, 5.69, 5.70",
+   "gap": ""
+  },
+  {
+   "cor_item": "Content 6.4 (\"Fischer Projections\": \"D- and L- notation\")",
+   "sections": [
+    "5.5"
+   ],
+   "coverage": "full",
+   "assessed_where": "Try It and Hands-on Lab on 5.5; Practice Problems 5.13, 5.51, 5.59, 5.69, 5.70",
+   "gap": ""
+  },
+  {
+   "cor_item": "Lab Content: Hydrocarbons (\"Observations of chemical and physical properties\": \"Can include solubility, odor, flammability, boiling and melting points\")",
+   "sections": [
+    "2.1",
+    "3.7"
+   ],
+   "coverage": "full",
+   "assessed_where": "In the Lab boxes on 2.1 and 3.7; Practice 2.1; Practice Problem 3.64",
+   "gap": "The hands-on work is in the lab manual (Experiment 3), which this review did not open. The book boxes describe it."
+  },
+  {
+   "cor_item": "Lab Content: Hydrocarbons (\"Connection with structures and nomenclature\")",
+   "sections": [
+    "2.4",
+    "3.7"
+   ],
+   "coverage": "full",
+   "assessed_where": "In the Lab box on 2.4 (Experiment 2); Practice Problem 3.64",
+   "gap": "Lab manual not opened."
+  },
+  {
+   "cor_item": "Lab Content: Hydrocarbons (\"Reactions\": \"Chemical tests distinguishing alkanes and alkenes\")",
+   "sections": [
+    "3.4",
+    "3.7"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice 3.7 d; Practice Problems 3.5, 3.57, 3.64",
+   "gap": "The bromine and permanganate tests are described on 3.7. 3.4 has one sentence and no In the Lab box."
+  },
+  {
+   "cor_item": "Lab Content: Alcohols and Phenols (\"Observations of physical properties\": \"Can include solubility, odor, boiling and melting points\")",
+   "sections": [
+    "4.3"
+   ],
+   "coverage": "full",
+   "assessed_where": "In the Lab box on 4.3; Practice Problem 4.54",
+   "gap": "Lab manual not opened."
+  },
+  {
+   "cor_item": "Lab Content: Alcohols and Phenols (\"Connection with structures and nomenclature\")",
+   "sections": [
+    "4.2",
+    "4.7"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice 4.7; Practice Problem 4.54",
+   "gap": "No In the Lab box makes this link in words. The naming pages serve it."
+  },
+  {
+   "cor_item": "Lab Content: Alcohols and Phenols (\"Reactions\": \"Chemical tests distinguishing alcohols and phenols\")",
+   "sections": [
+    "4.5",
+    "4.7",
+    "4.10"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice 4.7 d; Exercise 7 on 4.10; Practice Problem 4.54",
+   "gap": "The book teaches the NaOH test, but the boxes say Experiment 4 uses pH paper, ferric chloride and the Lucas test. All are described."
+  },
+  {
+   "cor_item": "Lab Content: Alcohols and Phenols (\"Identifying an alcohol unknown based on physical properties and chemical properties\")",
+   "sections": [
+    "4.10"
+   ],
+   "coverage": "full",
+   "assessed_where": "In the Lab box on 4.10; Practice Problem 4.54",
+   "gap": "Lab manual not opened."
+  },
+  {
+   "cor_item": "Lab Content: Aldehydes and Ketones (\"Observations of physical properties\": \"Can include solubility, odor, boiling and melting points\")",
+   "sections": [
+    "5.2"
+   ],
+   "coverage": "full",
+   "assessed_where": "In the Lab box on 5.2",
+   "gap": "Lab manual not opened."
+  },
+  {
+   "cor_item": "Lab Content: Aldehydes and Ketones (\"Connection with structures and nomenclature\")",
+   "sections": [
+    "5.1",
+    "5.4"
+   ],
+   "coverage": "full",
+   "assessed_where": "In the Lab box on 5.4 (models of propanal and acetone); Practice Problem 5.55",
+   "gap": "Lab manual not opened."
+  },
+  {
+   "cor_item": "Lab Content: Aldehydes and Ketones (\"Reactions\": \"Chemical tests distinguishing aldehydes and ketones\")",
+   "sections": [
+    "5.4"
+   ],
+   "coverage": "full",
+   "assessed_where": "Figure 5.4.4 practice set; Practice Problems 5.2, 5.7, 5.27 to 5.30, 5.36, 5.55, 5.65, 5.66",
+   "gap": ""
+  },
+  {
+   "cor_item": "Lab Content: Aldehydes and Ketones (\"Identifying an aldehyde or ketone unknown based on physical properties and chemical properties\")",
+   "sections": [
+    "5.4"
+   ],
+   "coverage": "full",
+   "assessed_where": "In the Lab box on 5.4; Practice Problem 5.55",
+   "gap": "Lab manual not opened."
+  },
+  {
+   "cor_item": "Objective 1 (\"Perform structural formula-to-name conversions for the organic and biochemical compounds.\")",
+   "sections": [
+    "2.2",
+    "2.5",
+    "2.8",
+    "2.9",
+    "3.1",
+    "3.6",
+    "3.8",
+    "4.2",
+    "4.7",
+    "4.8",
+    "4.9",
+    "5.1"
+   ],
+   "coverage": "full",
+   "assessed_where": "Naming sets in Practice Problems 2.14 to 2.36, 3.14 to 3.25, 4.14 to 4.28, 5.14 to 5.26; Try It sets on the naming pages",
+   "gap": "Chapters 1 to 5 carry the organic naming for hydrocarbons, aromatics, alcohols, phenols, ethers, thiols, aldehydes and ketones. Acids, esters, amines, amides and biochemical compounds are not in these chapters."
+  },
+  {
+   "cor_item": "Objective 2 (\"Describe physical properties of organic compounds.\")",
+   "sections": [
+    "1.8",
+    "2.1",
+    "2.6",
+    "3.3",
+    "4.3",
+    "4.6",
+    "4.8",
+    "4.10",
+    "5.2"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice Problems 1.36 to 1.59, 2.61, 2.62, 2.66, 2.77, 3.58, 4.42 to 4.46, 4.53, 5.56, 5.58",
+   "gap": "Covered for every family in these chapters. Later families are not in these chapters."
+  },
+  {
+   "cor_item": "Objective 3 (\"Predict products of representative chemical reactions.\")",
+   "sections": [
+    "2.7",
+    "3.4",
+    "3.5",
+    "3.7",
+    "4.4",
+    "4.5",
+    "4.9",
+    "5.3",
+    "5.4"
+   ],
+   "coverage": "full",
+   "assessed_where": "Practice Problems 2.50 to 2.56, 3.33 to 3.51, 4.29 to 4.41, 5.27 to 5.42",
+   "gap": "Covered for hydrocarbons, alcohols, thiols, aldehydes and ketones. Reactions of acids, esters, amines and amides are not in these chapters."
+  },
+  {
+   "cor_item": "Objective 4 (\"Describe the major organic functional groups and identify the major categories of biological chemical compounds.\")",
+   "sections": [
+    "1.6",
+    "4.1",
+    "5.1"
+   ],
+   "coverage": "partial",
+   "assessed_where": "Practice Problems 1.53, 1.57, 1.62, 1.63, 1.68, 1.69, 1.76, 4.10, 4.60, 5.64",
+   "gap": "The functional group half is covered. The categories of biological compounds are not in these chapters."
+  },
+  {
+   "cor_item": "Objective 5 (\"Organize and illustrate the function and processes that enzyme and coenzymes perform in each the major metabolic pathways.\")",
+   "sections": [],
+   "coverage": "none",
+   "assessed_where": "",
+   "gap": "Not in these chapters. Only previews appear: alcohol dehydrogenase in 4.5 and NAD+ and NADH in 5.4."
+  },
+  {
+   "cor_item": "Objective 6 (\"Compare and contrast the processes of DNA replication and transcription, RNA translation, and common types of mutation.\")",
+   "sections": [],
+   "coverage": "none",
+   "assessed_where": "",
+   "gap": "Not in these chapters."
+  },
+  {
+   "cor_item": "SLO 1 (\"Draw and name structures for common mono-functional organic molecules and differentiate functional groups when they appear in organic molecules.\")",
+   "sections": [
+    "1.6",
+    "1.7",
+    "2.4",
+    "2.5",
+    "3.1",
+    "3.8",
+    "4.1",
+    "4.2",
+    "4.8",
+    "4.9",
+    "5.1"
+   ],
+   "coverage": "full",
+   "assessed_where": "Naming and drawing sets in the Practice Problems of Chapters 2 to 5; Practice Problems 1.53 to 1.76 (groups), 4.60, 4.61",
+   "gap": "Drawing from names is practiced for most families. It is missing for aromatic compounds (3.8)."
+  },
+  {
+   "cor_item": "SLO 2 (\"Employ the concept of organic functional groups to predict both chemical and physical properties of an organic molecule.\")",
+   "sections": [
+    "1.8",
+    "2.6",
+    "2.7",
+    "3.3",
+    "3.4",
+    "3.7",
+    "4.3",
+    "4.5",
+    "4.10",
+    "5.2",
+    "5.3",
+    "5.4"
+   ],
+   "coverage": "full",
+   "assessed_where": "Property and reaction sets in the Practice Problems of Chapters 1 to 5",
+   "gap": ""
+  },
+  {
+   "cor_item": "SLO 3 (\"Recognize functional groups in structures of biological molecules and classify biological molecules based on structure.\")",
+   "sections": [
+    "1.6",
+    "4.7",
+    "5.3"
+   ],
+   "coverage": "partial",
+   "assessed_where": "Practice Problems 1.57, 1.62, 3.59, 3.71",
+   "gap": "Only previews in these chapters (drugs, eugenol, glucose rings). The classifying of biological molecules is not in these chapters."
+  },
+  {
+   "cor_item": "SLO 4 (\"Employ the concept of organic functional groups to predict both chemical and physical properties of biological molecules.\")",
+   "sections": [],
+   "coverage": "none",
+   "assessed_where": "",
+   "gap": "Not in these chapters, apart from previews in clinical boxes."
+  },
+  {
+   "cor_item": "SLO 5 (\"Collect, record, organize and analyze experimental data and recognize the limitations of measurements.\")",
+   "sections": [
+    "3.7",
+    "4.10",
+    "5.4"
+   ],
+   "coverage": "partial",
+   "assessed_where": "Practice Problems 3.58, 4.53, 4.54, 5.55, 5.58 (reading data tables and test results)",
+   "gap": "The book asks students to read data and test results. Collecting and recording data and the limits of measurement belong to the lab manual, which this review did not open. The 5.4 box notes a false positive in the Tollens’ test."
+  }
+ ],
+ "alignment_page_errors": [
+  {
+   "row": "Lab table, Experiment 3 – Hydrocarbons: sections 2.1, 3.4, 3.7",
+   "problem": "The table caption says it lists sections whose \"In the Lab\" boxes point to the experiment. Section 3.4 has no In the Lab box.",
+   "evidence": "Page 597081 (3.4) has one sentence: \"the disappearance of bromine color is a qualitative test for an alkene (Experiment 3 – Hydrocarbons; In the Lab, Section 3.7)\". The boxes are on 2.1 and 3.7 only."
+  },
+  {
+   "row": "Outline unit 2, item 2.8: \"Reactions of alkenes: hydrogenation, halogenation, hydrohalogenation, hydration (Markovnikov’s rule)\" -> 3.4",
+   "problem": "The row leaves out \"Combustion\", which the COR lists under Reactions of Alkenes. The book does cover it, so this is a gap in the row, not in the book.",
+   "evidence": "COR: \"Reactions of Alkenes / Addition / ... / Combustion\". Section 3.4: \"Alkenes and alkynes also undergo combustion, just like alkanes\". Section 3.6 repeats it. Practice Problems 3.48 and 3.49 test it."
+  },
+  {
+   "row": "Course objectives table, objectives 1, 4, 5 and 6",
+   "problem": "The objectives are reworded, not quoted. The meaning is the same, but a reviewer who compares the page with the COR will see different words.",
+   "evidence": "COR objective 1: \"Perform structural formula-to-name conversions for the organic and biochemical compounds.\" Page: \"...for organic and biochemical compounds.\" COR objective 4 ends \"biological chemical compounds\"; the page says \"biological compounds\". Objectives 5 and 6 are also smoothed."
+  },
+  {
+   "row": "Outline item numbers (1.1, 1.2, 2.1 and so on) in every lecture table",
+   "problem": "The COR prints no item numbers. The numbers are the page’s own. The page also folds the COR sub-heading \"Introduction to Organic Chemistry\" into unit 1. This is not an error, but the page should say the numbers were added.",
+   "evidence": "COR_CHEM3B_12851_SP2027.txt lists \"Organic Compounds / Introduction to Organic Chemistry / Representations of organic compounds ...\" with no numbers."
+  },
+  {
+   "row": "Outline unit 2, item 2.3 -> 2.3, 2.9, 3.2",
+   "problem": "Section 1.7 also teaches rotation about single bonds and conformations but is not listed. Small omission.",
+   "evidence": "Page 597060 (1.7) has a box on drawing different conformations and Figure 1.7.2."
+  },
+  {
+   "row": "Outline unit 4, item 4.3 -> 4.3, 4.10",
+   "problem": "Sections 4.6, 4.8 and 4.9 also teach physical properties, and 4.7 also teaches phenol acidity. Small omission.",
+   "evidence": "Practice 4.6 ranks boiling points. The 4.8 Lecture Connection compares ether, alkane and alcohol. The 4.7 Lecture Connection has \"Phenols are weak acids; alcohols are not\"."
+  },
+  {
+   "row": "Outline unit 5, item 5.4 -> 5.3, 5.4",
+   "problem": "Section 5.2 also teaches oxidation of aldehydes and the Tollens’ test but is not listed. Small omission.",
+   "evidence": "Page 597103 (5.2), heading \"Oxidation of Aldehydes and Ketones\"."
+  }
+ ],
+ "findings": [
+  {
+   "page": "597062, 597074, 597086, 597100, 597107 and every section page in Chapters 1 to 4",
+   "section": "Chapters 1 to 5",
+   "severity": "Moderate",
+   "issue": "Each chapter has two sets of objectives that do not agree. The section pages in Chapters 1 to 4 keep objectives inherited from the source books. The Chapter Guides list the course skills. Most COR skills are taught in the Lecture Connection and tested in the Practice Problems, but no section page objective names them.",
+   "evidence": "COR skills with no section page objective: classifying carbons (2.4), saturated and unsaturated (2.2), skeletal and positional isomers (2.3), reaction types (2.7), Markovnikov’s rule and hydrohalogenation (3.4), benzene substitution reactions (3.7), phenyl and polynuclear aromatics (3.8), functional group isomers (4.2), Le Chatelier reversibility (4.4), dehydration and Zaitsev’s rule (4.5), naming phenols (4.7), naming thiols (4.9), priority of functional groups (5.1). The Chapter Guides 2.10, 3.9, 4.11 and 5.6 do name most of them. Sections 4.10, 5.3, 5.4 and 5.5 already have course-written objectives and match well.",
+   "fix": "Replace or extend each section page objective box with the matching Chapter Guide objectives, so that every tested skill has an objective on the page that teaches it. Suggested wording is given page by page in the findings below.",
+   "author_call": true
+  },
+  {
+   "page": "597054",
+   "section": "1.1",
+   "severity": "Moderate",
+   "issue": "A tested skill has no objective: reading a charge on C, N or O from its bonds and lone pairs.",
+   "evidence": "Lecture Connection \"When an atom breaks the pattern\" and Example 1 teach it. Practice Problems 1.2, 1.21 to 1.23 and 1.55 test it. The two objectives cover only bond formation and the octet rule.",
+   "fix": "Add: \"Recognize when C, N or O carries a positive or negative charge from its bonds and lone pairs.\" (This is the Chapter Guide wording.)",
+   "author_call": true
+  },
+  {
+   "page": "597055",
+   "section": "1.2",
+   "severity": "Minor",
+   "issue": "Objectives 2 and 3 (formulas and names of simple covalent compounds) are CHEM 3A review, are not COR items, and are not tested in the chapter Practice Problems.",
+   "evidence": "Examples and Exercises 1.2.2 and 1.2.3 are the only practice. The Professor Tip calls the prefix names CHEM 3A review. No stem in 1.10 asks for a binary covalent name or formula.",
+   "fix": "Decision to confirm: keep them as review, or mark the two objectives \"(CHEM 3A review)\" so students know they are not exam targets.",
+   "author_call": true
+  },
+  {
+   "page": "597056",
+   "section": "1.3",
+   "severity": "Moderate",
+   "issue": "Two tested skills have no objective: formal charge, and finding the error in a Lewis structure.",
+   "evidence": "The box \"Formal charge in one line\" teaches formal charge and Practice Problems 1.21 to 1.23 test it. Lecture Connection Example 1 and Practice Problem 1.70 ask students to find an error.",
+   "fix": "Add: \"Find the formal charge on an atom in a Lewis structure.\" and \"Check a Lewis structure and correct an error.\"",
+   "author_call": true
+  },
+  {
+   "page": "597057",
+   "section": "1.4",
+   "severity": "Moderate",
+   "issue": "Objective 1 names bond length, which is taught but never practiced. Objective 2 says to use electronegativity values, but the Professor Tip says exams will not ask for that.",
+   "evidence": "Tables 1.4.1 and 1.4.2 give bond lengths. No exercise or Practice Problem uses them. Professor Tip: \"You will not be asked to look up electronegativity values on an exam; you will be asked to recognize these bonds.\" Practice Problems 1.34 and 1.67 ask for recognition only.",
+   "fix": "Rewrite the objectives as: \"Recognize which bonds in organic molecules are polar (C–O, C–N, O–H, N–H, C–halogen) and which are not (C–C, C–H).\" and \"Rank bonds by polarity.\" Drop bond length from the objective or add one practice item.",
+   "author_call": true
+  },
+  {
+   "page": "597058",
+   "section": "1.5",
+   "severity": "Moderate",
+   "issue": "Bond angles are a COR item and are tested, but the objective says only \"general shape\". The objective on ionic and molecular compounds has no practice on the page.",
+   "evidence": "COR: \"Bond angles\". The page table gives ideal angles. Practice Problems 1.4, 1.25 and 1.26 ask for angles. Table 1.5.2 compares ionic and molecular compounds; the only practice is Practice Problems 1.65 and 1.66.",
+   "fix": "Change objective 2 to: \"Predict the shape and ideal bond angle around an atom with two, three or four electron groups.\" Add one check question under Table 1.5.2.",
+   "author_call": true
+  },
+  {
+   "page": "597059",
+   "section": "1.6",
+   "severity": "Moderate",
+   "issue": "The objective lists five families, but the page teaches and the problems test the whole functional group table.",
+   "evidence": "Objective: \"Identify organic molecules as alkanes, alkenes, alkynes, alcohols, or carboxylic acids.\" The Lecture Connection table has 14 rows plus phenol, and the Professor Tip says to learn every row. Practice Problems 1.53, 1.57, 1.62, 1.63, 1.68, 1.69 and 1.76 use aldehydes, ketones, esters, amines, amides, ethers, thiols and phenols.",
+   "fix": "Change objective 2 to: \"Name the common functional groups and find them in the structure of a drug or biological molecule.\" (Chapter Guide wording.) Add a Try It set or link the flashcards as on 4.1.",
+   "author_call": true
+  },
+  {
+   "page": "597060",
+   "section": "1.7",
+   "severity": "Moderate",
+   "issue": "Objective 1 does not use the COR names for the structures the page teaches. Objective 2 cannot be measured. A COR item taught here (rotation and conformations) has no objective.",
+   "evidence": "COR: \"Condensed structural formulae\", \"Expanded structural formulae\", \"Line structures\". Objective 1 says \"molecular, Lewis, condensed, and structural formulae\". Objective 2 starts \"Understand the mixed versions\". The box on conformations and Figure 1.7.2 teach rotation about single bonds.",
+   "fix": "Rewrite as: \"Translate a molecule among its Lewis structure, expanded structural formula, condensed structural formula and line (skeletal) structure.\" and \"Recognize that rotation about single bonds gives different drawings of the same molecule.\"",
+   "author_call": true
+  },
+  {
+   "page": "597061",
+   "section": "1.8",
+   "severity": "Moderate",
+   "issue": "The most tested skills on this page have no objective: ranking boiling and melting points by intermolecular forces and predicting water solubility. The objective \"Define phase.\" is never practiced.",
+   "evidence": "COR: \"Ranking molecules by relative: Melting points, Boiling points, Solubility\". Examples 1.8.1 to 1.8.3 and the Lecture Connection teach ranking. About 17 Practice Problems test it (1.7, 1.12, 1.44 to 1.51, 1.54, 1.56, 1.58, 1.59, 1.73). No exercise or Practice Problem asks for a definition of phase.",
+   "fix": "Replace \"Define phase.\" with: \"Use intermolecular forces to rank compounds by boiling point and melting point.\" and \"Predict whether a compound dissolves in water.\" Keep objective 2.",
+   "author_call": true
+  },
+  {
+   "page": "597065",
+   "section": "2.1",
+   "severity": "Minor",
+   "issue": "The objective says \"organic and inorganic compounds\" but the Lecture Connection tells students to compare molecular and ionic compounds.",
+   "evidence": "Objective: \"To recognize the composition and properties typical of organic and inorganic compounds.\" Practice 2.1 and the Lecture Connection use molecular and ionic.",
+   "fix": "Suggested: \"Compare the composition and properties of organic (molecular) compounds and ionic compounds.\"",
+   "author_call": true
+  },
+  {
+   "page": "597066",
+   "section": "2.2",
+   "severity": "Moderate",
+   "issue": "The on-page practice does not practice the objective, and a COR item taught here has no objective.",
+   "evidence": "Objective: name straight-chain alkanes and write their formulas. Practice 2.2 instead tests the general formula CnH2n+2 and saturation. COR item \"Saturated and Unsaturated Hydrocarbons\" is taught in the Lecture Connection and tested in Practice Problems 2.65 and 2.74.",
+   "fix": "Add: \"Tell a saturated hydrocarbon from an unsaturated one from its formula or structure.\" Add two naming items to Practice 2.2 (Practice Problems 2.10 and 2.26 already do this at chapter level).",
+   "author_call": true
+  },
+  {
+   "page": "597067",
+   "section": "2.3",
+   "severity": "Moderate",
+   "issue": "Three tested skills have no objective, two of them COR items. The objective opens with \"To learn\", which cannot be measured.",
+   "evidence": "COR: \"Constitutional (structural) isomers: Skeletal, Positional\" and \"Recognizing single bonds can rotate to produce different conformations of the same molecule\". The Lecture Connection teaches both and Example 1 draws all isomers of C6H14. Practice Problems 2.13, 2.42 to 2.45, 2.64 and 2.71 test them.",
+   "fix": "Rewrite as: \"Tell constitutional isomers from the same molecule drawn two ways.\" \"Tell skeletal isomers from positional isomers, and isomers from conformations.\" \"Draw every constitutional isomer of a small formula.\" (Chapter Guide wording.)",
+   "author_call": true
+  },
+  {
+   "page": "597068",
+   "section": "2.4",
+   "severity": "Moderate",
+   "issue": "A whole COR item, classifying carbons, is taught and tested here with no objective on any section page.",
+   "evidence": "COR: \"Classification of Carbons (primary, secondary, tertiary, quaternary)\". Lecture Connection Examples 1 and 2, Practice 2.4 c and the Try It \"Read and classify carbons\" teach it. Practice Problems 2.4, 2.46, 2.47, 2.57 and 2.68 test it. The two objectives cover only condensed and line-angle formulas.",
+   "fix": "Add: \"Classify each carbon in a structure as primary (1°), secondary (2°), tertiary (3°) or quaternary (4°).\"",
+   "author_call": true
+  },
+  {
+   "page": "597070",
+   "section": "2.6",
+   "severity": "Minor",
+   "issue": "The objective does not say \"rank\", and melting point ranking is not practiced in Chapter 2.",
+   "evidence": "COR: \"Ranking molecules by relative: Melting points, Boiling points, Solubility\". Lecture Connection Example 1 ranks boiling points. No item on 2.6 or in 2.11 ranks melting points. The page has no Try It set.",
+   "fix": "Suggested: \"Rank alkanes and haloalkanes by boiling point using intermolecular forces, and describe their solubility and density.\" Add one melting point item or leave melting points to 1.8 and 3.3.",
+   "author_call": true
+  },
+  {
+   "page": "597071",
+   "section": "2.7",
+   "severity": "Moderate",
+   "issue": "The objective is too general. Three tested skills, covering two COR items, have no objective.",
+   "evidence": "Objective: \"To identify the main chemical properties of alkanes.\" COR: \"Types of Reactions: Addition, Substitution, Elimination\" and \"Reactions of Alkanes: Combustion, Halogenation\". Lecture Connection Examples 1 to 3 teach them. Practice Problems 2.12, 2.50 to 2.56, 2.58, 2.63 and 2.81 test them.",
+   "fix": "Rewrite as: \"Classify a reaction as addition, substitution or elimination.\" \"Write a balanced equation for the complete combustion of a hydrocarbon.\" \"Predict the products of halogenating an alkane.\"",
+   "author_call": true
+  },
+  {
+   "page": "597073",
+   "section": "2.9",
+   "severity": "Moderate",
+   "issue": "A COR item taught here has no objective: rings are not flat. Ring cis and trans is also taught without one.",
+   "evidence": "COR: \"Recognizing that cycloalkanes are not planar\" and \"Cycloalkanes (optional)\". The heading \"Most rings are not flat\" and Figure 2.9.3 teach it. Practice Problem 2.60 tests it. The objective covers only naming.",
+   "fix": "Add: \"Recognize that rings of four or more carbons are not flat.\" If ring cis and trans stays, add \"Recognize cis and trans isomers of a disubstituted ring.\"",
+   "author_call": true
+  },
+  {
+   "page": "597073",
+   "section": "2.9",
+   "severity": "Minor",
+   "issue": "CONVENTIONS.md says \"no conformers\", but Sections 1.7, 2.3 and 2.9 teach conformations and show the chair form. The pages agree with the COR. The convention wording does not.",
+   "evidence": "CONVENTIONS.md: \"No curved-arrow mechanisms, no R/S, no E/Z, no Henderson–Hasselbalch, no conformers\". COR: \"Recognizing single bonds can rotate to produce different conformations of the same molecule\" and \"Recognizing that cycloalkanes are not planar\".",
+   "fix": "Decision to confirm: reword the convention, for example \"no conformer analysis (no Newman projections, no axial or equatorial positions)\".",
+   "author_call": true
+  },
+  {
+   "page": "597078",
+   "section": "3.1",
+   "severity": "Moderate",
+   "issue": "Three tested skills have no objective on this page: the general formulas of unsaturated hydrocarbons, naming cycloalkenes, and naming alkynes.",
+   "evidence": "COR: \"Saturated and Unsaturated Hydrocarbons\" and \"Cyclic hydrocarbons: Suffixes: -ane, -ene\". The Lecture Connection \"Naming alkenes, lecture style\" covers cycloalkenes, alkynes and dienes, and the Try It is \"Naming alkenes and alkynes\". Practice Problems 3.1, 3.17 to 3.19, 3.21, 3.67 and 3.72 test them.",
+   "fix": "Rewrite as: \"Name and draw alkenes, cycloalkenes and alkynes.\" and \"Use the general formula to tell an alkane, an alkene or cycloalkane, and an alkyne apart.\"",
+   "author_call": true
+  },
+  {
+   "page": "597079",
+   "section": "3.2",
+   "severity": "Minor",
+   "issue": "The Hands-on Lab on this page teaches E and Z names. CONVENTIONS.md says no E/Z and the COR stops at cis-trans.",
+   "evidence": "Lab text: \"This lesson goes one step past this section: it names each alkene E or Z\". CONVENTIONS.md: \"no R/S, no E/Z\". COR: \"Cis-trans isomers: Alkenes, Cycloalkanes (optional)\".",
+   "fix": "Decision to confirm: keep the lab as labeled enrichment (add \"not on exams\"), or switch the lab to a cis and trans only lesson.",
+   "author_call": true
+  },
+  {
+   "page": "597079",
+   "section": "3.2",
+   "severity": "Minor",
+   "issue": "An answer label is wrong in Exercise 3.2.1.",
+   "evidence": "The answers read a, b, c, a, e. The fourth line repeats \"a. No: C1 carries two H atoms.\" where the answer to part d belongs.",
+   "fix": "Relabel the fourth answer \"d.\" and check that its text fits structure d.",
+   "author_call": false
+  },
+  {
+   "page": "597080",
+   "section": "3.3",
+   "severity": "Moderate",
+   "issue": "The page carries the whole COR item on physical properties of aromatic compounds, and ranks alkynes too, but its title and objective name only alkenes.",
+   "evidence": "COR, Aromatic Compounds: \"Physical Properties: Use intermolecular forces to rank molecules by relative: Melting points, Boiling points, Solubility\". Lecture Connection \"Same rules as alkanes\" and Practice 3.3 (toluene, benzene, naphthalene, 1-pentene) teach and test it. The alignment page sends readers here for aromatic properties.",
+   "fix": "Rewrite as: \"Rank alkenes, alkynes and aromatic compounds by boiling point, melting point and water solubility using intermolecular forces.\" Consider adding a Try It set.",
+   "author_call": true
+  },
+  {
+   "page": "597081",
+   "section": "3.4",
+   "severity": "Moderate",
+   "issue": "The objective names three additions. The page also teaches and tests hydrohalogenation, Markovnikov’s rule, elimination with Zaitsev’s rule and combustion, none of which has an objective.",
+   "evidence": "Objective: \"To write equations for the addition reactions of alkenes with hydrogen, halogens, and water\". COR: \"Hydrohalogenation and hydration\", \"Markovnikov’s Rule\", \"Combustion\". Professor Tip: \"You must predict the major product of H–X and H–OH addition to an unsymmetrical alkene\". More than 20 Practice Problems test these (3.3, 3.8, 3.13, 3.36 to 3.38, 3.42, 3.43, 3.48, 3.49, 3.51, 3.53, 3.56, 3.65, 3.68 to 3.70, 3.74, 3.75, 3.78).",
+   "fix": "Rewrite as: \"Predict the products of hydrogenation, halogenation, hydrohalogenation and hydration of an alkene, using Markovnikov’s rule.\" \"Recognize elimination as the reverse of addition and use Zaitsev’s rule to pick the major alkene.\" \"Write a balanced combustion equation for an alkene or alkyne.\" Add one worked combustion example.",
+   "author_call": true
+  },
+  {
+   "page": "597083",
+   "section": "3.6",
+   "severity": "Minor",
+   "issue": "Objective 1 asks for the physical properties of alkynes, but this page gives them one sentence. They are taught on 3.3.",
+   "evidence": "Section text: \"Alkynes are similar to alkenes in both physical and chemical properties.\" Practice 3.6 and the Try It test naming, shape and addition only.",
+   "fix": "Suggested: \"Predict the products of adding H2 or a halogen to an alkyne.\" and add \"(physical properties: see Section 3.3)\".",
+   "author_call": true
+  },
+  {
+   "page": "597084",
+   "section": "3.7",
+   "severity": "Moderate",
+   "issue": "A whole COR item, the three substitution reactions of benzene, is taught and tested here with no objective. The lab tests are also taught without one.",
+   "evidence": "COR: \"Reactions of Benzene: Overview of electrophilic aromatic substitution: Halogenation, Nitration, Sulfonation\". The table \"Substitution reactions of benzene\", Practice 3.7 a to c and the Try It teach it. Practice Problems 3.44 to 3.46 and 3.55 test it. The objective only asks students to describe how benzene differs from alkenes.",
+   "fix": "Add: \"Predict the products of halogenation, nitration and sulfonation of benzene and give the reagent for each.\" and \"Use the bromine and permanganate tests to tell an alkane, an alkene and an aromatic compound apart.\"",
+   "author_call": true
+  },
+  {
+   "page": "597085",
+   "section": "3.8",
+   "severity": "Moderate",
+   "issue": "Objective 3 (write formulas from names) is not practiced anywhere. Two COR items taught here have no objective: phenyl as a substituent and polynuclear aromatic hydrocarbons.",
+   "evidence": "No exercise on the page and no stem in 3.10 asks for an aromatic structure from a name. COR: \"Naming a benzene ring as a substituent\" and \"Overview of Polynuclear Aromatic Hydrocarbons\". The Lecture Connection teaches both. Phenyl has no exercise on the page and no Practice Problem. Practice Problem 3.63 covers the polynuclear compounds.",
+   "fix": "Add a draw-from-name exercise (for example 3-bromotoluene, p-dichlorobenzene, 2-phenylpentane). Add: \"Name a benzene ring as a phenyl substituent.\" and \"Recognize polynuclear aromatic hydrocarbons.\"",
+   "author_call": true
+  },
+  {
+   "page": "597085",
+   "section": "3.8",
+   "severity": "Minor",
+   "issue": "Answer numbering looks wrong in Example 3.8.1 and Exercise 3.8.1.",
+   "evidence": "In the review text the solution to Example 3.8.1 is numbered 1, 2, 3, 2 and the answer to Exercise 3.8.1 is numbered 1, 1, 3. The questions are numbered 1 to 4 and 1 to 3.",
+   "fix": "Check the live page and renumber the answers to match the questions.",
+   "author_call": false
+  },
+  {
+   "page": "597090",
+   "section": "4.1",
+   "severity": "Minor",
+   "issue": "The objective asks for a description. The page practices a different skill, sorting a molecule into alcohol, phenol, ether or thiol.",
+   "evidence": "Objective: \"To describe functional groups and explain why they are useful in the study of organic chemistry.\" Lecture Connection \"Sorting a molecule into the right family\" and the Hands-on Lab \"Spot the group\" test sorting.",
+   "fix": "Suggested: \"Sort a molecule into alcohol, phenol, ether or thiol and give the name ending for each family.\"",
+   "author_call": true
+  },
+  {
+   "page": "597091",
+   "section": "4.2",
+   "severity": "Moderate",
+   "issue": "A COR item taught here has no objective and no practice on the page: sorting constitutional isomers as skeletal, positional or functional. Drawing from a name is also tested without an objective.",
+   "evidence": "COR: \"Isomers: Constitutional Isomers: Skeletal, Positional, Functional\". Lecture Connection \"Keep an eye out for isomers\" and Figure 4.2.4 teach it. The Try It covers names and classes only. Practice Problems 4.13, 4.45 and 4.68 test it. Example 4.2.2 and Exercise 4.2.2 ask for structures from names.",
+   "fix": "Change objective 3 to \"Name alcohols and draw them from their names.\" Add: \"Classify two isomers as positional, skeletal or functional group isomers.\" Add two isomer items to the page.",
+   "author_call": true
+  },
+  {
+   "page": "597092",
+   "section": "4.3",
+   "severity": "Moderate",
+   "issue": "The COR and the practice ask students to rank. The objectives ask them only to explain.",
+   "evidence": "COR: \"Use intermolecular forces to rank molecules by relative: Melting points, Boiling points, Solubility\". Practice 4.3 c, the Try It and Practice Problems 4.42 and 4.53 are ranking tasks. Both objectives start \"Explain why\".",
+   "fix": "Add: \"Rank alkanes, ethers, thiols and alcohols of similar size by boiling point, melting point and water solubility.\"",
+   "author_call": true
+  },
+  {
+   "page": "597093",
+   "section": "4.4",
+   "severity": "Moderate",
+   "issue": "The COR item on reversibility is taught only here, has no objective and has no practice on the page.",
+   "evidence": "COR: \"Reversibility (Le Chatelier’s Principle)\". Lecture Connection \"Hydration and dehydration are reversible\" teaches it. The Professor Tip says exams ask students \"to recognize hydration and dehydration as a reversible pair\". The page examples cover Markovnikov’s rule and alcohol labels. Only Practice Problems 4.49 and 4.66 test reversibility.",
+   "fix": "Rewrite as: \"Predict the alcohol formed by hydrating an alkene, using Markovnikov’s rule.\" and \"Use Le Chatelier’s principle to say which conditions favor hydration and which favor dehydration.\" Add one practice item on conditions.",
+   "author_call": true
+  },
+  {
+   "page": "597094",
+   "section": "4.5",
+   "severity": "Moderate",
+   "issue": "The objectives cover oxidation only. Dehydration and Zaitsev’s rule, two COR items, are taught at length and heavily tested with no objective.",
+   "evidence": "COR: \"Dehydration\", \"(Elimination) of alcohols\", \"Zaitsev’s Rule (Saytzeff’s Rule)\". Two Lecture Connection examples and a Professor Tip (\"apply Zaitsev’s rule when two alkenes are possible\") teach them. Practice Problems 4.12, 4.35 to 4.39, 4.48, 4.52 and 4.67 test them. Objective 1 is only \"Give two major types of reactions of alcohols.\"",
+   "fix": "Rewrite as: \"Predict the alkene formed when an alcohol is dehydrated, using Zaitsev’s rule.\" \"Predict the oxidation product of a primary, secondary or tertiary alcohol.\" \"Write a balanced equation for the combustion of an alcohol.\"",
+   "author_call": true
+  },
+  {
+   "page": "597095",
+   "section": "4.6",
+   "severity": "Moderate",
+   "issue": "The practice tests ranking and naming, which the objective does not name.",
+   "evidence": "Objective: \"To describe the structure and uses of some common polyhydric alcohols.\" Practice 4.6 a and b rank boiling point and solubility by the number of OH groups. Practice Problems 4.20, 4.21 and 4.43 name diols and compare boiling points.",
+   "fix": "Suggested: \"Name simple diols and triols and explain how extra OH groups change boiling point and solubility.\"",
+   "author_call": true
+  },
+  {
+   "page": "597096",
+   "section": "4.7",
+   "severity": "Moderate",
+   "issue": "Naming phenols is a COR item and is what the page practices, but the objective does not name it. Phenol acidity and the ferric chloride test are also tested without an objective.",
+   "evidence": "COR: \"Nomenclature ... Phenols\" and \"Acidity: Alcohol vs. phenol\". Lecture Connection: \"Two things about phenols are tested: how to name them ... and the fact that they are weak acids\". Practice 4.7 a to d, the Try It and Practice Problems 4.22 and 4.54 test them. Objective: \"To describe the structure and uses of some phenols.\"",
+   "fix": "Rewrite as: \"Name substituted phenols.\" \"Tell a phenol from an alcohol by structure, by acidity and by the ferric chloride test.\"",
+   "author_call": true
+  },
+  {
+   "page": "597097",
+   "section": "4.8",
+   "severity": "Moderate",
+   "issue": "IUPAC alkoxy names and functional group isomers are taught and tested, but the objectives say only \"Name simple ethers\". Objective 3 on uses is not practiced.",
+   "evidence": "COR: \"IUPAC nomenclature ... Ethers\" and \"Constitutional Isomers: ... Functional\". Lecture Connection \"Naming ethers two ways\" and \"Functional group isomers\" teach them. Practice Problems 4.13, 4.45, 4.47, 4.61 and 4.68 test them.",
+   "fix": "Change objective 2 to: \"Give the common name and the IUPAC (alkoxy) name of an ether and draw it from either name.\" Add: \"Recognize an alcohol and an ether with the same formula as functional group isomers.\"",
+   "author_call": true
+  },
+  {
+   "page": "597098",
+   "section": "4.9",
+   "severity": "Moderate",
+   "issue": "Naming thiols is a COR item and is taught and tested here with no objective.",
+   "evidence": "COR: \"Nomenclature ... Thiols\". Lecture Connection \"Naming thiols\" and its Example teach it. The Try It and Practice Problems 4.26 to 4.28 and 4.61 test it.",
+   "fix": "Add: \"Name thiols and draw them from their names.\"",
+   "author_call": true
+  },
+  {
+   "page": "597098",
+   "section": "4.9",
+   "severity": "Minor",
+   "issue": "The second objective is a statement, not an objective.",
+   "evidence": "Text: \"The mild oxidation of thiols gives disulfides.\"",
+   "fix": "Suggested: \"Predict the disulfide formed when a thiol is oxidized, and the thiols formed when a disulfide is reduced.\"",
+   "author_call": true
+  },
+  {
+   "page": "597099",
+   "section": "4.10",
+   "severity": "Minor",
+   "issue": "The page uses a term that Chapter 3 does not teach, and it is the only reaction page in the chapter without a Try It set.",
+   "evidence": "Text: \"the ring’s delocalized π electron system (Chapter 3)\". Sections 3.7 and 3.8 speak of delocalized or shared electrons and never use the symbol π.",
+   "fix": "Change to \"the ring’s shared (delocalized) electrons (Section 3.7)\". Consider a short Try It set on ranking acidity.",
+   "author_call": true
+  },
+  {
+   "page": "597042",
+   "section": "4 (chapter landing page)",
+   "severity": "Minor",
+   "issue": "Three section summaries on the chapter landing page do not match the pages.",
+   "evidence": "4.10 summary: \"the pKa scale\". The page has no pKa, and the conventions say no pKa. 4.1 summary: \"particularly those with oxygen and nitrogen\". The page covers oxygen and sulfur. 4.9 summary describes paramedic training of \"2-4 years\"; the page has only a three-sentence career box.",
+   "fix": "Rewrite the three summaries from the current pages. For 4.10: \"Why alcohols are neutral and phenols and thiols are weak acids, how to rank them, and how NaOH tells a phenol from an alcohol.\"",
+   "author_call": true
+  },
+  {
+   "page": "597102",
+   "section": "5.1",
+   "severity": "Moderate",
+   "issue": "A COR item, priority of functional groups, is taught and tested here with no objective. Drawing from a name is also tested without one.",
+   "evidence": "COR: \"Priority of functional groups for suffixes\" and \"Molecules may have halogen, (unbranched) alkyl, hydroxy, or alkoxy substituents\". Lecture Connection \"Naming molecules with more than one functional group\", its table and Practice 5.1 teach it. Practice Problems 5.23 to 5.25 and 5.52 test it.",
+   "fix": "Add: \"Choose the suffix for a molecule with two functional groups and name the other group as a prefix (hydroxy, alkoxy, halo).\" Change objective 3 to \"Name aldehydes and ketones by the IUPAC system and draw them from their names.\"",
+   "author_call": true
+  },
+  {
+   "page": "597102",
+   "section": "5.1",
+   "severity": "Minor",
+   "issue": "The priority table and the oxo- prefix go past the COR list for this unit.",
+   "evidence": "COR for aldehydes and ketones: \"halogen, (unbranched) alkyl, hydroxy, or alkoxy substituents\". The COR adds \"oxo\" only for carboxylic acids. The 5.1 table lists acids, esters, amides and amines, and Practice Problem 5.25 needs 3-oxobutanal.",
+   "fix": "Decision to confirm: keep as a look-ahead, or mark the rows above aldehyde and the oxo- prefix as \"used in Chapters 6 and 7\".",
+   "author_call": true
+  },
+  {
+   "page": "597103",
+   "section": "5.2",
+   "severity": "Moderate",
+   "issue": "Objective 3 is only partly taught on this page and not practiced here. Ranking, which the COR asks for, has no objective. Melting points are not practiced.",
+   "evidence": "Objective 3: \"Name the typical reactions that take place with aldehydes and ketones.\" The page teaches only oxidation and the Tollens’ test; reduction and alcohol addition are on 5.3 and 5.4. COR: \"Use intermolecular forces to rank molecules by relative: Melting points, Boiling points, Solubility\". The Lecture Connection Example and Practice Problems 5.56 and 5.58 rank boiling points and solubility. No item in Chapter 5 ranks melting points.",
+   "fix": "Replace objective 3 with: \"Rank alkanes, ethers, aldehydes or ketones, and alcohols of similar size by boiling point, melting point and water solubility.\" Move the reactions objective to 5.4. Add one melting point item.",
+   "author_call": true
+  },
+  {
+   "page": "597105",
+   "section": "5.4",
+   "severity": "Minor",
+   "issue": "Objective 4 bundles three topics. Two of them (NAD+ and NADH, and the thiol and disulfide pair) have no practice on this page. The iodoform test is taught and tested without an objective.",
+   "evidence": "Objective 4: \"Describe the Tollens’ and Benedict’s tests, the role of NAD+/NADH in the body, and the thiol/disulfide pair in proteins.\" The practice set in Figure 5.4.4 covers Tollens’ only. The In the Lab box teaches the iodoform test and Practice Problems 5.7, 5.36 and 5.55 test it.",
+   "fix": "Split into: \"Predict the result of a Tollens’ or Benedict’s test.\" and \"Recognize NAD+ and NADH as the body’s oxidizing and reducing agents.\" Consider adding \"Predict the result of an iodoform test\" if it stays in the Practice Problems.",
+   "author_call": true
+  },
+  {
+   "page": "597106",
+   "section": "5.5",
+   "severity": "Moderate",
+   "issue": "Objectives 1 and 2 (sorting isomers) are taught but have no practice on this page or in the Chapter 5 Practice Problems. The COR item \"Handedness\" is taught and tested without an objective.",
+   "evidence": "The Try It and the Hands-on Lab cover chiral carbons, enantiomers, diastereomers and D or L only. No stem in 5.7 asks about constitutional isomers. COR: \"Handedness\". Lecture Connection: \"decide whether an object or molecule is chiral\" is the first of its four skills. Practice Problem 5.6 tests it.",
+   "fix": "Add two isomer sorting items to the page or to 5.7 (for example propanal and propanone, cis and trans 2-butene, D- and L-glyceraldehyde). Add: \"Decide whether an object or a molecule is chiral.\"",
+   "author_call": true
+  },
+  {
+   "page": "597043",
+   "section": "5 (chapter landing page)",
+   "severity": "Moderate",
+   "issue": "Two section summaries on the chapter landing page describe content the pages do not teach, and one has the chemistry backward.",
+   "evidence": "5.3 summary: \"Nucleophilic addition reaction mechanisms under base-promoted and acid-catalyzed conditions are described and applied to cyanohydrin, hydrates, hemiacetals, and acetals formation.\" Section 5.3 has no mechanism, no cyanohydrins and no hydrates, and the conventions say no mechanisms. 5.4 summary: \"reduction of alkenes, carbonyl compounds, thiols, and oxidation of alcohols, aldehydes, and disulfide\". The page teaches oxidation of thiols and reduction of disulfides.",
+   "fix": "Rewrite both. 5.3: \"How one alcohol adds to an aldehyde or ketone to give a hemiacetal and a second gives an acetal, how rings form, and how hydrolysis reverses it.\" 5.4: \"Oxidation and reduction of organic molecules: hydrogenation, [H] and [O] for carbonyls and alcohols, the Tollens’ and Benedict’s tests, and the thiol and disulfide pair.\"",
+   "author_call": false
+  },
+  {
+   "page": "597039",
+   "section": "1 (chapter landing page)",
+   "severity": "Minor",
+   "issue": "The 1.6 summary on the chapter landing page mentions content that is not on the page.",
+   "evidence": "Summary: \"it addresses the role of forensic chemists, who analyze materials and testify in court\". The word \"forensic\" does not appear in Section 1.6.",
+   "fix": "Remove that sentence from the summary.",
+   "author_call": false
+  },
+  {
+   "page": "597100, 597107",
+   "section": "4.11 and 5.6",
+   "severity": "Minor",
+   "issue": "The Chapter Guide objective lists for Chapters 4 and 5 leave out COR skills that the chapters teach.",
+   "evidence": "4.11 has four objectives and none names acidity of alcohols and phenols, Zaitsev’s rule, reversibility or functional group isomers. 5.6 has five and none names hydrolysis of acetals, cyclic hemiacetals or priority of functional groups. The guide bodies do have headings for these topics.",
+   "fix": "Add to 4.11: \"Rank alcohols, phenols and thiols by acidity and predict which react with NaOH.\" and \"Use Le Chatelier’s principle for hydration and dehydration.\" Add to 5.6: \"Predict the products of hydrolyzing an acetal.\" and \"Choose the suffix by functional group priority.\"",
+   "author_call": true
+  },
+  {
+   "page": "597054, 597056, 597065 to 597073, 597078, 597080 to 597082, 597084, 597090, 597093, 597095, 597096",
+   "section": "Chapters 1 to 4",
+   "severity": "Minor",
+   "issue": "Objective wording is uneven. Many inherited objectives start with \"To\", and three cannot be measured.",
+   "evidence": "Examples: \"To describe how a covalent bond forms.\" (1.1), \"To identify the main chemical properties of alkanes.\" (2.7). Not measurable: \"Understand the mixed versions of and slight variations in drawing the formulae\" (1.7), \"To learn how alkane molecules can have branched chains\" (2.3), \"The mild oxidation of thiols gives disulfides.\" (4.9). The course-written objectives on 4.10, 5.3, 5.4 and 5.5 start with a verb.",
+   "fix": "Start every objective with a measurable verb (name, draw, classify, rank, predict) and drop the leading \"To\".",
+   "author_call": true
+  },
+  {
+   "page": "597070, 597075, 597085, 597093, 597103, 597108",
+   "section": "2.6, 2.11, 3.8, 4.4, 5.2, 5.7",
+   "severity": "Minor",
+   "issue": "A few COR sub-items are taught but have little or no practice in the text.",
+   "evidence": "Melting point ranking: none in Chapter 2 or Chapter 5 (it is practiced in 1.8, Practice 3.3 and Practice 4.3). \"Naming a benzene ring as a substituent\": no exercise on 3.8 and no Practice Problem. \"Reversibility (Le Chatelier’s Principle)\": no item on 4.4, two Practice Problems (4.49, 4.66). Combustion of alkenes: no worked example, two Practice Problems (3.48, 3.49). \"Recognizing that cycloalkanes are not planar\": one Practice Problem (2.60).",
+   "fix": "Add one or two items for each: a melting point ranking in 5.7, a phenyl naming item in 3.10, and a conditions question on 4.4.",
+   "author_call": true
+  }
+ ],
+ "not_reviewed": [
+  "Chapter Guide pages 1.9, 2.10, 3.9, 4.11, 5.6: only the objective lists and the summary headings were read, not the worked examples and exercises.",
+  "Practice Problems pages 1.10, 2.11, 3.10, 4.12, 5.7: every question stem was read to map skills. The answers and the Cumulative Review sets were not checked.",
+  "Practice Games pages 1.11, 2.12, 3.11, 4.13, 5.8: not read.",
+  "Chapter landing pages for ch01 to ch05: only the section summaries and the Chapter 5 route box were read.",
+  "Online Try It sets, Hands-on Labs, videos and audio: not opened. They are counted as practice from the description printed on the page.",
+  "The companion lab manual and the Virtual Lab Hub: not opened. Lab rows rest on the In the Lab boxes in the book.",
+  "work/learning_objectives.json lists no objectives for pages 597099 (4.10) and 597104 (5.3). Both pages do have objective boxes. Objectives in this file were taken from the page text."
+ ]
+}

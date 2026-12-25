@@ -1,0 +1,452 @@
+[
+ {
+  "page": "597047",
+  "section": "9",
+  "kind": "credit",
+  "text": "Chapter photo 'Olive oil, tomatoes and basil' by congerdesign (Pixabay)",
+  "source_given": "via Wikimedia Commons https://commons.wikimedia.org/wiki/File:Olive-oil-1412361_1920.jpg, CC0 1.0",
+  "status": "credit complete",
+  "note": "Author, title, source link and license all given."
+ },
+ {
+  "page": "597047",
+  "section": "9",
+  "kind": "credit",
+  "text": "Rosa illustration (rosa-09.jpg)",
+  "source_given": "Illustration created with ChatGPT (OpenAI); released under CC0",
+  "status": "credit complete",
+  "note": "AI-generated image; the caption says so. Whether AI images may be dedicated to CC0 is a librarian/policy question for the whole book, not this page."
+ },
+ {
+  "page": "597047",
+  "section": "9",
+  "kind": "credit",
+  "text": "Embedded video 'Inside the Cell Membrane' (Amoeba Sisters, YouTube)",
+  "source_given": "'Video by the Amoeba Sisters on YouTube, embedded here. It is not covered by this book's Creative Commons license.' https://www.youtube.com/watch?v=qBCVVszQQNs",
+  "status": "credit complete",
+  "note": "Embed only, correctly excluded from the CC license. Length (9:09) and captions not verified by me."
+ },
+ {
+  "page": "597047",
+  "section": "9",
+  "kind": "claim",
+  "text": "High triglycerides and low HDL are common in type 2 diabetes",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (diabetic dyslipidemia); inside a fictional patient story with a 'not medical advice' line."
+ },
+ {
+  "page": "597047",
+  "section": "9",
+  "kind": "claim",
+  "text": "Atorvastatin lowers the liver's production of cholesterol",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (HMG-CoA reductase inhibitor)."
+ },
+ {
+  "page": "597047",
+  "section": "9",
+  "kind": "claim",
+  "text": "Eat fish such as salmon or sardines twice a week for omega-3 fatty acids",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Matches American Heart Association advice (two servings of fish a week); a source could be added on the Chapter Guide page where Rosa's questions are answered."
+ },
+ {
+  "page": "597144",
+  "section": "9.1",
+  "kind": "credit",
+  "text": "Page text adapted from 17.1 Fatty Acids, The Basics of GOB Chemistry (Ball, Hill, Scott)",
+  "source_given": "CC BY-NC-SA 3.0, link to LibreTexts source; page licensed CC BY-NC-SA 4.0; author's original material CC BY 4.0",
+  "status": "credit complete",
+  "note": "Source, authors, link and license given; the 3.0 to 4.0 step is allowed by the ShareAlike terms."
+ },
+ {
+  "page": "597144",
+  "section": "9.1",
+  "kind": "credit",
+  "text": "Captioned figure: cis and trans fatty acid (Figure_1.png)",
+  "source_given": "Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0",
+  "status": "credit complete",
+  "note": "No link in the caption itself; the link is in the page attribution line."
+ },
+ {
+  "page": "597144",
+  "section": "9.1",
+  "kind": "credit",
+  "text": "Captioned Figure 9.1.1: ball-and-stick and space-filling palmitic acid (Figure_3.jpg)",
+  "source_given": "Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597144",
+  "section": "9.1",
+  "kind": "credit",
+  "text": "Uncaptioned figure: myricyl cerotate (Figure_4.jpg, from Ball et al.)",
+  "source_given": "covered by the page attribution line only",
+  "status": "credit complete",
+  "note": "No caption, so no per-figure credit is required by the book's rule; it is a third-party image covered by the 'Adapted from' statement."
+ },
+ {
+  "page": "597144",
+  "section": "9.1",
+  "kind": "claim",
+  "text": "More than 70 fatty acids have been identified in nature",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "From the source text; true as a lower bound (hundreds are known)."
+ },
+ {
+  "page": "597144",
+  "section": "9.1",
+  "kind": "claim",
+  "text": "Melting points in Table 9.1.1 and the second table (lauric 44, myristic 54, palmitic 63, palmitoleic 0.5, stearic 69, oleic 13, linoleic -5, linolenic -11, arachidonic -49, EPA -54, DHA -44 °C)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "All agree with standard reference values (CRC Handbook / PubChem) within the 1-3 degree spread the page's tip mentions. A one-line source under the second table would help."
+ },
+ {
+  "page": "597144",
+  "section": "9.1",
+  "kind": "claim",
+  "text": "Adults need about 12-17 g linoleic acid and 1.1-1.6 g alpha-linolenic acid a day",
+  "source_given": "Penn State Extension, Omega Fatty Acids, https://extension.psu.edu/omega-fatty-acids, citing the Institute of Medicine Adequate Intakes",
+  "status": "sourced",
+  "note": "Values match the IOM (2005) Adequate Intakes for adults 19-50 (17/12 g and 1.6/1.1 g). A secondary source; the primary is the National Academies DRI report. Link not opened by me."
+ },
+ {
+  "page": "597144",
+  "section": "9.1",
+  "kind": "claim",
+  "text": "Prostaglandins were first found in semen and thought to come from the prostate gland",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct history (von Euler, 1930s)."
+ },
+ {
+  "page": "597144",
+  "section": "9.1",
+  "kind": "claim",
+  "text": "Derivatives of PGE2 are used in the United States to induce labor",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "The drug is PGE2 itself (dinoprostone); see finding."
+ },
+ {
+  "page": "597144",
+  "section": "9.1",
+  "kind": "claim",
+  "text": "Other prostaglandins used to lower or raise blood pressure, inhibit stomach secretions, relieve nasal congestion, relieve asthma, prevent blood clots",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "From the 2011 source text; broadly true of prostaglandin analogs (misoprostol, epoprostenol, alprostadil) but 'relieve nasal congestion' and 'relieve asthma' are not current clinical uses. Low priority; consider trimming to the well-known uses."
+ },
+ {
+  "page": "597144",
+  "section": "9.1",
+  "kind": "claim",
+  "text": "PGD2 plays a part in allergic diseases such as asthma (figure label)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (mast-cell mediator)."
+ },
+ {
+  "page": "597144",
+  "section": "9.1",
+  "kind": "claim",
+  "text": "Elaidic acid melts at about 45 °C",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (43-45 °C)."
+ },
+ {
+  "page": "597144",
+  "section": "9.1",
+  "kind": "claim",
+  "text": "Human enzymes can add double bonds only within the first nine carbons from the COOH end",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct at this level (no desaturase beyond the delta-9 position)."
+ },
+ {
+  "page": "597144",
+  "section": "9.1",
+  "kind": "claim",
+  "text": "Beeswax main ester joins palmitic acid to a 30-carbon alcohol; carnauba wax is largely myricyl cerotate",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard textbook statements; formulas check (C16 + C30; C26 + C30)."
+ },
+ {
+  "page": "597144",
+  "section": "9.1",
+  "kind": "claim",
+  "text": "Dental baseplate, bite-registration and orthodontic relief waxes are paraffin blended with beeswax and soften near mouth temperature",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "No source; 'soften near mouth temperature' is loose (see finding)."
+ },
+ {
+  "page": "597144",
+  "section": "9.1",
+  "kind": "claim",
+  "text": "Lanolin is the base of many lip balms, nipple creams and hand creams",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Reasonable common knowledge."
+ },
+ {
+  "page": "597144",
+  "section": "9.1",
+  "kind": "claim",
+  "text": "Newer asthma drugs that block leukotrienes treat the cause rather than only the symptoms",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Overstated; see finding."
+ },
+ {
+  "page": "597144",
+  "section": "9.1",
+  "kind": "claim",
+  "text": "Corticosteroids suppress arachidonic acid release and so lower all three eicosanoid families; this is the chemical reason inhaled corticosteroids control asthma",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Oversimplified; see finding."
+ },
+ {
+  "page": "597144",
+  "section": "9.1",
+  "kind": "claim",
+  "text": "Long-term NSAID use can cause gastric ulcers; NSAIDs are taken with food",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct and standard patient advice."
+ },
+ {
+  "page": "597144",
+  "section": "9.1",
+  "kind": "claim",
+  "text": "Low-dose aspirin keeps thromboxane low for the platelet's 7-10 day life",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (irreversible COX-1 acetylation; platelets have no nucleus)."
+ },
+ {
+  "page": "597145",
+  "section": "9.2",
+  "kind": "credit",
+  "text": "Page text adapted from 17.2 Fats and Oils, The Basics of GOB Chemistry (Ball, Hill, Scott)",
+  "source_given": "CC BY-NC-SA 3.0 with link; page CC BY-NC-SA 4.0; author's original material CC BY 4.0",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597145",
+  "section": "9.2",
+  "kind": "credit",
+  "text": "Uncaptioned source figures (triglyceride formation, tristearin, mixed triglyceride, diacetyl, soap making, hydrogenation, oxidized unit, malonaldehyde)",
+  "source_given": "covered by the page attribution line only",
+  "status": "credit complete",
+  "note": "All are from the Ball et al. source and carry no caption."
+ },
+ {
+  "page": "597145",
+  "section": "9.2",
+  "kind": "credit",
+  "text": "Four embedded videos by the author (YouTube, ItsDrDan channel)",
+  "source_given": "'Video by Daniel Kwasniewski on the ItsDrDan YouTube channel.'",
+  "status": "credit complete",
+  "note": "License of the videos themselves is not stated on the page; captions said to be available via the CC button, not verified by me."
+ },
+ {
+  "page": "597145",
+  "section": "9.2",
+  "kind": "claim",
+  "text": "Table 9.2.1 fatty acid composition of butter, tallow, lard and six oils",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Values are from the Ball et al. table and are typical (rows sum to 85-100%). The Lecture Connection figures 'lard about 40% saturated, olive oil about 16%' agree with the table (42 and 16)."
+ },
+ {
+  "page": "597145",
+  "section": "9.2",
+  "kind": "claim",
+  "text": "High consumption of saturated fats and of cholesterol increases heart disease risk",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Dietary cholesterol part is dated; see finding."
+ },
+ {
+  "page": "597145",
+  "section": "9.2",
+  "kind": "claim",
+  "text": "Industrial fat splitting at 700 lb/in2 (about 50 atm, 5,000 kPa) and 200 °C",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Unit conversions are right (700 psi = 47.6 atm = 4,830 kPa). From the source text."
+ },
+ {
+  "page": "597145",
+  "section": "9.2",
+  "kind": "claim",
+  "text": "Phoenicians (600 BCE) and Romans made soap from animal fat and wood ash; wide production began in the 1700s",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "From the source text; commonly repeated history."
+ },
+ {
+  "page": "597145",
+  "section": "9.2",
+  "kind": "claim",
+  "text": "In 2015 the FDA ruled partially hydrogenated oils no longer GRAS; phased out of U.S. foods by 2018-2021",
+  "source_given": "U.S. FDA, Final Determination Regarding Partially Hydrogenated Oils, https://www.fda.gov/food/food-additives-petitions/final-determination-regarding-partially-hydrogenated-oils-removing-trans-fat",
+  "status": "sourced",
+  "note": "Dates are right (compliance June 2018, extensions to January 2020 and 2021). Current and correct."
+ },
+ {
+  "page": "597145",
+  "section": "9.2",
+  "kind": "claim",
+  "text": "Current advice: replace saturated and trans fats with unsaturated oils, and keep saturated fat at or below 10% of calories",
+  "source_given": "USDA and HHS, Dietary Guidelines for Americans, 2025-2030, https://www.realfood.gov/documents/DGA.pdf",
+  "status": "doubtful",
+  "note": "I read the PDF. It supports only the 10% limit; it does not say to replace saturated or trans fats with unsaturated oils (it lists butter and beef tallow as cooking options). Source misattributed; see Major finding."
+ },
+ {
+  "page": "597145",
+  "section": "9.2",
+  "kind": "claim",
+  "text": "U.S. grew about 73% of the world's almonds in 2024/25; more than 7,600 California almond farmers, nearly 90% family farms; Fresno County about 21% of the state crop",
+  "source_given": "Almond Board of California, Almond Almanac 2025, pp. 24 and 29, https://www.almonds.org/sites/default/files/2025-12/Digital-Almanac-2025.pdf",
+  "status": "sourced",
+  "note": "Not verified: the PDF is over the 10 MB fetch limit. Almond Board flyers usually say 'about 80%'; the 73% figure should be re-checked against p. 24."
+ },
+ {
+  "page": "597145",
+  "section": "9.2",
+  "kind": "claim",
+  "text": "In 2024 almonds were again Fresno County's highest-value crop, about $1.46 billion",
+  "source_given": "Fresno County Department of Agriculture, 2024 Annual Crop & Livestock Report, pp. 2-3 (link on page)",
+  "status": "doubtful",
+  "note": "PDF too large to open. News reports of the same report give $1.45 billion and say almonds returned to first place after grapes led in 2023 (https://gvwire.com/2025/11/04/fresno-is-nations-top-ag-county-at-9-billion-but-what-does-future-hold/). See finding."
+ },
+ {
+  "page": "597145",
+  "section": "9.2",
+  "kind": "claim",
+  "text": "Tulare County sold about $2.8 billion of milk in 2022, more than any other U.S. county",
+  "source_given": "USDA NASS, 2022 Census of Agriculture County Profile: Tulare County, https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/County_Profiles/California/cp06107.pdf",
+  "status": "sourced",
+  "note": "Verified in the PDF: 'Milk from cows 2,814,167' ($1,000), rank 1 in the U.S."
+ },
+ {
+  "page": "597145",
+  "section": "9.2",
+  "kind": "claim",
+  "text": "Almond oil: oleic 58-71%, linoleic 16-30%, palmitic 6-7.5%",
+  "source_given": "Zhu, Wilkinson and Wirthensohn, Options Mediterraneennes A 119, 2016 (AGRIS link on page)",
+  "status": "sourced",
+  "note": "Not opened; values are in the usual range for almond oil."
+ },
+ {
+  "page": "597145",
+  "section": "9.2",
+  "kind": "claim",
+  "text": "One ounce of almonds: 14 g fat, 9 g monounsaturated, 3.5 g polyunsaturated, 1 g saturated",
+  "source_given": "Almond Board of California, Tree Nut Nutrient Comparison (USDA FoodData Central data), 2021 (link on page)",
+  "status": "sourced",
+  "note": "Not opened; matches USDA values for almonds."
+ },
+ {
+  "page": "597145",
+  "section": "9.2",
+  "kind": "claim",
+  "text": "In milk fat palmitic acid is the most abundant fatty acid, oleic second",
+  "source_given": "Loften et al., J. Dairy Sci. 97:4661-4674, 2014, https://doi.org/10.3168/jds.2014-7919",
+  "status": "sourced",
+  "note": "Consistent with the dairy literature, but it disagrees with Table 9.2.1 on the same page (butter: oleic 29, palmitic 27). See finding."
+ },
+ {
+  "page": "597145",
+  "section": "9.2",
+  "kind": "claim",
+  "text": "A tablespoon of butter has about 7 g saturated fat; the 2025-2030 Guidelines keep the 10% limit; replacing butter with plant oils lowers LDL and cardiovascular risk",
+  "source_given": "Harvard T.H. Chan School of Public Health, The Nutrition Source, 2026 (link on page)",
+  "status": "sourced",
+  "note": "Verified by opening the article: 'a single tablespoon of butter (7 grams)'; 'retain the longstanding upper limit of 10%'; 'plant oils have been shown to lower LDL cholesterol and cardiovascular risk... compared with animal fats such as butter'."
+ },
+ {
+  "page": "597145",
+  "section": "9.2",
+  "kind": "claim",
+  "text": "Coconut oil is almost all saturated yet melts near 24 °C",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (about 90% saturated, melting point 24-25 °C)."
+ },
+ {
+  "page": "597145",
+  "section": "9.2",
+  "kind": "claim",
+  "text": "Olestra: sucrose with six to eight fatty acid esters, not hydrolyzed by lipase, no calories, carries fat-soluble vitamins out of the body",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct chemistry. Olestra snacks have largely left the U.S. market, so 'is' could become 'was sold as' at the author's choice."
+ },
+ {
+  "page": "597145",
+  "section": "9.2",
+  "kind": "claim",
+  "text": "Diets high in saturated or trans fats raise the LDL-to-HDL ratio; trans fats act like saturated fats",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Trans fats also lower HDL; see finding."
+ },
+ {
+  "page": "597145",
+  "section": "9.2",
+  "kind": "claim",
+  "text": "Pancreatic lipase releases two fatty acids and leaves a monoacylglycerol",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (2-monoacylglycerol)."
+ },
+ {
+  "page": "597145",
+  "section": "9.2",
+  "kind": "claim",
+  "text": "Fish oil and flaxseed oil go rancid in weeks, olive oil in months; hexanal is the stale-oil smell; butyric acid is the spoiled-butter odor",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Reasonable and consistent with food chemistry; time spans are rough and depend on storage."
+ },
+ {
+  "page": "597145",
+  "section": "9.2",
+  "kind": "claim",
+  "text": "Saturated fats stimulate cholesterol synthesis",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Main mechanism is lower LDL receptor activity; see finding."
+ },
+ {
+  "page": "597145",
+  "section": "9.2",
+  "kind": "claim",
+  "text": "Omega-3 fatty acids are associated with heart health; prescription omega-3 lowers triglycerides",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct and suitably hedged (icosapent ethyl and omega-3 acid ethyl esters are approved to lower triglycerides)."
+ },
+ {
+  "page": "597145",
+  "section": "9.2",
+  "kind": "claim",
+  "text": "Antioxidants are added at 0.001%-0.01%",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "From the source text; in the right range (FDA limit for BHA/BHT is 0.02% of fat content)."
+ }
+]

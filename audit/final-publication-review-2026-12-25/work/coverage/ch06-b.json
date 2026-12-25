@@ -1,0 +1,19 @@
+{
+ "packet": "ch06-b",
+ "pages_reviewed": [
+  "597113",
+  "597114",
+  "597115"
+ ],
+ "images_viewed": 40,
+ "images_total": 40,
+ "assessment_items": 32,
+ "not_reviewed": [
+  "The three 'Listen to this section' audio players (not played).",
+  "The YouTube video in 6.7 (not watched; captions not confirmed).",
+  "The Try It: Esterification widget in 6.7 was not run in a browser; its generator code was read instead. The 13 bank questions in Try It: Esters (6.5) were checked from the bank JSON text, not in the rendered widget.",
+  "Outside links and the two lab simulations were not opened (link checking is a separate task)."
+ ],
+ "limits": "The review text files for 6.5 and 6.6 left out the Learning Objectives boxes; I read them from the raw HTML and compared the rest of each raw page with its review text (nothing else was missing). The 40 image markers are 36 different files (four are repeats in the solution and print answer key); every file was opened. Source PDFs for the Valley Connection numbers (Fresno County crop report, CDFA review, USDA raisin exhibit, the three journal articles) were not opened, so those figures are recorded as sourced but not re-verified. Physical constants were checked against standard values from memory, plus PubChem for the one value the page cites. Lab details were checked against the lab manual source files on this computer.",
+ "summary": "All structures, names, formulas, worked examples and answer keys in 6.5, 6.6 and 6.7 are correct; every figure matches its text and alt text, and no alt text gives away an answer. 27 findings: 1 Major, 4 Moderate, 22 Minor.\nMajor: the 6.6 Professor Tip says an ester always boils lower than 'the acid it came from'; that is false for several esters in the page's own table (pentyl acetate 148 °C vs acetic acid 118 °C). It should say an acid of about the same molar mass.\nModerate: 6.6 says a same-size acid would 'stay in the liquid' (contradicts 6.1 and 6.3, where small acids are strong-smelling); 6.7 defines dehydration as a kind of condensation (contradicts 4.5, where dehydration is alcohol to alkene); 6.7 has no worked example or exercise on the page, only the online widget; the 6.5 dental box has unsourced clinical statements worded as absolutes.\nMinor: heading levels in 6.5 (h3 then h5); 'text is reproduced unchanged' in the 6.5 adaptation note is not accurate; '1-methylethyl' is used in a problem but taught nowhere; 6.6 says students make all the table's esters in lab (they make three); color keys given only in alt text; small wording, table and objective fixes.\nCredits and licenses for adapted text and the one captioned third-party figure are complete."
+}

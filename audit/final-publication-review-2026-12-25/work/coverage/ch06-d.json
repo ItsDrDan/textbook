@@ -1,0 +1,15 @@
+{
+ "packet": "ch06-d",
+ "pages_reviewed": [
+  "597119"
+ ],
+ "images_viewed": 31,
+ "images_total": 31,
+ "assessment_items": 16,
+ "not_reviewed": [
+  "The questions inside the embedded 'Try It: Carboxylic acids and esters' set (practice.html?t=acids_esters&n=12): they are drawn at random from the question bank, which the bank packets review.",
+  "The two videos named in the Video Lessons list were not watched; only their titles, lengths and section links were checked against Sections 6.7 and 6.8."
+ ],
+ "limits": "Reviewed from the saved review text, the raw HTML and the rendered PNG of each figure; the live page, the print layout and the iframe were not opened. Captions on the videos and the LibreTexts page license tag could not be confirmed from the saved files. Sections 6.1 to 6.10 and the chapter opener were read in full as text to cross-check the guide; their own figures were not opened (other packets). No web search was needed.",
+ "summary": "The Chapter 6 guide is in good shape: every worked example (5), case question (4) and exercise (5) was solved independently and every keyed answer is correct; all reactions balance (checked with RDKit) and all 31 images show correct structures that match their text.\nNo Critical or Major findings. 7 Moderate, 16 Minor.\nModerate: (1, 2) Summary 2 and the last Common Mistake both say an ester boils lower than an aldehyde/ketone because it has no O–H; aldehydes and ketones have no O–H either, so the reason given is false.\n(3) Example 4's Check says '3 + 5 is the lowest set of locants'; numbering from the other end would give 2 and 4, so the reason is wrong (the name itself is right).\n(4) 'Reactions at a Glance' claims to list every reaction students must write but omits ionization in water (a stated learning objective), the NaHCO3 reaction (Example 5) and oxidation to the acid.\n(5) The concept map hangs 'Phosphate esters' off the acyl group ('with phosphate'); phosphate esters contain no acyl group (Section 6.9).\n(6, 7) Both copies of the neutralization drawing have thin alt text that omits NaOH, Na+ and H2O.\nMinor items: one-way arrow for esterification in Example 2, vinegar smell attributed to salicylate, aspirin/salicylate ionization wording, 'acetyl-CoA' spelling, small wording and credit-line points, color-only 'purple boxes' instruction, bare-number link text.\nCross-check against Sections 6.1–6.10: summary statements, the 16 key terms, section links, video titles and lengths, the boiling-point ranking, solubility cut-off (about 5 C) and the no-pKa ranking all agree with the sections and with CONVENTIONS.md."
+}

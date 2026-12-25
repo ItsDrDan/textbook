@@ -1,0 +1,152 @@
+{
+ "batch": "v-ch10-2",
+ "results": [
+  {
+   "id": "ch10-d-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": false,
+   "severity": "Moderate",
+   "check": "Opened the figure. It is asparagine with every atom drawn and no labels: H2N, then C=O, then CH2, then CH with NH3+ above and H below, then C(=O)O-. Part (a) asks for the alpha carbon and the R group; parts (b) and (c) turn on seeing the amide. The old alt text names all three.",
+   "reason": "The alt text gives away part (a) and most of (b) and (c). The new alt text matches the picture atom by atom. I rate it Moderate, the same as the matching finding in 10.1: it is unfair to some readers but it does not teach anything wrong.",
+   "audio": false
+  },
+  {
+   "id": "ch10-d-F002",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the figure. CH3, then CH with NH3+ above, then C=O, N-H, CH with CH2-S-H above, C=O, N-H, CH2, C(=O)O-, no labels. The old alt text sorts the atoms into alpha carbons, side chains and two peptide bonds, which parts (a) and (d) ask the student to do.",
+   "reason": "The alt text does part of the problem. The new alt text matches the picture atom by atom.",
+   "audio": false
+  },
+  {
+   "id": "ch10-d-F003",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the science: hair keratin is held by many disulfide bonds, which heat does not break, and wet hair keratin is reported to unfold only well above 100 degrees C. So 'heat denatures both' at 90 degrees C is doubtful for keratin, and the proposed fix keeps that headline. This check is from my own knowledge of the chemistry; I did not check a web source.",
+   "reason": "The concern is real, but the fix only softens an answer whose headline is itself in doubt. The author should decide: change the protein or the temperature, or keep the simple model.",
+   "audio": false
+  },
+  {
+   "id": "ch10-d-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the science: in hemoglobin S the valine of one molecule fits a hydrophobic pocket on the next molecule; valine does not pair with valine. Cumulative Problem 10.6(b) on the same page says so. Both copies of the answer are covered. This check is from my own knowledge of the chemistry; I did not check a web source.",
+   "reason": "The answer is inaccurate and disagrees with another answer on the page. The fix is correct.",
+   "audio": false
+  },
+  {
+   "id": "ch10-d-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counterexamples from my own knowledge: lactase and pancreatic enzyme capsules are protein drugs that are swallowed because they act in the gut. Both copies of the answer are covered.",
+   "reason": "'Like any protein drug' is false as written. The new wording is exact.",
+   "audio": false
+  },
+  {
+   "id": "ch10-d-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the problem and Section 10.7. The stem stresses three chains bonding to one another, so 'quaternary' is a reasonable answer; 10.7 says this course files the triple helix under secondary structure. Both copies of the answer are covered.",
+   "reason": "A student who answers 'quaternary' gets no explanation. The added note repeats what Section 10.7 already says.",
+   "audio": false
+  },
+  {
+   "id": "ch10-d-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Had a reference page on relaxers fetched: most use a strong alkali; thio relaxers use ammonium thioglycolate. Only the thio kind turns -S-S- into -SH.",
+   "reason": "Naming the reagent makes the item true and keeps the relaxer example. It matches Problem 10.67.",
+   "audio": false
+  },
+  {
+   "id": "ch10-d-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the raw order: the question comes before the table. The phrase occurs once in the book.",
+   "reason": "The caption points the wrong way. Naming the problem is correct.",
+   "audio": false
+  },
+  {
+   "id": "ch10-d-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the answer to part (b): it cites Chapters 6 and 7. Both titles are covered.",
+   "reason": "The tag leaves out a chapter the answer cites.",
+   "audio": false
+  },
+  {
+   "id": "ch10-d-F010",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the problem and answer, and the Chapter 5 section list (aldehydes, ketones, stereochemistry). Nothing in the problem uses Chapter 5. The answer uses the carboxylate side chain of glutamate, which is Chapter 6.",
+   "reason": "The tag names the wrong chapter. Chapter 6 is where the carboxylate group is taught. Both titles are covered.",
+   "audio": false
+  },
+  {
+   "id": "ch10-d-F011",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Opened the figure: the NH3+ is on the first residue, at the left end of the chain, drawn above the carbon.",
+   "reason": "'Drawn on the left' is true of the residue with the free NH3+. The answer is clear enough.",
+   "audio": false
+  },
+  {
+   "id": "ch10-d-F012",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Both ways of writing the charge are correct.",
+   "reason": "Style preference only.",
+   "audio": false
+  },
+  {
+   "id": "ch10-d-F013",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted across all pages: 486 links have the word 'Section' inside the link and 192 have only the number linked. This page has four of the bare-number kind, and the four edits cover all of them.",
+   "reason": "A bare number is weak link text, and the fix moves this page to the pattern most of the book uses. The HTML stays well formed. The other 188 bare-number links in the book could be changed by script.",
+   "audio": false
+  },
+  {
+   "id": "ch10-d-F016",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the widget link and counted the bank: the filter keeps 85 of 86 questions; by section 21, 15 and 6 are on 10.1 to 10.3 and 43 on 10.4 to 10.10, with 5 on denaturation.",
+   "reason": "The description does not match the set. The new sentence does. The same sentence goes on the Chapter Guide page (finding ch10-c-F028).",
+   "audio": false
+  },
+  {
+   "id": "ch10-d-F018",
+   "verdict": "AUTHOR",
+   "valid": "could not check",
+   "severity_ok": true,
+   "check": "I did not open LICENSE.md against the game repositories.",
+   "reason": "Licence statements are the author's decision. He should decide whether this page needs the sentence that the games are not under the book's licence.",
+   "audio": false
+  },
+  {
+   "id": "ch10-d-F019",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted across all pages: 123 pages use the link text 'Open this practice in a new tab', and 21 pages have it two or more times. It is the Try It box template.",
+   "reason": "Book-wide template text, and each link sits under its own titled box. Changing one page makes the book less consistent. If wanted, change the template for all pages.",
+   "audio": false
+  }
+ ],
+ "new_findings": [],
+ "not_checked": []
+}

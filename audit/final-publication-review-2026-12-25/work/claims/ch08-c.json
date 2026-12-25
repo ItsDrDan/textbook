@@ -1,0 +1,254 @@
+[
+ {
+  "page": "597141",
+  "section": "8.8",
+  "kind": "claim",
+  "text": "Carbohydrates supply about half of dietary calories (Summary 1)",
+  "source_given": "none on this page; Section 8.1 cites USDA ARS, What We Eat in America, NHANES 2017–2018",
+  "status": "sourced",
+  "note": "Summary page repeats a figure that is cited on the section page (8.1 says 47% for U.S. adults)."
+ },
+ {
+  "page": "597141",
+  "section": "8.8",
+  "kind": "claim",
+  "text": "Glucose in water at equilibrium: about 36% α, 64% β, trace of open chain (Summary 2, Exercise 8)",
+  "source_given": "none on this page; Section 8.4 gives the same numbers (adapted LibreTexts text)",
+  "status": "sourced",
+  "note": "Standard textbook values; agrees with Section 8.4 (less than 0.02% open chain)."
+ },
+ {
+  "page": "597141",
+  "section": "8.8",
+  "kind": "claim",
+  "text": "Relative sweetness: sucrose 100, fructose about 170, glucose 75, maltose 30, lactose 15, xylitol about 100, sorbitol 60 (Summary 8)",
+  "source_given": "none on this page; Section 8.3 Table 1 (173, 74, 32, 16) and Section 8.5",
+  "status": "unsourced",
+  "note": "Values agree with Sections 8.3 and 8.5 and with common textbook tables, but neither section names a primary source for the sweetness table."
+ },
+ {
+  "page": "597141",
+  "section": "8.8",
+  "kind": "claim",
+  "text": "Fasting blood glucose: normal about 70–99 mg/dL, hypoglycemia below 70, prediabetes 100–125, diabetes criterion 126 or above; 18 mg/dL = 1 mmol/L (Summary 9, Exercise 7)",
+  "source_given": "none on this page; Section 8.3 cites American Diabetes Association, Standards of Care in Diabetes—2026, Sections 2 and 6 (doi.org/10.2337/dc26-S002, dc26-S006)",
+  "status": "sourced",
+  "note": "Cut-offs match the ADA criteria as I know them (fasting 100–125 prediabetes, ≥126 diabetes; <70 hypoglycemia alert value). 180 g/mol ÷ 10 = 18 checked."
+ },
+ {
+  "page": "597141",
+  "section": "8.8",
+  "kind": "claim",
+  "text": "HbA1c: normal below 5.7%, prediabetes 5.7–6.4%, diabetes 6.5% or higher; reflects a two-to-three-month average (Summary 9)",
+  "source_given": "none on this page; Section 8.4 nursing box cites ADA Standards of Care",
+  "status": "sourced",
+  "note": "Matches ADA criteria."
+ },
+ {
+  "page": "597141",
+  "section": "8.8",
+  "kind": "claim",
+  "text": "Glucose meters use glucose oxidase or glucose dehydrogenase, which oxidize C1 (Summary 9)",
+  "source_given": "none on this page; Section 8.3 states it without a citation",
+  "status": "unsourced",
+  "note": "Correct as general knowledge of meter chemistry; no source on either page."
+ },
+ {
+  "page": "597141",
+  "section": "8.8",
+  "kind": "claim",
+  "text": "ABO blood types: shared core chain (type O); A adds N-acetylgalactosamine, B adds D-galactose (Summary 10)",
+  "source_given": "none on this page; Section 8.3",
+  "status": "unsourced",
+  "note": "Standard biochemistry; correct. No citation on either page."
+ },
+ {
+  "page": "597141",
+  "section": "8.8",
+  "kind": "claim",
+  "text": "Plaque bacteria ferment sugars to lactic acid; enamel demineralizes below a critical pH of about 5.5; sucrose is built into sticky glucans (Health Career Connection)",
+  "source_given": "none on this page; Section 8.6 dental box cites numbered sources",
+  "status": "sourced",
+  "note": "Agrees with Section 8.6."
+ },
+ {
+  "page": "597141",
+  "section": "8.8",
+  "kind": "claim",
+  "text": "Xylitol is not fermented to acid by the main acid-making plaque bacteria (S. mutans); sorbitol is fermented poorly (Health Career Connection, Key Terms, Rosa recap)",
+  "source_given": "none on this page; Section 8.5 dental box states it without a citation",
+  "status": "unsourced",
+  "note": "Correct as stated (a statement about fermentation, not a claim that xylitol gum prevents cavities). A source on Section 8.5 would help."
+ },
+ {
+  "page": "597141",
+  "section": "8.8",
+  "kind": "claim",
+  "text": "The liver attaches glucuronic acid to drugs and bilirubin for excretion (Summary 6, Exercise 6)",
+  "source_given": "none on this page; Section 8.5 nursing box cites MSD Manual Professional Version, Neonatal Hyperbilirubinemia",
+  "status": "sourced",
+  "note": ""
+ },
+ {
+  "page": "597141",
+  "section": "8.8",
+  "kind": "claim",
+  "text": "Galactosemia calls for lactose-free formula; lactose intolerance is missing lactase (Health Career Connection, Key Terms)",
+  "source_given": "none on this page; Section 8.6",
+  "status": "sourced",
+  "note": "Section 8.6 carries NIH sources for lactose intolerance; galactosemia statement is standard."
+ },
+ {
+  "page": "597141",
+  "section": "8.8",
+  "kind": "claim",
+  "text": "Glycogen: α(1→6) branches about every 8 to 12 glucose units, stored in liver (Exercise 3)",
+  "source_given": "none on this page; Section 8.7 (adapted LibreTexts text)",
+  "status": "sourced",
+  "note": "Agrees with Section 8.7."
+ },
+ {
+  "page": "597141",
+  "section": "8.8",
+  "kind": "credit",
+  "text": "Concept map ch08.svg and all captioned structure figures (batchFH)",
+  "source_given": "Page-bottom line: 'Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.'",
+  "status": "credit complete",
+  "note": "All captioned figures on the page are the author's own drawings; none looks third-party."
+ },
+ {
+  "page": "597141",
+  "section": "8.8",
+  "kind": "credit",
+  "text": "Two embedded YouTube videos (Fischer to Haworth using Mannose; Haworth to Fischer tips)",
+  "source_given": "Each is labeled 'Daniel Kwasniewski (ItsDrDan)' with running time",
+  "status": "credit complete",
+  "note": "Author's own videos. Captions on the videos were not checked."
+ },
+ {
+  "page": "597142",
+  "section": "8.9",
+  "kind": "claim",
+  "text": "ADAPT homework set: random 50 of a bank of 86 questions, 100 points, three attempts, hint after a wrong answer; all questions public under CC BY 4.0",
+  "source_given": "Stated on the page; no link to the ADAPT assignment",
+  "status": "unsourced",
+  "note": "Could not be verified from the page text (ADAPT not opened)."
+ },
+ {
+  "page": "597142",
+  "section": "8.9",
+  "kind": "claim",
+  "text": "Amylopectin branches about every 25 glucose units; glycogen about every 8–12 (Problems 8.13, 8.51)",
+  "source_given": "none",
+  "status": "sourced",
+  "note": "Section 8.7 gives 25–30 for amylopectin; see finding. Glycogen value agrees."
+ },
+ {
+  "page": "597142",
+  "section": "8.9",
+  "kind": "claim",
+  "text": "Critical pH of about 5.5; S. mutans makes lactic acid from sucrose; xylitol is barely fermented and inhibits S. mutans; chewing stimulates saliva (Problem 8.63, Case Set, Cumulative 8.6)",
+  "source_given": "none on this page; Sections 8.5 and 8.6",
+  "status": "sourced",
+  "note": "Agrees with Sections 8.5 and 8.6 (8.6 has numbered sources; the 8.5 xylitol statements are uncited)."
+ },
+ {
+  "page": "597142",
+  "section": "8.9",
+  "kind": "claim",
+  "text": "Hemoglobin is glycated at the N-terminal valine of the β chain; red cells live about 120 days; open-chain glucose is less than 0.02% (Problem 8.64)",
+  "source_given": "none on this page; Section 8.4 nursing box (ADA source for the HbA1c cut-offs)",
+  "status": "sourced",
+  "note": "Biochemistry is correct and agrees with Section 8.4."
+ },
+ {
+  "page": "597142",
+  "section": "8.9",
+  "kind": "claim",
+  "text": "Classic galactosemia: newborn vomiting and jaundice, urine positive by copper reduction but negative by glucose oxidase; treated with lactose-free (for example soy-based) formula (Problem 8.65)",
+  "source_given": "none",
+  "status": "unsourced",
+  "note": "Clinically standard and correct to my knowledge; Section 8.5 mentions the copper test was used to screen infants' urine for galactose. 'Soy-based' is not mentioned in the sections. A source (for example MedlinePlus or NIH GARD on galactosemia) would support it."
+ },
+ {
+  "page": "597142",
+  "section": "8.9",
+  "kind": "claim",
+  "text": "D-Mannuronic acid is the building block of alginate impression material; mannitol is an osmotic diuretic (Problem 8.74)",
+  "source_given": "none",
+  "status": "doubtful",
+  "note": "Mannitol statement is right (also in Section 8.5). Alginate is built from two uronic acids, mannuronic and guluronic; see finding."
+ },
+ {
+  "page": "597142",
+  "section": "8.9",
+  "kind": "claim",
+  "text": "ABO antigens are chains of three or four monosaccharides; type B adds D-galactose; type O cells can be given to any ABO type (Problem 8.80)",
+  "source_given": "none on this page; Section 8.3",
+  "status": "unsourced",
+  "note": "Correct for the ABO system (Rh is not part of the question)."
+ },
+ {
+  "page": "597142",
+  "section": "8.9",
+  "kind": "claim",
+  "text": "Health-care licensing exams such as the National Board Dental Hygiene Examination use case sets",
+  "source_given": "none",
+  "status": "unsourced",
+  "note": "True to my knowledge (the NBDHE has a case-based component); no citation."
+ },
+ {
+  "page": "597142",
+  "section": "8.9",
+  "kind": "claim",
+  "text": "Glucose dissolves to about 90 g per 100 mL of water (Cumulative Problem 8.3)",
+  "source_given": "none",
+  "status": "unsourced",
+  "note": "Agrees with handbook value (about 91 g/100 mL at 25 °C)."
+ },
+ {
+  "page": "597142",
+  "section": "8.9",
+  "kind": "claim",
+  "text": "Lactose intolerance symptoms; lactase tablets; lactose-free milk is pre-treated with lactase (Cumulative Problem 8.5)",
+  "source_given": "none on this page; Section 8.6 cites NIH (NIDDK)",
+  "status": "sourced",
+  "note": ""
+ },
+ {
+  "page": "597142",
+  "section": "8.9",
+  "kind": "credit",
+  "text": "Problem figures 8.1–8.3 (Sugar Y, Sugar X, Disaccharide Z) and answer figures (L-galactose, α-D-mannose, β-L-glucose, α-D-fructose)",
+  "source_given": "Page-bottom line: 'Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.'",
+  "status": "credit complete",
+  "note": "Author's own drawings."
+ },
+ {
+  "page": "597142",
+  "section": "8.9",
+  "kind": "credit",
+  "text": "Board-style case set",
+  "source_given": "'Case set by Daniel Kwasniewski, Fresno City College, CC BY 4.0.'",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597238",
+  "section": "8.10",
+  "kind": "credit",
+  "text": "Embedded games and practice sets (Sweet Structures, Mirror Match, Sticky Molecules, Final Boss, Carbon Cosmos!, Trail Mixture!, Periodic Pursuit!, Try It sets)",
+  "source_given": "'Games and practice sets by ItsDrDan (Daniel Kwasniewski, Fresno City College) ... Game design and chemistry by ItsDrDan; code written with AI assistance and checked by the author.'",
+  "status": "credit incomplete",
+  "note": "Author and AI-assistance statement are given, but no license is stated for the games on this page (the practice problems page says its ADAPT questions are CC BY 4.0; this line names no license). Author's call whether a license line is wanted here."
+ },
+ {
+  "page": "597238",
+  "section": "8.10",
+  "kind": "credit",
+  "text": "Three game card icons (rocket, mountains, magnifier over a grid)",
+  "source_given": "none (decorative, alt='')",
+  "status": "credit complete",
+  "note": "Simple flat icons served from the author's own repository (figures/cards); treated as the author's own. No caption, so the page-bottom figure line is not required."
+ }
+]

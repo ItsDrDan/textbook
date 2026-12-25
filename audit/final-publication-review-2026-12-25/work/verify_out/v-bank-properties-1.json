@@ -1,0 +1,118 @@
+{
+ "batch": "v-bank-properties-1",
+ "results": [
+  {
+   "id": "bank-properties-1-F001",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched every file in pages/live and the review text of all chapters for 'amphoter' and 'amphiprot': no match. Solved the item: the key is correct.",
+   "reason": "The item tests a word the book never teaches. The author must choose: add the term to Section 4.10 and the Glossary, or reword the stem.",
+   "audio": false
+  },
+  {
+   "id": "bank-properties-1-F002",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Ran the widget's own molDesc function on the stored drawing. The output has no a, b, c or d. The code reads only the first five fields of each atom, and the label is the sixth.",
+   "reason": "Real accessibility gap for every labeled-atom question. The fix is in the widget code, which is the author's change.",
+   "audio": false
+  },
+  {
+   "id": "bank-properties-1-F003",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 1.5 (page 597058): the table and the Professor Tip give about 105 degrees for the O of an alcohol or ether. Section 4.3 (page 597092) says the C–O–C angle is close to 109.5. The item keys 'bent, about 109' and is tagged 1.5. The bank sentence about water is true.",
+   "reason": "The book gives two different messages for the ether angle, and this item follows the second one. The author should settle what the book teaches first. Then this line and fb-3B-0558 can follow.",
+   "audio": false
+  },
+  {
+   "id": "bank-properties-1-F004",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the item and Sections 6.4 and 7.3: the book writes weak acids and amines in water with equilibrium arrows. The edit supplied changes only c[0], the keyed choice.",
+   "reason": "Do not apply this edit alone: the key would be the only choice with an equilibrium arrow. If the author wants the book's arrows here, c[0], c[1] and c[3] must change together, and the ADAPT and game copies too.",
+   "audio": false
+  },
+  {
+   "id": "bank-properties-1-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the item: only the keyed choice shows OH minus as a product, and the hint says 'leaving OH minus'. The word amphoteric is not in the book (see F001). Checked the new hint: correct, and it leaves the last step to the student. The old text occurs once in h.",
+   "reason": "The hint names the product that only the key shows, and it uses an untaught word. The new hint fixes both.",
+   "audio": false
+  },
+  {
+   "id": "bank-properties-1-F006",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 7.1 (page 597121): the same compound is named ethyldimethylamine, with IUPAC name N,N-dimethylethanamine. Section 7.5 (page 597125) uses N,N-dimethylethanamine. Checked the stored drawing: N with two methyl groups and one ethyl group. The old text occurs once in q.",
+   "reason": "The stem name mixes the two systems and matches neither name the book teaches. The smallest fix is the IUPAC name alone, which changes one word. Two names in the stem is more than a Section 1.8 reader needs. Note: a stem change alters the item's wording fingerprint, and the ADAPT and game copies need the same edit.",
+   "new": [
+    "N,N-dimethylethanamine (a 3° amine)"
+   ],
+   "audio": false
+  },
+  {
+   "id": "bank-properties-1-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 4.3 (page 597092) and item fb-3B-2326: both give about -45 °C for 1-hexanol. From my own knowledge the commonly listed value is -44.6 °C. I did not open the web sources the reviewer cites. The ranking in the item does not change. The old text occurs once in w.",
+   "reason": "The bank gives -47 where the book and another item give about -45 for the same compound. The fix makes them agree.",
+   "audio": false
+  },
+  {
+   "id": "bank-properties-1-F008",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the stem. 'Warming smell' is loose wording, but the question is a molar mass count and nothing in it is wrong. The keyed value 152.14 is right for C8H8O3.",
+   "reason": "Style preference. The proposed text also says that oil of wintergreen gives a wintergreen smell, which tells the reader nothing.",
+   "audio": false
+  },
+  {
+   "id": "bank-properties-1-F009",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the stem and the Chapter 9 guide (Section 9.7, page 597150), which says 'Cholesterol is part of every cell membrane'. From my own knowledge the claim is true for animal cells but not for plants or most bacteria.",
+   "reason": "The bank and the book use the same phrase, so changing only the bank would make them disagree. The author should decide whether to limit the claim to human or animal cells in both places.",
+   "audio": false
+  },
+  {
+   "id": "bank-properties-1-F010",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the item: pentane is the only choice with only C and H, so the last sentence of the hint points to it.",
+   "reason": "The hint asks the last step as a question and does not state the answer. How strong a hint should be on a level 1 item is the author's call. The proposed wording is correct if the author wants it.",
+   "audio": false
+  },
+  {
+   "id": "bank-properties-1-F011",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the item: cyclohexane is the only drawn choice with no O or N, so the last sentence of the hint points to it.",
+   "reason": "Same kind of hint as fb-3B-0411. The author should decide how strong these hints should be. The proposed wording is correct if the author wants it.",
+   "audio": false
+  },
+  {
+   "id": "bank-properties-1-F012",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 4.10 (page 597099): it lists only HCl and H2SO4 as strong acids. Searched Chapters 1, 4, 6 and 7: HF and HBr appear only as Lewis structure examples in Chapter 1, and no page calls either one a strong or a weak acid. The item is not listed in any page's Try It frame.",
+   "reason": "The item needs facts the book does not give (HBr strong, HF weak). The proposed hint would also hand over the answer, since HBr is in its list. The author should decide: add the strong acid list to 4.10, or change or retire the item.",
+   "audio": false
+  }
+ ],
+ "new_findings": [],
+ "not_checked": []
+}

@@ -1,0 +1,16 @@
+{
+ "packet": "ch04-e",
+ "pages_reviewed": [
+  "597101",
+  "597234"
+ ],
+ "images_viewed": 28,
+ "images_total": 28,
+ "assessment_items": 118,
+ "not_reviewed": [
+  "Questions inside the three embedded Try It practice frames and the seven games: they are random draws from the exam bank or generated in the game, so they were not opened or solved here (only that each address responds, and that the mode and topic names quoted on the page exist in the game source).",
+  "The live ADAPT assignment described in the box at the top of 4.12 (40 of 64 questions, points, attempts, license)."
+ ],
+ "limits": "The packet counts 63 image markers; these are 28 different picture files (25 on 4.12, each answer figure repeated in the print answer key, plus 3 game card icons on 4.13), and I opened all 28. The saved raw HTML for 597234 does not contain the 'Review Games' section (Carbon Cosmos, Trail Mixture, Periodic Pursuit cards) that the review text shows, so no exact old/new strings could be given for that part; I found nothing to change there. I did not see the compiled PDF, so the print finding for the four main games is from the page HTML only. The thymol ferric chloride point could not be confirmed from any source and is marked low confidence. Accessibility of the games themselves (keyboard, screen reader) was not tested.",
+ "summary": "Both pages are in good shape. I solved all 70 problems (every lettered part), the Find the Error item and the 6 cumulative problems; no answer key is wrong, and every structure figure matches its name, formula and alt text (carbons counted).\nNo Critical or Major findings. One Moderate: Problem 4.62 asks which pair is attracted most strongly, but pairs (a) and (c) both hydrogen bond, so the keyed answer (a) cannot be derived; a one-phrase change to the question fixes it.\nMinor on 4.12: 4.66(b) can be argued either way as worded; the 4.48 explanation says choice D has two neighbors (it has three); the 4.41 equation lacks [O] and H2O, unlike Section 4.9; two alt texts call non-skeletal drawings skeletal; the cumulative intro says chapters are listed 'under' the number; Cumulative 4.6 uses only Chapter 4 and repeats Problem 4.55; the anesthetics remark in Cumulative 4.1 overreaches; Problem 4.57 leaves out ethanol's part in the sting and may be wrong that thymol gives a ferric chloride color (unverified).\nMinor on 4.13: 'Choose the alcohol set' does not match the game's label ('Alcohols, aldehydes & ketones'); 'New modes' will date; the four main games have no print QR or address; no license is stated for the games.\nClinical statements (methanol poisoning, xylitol, mouthrinse) are accurate and avoid advice, but none is sourced on this page.\nEquity: scenarios are neutral and respectful; nothing to flag. Accessibility: headings are all level 2, both tables have captions and header cells, no color-only meaning; problem labels are not headings and all 76 buttons are named 'Answer' (book-wide template point).\nAll 20 links and frame addresses on the two pages answered HTTP 200 on 2026-12-25."
+}

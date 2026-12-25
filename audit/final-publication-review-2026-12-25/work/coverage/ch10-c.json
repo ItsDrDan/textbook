@@ -1,0 +1,20 @@
+{
+ "packet": "ch10-c",
+ "pages_reviewed": [
+  "597163",
+  "597164"
+ ],
+ "images_viewed": 28,
+ "images_total": 28,
+ "assessment_items": 49,
+ "not_reviewed": [
+  "Read-aloud recording for 10.10 (listen.html?s=10.10): not played, so not checked against the page text.",
+  "The two YouTube videos listed under Video Lessons: not watched (they are embedded on 10.2 and 10.5, outside this packet).",
+  "The linked Experiment 12 virtual lab simulation and lab manual PDF were not opened; the lab box was checked against the lab manual source text instead.",
+  "Chapter Guide Try It: I checked the 14 questions the widget shows on this page, worked out from the widget's selection code; the other 71 items in the proteins bank belong to the bank packets.",
+  "Print layout (PDF) and the live page in a browser were not tested; review was of the review text, raw HTML and image files.",
+  "The Malik source page was not opened to compare the adapted wording."
+ ],
+ "limits": "The review text file for 597163 left out the Learning Objectives box; I read it from the raw HTML. Figure-based bank questions were checked from the atom and bond lists in bank/proteins.json, not from the rendered pictures. The hair-relaxer chemistry finding rests on my own knowledge of cosmetic chemistry, not on a source I opened. Whether the picture question set renders correctly on a phone was not tested.",
+ "summary": "No Critical or Major findings. 30 findings: 2 Moderate, 28 Minor. All 49 assessed items have correct keys. All 28 images were opened; every structure, charge and label is chemically right and every alt text matches its picture with no answer leaks. Moderate 1 (10.10): the Figure 10.10.2 caption describes a helix-to-sheet change that the left picture does not show (it shows APP cut by secretases, then oligomers, fibrils, plaque). Moderate 2 (Chapter Guide): the short pI rule in Key Idea 2 contradicts the zwitterion at pH 7.4 for a neutral amino acid; the qualifier from Section 10.2 is missing. 10.10 Minor items: 'almost intact' and 'almost linear' in the adapted text, the heavy-metal bullet's logic, whipped cream as a denaturation example, hair relaxers named as reducing agents, two duplicate Professor Tips, no scope on table headers, and no source links on three public-domain figures (licenses verified). The Valley Connection's five sources were all opened and every number and legal point checks out. Chapter Guide: every summary statement agrees with Sections 10.1–10.10 except small slips (five R-group classes in an objective vs. four taught; 'myoglobin has none'; '10 to 11 for Lys'); three worked examples repeat section examples word for word; the Try It description does not match the mixed set it shows. Both pages are close to ready; the fixes are small text edits, most with exact replacements supplied."
+}

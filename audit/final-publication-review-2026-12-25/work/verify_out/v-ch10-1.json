@@ -1,0 +1,858 @@
+{
+ "batch": "v-ch10-1",
+ "results": [
+  {
+   "id": "ch10-a-F001",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the chapter page text. The 10.4 blurb says 'proteins or polypeptides typically include 50 or more amino acids'. Section 10.4 and CONVENTIONS.md say oligopeptide 2-20, polypeptide 21-40, protein more than 40.",
+   "reason": "Confirmed. The blurb is the page summary of 10.4 (page settings), not page body, so there is no text edit to apply here. Someone with page access must change the summary. The 10.2 and 10.3 blurbs are also leftovers: the 10.2 blurb talks about ninhydrin and the 10.3 blurb describes pI.",
+   "audio": false
+  },
+  {
+   "id": "ch10-a-F003",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the chapter page text. The 10.8 blurb lists 'coordinate covalent bonds'. CONVENTIONS.md says four R-group interactions and no metal coordinate bonds. The 10.8 page body already says metal ions are not covered.",
+   "reason": "Confirmed. The blurb is the page summary of 10.8 (page settings), so there is no body edit to apply. The summary should list the four interactions only.",
+   "audio": false
+  },
+  {
+   "id": "ch10-a-F004",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched all chapter pages. All 15 chapter opening pages label these print answers 'Your Route Through Chapter N (a)', (b), (c). The label is made by the answer-key tool.",
+   "reason": "The mismatch is real but small, and it is the same on all 15 chapter pages. Changing one label on one page (the edit covers only (a)) would make the book less consistent. If wanted, change the label in the answer-key tool for all chapters.",
+   "audio": false
+  },
+  {
+   "id": "ch10-a-F006",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the page. One objective (classify side chains). The page also teaches the codes and D/L.",
+   "reason": "Real gap, but adding learning objectives is the author's decision. He must decide whether to add objectives for the codes and for D/L.",
+   "audio": false
+  },
+  {
+   "id": "ch10-a-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened page 597135 (Chapter 8): 'Naturally occurring sugars are almost always the D isomer.' L-fucose, L-rhamnose and L-arabinose occur in nature, so 'all' is false.",
+   "reason": "The page contradicts Chapter 8 and the fact. 'Nearly all' is correct and minimal. The read-aloud says 'naturally occurring sugars belong to the D series' without 'all', so the recording is close but should gain 'nearly all' at the next re-record.",
+   "audio": true
+  },
+  {
+   "id": "ch10-a-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the rule and the lists on the page. Tryptophan is filed as nonpolar in the table, the hydrophobic list and the Chapter Guide, but its side chain has a ring N-H, so the stated test (only C and H, or C, H and a thioether S) excludes it. Checked the other eight hydrophobic side chains: all fit the test. No hydrophilic side chain fits it. So tryptophan is the only exception.",
+   "reason": "The rule as written puts tryptophan in the wrong group, against the page's own table. The added clause is true and short, and it keeps the lecture rule. The read-aloud speaks this rule.",
+   "audio": true
+  },
+  {
+   "id": "ch10-a-F010",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the glycine and proline pictures. Glycine: the side-chain H is red. Proline: the whole ring is red, including the backbone nitrogen. The reviewer's sentence says red is everything except the H3N+-CH-COO- backbone, which is not true for proline.",
+   "reason": "The colour key is missing and worth one sentence, but the proposed sentence is wrong for proline. My wording says what the red means and names the proline exception. I looked at two of the 20 pictures myself; the other alt texts describe the red side chains the same way.",
+   "new": [
+    "and some of their distinctive features are given in Table \\(\\PageIndex{1}\\). In each structure the side chain (R group) is drawn in red; in proline, the red ring also includes the backbone nitrogen.</p>"
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch10-a-F012",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Slide55.png. Top: uncharged H2N-CH(R)-COOH with labels. Bottom: three unlabelled fragments, a benzene ring on CH2, HOOC-CH2 and HOOC-CH2-CH2. Left to right they are the side chains of phenylalanine, aspartic acid and glutamic acid.",
+   "reason": "A sighted reader is not told what the three fragments are; only the alt text says. The caption fix is right. I dropped the last sentence about body pH because the paragraph just above the figure already says it.",
+   "new": [
+    "<figcaption>Figure 10.1.1: General structure of an amino acid (top), drawn without charges. Bottom: three example R groups, from left to right the side chains of phenylalanine, aspartic acid and glutamic acid.</figcaption>"
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch10-a-F013",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the figure. It is threonine with every atom drawn and no labels: CH3, then a carbon with O-H above and H below, then a carbon with NH3+ above and H below, then a carbon with =O above and O- on the right. Part (a) asks the student to point out the alpha carbon and the R group, and the old alt text names both.",
+   "reason": "The alt text gives away part (a). The new alt text matches the picture atom by atom and names no parts.",
+   "audio": false
+  },
+  {
+   "id": "ch10-a-F014",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Checked the sentence against nutrition basics. Plant proteins are usually low in one or more essential amino acids. Soy protein is also limited by methionine, though it meets needs. Searched the book: no page discusses complete proteins or soy, so nothing contradicts the sentence. This check is from my own knowledge of the chemistry; I did not check a web source.",
+   "reason": "'Short of one or more' is the usual introductory statement and is fair as a general rule. The change is over-strict and adds a new claim about soy.",
+   "audio": false
+  },
+  {
+   "id": "ch10-a-F015",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the example and the page. The page says an exam question may use either level of the sort ('polar or nonpolar' or 'acidic, basic, or neutral'). The solution's answer, 'Polar (hydrophilic, neutral)', fits the question as written.",
+   "reason": "The wording is not wrong and the page allows it. This is a consistency preference.",
+   "audio": false
+  },
+  {
+   "id": "ch10-a-F016",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the picture. The 'L-Amino acid' and 'D-Amino acid' drawings have CH2OH at the bottom, so they are serine, drawn with COOH and NH3+.",
+   "reason": "True, but the picture is not wrong: serine is an amino acid and the point of the figure is the side the nitrogen is on. A note about how the carboxyl group is drawn is not needed.",
+   "audio": false
+  },
+  {
+   "id": "ch10-a-F017",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the page. One objective; the page teaches pI, the three forms, net charge and electrophoresis.",
+   "reason": "Real gap, but adding learning objectives is the author's decision.",
+   "audio": false
+  },
+  {
+   "id": "ch10-a-F018",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Tested the bold rule and the proposed rule on lysine (pI 9.7), aspartate (pI 3.0) and alanine (pI 6.0) at pH 7.4. Bold rule as it stands: lysine comes out +2 with -COOH (page says +1 with -COO-); aspartate comes out -2 with -NH2 (page says -1 with -NH3+); alanine comes out -1 (page says zwitterion, 0). So the problem is real. Proposed rule: lysine passes (not strong acid, below the pI, positive). Aspartate is doubtful: the rule says 'far above the pI (strong base) everything has lost its H+', and the same page says aspartate at pH 7.4 is 'well above' its pI while it still has -NH3+. Alanine fails: 'negative above the pI' gives a negative alanine at pH 7.4, but the page's table and the Chapter Guide say 0. The book gives no pKa values, so 'far' cannot be defined for the student.",
+   "reason": "The proposed wording does not pass all three tests, and any wording that does changes the form of the author's lecture rule, which also appears in the Professor Tip, the Chapter Guide and the read-aloud. He must decide the wording and change all places together. Wording that passed all three tests when I worked them: 'in strong acid everything that can be protonated is; in strong base everything that can lose an H+ has; at pH 7.4 every carboxyl group is -COO- and every amine group is -NH3+. Comparing the pH with the pI then gives the sign of the net charge: positive below the pI, negative above it, and about zero close to it.' Lysine at 7.4: -COO-, two -NH3+, net +1, and 7.4 is below 9.7 so positive. Aspartate at 7.4: two -COO-, one -NH3+, net -1, and 7.4 is above 3.0 so negative. Alanine at 7.4: -COO- and -NH3+, net 0, close to its pI. It needs one more clause for histidine, whose ring is mostly neutral at 7.4. It uses no pKa values.",
+   "audio": true
+  },
+  {
+   "id": "ch10-a-F019",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Tested on lysine, aspartate and alanine at pH 7.4. Old bullet: says the extra H+ sits on the carboxyl group whenever pH is below the pI; for lysine at 7.4 the carboxyl group is -COO- (Example 2 on the same page), so it is wrong there. Proposed bullet: lysine at 7.4 is below its pI, net positive, +1, carboxyl group -COO-: passes. Aspartate and alanine at 7.4 are above their pI, so this bullet does not apply to them. One phrase is risky: 'the extra H+ is on the side chain'. Compared with lysine's net-zero form, the H+ gained on going down to pH 7.4 goes mainly on the alpha-amino group, not the side chain. The book cannot show this without pKa values, so the bullet should not say where the extra H+ sits.",
+   "reason": "The bullet contradicts Example 2 on the same page. The fix keeps the sign rule and limits the drawn form to strong acid, which the lead-in sentence already says. I changed only the lysine note so it states what the page can support: net +1 and the carboxyl group still -COO-. The read-aloud does not speak these three bullets.",
+   "new": [
+    "so the amino acid holds an extra H<sup>+</sup>: net <strong>positive</strong>. For a neutral R group in strong acid the extra H<sup>+</sup> is on the carboxyl group: &ndash;COOH and &ndash;NH<sub>3</sub><sup>+</sup>, net +1. (Lysine and arginine at pH 7.4 are below their pI and net +1, but the carboxyl group is still &ndash;COO<sup>&minus;</sup>; see Example 2.)</li>"
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch10-a-F020",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Tested on lysine, aspartate and alanine at pH 7.4. Old bullet: gives -COO- and -NH2 whenever pH is above the pI; aspartate at 7.4 still has -NH3+ (stated two paragraphs earlier), so it is wrong there. Proposed bullet: aspartate at 7.4 is above its pI, net negative, -1, H+ lost from the side-chain -COOH, amino group still -NH3+: passes, and it is chemically right (the side chain is the group that loses H+ just above aspartate's pI). Lysine at 7.4 is below its pI, so the bullet does not apply. Alanine at 7.4: read alone, the bullet says 'has lost an H+: net negative'. It passes only together with the sentence just before the bullets, which says a neutral R group at pH 7.4 is still drawn as the zwitterion, and the table row that says 0. That sentence must stay.",
+   "reason": "The bullet contradicts the page's own statement about aspartate and glutamate. The fix keeps the sign rule and limits the -NH2 form to strong base. The read-aloud does not speak these three bullets.",
+   "audio": false
+  },
+  {
+   "id": "ch10-a-F023",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked standard pI values: neutral side chains run from 5.0 (cysteine) to 6.3 (proline); histidine 7.6, lysine 9.7, arginine 10.8. So '5.0-6.5' and 'above 7' are right, and 'above 6.0' does not separate proline from the basic group. Searched the chapter: the same rule of thumb ('above 6') is also in Chapter Guide Key Idea 6, while Common Mistakes on that page says 'above 7'. This check is from my own knowledge of the chemistry; I did not check a web source.",
+   "reason": "Real, but this is the author's rule of thumb and it appears in two places. Changing only the 10.2 tip would leave Key Idea 6 saying 'pI about 5-6' and 'above 6'. He must decide the numbers and change both.",
+   "audio": false
+  },
+  {
+   "id": "ch10-a-F024",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted in the page files: 34 pages use h5 for the adapted 'Exercise' box heading and none use h3. It is the LibreTexts box template.",
+   "reason": "The heading skip is real but it is a book-wide template pattern. Changing one page makes the book less consistent. If wanted, change all 34 by script.",
+   "audio": false
+  },
+  {
+   "id": "ch10-a-F027",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": false,
+   "severity": "Minor",
+   "check": "Checked the dairy chemistry. Most cheese is set with rennet, an enzyme that cuts kappa-casein near pH 6.5, not by bringing casein to pH 4.6. Acid-set cheeses and yogurt do work by acid. Cottage cheese is set by acid near pH 4.6 without strong heat. Queso blanco and paneer are set with acid in hot milk. This check is from my own knowledge of the chemistry; I did not check a web source.",
+   "reason": "'The same chemistry is behind cheese making' is too broad. The fix is right, but the next sentence says 'Heat is not needed', and paneer needs hot milk. I swapped paneer for cottage cheese, which is the plain acid case, and kept queso blanco for the local link. The read-aloud speaks this sentence.",
+   "new": [
+    "The same chemistry is behind yogurt (bacteria make the lactic acid), acid-set cheeses such as cottage cheese and queso blanco, and the way stomach acid curdles milk protein. Most other cheeses are curdled mainly with an enzyme, rennet, instead."
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch10-a-F028",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the chemistry: proline, a secondary amine, gives a yellow product with ninhydrin; the other amino acids give purple. The sentence says alpha-amino acids give purple. This check is from my own knowledge of the chemistry; I did not check a web source.",
+   "reason": "The sentence is false for one of the 20 amino acids, and students run this test in Experiment 11. The added clause is correct and short. The read-aloud speaks this sentence.",
+   "audio": true
+  },
+  {
+   "id": "ch10-a-F029",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the raw HTML. The h3 is followed at once by the Valley Connection box, which is the content of that section.",
+   "reason": "A heading followed by a titled box is not an empty section and not an accessibility failure. The fix adds new text that is not needed.",
+   "audio": false
+  },
+  {
+   "id": "ch10-a-F030",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Worked parts a to d: oxidation and disulfide; condensation and peptide bond; the carboxylate group; free amino acids. All match the key. Part d asks about two colour tests, so 'sort each change' does not fit it.",
+   "reason": "The lead-in does not match part d. The new lead-in is accurate and short. The read-aloud speaks this lead-in.",
+   "audio": true
+  },
+  {
+   "id": "ch10-a-F031",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the page. Two objectives; the page also teaches naming, drawing, counting bonds and hydrolysis.",
+   "reason": "Real gap, but adding learning objectives is the author's decision.",
+   "audio": false
+  },
+  {
+   "id": "ch10-a-F032",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the target: page 597126 is Section 7.6, Formation of Amides, which is the reaction the sentence describes.",
+   "reason": "A one-word link 'Previously' does not say where it goes. 'In Section 7.6' is correct. The read-aloud says 'Previously, we discussed', which stays true, so no re-record is needed for this.",
+   "audio": false
+  },
+  {
+   "id": "ch10-a-F033",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the sequence: bradykinin is Arg-Pro-Pro-Gly-Phe-Ser-Pro-Phe-Arg, nine residues. The page writes it in lower case; the rest of the page capitalizes the codes.",
+   "reason": "Capitalized three-letter codes are the standard and match the rest of the page.",
+   "audio": false
+  },
+  {
+   "id": "ch10-a-F034",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked that the second sequence is the first one reversed. It is.",
+   "reason": "Same fix as the first sequence.",
+   "audio": false
+  },
+  {
+   "id": "ch10-a-F035",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Had the source pages fetched. Wikimedia Commons, File:Bradykinin_updated.png: space-filling model of bradykinin, own work by Fvasconcellos, released to the public domain. The LibreTexts source page (Ball 18.3) credits the figure only as '(Public Domain; Fvasconcellos)'. So the added line 'Figure from Ball, Hill and Scott, CC BY-NC-SA 3.0' states a wrong licence for this picture.",
+   "reason": "The caption gives two licences that cannot both be true, and the right one is confirmed at the source. The fix keeps the public-domain credit and drops the wrong one. The HTML stays well formed.",
+   "audio": false
+  },
+  {
+   "id": "ch10-a-F036",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Slide59.png. Top row: no plus sign between the two amino acids and no H2O after the dipeptide. Bottom row is complete.",
+   "reason": "Confirmed. The real fix is to redraw the author's slide. He must decide between a redraw and the long caption with '(not drawn)' as a stopgap.",
+   "audio": false
+  },
+  {
+   "id": "ch10-a-F037",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the figure. Glycine zwitterion plus alanine zwitterion, one forward arrow labelled 'condensation, - H2O', then glycylalanine (Gly-Ala) plus H2O, all atoms shown. There is no reverse arrow.",
+   "reason": "The old alt text describes a reverse direction that is not drawn and does not describe the structures. The new alt text matches the picture.",
+   "audio": false
+  },
+  {
+   "id": "ch10-a-F038",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the example: the title says pH 7, the problem, solution and caption say pH 7.4.",
+   "reason": "Plain mismatch. The read-aloud already says 7.4.",
+   "audio": false
+  },
+  {
+   "id": "ch10-a-F039",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the chapter. 'Polypeptide chain' is used for any chain of a protein throughout 10.5 to 10.9, and the Key Terms entry says 'the word is also used for any one chain of a protein'.",
+   "reason": "The book already explains this second meaning in its Key Terms. Changing one sentence would not remove it from the other pages.",
+   "audio": false
+  },
+  {
+   "id": "ch10-a-F040",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the paragraph. 'Incorrect' and 'error' are tied to its spelling analogy, and the edit changes only one of the three places.",
+   "reason": "This is a wording choice about how to describe patients, and the edit is partial. The author should decide and, if he agrees, change the whole paragraph.",
+   "audio": false
+  },
+  {
+   "id": "ch10-b-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Figure 10.5.1 and traced the yellow lines: Cys A6 to Cys A11 inside chain A; Cys A7 to Cys B7 and Cys A20 to Cys B19 between the chains. Sections 10.6 and 10.9 say the same.",
+   "reason": "The sentence calls all the yellow links intrachain, but two of the three join the chains. The fix is correct and agrees with 10.6. The read-aloud does not say 'intrachain'.",
+   "audio": false
+  },
+  {
+   "id": "ch10-b-F002",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the dental science from my own knowledge: the cells that make enamel are lost when the tooth erupts, so mature enamel has no cells and cannot rebuild. I did not check a web source.",
+   "reason": "Low protein is not the reason enamel cannot repair itself. The added sentence gives the accepted reason and keeps the protein fact. The read-aloud speaks this sentence.",
+   "audio": true
+  },
+  {
+   "id": "ch10-b-F003",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence. Steroid hormones (Chapter 9) and amine hormones are not proteins.",
+   "reason": "'Protein hormones such as insulin' is exact and minimal. The read-aloud already says 'protein hormones'.",
+   "audio": false
+  },
+  {
+   "id": "ch10-b-F004",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the table and the lead-in. The table is the source's selection; Section 10.10 has the full agent table with a pH row.",
+   "reason": "The text is correct. Adding a table row is new content, and the full table is already in 10.10.",
+   "audio": false
+  },
+  {
+   "id": "ch10-b-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the target: page 597061 is Section 1.8, Intermolecular Interactions.",
+   "reason": "A one-word link 'previously' does not say where it goes. The new link text is correct. The read-aloud does not speak this sentence.",
+   "audio": false
+  },
+  {
+   "id": "ch10-b-F006",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the science: alpha-keratin has a long helical middle part with non-helical ends, so 'exclusively' is too strong and so is 'almost entirely'. Section 10.7 says 'mostly'. This check is from my own knowledge of the chemistry; I did not check a web source.",
+   "reason": "'Exclusively' is wrong. I used 'mostly', the word the other two places use.",
+   "new": [
+    "are mostly &alpha;-helical in conformation"
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch10-b-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the captions on the page: Figures 1, 3, 4, 5, 7 and 8 have a colon after the number; 2 does not.",
+   "reason": "Typo.",
+   "audio": false
+  },
+  {
+   "id": "ch10-b-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check: Figure 6 has no colon.",
+   "reason": "Typo.",
+   "audio": false
+  },
+  {
+   "id": "ch10-b-F010",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched the book: 'prophylaxis' appears on two pages and is not defined anywhere, including the Glossary.",
+   "reason": "An undefined clinical word in a general chemistry text. The three-word gloss is correct. The read-aloud does not speak this sentence.",
+   "audio": false
+  },
+  {
+   "id": "ch10-b-F011",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the raw HTML: an empty numbered list sits after the Summary paragraph.",
+   "reason": "Leftover markup. Deleting it is safe.",
+   "audio": false
+  },
+  {
+   "id": "ch10-b-F012",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the science: the fold of hemoglobin S is almost the same as normal hemoglobin. The valine makes a hydrophobic patch on the surface, and the molecules that have given up oxygen stick together into fibers. The Lecture Connection on the same page says this. This check is from my own knowledge of the chemistry; I did not check a web source.",
+   "reason": "'Changes the structure of hemoglobin so much' is misleading. I kept the reviewer's mechanism but made the change smaller: I left the last sentence and the name 'sickle cell anemia' as they are, because that name is correct for this form. The read-aloud speaks this passage.",
+   "new": [
+    "puts a hydrophobic patch on the surface of hemoglobin. After these hemoglobin molecules give up their oxygen, they stick to one another and form long fibers that bend the red blood cells from a rounded shape into a sickle shape. Sickled cells do not function properly and block blood flow, a medical condition called sickle cell anemia, illustrated in the figure here."
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch10-b-F013",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Checked the terms: sickle cell anemia is the current name for the form with valine in both beta chains, which is the case this paragraph describes. The Glossary lists both names.",
+   "reason": "The name is not wrong. This is a choice between two correct terms.",
+   "audio": false
+  },
+  {
+   "id": "ch10-b-F014",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Computed 2 x 141 + 2 x 146 = 574.",
+   "reason": "The old sentence reads as if the beta chains hold 574 residues. The read-aloud already has the corrected wording.",
+   "audio": false
+  },
+  {
+   "id": "ch10-b-F015",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked against standard descriptions: type 1 is too little insulin, type 2 is a poor response to insulin. The insulin molecule works normally. This check is from my own knowledge of the chemistry; I did not check a web source.",
+   "reason": "'Malfunctioning of insulin' is not accurate. The new sentence is. The read-aloud does not speak the old sentence.",
+   "audio": false
+  },
+  {
+   "id": "ch10-b-F016",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": false,
+   "severity": "Minor",
+   "check": "Checked from my own knowledge: Gly-His-Lys binds copper and occurs in human plasma; its wound-healing effects come from laboratory studies and it is not an approved treatment. I did not check a web source.",
+   "reason": "The page states an unsourced health effect as fact. 'Is being studied for' is safer. I kept 'human' from the original and dropped the new plasma claim, which would need its own source. The read-aloud says 'helps with wound healing'.",
+   "new": [
+    "is a human copper-binding peptide that is being studied for wound healing and skin repair."
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch10-b-F017",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked from my own knowledge: an inhaled insulin has been approved in the United States since 2014. I did not check a web source. The chemistry only rules out swallowing.",
+   "reason": "'Must be injected' is too absolute. The new wording says what the chemistry shows. The read-aloud speaks this sentence.",
+   "audio": true
+  },
+  {
+   "id": "ch10-b-F018",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched the book: Chapters 12 and 15 say people with PKU 'lack' the enzyme, or that it is 'missing' or 'non-functional'.",
+   "reason": "'Missing' is the simplification the book uses in several places. Changing one of them does not help.",
+   "audio": false
+  },
+  {
+   "id": "ch10-b-F019",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Figure 10.5.1: human chain A positions 8 to 10 are Thr-Ser-Ile. Bovine insulin has Ala-Ser-Val there and Ala at B30. Serine at A9 is the same in both, so three positions differ. This check is from my own knowledge of the chemistry; I did not check a web source.",
+   "reason": "The old sentence lists position 9 as replaced. The new sentence gives the three real differences. The read-aloud already says 'only a few positions'.",
+   "audio": false
+  },
+  {
+   "id": "ch10-b-F020",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Computed 60 x log10(20) = 78.06, so 20^60 is about 1.2 x 10^78.",
+   "reason": "The old sentence is incomplete and states an approximate value as exact. The read-aloud already says 'about'.",
+   "audio": false
+  },
+  {
+   "id": "ch10-b-F021",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence; the MathJax is kept unchanged in the new text.",
+   "reason": "Grammar fix. The read-aloud already has the corrected wording.",
+   "audio": false
+  },
+  {
+   "id": "ch10-b-F022",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Figure 10.6.1: the rotation arrows are labelled phi and psi. The body text says 'the other single bonds in the peptide backbone rotate freely'.",
+   "reason": "'Sigma bonds' is not taught in this book. The new caption uses the book's own words and names the two symbols in the picture.",
+   "audio": false
+  },
+  {
+   "id": "ch10-b-F025",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the science: in proteins in general, beta sheets favour bulky and branched residues (valine, isoleucine, tyrosine, phenylalanine), and glycine is uncommon in them. Silk fibroin is the case with small side chains (glycine, alanine, serine). Searched the pages and the question bank: nothing else depends on the old sentence. This check is from my own knowledge of the chemistry; I did not check a web source.",
+   "reason": "The general statement is false, and valine is not a short side chain. Limiting it to silk is correct. The read-aloud speaks the old sentence.",
+   "audio": true
+  },
+  {
+   "id": "ch10-b-F026",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the science: proline and hydroxyproline together are roughly a fifth of collagen's residues, so neither X nor Y is 'usually' one of them. Figure 10.7.5 on the same page says 'often'. This check is from my own knowledge of the chemistry; I did not check a web source.",
+   "reason": "The text disagrees with its own figure, and 'often' is right. The read-aloud says 'usually'.",
+   "audio": true
+  },
+  {
+   "id": "ch10-b-F027",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": false,
+   "severity": "Minor",
+   "check": "Opened the picture and had the Commons page fetched. File:Beta-meander1.png is public domain. Its author field names Xenonblast, but its description also names 'Jason Koval & Kevin Cartwright' as author. I did not compare the two files pixel by pixel.",
+   "reason": "The picture has no credit and the licence is fine. But the source page names two different authors, so the author should choose the credit wording and where it goes.",
+   "audio": false
+  },
+  {
+   "id": "ch10-b-F028",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": false,
+   "severity": "Minor",
+   "check": "Opened both drawings and had the Commons pages fetched. File:Beta_sheet_bonding_parallel-color.svg and the antiparallel file are both own work by Fvasconcellos, released to the public domain. The local drawings match those well-known drawings in layout and colour. I did not compare them pixel by pixel; the first reviewer did.",
+   "reason": "The two drawings have no credit. Author and licence are confirmed at the source. The credit is a short parenthesis and is not spoken in the read-aloud.",
+   "audio": false
+  },
+  {
+   "id": "ch10-b-F030",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the picture and counted: six red arrows and two light gray arrows, side by side, pointing in alternating directions.",
+   "reason": "The old alt text gives the wrong count and leaves out the alternating directions, which is the point of the picture.",
+   "audio": false
+  },
+  {
+   "id": "ch10-b-F031",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence. The MathJax is kept.",
+   "reason": "Grammar fix, and 'side by side' avoids using 'parallel' loosely just before it is defined. The read-aloud already has a correct version.",
+   "audio": false
+  },
+  {
+   "id": "ch10-b-F032",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked against Chapter 7: the backbone N-H belongs to an amide, not an amine.",
+   "reason": "Wrong functional-group name. The fix is correct. The read-aloud does not use the word.",
+   "audio": false
+  },
+  {
+   "id": "ch10-b-F033",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check: the hydrogen bonds are between amide C=O and N-H groups.",
+   "reason": "Wrong functional-group name. The fix uses the page's own notation.",
+   "audio": false
+  },
+  {
+   "id": "ch10-b-F034",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the page. The Professor Tip says the exam answer is hydrogen bonds between backbone C=O and N-H groups. The definition box says only 'between atoms'.",
+   "reason": "A student who memorises the definition box would give an answer the page itself marks as incomplete. Naming the groups is correct for helix, sheet and triple helix.",
+   "audio": false
+  },
+  {
+   "id": "ch10-b-F037",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read 10.8 and CONVENTIONS.md (four R-group interactions, no metal coordinate bonds). The figure marks the metal ion 'not covered in this course' and so does the sentence before it. The caption lists it with no note.",
+   "reason": "The caption goes against a settled convention. The fix lists the four and keeps the metal ion as a note.",
+   "audio": false
+  },
+  {
+   "id": "ch10-b-F038",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Had two clinical sources fetched. Merck Manual (professional): the pulse oximeter cannot tell normal hemoglobin from carboxyhemoglobin and gives a falsely high reading; its list of signs has no skin colour. CDC clinical guidance: the conventional two-wavelength pulse oximeter is not accurate when carboxyhemoglobin is present. Neither source supports 'the patient looks pink'. I could not find a quoted source for 'does not turn blue' either.",
+   "reason": "'The patient looks pink' is not a reliable sign and should go. I dropped the skin-colour claim altogether and kept the pulse-oximeter point, which both sources confirm. The read-aloud speaks the old sentence.",
+   "new": [
+    "A standard pulse oximeter can still read normal while the tissues starve."
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch10-b-F039",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the page: it does not explain why some proteins need more than one chain.",
+   "reason": "Real mismatch, but rewriting a learning objective is the author's decision.",
+   "audio": false
+  },
+  {
+   "id": "ch10-b-F040",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence. A large share of proteins are single chains, so 'several' understates it.",
+   "reason": "One-word fix. The read-aloud already says 'Many'.",
+   "audio": false
+  },
+  {
+   "id": "ch10-b-F041",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the caption: 'a heme molecule inserted into cavities' mixes one and many. The rest of the page says 'heme group'.",
+   "reason": "Grammar fix; the new sentence is correct.",
+   "audio": false
+  },
+  {
+   "id": "ch10-c-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the left panel. Labels: APP, Beta-secretase, Gamma-secretase, sAPP-beta, Beta-amyloid Peptide, Oligomers, Fibrils, PLAQUE, Cell Membrane. No helix or sheet is drawn.",
+   "reason": "The caption describes something the picture does not show. The new caption says what both panels show and matches the alt text. The credits after it are untouched.",
+   "audio": false
+  },
+  {
+   "id": "ch10-c-F003",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the page: the Summary, the Professor Tip and the Key Terms all say the primary structure stays intact.",
+   "reason": "The definition contradicts the rest of the page. The read-aloud says 'almost intact'.",
+   "audio": true
+  },
+  {
+   "id": "ch10-c-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the science: an unfolded chain is a loose, disordered coil, not a nearly straight line. The Lecture Connection says unfolded chains tangle.",
+   "reason": "Small accuracy fix. The read-aloud does not say 'almost linear'.",
+   "audio": false
+  },
+  {
+   "id": "ch10-c-F005",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read CONVENTIONS.md: 'Heavy metals ... bind -SH (also disrupt disulfides/salt bridges)'. The bullet follows that wording. This check is from my own knowledge of the chemistry; I did not check a web source.",
+   "reason": "The bullet matches the settled convention. The rewrite is not more accurate chemically.",
+   "audio": false
+  },
+  {
+   "id": "ch10-c-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the food chemistry: whipped cream is held mainly by partly merged fat globules; whipped egg white is held by proteins unfolded at the air surface. Searched the book: the Lecture Connection table uses only egg white, and no question uses whipped cream. This check is from my own knowledge of the chemistry; I did not check a web source.",
+   "reason": "Whipped cream is a poor example of protein denaturation. The read-aloud speaks the old sentence.",
+   "audio": true
+  },
+  {
+   "id": "ch10-c-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence. 'Stronger' is not supported and 'them' has no noun.",
+   "reason": "Grammar and accuracy fix. The read-aloud says 'stronger hydrogen bonding'.",
+   "audio": true
+  },
+  {
+   "id": "ch10-c-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence.",
+   "reason": "Grammar fix. The read-aloud already has a correct version.",
+   "audio": false
+  },
+  {
+   "id": "ch10-c-F009",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the objectives and the Lecture Connection.",
+   "reason": "Real gap, but adding a learning objective is the author's decision.",
+   "audio": false
+  },
+  {
+   "id": "ch10-c-F010",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the page: two headings later it says a protein 'can also lose function' by misfolding, and the Chapter Guide calls that a third way.",
+   "reason": "The page contradicts 'the two ways'. The read-aloud speaks the old words.",
+   "audio": true
+  },
+  {
+   "id": "ch10-c-F012",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the subsection: it already says hydrolysis needs 'strong acid and hours of heating in the lab' or enzymes.",
+   "reason": "The difference is already stated. The fix adds a new sentence that is not needed.",
+   "audio": false
+  },
+  {
+   "id": "ch10-c-F013",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Had a reference page on relaxers fetched: the active agent is usually a strong alkali (lye or no-lye hydroxides); 'thio' relaxers use ammonium thioglycolate. So the row is true for thio relaxers only.",
+   "reason": "The row is not false, but it reads as if all relaxers use thioglycolate. The author should choose between 'hair perms' and 'hair perms and thio relaxers'. He may want to keep relaxers as an example.",
+   "audio": false
+  },
+  {
+   "id": "ch10-c-F014",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read part (c) and its solution. As written it is not clear which agent acts on which protein. The solution compares a reducing agent with alcohol on a cysteine-free protein, which is what the new wording asks. The answer stays correct.",
+   "reason": "The question is hard to parse. The new wording asks the same thing clearly, and 'hair perm' is right whatever the author decides about relaxers. The read-aloud speaks the old question.",
+   "audio": true
+  },
+  {
+   "id": "ch10-c-F015",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the answer against the reworded question.",
+   "reason": "'No.' answers the yes/no question directly. Use it with the reworded question. The read-aloud says 'not at all'.",
+   "audio": true
+  },
+  {
+   "id": "ch10-c-F017",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the page: the section text says 'some human proteins'. Proteins differ in heat stability.",
+   "reason": "One-word accuracy fix. The read-aloud does not speak this clause.",
+   "audio": false
+  },
+  {
+   "id": "ch10-c-F018",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted in the page files: 84 pages have header cells with no scope attribute and 33 have it. This is a simple table with a header row.",
+   "reason": "A simple table with th cells in a header row works for screen readers without scope. It is a book-wide pattern; if wanted, add scope to all tables by script.",
+   "audio": false
+  },
+  {
+   "id": "ch10-c-F019",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Had the Commons page fetched. File:Protein_folding.png: own work by DrKjaergaard, released to the public domain, description 'Chymotrypsin inhibitor 2 from pdb file 1LW6'. It matches the caption. 19 credits in the book already link to Commons this way.",
+   "reason": "The source link is correct and completes the credit. It covers Figure 1 only; the two links for Figure 2 were not given as edits and I did not check them.",
+   "audio": false
+  },
+  {
+   "id": "ch10-c-F022",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Tested the short rule and the proposed addition on lysine, aspartate and alanine at pH 7.4. Short rule as it stands: alanine above its pI comes out -NH2, net -1, but the sentence before it and Worked Example 1 say zwitterion, net 0; aspartate comes out -2; lysine comes out +2. So the problem is real. Proposed addition ('within a couple of pH units of the pI, still draw the zwitterion'): alanine passes. Aspartate fails: 7.4 is 4.4 units above 3.0, so the rule gives -NH2 and net -2, but the book says -NH3+ and net -1. Lysine is unclear: 7.4 is 2.3 units below 9.7, and 'the zwitterion' of lysine is not defined; either reading can give a wrong structure. The 'couple of pH units' test is safe only for neutral side chains, and the book has no pKa values to say more.",
+   "reason": "The proposed addition fixes alanine but not aspartate or lysine. Any wording that passes all three changes the author's lecture rule, so he must decide it, together with the same rule in Section 10.2. Wording that passed all three tests when I worked them: 'in strong acid everything that can be protonated is; in strong base everything that can lose an H+ has; at pH 7.4 every carboxyl group is -COO- and every amine group is -NH3+. Comparing the pH with the pI then gives the sign of the net charge: positive below the pI, negative above it, and about zero close to it.' Lysine at 7.4: -COO-, two -NH3+, net +1, and 7.4 is below 9.7 so positive. Aspartate at 7.4: two -COO-, one -NH3+, net -1, and 7.4 is above 3.0 so negative. Alanine at 7.4: -COO- and -NH3+, net 0, close to its pI. It needs one more clause for histidine, whose ring is mostly neutral at 7.4. It uses no pKa values.",
+   "audio": false
+  },
+  {
+   "id": "ch10-c-F023",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read both pages. The exam names are four, but the 10.1 table has a 'Nonpolar, aromatic' row, so 'aromatic' is used in the chapter as a sub-group.",
+   "reason": "This changes a learning objective. The author should decide whether to drop 'aromatic' from it.",
+   "audio": false
+  },
+  {
+   "id": "ch10-c-F024",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence and Section 10.9: myoglobin is one chain and has no quaternary structure.",
+   "reason": "'Myoglobin has none' reads as no chains. The fix is correct.",
+   "audio": false
+  },
+  {
+   "id": "ch10-c-F025",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Compared with Key Idea 6 and Section 10.2: lysine 9.7, arginine 10.8. 9.7 is not in '10 to 11'.",
+   "reason": "Number mismatch on the same page.",
+   "audio": false
+  },
+  {
+   "id": "ch10-c-F028",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the widget link: it filters out one question and draws 14 from the whole proteins bank. Counted the bank: 86 questions; 42 of them are on Sections 10.1 to 10.3. So the description ('peptide bonds, naming peptides and the four levels') does not match.",
+   "reason": "The description is wrong for this set. The same box is on the Practice Games page (finding ch10-d-F016), so I used the same sentence in both places.",
+   "new": [
+    "<p>A mixed set from the whole chapter: amino acids and charge, peptides, the four levels of protein structure, and denaturation. Your progress is saved in this browser.</p>"
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch10-c-F029",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the question: it states the one fact needed (glucose is bonded to the amino group of the first amino acid).",
+   "reason": "The question can be answered as written. A cross-reference is a nice extra, not a fix.",
+   "audio": false
+  },
+  {
+   "id": "ch10-c-F030",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Case Question 10.4: its own answer sends students to Section 10.2. Page 597155 is Section 10.2.",
+   "reason": "The list leaves out a section the answer relies on. The link is correct and the HTML is well formed.",
+   "audio": false
+  }
+ ],
+ "new_findings": [
+  {
+   "id": "v-ch10-1-N001",
+   "severity": "Moderate",
+   "category": "SCIENCE",
+   "page": "597155, 597165",
+   "issue": "The same above-the-pI / below-the-pI rule is stated in two more places that are not in this batch. (1) Section 10.2, first Professor Tip: 'at a pH below the pI the functional groups are protonated ... above the pI the functional groups are deprotonated' and 'Within a couple of pH units of the pI, draw the zwitterion'. The second sentence is safe only for neutral side chains: lysine at pH 7.4 is 2.3 units from its pI and is net +1, not net zero. (2) Section 10.12, Problem 10.3 answer: 'Below the pI ... the amino acid picks up H+ (COO- becomes COOH)', which is wrong for lysine at pH 7.4.",
+   "fix": "When the author settles the rule (findings ch10-a-F018 and ch10-c-F022), change these two places in the same pass, and re-record Section 10.2.",
+   "author_call": true
+  }
+ ],
+ "not_checked": []
+}

@@ -1,0 +1,209 @@
+[
+ {
+  "page": "597052",
+  "section": "14",
+  "kind": "credit",
+  "text": "Opener photo: \"Human skeletal muscle tissue 2 - TEM\" by Louisa Howard, Dartmouth Electron Microscope Facility",
+  "source_given": "Wikimedia Commons link https://commons.wikimedia.org/wiki/File:Human_skeletal_muscle_tissue_2_-_TEM.jpg; Public domain (released by the author)",
+  "status": "credit complete",
+  "note": "Alt text content questioned (see findings)."
+ },
+ {
+  "page": "597052",
+  "section": "14",
+  "kind": "credit",
+  "text": "Rosa illustration (rosa-14.jpg)",
+  "source_given": "Illustration created with ChatGPT (OpenAI); released under CC0",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597052",
+  "section": "14",
+  "kind": "credit",
+  "text": "Video \"Cellular Respiration\" (Amoeba Sisters), embedded",
+  "source_given": "\"Video by the Amoeba Sisters on YouTube, embedded here. It is not covered by this book’s Creative Commons license.\" https://www.youtube.com/watch?v=eJ9Zjc-jdys",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597052",
+  "section": "14",
+  "kind": "claim",
+  "text": "A 30-minute walk after dinner lowers Rosa’s after-dinner glucose readings because working muscle takes up glucose",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Consistent with standard diabetes guidance; no source on the page. Box carries a \"not medical advice\" line."
+ },
+ {
+  "page": "597052",
+  "section": "14",
+  "kind": "claim",
+  "text": "Metformin: rare but serious lactic acidosis; risk higher with poor tissue oxygen (severe infection, heart failure, dehydration) or when kidneys cannot clear the drug",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Matches the FDA metformin label warning as I know it; no source on the page. Not checked online."
+ },
+ {
+  "page": "597052",
+  "section": "14",
+  "kind": "claim",
+  "text": "Respiratory therapists care for patients with breathing trouble and give oxygen for hypoxia or carbon monoxide poisoning",
+  "source_given": "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook: Respiratory Therapists, https://www.bls.gov/ooh/healthcare/respiratory-therapists.htm",
+  "status": "sourced",
+  "note": ""
+ },
+ {
+  "page": "597200",
+  "section": "14.1",
+  "kind": "credit",
+  "text": "Adapted text: Ball, Hill and Scott, The Basics of GOB Chemistry, 20.3",
+  "source_given": "Linked source page; CC BY-NC-SA 3.0; page licensed CC BY-NC-SA 4.0",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597200",
+  "section": "14.1",
+  "kind": "credit",
+  "text": "Video 1: \"Glycolysis: An Overview\" (NDSU Virtual Cell), embedded",
+  "source_given": "\"NDSU VCell Production's animation; for more information please see Vcell, NDSU\" https://www.vcell.science/",
+  "status": "credit incomplete",
+  "note": "No statement of the video’s license or that it is outside the book license, unlike other embedded videos."
+ },
+ {
+  "page": "597200",
+  "section": "14.1",
+  "kind": "claim",
+  "text": "Thiamine deficiency (alcohol use disorder, after bariatric surgery, prolonged vomiting) → Wernicke encephalopathy: confusion, eye-movement problems, unsteady gait",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard clinical teaching; no source on the page."
+ },
+ {
+  "page": "597200",
+  "section": "14.1",
+  "kind": "claim",
+  "text": "A large glucose load can precipitate Wernicke encephalopathy; thiamine is given with, or before, IV dextrose in at-risk patients",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Wording (\"with, or before\") is consistent with current practice as I know it; needs a citation."
+ },
+ {
+  "page": "597200",
+  "section": "14.1",
+  "kind": "claim",
+  "text": "High resting lactate with no cardiac or respiratory cause is a clue to thiamine deficiency",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Biochemically sound (blocked pyruvate dehydrogenase); no source on the page."
+ },
+ {
+  "page": "597201",
+  "section": "14.2",
+  "kind": "credit",
+  "text": "Adapted text: Ball, Hill and Scott, The Basics of GOB Chemistry, 20.4",
+  "source_given": "Linked source page; CC BY-NC-SA 3.0; page licensed CC BY-NC-SA 4.0",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597201",
+  "section": "14.2",
+  "kind": "credit",
+  "text": "Figure 14.2.1, mitochondrion cutaway drawing",
+  "source_given": "\"Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0.\"",
+  "status": "credit complete",
+  "note": "Source and license named, no link. The drawing looks like the public-domain Wikimedia \"Animal mitochondrion diagram\" by Mariana Ruiz Villarreal that the source book reused; not verified."
+ },
+ {
+  "page": "597201",
+  "section": "14.2",
+  "kind": "credit",
+  "text": "Two NDSU Virtual Cell videos (citric acid cycle; electron transport chain), embedded",
+  "source_given": "\"NDSU VCell Production's animation … Vcell, NDSU, Animations\" https://www.vcell.science/",
+  "status": "credit incomplete",
+  "note": "No license statement or \"not covered by this book’s license\" line."
+ },
+ {
+  "page": "597201",
+  "section": "14.2",
+  "kind": "claim",
+  "text": "Hans Krebs proposed the cycle in 1937; 1953 Nobel Prize in Physiology or Medicine",
+  "source_given": "NobelPrize.org, Hans Krebs, https://www.nobelprize.org/prizes/medicine/1953/krebs/facts/",
+  "status": "sourced",
+  "note": ""
+ },
+ {
+  "page": "597201",
+  "section": "14.2",
+  "kind": "claim",
+  "text": "Peter Mitchell, chemiosmotic hypothesis, 1978 Nobel Prize in Chemistry",
+  "source_given": "NobelPrize.org, Peter Mitchell, https://www.nobelprize.org/prizes/chemistry/1978/mitchell/facts/",
+  "status": "sourced",
+  "note": ""
+ },
+ {
+  "page": "597201",
+  "section": "14.2",
+  "kind": "claim",
+  "text": "A cell may contain 100–5,000 mitochondria",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "From the source text; commonly quoted range."
+ },
+ {
+  "page": "597201",
+  "section": "14.2",
+  "kind": "claim",
+  "text": "Resting skeletal muscle uses a modest share of a resting adult’s oxygen; strenuously working muscle uses most of the oxygen taken in",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Reasonable physiology, worded without numbers; no source."
+ },
+ {
+  "page": "597201",
+  "section": "14.2",
+  "kind": "claim",
+  "text": "Older sources count 3 ATP per NADH and 2 per FADH2 (12 per acetyl CoA); current values 2.5 and 1.5 (10 per acetyl CoA)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Course convention (CONVENTIONS.md); arithmetic checked."
+ },
+ {
+  "page": "597202",
+  "section": "14.3",
+  "kind": "credit",
+  "text": "Adapted text: Malik, Introduction to Organic and Biochemistry, 9.4",
+  "source_given": "Linked source page; \"public domain\" with link to the Public Domain Mark",
+  "status": "credit complete",
+  "note": "License of the Malik book not re-checked online."
+ },
+ {
+  "page": "597202",
+  "section": "14.3",
+  "kind": "credit",
+  "text": "Video \"The Krebs Cycle Explained (Aerobic Respiration)\" (BioMan Biology), embedded",
+  "source_given": "\"BioMan Biology on YouTube, embedded by link; not covered by this book’s license\" https://youtu.be/UZlmm-yzWrQ",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597202",
+  "section": "14.3",
+  "kind": "claim",
+  "text": "Regulation: ATP inhibits and ADP activates citrate synthase; NADH inhibits and ADP activates isocitrate dehydrogenase; acetyl CoA and NADH inhibit pyruvate dehydrogenase",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard biochemistry (matches Lehninger-level accounts); α-ketoglutarate dehydrogenase, a third control point, is left out by choice."
+ },
+ {
+  "page": "597202",
+  "section": "14.3",
+  "kind": "claim",
+  "text": "Fumarase accepts only fumarate (trans) and makes only L-malate",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard biochemistry; correct."
+ }
+]

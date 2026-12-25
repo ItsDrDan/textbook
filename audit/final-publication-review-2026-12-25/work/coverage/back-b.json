@@ -1,0 +1,17 @@
+{
+ "packet": "back-b",
+ "pages_reviewed": [
+  "597271"
+ ],
+ "images_viewed": 0,
+ "images_total": 0,
+ "assessment_items": 0,
+ "not_reviewed": [
+  "The four Fundamentals-derived sections 11.6, 15.1, 15.9 and 15.11: original source of the LibreTexts text not traced (searches and candidate pages did not match).",
+  "Third-party Wikimedia Commons images credited by author name only (no file link) in Sections 4.7, 9.3, 10.6, 10.7, 10.9, 13.1: licenses not looked up, except Tollens (5.4), Benedict (5.4), chirality hands (5.5), carboxypeptidase (10.8), protein folding (10.10) and insulin (10.6), which matched.",
+  "Ball-derived sections other than Chapter 1 were tested only against OpenStax Chemistry 2e Chapters 2, 4, 7, 10 and 20 and the 2012 Ball original; other possible upstream sources were not tested.",
+  "Whether the opener photos were only cropped; who made the slide figures and AI illustrations."
+ ],
+ "limits": "The packet page has no images and no assessment items. To do the cross-check I also read the attribution notes of all 125 section pages, fetched their 115 LibreTexts source pages, the 125 live book pages (license tags), the 2012 archive of the Ball book, 18 OpenStax Chemistry 2e pages and the Commons records, and opened 5 images on other pages (Figures 1.4.3, 1.4.4 and the three panels of 10.7.1). Text matching is by exact sentence (10+ words) after removing punctuation, so reworded borrowing is undercounted. Legal conclusions (CK-12 terms, the publisher's attribution-removal request) need the OER librarian.",
+ "summary": "The list itself is accurate against the section pages: 115 of 115 rows match the page's own note on source section, link, book and license; all section numbers and titles are current; the 10 new sections match; nothing is missing. Every stated source license was confirmed at the source (84 Ball pages CC BY-NC-SA 3.0, 20 Malik pages public domain, 11 Fundamentals pages CC BY-NC-SA 3.0, 15 Commons photos, OpenStax, IntechOpen).\nPage-level marking is sound: all 95 NC-SA-derived pages say \"This page is licensed CC BY-NC-SA 4.0\" and are tagged ccbyncsa 4.0 on the live site. No No-Derivatives or third-party all-rights-reserved material was found.\nThe real problem is upstream: the LibreTexts copies are not only what their labels say. Section 1.8 is about 30% verbatim OpenStax Chemistry 2e text, 1.3 about 20%, 7.9 is an OpenStax feature box, and 7.10 is mostly CK-12 text (a non-CC license). None of this is credited, and three OpenStax figures are credited to Ball.\nOne third-party photo (5.2) has no license. Seven notes say the text is \"reproduced unchanged\" when it was edited.\nThis page should also state the license of the adapted pages in this book, and cover the AI illustrations and the read-aloud recordings.\nFor the librarian: Ball/Hill/Scott are named although LibreTexts and the 2012 archive withhold the names at the publisher's request."
+}

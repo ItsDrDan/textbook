@@ -1,0 +1,19 @@
+{
+ "packet": "ch11-b",
+ "pages_reviewed": [
+  "597170",
+  "597171",
+  "597172",
+  "597173"
+ ],
+ "images_viewed": 23,
+ "images_total": 23,
+ "assessment_items": 50,
+ "not_reviewed": [
+  "The 14-question 'Try It: Enzymes and vitamins' set embedded in 11.8 (iframe). Its questions are drawn from the shared question bank, which the bank packets review; none were opened here.",
+  "The read-aloud recordings for 11.5, 11.6 and 11.7 (audio not played).",
+  "The linked lab manual PDF and virtual lab for Experiment 14, the Enzyme Bench, and the full-size concept map link (links not opened)."
+ ],
+ "limits": "The NIH Office of Dietary Supplements site returned HTTP 403 to direct fetches, so the vitamin tables were checked against the reviewer's knowledge of the fact sheets plus web-search snippets of the ODS pages (vitamin K coenzyme statement, B12 storage, metformin and vegan wording were confirmed that way). The 2025 Almond Almanac PDF was too large to fetch, so the 73% world share and page numbers were not confirmed. FDA and DailyMed pages cited in 11.7 were not re-fetched. The review text for 11.5 and 11.6 omitted their Learning Objectives boxes; these were read from the raw HTML. 23 image references = 21 different picture files (the vitamin K1 answer picture and the glucose picture each appear twice); every file was opened.",
+ "summary": "All four pages were read in full and all 23 pictures opened. No Critical or Major findings. Every worked example, practice problem, exercise and case question (49 items) was solved independently and every keyed answer is correct. All drawn structures (retinol, niacin, vitamin C, thiamine, TPP, vitamin K1, serine and phosphoserine, lactate, pyruvate, maltose, glucose, glucose-6-phosphate) are chemically correct. Nine Moderate entries covering five separate issues: (1) 11.5 and the guide say the fat-soluble vitamins are not coenzymes, but vitamin K is one (three places plus one repeat); (2) 11.5 and the guide's Key Terms say water-soluble vitamins are not stored and are unlikely to be toxic, with no mention of B12 storage or B6 and niacin toxicity; (3) the nursing box says metformin and a vegan diet 'all lead to' B12 deficiency; (4) 11.5 has a single leftover learning objective that does not match the page; (5) the shoe analogy in 11.6 puts the regulator in the active site and defines allosteric wrongly. Minor findings are wording and consistency: cAMP cross-reference points to Chapter 12 (should be 13 and 15), 'Every enzyme is a protein' versus 11.1, insulin called a peptide, CYP3A undefined, selenium listed as a metal ion, ATCase regulatory-site detail, troponin listed as an enzyme in the guide, a few figure and caption details. The Chapter Guide agrees with Sections 11.1 to 11.7 on every summary point checked, apart from the items above. Sources: the two Valley Connection boxes and the 11.7 clinical boxes are well sourced and the CDC, CDPH, NCCIH and MedlinePlus claims were verified; the two vitamin tables carry no source line. Equity: the lactase passage handles ancestry carefully; the folic acid box would be stronger with the CDC's stated reason for the higher risk."
+}

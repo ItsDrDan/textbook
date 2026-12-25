@@ -1,0 +1,672 @@
+{
+ "batch": "v-ch08-1",
+ "results": [
+  {
+   "id": "ch08-a-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the picture for Example 8.1.1(a): H-C=O at the top, a middle carbon with HO on the left and H on the right, CH2OH at the bottom. Nothing in the picture says 'sugar'. The question is 'Which compounds would be classified as carbohydrates?' and the Solution says (a) is one. The alt texts of (b), (c), (d) and the four Exercise pictures are neutral. Old matches once.",
+   "reason": "The word 'sugar' hands the answer to a screen-reader user. 'A three-carbon chain' plus the rest of the alt text still gives every atom a sighted student sees.",
+   "audio": false
+  },
+  {
+   "id": "ch08-a-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the Professor Tip in the source. 'Every other carbon' occurs 6 times on the page: Tip (1), Lecture Connection (1, finding F006), and the Exercise 8.1.1 answer (2 in the tap-to-open copy, 2 in the print key). The book's own Exercise 8.2.1 answer already says 'an OH on each of the other carbons'. The read-aloud script (audio/8.1.json) speaks the Tip and the answer with the same phrase.",
+   "reason": "In everyday English 'every other carbon' means alternate carbons, which would be a wrong rule. The new wording is correct and matches Section 8.2. The first reviewer's edit covered only the Tip, so I added the two copies of the Exercise 8.1.1 answer.",
+   "extra_edits": [
+    {
+     "file": "pages/live/597134.html",
+     "old": "<summary>Answer</summary><div>(a) Not a carbohydrate: it has a ketone, but the third carbon (CH<sub>2</sub>) has no OH. (b) A carbohydrate: an aldehyde with an OH on every other carbon (an aldotetrose). (c) A carbohydrate: a ketone with an OH on every other carbon (a ketotetrose).",
+     "new": "<summary>Answer</summary><div>(a) Not a carbohydrate: it has a ketone, but the third carbon (CH<sub>2</sub>) has no OH. (b) A carbohydrate: an aldehyde with an OH on each of the other carbons (an aldotetrose). (c) A carbohydrate: a ketone with an OH on each of the other carbons (a ketotetrose)."
+    },
+    {
+     "file": "pages/live/597134.html",
+     "old": "<strong>Exercise 8.1.1</strong></p><div>(a) Not a carbohydrate: it has a ketone, but the third carbon (CH<sub>2</sub>) has no OH. (b) A carbohydrate: an aldehyde with an OH on every other carbon (an aldotetrose). (c) A carbohydrate: a ketone with an OH on every other carbon (a ketotetrose).",
+     "new": "<strong>Exercise 8.1.1</strong></p><div>(a) Not a carbohydrate: it has a ketone, but the third carbon (CH<sub>2</sub>) has no OH. (b) A carbohydrate: an aldehyde with an OH on each of the other carbons (an aldotetrose). (c) A carbohydrate: a ketone with an OH on each of the other carbons (a ketotetrose)."
+    }
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch08-a-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence in the source (old matches once). Glucose has an OH on all five non-carbonyl carbons, so 'alternate carbons' would be wrong. The read-aloud script speaks this sentence.",
+   "reason": "Same ambiguous phrase as F005. 'Almost all of the other carbons' is correct and plain.",
+   "audio": true
+  },
+  {
+   "id": "ch08-a-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Compared the live page with the stored copy of the source text (sections/src_597134.html). The source has 'about 60%-65% by mass of the average diet'; the live page has 'about half of the calories in the average U.S. diet' with a 2017-2018 USDA citation, and it adds an answer to the exercise. So the text was changed. The new sentence is word for word the one already used on 8.2, 8.3, 8.5, 8.6 and 8.7. Old matches once; the link tags around it are untouched.",
+   "reason": "'Reproduced unchanged' is false, and the source licence asks that changes be noted. The replacement is the book's own standard credit sentence, so this is a correction of fact, not a new licence decision.",
+   "audio": false
+  },
+  {
+   "id": "ch08-a-F008",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the bullet in the source. Chapter 12 pages (597176, 597184, Glossary 488232) use 'sugar-phosphate backbone'. The backbone of DNA and RNA is alternating sugar and phosphate, so 'the sugar backbone' is loose. The read-aloud script speaks this bullet. The proposed text has a raw en dash; this page writes every dash as an entity.",
+   "reason": "The fix is right and small. I only changed the raw en dash to &ndash; so the page keeps its entity style.",
+   "new": [
+    "Ribose and deoxyribose are the sugars in the sugar&ndash;phosphate backbone of RNA and DNA (Chapter 12)."
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch08-a-F010",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the picture: (a) one bulb with a circle full of double arrows; (b) two bulbs, one circle with a single horizontal double arrow and one with a single vertical double arrow. No polarizer is drawn. The page text under the next photo says a second sheet turned 90 degrees blocks the light, the opposite of what the old alt text says. Old matches once, inside the alt attribute.",
+   "reason": "The old alt text describes things that are not in the picture and gets the physics backwards. The new text says what is drawn.",
+   "audio": false
+  },
+  {
+   "id": "ch08-a-F011",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the two objectives and the page: the Lecture Connection, Examples 1 and 2 and the Try It set also teach Fischer projections and enantiomers, diastereomers and epimers.",
+   "reason": "The gap is real, but adding a learning objective is the author's call (it may also touch the course-outline mapping). Decide whether to add the third objective.",
+   "audio": false
+  },
+  {
+   "id": "ch08-a-F012",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched the Chapter 5 pages (597102 to 597108) for 'epimer': 0 hits; 'diastereomer' is there 32 times in 5.5. On this page 'epimer' is defined in the table that follows. The read-aloud script does not contain this sentence.",
+   "reason": "The cross-reference credits Chapter 5 with a word it never uses. The six added words fix that and change nothing else.",
+   "audio": false
+  },
+  {
+   "id": "ch08-a-F013",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the Note in the source: 'another type of stereoisomers than'. Old matches once and ends on the same <em> tag as new, so the link that follows is untouched. The read-aloud script already says 'a different type of stereoisomer from the cis-trans isomers'.",
+   "reason": "A plain grammar error. The new wording matches what the recording already says.",
+   "audio": false
+  },
+  {
+   "id": "ch08-a-F017",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the page order: the galactose and fructose paragraphs do point to Figure 8.3.3, which sits lower down in the Lecture Connection. The caption of Figure 8.3.1 already tells the reader 'The three sugars are drawn as Fischer projections later on this page.' The figure number is right.",
+   "reason": "The reference is correct and the page already says where the drawings are. The extra pointer is harmless but is a clarity preference, below the bar for a publication fix. Moving the figure would be the author's choice.",
+   "audio": false
+  },
+  {
+   "id": "ch08-a-F018",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the one objective and Practice 8.3 (unit conversion and clinical cut-offs).",
+   "reason": "Real gap, but adding a learning objective is the author's decision. Decide whether to add the blood glucose objective.",
+   "audio": false
+  },
+  {
+   "id": "ch08-a-F019",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence: 'several clinical tests with laboratory animals', followed by the rat study. 'Clinical' means studies in people. Old matches once. The read-aloud script does not contain this phrase.",
+   "reason": "Wrong word. 'Studies' is correct and changes nothing else.",
+   "audio": false
+  },
+  {
+   "id": "ch08-a-F020",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read both sentences on the page: 'The only documented risk ... is ... PKU' and, four paragraphs on, the 2023 IARC 'possibly carcinogenic' listing with JECFA keeping the acceptable daily intake. 'Well-established' is accurate: PKU is the one risk that carries a required label, and the IARC listing is a hazard call on limited evidence. I did not open the WHO page again; the page already cites it. Old matches once. Not in the read-aloud script.",
+   "reason": "'Only documented' is an absolute that the page's own IARC paragraph strains. One word fixes it and adds no new claim.",
+   "audio": false
+  },
+  {
+   "id": "ch08-a-F022",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence. The standard diagnostic test is a fasting value and a 2-hour value after 75 g of glucose (from my own knowledge of the ADA criteria the page cites; not re-opened). 'For several hours' is loose but not false for an introductory text.",
+   "reason": "The current sentence is acceptable at this level. The replacement adds new clinical detail (a three-hour version in pregnancy) that would need its own source. If the author wants the detail, that is his call.",
+   "audio": false
+  },
+  {
+   "id": "ch08-a-F023",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Computed 50 g/L x 3.4 kcal/g = 170 kcal/L and 50 g/L x 4 kcal/g = 200 kcal/L. Web search of DailyMed labels for 5% Dextrose Injection, USP: caloric value 170 kcal/L, calculated on 3.4 kcal/g of dextrose hydrous. The book teaches 4 kcal/g for carbohydrate in Chapters 13 to 15.",
+   "reason": "The number is right and the reviewer's explanation is factually right, but it adds a new claim to a clinical box. The author should decide whether to add the short note on 3.4 kcal/g or leave the value as it is.",
+   "audio": false
+  },
+  {
+   "id": "ch08-a-F025",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the photo: a wooden honey dipper held over a split biscuit, honey dripping onto it, a jar of honey beside it, more biscuits behind. There is no spoon. Old matches once, inside the alt attribute.",
+   "reason": "The alt text names the wrong object. The new one says what is in the photo.",
+   "audio": false
+  },
+  {
+   "id": "ch08-a-F026",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Compared the live page with the stored source copy (sections/src_597137.html). The source sentence 'You might wonder why the aldehyde reacts with the OH group on the fifth carbon atom...' is gone from the live page, which has its own wording. The page-bottom line on the same page says 'Written by ... with text adapted from'. Figure 8.4.2 is marked 'redrawn'. The new sentence is the one used on 8.2, 8.3 and 8.5 to 8.7. Old matches once.",
+   "reason": "'Reproduced unchanged' is false and contradicts the credit at the bottom of the same page. The replacement is the book's standard sentence.",
+   "audio": false
+  },
+  {
+   "id": "ch08-a-F027",
+   "verdict": "AUTHOR",
+   "valid": "could not check",
+   "severity_ok": true,
+   "check": "Opened Figure 8.4.3 (figures/Slide36.png). The labels are in a serif face with a small-capital D and italic Greek letters, which is not the style of the SVG figures on the page. An earlier review file (tools/REVIEW_2026-11-13.md) calls it 'your slide'. Nothing in the repo says who drew it, so I could not confirm or rule out an outside source.",
+   "reason": "Only the author knows where the drawing on Slide 36 came from. He should confirm he drew it; if it came from a publisher slide set it needs a redraw. The same question applies to the other slide pictures in this chapter (Slide38, 40, 41, 42, 43).",
+   "audio": false
+  },
+  {
+   "id": "ch08-a-F028",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Figure 8.4.2: part (b) shows only the two five-membered fructose rings and the open chain. From my own knowledge, fructose in water is mostly the six-membered ring (about 70%), so 'three forms' is a simplification for fructose. The Lecture Connection says the five-membered ring is 'the fructose ring you will draw'.",
+   "reason": "The science point is right, but six-membered fructose rings are outside what this course teaches. The author should decide whether the caption should mention them or stay simple.",
+   "audio": false
+  },
+  {
+   "id": "ch08-a-F029",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the bullet. The section text says mutarotation is the 'ongoing interconversion between anomeric forms'; the Chapter Guide key term says 'The interconversion of the alpha and beta ring forms of a sugar in solution through the open-chain form.' The bullet instead gives the name to 'the cyclization ... equilibrium'. Old matches once; the <strong> tags are kept. The read-aloud script does not use the old wording.",
+   "reason": "The bullet names the wrong thing. The new clause makes it match the book's own definition.",
+   "audio": false
+  },
+  {
+   "id": "ch08-a-F032",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the three steps. The practice line has no written answer on the page, but the lead-in to the same list says 'the Chapter Guide adds mannose', and the Chapter Guide has the mannose video. Checked Problem 8.70: it does ask for alpha-D-mannose and has a keyed drawing (C2 up, C3 up, C4 down, CH2OH up, C1 OH down), so the proposed pointer is accurate.",
+   "reason": "Nothing is wrong, and the page already sends the student to the Chapter Guide for mannose. The pointer is an optional extra, below the bar; it would also change the recording.",
+   "audio": false
+  },
+  {
+   "id": "ch08-a-F033",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Practice 8.4(d) and its key. 'Glycoside' is not defined until 8.5 and 8.6, but the stem says 'in which C1 is an acetal', which is the one fact needed. The keyed answer (no mutarotation; an acetal does not open in water) is correct. The proposed description of methyl alpha-D-glucoside is chemically right.",
+   "reason": "The question can be answered as written and the key is right. Explaining the name is a clarity preference, not a fix. It is safe to apply if the author wants it; it would change the recording.",
+   "audio": false
+  },
+  {
+   "id": "ch08-b-F001",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the table row. From my own biochemistry: glucuronic acid is made by oxidizing C6 of UDP-glucose (UDP-glucose dehydrogenase), with C1 held in the bond to UDP. The page itself teaches that a ring hemiacetal opens to the aldehyde and is oxidized at C1, so 'protected in a ring' cannot be the reason. The same phrase is in Chapter Guide Summary 6 (597141), in the hint of bank item fb-3B-2082, and in the read-aloud script for 8.5. The book already uses 'carrier molecule' (carnitine) and explains UDP-glucose in Chapter 13.",
+   "reason": "The problem is real. The reviewer's text also changed 'liver enzymes' to 'enzymes (in the liver, for example)', which is not needed, so I kept the author's words and changed only the reason. I added the two other copies so the book stays consistent.",
+   "new": [
+    "Made by liver enzymes while C1 is bonded to a carrier molecule, so only C6 is oxidized."
+   ],
+   "extra_edits": [
+    {
+     "file": "pages/live/597141.html",
+     "old": "oxidize C6 only (enzymes, C1 protected in the ring)",
+     "new": "oxidize C6 only (enzymes, with C1 bonded to a carrier molecule)"
+    },
+    {
+     "file": "bank/carbs.json",
+     "item": "fb-3B-2082",
+     "field": "h",
+     "old": "C1 is protected in a ring while the enzyme works.",
+     "new": "C1 is bonded to a carrier molecule while the enzyme works."
+    }
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch08-b-F002",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the bullet and the table under it. 'Most disaccharides except sucrose' is slightly loose wording, but the meaning is clear and the table lists maltose and lactose as reducing and sucrose as not.",
+   "reason": "The statement is correct and clear enough. This is a wording preference.",
+   "audio": false
+  },
+  {
+   "id": "ch08-b-F003",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Figure 8.5.2 (Slide42). The bottom line is 'sugar-CHO + 2Cu2+ --NaOH--> sugar-COOH + Cu2O(s)'. It is not atom-balanced and shows the acid form. That is how the whole book writes organic reactions (reagent over the arrow), and the page text calls the product gluconic acid, a sugar acid. The first figure on the same page shows the carboxylate.",
+   "reason": "A reagent-over-arrow scheme is normal at this level and agrees with the page text. A caption disclaimer is not needed.",
+   "audio": false
+  },
+  {
+   "id": "ch08-b-F004",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the single objective and the page (reducing sugars, Benedict's test, three sugar acids, sugar alcohols, Try It set).",
+   "reason": "Real gap, but new learning objectives are the author's decision.",
+   "audio": false
+  },
+  {
+   "id": "ch08-b-F005",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the two clinical boxes and the property bullets. Only the neonatal jaundice statement has a source (MSD Manual). The Dental Hygiene box, the Clinitest scale, the 180 mg/dL threshold and the property values have none. I did not check each value against an outside source; none looked wrong to me.",
+   "reason": "The claims are unsourced. Which sources to add, and how many, is the author's choice.",
+   "audio": false
+  },
+  {
+   "id": "ch08-b-F006",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Figure 8.6.4. The picture shows two six-membered rings, carbons numbered 1 to 5, ring O at the back of each, the name 'Disaccharide W' and nothing else. Part (a) asks the student to identify the two monosaccharides; the key says both are D-glucose. Checked every position in the alt text against the drawing: left ring C1 bond up to the bridge, C2 OH down, C3 OH up, C4 OH down, CH2OH up; right ring C1 OH up, C2 OH down, C3 OH up, C4 H up and bond down to the bridge, CH2OH up. All correct. Old matches once.",
+   "reason": "The word 'glucose' gives away part (a). Swapping in 'sugar' fixes that, but it also drops what 'glucose' implied, that each ring has an oxygen in it, which a sighted student sees. I added 'each with the ring oxygen at the back' so nothing visible is lost. Carbon numbers stay because they are printed in the picture.",
+   "new": [
+    "Haworth projections of two six-membered sugar rings, each with the ring oxygen at the back, joined by an oxygen bridge."
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch08-b-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the lactose hydrolysis picture. There is no wavy bond. In D-galactose and D-glucose the OH on C1 is drawn straight out to the side with a blue asterisk, and the footnote says 'We use this convention for writing the hydroxyl group on the anomeric carbon when we do not wish to specify either the alpha or the beta anomer.' Old matches once, inside the alt attribute.",
+   "reason": "The alt text describes a wavy bond that is not there. The new text describes the convention that is drawn.",
+   "audio": false
+  },
+  {
+   "id": "ch08-b-F008",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched the NIDDK Definition & Facts page (the page's own source 1). It says lactose intolerance is having digestive symptoms after consuming lactose; lactose malabsorption is not digesting all the lactose; 'Not everyone with lactose malabsorption has digestive symptoms' and 'Only people who have symptoms are lactose intolerant.' The 68% and 36% figures are given for malabsorption. The read-aloud script speaks this sentence. Chapter Guide Summary 4 (597141) repeats the old idea: 'missing lactase is lactose intolerance'.",
+   "reason": "The page treats low lactase and lactose intolerance as the same thing; its own source separates them. I changed the last clause from 'many people with low lactase have few or no symptoms' to 'not everyone with low lactase has symptoms', which is exactly what NIDDK says. I added the matching phrase in the Chapter Guide.",
+   "new": [
+    "When lactase is low, the lactose in milk is not fully digested (lactose malabsorption). A person who gets symptoms from the undigested lactose is said to be lactose intolerant; not everyone with low lactase has symptoms."
+   ],
+   "extra_edits": [
+    {
+     "file": "pages/live/597141.html",
+     "old": "missing lactase is lactose intolerance",
+     "new": "low lactase can cause lactose intolerance"
+    }
+   ],
+   "audio": true
+  },
+  {
+   "id": "ch08-b-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched the NIDDK Treatment page. It puts changing the diet first and says lactase products 'can help some people manage their symptoms'. It does not rank lactase products as the most common treatment. The sentence comes from the source textbook. Old matches once; the sentence still reads correctly after the paragraph before it. The read-aloud script says 'The most common treatment is to take a lactase preparation'.",
+   "reason": "The ranking has no support and does not match current patient guidance. The fix removes the ranking and keeps the fact.",
+   "audio": true
+  },
+  {
+   "id": "ch08-b-F010",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Computed the WCAG contrast ratio myself: link blue #127bc4 on the box background #eef7ee is 4.12 to 1 (4.51 to 1 on white). The box background is set inline on the Valley Connection div. The suggested #0b5c99 gives 6.38 to 1. I did not rerun the axe scan.",
+   "reason": "Confirmed, but the Valley Connection box is used across the book, so the colour fix belongs in the shared style. The author should choose the link colour (or a white box) once for all pages.",
+   "audio": false
+  },
+  {
+   "id": "ch08-b-F011",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the two objectives and the page (naming the linkage, reducing or not, hydrolysis products, Example 1, Try It set).",
+   "reason": "Real gap, but new learning objectives are the author's decision.",
+   "audio": false
+  },
+  {
+   "id": "ch08-b-F012",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the Dental Hygiene, Lactulose and Nursing boxes and the sucrose paragraph: none has a source line. The Fresno County statement names the Census but has no link or year. I did not check each claim against an outside source.",
+   "reason": "The claims are unsourced. Which sources to add is the author's choice.",
+   "audio": false
+  },
+  {
+   "id": "ch08-b-F013",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Listed the heading tags on the page: h2 Lactose, h3 Example, h5 Exercise, h5 To Your Health, h2 Sucrose. So a level is skipped. But the same h5 box heading is the template used across the book: 100 of them on 39 pages (71 box headings are h3). I could not check how an h3 Exercise heading renders in the live theme.",
+   "reason": "Real, but it is a book-wide template pattern, not a one-page slip. Changing two headings here would leave 98 others. The author should decide whether to change them all in one scripted pass and check the result on a live page.",
+   "audio": false
+  },
+  {
+   "id": "ch08-b-F014",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as F013: the To Your Health heading is an h5 under an h2, and the same pattern is on 39 pages.",
+   "reason": "Same as F013: decide once for the whole book.",
+   "audio": false
+  },
+  {
+   "id": "ch08-b-F015",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read both passages on the page: the Lactose section says 'a normal pattern called lactase non-persistence'; the Valley Connection says 'a common condition called lactase nonpersistence'. NIDDK (fetched) gives the 68% worldwide figure, so it is the usual adult pattern. Old matches once. The read-aloud script does not include the Valley Connection sentence.",
+   "reason": "The page describes the same thing two ways. The fix uses the author's own words from earlier on the page. The optional extra sentence the reviewer mentions is not part of the edit.",
+   "audio": false
+  },
+  {
+   "id": "ch08-b-F016",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence. In the source the sentence went on to 'a less active form' in adults; that half was replaced, so 'one form of the enzyme' now points to nothing. The rest of the sentence says the intestine 'makes much less lactase after early childhood'. Old matches once. Not in the read-aloud script.",
+   "reason": "A leftover phrase that suggests two enzymes. The new wording is correct and plain.",
+   "audio": false
+  },
+  {
+   "id": "ch08-b-F017",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Web search on penicillin fermentation: lactose was the classic carbon source, modern plants feed sugar in controlled amounts, and some current descriptions still list lactose in the medium. I found nothing that shows the sentence is now false. The first reviewer also marked low confidence.",
+   "reason": "I could not confirm the claim is wrong, and the replacement adds a new unsourced claim (tablet filler). Leave it unless the author wants to update the example.",
+   "audio": false
+  },
+  {
+   "id": "ch08-b-F018",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched the page: the sucrose link is 'alpha-1,beta-2' in the main text, Summary and answer; 'alpha,beta(1->2)' in the table; 'alpha,beta-1,2' in Figure 8.6.3. The page explains that alpha(1->4) and alpha-1,4 are the same, but not these. Old matches once; entities are kept.",
+   "reason": "Three spellings of one bond with no bridge. Five words in the table tie them together.",
+   "audio": false
+  },
+  {
+   "id": "ch08-b-F022",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the Nursing box. Fetched NIDDK: lactose intolerance means having symptoms; the causes of low lactase are lactase nonpersistence, injury to the small intestine, rare congenital deficiency and premature birth. So 'is the loss of lactase' defines the condition by its cause. The author's list of causes is not wrong. Not in the read-aloud script.",
+   "reason": "The definition needs fixing so it agrees with F008, but the reviewer also rewrote the list of causes, which is not needed. I kept the author's list and changed only the definition.",
+   "new": [
+    "is having digestive symptoms because lactase is low, from a genetic difference, the normal decline with age, or injury to the intestinal lining."
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch08-b-F023",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted in the source: 'non-persistence' once, 'nonpersistence' once. NIDDK Symptoms & Causes (fetched) spells it 'lactase nonpersistence'. Old matches once and does not overlap the F008 sentence that follows it.",
+   "reason": "One term, two spellings. Use the source's spelling. Spelling only, so the recording is not affected.",
+   "audio": false
+  },
+  {
+   "id": "ch08-b-F024",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence (from the source text). From my own knowledge, chitin is usually ranked the second most abundant polysaccharide after cellulose, well ahead of glycogen; the page itself names chitin lower down. The next sentence ('These three are referred to as homopolymers') still works. The read-aloud script says 'The three most abundant are starch, glycogen, and cellulose.'",
+   "reason": "The ranking is not right. The replacement makes no ranking claim and keeps the paragraph intact.",
+   "audio": true
+  },
+  {
+   "id": "ch08-b-F025",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the page: besides heparin (Nursing box) it names hyaluronic acid (Lecture Connection, first paragraph) and alginate (Dental Hygiene box). Both fit the page's own definition of a heteropolymer (sugar acids, amino sugars). All three are inside the Lecture Connection. The read-aloud script does not include this sentence.",
+   "reason": "The page says it returns to only one heteropolymer and then names three. The fix makes the pointer true.",
+   "audio": false
+  },
+  {
+   "id": "ch08-b-F026",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the Career Focus box: first paragraph 'patients with diabetes', last paragraph 'diabetic patients'. Old matches once. Not in the read-aloud script.",
+   "reason": "Person-first wording, already used in the same box. Small and safe.",
+   "audio": false
+  },
+  {
+   "id": "ch08-b-F027",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence: 'over 50% of all the carbon found in the vegetable kingdom'. The term is an old name for the plant kingdom. Old matches once. Not in the read-aloud script.",
+   "reason": "'Vegetable kingdom' is obsolete and a student may read it as food vegetables. 'Plant kingdom' is the same fact in current words.",
+   "audio": false
+  },
+  {
+   "id": "ch08-b-F028",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Figure 8.7.6. In the glycogen panel the beads branch every 2 to 5 units and one branch point is circled, while the label under it says 'branch (circled) about every 8-12 units'. The caption says 'each circle is one glucose'. Old matches once (the figcaption after the phone image).",
+   "reason": "The caption invites counting, and the count disagrees with the label. A few words in the caption fix it without a redraw.",
+   "audio": false
+  },
+  {
+   "id": "ch08-b-F030",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the amylopectin row. From my own knowledge, amylase and maltase cut only alpha(1->4) links; the alpha(1->6) branch points need isomaltase (alpha-dextrinase). The book does not teach that enzyme anywhere (Chapter 13 covers the glycogen debranching enzyme only).",
+   "reason": "The row is incomplete, not wrong. Adding the branch-point enzyme is new content, so the author should decide. It would also change the recording.",
+   "audio": true
+  },
+  {
+   "id": "ch08-b-F031",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence (from the source text) and bank item fb-3B-2295. It is true that the microbes, not the cow, use the glucose and the cow lives on their products. But cellulose is broken down to glucose and the animal does get its energy from it, so the sentence is acceptable at this level, and the bank item adds detail without contradicting it.",
+   "reason": "Correct enough for an introductory text. Rumen fermentation detail is outside the course.",
+   "audio": false
+  },
+  {
+   "id": "ch08-b-F033",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the page: the Textile Exchange statistic is the only outside citation. The two clinical boxes have none. I did not check each claim against an outside source.",
+   "reason": "The claims are unsourced. Which sources to add is the author's choice.",
+   "audio": false
+  },
+  {
+   "id": "ch08-c-F001",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened figures/batchFH/sucrose.svg as shown in Example 2. The picture has ring carbon numbers and the word 'sucrose' only. The problem asks 'What monosaccharides form when sucrase hydrolyzes sucrose?', so 'glucose ring' and 'fructose ring' in the alt text are the answer. Checked every position in the new alt text against the drawing: left ring CH2OH up on C5, OH down on C4, up on C3, down on C2, bond down from C1 to the bridge; right ring C2 on the left with CH2OH up and the bridge bond down, OH down on C3, OH up on C4, CH2OH down on C5. All correct, and it is a correct drawing of sucrose. Old matches once.",
+   "reason": "The alt text gives the answer. The replacement is accurate, but it never says the rings contain an oxygen, which a sighted student sees and needs to recognise the two sugars. I added 'each with the ring oxygen at the back'.",
+   "new": [
+    "alt=\"Haworth projection of sucrose: a six-membered ring on the left and a five-membered ring on the right, each with the ring oxygen at the back, joined by one bridging O. Left ring: CH2OH up on C5, OH down on C4, OH up on C3, OH down on C2, and a bond down from C1 to the bridging O. Right ring, drawn turned over so that its C2 is on the left: C2 carries a CH2OH up and the bond to the bridging O down; OH down on C3, OH up on C4, CH2OH down on C5. Ring H atoms are not drawn.\""
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch08-c-F002",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Searched the whole book for 'Key Idea'. It is the book's own name for the numbered Chapter Guide paragraphs: the About This Book page (597270) says 'the Chapter Guide's Key Ideas, the short version of the chapter', other guides cite 'Key Idea 4' and 'Key Idea 7', and the Chapter 9 guide (597150) has this same sentence.",
+   "reason": "'Key Idea' is not a leftover; it is the name the About This Book page gives these paragraphs. Changing it on this page only would make the guides inconsistent.",
+   "audio": false
+  },
+  {
+   "id": "ch08-c-F003",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Summary 9 and Section 8.3. The book refers to 'the slides' throughout the Lecture Connection blocks (for example 'as on the slides, alpha-1,4' in 8.6). Section 8.3 gives the general wording about older sources.",
+   "reason": "Not an error. Pointing to the lecture slides is the book's normal voice, and the range itself is right.",
+   "audio": false
+  },
+  {
+   "id": "ch08-c-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": false,
+   "severity": "Minor",
+   "check": "Read Case Question 8.2 and Summary 7 on the same page ('lactase cuts lactose's beta(1->4)'). Lactose is galactose beta(1->4) glucose and human lactase hydrolyzes it, so 'humans have no enzyme that breaks beta(1->4) bonds', read on its own, is too broad. Problem 8.4 in Section 8.9 already says 'glucose-glucose links in cellulose'. Old matches once (tap-to-open copy); entities are kept.",
+   "reason": "In context 'them' means the bonds of cellulose, so this is a precision fix, not a false statement; I would call it Minor. The added words are correct and stop a real mix-up with lactose.",
+   "audio": false
+  },
+  {
+   "id": "ch08-c-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": false,
+   "severity": "Minor",
+   "check": "Same sentence in the print answer key; same check as F004. Old matches once.",
+   "reason": "Print copy of F004. Both copies must change together. Minor, as for F004.",
+   "audio": false
+  },
+  {
+   "id": "ch08-c-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Problem figure 8.1. The picture shows the labels C1 to C6, CHO, HO/H on C2 and C3, H/OH on C4 and C5, CH2OH and the name 'Sugar Y'. The word aldohexose is not in it. Part (a) is 'classify it' and the key says 'an aldohexose'. The new alt text gives every label in the picture (carbon numbers are printed there). OH left, left, right, right is D-mannose, which matches the key. Old matches once.",
+   "reason": "The alt text states the answer to part (a). The replacement tells a blind student everything in the drawing and no more.",
+   "audio": false
+  },
+  {
+   "id": "ch08-c-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Problem figure 8.3. Ring carbons are numbered 1 to 5 only; the bridge runs C1-O-CH2 and the CH2 stands up from C5 of the lower ring; the only name is 'Disaccharide Z'. Part (a) asks for the two sugars and part (b) for the carbons joined; the old alt text says 'glucose rings' and 'carbon 6'. Checked the new text and the unchanged rest against the drawing: upper ring C1 bond down, OH down C2, up C3, down C4, CH2OH up; lower ring OH up C1, down C2, up C3, down C4, CH2 up on C5; ring oxygen at the back in both. All correct. Old matches once and the apostrophe is kept as in the source.",
+   "reason": "The alt text gives away (a) and half of (b). The replacement keeps every visible feature, adds the ring oxygen, and leaves the naming and numbering of the CH2 carbon to the student, as the picture does.",
+   "audio": false
+  },
+  {
+   "id": "ch08-c-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the stem, part (c) and the key. The stem says the strip 'detects the oxidation of glucose's C1 aldehyde'; (c) asks 'What reaction does the glucose test strip detect?'; the key is 'Oxidation of glucose's C1 aldehyde group'. 'Also' refers to nothing in the stem. With the clause removed, (c) is still answerable from Sections 8.3 and 8.5 (glucose oxidase oxidizes C1) and the key still fits. Old matches once; the question is not repeated in the print key.",
+   "reason": "The stem contains the answer to (c). Removing the clause fixes it and keeps the enzyme name the student needs.",
+   "audio": false
+  },
+  {
+   "id": "ch08-c-F010",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Problem 8.79 and its key: 'hemiacetal; acetal; anomeric; hydroxyl (alcohol OH)'. 'an ______ group' with 'hydroxyl' reads 'an hydroxyl group'. The second blank already uses 'a(n)'. Old matches once.",
+   "reason": "The article steers students away from the first keyed word. 'a(n)' fits every accepted answer.",
+   "audio": false
+  },
+  {
+   "id": "ch08-c-F011",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Section 8.7 gives 'about every 25-30 units' in the text, the table and Figure 8.7.2. The Problem 8.13 answer says 'about every 25'. Old matches once (tap-to-open copy).",
+   "reason": "Same fact, two numbers. Use the Section 8.7 range.",
+   "audio": false
+  },
+  {
+   "id": "ch08-c-F012",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Print key copy of the Problem 8.13 answer; same check as F011. Old matches once.",
+   "reason": "Print copy of F011. Both copies must change together.",
+   "audio": false
+  },
+  {
+   "id": "ch08-c-F013",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Problem 8.51 answer says 'about every 25 in amylopectin'; Section 8.7 says 25-30. The glycogen value (8-12) matches. The print key for 8.51 is just 'Glycogen', so there is no second copy. Old matches once.",
+   "reason": "Same mismatch as F011. Use the Section 8.7 range.",
+   "audio": false
+  },
+  {
+   "id": "ch08-c-F014",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "From my own knowledge, alginate is a copolymer of two uronic acids, D-mannuronic acid and L-guluronic acid (the guluronate blocks bind the calcium). Section 8.7 says 'a polymer of uronic acids'. The rest of the Problem 8.74 answer is right: mannonic (C1), mannaric (C1 and C6), mannuronic (C6), mannitol. Old matches once (tap-to-open copy); sub tags and entities are kept.",
+   "reason": "'The building block' is not right for a two-monomer polymer. 'One of the two building blocks' is.",
+   "audio": false
+  },
+  {
+   "id": "ch08-c-F015",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Print key copy of the Problem 8.74 answer; same check as F014. Old matches once.",
+   "reason": "Print copy of F014. Both copies must change together.",
+   "audio": false
+  },
+  {
+   "id": "ch08-c-F016",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "'Enediol' occurs once in the whole book, in this answer (the Chapter 4 hit the reviewer saw is inside the word 'benzenediol'). The chemistry is correct: a ketose reaches the aldose through an enediol in base. The print key for 8.41 is just 'Yes'.",
+   "reason": "The parenthesis is correct and does not affect the answer. An undefined word in passing is a style point, below the bar. Safe to delete if the author prefers.",
+   "audio": false
+  },
+  {
+   "id": "ch08-c-F017",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Problem 8.66 and its answer. The problem has no drawing, and the answer says 'right-hand' and 'left-hand'. Every maltose drawing in the chapter (Figures 8.6.1 and 8.6.2, Chapter Guide Example 4) puts the free hemiacetal on the right, and the 8.5 table uses the same words. The answer also says which C1 has the OH, so it is clear without the picture.",
+   "reason": "The answer is correct and can be followed. The added pointer is a clarity preference, below the bar.",
+   "audio": false
+  },
+  {
+   "id": "ch08-c-F018",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Print key copy of the Problem 8.66 answer; same check as F017.",
+   "reason": "Same as F017.",
+   "audio": false
+  },
+  {
+   "id": "ch08-c-F019",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Cumulative Problem 8.4 and its key. The question asks which 'forms a five-membered ring' (singular); the key gives fructose and ribose, with glucose six-membered. That is right at this course level (the fructose ring in sucrose, the ribose ring in RNA and ATP). Old matches once; the question is not repeated in the print key.",
+   "reason": "A singular question with a two-part key. The plural wording matches the key.",
+   "audio": false
+  }
+ ],
+ "new_findings": [],
+ "not_checked": []
+}

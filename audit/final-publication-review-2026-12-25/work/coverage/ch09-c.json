@@ -1,0 +1,17 @@
+{
+ "packet": "ch09-c",
+ "pages_reviewed": [
+  "597150"
+ ],
+ "images_viewed": 23,
+ "images_total": 23,
+ "assessment_items": 90,
+ "not_reviewed": [
+  "24 of the 74 bank questions served by the Try It: Lipids frame are structure- or table-based (ids fb-3B-0758 to 0767, 0850 to 0852, 0854 to 0861, 0945, 0946, 0950); I did not view their card images, so they are recorded as not checkable. They belong to bank packet bank-lipids-1.",
+  "For the other 50 Try It items I solved the stem and choices and checked the key and the right-answer explanation; I did not review the per-choice wrong-answer feedback or hints (bank-lipids-1).",
+  "The Try It frame, the concept-map link and the game-hub link were not opened in a browser by me; the coordinator's linkcheck.json and axe.json already cover this page (report.html link 200; axe: no violations listed).",
+  "The four videos are only listed here (they are embedded in 9.2); I did not watch them or check their captions."
+ ],
+ "limits": "23 image markers = 21 different files (glycerol and tristearin appear twice); all were opened, and chain lengths and double-bond positions were also counted from the SVG source. Melting points and clinical statements were checked against Sections 9.1 to 9.6 and my own knowledge; no web search was used, so the HDL finding cites trials from memory and is marked medium confidence. I could not check the Glossary's Spanish equivalents. In the bank JSON the field k is the calculator flag, not the key index (the key is always choice 0); the bank brief describes it as the key index.",
+ "summary": "The Chapter 9 guide is in good shape. Every summary statement, key term and reaction was compared with Sections 9.1 to 9.6 and the chapter opening page, and they agree; all COR 10 lipid topics are covered. All five worked examples, three case questions and eight exercises have correct answers, and all 21 figures are chemically right (16-, 18-, 12- and 20-carbon chains, cis C=C positions, beta-D-glucose, cortisol) with alt text that does not leak answers. One Major: Try It bank item fb-3B-0853 says pancreatic lipase breaks every ester bond, which contradicts Example 5 on this page, 9.2 and 15.1; the book's real answer is the item's distractor D. Five Moderate: Example 5 gives 'body pH' as the reason no salts form, against the book's own ionization rule; 'omega-3 oils help' reads as lowering LDL; 'higher HDL is protective' (inline and print copies) overstates the evidence; the Key Terms table omits required terms (hydrolyzable lipid, sphingomyelin, cerebroside, cephalin, thromboxane, leukotriene, fat-soluble vitamin). Seventeen Minor: wording ('melts like a saturated chain', 'The textbook's', 'Key Idea', 'nonpolar steroid'), the lipid row pointing to 9.2 instead of 9.1, undefined abbreviations TAG/FA/mp in the concept map and its alt text, 'a 18-carbon' in four alt texts, a duplicated Common Mistakes bullet, a missing 'cis' in Exercise 6, color-only 'purple boxes', and two unannounced new-tab links. No equity, licensing or heading-order problems found."
+}

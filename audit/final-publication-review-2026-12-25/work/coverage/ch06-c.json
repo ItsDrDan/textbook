@@ -1,0 +1,20 @@
+{
+ "packet": "ch06-c",
+ "pages_reviewed": [
+  "597116",
+  "597117",
+  "597118"
+ ],
+ "images_viewed": 55,
+ "images_total": 55,
+ "assessment_items": 27,
+ "not_reviewed": [
+  "Audio read-alouds for 6.8, 6.9 and 6.10: confirmed the player pages and audio files exist, did not listen or compare the spoken text with the page.",
+  "The four embedded videos: confirmed each exists and matches its title and channel; did not watch them or check that captions are present.",
+  "Try It on 6.8 (random reaction generator): read the generator code for the two reaction types; did not run the widget or its drawing tool.",
+  "Hands-on Lab (Equilibrium Park blood buffer) and the Experiment 6 lab manual PDF and virtual lab: links return HTTP 200; content not reviewed.",
+  "PDF/print output: the print answer key was judged from the HTML only."
+ ],
+ "limits": "The 55 image markers are 41 different picture files (14 are repeats in the print answer key); every file was opened and checked. The review text left out the Learning Objectives boxes on 6.8 and 6.9, so I read them from the raw HTML and compared every raw text block with the review text (nothing else was missing). Live rendering was checked signed out at desktop width only, for parts of 6.8 and 6.10; phone width was not checked. The 14 bank items in the 6.10 Try It were solved from the bank JSON (structures read from atom lists), not from rendered cards. I did not open the Malik source page to confirm its license tag. The 'reproduced unchanged' finding rests on the stored source copy in sections/src_597116.html.",
+ "summary": "No Critical or Major findings. All 27 assessed items (10 on 6.8 plus 2 generators, 1 on 6.9, 14 bank items on 6.10) have correct keys; every reaction, formula and structure I checked is right (triacetin C9H14O6, tristearin, tributyrin, aspirin, glycerol 3-phosphate, nitroglycerin equation balanced). Moderate (8): 6.8 credit line says the source text is 'reproduced unchanged' although it was edited; Example 6.8.1 solution figure colors contradict the sentence above it; 6.8 says enzyme digestion of a fat gives glycerol and points to 15.1, which teaches a monoacylglycerol; weak alt text on Figure 6.9.1; 6.10 objective and summary promise amine + acid reactions the page never shows; 6.10 never reconciles 'weak acid, small fraction ionized' with 'more than 99% ionized at blood pH'; the salicylate overdose box leaves out the early respiratory alkalosis; 6.10 has no worked example and only one practice item on body-pH ionization. Minor (18): heading levels (h3 then h5 on 6.8, h4 on 6.9), print answer key nesting and order on 6.8, small figure and wording points, an over-general statement about ester anesthetics, undefined 'physiological pH', a rendering gap in the MathJax zwitterion on 6.10, and a Public Domain Mark versus CC0 label mismatch for the Malik source. Cross-references (6.4, 6.10, 7.3, 7.11 Valley Connection, 9.2, 15.1, 4.10) all point to the right sections. All links and iframes on the three pages return HTTP 200. Any text change on these pages means the read-aloud for that section needs a re-record."
+}

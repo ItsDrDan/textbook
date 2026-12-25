@@ -1,0 +1,20 @@
+{
+ "packet": "ch14-a",
+ "pages_reviewed": [
+  "597052",
+  "597200",
+  "597201",
+  "597202"
+ ],
+ "images_viewed": 30,
+ "images_total": 30,
+ "assessment_items": 41,
+ "not_reviewed": [
+  "Video content (Amoeba Sisters, three NDSU Virtual Cell animations, BioMan Biology): not watched; accuracy and captions not checked.",
+  "Read-aloud audio players for 14.1–14.3: not played.",
+  "Try It: Citric Acid Cycle (22 bank items): each question, key and explanation was read from bank/metabolism.json and solved, but the live widget and its drawn figures were not viewed.",
+  "Print layout: whether the \"Let’s think\" answer and the Example solutions open in print was not tested."
+ ],
+ "limits": "No web checks were made; clinical statements (metformin lactic acidosis, thiamine and Wernicke encephalopathy) were judged from my own knowledge and are listed as unsourced, not as wrong. The chapter-page section summaries are not in the page HTML (they are stored page summaries of the sub-pages), so no old/new strings are given for them. The identification of features in the opener electron micrograph (Z lines and glycogen versus mitochondria) is my reading of the image at screen resolution, medium confidence. The license of the Malik source and the true origin of the Ball mitochondrion figure were not re-verified.",
+ "summary": "All eight citric acid cycle steps were checked against the standard cycle in the text, the eight step figures, Figure 14.3.1, Figure 14.3.2, the control figure and the table: every substrate and product structure (carbon counts, carboxylates, OH and C=O positions, trans fumarate, L-malate), enzyme name, enzyme class, coenzyme, both CO2 exits (steps 3 and 4), GTP at step 5 and the per-turn totals (3 NADH, 1 FADH2, 1 GTP, 2 CO2; 10 ATP) are correct and agree with each other.\nThe pyruvate dehydrogenase step (14.1) is correct: net equation balanced, CO2 from the carboxylate, NAD+ reduced, thioester formed, irreversible. Its coenzyme list is a simplification (FAD and lipoic acid left out) worded as if complete.\nAll 41 assessed items have correct keys; one practice part (14.3 Practice (a)) is ambiguous because both NAD+ and NADH + H+ are offered and \"involved\".\nOne Major: the summary shown under the 14.1 link on the chapter page states wrong chemistry (thiolase \"cleaving Acetyl-CoA to form Acyl-CoA\", glycolysis \"producing Acetyl-CoA\"). The 14.2 summary there contradicts the course ATP values.\nModerate science and teaching points: \"fat cannot be turned into glucose\" (should be fatty acids; glycerol can); the 14.3 paragraph that says the GTP reaction \"reverses\" to make ATP; learning objectives on 14.1 and 14.2 that do not match the pages; an unsourced clinical box on thiamine.\nAccessibility: the eight step-figure alt texts name the change but give no structures (eight Moderate findings, one pattern, each with replacement text); the opener micrograph alt text claims visible mitochondria that the crop does not clearly show; NDSU videos lack caption notes and print fallbacks; one link text (\"the Krebs cycle\") points to a video.\nThe rest is minor editing: GTP called ATP in two summary lines, a stray block quote and weak caption on Figure 14.2.1, a missing space, \"NADH + H+\" drawn on steps where no H+ is released, empty <dl> elements, and two Try It explanations that disagree with the page wording.\nStructure figures by the author are accurate and clear. No equity problems were found on these pages."
+}

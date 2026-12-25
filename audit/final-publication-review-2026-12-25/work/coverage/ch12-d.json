@@ -1,0 +1,17 @@
+{
+ "packet": "ch12-d",
+ "pages_reviewed": [
+  "597185",
+  "597242"
+ ],
+ "images_viewed": 5,
+ "images_total": 5,
+ "assessment_items": 88,
+ "not_reviewed": [
+  "Questions inside the three embedded Try It sets (random draws from the question bank; bank items belong to the bank packets).",
+  "The embedded games themselves were not played; only their URLs (all HTTP 200) and the mode, planet and hike names in the game source were checked.",
+  "Live ADAPT assignment settings (attempts, points, hints)."
+ ],
+ "limits": "The saved raw file pages/live/597242.html has no 'Review Games' section, but the live page (fetched 2026-12-25) and the review text do; that section was reviewed from the review text and the live page, and no old/new strings could be anchored for it. Every answer on 597185 occurs twice in the raw HTML (inline and print answer key); for answer fixes, 'old' anchors the inline copy and extra fields 'old2'/'new2' anchor the print-key copy (each checked to occur exactly once). 597185 raw HTML was compared with the live page for the strings used and matched. The Met-Ser-Asp figure was checked in its SVG source as well as the PNG.",
+ "summary": "All 85 numbered items on 12.11 (76 problems, 3 case-set questions, 6 cumulative problems) were solved independently; every sequence was translated with the standard genetic code by hand and by script. No answer key is wrong: every keyed letter, sequence, peptide, percentage and count agrees with my own work.\nOne Major finding: the answer figure for Problem 12.71 (met-ser-asp.svg) draws the aspartate side chain as a straight line with no visible CH2, so it reads as one carbon short; the text formula beside it is right.\nOne Moderate finding: Cumulative Problem 12.6(b) asks why tetracycline stains teeth, a fact the book never gives; adding 'it also binds calcium ions' to the question fixes it.\nTen Minor findings: a wrong chapter tag on Cumulative 12.5 (5 should be 1), thymine described as having amine groups, 'U to A' used for a DNA change in 12.72(c), 'flip the direction' wording in 12.69, 'many vaccines' in 12.49, no stop-codon note in 12.28, a table asked for but not given in 12.56, 'most common PKU mutation' without 'worldwide', a boilerplate word ('under'), and 'Unit 13' on the Chapter 12 games page.\n12.12 Practice Games: all links and frames answer; mode, planet and hike names match the game source; headings in order; link text is meaningful; card icons are decorative with empty alt. Axe results for both pages show no violations.\nNo equity, safety or licensing problems found. Clinical items (HbS, PKU, mRNA vaccine, acyclovir, ALARA) are accurate and suitably qualified; most carry no source on this page but are sourced in the sections they come from."
+}

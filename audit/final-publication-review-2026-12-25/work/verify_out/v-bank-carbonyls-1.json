@@ -1,0 +1,133 @@
+{
+ "batch": "v-bank-carbonyls-1",
+ "results": [
+  {
+   "id": "bank-carbonyls-1-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read show() in js/fbx.js: choices are shuffled unless the page turns that off. Stored choice 3 is CH3CH2OCH2CH2OH, and the new text copies that formula exactly as c[3] writes it. Its –OH and –OR are on different carbons, as the text says. The old text occurs once in w.",
+   "reason": "Position words fail on shuffled choices. Naming the compound fixes it.",
+   "audio": false
+  },
+  {
+   "id": "bank-carbonyls-1-F002",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Rebuilt the stored drawings in RDKit: the key is CCOC(C)(C)O, and the others are the ketal, the ether CCOC(C)C and CCOCC(C)O. The last one has the –OH and the ethoxy group on different carbons. The other two wrong drawings are already described in the sentence, so 'the remaining drawing' is clear. The old text occurs once in w.",
+   "reason": "Position words fail on shuffled choices. The replacement describes the drawing and is correct.",
+   "audio": false
+  },
+  {
+   "id": "bank-carbonyls-1-F003",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Rebuilt the stored drawings in RDKit: the key is CCCC(OC)OC, and the others are the hemiacetal, methyl butanoate and CCC(COC)OC. The last one has the two –OCH3 groups on different carbons. The other two wrong drawings are already described in the sentence. The old text occurs once in w.",
+   "reason": "Position words fail on shuffled choices. The replacement describes the drawing and is correct.",
+   "audio": false
+  },
+  {
+   "id": "bank-carbonyls-1-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Worked the equation: CH3CHO + 2 CH3OH gives CH3CH(OCH3)2 + H2O. The O in the water is the carbonyl O, and both acetal oxygens come from methanol. So the right answer has also lost the carbonyl oxygen, and the feedback's reason does not separate the ether from the acetal. fb-3B-0687 says the same ('The carbonyl O leaves in H2O'). The new text is correct. The old text occurs once in x[3].",
+   "reason": "The feedback gives a reason that is also true of the right answer. The replacement gives the real difference.",
+   "audio": false
+  },
+  {
+   "id": "bank-carbonyls-1-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 5.3: it describes hydration as water adding across a C=C, the H to one carbon and the OH to the other, which gives one new –OH. The book never shows water adding to a C=O. So 'giving two –OH groups' clashes with the only hydration students know. The new text is true for both cases. The old text occurs once in x[3].",
+   "reason": "The line would read as a wrong fact about hydration to a student of this book. The replacement is correct and neutral.",
+   "audio": false
+  },
+  {
+   "id": "bank-carbonyls-1-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the card picture: carbon a holds the OH, the ring O, a CH3 and a ring CH2. Ran molDesc on the stem: '5 carbons, 5-membered ring containing O, OH on a ring carbon'. The CH3 on carbon a is not spoken, and it decides hemiketal against hemiacetal. With the new stem a listener can work it out (ring of four C and one O, fifth carbon is the CH3 on a, so a has no H). The old text occurs once in q.",
+   "reason": "The stem already lists what carbon a holds; adding the CH3 states what the picture shows and makes the item answerable by ear. It does not give the answer away.",
+   "audio": false
+  },
+  {
+   "id": "bank-carbonyls-1-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the card picture: carbon a sits between the two ring O atoms and holds a CH3. Ran molDesc on the stem: '4 carbons, 5-membered ring containing O and O'. The CH3 position is not spoken. The new sentence is true to the picture. The old text occurs once in q, and it does not overlap the text changed in F008.",
+   "reason": "Small stem addition that states what the picture shows and lets a listener confirm the 'one H' in the key.",
+   "audio": false
+  },
+  {
+   "id": "bank-carbonyls-1-F008",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched all review text: 'protecting group' has no hits. The drawing is 2-methyl-1,3-dioxolane, a cyclic acetal; the compound is a protected aldehyde, not a protecting group. The reviewer's sentence is correct, but 'shield ... for a while' is vague. The old text occurs once in q.",
+   "reason": "The term is not taught and the sentence is loose. My wording keeps the reviewer's fix but uses the plain verb protect and drops 'for a while'.",
+   "audio": false,
+   "new": [
+    "Chemists make rings like the one shown to protect a C=O group during drug synthesis."
+   ]
+  },
+  {
+   "id": "bank-carbonyls-1-F012",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched the bank and the review text for OEt: this item is the only place. The new text writes the group out and changes nothing else. The old text occurs once in w.",
+   "reason": "Et is an abbreviation the book does not teach. Safe fix.",
+   "audio": false
+  },
+  {
+   "id": "bank-carbonyls-1-F014",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Table 5.2.1 on page 597103 gives 49 for propanal, and the text of 5.2 repeats 49 °C. Handbooks give 48 to 49. The edit has no field. The value is a cell in the figure table, f[0].rows[0][2], and 48 occurs once in the whole item.",
+   "reason": "The mismatch is real and 49 matches the book. The edit needs a proper anchor, so I give the cell path in extra_edits. The edit as written (field null) cannot be applied.",
+   "audio": false,
+   "new": [
+    "49"
+   ],
+   "extra_edits": [
+    {
+     "file": "bank/carbonyls.json",
+     "item": "fb-3B-0370",
+     "field": "f[0].rows[0][2]",
+     "old": "48",
+     "new": "49"
+    }
+   ]
+  },
+  {
+   "id": "bank-carbonyls-1-F015",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the choices: only one is an aldehyde, and the hint says formalin is an aldehyde solution. The reviewer's new hint does not work: methanoic acid also has one carbon and a C=O, and the stem already says formalin is a preservative. Section 5.2 says formaldehyde is a gas at room temperature and that formalin is that gas dissolved in water. Methanol, methanoic acid and acetone are liquids. The old text occurs once in h.",
+   "reason": "The hint does state the answer. My hint keeps the first clue and asks a question that only one choice fits, using facts from 5.2.",
+   "audio": false,
+   "new": [
+    "The “form-” prefix means one carbon. Formalin is a gas dissolved in water. Which one-carbon compound here is a gas at room temperature?"
+   ]
+  },
+  {
+   "id": "bank-carbonyls-1-F016",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted words: the key has about 20, the three wrong choices 5 to 8. The new key is correct and matches the bold phrase in the right-answer text ('it cannot hydrogen bond to itself'). No other field quotes the old choice. The old text occurs once in c[0].",
+   "reason": "Length alone marks the answer. The shorter key says the same thing.",
+   "audio": false
+  }
+ ],
+ "new_findings": [],
+ "not_checked": []
+}

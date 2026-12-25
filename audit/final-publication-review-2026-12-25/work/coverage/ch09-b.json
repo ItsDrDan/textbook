@@ -1,0 +1,18 @@
+{
+ "packet": "ch09-b",
+ "pages_reviewed": [
+  "597146",
+  "597147",
+  "597148",
+  "597149"
+ ],
+ "images_viewed": 44,
+ "images_total": 44,
+ "assessment_items": 35,
+ "not_reviewed": [
+  "Live behavior of the two animations (bilayer, ventilator), the four read-aloud players, the Amoeba Sisters video and the Try It widgets: not run. I checked that the audio files, animation keys and short-link pages exist in the repo and viewed the print stills.",
+  "Embedded Try It questions (27 bank items): solved from the bank text and stored structures, not from the rendered cards. Their full review (every distractor explanation, hints, rendered drawings) belongs to the bank packets."
+ ],
+ "limits": "Review text omitted the Learning Objectives boxes; I read them from the raw HTML. Carbon counts on the small raster structures (Malik and Ball figures) were made on enlarged copies and by bond spacing, so chain lengths there are good to about one carbon; they agree with the captions. Myelin lipid composition is from memory of the standard reference table (the NCBI page would not load). DailyMed and ChemistryViews links were not opened. Web checks done: CDC data brief 515, MedlinePlus cholesterol and RDS pages, CRICO guideline, the source page Ball 17.4, vitamin D and MS trials.",
+ "summary": "No Critical or Major findings. 47 findings: 15 Moderate, 32 Minor. All 44 pictures opened; every steroid drawing has the right ring system, carbon count and groups (cholesterol 27 C with OH on C3 and C5=C6; testosterone, estradiol, progesterone, cortisol, aldosterone, cholic acid and glycocholate all correct), and the membrane diagram shows carbohydrates only on the outer face. Transport figure and tonicity figure are correct. Moderate items: (1) 9.6 still says high HDL 'reduces' heart disease risk and calls HDL of 60 'protective' (three places); current evidence supports 'linked to', not cause. (2) 9.6 'elevated blood cholesterol leads to coronary artery disease' needs 'raises the risk of'. (3) 9.6 'about half of the body's cholesterol ... much of the rest is converted to cholic acid' (from the source) mixes location with fate. (4) 9.4 calls sphingomyelin 'the main lipid' of myelin in three places and describes multiple sclerosis as loss of sphingomyelin; the page's own MS box is right. (5) 9.4 vitamin D and MS claim is unsourced and overstated. (6) 9.5 says GLUT4 'only' moves when insulin signals. (7) The five source steroid drawings in 9.6 are low-resolution with a gap that makes ring C look open; redraw. (8) The lipoprotein picture in 9.6 has no caption or credit. (9) Learning objectives on 9.5 and 9.6 leave out transport, osmosis, the lipid panel, vitamins and lipid classification. Sex and gender wording in 9.6 is mostly careful (both sexes make both hormone types; gender-affirming care included); three small wording fixes are suggested. All 35 assessed items have correct keys; Practice 9.4(a) repeats the 'main lipid' overstatement and 9.4(c) accepts two answers. CDC and MedlinePlus numbers were checked against the live sources and are right."
+}

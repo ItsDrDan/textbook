@@ -1,0 +1,780 @@
+{
+ "batch": "v-back-1",
+ "results": [
+  {
+   "id": "back-a-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": false,
+   "severity": "Minor",
+   "check": "Read the glossary row and Section 11.5. The section says water-soluble vitamins are 'rapidly eliminated in the urine' and that thiamine 'stores are small'. It never says 'not stored'. Checked the fact on the web: MedlinePlus states that water-soluble vitamins are not stored and that vitamin B12 is the exception, held in the liver for many years. Section 11.5 itself teaches B12 deficiency (pernicious anemia, metformin, vegan diet).",
+   "reason": "The flat 'not stored' is wrong for vitamin B12. The new wording is correct, short and keeps the HTML subscript. This is a common textbook shortcut, so I rate it Minor. The same text is in tools/glossary_terms.py, so change it there too or a rebuild will undo the fix.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F002",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": false,
+   "severity": "Minor",
+   "check": "Read the glossary row and Section 8.5. The section's own rule is 'Reducing sugars have a free hemiacetal (an anomeric OH) that can open to an aldehyde', the same words as the glossary. The section then adds that ketoses count too because fructose rearranges to an aldose in the basic test solution, and its table and Example 1 list fructose as positive. Section 5.3 says that on exams 'hemiacetal' also covers hemiketals.",
+   "reason": "The real gap is small: the glossary leaves fructose out, and 'open to an aldehyde' does not fit a ketose. The reviewer's rewrite brings in 'hemiketal' wording that the book tells students they do not need. My text keeps the book's rule and adds fructose with the reason Section 8.5 gives. Minor, because the glossary matches the section's rule. The same text is in tools/glossary_terms.py, so change it there too or a rebuild will undo the fix.",
+   "new": [
+    "A sugar with a free hemiacetal that can open to an aldehyde and be oxidized; it gives a positive Benedict's test. Glucose, maltose and lactose are reducing, and so is the ketose fructose (it rearranges to an aldose in the basic test solution); sucrose is not."
+   ],
+   "audio": false
+  },
+  {
+   "id": "back-a-F003",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the glossary row, Section 1.8 and the solubility cut-offs in CONVENTIONS.md (alcohols up to 4 C, acids up to about 5 C). 1-Octanol and chloroform are polar molecules that do not dissolve in water.",
+   "reason": "The flat statement is too broad and could lead a student to call a long-chain alcohol soluble. 'Small ones tend to' is correct and agrees with Section 1.8. The same text is in tools/glossary_terms.py, so change it there too or a rebuild will undo the fix.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the glossary row and Section 10.1. For amino acids the book reads the amino group on the alpha carbon, with the carboxyl group at the top (Figure 10.1.2). Threonine and isoleucine have a second chiral carbon farther from the carboxyl group, and it holds no NH2, so the old wording points at the wrong carbon for them.",
+   "reason": "The fix is correct chemistry, small, and keeps the entities and the subscript. The same text is in tools/glossary_terms.py, so change it there too or a rebuild will undo the fix.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the glossary row and searched the whole book for 'nontoxic'. It appears once, in Section 15.9, as 'relatively nontoxic'. High blood urea is harmful, which is why BUN is measured (the glossary row says so itself).",
+   "reason": "One word, and it now matches the section the entry links to. The same text is in tools/glossary_terms.py, so change it there too or a rebuild will undo the fix.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F006",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Listed all 329 head terms from the page source. None is protein (alone), oligopeptide, hydrolyzable or saponifiable lipid, elimination reaction, or insertion or deletion mutation.",
+   "reason": "The gap is real. New glossary rows are new content, and each needs a Spanish term, an Index line and a page tag. The author decides which terms to add and how to word them.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the LibreTexts glossary script that the page loads (libretextsGlossarizer.js, buildBackMatter). It shows only the first term of each row and sorts by plain character order, so a term that starts with a Greek letter lands after 'zymogen'. In the page source the author already placed this row under its spelled-out name, and the Index already lists the spelled-out name. Counted spellings in the book: 28 with a hyphen (alpha-helix written with the Greek letter), 2 with a space.",
+   "reason": "The fix is safe. All old terms stay in the cell and the hyphen spelling used in the book is added for matching. The list will now show 'alpha helix' as the head word, after 'allosteric enzyme'. Change tools/glossary_terms.py too. Take care with tools/glossary_es.py, which pairs Spanish terms with rows by position.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the LibreTexts glossary script that the page loads (libretextsGlossarizer.js, buildBackMatter). It shows only the first term of each row and sorts by plain character order, so a term that starts with a Greek letter lands after 'zymogen'. In the page source the author already placed this row under its spelled-out name, and the Index already lists the spelled-out name.",
+   "reason": "The fix only swaps the order of the two terms, so nothing is lost. The list will now show 'alpha carbon' as the head word in the right letter group. Change tools/glossary_terms.py too. Take care with tools/glossary_es.py, which pairs Spanish terms with rows by position.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the LibreTexts glossary script that the page loads (libretextsGlossarizer.js, buildBackMatter). It shows only the first term of each row and sorts by plain character order, so a term that starts with a Greek letter lands after 'zymogen'. In the page source the author already placed this row under its spelled-out name, and the Index already lists the spelled-out name.",
+   "reason": "The fix only swaps the order of the two terms, so nothing is lost. The list will now show 'beta oxidation' as the head word in the right letter group. Change tools/glossary_terms.py too. Take care with tools/glossary_es.py, which pairs Spanish terms with rows by position.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F010",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the LibreTexts glossary script that the page loads (libretextsGlossarizer.js, buildBackMatter). It shows only the first term of each row and sorts by plain character order, so a term that starts with a Greek letter lands after 'zymogen'. In the page source the author already placed this row under its spelled-out name, and the Index already lists the spelled-out name.",
+   "reason": "The fix only swaps the order of the two terms, so nothing is lost. The list will now show 'beta-pleated sheet' as the head word in the right letter group. Change tools/glossary_terms.py too. Take care with tools/glossary_es.py, which pairs Spanish terms with rows by position.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F011",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the same script: only the first term of each row is shown. My count from the page source is 88 rows with more than one term, and 77 where the definition does not name the hidden term (the reviewer counted 85 and 75; the small gap comes from rows that list two spellings of one name).",
+   "reason": "The problem is real. Fixing it means adding 'Also called ...' text to many definitions or adding 'see' rows. The author chooses which way.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F012",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the intro sentence and the term cells. Rows such as 'introns, exons', 'ortho, meta, para', 'FAD, FADH2' and 'glycol, diol' are related terms, not the same thing, so the old sentence is false for them. On screen only the first term is shown (script read as above).",
+   "reason": "The new sentence is true for every row and for both the screen list and the printed table. It is plain and adds no new claim.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F013",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the script. Each definition is wrapped in one link with target=\"_blank\", the Link column text ('Section 5.3') is used only for the address, and no letter headings are made.",
+   "reason": "The behavior comes from the LibreTexts script. Adding the section number to every definition, or asking LibreTexts to change the script, is the author's choice.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F014",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Checked usage. The Spanish OpenStax chemistry text (Quimica 2e, Section 20.1) says 'estructura esquelética (también llamada estructura de ángulo de línea)'. A web search showed 'de esqueleto' used with 'representaciones', 'estructuras' and 'fórmulas' alike.",
+   "reason": "'Estructura' is in normal use in Spanish chemistry texts and mirrors the English head words (structure). The change is a preference, not a correction.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F015",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Sections 13.1 and 13.4. Section 13.1 has the heading 'Flavin adenine dinucleotide (FAD)', its structure and its riboflavin origin (16 uses of 'flavin'). Section 13.4 names FAD once, in the shuttle sentence, and never defines it. Page 597188 is Section 13.1. The NAD+ row already points to 13.1.",
+   "reason": "The link text and the page number both change and the HTML stays well formed. The page tag must move to the new section page as well, because the printed Index is built from tags (CONVENTIONS.md).",
+   "audio": false
+  },
+  {
+   "id": "back-a-F016",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Sections 13.1 and 13.4 as for the glossary row. FAD is defined in 13.1 and only mentioned once in 13.4.",
+   "reason": "One number changes in one list line. The page tag must move to the new section page as well, because the printed Index is built from tags (CONVENTIONS.md).",
+   "audio": false
+  },
+  {
+   "id": "back-a-F017",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Sections 13.1 and 13.4. Section 13.1 says 'its reduced form is represented as FADH2' and shows the reduction. Section 13.4 has one passing mention.",
+   "reason": "One number changes in one list line. The page tag must move to the new section page as well, because the printed Index is built from tags (CONVENTIONS.md).",
+   "audio": false
+  },
+  {
+   "id": "back-a-F018",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Sections 7.1 and 7.11. Section 7.1 defines the term in its classification rule ('4 (with a + charge) = quaternary ammonium ion'), Figure 7.1.2 and its naming table. Section 7.11 only applies it to acetylcholine. Page 597121 is Section 7.1. The primary, secondary and tertiary amine rows point to 7.1.",
+   "reason": "The link text and the page number both change and the HTML stays well formed. The page tag must move to the new section page as well, because the printed Index is built from tags (CONVENTIONS.md).",
+   "audio": false
+  },
+  {
+   "id": "back-a-F019",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Sections 7.1 and 7.11 as for the glossary row.",
+   "reason": "One number changes in one list line. The page tag must move to the new section page as well, because the printed Index is built from tags (CONVENTIONS.md).",
+   "audio": false
+  },
+  {
+   "id": "back-a-F020",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Sections 4.2 and 4.5. Section 4.2 defines primary, secondary and tertiary alcohols with a figure for each. Section 4.5 uses the classes for oxidation. Page 597091 is Section 4.2. The primary alcohol row already points to 4.2.",
+   "reason": "The link text and the page number both change and the HTML stays well formed. The page tag must move to the new section page as well, because the printed Index is built from tags (CONVENTIONS.md).",
+   "audio": false
+  },
+  {
+   "id": "back-a-F021",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Sections 4.2 and 4.5 as for the glossary row.",
+   "reason": "One number changes in one list line. The page tag must move to the new section page as well, because the printed Index is built from tags (CONVENTIONS.md).",
+   "audio": false
+  },
+  {
+   "id": "back-a-F022",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Sections 4.2 and 4.5. The tertiary alcohol definition and figure are in 4.2.",
+   "reason": "The link text and the page number both change and the HTML stays well formed. The page tag must move to the new section page as well, because the printed Index is built from tags (CONVENTIONS.md).",
+   "audio": false
+  },
+  {
+   "id": "back-a-F023",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Sections 4.2 and 4.5 as for the glossary row.",
+   "reason": "One number changes in one list line. The page tag must move to the new section page as well, because the printed Index is built from tags (CONVENTIONS.md).",
+   "audio": false
+  },
+  {
+   "id": "back-a-F024",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Sections 9.1 and 9.2. Section 9.1 opens with 'Lipids are the biological molecules that dissolve in nonpolar solvents but not in water' and repeats the definition in its Lecture Connection. Section 9.2 has no sentence that defines a lipid. Page 597144 is Section 9.1.",
+   "reason": "The link text and the page number both change and the HTML stays well formed. The page tag must move to the new section page as well, because the printed Index is built from tags (CONVENTIONS.md).",
+   "audio": false
+  },
+  {
+   "id": "back-a-F025",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Sections 9.1 and 9.2 as for the glossary row.",
+   "reason": "One number changes in one list line. The page tag must move to the new section page as well, because the printed Index is built from tags (CONVENTIONS.md).",
+   "audio": false
+  },
+  {
+   "id": "back-a-F026",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Sections 8.2 and 8.3. Section 8.3 has the heading 'Glucose' and teaches blood sugar and its roles, which is what the definition says. Section 8.2 uses glucose only as an example of an aldohexose. Fructose is used the same way in 8.2 and its row already points to 8.3, as does galactose. Page 597136 is Section 8.3.",
+   "reason": "The link text and the page number both change and the HTML stays well formed. The page tag must move to the new section page as well, because the printed Index is built from tags (CONVENTIONS.md).",
+   "audio": false
+  },
+  {
+   "id": "back-a-F027",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Sections 8.2 and 8.3 as for the glossary row.",
+   "reason": "One number changes in one list line. The page tag must move to the new section page as well, because the printed Index is built from tags (CONVENTIONS.md).",
+   "audio": false
+  },
+  {
+   "id": "back-a-F028",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Sections 4.1 and 4.7. Section 4.1 defines phenol in its functional-group table ('OH directly on a benzene ring'). Section 4.7 is 'Phenols' and teaches the antiseptic use; 4.7 and 4.10 teach that phenols are weak acids. Page 597096 is Section 4.7.",
+   "reason": "The current link is not wrong: the term is first defined there, in the author's own Lecture Connection. The glossary is mixed on this point (alcohol, phenol and thiol go to 4.1 but ether goes to 4.8; ester goes to 6.1 but amide goes to 7.4). The author should pick one rule for family terms: the section where the term is first defined, or the section named for it. I lean toward 4.7, because the second half of the definition is taught there. If changed, the Glossary link, the Index line and the page tag must all move together.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F029",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Sections 4.1 and 4.7 as for the glossary row.",
+   "reason": "The current link is not wrong: the term is first defined there, in the author's own Lecture Connection. The glossary is mixed on this point (alcohol, phenol and thiol go to 4.1 but ether goes to 4.8; ester goes to 6.1 but amide goes to 7.4). The author should pick one rule for family terms: the section where the term is first defined, or the section named for it. I lean toward 4.7. If changed, the Glossary link, the Index line and the page tag must all move together.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F030",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Sections 4.1 and 4.9. Section 4.1 lists thiol in two tables (R-SH, -thiol). Section 4.9 teaches the odors and the oxidation to disulfides that the definition names. Page 597098 is Section 4.9.",
+   "reason": "The current link is not wrong: the term is first defined there, in the author's own Lecture Connection. The glossary is mixed on this point (alcohol, phenol and thiol go to 4.1 but ether goes to 4.8; ester goes to 6.1 but amide goes to 7.4). The author should pick one rule for family terms: the section where the term is first defined, or the section named for it. I lean toward 4.9, where the disulfide row already points. If changed, the Glossary link, the Index line and the page tag must all move together.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F031",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Sections 4.1 and 4.9 as for the glossary row.",
+   "reason": "The current link is not wrong: the term is first defined there, in the author's own Lecture Connection. The glossary is mixed on this point (alcohol, phenol and thiol go to 4.1 but ether goes to 4.8; ester goes to 6.1 but amide goes to 7.4). The author should pick one rule for family terms: the section where the term is first defined, or the section named for it. I lean toward 4.9. If changed, the Glossary link, the Index line and the page tag must all move together.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F032",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Sections 6.1 and 6.5. Section 6.1 defines an ester as an acyl group with OR' and shows methyl acetate. Section 6.5 teaches ester names and fruit odors, which the definition names. Page 597113 is Section 6.5.",
+   "reason": "The current link is not wrong: the term is first defined there, in the author's own Lecture Connection. The glossary is mixed on this point (alcohol, phenol and thiol go to 4.1 but ether goes to 4.8; ester goes to 6.1 but amide goes to 7.4). The author should pick one rule for family terms: the section where the term is first defined, or the section named for it. I lean toward 6.5. If changed, the Glossary link, the Index line and the page tag must all move together.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F033",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Sections 6.1 and 6.5 as for the glossary row.",
+   "reason": "The current link is not wrong: the term is first defined there, in the author's own Lecture Connection. The glossary is mixed on this point (alcohol, phenol and thiol go to 4.1 but ether goes to 4.8; ester goes to 6.1 but amide goes to 7.4). The author should pick one rule for family terms: the section where the term is first defined, or the section named for it. I lean toward 6.5. If changed, the Glossary link, the Index line and the page tag must all move together.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F034",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Opened Sections 3.1 and 3.6. Section 3.1 does more than the finding says: it defines alkynes, gives the formula CnH2n-2 and the linear shape, and teaches the -yne naming rule with 1-butyne and 2-butyne. That is everything in the glossary definition.",
+   "reason": "The current link goes to a section that fully teaches what the entry says. Moving it is a preference.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F035",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Opened Sections 3.1 and 3.6. Section 3.1 does more than the finding says: it defines alkynes, gives the formula CnH2n-2 and the linear shape, and teaches the -yne naming rule with 1-butyne and 2-butyne. That is everything in the glossary definition.",
+   "reason": "Same as the glossary row. The Index line is correct as it stands.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F036",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Sections 2.2 and 2.9. Section 2.2 gives the formula CnH2n, says cycloalkanes are saturated, and itself sends the reader to 'Section 2.9'. Section 2.9 is 'Cycloalkanes'. Page 597073 is Section 2.9.",
+   "reason": "The current link is not wrong: the term is first defined there, in the author's own Lecture Connection. The glossary is mixed on this point (alcohol, phenol and thiol go to 4.1 but ether goes to 4.8; ester goes to 6.1 but amide goes to 7.4). The author should pick one rule for family terms: the section where the term is first defined, or the section named for it. I lean toward 2.9. If changed, the Glossary link, the Index line and the page tag must all move together.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F037",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Sections 2.2 and 2.9 as for the glossary row.",
+   "reason": "The current link is not wrong: the term is first defined there, in the author's own Lecture Connection. The glossary is mixed on this point (alcohol, phenol and thiol go to 4.1 but ether goes to 4.8; ester goes to 6.1 but amide goes to 7.4). The author should pick one rule for family terms: the section where the term is first defined, or the section named for it. I lean toward 2.9. If changed, the Glossary link, the Index line and the page tag must all move together.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F038",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Sections 6.8 and 7.7. Section 6.8 teaches acid hydrolysis of esters first (11 uses, one learning objective). Section 7.7 teaches the amide half. The definition covers both. Page 597116 is Section 6.8.",
+   "reason": "The current link is not wrong: the term is first defined there, in the author's own Lecture Connection. The glossary is mixed on this point (alcohol, phenol and thiol go to 4.1 but ether goes to 4.8; ester goes to 6.1 but amide goes to 7.4). The author should pick one rule for family terms: the section where the term is first defined, or the section named for it. Either section fits. I lean toward 6.8, where it is taught first and where the 'hydrolysis' row points. If changed, the Glossary link, the Index line and the page tag must all move together.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F039",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Sections 6.8 and 7.7 as for the glossary row.",
+   "reason": "The current link is not wrong: the term is first defined there, in the author's own Lecture Connection. The glossary is mixed on this point (alcohol, phenol and thiol go to 4.1 but ether goes to 4.8; ester goes to 6.1 but amide goes to 7.4). The author should pick one rule for family terms: the section where the term is first defined, or the section named for it. I lean toward 6.8. If changed, the Glossary link, the Index line and the page tag must all move together.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F040",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Sections 4.10 and 6.4. Section 4.10 defines weak acids first ('Weak acids ionize only slightly') and covers phenols. Section 6.4 applies the idea to carboxylic acids under the heading 'Weak acid, strong neutralization'. The definition names both families. Page 597099 is Section 4.10.",
+   "reason": "The current link is not wrong: the term is first defined there, in the author's own Lecture Connection. The glossary is mixed on this point (alcohol, phenol and thiol go to 4.1 but ether goes to 4.8; ester goes to 6.1 but amide goes to 7.4). The author should pick one rule for family terms: the section where the term is first defined, or the section named for it. Either section fits. I lean toward 4.10, which CONVENTIONS.md names as the section for acid strength. If changed, the Glossary link, the Index line and the page tag must all move together.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F041",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Sections 4.10 and 6.4 as for the glossary row.",
+   "reason": "The current link is not wrong: the term is first defined there, in the author's own Lecture Connection. The glossary is mixed on this point (alcohol, phenol and thiol go to 4.1 but ether goes to 4.8; ester goes to 6.1 but amide goes to 7.4). The author should pick one rule for family terms: the section where the term is first defined, or the section named for it. I lean toward 4.10. If changed, the Glossary link, the Index line and the page tag must all move together.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F042",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Opened Sections 12.7 and 15.11. Section 15.11 has a learning objective on PKU ('Explain the link between phenylalanine, tyrosine and phenylketonuria (PKU)') and names the missing enzyme. Section 12.7 also covers it. The reviewer says either section is defensible.",
+   "reason": "The current link is correct and matches a learning objective of that section. There is no error to fix.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F043",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Opened Sections 12.7 and 15.11. Section 15.11 has a learning objective on PKU ('Explain the link between phenylalanine, tyrosine and phenylketonuria (PKU)') and names the missing enzyme. Section 12.7 also covers it. The reviewer says either section is defensible.",
+   "reason": "Same as the glossary row. The Index line is correct as it stands.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F044",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Opened Sections 12.7 and 15.11. Section 15.11 has a learning objective on PKU ('Explain the link between phenylalanine, tyrosine and phenylketonuria (PKU)') and names the missing enzyme. Section 12.7 also covers it. The reviewer says either section is defensible.",
+   "reason": "Same as the glossary row. The Index line is correct as it stands.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F045",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened Sections 12.2 and 12.3. Section 12.2 defines it ('Deoxyribonucleic acid (DNA) is the nucleic acid that stores genetic information'). Section 12.3 only says 'We previously stated that ...'. My script compared every Index line with the Glossary: this is the only line where the two disagree.",
+   "reason": "One number changes, and the Index then agrees with the 'DNA' line and the Glossary. The page tag must move to the new section page as well, because the printed Index is built from tags (CONVENTIONS.md).",
+   "audio": false
+  },
+  {
+   "id": "back-a-F046",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Found the lower-case line in the Index page source (it occurs once). My script compared every Index term with the Glossary spelling: exactly these 16 differ in capitals. Other proper names and abbreviations in the list (ATP, DNA, IUPAC, VSEPR) already have capitals.",
+   "reason": "A plain capital-letter fix in one list line. The entity and the section number are unchanged, and the line stays in the same letter group.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F047",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Found the lower-case line in the Index page source (it occurs once). My script compared every Index term with the Glossary spelling: exactly these 16 differ in capitals. Other proper names and abbreviations in the list (ATP, DNA, IUPAC, VSEPR) already have capitals.",
+   "reason": "A plain capital-letter fix in one list line. The entity and the section number are unchanged, and the line stays in the same letter group.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F048",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Found the lower-case line in the Index page source (it occurs once). My script compared every Index term with the Glossary spelling: exactly these 16 differ in capitals. Other proper names and abbreviations in the list (ATP, DNA, IUPAC, VSEPR) already have capitals.",
+   "reason": "A plain capital-letter fix in one list line. The entity and the section number are unchanged, and the line stays in the same letter group.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F049",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Found the lower-case line in the Index page source (it occurs once). My script compared every Index term with the Glossary spelling: exactly these 16 differ in capitals. Other proper names and abbreviations in the list (ATP, DNA, IUPAC, VSEPR) already have capitals.",
+   "reason": "A plain capital-letter fix in one list line. The entity and the section number are unchanged, and the line stays in the same letter group.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F050",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Found the lower-case line in the Index page source (it occurs once). My script compared every Index term with the Glossary spelling: exactly these 16 differ in capitals. Other proper names and abbreviations in the list (ATP, DNA, IUPAC, VSEPR) already have capitals.",
+   "reason": "A plain capital-letter fix in one list line. The entity and the section number are unchanged, and the line stays in the same letter group.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F051",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Found the lower-case line in the Index page source (it occurs once). My script compared every Index term with the Glossary spelling: exactly these 16 differ in capitals. Other proper names and abbreviations in the list (ATP, DNA, IUPAC, VSEPR) already have capitals.",
+   "reason": "A plain capital-letter fix in one list line. The entity and the section number are unchanged, and the line stays in the same letter group.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F052",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Found the lower-case line in the Index page source (it occurs once). My script compared every Index term with the Glossary spelling: exactly these 16 differ in capitals. Other proper names and abbreviations in the list (ATP, DNA, IUPAC, VSEPR) already have capitals.",
+   "reason": "A plain capital-letter fix in one list line. The entity and the section number are unchanged, and the line stays in the same letter group.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F053",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Found the lower-case line in the Index page source (it occurs once). My script compared every Index term with the Glossary spelling: exactly these 16 differ in capitals. Other proper names and abbreviations in the list (ATP, DNA, IUPAC, VSEPR) already have capitals.",
+   "reason": "A plain capital-letter fix in one list line. The entity and the section number are unchanged, and the line stays in the same letter group.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F054",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Found the lower-case line in the Index page source (it occurs once). My script compared every Index term with the Glossary spelling: exactly these 16 differ in capitals. Other proper names and abbreviations in the list (ATP, DNA, IUPAC, VSEPR) already have capitals.",
+   "reason": "A plain capital-letter fix in one list line. The entity and the section number are unchanged, and the line stays in the same letter group.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F055",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Found the lower-case line in the Index page source (it occurs once). My script compared every Index term with the Glossary spelling: exactly these 16 differ in capitals. Other proper names and abbreviations in the list (ATP, DNA, IUPAC, VSEPR) already have capitals.",
+   "reason": "A plain capital-letter fix in one list line. The entity and the section number are unchanged, and the line stays in the same letter group.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F056",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Found the lower-case line in the Index page source (it occurs once). My script compared every Index term with the Glossary spelling: exactly these 16 differ in capitals. Other proper names and abbreviations in the list (ATP, DNA, IUPAC, VSEPR) already have capitals.",
+   "reason": "A plain capital-letter fix in one list line. The entity and the section number are unchanged, and the line stays in the same letter group.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F057",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Found the lower-case line in the Index page source (it occurs once). My script compared every Index term with the Glossary spelling: exactly these 16 differ in capitals. Other proper names and abbreviations in the list (ATP, DNA, IUPAC, VSEPR) already have capitals.",
+   "reason": "A plain capital-letter fix in one list line. The entity and the section number are unchanged, and the line stays in the same letter group.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F058",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Found the lower-case line in the Index page source (it occurs once). My script compared every Index term with the Glossary spelling: exactly these 16 differ in capitals. Other proper names and abbreviations in the list (ATP, DNA, IUPAC, VSEPR) already have capitals.",
+   "reason": "A plain capital-letter fix in one list line. The entity and the section number are unchanged, and the line stays in the same letter group.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F059",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Found the lower-case line in the Index page source (it occurs once). My script compared every Index term with the Glossary spelling: exactly these 16 differ in capitals. Other proper names and abbreviations in the list (ATP, DNA, IUPAC, VSEPR) already have capitals.",
+   "reason": "A plain capital-letter fix in one list line. The entity and the section number are unchanged, and the line stays in the same letter group.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F060",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Found the lower-case line in the Index page source (it occurs once). My script compared every Index term with the Glossary spelling: exactly these 16 differ in capitals. Other proper names and abbreviations in the list (ATP, DNA, IUPAC, VSEPR) already have capitals.",
+   "reason": "A plain capital-letter fix in one list line. The entity and the section number are unchanged, and the line stays in the same letter group.",
+   "audio": false
+  },
+  {
+   "id": "back-a-F061",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Found the lower-case line in the Index page source (it occurs once). My script compared every Index term with the Glossary spelling: exactly these 16 differ in capitals. Other proper names and abbreviations in the list (ATP, DNA, IUPAC, VSEPR) already have capitals.",
+   "reason": "A plain capital-letter fix in one list line. The entity and the section number are unchanged, and the line stays in the same letter group.",
+   "audio": false
+  },
+  {
+   "id": "back-b-F001",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Ran my own sentence comparison (sentences of 10 or more words). Section 1.8: 58 of 193 adapted sentences are word for word on OpenStax Chemistry 2e Section 10.1, and none of those is in the 2012 archive of the Ball book (39 others are). Section 1.3: 11 of 52 are on OpenStax Section 7.3. Section 7.9: 6 of 12 are in the OpenStax 20.4 'Addictive Alkaloids' box. Section 7.10: 15 of 23 are on the CK-12 page that LibreTexts labels 'CK-12 license'. The table rows for these sections name only the LibreTexts book.",
+   "reason": "The rows are incomplete. How to word the Author and Source cells and the reuse statement is for the author and the OER librarian. The page notes for 1.3, 1.8 and 7.9 can be fixed now (see back-b-F002, F003, F006).",
+   "audio": false
+  },
+  {
+   "id": "back-b-F002",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched the OpenStax page today. It says the book 'uses the Creative Commons Attribution-NonCommercial-ShareAlike License' (license link by-nc-sa/4.0), lists the authors as Paul Flowers, Klaus Theopold, Richard Langley and William R. Robinson, and requires the line 'Access for free at https://openstax.org/books/chemistry-2e/pages/1-introduction' on every page that carries its content. Compared the page with OpenStax Section 10.1: 58 of 193 adapted sentences match word for word, and they are not in the 2012 Ball original. Five figures on the page have OpenStax file names (CNX_Chem_10_01_...). The page has no 'Access for free' line. The page is already CC BY-NC-SA 4.0, so no license changes.",
+   "reason": "Origin and license are proven at the source. The new sentence is true, names the right authors and section, and sits inside the existing note paragraph with well-formed links. The table row on the Source Attributions page still needs the author's wording (back-b-F001).",
+   "audio": false
+  },
+  {
+   "id": "back-b-F003",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched the OpenStax page today. It says the book 'uses the Creative Commons Attribution-NonCommercial-ShareAlike License' (license link by-nc-sa/4.0), lists the authors as Paul Flowers, Klaus Theopold, Richard Langley and William R. Robinson, and requires the line 'Access for free at https://openstax.org/books/chemistry-2e/pages/1-introduction' on every page that carries its content. Compared the page with the 'Addictive Alkaloids' box in OpenStax Section 20.4: the text matches almost sentence for sentence, both image files have OpenStax names (CNX_Chem_20_04_alkaloids_img.jpg, CNX_Chem_20_04_poppies.jpg), and the poppy caption matches OpenStax Figure 20.19 word for word, with '(credit: Karen Roe)'. Fetched the LibreTexts 16.07 page: it carries the same text and files and does not mention OpenStax. The 2012 Ball book has no alkaloid section.",
+   "reason": "Origin and license are proven at the source. The new sentence is true and well formed. The two figure captions on the page still credit only the LibreTexts book. The author may want to name OpenStax there too, and in the table row.",
+   "audio": false
+  },
+  {
+   "id": "back-b-F004",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched the CK-12 page on LibreTexts (25.20). 15 of the 23 adapted sentences in Section 7.10 are word for word on it. Its footer says 'shared under a CK-12 license and was authored, remixed, and/or curated by CK12'. Fetched the CK-12 license page: 'Any modifications you make and distribute must be made available under the terms of the Curriculum Materials License.' The LibreTexts 17.05 page that the book cites is tagged CC BY-NC-SA 3.0, with LibreTexts as author. I could not find out whether LibreTexts took the text under an older CK-12 license.",
+   "reason": "The text is CK-12 text and the license question is open. The author and the OER librarian must choose: rewrite the short passage in the author's own words, or credit CK-12 and confirm the license.",
+   "audio": false
+  },
+  {
+   "id": "back-b-F005",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Queried the Wikimedia Commons record for File:Silvering.jpg. License: CC BY 3.0. Author: Krebs Glas Lauscha. The file has been renamed; the old name now forwards to 'File:Silvering of glass ornaments Lauscha.jpg'. Read the caption in the page source: it gives no license and the address is plain text.",
+   "reason": "The license is proven at the source and the credit must state it. I changed only the title and the link so they match the current Commons record. Note for the author: the Commons page also carries the photographer's request to be sent a copy of any publication that uses the photo.",
+   "new": [
+    "(Photo: &ldquo;Silvering of glass ornaments Lauscha&rdquo; by Krebs Glas Lauscha, <a style=\"text-decoration:underline\" href=\"https://creativecommons.org/licenses/by/3.0/\" target=\"_blank\" rel=\"noopener\">CC BY 3.0</a>, via <a style=\"text-decoration:underline\" href=\"https://commons.wikimedia.org/wiki/File:Silvering_of_glass_ornaments_Lauscha.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>.)"
+   ],
+   "audio": false
+  },
+  {
+   "id": "back-b-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched the OpenStax page today. It says the book 'uses the Creative Commons Attribution-NonCommercial-ShareAlike License' (license link by-nc-sa/4.0), lists the authors as Paul Flowers, Klaus Theopold, Richard Langley and William R. Robinson, and requires the line 'Access for free at https://openstax.org/books/chemistry-2e/pages/1-introduction' on every page that carries its content. Compared the page with OpenStax Section 7.3: 11 of 52 adapted sentences match word for word. Only 5 are in the 2012 Ball original.",
+   "reason": "Origin and license are proven at the source. The new sentence is true and sits inside the existing note with well-formed links. The table row still needs the author's wording (back-b-F001).",
+   "audio": false
+  },
+  {
+   "id": "back-b-F007",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked the three figures. File names are CNX_Chem_07_02_ENTable.jpg, CNX_Chem_07_02_DeltaEN.jpg and CNX_Chem_10_01_DipDip.jpg. Their captions match OpenStax Chemistry 2e Figures 7.6, 7.8 and 10.9 word for word on the OpenStax pages I fetched. All three are credited to Ball, Hill and Scott, CC BY-NC-SA 3.0.",
+   "reason": "The credits are wrong and the right source and license are proven. No replacement text came with the finding. The fix is to use the credit form already on Figures 1.8.10 and 1.8.11. It needs the author's go-ahead only because no edit was written.",
+   "audio": false
+  },
+  {
+   "id": "back-b-F008",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Checked part of this. The LibreTexts 16.07 and 17.05 pages are tagged CC BY-NC-SA 3.0 with the footer 'authored, remixed, and/or curated by LibreTexts' and no named author. 16.07 is OpenStax text and 17.05 is CK-12 text (see back-b-F003 and F004). I did not repeat the tracing of the other nine rows.",
+   "reason": "Crediting 'LibreTexts' hides the real authors for at least two rows. Which original works to name, and what to do with rows that cannot be traced, is for the author and the OER librarian.",
+   "audio": false
+  },
+  {
+   "id": "back-b-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched the page source: 'BY-NC-SA 4.0' does not occur. Counted the table: 84 Ball rows plus 11 'Fundamentals' rows make 95 from CC BY-NC-SA 3.0 books, and 20 Malik rows. About This Book says 'The 95 pages adapted from CC BY-NC-SA books stay CC BY-NC-SA 4.0 ... the other pages are CC BY 4.0'. Each adapted page note says 'This page is licensed CC BY-NC-SA 4.0, as the source's ShareAlike terms require'. Fetched two live pages: 6.8 shows CC BY-NC-SA 4.0 and 5.3 (Malik) shows CC BY 4.0.",
+   "reason": "The sentence makes no new license decision. It repeats, on the master list, what About This Book and every page note already say, and the counts are right. If Section 7.10 is later rewritten as original text, the number 95 changes here and in the front matter.",
+   "audio": false
+  },
+  {
+   "id": "back-b-F010",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched the LibreTexts source pages for 1.4 and 6.8: tag authorname:anonymous, footer 'curated by Staff', source tag pointing to the 2012 Book Archive. Fetched that archive's front page: 'the publisher has asked for the customary Creative Commons attribution to the original publisher, authors, title, and book URI to be removed.' Fetched the Open Textbook Library record: it names David W. Ball, John W. Hill and Rhonda J. Scott, license Attribution-NonCommercial-ShareAlike. I opened 4 of the 84 source pages, not all.",
+   "reason": "The facts are as stated. Whether to keep naming the three authors is a question for the OER librarian.",
+   "audio": false
+  },
+  {
+   "id": "back-b-F011",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched the LibreTexts source page for Section 6.8 and compared it with the adapted text sentence by sentence. Source: 'The hydrolysis of esters is catalyzed by either an acid or a base.' Book: 'is sped up by either an acid or a base, but the two do different jobs'. The book also adds 'Because the solution is basic, the acid that would form is neutralized at once by the KOH.'",
+   "reason": "The text was edited, so 'reproduced unchanged' is false. The new wording is the exact sentence used on the book's other edited pages. The source notes are not part of the read-aloud scripts.",
+   "audio": false
+  },
+  {
+   "id": "back-b-F012",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched the LibreTexts source page for Section 7.10 and compared it with the adapted text sentence by sentence. Source: 'Its resistance to wrinkling comes from the cross-linking of the polymer strands.' Book: 'comes from its stiff, regular polymer chains'. The book also adds the Carothers sentence with its citation.",
+   "reason": "The text was edited, so 'reproduced unchanged' is false. The new wording is the exact sentence used on the book's other edited pages. The source notes are not part of the read-aloud scripts.",
+   "audio": false
+  },
+  {
+   "id": "back-b-F013",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched the LibreTexts source page for Section 8.4 and compared it with the adapted text sentence by sentence. Source: 'rings consisting of five or six carbon atoms are the most stable.' Book: 'rings of five or six atoms (four or five carbons plus one oxygen)'. The passage on which OH closes the ring is rewritten.",
+   "reason": "The text was edited, so 'reproduced unchanged' is false. The new wording is the exact sentence used on the book's other edited pages. The source notes are not part of the read-aloud scripts.",
+   "audio": false
+  },
+  {
+   "id": "back-b-F014",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched the LibreTexts source page for Section 8.1 and compared it with the adapted text sentence by sentence. Source: 'are therefore dependent on the plant kingdom to provide these vital compounds'. Book: 'so we depend on plants to provide them'. The diet figure and its USDA source were also changed.",
+   "reason": "The text was edited, so 'reproduced unchanged' is false. The new wording is the exact sentence used on the book's other edited pages. The source notes are not part of the read-aloud scripts.",
+   "audio": false
+  },
+  {
+   "id": "back-b-F015",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched the LibreTexts source page for Section 6.4 and compared it with the adapted text sentence by sentence. Source: 'Decanoic acid has 10 carbon atoms. It reacts with NaOH to form a salt and water.' Book: 'Decanoic acid has 10 carbon atoms, too many for it to dissolve in water, but it still reacts with a base.'",
+   "reason": "The text was edited, so 'reproduced unchanged' is false. The new wording is the exact sentence used on the book's other edited pages. The source notes are not part of the read-aloud scripts.",
+   "audio": false
+  },
+  {
+   "id": "back-b-F016",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched the LibreTexts source page for Section 4.7 and compared it with the adapted text sentence by sentence. Source: '4-hexyl-1,3-dihydroxybenzene; resorcinol is the common name for 1,3-dihydroxybenzene'. Book: '4-hexyl-1,3-benzenediol ... 1,3-benzenediol'.",
+   "reason": "The text was edited, so 'reproduced unchanged' is false. The new wording is the exact sentence used on the book's other edited pages. The source notes are not part of the read-aloud scripts.",
+   "audio": false
+  },
+  {
+   "id": "back-b-F017",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched the LibreTexts source page for Section 2.2 and compared it with the adapted text sentence by sentence. Source: 'single bonds (C–C) and existing as a continuous chain of carbon atoms also bonded to hydrogen atoms are called alkanes'. Book: 'single bonds (C–C), whether the chain is straight or branched, are called alkanes'.",
+   "reason": "The text was edited, so 'reproduced unchanged' is false. The new wording is the exact sentence used on the book's other edited pages. The source notes are not part of the read-aloud scripts.",
+   "audio": false
+  },
+  {
+   "id": "back-b-F018",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the foot line on both pages: 'Written by Daniel Kwasniewski, Fresno City College, with text adapted from ...'. My word counts: Section 1.4 has about 2,250 words before the source note and 700 after it. Section 14.2 has about 1,690 before and 1,110 after. Of the adapted pages, 68 say 'Written by' and 47 say 'Lecture Connection by'.",
+   "reason": "On both pages the adapted text is the larger share. Which foot line to use is the author's own authorship rule, so the author decides.",
+   "audio": false
+  },
+  {
+   "id": "back-b-F019",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the three panel images. The credits are drawn inside the pictures: 'Bilou, Public domain, via Wikimedia Commons'; 'Pou24 at French Wikipedia., CC BY 1.0, via Wikimedia Commons'; and only 'Public domain' on the random coil. The caption says only that the credits are printed on each panel. I did not look up the Commons records.",
+   "reason": "The credits cannot be read by a screen reader and one has no creator. The Commons files must be found, or the panel redrawn. That is for the author.",
+   "audio": false
+  },
+  {
+   "id": "back-b-F020",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched the Source Attributions page and About This Book for 'read-aloud', 'recording', 'audio' and 'listen': nothing about the recordings. 125 page files embed listen.html.",
+   "reason": "The media list leaves out the recordings. The wording and the voice tool's terms are for the author to confirm.",
+   "audio": false
+  },
+  {
+   "id": "back-b-F021",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read row 1.2.1 of the Accessibility Conformance Report: 'The book has no audio-only media.' 125 page files embed the 'Listen to this section' player.",
+   "reason": "The row is out of date. Conformance statement wording belongs to the author.",
+   "audio": false
+  },
+  {
+   "id": "back-b-F022",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched all pages: 15 chapter pages carry the caption 'Illustration created with ChatGPT (OpenAI); released under CC0', with a link to CC0 1.0, under the 'Rosa's Story' box. 'ChatGPT' and 'OpenAI' do not occur on the Source Attributions page.",
+   "reason": "The new bullet only repeats what the 15 captions already state, so it makes no new license decision. It matches the form of the other bullets and the HTML is well formed.",
+   "audio": false
+  },
+  {
+   "id": "back-b-F024",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Fetched the LibreTexts source page 20.03. Its footer says 'authored, remixed, and/or curated by Darik Benson' and it carries the tag author@Darik Benson. The live footer of the book's own Section 14.1 also reads 'Darik Benson & Daniel Kwasniewski'.",
+   "reason": "The credit is proven at the source. The added words are plain text inside the table cell. Note: the 'Adapted from' note on the Section 14.1 page itself does not name him; the author may want to add him there too.",
+   "audio": false
+  },
+  {
+   "id": "back-b-F025",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Compared the sentence with the page list. The 15 chapter opening pages hold only the author's own text (route, readiness check, Rosa's Story) and no 'Adapted from' note. How to Use This Book, For Instructors and the Accessibility Conformance Report each end 'Written by Daniel Kwasniewski ... Licensed CC BY 4.0'. The Glossary intro says the same. A live chapter page shows CC BY 4.0. None of these pages is named in the old sentence.",
+   "reason": "The new list is accurate and agrees with About This Book ('the other pages are CC BY 4.0'). It changes only the words inside the brackets.",
+   "audio": false
+  }
+ ],
+ "new_findings": [],
+ "not_checked": []
+}

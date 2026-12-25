@@ -1,0 +1,19 @@
+{
+ "packet": "ch03-b",
+ "pages_reviewed": [
+  "597083",
+  "597084",
+  "597085"
+ ],
+ "images_viewed": 62,
+ "images_total": 62,
+ "assessment_items": 47,
+ "not_reviewed": [
+  "Try It: Aromatic compounds on 3.8 draws from all 35 items of bank/aromatic.json; only the 13 also embedded on 3.7 were solved here. The other 22 belong to bank packet bank-aromatic-1.",
+  "The 17 embedded Try It items on 3.6 and 3.7 were checked from the bank JSON (choices decoded with RDKit), not as rendered cards in the live widget.",
+  "Read-aloud recordings (Listen to this section) were not played, so audio was not compared with the page text.",
+  "Lab manual PDF and the virtual lab linked from 3.7 were only checked for a 200 response, not read."
+ ],
+ "limits": "The CDC source link on 3.8 returned 403 to an automated request, so it could not be confirmed live. Page rendering, print layout and the embedded iframes were not tested in a browser; review used the extracted text, the raw HTML and the image files (60 unique files, 62 placements; all opened).",
+ "summary": "3.6, 3.7 and 3.8 are in good shape: every worked example, practice item and exercise key is correct (47 items recorded; 46 checked, all right), all structures and numbered solution figures match their names, and formulas were confirmed with RDKit. No Critical findings. Major (2): Exercise 3.8.1 pictures 1 and 2 have alt text that says 'A benzene ring...', which gives away 'Which compounds are aromatic?'. Moderate (3): Example 3.8.2 picture 3 alt text includes '(meta)'; 3.8 says steroid rings are 'saturated, not aromatic', which contradicts estradiol in 9.6; the dental box says PAHs are 'why' smokers get both oral cancer and periodontitis. Minor items: Key Takeaway in 3.7 drops 'readily'; two vague cross-references ('above', 'polymer table', 'discussed later'); H2/Pt wording in 3.6; name-only alt text and a mislabeled scroll region in Figure 3.7.2; stray zero-width characters and an empty list in the 3.8 Key Takeaway; h3 to h5 heading skips in 3.8; two drawing styles for ring double bonds; ten bank items tagged 3.8 that are taught in 3.7; learning objective 3 of 3.8 (draw from a name) is not practiced on the page. Third-party credits are complete. Health claims carry ATSDR, EPA, NCI and CDC sources; a few older industrial-use statements from the source text are unsourced or dated."
+}

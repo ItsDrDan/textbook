@@ -1,0 +1,281 @@
+[
+ {
+  "page": "597196",
+  "section": "13.7",
+  "kind": "claim",
+  "text": "Liver stores about 100 g glycogen (roughly 10% of liver mass after a meal); largely gone after 12–24 h of fasting",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard textbook values; not doubtful."
+ },
+ {
+  "page": "597196",
+  "section": "13.7",
+  "kind": "claim",
+  "text": "Skeletal muscle stores about 300–400 g glycogen (1–2% of muscle mass)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard."
+ },
+ {
+  "page": "597196",
+  "section": "13.7",
+  "kind": "claim",
+  "text": "Blood glucose kept near 70–100 mg/dL between meals",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard fasting reference range."
+ },
+ {
+  "page": "597196",
+  "section": "13.7",
+  "kind": "claim",
+  "text": "Glycogen phosphorylase holds most of the body's vitamin B6 (as PLP)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard (most body B6 is in muscle bound to glycogen phosphorylase)."
+ },
+ {
+  "page": "597196",
+  "section": "13.7",
+  "kind": "claim",
+  "text": "Branches about every 8–12 glucose units; branching enzyme moves blocks of 6–7; about 10% of released glucose is free glucose",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard biochemistry."
+ },
+ {
+  "page": "597196",
+  "section": "13.7",
+  "kind": "claim",
+  "text": "Von Gierke disease (GSD I): no glucose-6-phosphatase; fasting hypoglycemia, hepatomegaly, lactic acidosis",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct."
+ },
+ {
+  "page": "597196",
+  "section": "13.7",
+  "kind": "claim",
+  "text": "McArdle disease (GSD V): muscle phosphorylase defect; exercise intolerance, cramps, myoglobinuria; normal blood glucose",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct."
+ },
+ {
+  "page": "597196",
+  "section": "13.7",
+  "kind": "claim",
+  "text": "Marathoners hit the wall 'often around the 30-km (20-mile) mark'",
+  "source_given": "Rapoport, Metabolic Factors Limiting Performance in Marathon Runners, https://dspace.mit.edu/handle/1721.1/64437",
+  "status": "doubtful",
+  "note": "Link is the right paper, but the paper says the peak is 'around mile 21 (kilometer 33–34)'; and 30 km is not 20 miles. See findings."
+ },
+ {
+  "page": "597196",
+  "section": "13.7",
+  "kind": "claim",
+  "text": "Liver glycogen is gone after about 24 hours of starvation",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard textbook statement; consistent with '12 to 24 hours' earlier on the page."
+ },
+ {
+  "page": "597196",
+  "section": "13.7",
+  "kind": "claim",
+  "text": "Glucagon rescue fails when liver glycogen is empty (prolonged fasting, heavy alcohol use); such a patient needs glucose",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accepted clinical teaching. 'An injection' and 'only' flagged (nasal glucagon exists; main, not only, action)."
+ },
+ {
+  "page": "597196",
+  "section": "13.7",
+  "kind": "claim",
+  "text": "Children with von Gierke disease eat frequent carbohydrate meals and take uncooked cornstarch at bedtime; high caries risk",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Cornstarch therapy is standard care. The caries-risk statement is reasonable but would benefit from a source."
+ },
+ {
+  "page": "597196",
+  "section": "13.7",
+  "kind": "claim",
+  "text": "Epinephrine in dental local anesthetic raises blood glucose only slightly",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Reasonable; no source."
+ },
+ {
+  "page": "597196",
+  "section": "13.7",
+  "kind": "claim",
+  "text": "Sports drinks pH often 3–4; critical pH for enamel demineralization 5.5",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard dental values."
+ },
+ {
+  "page": "597196",
+  "section": "13.7",
+  "kind": "credit",
+  "text": "All figures (Figure 13.7.1–13.7.3, structure map, Example 2 structures)",
+  "source_given": "Page-bottom line: 'Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.'",
+  "status": "credit complete",
+  "note": "All look like the author's own drawings; no third-party figure seen."
+ },
+ {
+  "page": "597196",
+  "section": "13.7",
+  "kind": "credit",
+  "text": "Page text",
+  "source_given": "'Written by Daniel Kwasniewski, Fresno City College, for CHEM 3B, with AI assistance; reviewed by the author. Licensed CC BY 4.0'",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597197",
+  "section": "13.8",
+  "kind": "claim",
+  "text": "Brain uses about 120 g of glucose a day; red blood cells depend entirely on glucose",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard."
+ },
+ {
+  "page": "597197",
+  "section": "13.8",
+  "kind": "claim",
+  "text": "In prolonged fasting the kidney cortex takes on a growing share of glucose production",
+  "source_given": "Gerich and others, Renal Gluconeogenesis: Its Importance in Human Glucose Homeostasis, https://doi.org/10.2337/diacare.24.2.382",
+  "status": "sourced",
+  "note": "DOI matches Diabetes Care 2001;24(2):382. Supports the claim."
+ },
+ {
+  "page": "597197",
+  "section": "13.8",
+  "kind": "claim",
+  "text": "Liver glycogen largely used up within about 12 to 24 hours",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard; matches 13.7."
+ },
+ {
+  "page": "597197",
+  "section": "13.8",
+  "kind": "claim",
+  "text": "Gluconeogenesis costs 4 ATP + 2 GTP + 2 NADH per glucose; Cori cycle net loss of 4 ATP",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Basic biochemistry; checked by own count."
+ },
+ {
+  "page": "597197",
+  "section": "13.8",
+  "kind": "claim",
+  "text": "Metformin lowers glucose mainly by reducing hepatic gluconeogenesis; rare lactic acidosis; excreted unchanged by the kidneys; kidney function checked before and during treatment",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate and current. Needs a drug reference."
+ },
+ {
+  "page": "597197",
+  "section": "13.8",
+  "kind": "claim",
+  "text": "Metformin 'has long been the usual first drug for type 2 diabetes (current American Diabetes Association guidance chooses the first drug for each patient)'",
+  "source_given": "Names the ADA; no document, year or link",
+  "status": "unsourced",
+  "note": "Accurate as far as I know (person-centered choice of first drug). Needs the Standards of Care citation with year. See findings."
+ },
+ {
+  "page": "597197",
+  "section": "13.8",
+  "kind": "claim",
+  "text": "Metformin alone rarely causes hypoglycemia; insulin and sulfonylureas can, especially with a missed meal",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate."
+ },
+ {
+  "page": "597197",
+  "section": "13.8",
+  "kind": "claim",
+  "text": "Cortisol and glucagon raise gluconeogenesis in trauma, surgery, infection (stress hyperglycemia); corticosteroid drugs do the same; cortisol breaks down muscle protein (negative nitrogen balance)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate."
+ },
+ {
+  "page": "597197",
+  "section": "13.8",
+  "kind": "claim",
+  "text": "In sepsis, lactate rises because poorly perfused tissues make it faster than the liver clears it; falling lactate ('lactate clearance') is a sign treatment is working",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Simplified; lactate in sepsis has more than one cause. See findings."
+ },
+ {
+  "page": "597197",
+  "section": "13.8",
+  "kind": "claim",
+  "text": "Neonatal hypoglycemia is common in the first hours: small glycogen store, gluconeogenic enzymes (PEP carboxykinase) still being switched on",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Second reason standard; first reason needs qualifying. See findings."
+ },
+ {
+  "page": "597197",
+  "section": "13.8",
+  "kind": "claim",
+  "text": "Alcohol: fasting plus heavy drinking gives hypoglycemia (example value 45 mg/dL) through excess NADH; lactic acidosis can accompany it",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Mechanism is standard and correct."
+ },
+ {
+  "page": "597197",
+  "section": "13.8",
+  "kind": "claim",
+  "text": "Heavy alcohol use brings xerostomia and dental erosion",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Reasonable; no source."
+ },
+ {
+  "page": "597197",
+  "section": "13.8",
+  "kind": "claim",
+  "text": "Citrate activates fructose-1,6-bisphosphatase; AMP and fructose 2,6-bisphosphate inhibit it; acetyl CoA activates pyruvate carboxylase",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard biochemistry; directions all correct."
+ },
+ {
+  "page": "597197",
+  "section": "13.8",
+  "kind": "credit",
+  "text": "All figures (Figure 13.8.1–13.8.3, bypass, control, Cori and glucose–alanine structure figures, example structures, metformin)",
+  "source_given": "Page-bottom line: 'Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.'",
+  "status": "credit complete",
+  "note": "All look like the author's own drawings; no third-party figure seen."
+ },
+ {
+  "page": "597197",
+  "section": "13.8",
+  "kind": "credit",
+  "text": "Page text",
+  "source_given": "'Written by Daniel Kwasniewski, Fresno City College, for CHEM 3B, with AI assistance; reviewed by the author. Licensed CC BY 4.0'",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597197",
+  "section": "13.8",
+  "kind": "credit",
+  "text": "Try It question set (8 bank items)",
+  "source_given": "none on page",
+  "status": "credit complete",
+  "note": "Author's own question bank (bank/metabolism.json)."
+ }
+]

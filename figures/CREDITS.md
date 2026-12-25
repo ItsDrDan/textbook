@@ -48,7 +48,8 @@ Batch FA (2026-12-23):
 
 ## figures/batchFB (2026-12-23 corrections)
 
-- Edited copies of figures from *The Basics of General, Organic, and Biological Chemistry* (Ball, Hill and Scott), CC BY-NC-SA 3.0; these copies keep that license: `amylopectin.jpg`, `membrane.jpg`, `mutations.jpg`, `trioses.png`, `water-network.jpg`. Redrawn from the same source, credited on the page: `bf3-nh3.svg`, `hf-dipole.svg`, `carbon-family-bp.svg`, `mutarotation.svg`, `carb-digestion.svg`.
+- Edited copies of figures from *The Basics of General, Organic, and Biological Chemistry* (Ball, Hill and Scott), CC BY-NC-SA 3.0; these copies keep that license: `amylopectin.jpg`, `membrane.jpg`, `mutations.jpg`, `trioses.png`. Redrawn from the same source, credited on the page: `bf3-nh3.svg`, `hf-dipole.svg`, `mutarotation.svg`, `carb-digestion.svg`.
+- `water-network.jpg` (edited copy, Figure 10.10) and `carbon-family-bp.svg` (redrawn from Example 10.1): *Chemistry 2e* (Flowers, Theopold, Langley and Robinson, OpenStax), CC BY-NC-SA 4.0; access for free at https://openstax.org/books/chemistry-2e/pages/1-introduction. Credit corrected 2026-12-25; both were listed under Ball, Hill and Scott before.
 - `trna.png`: National Human Genome Research Institute, public domain; anticodon letters corrected.
 - `alpha-helix.png`: National Institutes of Health, public domain, via Wikimedia Commons; one number corrected.
 - `glucose-summary.png`: *Introduction to Organic and Biochemistry* (Malik), public domain; charges and 2 H+ added.

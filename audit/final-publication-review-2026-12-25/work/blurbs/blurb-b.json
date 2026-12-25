@@ -1,0 +1,555 @@
+{
+ "name": "blurb-b",
+ "entries": [
+  {
+   "page": "597109",
+   "title": "6.1: Carboxylic Acids: Structures and Names",
+   "current_blurb": "This page discusses carboxylic acids, prevalent in nature and found in various products. They have common names based on their sources, like formic acid from ants and acetic acid from vinegar. The IUPAC naming system describes their structure by modifying the longest carbon chain with the suffix -oic and incorporating \"acid.\" The placement of substituents is denoted using Greek letters or numerical designations. Examples highlighted include formic, acetic, propionic, and butyric acids.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "How to name carboxylic acids with common names (formic, acetic, propionic, butyric) and with IUPAC names ending in -oic acid. Also shows the acyl group that acids, esters and amides share."
+  },
+  {
+   "page": "597110",
+   "title": "6.2: The Formation of Carboxylic Acids",
+   "current_blurb": "This page discusses the formation of carboxylic acids through the oxidation of aldehydes or primary alcohols, specifically detailing the conversion of ethanol to acetaldehyde and then to acetic acid via an oxidizing agent. It also highlights the liver's role in this process, where enzymes facilitate the transformation of ethanol to acetic acid, which can subsequently oxidize to carbon dioxide and water.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Carboxylic acids form when a primary alcohol or an aldehyde is oxidized. The example is ethanol to acetaldehyde to acetic acid, which enzymes also carry out in the liver."
+  },
+  {
+   "page": "597111",
+   "title": "6.3: Physical Properties of Carboxylic Acids",
+   "current_blurb": "This page discusses carboxylic acids, which are colorless liquids with strong odors, particularly those containing 5 to 10 carbon atoms. They have high boiling points due to hydrogen bonding and greater water solubility than alkanes and alcohols of similar molar mass. Acids with 1 to 4 carbon atoms are completely miscible with water, while solubility decreases with longer carbon chains. Their boiling points increase with molar mass, but melting points vary unpredictably.",
+   "verdict": "partly wrong",
+   "problems": [
+    "Minor: \"carboxylic acids, which are colorless liquids with strong odors, particularly those containing 5 to 10 carbon atoms\" is too broad. The page says \"Many carboxylic acids are colorless liquids with disagreeable odors\", that acids with more than 10 carbon atoms are waxlike solids, and its table lists benzoic acid melting at 122 °C.",
+    "Missing, not false: the page's course rule that a carboxylic acid with about five carbons or fewer counts as water soluble, and the reason acids boil higher than alcohols (two hydrogen bonds in a dimer)."
+   ],
+   "proposed": "Why carboxylic acids have high boiling points (strong hydrogen bonding in pairs called dimers) and how water solubility falls as the carbon chain grows. Acids with about five carbons or fewer dissolve in water."
+  },
+  {
+   "page": "597112",
+   "title": "6.4: Chemical Properties of Carboxylic Acids: Ionization and Neutralization",
+   "current_blurb": "This page discusses carboxylic acids as weak acids that partially ionize in water to form carboxylate anions. They react with bases, producing salts (with names ending in -ate) and occasionally carbon dioxide. Organic salts like sodium propionate and sodium benzoate are highlighted for their role as food preservatives, preventing microbial growth.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Carboxylic acids are weak acids that ionize slightly in water and react with bases such as NaOH and NaHCO3 to form carboxylate salts. Covers how to name the salts and why the salts dissolve in water."
+  },
+  {
+   "page": "597113",
+   "title": "6.5: Esters: Structures and Names",
+   "current_blurb": "This page discusses esters, organic compounds with the formula RCOOR′ and a carbon-to-oxygen double bond. They are common in nature, imparting pleasant scents to fruits and flowers, and are utilized in perfumes and flavorings. Esters are named by placing the alkyl or aryl group name before the acid part while changing the -ic ending to -ate. Examples include methyl acetate and ethyl acetate. Knowledge of their structure and naming is crucial in organic chemistry.",
+   "verdict": "partly wrong",
+   "problems": [
+    "Minor: \"Knowledge of their structure and naming is crucial in organic chemistry.\" is filler. The page makes no such statement.",
+    "Missing, not false: the page also teaches how to split an ester into its acid part and alcohol part, and isomers of acids and esters."
+   ],
+   "proposed": "The general structure of an ester, RCOOR′, and how to name one in two words: the alkyl group from the alcohol first, then the acid part ending in -ate (ethyl acetate, ethyl ethanoate)."
+  },
+  {
+   "page": "597114",
+   "title": "6.6: Physical Properties of Esters",
+   "current_blurb": "This page discusses the characteristics of esters, highlighting their polar nature and inability to hydrogen bond with themselves, leading to lower boiling points than carboxylic acids. It notes their solubility in water, particularly for low molar mass esters, and their role as common solvents in applications like caffeine extraction and plasticizers. The page also mentions the variability in boiling points and aromas among different esters.",
+   "verdict": "partly wrong",
+   "problems": [
+    "Minor: \"their role as common solvents in applications like caffeine extraction and plasticizers\" mixes two uses. The page says ethyl acetate is a solvent used to remove caffeine from coffee; separately, \"High boiling esters are used as softeners (plasticizers) for brittle plastics\", which is not a solvent use.",
+    "Missing, not false: the page places esters in the boiling point ranking (alkane < ester < aldehyde/ketone < alcohol < carboxylic acid)."
+   ],
+   "proposed": "Esters are polar but cannot hydrogen bond with each other, so they boil lower than carboxylic acids and alcohols of similar size. Small esters dissolve somewhat in water, and many smell like fruit."
+  },
+  {
+   "page": "597115",
+   "title": "6.7: Preparation of Esters",
+   "current_blurb": "This page discusses the preparation of esters through esterification, where carboxylic acids react with alcohols, often using a mineral acid catalyst. An example provided is butyl acetate from acetic acid and 1-butanol. It also covers condensation polymerization, highlighting the reaction of a dicarboxylic acid with a diol to produce polyesters such as polyethylene terephthalate (PET), which is utilized in fabrics, beverage bottles, and medical applications.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Esterification: a carboxylic acid and an alcohol, heated with a strong acid catalyst, form an ester and water in a reversible reaction. Also previews polyesters such as PET and the making of aspirin."
+  },
+  {
+   "page": "597116",
+   "title": "6.8: Hydrolysis of Esters",
+   "current_blurb": "This page discusses the hydrolysis of esters, which involves replacing the alkoxy group with water. Acidic hydrolysis results in a carboxylic acid and alcohol, while basic hydrolysis (saponification) yields a carboxylate salt and alcohol, with the latter being irreversible. Key examples highlight the products formed, such as butyric acid and sodium acetate from different esters.",
+   "verdict": "partly wrong",
+   "problems": [
+    "Minor wording error: \"the hydrolysis of esters, which involves replacing the alkoxy group with water\". The page says hydrolysis is \"splitting with water\" and that the alkoxy (OR′) group \"is replaced by another group\"; the products are a carboxylic acid (or carboxylate salt) and an alcohol. Water does not take the place of the alkoxy group.",
+    "Missing, not false: the page stresses that acid is a catalyst and the reaction is reversible, while base is a reactant that is used up."
+   ],
+   "proposed": "Hydrolysis splits an ester with water. Acid gives a carboxylic acid and an alcohol in a reversible reaction; base (saponification) gives a carboxylate salt and an alcohol and goes to completion."
+  },
+  {
+   "page": "597117",
+   "title": "6.9: Esters of Phosphoric Acid",
+   "current_blurb": "This page discusses the importance of phosphate esters in biochemistry, noting their presence in all living cells where they serve as intermediates in energy transformation and as structural components of phospholipids and nucleic acids. It highlights ATP's role as a key molecule that releases energy through high-energy bonds for biological processes.",
+   "verdict": "partly wrong",
+   "problems": [
+    "\"ATP's role as a key molecule that releases energy through high-energy bonds\" states as fact a label the page now qualifies. The page says hydrolysis of the phosphoanhydride bonds releases a large amount of energy, \"so they are often called 'high-energy' bonds; Chapter 13 explains where that energy really comes from.\"",
+    "Outdated emphasis: the page now calls this section \"a preview, not an exam topic for this chapter\" whose goal is to recognize the C–O–P link; the blurb does not say so. It also leaves out nitroglycerin, an ester of nitric acid."
+   ],
+   "proposed": "Phosphoric acid forms esters with alcohols, just as carboxylic acids do. A preview of the C-O-P link you will meet in sugar phosphates, DNA and RNA, and phospholipids, with a first look at ATP."
+  },
+  {
+   "page": "597118",
+   "title": "6.10: Acid-Base Reactions",
+   "current_blurb": "Proton exchange reactions, i.e., acid-base reactions, factors that affect the strength of acids, direction of acid-base equilibrium based on the pKa of acids involved, and some simple organic acid-base elementary reaction steps are described. The ionization of amino acids and phosphate groups under physiological conditions is discussed.",
+   "verdict": "wrong",
+   "problems": [
+    "\"direction of acid-base equilibrium based on the pKa of acids involved\" is false for the current page. The page never uses pKa (the word does not appear); it gives a ranking (carboxylic acid > phenol > alcohol) and the rule that a reaction \"favors the side with the weaker acid and the weaker base\". The author's rule is no pKa in this book.",
+    "\"factors that affect the strength of acids\" is not on the page. The page gives one reason only (in the carboxylate ion the negative charge is shared by two oxygen atoms) and bench tests with NaOH and NaHCO3.",
+    "\"some simple organic acid-base elementary reaction steps\" describes content the page no longer has. The page shows whole reactions of acids with water and with hydroxide, and sends amines to Section 7.3.",
+    "Missing: the body pH rule that is now the main point (at pH 7.4 carboxylic acids are carboxylate ions and amines are ammonium ions; in stomach acid a carboxylic acid keeps its H)."
+   ],
+   "proposed": "Ranks acid strength: carboxylic acids are stronger than phenols, which are stronger than alcohols. Gives the body pH rule: at pH 7.4 carboxylic acids are carboxylate ions and amines are ammonium ions."
+  },
+  {
+   "page": "597119",
+   "title": "6.11: Chapter Guide - Carboxylic Acids and Esters",
+   "current_blurb": "Study guide for Chapter 6: objectives, key ideas, worked examples, clinical connections for nursing and dental hygiene, video lessons and Try It practice.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Study guide for Chapter 6: the big ideas with section links, a concept map, the four reactions to write, key terms, five worked examples, common mistakes, Rosa's case questions and practice."
+  },
+  {
+   "page": "597120",
+   "title": "6.12: Practice Problems",
+   "current_blurb": "",
+   "verdict": "empty",
+   "problems": [],
+   "proposed": "Ungraded practice problems with answers for Chapter 6: multiple choice, short answer, naming, esterification and hydrolysis, clinical questions, Find the Error and a cumulative review. Also describes the graded ADAPT homework."
+  },
+  {
+   "page": "597236",
+   "title": "6.13: Practice Games",
+   "current_blurb": "[div.showprint answer-key] ## Answers",
+   "verdict": "wrong",
+   "problems": [
+    "The blurb is leftover page markup (\"[div.showprint answer-key] ## Answers\"), not a description. The page is a list of practice games with a note on which mode fits this chapter, three story review games and a set of quick checks."
+   ],
+   "proposed": "Free practice games for Chapter 6: Bond Voyage!, Organic Origins, Proton Patrol and Final Boss, plus three story review games and quick checks. Each game lists the mode to use for this chapter."
+  },
+  {
+   "page": "597121",
+   "title": "7.1: Amines: Structures and Names",
+   "current_blurb": "This page discusses the classification of amines as primary, secondary, or tertiary based on the number of carbon groups bonded to nitrogen. Naming involves specifying the attached alkyl groups followed by the suffix -amine, with special rules for aryl amines like aniline. It also covers the naming of ammonium ions, which reflects the alkyl groups attached to nitrogen. Understanding amine structure and nomenclature is crucial in organic chemistry.",
+   "verdict": "partly wrong",
+   "problems": [
+    "Minor: \"Understanding amine structure and nomenclature is crucial in organic chemistry.\" is filler. The page makes no such statement.",
+    "Missing, not false: the IUPAC names with the N- locant (for example N-methylethanamine), which the page asks students to use on exams, and the quaternary ammonium ion."
+   ],
+   "proposed": "Amines are classified as primary, secondary or tertiary by counting the carbon groups on the nitrogen. Covers common names, IUPAC names with the N- locant, aniline and ammonium ions."
+  },
+  {
+   "page": "597122",
+   "title": "7.2: Physical Properties of Amines",
+   "current_blurb": "This page explains that amines have higher boiling points than alkanes and ethers due to hydrogen bonding but lower than alcohols because of the electronegative nature of oxygen. Tertiary amines have boiling points similar to alkanes and ethers. Low molar mass amines are water-soluble due to their ability to hydrogen bond with water. Furthermore, amines possess unique odors, and some aromatic amines are toxic and carcinogenic.",
+   "verdict": "partly wrong",
+   "problems": [
+    "Minor: \"amines have higher boiling points than alkanes and ethers due to hydrogen bonding\" holds only for primary and secondary amines. The page says tertiary amines \"cannot participate in intermolecular hydrogen bonding\".",
+    "Minor: \"Tertiary amines have boiling points similar to alkanes and ethers\". The page says their boiling points are \"about the same as those of ethers of similar molar mass, and a little higher than those of alkanes\".",
+    "Missing, not false: the solubility cut-off the page gives (amines with up to about five or six carbons dissolve in water)."
+   ],
+   "proposed": "Primary and secondary amines hydrogen bond, so they boil higher than alkanes and ethers of similar size but lower than alcohols; tertiary amines boil about like ethers. Amines with up to about five or six carbons dissolve in water."
+  },
+  {
+   "page": "597123",
+   "title": "7.3: Amines as Bases",
+   "current_blurb": "This page discusses the role of amines as bases that form soluble salts when reacting with acids. It highlights heterocyclic amines, which contain nitrogen in their cyclic structures, and their significance in medicine and biochemistry. Notably, many naturally occurring heterocyclic amines, called alkaloids, are pharmacologically active, including substances like caffeine, nicotine, and cocaine.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Amines are weak bases: the lone pair on nitrogen accepts H+ from water or an acid to form an ammonium salt. Explains why amine drugs are sold as hydrochloride salts and introduces heterocyclic amines and alkaloids."
+  },
+  {
+   "page": "597124",
+   "title": "7.4: Amides: Structures and Names",
+   "current_blurb": "This page explains amides, highlighting their structure with nitrogen bonded to a carbonyl carbon. It distinguishes between simple amides (nitrogen bonded to hydrogen) and substituted amides (having alkyl/aryl groups). The amide linkage's stability is significant in proteins as peptide bonds. Amides are named by changing the -ic or -oic suffix of carboxylic acids to -amide, with examples demonstrating common and IUPAC names of amides from specific acids.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "An amide has a nitrogen atom bonded to a carbonyl carbon. Covers 1°, 2° and 3° amides, naming by changing the acid ending to -amide with N- for groups on nitrogen, and why amides are not basic."
+  },
+  {
+   "page": "597125",
+   "title": "7.5: Physical Properties of Amides",
+   "current_blurb": "This page discusses amides, focusing on their properties such as boiling points, solubility in water, and structure. Most simple amides, except formamide, are solids and have higher boiling points than comparable alcohols. Amides with five or fewer carbon atoms are typically water-soluble, while those with more show limited solubility.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Amides have high boiling and melting points because of strong hydrogen bonding, and most are solids. Amides with about five carbons or fewer dissolve in water."
+  },
+  {
+   "page": "597126",
+   "title": "7.6: Formation of Amides",
+   "current_blurb": "This page discusses the formation of amides through the reaction of ammonia with carboxylic acids, emphasizing that this process is catalyzed by enzymes in living cells to form peptide bonds in proteins. It also notes the synthesis of polyamides from diacids and diamines, leading to the creation of materials like nylons, which have diverse applications. The main point is that amides can be prepared from carboxylic acids in combination with ammonia or amines.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Amides form when a carboxylic acid is heated with ammonia or an amine and water is lost. The same reaction makes the peptide bonds in proteins and polyamides such as nylon."
+  },
+  {
+   "page": "597127",
+   "title": "7.7: Chemical Properties of Amides: Hydrolysis",
+   "current_blurb": "This page discusses the hydrolysis of amides, which typically resist hydrolysis in water but can be hydrolyzed in acidic or basic conditions, producing carboxylic acids and ammonia or amines, often catalyzed by enzymes in living cells.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Amides resist plain water but are hydrolyzed by heating with acid or base, or by enzymes. Acid gives a carboxylic acid and an ammonium salt; base gives a carboxylate salt and ammonia or an amine."
+  },
+  {
+   "page": "597128",
+   "title": "7.8: Heterocyclic Nitrogen Compounds",
+   "current_blurb": "This page covers heterocyclic amines, which are ring structures containing nitrogen, oxygen, or sulfur, differentiating them from purely carbon-based cyclic hydrocarbons. It highlights their significance in medicine and biochemistry, identifying notable examples like caffeine, nicotine, and cocaine, which are classified as alkaloids due to their basic properties.",
+   "verdict": "wrong",
+   "problems": [
+    "\"heterocyclic amines, which are ring structures containing nitrogen, oxygen, or sulfur\" gives the wrong definition. On the page that describes heterocyclic compounds in general; \"Heterocyclic amines are cyclic compounds with one or more nitrogen atoms in the ring.\"",
+    "\"identifying notable examples like caffeine, nicotine, and cocaine, which are classified as alkaloids due to their basic properties\" describes content that now lives in Sections 7.3 and 7.9. This page gives those three one sentence (\"described in Sections 7.3 and 7.9\") and calls alkaloids heterocyclic amines made by plants.",
+    "Missing: what the section now teaches. Its objectives are to recognize pyridine, pyrimidine, purine, pyrrole, imidazole and indole rings, know where each is found (DNA and RNA bases, heme, histidine, tryptophan, serotonin), and decide whether a ring nitrogen is basic."
+   ],
+   "proposed": "Heterocyclic amines have one or more nitrogen atoms in a ring. Covers six rings to recognize (pyridine, pyrimidine, purine, pyrrole, imidazole, indole), where each is found, and whether a ring nitrogen is basic."
+  },
+  {
+   "page": "597129",
+   "title": "7.9: Amines in Plants: Alkaloids",
+   "current_blurb": "This page covers addictive alkaloids, cyclic molecules with amine groups in plants that have medicinal uses. It explains their extraction as ammonium salts in acid and recovery through base reactions. The term \"alkaloid\" highlights their reactivity with acids. Examples like nicotine and morphine are discussed, showcasing their physiological and psychotropic effects, as well as their role as chemical defenses for plants against pests.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Alkaloids are basic amines made by plants, such as nicotine, morphine and codeine. Because they are amines, they are extracted with acid as ammonium salts and recovered with base."
+  },
+  {
+   "page": "597130",
+   "title": "7.10: Polyamides and Polyesters",
+   "current_blurb": "This page provides an overview of the formation and applications of condensation polymers, specifically polyamides like nylon-66 and polyesters such as PET. It explains how these polymers form from monomers with two functional groups and emphasizes their widespread use in products including textiles and packaging.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Condensation polymers form when monomers with two functional groups join and release water. Polyamides such as nylon-6,6 have amide links, and polyesters such as PET have ester links."
+  },
+  {
+   "page": "597131",
+   "title": "7.11: Neurotransmitters",
+   "current_blurb": "What neurotransmitters are and how to spot the amine, phenol, ester and heterocycle groups in acetylcholine, the catecholamines, serotonin, histamine, GABA, glutamate and glycine.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "What a neurotransmitter is and how it crosses a synapse. Shows how to spot the amine, phenol, ester and heterocyclic ring in acetylcholine, the catecholamines, serotonin, histamine, GABA, glutamate and glycine."
+  },
+  {
+   "page": "597132",
+   "title": "7.12: Chapter Guide - Amines and Amides",
+   "current_blurb": "Study guide for Chapter 7: objectives, key ideas, worked examples, clinical connections for nursing and dental hygiene, video lessons and Try It practice.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Study guide for Chapter 7: the key ideas with section links, a concept map, the reactions to write, a Reaction Roadmap for Chapters 2 to 7, key terms, five worked examples, common mistakes, Rosa's case questions and practice."
+  },
+  {
+   "page": "597133",
+   "title": "7.13: Practice Problems",
+   "current_blurb": "",
+   "verdict": "empty",
+   "problems": [],
+   "proposed": "Ungraded practice problems with answers for Chapter 7: multiple choice, short answer, naming, amines as bases, amides, clinical questions, Find the Error and a cumulative review. Also describes the graded ADAPT homework."
+  },
+  {
+   "page": "597237",
+   "title": "7.14: Practice Games",
+   "current_blurb": "[div.showprint answer-key] ## Answers",
+   "verdict": "wrong",
+   "problems": [
+    "The blurb is leftover page markup (\"[div.showprint answer-key] ## Answers\"), not a description. The page is a list of practice games with a note on which mode fits this chapter, three story review games and a set of quick checks."
+   ],
+   "proposed": "Free practice games for Chapter 7: Bond Voyage!, Organic Origins, Proton Patrol, Sticky Molecules and Final Boss, plus three story review games and quick checks. Each game lists the mode to use for this chapter."
+  },
+  {
+   "page": "597134",
+   "title": "8.1: Carbohydrates",
+   "current_blurb": "This page discusses carbohydrates, biological molecules made of carbon, hydrogen, and oxygen, which are classified as monosaccharides, disaccharides, and polysaccharides. Plants synthesize carbohydrates like glucose through photosynthesis, providing essential nutrients for animals and humans, who depend on plants for these vital compounds needed for nucleic acids, proteins, and lipids.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Carbohydrates are polyhydroxy aldehydes or ketones, or compounds that can be broken down into them. They are classified as monosaccharides, disaccharides or polysaccharides, and plants make them by photosynthesis."
+  },
+  {
+   "page": "597135",
+   "title": "8.2: Classes of Monosaccharides",
+   "current_blurb": "This page discusses the classification of monosaccharides by carbon content and carbonyl groups, highlighting the presence of chiral carbons that create stereoisomers, including enantiomers. It mentions the Fischer projection as a common representation and explains how optically active substances can rotate plane-polarized light, distinguishing them as dextrorotatory or levorotatory. This classification system is essential for studying the structural properties of sugars.",
+   "verdict": "partly wrong",
+   "problems": [
+    "Minor: \"This classification system is essential for studying the structural properties of sugars.\" is filler. The page makes no such statement.",
+    "Missing, not false: D and L sugars, which is one of the two learning objectives, and the sorting of sugars into enantiomers, diastereomers and epimers."
+   ],
+   "proposed": "Monosaccharides are classified as aldoses or ketoses and by number of carbons (triose to hexose). Covers chiral carbons, enantiomers, Fischer projections, D and L sugars, and epimers."
+  },
+  {
+   "page": "597136",
+   "title": "8.3: Important Hexoses",
+   "current_blurb": "This page discusses three important hexoses: D-glucose, D-galactose, and D-fructose, emphasizing their roles in energy, brain function, and sweetness. It highlights glucose as the most common sugar, galactose's origin from lactose, and fructose's presence in fruits and honey. Additionally, it contrasts artificial sweeteners (saccharin, aspartame, sucralose) regarding their history, sweetness, and safety.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "D-glucose, D-galactose and D-fructose: their Fischer projections, how they differ and where each is found. Also covers blood glucose numbers in mg/dL and artificial sweeteners."
+  },
+  {
+   "page": "597137",
+   "title": "8.4: Cyclic Structures of Monosaccharides",
+   "current_blurb": "This page explains that monosaccharides with five or more carbons can create stable cyclic structures in water, resulting in two anomers, alpha (α) and beta (β), which differ at the anomeric carbon. These forms exist in dynamic equilibrium with a straight-chain structure, a process known as mutarotation. While cyclic forms are predominant, a minor amount is present as an open-chain aldehyde that can engage in reactions.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Monosaccharides close into rings with α and β anomers, which interconvert in water in a process called mutarotation. Shows how to convert a Fischer projection to a Haworth projection and back."
+  },
+  {
+   "page": "597138",
+   "title": "8.5: Properties of Monosaccharides",
+   "current_blurb": "This page discusses monosaccharides such as glucose and fructose, highlighting their crystalline structure, high solubility in water, and the influence of functional groups on their chemical behavior. It describes how their aldehyde groups can be oxidized, which can be tested with mild oxidizing agents like Tollens’ and Benedict’s reagents. These tests are used to detect reducing sugars, such as glucose, in blood or urine, indicated by observable color changes.",
+   "verdict": "partly wrong",
+   "problems": [
+    "\"These tests are used to detect reducing sugars, such as glucose, in blood or urine\" is outdated. The page says these reactions \"have been used\" for that, calls Clinitest \"an older test\", and adds \"Today, blood and urine glucose tests use enzymes instead (Section 8.3).\"",
+    "Missing, not false: the page now also teaches the sugar acids (aldonic, uronic, aldaric) and reduction to sugar alcohols such as sorbitol and xylitol."
+   ],
+   "proposed": "Monosaccharides are crystalline solids that dissolve well in water. They are reducing sugars (positive Benedict's test), can be oxidized to sugar acids and can be reduced to sugar alcohols such as sorbitol."
+  },
+  {
+   "page": "597139",
+   "title": "8.6: Disaccharides",
+   "current_blurb": "This page discusses the enzyme sucrase's role in hydrolyzing sucrose into glucose and fructose, forming invert sugar that enhances food sweetness and remains dissolved. It highlights disaccharides like maltose and lactose, which provide energy and have distinct structures. It also addresses health concerns linked to high sucrose intake in American diets, contributing to obesity and dental issues, and notes the conditions affecting sugar digestion, such as lactose intolerance and galactosemia.",
+   "verdict": "partly wrong",
+   "problems": [
+    "\"disaccharides like maltose and lactose, which provide energy\" is not what the page says about maltose. The page says the body cannot use maltose or any other disaccharide directly; it \"must first be broken down by hydrolysis into its two constituent monosaccharide units.\" (Only lactose is tied to energy, for breast-fed infants.)",
+    "\"conditions affecting sugar digestion, such as lactose intolerance and galactosemia\" misfiles galactosemia. The page says it \"results from the absence of an enzyme needed to convert galactose to glucose\", which is a problem of metabolism, not digestion.",
+    "\"health concerns linked to high sucrose intake in American diets\" is loosely supported. The page gives about 68 lb of sucrose per person available in 2023, down from about 102 lb in 1972, and says its widespread use \"is a contributing factor to obesity and tooth decay.\"",
+    "Wrong emphasis: the blurb opens with sucrase and invert sugar, a side point. The page's objectives are the structures of sucrose, lactose and maltose and the monosaccharides in each; the glycosidic linkages and reducing versus nonreducing sugars are not mentioned."
+   ],
+   "proposed": "Maltose, lactose and sucrose: which two monosaccharides each contains, the glycosidic linkage that joins them, and why maltose and lactose are reducing sugars but sucrose is not. Also covers lactose intolerance and tooth decay."
+  },
+  {
+   "page": "597140",
+   "title": "8.7: Polysaccharides",
+   "current_blurb": "This page discusses three key polysaccharides: glycogen, cellulose, and starch. Glycogen serves as the energy reserve in animals, primarily stored in the liver and muscles, with a highly branched structure. Cellulose, a structural component in plants, consists of linear glucose units linked by β-1,4-glycosidic bonds, making it indigestible to humans but digestible by some microorganisms.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Starch (amylose and amylopectin), glycogen and cellulose are all polymers of glucose. They differ in α or β linkages and in branching, which decides their roles and whether humans can digest them."
+  },
+  {
+   "page": "597141",
+   "title": "8.8: Chapter Guide - Carbohydrates",
+   "current_blurb": "Study guide for Chapter 8: objectives, key ideas, worked examples, clinical connections for nursing and dental hygiene, video lessons and Try It practice.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Study guide for Chapter 8: the key ideas with section links, a concept map, videos on Fischer and Haworth projections, key terms, five worked examples, common mistakes, Rosa's case questions and practice."
+  },
+  {
+   "page": "597142",
+   "title": "8.9: Practice Problems",
+   "current_blurb": "",
+   "verdict": "empty",
+   "problems": [],
+   "proposed": "Ungraded practice problems with answers for Chapter 8: multiple choice, short answer, rings and anomers, reactions, a board-style case, Find the Error and a cumulative review. Also describes the graded ADAPT homework."
+  },
+  {
+   "page": "597238",
+   "title": "8.10: Practice Games",
+   "current_blurb": "[div.showprint answer-key] ## Answers",
+   "verdict": "wrong",
+   "problems": [
+    "The blurb is leftover page markup (\"[div.showprint answer-key] ## Answers\"), not a description. The page is a list of practice games with a note on which mode fits this chapter, three story review games and a set of quick checks."
+   ],
+   "proposed": "Free practice games for Chapter 8: Sweet Structures, Mirror Match, Sticky Molecules and Final Boss, plus three story review games and quick checks. Each game lists the mode to use for this chapter."
+  },
+  {
+   "page": "597144",
+   "title": "9.1: Fatty Acids",
+   "current_blurb": "This page discusses fatty acids as carboxylic acids essential for lipid structure, classified into saturated and unsaturated types. It highlights the necessity of essential fatty acids like linoleic and α-linolenic, which must be acquired through diet. The page also covers the role of prostaglandins, derived from arachidonic acid, in physiology, and notes that waxes, esters of long-chain fatty acids, serve protective functions for plants and animals.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Fatty acids are long-chain carboxylic acids, classified as saturated, monounsaturated or polyunsaturated. Covers cis double bonds and melting point, omega numbering, essential fatty acids, waxes and prostaglandins."
+  },
+  {
+   "page": "597145",
+   "title": "9.2: Fats and Oils",
+   "current_blurb": "This page discusses triglycerides, comprising three fatty acids and glycerol, differing in melting points and sources: saturated fats are animal-based and unsaturated oils are plant-based. It highlights the health concerns over saturated and trans fats from margarine and hydrogenated oils. Consumers are encouraged to use polyunsaturated oils and reduce fat intake.",
+   "verdict": "partly wrong",
+   "problems": [
+    "\"Consumers are encouraged to use polyunsaturated oils and reduce fat intake.\" is outdated. The page now says \"Current advice focuses on the type of fat: replace saturated and trans fats with unsaturated oils, and keep saturated fat at or below 10% of daily calories\". It does not tell readers to cut total fat, and it says unsaturated, not polyunsaturated.",
+    "\"health concerns over saturated and trans fats from margarine and hydrogenated oils\" is outdated. The page says partially hydrogenated oils were ruled no longer \"generally recognized as safe\" in 2015 and \"were phased out of U.S. foods by 2018–2021\".",
+    "\"saturated fats are animal-based and unsaturated oils are plant-based\" is too absolute. The page says animal triglycerides are \"usually solids\" and plant ones \"generally oils\", and its table notes that coconut oil \"is highly saturated.\"",
+    "Missing: the reactions named in the learning objectives (hydrolysis, saponification to make soap, hydrogenation, and oxidation that causes rancidity)."
+   ],
+   "proposed": "Fats and oils are triglycerides: esters of glycerol and three fatty acids. Covers why fats are solid and oils are liquid, and the reactions of hydrolysis, saponification (soap), hydrogenation and oxidation (rancidity)."
+  },
+  {
+   "page": "597146",
+   "title": "9.3: Glycerophospholipids",
+   "current_blurb": "Glycerophospholipids are defined, and classification, structural features, and their role in snake poisoning and infant respiratory distress syndrome are described that allow them to organize into lipid bilayers in the watery environment of cells.",
+   "verdict": "partly wrong",
+   "problems": [
+    "Garbled sentence: \"their role in snake poisoning and infant respiratory distress syndrome are described that allow them to organize into lipid bilayers\" reads as if the two medical topics let these lipids form bilayers. The page says the amphipathic structure does: two nonpolar fatty acid tails and a polar head, so the molecules pack into a bilayer in water.",
+    "Minor: \"their role in snake poisoning\". On the page the glycerophospholipids are the target: venom phospholipase enzymes cut off one fatty acid, and the lysophospholipids that result no longer fit the bilayer. The page also marks the snake-venom material as background."
+   ],
+   "proposed": "Glycerophospholipids have glycerol, two fatty acids and a phosphate joined to a small molecule such as choline. Their polar head and two nonpolar tails let them form the lipid bilayer of cell membranes."
+  },
+  {
+   "page": "597147",
+   "title": "9.4: Sphingolipids",
+   "current_blurb": "Sphingolipids, their subclasses, their role in signal conduction in the nervous system, and their role in multiple sclerosis are described.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Sphingolipids are built on sphingosine, an amino alcohol, with one fatty acid joined by an amide bond. Sphingomyelin is abundant in the myelin sheath around nerve cells, which is damaged in multiple sclerosis."
+  },
+  {
+   "page": "597148",
+   "title": "9.5: Membranes and Membrane Lipids",
+   "current_blurb": "This page discusses the structure and function of cell membranes, emphasizing their lipid and protein composition. Membrane lipids, primarily phospholipids and sphingolipids, create a bilayer that provides fluidity and facilitates various cellular functions. Integral and peripheral proteins allow the transport of ions and molecules, while lipid diversity aids in cell recognition and communication.",
+   "verdict": "partly wrong",
+   "problems": [
+    "\"Integral and peripheral proteins allow the transport of ions and molecules\" gives peripheral proteins a job the page does not. The page says ions and small molecules pass \"by way of channels through the integral proteins\" and by carrier proteins; peripheral proteins are \"more loosely associated with the surface of the lipid bilayer\".",
+    "\"Membrane lipids, primarily phospholipids and sphingolipids\" drops a class. The page sorts membrane lipids as \"phospholipids, glycolipids, and/or sphingolipids\" and shows cholesterol embedded in the bilayer.",
+    "\"lipid diversity aids in cell recognition and communication\" is vague. The page credits the glycolipids on the outer surface, which act \"as distinguishing surface markers for the cell\".",
+    "Missing: the three kinds of transport (simple diffusion, facilitated transport, active transport) and osmosis with IV fluids, which the page says students must be able to classify."
+   ],
+   "proposed": "Cell membranes are a bilayer of amphipathic lipids, with polar heads facing water and nonpolar tails inside, plus cholesterol and proteins. Covers diffusion, facilitated transport, active transport and osmosis."
+  },
+  {
+   "page": "597149",
+   "title": "9.6: Steroids",
+   "current_blurb": "This page discusses the importance of steroids, particularly cholesterol, in mammals, highlighting their roles in cell membranes and hormone synthesis while noting the health risks associated with high cholesterol levels. It also covers the production of bile acids and salts from cholesterol in the liver and their role in digestion.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Steroids are non-hydrolyzable lipids with four fused rings. Covers cholesterol and heart disease, steroid hormones, bile salts and the fat-soluble vitamins A, D, E and K."
+  },
+  {
+   "page": "597150",
+   "title": "9.7: Chapter Guide - Lipids",
+   "current_blurb": "Study guide for Chapter 9: objectives, key ideas, worked examples, clinical connections for nursing and dental hygiene, video lessons and Try It practice.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Study guide for Chapter 9: the key ideas with section links, a concept map, key terms, five worked examples, common mistakes, Rosa's case questions and practice."
+  },
+  {
+   "page": "597151",
+   "title": "9.8: Practice Problems",
+   "current_blurb": "",
+   "verdict": "empty",
+   "problems": [],
+   "proposed": "Ungraded practice problems with answers for Chapter 9: multiple choice, short answer, fatty acids, triacylglycerols, membranes, a board-style case, Find the Error and a cumulative review. Also describes the graded ADAPT homework."
+  },
+  {
+   "page": "597239",
+   "title": "9.9: Practice Games",
+   "current_blurb": "[div.showprint answer-key] ## Answers",
+   "verdict": "wrong",
+   "problems": [
+    "The blurb is leftover page markup (\"[div.showprint answer-key] ## Answers\"), not a description. The page is a list of practice games with a note on which mode fits this chapter, three story review games and a set of quick checks."
+   ],
+   "proposed": "Free practice games for Chapter 9: Lipid Lab, Sticky Molecules, Final Boss and the CHEM 3B Daily 5, plus three story review games and quick checks. Each game lists the mode to use for this chapter."
+  },
+  {
+   "page": "597154",
+   "title": "10.1: Properties of Amino Acids",
+   "current_blurb": "This page discusses amino acids, the 20 building blocks of proteins with distinct classifications based on side chains: nonpolar, polar (uncharged), negatively charged, and positively charged. Humans can synthesize approximately half of these amino acids, while others are essential and must be acquired through diet. Additionally, most amino acids are chiral and predominantly found in the L-enantiomeric form in proteins, with glycine as the exception, being non-chiral.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "The 20 amino acids in proteins share one backbone and differ in the R group, which is nonpolar, polar neutral, acidic or basic. Covers three-letter and one-letter codes, essential amino acids and the L form."
+  },
+  {
+   "page": "597155",
+   "title": "10.2: Acid-Base Properties of Amino Acids",
+   "current_blurb": "This page discusses the dual functionality of amino acids as acids and bases, influenced by pH levels. It defines the isoelectric point (pI) where amino acids exist as zwitterions. Fluctuations in pH affect the charge of amino acids by altering hydrogen ion presence. The properties of their functional groups, typical of carboxylic acids and amines, are essential in peptide synthesis and are applicable in chemical tests, such as the ninhydrin test for identifying amino acids.",
+   "verdict": "partly wrong",
+   "problems": [
+    "\"The properties of their functional groups ... are essential in peptide synthesis and are applicable in chemical tests, such as the ninhydrin test for identifying amino acids.\" is not on this page. Section 10.2 never mentions ninhydrin or making peptides; both are in Section 10.3.",
+    "Missing, not false: the skill the page teaches, finding the form and net charge of an amino acid at a pH below, at or above its pI, and electrophoresis."
+   ],
+   "proposed": "An amino acid can act as an acid or as a base. Covers the zwitterion, the isoelectric point (pI), and how to find the charge on an amino acid at a pH below, at or above its pI."
+  },
+  {
+   "page": "597156",
+   "title": "10.3: Reactions of Amino Acids",
+   "current_blurb": "This page discusses the dual functionality of amino acids as acids and bases due to their amino and carboxyl groups. At the isoelectric point (pI), amino acids predominantly exist as zwitterions. pI values differ among amino acids, with neutral ones ranging from 5.0 to 6.5, and basic or acidic ones having higher or lower pIs, respectively. The reactive functional groups of amino acids are essential for peptide and protein formation, which can be analyzed using techniques like the ninhydrin test.",
+   "verdict": "wrong",
+   "problems": [
+    "\"At the isoelectric point (pI), amino acids predominantly exist as zwitterions. pI values differ among amino acids, with neutral ones ranging from 5.0 to 6.5, and basic or acidic ones having higher or lower pIs\" is Section 10.2's content. This page gives no pI values for amino acids; it says acid-base reactions are \"covered in Section 10.2\". Its only pI is for the milk protein casein (near 4.6).",
+    "\"peptide and protein formation, which can be analyzed using techniques like the ninhydrin test\" is false. The page says \"The ninhydrin test detects the free amino group of amino acids\"; it does not test peptide formation.",
+    "Missing: two of the three reactions in the learning objectives. The page teaches peptide bond formation by condensation and disulfide formation from two cysteines, and the blurb names neither."
+   ],
+   "proposed": "Three reactions of amino acids: acid-base reactions, joining by condensation to form a peptide bond, and oxidation of two cysteines to a disulfide bond. Also covers the ninhydrin test for amino acids."
+  },
+  {
+   "page": "597157",
+   "title": "10.4: Peptides",
+   "current_blurb": "This page explains that peptides are formed through peptide bonds between amino acids, releasing water in the process. The sequence of amino acids is critical for protein function, with even slight variations potentially causing diseases like sickle cell anemia. While \"peptide\" is a broader term, proteins or polypeptides typically include 50 or more amino acids, emphasizing the importance of the correct amino acid order for physiological activity.",
+   "verdict": "partly wrong",
+   "problems": [
+    "\"proteins or polypeptides typically include 50 or more amino acids\" contradicts the page. The page says \"In this course, an oligopeptide has 2–20 amino acids, a polypeptide 21–40, and a protein more than 40.\" The number 50 is not on the page, and the page does not treat polypeptide and protein as the same size class.",
+    "Missing, not false: writing and naming peptides from the N-terminus to the C-terminus (glycylalanine, Gly-Ala), which is most of the page."
+   ],
+   "proposed": "Amino acids join through peptide bonds, losing water, to form peptides written from the N-terminus to the C-terminus. Covers naming peptides, why the amino acid order matters, and the size ranges for peptides and proteins."
+  },
+  {
+   "page": "597158",
+   "title": "10.5: Proteins",
+   "current_blurb": "This page explains that proteins are complex molecules made of amino acids, categorized as fibrous or globular, and structured in four levels: primary, secondary, tertiary, and quaternary. Stability arises from various interactions, including ionic and hydrogen bonds. Denaturation can disrupt protein structure and function due to heat, pH changes, or heavy metals, though some proteins can refold and regain functionality under suitable conditions.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Overview of proteins: fibrous and globular types, the four levels of structure (primary, secondary, tertiary, quaternary), the interactions that hold each level together, and denaturation."
+  },
+  {
+   "page": "597159",
+   "title": "10.6: Primary Structure of Proteins",
+   "current_blurb": "Peptide bond, disulfide bond, their nomenclature, and their characteristics, along with the primary structure of proteins and their importance, are described.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "The primary structure of a protein is its sequence of amino acids, joined by peptide bonds and written from the N-terminus to the C-terminus. Covers disulfide bonds and how one changed amino acid causes sickle cell anemia."
+  },
+  {
+   "page": "597160",
+   "title": "10.7: Secondary Structure of Proteins",
+   "current_blurb": "Secondary structures of proteins, including alpha-helix, beta-pleated sheets, random coils, and triple helix, are described.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Secondary structure is the local folding of the protein backbone: the α-helix, the β-pleated sheet, the triple helix of collagen and random coil. It is held by hydrogen bonds between backbone C=O and N-H groups."
+  },
+  {
+   "page": "597161",
+   "title": "10.8: Tertiary Structure of Proteins",
+   "current_blurb": "The tertiary structure of proteins and interaction, including disulfide bonds, salt bridges, coordinate covalent bonds, hydrogen bonding, and hydrophobic interaction, are described as responsible for forming and maintaining the tertiary structure of proteins.",
+   "verdict": "partly wrong",
+   "problems": [
+    "\"coordinate covalent bonds\" is listed as one of the interactions \"described as responsible for forming and maintaining the tertiary structure\". The page says the opposite: \"(The figure also shows bonds to metal ions, which are not covered in this course.)\" The page and its summary teach four R-group interactions only: hydrophobic interactions, hydrogen bonds, salt bridges and disulfide bonds. The author's rule is four interactions, no metal coordinate bonds."
+   ],
+   "proposed": "Tertiary structure is the overall three-dimensional folding of one polypeptide chain. It is held by four R-group interactions: hydrophobic interactions, hydrogen bonds, salt bridges and disulfide bonds."
+  },
+  {
+   "page": "597162",
+   "title": "10.9: Quaternary Structure of Proteins",
+   "current_blurb": "The quaternary structure of proteins and its need are described.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Quaternary structure is the arrangement of two or more polypeptide chains (subunits) in one working protein. Hemoglobin has four subunits; myoglobin is a single chain and has no quaternary structure."
+  },
+  {
+   "page": "597163",
+   "title": "10.10: Protein Misfolding and Denaturation",
+   "current_blurb": "Misfolding of proteins, medical problems associated with the misfolding, and denaturation of proteins are described.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Misfolded proteins can clump and cause disease, as in Alzheimer's disease and prion diseases. Denaturation by heat, acids or bases, alcohol, heavy-metal ions or agitation unfolds a protein but leaves its peptide bonds intact."
+  },
+  {
+   "page": "597164",
+   "title": "10.11: Chapter Guide - Amino Acids and Proteins",
+   "current_blurb": "Study guide for Chapter 10: objectives, key ideas, worked examples, clinical connections for nursing and dental hygiene, video lessons and Try It practice.",
+   "verdict": "accurate",
+   "problems": [],
+   "proposed": "Study guide for Chapter 10: the key ideas with section links, a concept map, key terms, five worked examples, common mistakes, Rosa's case questions and practice."
+  },
+  {
+   "page": "597165",
+   "title": "10.12: Practice Problems",
+   "current_blurb": "",
+   "verdict": "empty",
+   "problems": [],
+   "proposed": "Ungraded practice problems with answers for Chapter 10: multiple choice, short answer, charge and pI, peptides, a board-style case, Find the Error and a cumulative review. Also describes the graded ADAPT homework."
+  },
+  {
+   "page": "597240",
+   "title": "10.13: Practice Games",
+   "current_blurb": "[div.showprint answer-key] ## Answers",
+   "verdict": "wrong",
+   "problems": [
+    "The blurb is leftover page markup (\"[div.showprint answer-key] ## Answers\"), not a description. The page is a list of practice games with a note on which mode fits this chapter, three story review games and a set of quick checks."
+   ],
+   "proposed": "Free practice games for Chapter 10: Peptide Party, Mirror Match, Proton Patrol, Sticky Molecules and Final Boss, plus three story review games and quick checks. Each game lists the mode to use for this chapter."
+  }
+ ],
+ "not_reviewed": []
+}

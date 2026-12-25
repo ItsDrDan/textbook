@@ -1,0 +1,196 @@
+{
+ "batch": "v-bank-proteins-1",
+ "results": [
+  {
+   "id": "bank-proteins-1-F001",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Ran the widget's own molDesc on the stored dipeptide and worked through the reversed one by hand: every phrase comes out the same (OH on an end carbon, NH3+ on a chain carbon with 1 and 4 carbons on its sides, NH joining two 3-carbon groups).",
+   "reason": "A screen-reader user cannot tell Ser–Ala from Ala–Ser. The fix is a hand-written description or new widget code, which is the author's change.",
+   "audio": false
+  },
+  {
+   "id": "bank-proteins-1-F002",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Ran molDesc on the stored structure: the output has no a, b, c or d, although four atoms carry those labels in the data.",
+   "reason": "Same labeled-atom gap as in the other banks. The fix is in the widget code.",
+   "audio": false
+  },
+  {
+   "id": "bank-proteins-1-F003",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read fPlot in js/fbx.js (line 90): every plot gets aria-label=\"graph\" and nothing else. Opened the card: the answer must be read from the curve.",
+   "reason": "Real accessibility gap. A spoken summary of the curve needs new widget code or a new data field, which is the author's change.",
+   "audio": false
+  },
+  {
+   "id": "bank-proteins-1-F004",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same code check as F003. The item has two curves and the question is about the shift between them.",
+   "reason": "Same gap. Needs the same widget change.",
+   "audio": false
+  },
+  {
+   "id": "bank-proteins-1-F005",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Ran molDesc on structure IV: it says 'NH joining 1-carbon group that starts with a C=O'. The stored bond there is a C=N to NH2+. In the code, hasCO is true for a double bond to any atom that is not C or H.",
+   "reason": "The spoken text states a group that is not in the drawing. The fix is one line of widget code, which is the author's change.",
+   "audio": false
+  },
+  {
+   "id": "bank-proteins-1-F006",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched the review text of all chapters for 'Bohr', 'binding curve', '% saturation' and 'mmHg': no match anywhere. Section 10.9 covers the heme group, oxygen binding as an equilibrium, CO and methemoglobin, but it has no binding curve. Solved the item from the graph: the key is correct.",
+   "reason": "The item tests a curve the book does not teach. The author should decide whether to keep it as a graph-reading item or add the curve to 10.9. The small edit (dropping the name 'Bohr effect') is safe if the item stays.",
+   "audio": false
+  },
+  {
+   "id": "bank-proteins-1-F007",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same search as F006. The word 'sigmoid' is not used anywhere in the book. Checked the stored points: 97.75% at 100 mmHg and 76.96% at 40 mmHg, so about 20% is right.",
+   "reason": "Same author decision as F006. The small edit ('the S shape of the curve') is safe if the item stays.",
+   "audio": false
+  },
+  {
+   "id": "bank-proteins-1-F010",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the Section 10.1 Professor Tip (page 597154): 'On exams use these names: nonpolar, polar neutral, acidic and basic.' Searched the book for 'polar acidic' and 'polar basic': no match. The edit supplied changes one distractor in one of five items.",
+   "reason": "The choice labels differ from the names the book tells students to use. Do not apply the single edit: it would leave 'Acidic' beside 'Polar basic' in the same item. Changing the labels in all five items, keys included, plus the ADAPT and game copies, is the author's call.",
+   "audio": false
+  },
+  {
+   "id": "bank-proteins-1-F011",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 10.1 (page 597154): nonpolar is 'only C and H, or C, H and a thioether S', and the table lists methionine and tryptophan as nonpolar. Item fb-3B-2300 keys methionine as nonpolar. The old text occurs once in x[1].",
+   "reason": "The rule as stated contradicts the book's own table and another bank item. The new wording is true for every nonpolar side chain and still explains why serine is not one.",
+   "audio": false
+  },
+  {
+   "id": "bank-proteins-1-F012",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as F011. The old text occurs once in x[1].",
+   "reason": "Same overstated rule. The replacement is correct.",
+   "audio": false
+  },
+  {
+   "id": "bank-proteins-1-F013",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as F011. The old text occurs once in x[1].",
+   "reason": "Same overstated rule. The replacement is correct.",
+   "audio": false
+  },
+  {
+   "id": "bank-proteins-1-F014",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as F011. The old text occurs once in x[1].",
+   "reason": "Same overstated rule. The replacement is correct.",
+   "audio": false
+  },
+  {
+   "id": "bank-proteins-1-F015",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as F011. Looked at the four drawn choices: valine is the one with only C and H, so the new hint works for this question. It matches the hint of fb-3B-0115. The old text occurs once in h.",
+   "reason": "The hint states the same overstated rule. The new hint is a tip for this question and makes no false general claim.",
+   "audio": false
+  },
+  {
+   "id": "bank-proteins-1-F016",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the item: the hint says which pattern is the helix and which is the sheet, and that both are backbone hydrogen-bond patterns at the same level. Only the keyed choice fits all of that. Checked the new hint against the table in the item: correct.",
+   "reason": "The hint gives the answer outright. The new hint points to the method.",
+   "audio": false
+  },
+  {
+   "id": "bank-proteins-1-F017",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the item: the hint names the interaction for each of the three wrong pairs. Checked the new hint against all four pairs: only serine and threonine have O–H groups and no full charges.",
+   "reason": "The hint leaves the answer by elimination. The new hint keeps the rule and asks the student to apply it.",
+   "audio": false
+  },
+  {
+   "id": "bank-proteins-1-F018",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the hint and Section 10.1, which does teach PVT TIM HALL. The hint is true and agrees with the item's own explanation, which also uses pyruvate and transamination.",
+   "reason": "The hint looks ahead to later chapters but it is correct. Swapping it for the memory aid is an improvement, not a fix.",
+   "audio": false
+  },
+  {
+   "id": "bank-proteins-1-F019",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 10.2 (page 597155): 'pI ≈ 3.0 for Asp and 3.2 for Glu'. The bank table says 2.8. From my own knowledge the standard tables that give 3.22 for Glu give 2.77 for Asp, so 2.8 may be the better number. The answer does not change either way. The edit has no named field; the value sits in the table data.",
+   "reason": "The bank and the book disagree. Which number to keep is the author's choice, and the book's 3.0 may be the one to change.",
+   "audio": false
+  },
+  {
+   "id": "bank-proteins-1-F020",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Same check as F019. The old text occurs once in q.",
+   "reason": "Same value in the stem. It should follow whatever the author decides for fb-3B-0195 and Section 10.2.",
+   "audio": false
+  },
+  {
+   "id": "bank-proteins-1-F021",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read Section 10.10 (page 597163): 'Heavy-metal ions bind to –SH groups, breaking disulfide bonds', and the table row says disulfide bonds and salt bridges. CONVENTIONS.md also says heavy metals bind –SH. The key (primary) does not depend on this cell.",
+   "reason": "The cell is true to the book and to the author's convention. Calling an –SH group an 'interaction' is loose, but it does not mislead and it does not touch the answer.",
+   "audio": false
+  },
+  {
+   "id": "bank-proteins-1-F022",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted the choices: the key is 104 characters and the distractors are 49 to 59.",
+   "reason": "The key is the longest choice by far. Shortening it changes the keyed wording and drops 'clump together', which the explanation stresses, so the author should choose the new wording.",
+   "audio": false
+  },
+  {
+   "id": "bank-proteins-1-F023",
+   "verdict": "AUTHOR",
+   "valid": "could not check",
+   "severity_ok": true,
+   "check": "From my own knowledge the reviewer's point is right: enzymes in dry nonpolar solvents mostly stay locked in their fold. I did not look up a source. The proposed new key ('the fold loosens') is not right either by that same science.",
+   "reason": "At this course level the key is the usual reasoning and is the best of the four choices. Do not apply the proposed key. The author can decide whether to keep the item as a simplified model.",
+   "audio": false
+  }
+ ],
+ "new_findings": [],
+ "not_checked": []
+}

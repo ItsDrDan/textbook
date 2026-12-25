@@ -1,0 +1,18 @@
+{
+ "packet": "ch13-b",
+ "pages_reviewed": [
+  "597192",
+  "597193",
+  "597194"
+ ],
+ "images_viewed": 63,
+ "images_total": 63,
+ "assessment_items": 48,
+ "not_reviewed": [
+  "The three embedded Try It question sets (13.4: two sets, 26 and 14 bank ids; 13.5: one set, 17 bank ids) were not opened or solved; the bank items belong to the bank packets.",
+  "The four embedded YouTube videos were not played (content, captions and current availability not checked).",
+  "The three 'Listen to this section' recordings were not played, so whether the audio matches the current page text is not checked."
+ ],
+ "limits": "Review was done from the review text, the raw HTML and the image files. Only one thing was checked on the live site: the MathJax net equation of glycolysis in 13.5 (it renders correctly except 'Pi' has no subscript). Print/PDF layout, phone layout and screen-reader behavior were not tested. The fueleconomy.gov source returned HTTP 503 when fetched; the 12-30% figure was confirmed only through a search summary. The Stephan-curve sources in 13.5 were not re-opened. Whether the BioMan videos have accurate captions is unknown.",
+ "summary": "Science in all three pages is sound. All ten glycolysis steps were checked against the standard pathway in the text, the step figures, Figure 13.5.1, Figure 13.5.2 and the table: substrates, products, carbon and phosphate counts, charges, C=O positions, enzyme names, enzyme classes, coenzymes, ATP/NADH counts, the three irreversible regulated steps (1, 3, 10) and the net equation (atoms and charge balance) are all correct. Pentose phosphate pathway products (2 NADPH, CO2, ribose 5-phosphate) and structures are correct. All 63 images were opened; no wrong structure was found and no alt text leaks an answer. No Critical or Major findings. Five Moderate: (1) 13.6 names sulfonamide antibiotics as the typical G6PD trigger and builds Exercise 6 on one, but CPIC 2022 rates them low-to-no risk; (2) 13.5 Professor Tip says oxidation shows as 'a C=O appeared', which does not fit step 6 and contradicts the table; (3) 13.5 learning objectives do not cover the reaction-type/enzyme-class/regulation skills the page teaches; (4) 13.6 calls mannose 'beyond this course' but lists it in the objectives and tests it in two exercises; (5) 13.4 says lactate forms when 'not enough O2 is inhaled'. The G6PD note is respectfully worded (ancestry by region, not race) but unsourced. The rest (39 Minor) is notation, undefined abbreviations (BPG, G6P), two names for one thing (G3P/GAP, PFK/PFK-1, glucose 6-phosphate with and without hyphen), small accessibility items (th scope, an empty list, video caption notes, LO box not a heading in 13.6) and one print slice that cuts through the glucose structure. All 48 assessment items were recorded; the 45 on the pages (worked examples, exercises, practice items, the ten table rows and the tallies) were solved independently: 44 correct, 1 partly correct (13.6 Exercise 2, over-strong last clause). The 3 embedded bank sets are not checkable here. Findings by severity: Moderate 5, Minor 39."
+}

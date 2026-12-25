@@ -1,0 +1,397 @@
+{
+ "batch": "v-ch06-2",
+ "results": [
+  {
+   "id": "ch06-d-F001",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the sentence in pages/live/597119.html (old matches once). Aldehydes and ketones have no O-H either, so the missing O-H cannot be the reason esters boil below them. Checked boiling points from memory of standard data: methyl acetate 57 C, butanal 75 C, butanone 80 C, 1-butanol 117 C, propanoic acid 141 C. Section 6.6 gives the same ranking and uses the no O-H reason only against alcohols and acids.",
+   "reason": "The 'so' gives a false reason. The new wording is correct, matches Section 6.6 and the ranking in the next sentence, and keeps the HTML unchanged.",
+   "audio": false
+  },
+  {
+   "id": "ch06-d-F002",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the last bullet of Common Mistakes in the page source (old matches once). Same logic check as F001: an aldehyde has nothing to donate either. New text agrees with 6.6 (esters boil lower than alcohols and acids, a little lower than aldehydes and ketones).",
+   "reason": "Same false reason as in Summary 2. The replacement is correct and small.",
+   "audio": false
+  },
+  {
+   "id": "ch06-d-F003",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Numbered CH3CH(Cl)CH2C(=O)CH2COOH both ways. From COOH: C=O on C3, Cl on C5, name 5-chloro-3-oxohexanoic acid (correct). From the CH3 end: Cl on C2, C=O on C4, COOH carbon C6. So 3 and 5 are not the lowest set, and renumbering would not make the COOH a substituent. Old matches once; new text keeps the sentence and the sub tags well formed.",
+   "reason": "The Check gives a wrong reason for the locants. The new wording states the real rule (start at the COOH carbon) and is correct.",
+   "audio": false
+  },
+  {
+   "id": "ch06-d-F004",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the table and the lead sentence in the source: four rows, under 'Every reaction in this chapter that you are expected to write'. Learning Objective 4, Summary 3 and Example 5 on the same page also ask for ionization in water, NaHCO3 and the oxidation ladder. The chemistry in the proposed rows is right.",
+   "reason": "The mismatch is real, but adding table rows adds content and leaves the drawn examples two short. The author must choose: add the rows (and drawings), or reword the lead sentence so it does not say 'every reaction'.",
+   "audio": false
+  },
+  {
+   "id": "ch06-d-F005",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the concept map image. 'Phosphate esters' hangs from the center box 'Acyl group C(=O)-' on an arrow labeled 'with phosphate'. A phosphate ester is C-O-P from an alcohol and phosphoric acid and has no acyl group; Section 6.9 says so.",
+   "reason": "The map link is misleading and the figure needs a redraw, with the alt text changed to match. That is the author's job.",
+   "audio": false
+  },
+  {
+   "id": "ch06-d-F006",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the image (fig-p597119-1): propanoic acid + NaOH, one-way arrow, propanoate ion + Na+ + H2O. The current alt names only the acid and the ion. The new alt matches the picture and the style of the other two panels. Old matches once; no quote marks inside the new alt.",
+   "reason": "The alt text leaves out NaOH, Na+ and water. The new alt describes the whole reaction shown.",
+   "audio": false
+  },
+  {
+   "id": "ch06-d-F007",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the image (fig-p597119-7): same drawing as the first panel. Old matches once (it includes the file number 512518).",
+   "reason": "Same weak alt text in the drop-down copy. Same correct replacement.",
+   "audio": false
+  },
+  {
+   "id": "ch06-d-F008",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Example 2 in the source: the equation uses &rarr;. Summary 3, Summary 6 and Section 6.7 all write Fischer esterification with equilibrium arrows and stress that it is reversible. The page already uses \\(\\rightleftharpoons\\) three times, so the MathJax form is safe here. Old matches once.",
+   "reason": "A one-way arrow goes against what the page and Section 6.7 teach for this reaction. The swap is one symbol.",
+   "audio": false
+  },
+  {
+   "id": "ch06-d-F009",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Aspirin + H2O gives salicylic acid + acetic acid (C9H8O4 + H2O = C7H6O3 + C2H4O2). The vinegar smell is acetic acid; Case Question 6.2 on the same page says so. Old matches once.",
+   "reason": "As written, the smell seems to come from salicylate. Naming acetic acid fixes it.",
+   "audio": false
+  },
+  {
+   "id": "ch06-d-F010",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Ionizing aspirin gives acetylsalicylate. Salicylate forms only after the ester is hydrolyzed (Section 6.8). Read 6.10: it lists the lab names lactate, pyruvate, citrate and salicylate. The new wording keeps that list and names the right acid. Old matches once.",
+   "reason": "The sentence mixed ionization with hydrolysis. The small insert makes it correct.",
+   "audio": false
+  },
+  {
+   "id": "ch06-d-F011",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the source: '(sodium ethanoate (sodium acetate))'. Old matches once.",
+   "reason": "Nested brackets. The fix is correct and tiny.",
+   "audio": false
+  },
+  {
+   "id": "ch06-d-F012",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the source: the words 'Esterification is a condensation' repeat the label, and water is written with the Unicode subscript character &#8322;. Old matches once; new uses <sub> like the rest of the page.",
+   "reason": "Repeated words and an odd subscript character. The fix removes both and changes no meaning.",
+   "audio": false
+  },
+  {
+   "id": "ch06-d-F013",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Counted in the review text of the whole book: 'acetyl CoA' 511 times, 'acetyl-CoA' 88 times. The Key Terms table on this page and CONVENTIONS.md use 'acetyl CoA'. Old matches once.",
+   "reason": "Spelling differs from the Key Terms row on the same page. One character.",
+   "audio": false
+  },
+  {
+   "id": "ch06-d-F014",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Section 6.1 teaches the alpha and beta carbons (Greek letter paragraph and figures). Sections 6.2, 6.4, 6.7 and 6.8, the ones the paragraph cites, do not. Old matches once.",
+   "reason": "The page says each paragraph ends with where the idea is taught, but this sentence is taught in 6.1. Adding the reference fixes the pointer.",
+   "audio": false
+  },
+  {
+   "id": "ch06-d-F015",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the Example 5 solution. The sentence is about why ibuprofen does not dissolve: dispersion forces dominate and water cannot separate the molecules.",
+   "reason": "The current sentence is correct and clear enough in context. This is a rewording, not a fix.",
+   "audio": false
+  },
+  {
+   "id": "ch06-d-F016",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "A web search found drug references use 'ibuprofen sodium'; the reviewer notes 'sodium ibuprofenate' is used in research papers. The -ate ending follows the book's salt rule. I did not find a source that calls the name wrong.",
+   "reason": "The name is not an error, as the reviewer also says. The fix adds a product claim the page does not need. If the author prefers the label name, that is a free choice.",
+   "audio": false
+  },
+  {
+   "id": "ch06-d-F017",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the Check and the figure alt text: the figure labels the COOH carbon as C1 and the line above says 'The COOH carbon is C1'. Old matches once.",
+   "reason": "'Unnumbered' contradicts the figure. The new wording says what is meant: the 1 is not written in the name.",
+   "audio": false
+  },
+  {
+   "id": "ch06-d-F019",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Opened the map: the center box and the five bottom boxes are pale purple; the middle row is white. The sentence 'Cover the purple boxes' is on 15 pages in pages/live.",
+   "reason": "Color is the only cue, so the point is fair. But the sentence is a book-wide template and each map has its own layout, so the author should decide the wording once for all 15 guides.",
+   "audio": false
+  },
+  {
+   "id": "ch06-d-F022",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "The same credit line with '(ItsDrDan)' is on six Chapter Guide pages. The reviewer brief says credit lines use 'Daniel Kwasniewski'. The Practice Games pages use 'ItsDrDan (Daniel Kwasniewski, Fresno City College)' for the games.",
+   "reason": "This is the author's own credit for his own tool, on six pages. Only he can say which name he wants; change all six together or none.",
+   "audio": false
+  },
+  {
+   "id": "ch06-e-F001",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Drew both acids. 2-methylbutanoic acid is HOOC-CH(CH3)-CH2-CH3 and 3-methylbutanoic acid is HOOC-CH2-CH(CH3)-CH3. With RDKit I removed the oxygens: both leave the same carbon skeleton, CCC(C)C (2-methylbutane). Pair (a) really differs (CCCCCC vs CCCC(C)C). Section 2.3 defines skeletal isomers as a different carbon skeleton and positional isomers as the same skeleton with a group on a different carbon. Section 6.5 counts the COOH carbon in the skeleton (its figure shades the 'branched five-carbon skeleton' of 3-methylbutanoic acid). So by the book's own definitions the key 'Skeletal ... the carbon skeletons are different' is wrong. Also checked the proposed new pair: 2-hydroxybutanoic and 3-hydroxybutanoic acid are both C4H8O3 with the same CCCC chain, and 6.5 says other substituents on the chain can still move. All three old strings match once.",
+   "reason": "The keyed answer and its reason are wrong and must not be published as they are. The reviewer's fix swaps the example pair, which is the author's call. He must choose: (1) swap in the hydroxy acid pair, keyed Positional (the proposed text is correct and safe), or (2) keep the pair and key it Positional (same branched five-carbon skeleton; only the methyl locant differs), which sits less easily beside 6.1, 6.5 and Problem 6.66 on 'no positional isomers of the COOH group'. Change the question, the inline answer and the print key together.",
+   "audio": false
+  },
+  {
+   "id": "ch06-e-F002",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Drew both acids. 2-methylbutanoic acid is HOOC-CH(CH3)-CH2-CH3 and 3-methylbutanoic acid is HOOC-CH2-CH(CH3)-CH3. With RDKit I removed the oxygens: both leave the same carbon skeleton, CCC(C)C (2-methylbutane). Pair (a) really differs (CCCCCC vs CCCC(C)C). Section 2.3 defines skeletal isomers as a different carbon skeleton and positional isomers as the same skeleton with a group on a different carbon. Section 6.5 counts the COOH carbon in the skeleton (its figure shades the 'branched five-carbon skeleton' of 3-methylbutanoic acid). So by the book's own definitions the key 'Skeletal ... the carbon skeletons are different' is wrong. Also checked the proposed new pair: 2-hydroxybutanoic and 3-hydroxybutanoic acid are both C4H8O3 with the same CCCC chain, and 6.5 says other substituents on the chain can still move. All three old strings match once.",
+   "reason": "The keyed answer and its reason are wrong and must not be published as they are. The reviewer's fix swaps the example pair, which is the author's call. He must choose: (1) swap in the hydroxy acid pair, keyed Positional (the proposed text is correct and safe), or (2) keep the pair and key it Positional (same branched five-carbon skeleton; only the methyl locant differs), which sits less easily beside 6.1, 6.5 and Problem 6.66 on 'no positional isomers of the COOH group'. Change the question, the inline answer and the print key together.",
+   "audio": false
+  },
+  {
+   "id": "ch06-e-F003",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Drew both acids. 2-methylbutanoic acid is HOOC-CH(CH3)-CH2-CH3 and 3-methylbutanoic acid is HOOC-CH2-CH(CH3)-CH3. With RDKit I removed the oxygens: both leave the same carbon skeleton, CCC(C)C (2-methylbutane). Pair (a) really differs (CCCCCC vs CCCC(C)C). Section 2.3 defines skeletal isomers as a different carbon skeleton and positional isomers as the same skeleton with a group on a different carbon. Section 6.5 counts the COOH carbon in the skeleton (its figure shades the 'branched five-carbon skeleton' of 3-methylbutanoic acid). So by the book's own definitions the key 'Skeletal ... the carbon skeletons are different' is wrong. Also checked the proposed new pair: 2-hydroxybutanoic and 3-hydroxybutanoic acid are both C4H8O3 with the same CCCC chain, and 6.5 says other substituents on the chain can still move. All three old strings match once.",
+   "reason": "The keyed answer and its reason are wrong and must not be published as they are. The reviewer's fix swaps the example pair, which is the author's call. He must choose: (1) swap in the hydroxy acid pair, keyed Positional (the proposed text is correct and safe), or (2) keep the pair and key it Positional (same branched five-carbon skeleton; only the methyl locant differs), which sits less easily beside 6.1, 6.5 and Problem 6.66 on 'no positional isomers of the COOH group'. Change the question, the inline answer and the print key together.",
+   "audio": false
+  },
+  {
+   "id": "ch06-e-F004",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 6.7: 'the water comes from the acid's -OH and the alcohol's H' and 'The -OR' group replaces the -OH of the acid'; its figure alt says the OR' group from the alcohol is green. So the single-bonded O of the ester comes from the alcohol. The key says the CH3CH2C(=O)O- part, with that O, comes from the acid and only the CH3 comes from methanol. That contradicts 6.7 and the Chapter Guide. The new text gives the acyl part CH3CH2C(=O)- to the acid and -OCH3 to methanol, which is right. Old matches once; tags and entities are balanced; the text runs on into '(d)' cleanly.",
+   "reason": "The key gives the bridging oxygen to the wrong reactant, against the book's own Section 6.7. The replacement is correct and uses the book's own words.",
+   "audio": false
+  },
+  {
+   "id": "ch06-e-F005",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read Section 6.7: 'the water comes from the acid's -OH and the alcohol's H' and 'The -OR' group replaces the -OH of the acid'; its figure alt says the OR' group from the alcohol is green. So the single-bonded O of the ester comes from the alcohol. The key says the CH3CH2C(=O)O- part, with that O, comes from the acid and only the CH3 comes from methanol. That contradicts 6.7 and the Chapter Guide. The new text gives the acyl part CH3CH2C(=O)- to the acid and -OCH3 to methanol, which is right. Old matches once; tags and entities are balanced; the text runs on into '(d)' cleanly.",
+   "reason": "Print key copy of the same error. Same correct replacement, so both copies agree.",
+   "audio": false
+  },
+  {
+   "id": "ch06-e-F006",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Searched the chapter text myself. Section 6.10 says: 'A carboxylic acid gives up its proton easily because, in the carboxylate ion that forms, the negative charge is shared by two oxygen atoms instead of sitting on one.' Section 4.10 also says it twice (the ranking Check and an exercise answer: 'the charge of acetate is shared by two oxygens'). So the reviewer's claim that the reason is not taught is wrong.",
+   "reason": "The reason in the key is taught in 6.10 and in 4.10, and the one-line answer is correct. The longer answer is not needed.",
+   "audio": false
+  },
+  {
+   "id": "ch06-e-F007",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Searched the chapter text myself. Section 6.10 says: 'A carboxylic acid gives up its proton easily because, in the carboxylate ion that forms, the negative charge is shared by two oxygen atoms instead of sitting on one.' Section 4.10 also says it twice (the ranking Check and an exercise answer: 'the charge of acetate is shared by two oxygens'). So the reviewer's claim that the reason is not taught is wrong.",
+   "reason": "Print key copy. Same reason: the finding is wrong, so no change.",
+   "audio": false
+  },
+  {
+   "id": "ch06-e-F008",
+   "verdict": "AUTHOR",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Searched the review text of Chapters 3 to 6 for names such as 'en-1-ol': no hits outside this answer. So naming an alcohol that also has a C=C is not taught before this problem. The key's name, 2-propen-1-ol (allyl alcohol), is correct. Old matches once.",
+   "reason": "The point is fair, but changing 'name' to 'draw' changes what the problem tests. The author should decide; the one-word edit is safe if he agrees, and the key needs no change.",
+   "audio": false
+  },
+  {
+   "id": "ch06-e-F009",
+   "verdict": "MODIFY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Ran a web search for allyl 3-hydroxybutanoate (allyl 3-hydroxybutyrate) as a flavor: no FEMA, JECFA or supplier record turned up, only the ethyl ester and other allyl esters. I cannot prove it is never used, but the label has no support. Also read part (a): it asks the student to list every functional group, so the reviewer's 'An ester has the structure' gives away one of the answers.",
+   "reason": "Drop the unsupported label, but use a neutral word so the stem does not reveal the ester group asked for in part (a).",
+   "new": [
+    "A compound has the structure"
+   ],
+   "audio": false
+  },
+  {
+   "id": "ch06-e-F010",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the stem: 'While restocking a medication cart' and 'stored in the humid bathroom of a patient's home' are two settings in one sentence. The chemistry of the problem is not touched. Old matches once.",
+   "reason": "The scenario contradicts itself. The new sentence is plain, keeps the humid bathroom (which the problem needs) and adds no new fact.",
+   "audio": false
+  },
+  {
+   "id": "ch06-e-F011",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read 6.54(b): 'highest ... among the two'. Old matches once.",
+   "reason": "A grammar slip (superlative for two items). The new wording asks the same thing.",
+   "audio": false
+  },
+  {
+   "id": "ch06-e-F012",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "RDKit molar masses: methyl acetate 74.08, diethyl ether 74.12, propanoic acid 74.08, butanal 72.11.",
+   "reason": "'All about 74 g/mol' is a fair rounding for 72 to 74. Not an error.",
+   "audio": false
+  },
+  {
+   "id": "ch06-e-F013",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read Problem 6.8 and its answer. The answer says False and gives the reason (no O-H, so no hydrogen bonding between esters). That corrects the false part of the statement. The added clause is true but optional.",
+   "reason": "The key is correct and already corrects the statement. Adding more is optional, not a fix.",
+   "audio": false
+  },
+  {
+   "id": "ch06-e-F014",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read Problem 6.8 and its answer. The answer says False and gives the reason (no O-H, so no hydrogen bonding between esters). That corrects the false part of the statement. The added clause is true but optional.",
+   "reason": "Print key copy. Same reason.",
+   "audio": false
+  },
+  {
+   "id": "ch06-e-F015",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "'Intramolecular' is taught in Chapter 1 (intramolecular vs intermolecular forces) and used again in 8.4. The answer explains itself straight after the colon: 'the OH on C5 condenses with the COOH on C1'.",
+   "reason": "The term is defined earlier in the book and the sentence explains it. The added words repeat what follows.",
+   "audio": false
+  },
+  {
+   "id": "ch06-e-F016",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "'Intramolecular' is taught in Chapter 1 (intramolecular vs intermolecular forces) and used again in 8.4. The answer explains itself straight after the colon: 'the OH on C5 condenses with the COOH on C1'.",
+   "reason": "Print key copy. Same reason.",
+   "audio": false
+  },
+  {
+   "id": "ch06-e-F020",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Methyl methacrylate, CH2=C(CH3)COOCH3, is C5H8O2 (RDKit): one C=O oxygen and one single-bonded oxygen. 'C=O oxygens' (plural) is wrong. The book says elsewhere (6.54, 6.69, Chapter Guide) that both oxygens of an ester accept hydrogen bonds. Old matches once; tags balanced.",
+   "reason": "There is only one C=O oxygen. 'Two oxygens' is correct and matches the rest of the chapter.",
+   "audio": false
+  },
+  {
+   "id": "ch06-e-F021",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Methyl methacrylate, CH2=C(CH3)COOCH3, is C5H8O2 (RDKit): one C=O oxygen and one single-bonded oxygen. 'C=O oxygens' (plural) is wrong. The book says elsewhere (6.54, 6.69, Chapter Guide) that both oxygens of an ester accept hydrogen bonds. Old matches once; tags balanced.",
+   "reason": "Print key copy of the same slip. Same fix.",
+   "audio": false
+  },
+  {
+   "id": "ch06-e-F022",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "In aspirin the ester oxygen is attached to the benzene ring; it is not a ring atom (figure alt: 'an ester, OC(=O)CH3, on the next' carbon). Problem 6.71(b) on the same page uses 'the ring oxygen' for an oxygen that is in a lactone ring. Old matches once; the text runs on into the formula cleanly.",
+   "reason": "'Ring oxygen' normally means an oxygen in the ring, and the page uses it that way in 6.71. The new wording is exact and short.",
+   "audio": false
+  },
+  {
+   "id": "ch06-e-F023",
+   "verdict": "APPLY",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "In aspirin the ester oxygen is attached to the benzene ring; it is not a ring atom (figure alt: 'an ester, OC(=O)CH3, on the next' carbon). Problem 6.71(b) on the same page uses 'the ring oxygen' for an oxygen that is in a lactone ring. Old matches once; the text runs on into the formula cleanly.",
+   "reason": "Print key copy. Same fix.",
+   "audio": false
+  },
+  {
+   "id": "ch06-e-F024",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the page: each link sits in its own titled 'Try It' box after 'Not loading?', so its purpose is clear from its context. The same link text is the template on 123 pages, and 21 pages have it more than once.",
+   "reason": "Each link is clear in its own box, which is what the accessibility rule asks. It is a book-wide template; changing two links on one page would only make this page differ. If the author wants named links, that is a book-wide change.",
+   "audio": false
+  },
+  {
+   "id": "ch06-e-F025",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "Read the page: each link sits in its own titled 'Try It' box after 'Not loading?', so its purpose is clear from its context. The same link text is the template on 123 pages, and 21 pages have it more than once.",
+   "reason": "Second link of the pair. Same reason.",
+   "audio": false
+  },
+  {
+   "id": "ch06-e-F026",
+   "verdict": "REJECT",
+   "valid": "confirmed",
+   "severity_ok": true,
+   "check": "Read the set menu in the local copy of the game (github/organicreactions/index.html): 'All reactions', 'Alkanes & alkenes', 'Alcohols, aldehydes & ketones', 'Acids, esters, amines & amides', 'Body chemistry (metabolism)'. So there is no item named 'Acid set'. But the Practice Games pages of Chapters 3, 4, 5 and 7 use the same short form ('hydrocarbon set', 'alcohol set', 'Acid set').",
+   "reason": "The short name is easy to match to the menu item that starts with 'Acids', and it is a pattern on five pages. Changing only this page is not worth it. The author may want one book-wide pass that uses the exact menu labels.",
+   "audio": false
+  },
+  {
+   "id": "ch06-e-F027",
+   "verdict": "REJECT",
+   "valid": "not confirmed",
+   "severity_ok": true,
+   "check": "'New modes:' is on six Practice Games pages (597231, 597233 to 597237).",
+   "reason": "A style preference about a label on six pages, not an error. If the author wants a label that does not age, change all six together.",
+   "audio": false
+  }
+ ],
+ "new_findings": [],
+ "not_checked": []
+}

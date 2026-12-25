@@ -1,0 +1,299 @@
+[
+ {
+  "page": "597124",
+  "section": "7.4",
+  "kind": "credit",
+  "text": "Page text adapted from Ball, Hill and Scott 15.13; three source figures (amide_group.jpg, naming.jpg, KT.jpg, uncaptioned)",
+  "source_given": "Adapted from 15.x in The Basics of General, Organic, and Biological Chemistry (Ball, Hill and Scott), CC BY-NC-SA 3.0 (LibreTexts link on page)",
+  "status": "credit complete",
+  "note": "Author, title, link, license and a statement of changes are all present. The three uncaptioned source images are covered by the page credit."
+ },
+ {
+  "page": "597124",
+  "section": "7.4",
+  "kind": "claim",
+  "text": "Benzamide mp 132 °C (Example 1 Check)",
+  "source_given": "Table 7.5.1 (from Ball, Hill and Scott)",
+  "status": "sourced",
+  "note": "Other references give 127–130 °C; the value matches the book's own table, so it is consistent."
+ },
+ {
+  "page": "597124",
+  "section": "7.4",
+  "kind": "claim",
+  "text": "Acetaminophen is the amide of 4-aminophenol; urea is how the liver packages waste nitrogen; BUN tracks kidney function; liver failure causes hyperammonemia",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard textbook facts; correct. No source needed beyond general references."
+ },
+ {
+  "page": "597124",
+  "section": "7.4",
+  "kind": "claim",
+  "text": "Sulfonamide antibiotics, acetaminophen: none supplied as a hydrochloride salt because amide N is not basic and aromatic amines are very weak bases",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct for the drugs named (sulfonamides are supplied neutral or as sodium salts)."
+ },
+ {
+  "page": "597124",
+  "section": "7.4",
+  "kind": "claim",
+  "text": "Melatonin is 'the hormone that sets the sleep–wake cycle'",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Acceptable simplification (melatonin helps regulate the cycle)."
+ },
+ {
+  "page": "597125",
+  "section": "7.5",
+  "kind": "claim",
+  "text": "Table 7.5.1 melting and boiling points of formamide, acetamide, propanamide, butanamide, benzamide",
+  "source_given": "Adapted from 15.x in The Basics of General, Organic, and Biological Chemistry (Ball, Hill and Scott), CC BY-NC-SA 3.0 (LibreTexts link on page)",
+  "status": "sourced",
+  "note": "Checked against standard reference values: formamide 2/210, acetamide about 80/221, propanamide about 80/213, butanamide 115/216, benzamide 127–130/288–290. All within normal rounding of the source table."
+ },
+ {
+  "page": "597125",
+  "section": "7.5",
+  "kind": "credit",
+  "text": "Figure 7.5.1 hydrogen bonding in amides",
+  "source_given": "Figure from The Basics of General, Organic, and Biological Chemistry by Ball, Hill and Scott, CC BY-NC-SA 3.0 (in caption)",
+  "status": "credit complete",
+  "note": "Source and license are in the caption. The figure itself has an error in panel (a); see finding."
+ },
+ {
+  "page": "597125",
+  "section": "7.5",
+  "kind": "claim",
+  "text": "Boiling points in Example 1: N,N-dimethylethanamine 37 °C, 1-butanamine 78 °C, N-methylethanamide 206 °C",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Values agree with standard references (36–38, 77–78, 204–206 °C)."
+ },
+ {
+  "page": "597126",
+  "section": "7.6",
+  "kind": "credit",
+  "text": "Page text adapted from Ball, Hill and Scott 15.15; stated as 'reproduced unchanged'",
+  "source_given": "Adapted from 15.x in The Basics of General, Organic, and Biological Chemistry (Ball, Hill and Scott), CC BY-NC-SA 3.0 (LibreTexts link on page)",
+  "status": "credit complete",
+  "note": "Fetched the source page summary: the wording matches. If the first sentence is corrected (see finding), the 'unchanged' statement must change too."
+ },
+ {
+  "page": "597126",
+  "section": "7.6",
+  "kind": "claim",
+  "text": "Nylons are used in ropes, sails, carpets, clothing, tires, brushes, parachutes, gears, bearings, valves",
+  "source_given": "Adapted from 15.x in The Basics of General, Organic, and Biological Chemistry (Ball, Hill and Scott), CC BY-NC-SA 3.0 (LibreTexts link on page)",
+  "status": "sourced",
+  "note": "From the adapted source."
+ },
+ {
+  "page": "597127",
+  "section": "7.7",
+  "kind": "claim",
+  "text": "Amide drugs survive stomach acid; acetaminophen is cleared mostly by glucuronide and sulfate conjugation; lidocaine is metabolized by liver enzymes; liver disease slows metabolism of amide drugs",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct and appropriately qualified ('that judgment belongs to the prescriber'). A pharmacology reference would strengthen it."
+ },
+ {
+  "page": "597127",
+  "section": "7.7",
+  "kind": "claim",
+  "text": "Ester drugs are hydrolyzed quickly by esterases in plasma",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "Over-general; many ester drugs are hydrolyzed mainly in the liver. See finding."
+ },
+ {
+  "page": "597127",
+  "section": "7.7",
+  "kind": "claim",
+  "text": "Local anesthetic naming rule ('i' before -caine = amide type); ester types release PABA, a known allergen; ester anesthetics now mostly limited to topical use",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Naming rule checked against lidocaine, articaine, mepivacaine, prilocaine, bupivacaine (amides) and benzocaine, procaine (esters): holds. 'Mostly topical' is true for dentistry only; see finding. A dental pharmacology source (for example Malamed, Handbook of Local Anesthesia) should be cited."
+ },
+ {
+  "page": "597127",
+  "section": "7.7",
+  "kind": "claim",
+  "text": "Video 'Hydrolysis Reactions of Amides with Acids and Bases' (19:05) has captions",
+  "source_given": "YouTube youtu.be/HU4KHyptdVA, author's own channel",
+  "status": "sourced",
+  "note": "Caption availability and quality not verified (video not opened)."
+ },
+ {
+  "page": "597127",
+  "section": "7.7",
+  "kind": "credit",
+  "text": "Page text adapted from Ball, Hill and Scott 15.16",
+  "source_given": "Adapted from 15.x in The Basics of General, Organic, and Biological Chemistry (Ball, Hill and Scott), CC BY-NC-SA 3.0 (LibreTexts link on page)",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597128",
+  "section": "7.8",
+  "kind": "credit",
+  "text": "Page text adapted from Fundamentals of GOB (LibreTexts) 16.4",
+  "source_given": "Adapted from Fundamentals of General, Organic, and Biological Chemistry (LibreTexts), CC BY-NC-SA 3.0 (link on page)",
+  "status": "credit complete",
+  "note": "States that the text was shortened and rewritten."
+ },
+ {
+  "page": "597128",
+  "section": "7.8",
+  "kind": "claim",
+  "text": "Where each ring is found: pyridine in nicotine, niacin/NAD+, pyridoxine; pyrimidine in C, T, U and thiamine; purine in A, G, caffeine, theobromine, uric acid; pyrrole in heme, chlorophyll, bilirubin; imidazole in histidine, histamine, clotrimazole; indole in tryptophan, serotonin, melatonin",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "All checked and correct."
+ },
+ {
+  "page": "597129",
+  "section": "7.9",
+  "kind": "credit",
+  "text": "Figure 7.9.1 (CNX_Chem_20_04_alkaloids_img.jpg) nicotine, morphine, codeine, heroin structures",
+  "source_given": "Figure from Fundamentals of General, Organic, and Biological Chemistry (LibreTexts), CC BY-NC-SA 3.0",
+  "status": "credit incomplete",
+  "note": "File name shows OpenStax Chemistry origin (CC BY 4.0); original source not named. See finding."
+ },
+ {
+  "page": "597129",
+  "section": "7.9",
+  "kind": "credit",
+  "text": "Figure 7.9.2 (CNX_Chem_20_04_poppies.jpg) poppy field photograph",
+  "source_given": "credit: Karen Roe; Figure from Fundamentals of GOB (LibreTexts), CC BY-NC-SA 3.0",
+  "status": "credit incomplete",
+  "note": "Photographer is named, but the original source (OpenStax Chemistry, CC BY 4.0, photo modified from Karen Roe) and the photo's own license are not. See finding."
+ },
+ {
+  "page": "597129",
+  "section": "7.9",
+  "kind": "credit",
+  "text": "Section text 'Addictive Alkaloids'",
+  "source_given": "Adapted from Fundamentals of General, Organic, and Biological Chemistry (LibreTexts), CC BY-NC-SA 3.0 (link on page)",
+  "status": "credit incomplete",
+  "note": "The text matches the OpenStax Chemistry 20.4 box of the same name; the upstream LibreTexts page gives no OpenStax credit either (fetched and checked). Recommend naming OpenStax in the adapted-from note."
+ },
+ {
+  "page": "597129",
+  "section": "7.9",
+  "kind": "claim",
+  "text": "In California, fentanyl was involved in 7,137 overdose deaths in 2023",
+  "source_given": "California Department of Public Health, Opioid-Related Overdose Deaths in California, 2023 (https://www.cdph.ca.gov/Programs/CCDPHP/sapb/CDPH%20Document%20Library/2023_Opioid_Overdose_Deaths.pdf), 2025",
+  "status": "sourced",
+  "note": "Verified by web search: the CDPH document states fentanyl contributed to 7,137 drug overdose deaths in 2023."
+ },
+ {
+  "page": "597129",
+  "section": "7.9",
+  "kind": "claim",
+  "text": "On March 29, 2023, the FDA approved the 4 mg naloxone nasal spray for sale without a prescription",
+  "source_given": "U.S. FDA, FDA Approves First Over-the-Counter Naloxone Nasal Spray (https://www.fda.gov/news-events/press-announcements/fda-approves-first-over-counter-naloxone-nasal-spray), 2023",
+  "status": "sourced",
+  "note": "Date and product are correct."
+ },
+ {
+  "page": "597129",
+  "section": "7.9",
+  "kind": "claim",
+  "text": "Eating enough poppy seeds can give a positive opiate drug screen",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct and well documented; a short source (for example a toxicology reference) would help."
+ },
+ {
+  "page": "597129",
+  "section": "7.9",
+  "kind": "claim",
+  "text": "Morphine is very addictive and long-term patients need ever-increasing doses; codeine is addictive too",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Tolerance statement is accepted pharmacology; 'ever-increasing' is slightly strong but not wrong at this level."
+ },
+ {
+  "page": "597129",
+  "section": "7.9",
+  "kind": "claim",
+  "text": "Nicotine lozenges contain nicotine polacrilex (bound to an acidic resin) and a carbonate buffer that raises saliva pH to release the free amine",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct per product labeling; no source given."
+ },
+ {
+  "page": "597129",
+  "section": "7.9",
+  "kind": "claim",
+  "text": "Fentanyl has a 3° amine in a six-membered ring and a 3° amide; given as fentanyl citrate. Naloxone shares the opioid skeleton with a different group on N",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Structure statements checked against the fentanyl structure (RDKit, C22H28N2O): correct."
+ },
+ {
+  "page": "597130",
+  "section": "7.10",
+  "kind": "claim",
+  "text": "Nylon-6,6 was first made by Wallace Carothers's group at DuPont on February 28, 1935",
+  "source_given": "A. B. Costa, EBSCO Research Starters, Carothers Invents Nylon (https://ebsco.com/research-starters/history/carothers-invents-nylon)",
+  "status": "sourced",
+  "note": "Date agrees with standard histories of nylon."
+ },
+ {
+  "page": "597130",
+  "section": "7.10",
+  "kind": "claim",
+  "text": "Guitar string history: gut and silk strings for centuries, steel strings about 1900, nylon strings from World War II",
+  "source_given": "Adapted from Fundamentals of General, Organic, and Biological Chemistry (LibreTexts), CC BY-NC-SA 3.0 (link on page)",
+  "status": "sourced",
+  "note": "From the adapted source text; no independent source. Low stakes."
+ },
+ {
+  "page": "597130",
+  "section": "7.10",
+  "kind": "claim",
+  "text": "Polyglycolic acid sutures are absorbed by hydrolysis of their ester bonds",
+  "source_given": "Szabelski J, Karpiński R, J Funct Biomater, 2024 (https://pmc.ncbi.nlm.nih.gov/articles/PMC11432777/)",
+  "status": "sourced",
+  "note": "Source fits the claim. Link not opened."
+ },
+ {
+  "page": "597130",
+  "section": "7.10",
+  "kind": "claim",
+  "text": "Nylon sutures are nonabsorbable and stay until removed",
+  "source_given": "Melega MV, et al., Front Med, 2021 (https://pmc.ncbi.nlm.nih.gov/articles/PMC8429610/)",
+  "status": "sourced",
+  "note": "The source is a pediatric cataract surgery trial; it supports 'nylon is nonabsorbable' only in passing. A suture reference or review would be a better fit. Link not opened."
+ },
+ {
+  "page": "597130",
+  "section": "7.10",
+  "kind": "credit",
+  "text": "Figure 7.10.2 nylon spatula photograph",
+  "source_given": "Figure from Fundamentals of General, Organic, and Biological Chemistry (LibreTexts), CC BY-NC-SA 3.0 (in caption)",
+  "status": "credit complete",
+  "note": "Meets the book's caption rule. The upstream page lists no photographer (fetched and checked); the image path suggests CK-12 origin."
+ },
+ {
+  "page": "597130",
+  "section": "7.10",
+  "kind": "credit",
+  "text": "Uncaptioned PET repeat-unit image (CK-12 file path in data-flx-url)",
+  "source_given": "none of its own; covered by the page 'Adapted from' note",
+  "status": "credit incomplete",
+  "note": "Third-party image with no caption. See finding."
+ },
+ {
+  "page": "597130",
+  "section": "7.10",
+  "kind": "credit",
+  "text": "Page text adapted from Fundamentals of GOB (LibreTexts) 17.5; stated as 'reproduced unchanged'",
+  "source_given": "Adapted from Fundamentals of General, Organic, and Biological Chemistry (LibreTexts), CC BY-NC-SA 3.0 (link on page)",
+  "status": "credit incomplete",
+  "note": "The text was changed in at least two sentences (checked against the source page). See finding."
+ }
+]

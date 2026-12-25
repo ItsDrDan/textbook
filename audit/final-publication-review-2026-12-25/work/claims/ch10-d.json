@@ -1,0 +1,191 @@
+[
+ {
+  "page": "597165",
+  "section": "10.12",
+  "kind": "claim",
+  "text": "ADAPT homework: 50 questions drawn at random from a bank of 80, 100 points, three attempts, hint after a wrong answer; all questions public, CC BY 4.0",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Matches the repository record (adapt/README.md: Chapter 10 holds 80 questions, random 50, 3 attempts, hints on). Not checked in live ADAPT (needs a login)."
+ },
+ {
+  "page": "597165",
+  "section": "10.12",
+  "kind": "claim",
+  "text": "Problem 10.63: normal serum albumin about 3.4-5.4 g/dL; low albumin in cirrhosis causes edema through lower oncotic pressure",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate. The same range is sourced to MedlinePlus (Albumin blood test) in Section 10.6, page 597159; no source on this page."
+ },
+ {
+  "page": "597165",
+  "section": "10.12",
+  "kind": "claim",
+  "text": "Problem 10.63(c): 'albumin, like any protein drug, must be given by injection or infusion'; insulin is usually injected under the skin",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "'Any protein drug' is too absolute: oral lactase and pancreatic enzyme capsules are protein drugs that act in the gut. True for proteins that must reach the blood. See finding."
+ },
+ {
+  "page": "597165",
+  "section": "10.12",
+  "kind": "claim",
+  "text": "Problem 10.64: chlorhexidine is positively charged and binds negatively charged pellicle and mucosal proteins at salivary pH (about 7); this gives its substantivity",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate as standard dental pharmacology. Section 7.3 (page 597123) makes the same point. No source on this page."
+ },
+ {
+  "page": "597165",
+  "section": "10.12",
+  "kind": "claim",
+  "text": "Problem 10.65 / Case Set / Cumulative 10.6: sickle hemoglobin has Val in place of Glu at position 6 of the beta chain (146 residues); deoxy-HbS polymerizes through a hydrophobic contact; DNA change GAG to GTG",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate. Standard biochemistry; Section 10.6 teaches it."
+ },
+ {
+  "page": "597165",
+  "section": "10.12",
+  "kind": "claim",
+  "text": "Problem 10.65(d): hemoglobin electrophoresis is run at pH 8.6 and HbS moves more slowly toward the positive electrode than HbA",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate (alkaline cellulose-acetate electrophoresis, pH 8.4-8.6). The same statement is used in Chapter 12 problems."
+ },
+ {
+  "page": "597165",
+  "section": "10.12",
+  "kind": "claim",
+  "text": "Problem 10.66: aspartame is the methyl ester of Asp-Phe; products carry a warning for people with PKU, who cannot convert phenylalanine to tyrosine",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate. Section 10.6 cites MedlinePlus for aspartame's sweetness only."
+ },
+ {
+  "page": "597165",
+  "section": "10.12",
+  "kind": "claim",
+  "text": "Problems 10.62, 10.67, 10.80: perm lotion and hair relaxer use thioglycolate to reduce disulfide bonds; dilute hydrogen peroxide neutralizer re-forms them",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate for perms and for thioglycolate relaxers. Most relaxers are hydroxide based and do not leave -SH groups; see finding on Problem 10.80."
+ },
+ {
+  "page": "597165",
+  "section": "10.12",
+  "kind": "claim",
+  "text": "Problem 10.68: scurvy; vitamin C is required by the enzyme that hydroxylates proline in collagen; type I collagen makes up periodontal ligament, gingival connective tissue and the organic matrix of dentin, cementum and bone",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate. Taught in Sections 10.5 and 10.7."
+ },
+ {
+  "page": "597165",
+  "section": "10.12",
+  "kind": "claim",
+  "text": "Problem 10.79(c): CO binds heme Fe2+ about 200 times more strongly than O2",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate (200 to 250 times). Sourced to ATSDR, Toxicological Profile for Carbon Monoxide, in Section 10.9 (page 597162); no source on this page."
+ },
+ {
+  "page": "597165",
+  "section": "10.12",
+  "kind": "claim",
+  "text": "Cumulative Problem 10.5(c): 70% isopropyl alcohol works better than 100% because the water helps the alcohol penetrate",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Consistent with the CDC disinfection guideline (alcohols denature protein more quickly when water is present). No source on this page."
+ },
+ {
+  "page": "597165",
+  "section": "10.12",
+  "kind": "claim",
+  "text": "Cumulative Problem 10.5(d): mercury is toxic because heavy-metal ions bind -SH groups; egg white or milk 'was once given' as a first-aid antidote",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard textbook statement, correctly framed as historical practice, not as advice."
+ },
+ {
+  "page": "597165",
+  "section": "10.12",
+  "kind": "claim",
+  "text": "Case Set and Cumulative 10.5(a): an autoclave kills bacteria mainly by denaturing their proteins",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate (moist heat coagulates proteins)."
+ },
+ {
+  "page": "597165",
+  "section": "10.12",
+  "kind": "claim",
+  "text": "Case set intro: licensing exams such as the National Board Dental Hygiene Examination use case sets",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate: the NBDHE has a case-based component."
+ },
+ {
+  "page": "597165",
+  "section": "10.12",
+  "kind": "claim",
+  "text": "Cumulative Problem 10.2: D-amino acids occur in some bacterial cell walls and in a few antibiotics",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate; basic biochemistry."
+ },
+ {
+  "page": "597165",
+  "section": "10.12",
+  "kind": "claim",
+  "text": "Problem 10.36: casein is isolated from milk at its isoelectric point",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Accurate; Section 10.3 Valley Connection gives pI near 4.6."
+ },
+ {
+  "page": "597165",
+  "section": "10.12",
+  "kind": "credit",
+  "text": "Case set by Daniel Kwasniewski, Fresno City College, CC BY 4.0",
+  "source_given": "Case set by Daniel Kwasniewski, Fresno City College, CC BY 4.0.",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597165",
+  "section": "10.12",
+  "kind": "credit",
+  "text": "All figures on the page (2 problem figures, 21 answer and question figures from figures/batchFK)",
+  "source_given": "Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted.",
+  "status": "credit complete",
+  "note": "All are the author's own drawings; none is third-party. Note for the repository only: figures/CREDITS.md has no row for figures/batchFK or figures/cards."
+ },
+ {
+  "page": "597240",
+  "section": "10.13",
+  "kind": "credit",
+  "text": "Embedded games (Peptide Party, Mirror Match, Proton Patrol, Sticky Molecules, Final Boss, Carbon Cosmos!, Trail Mixture!, Periodic Pursuit!) and Try It practice sets",
+  "source_given": "Games and practice sets by ItsDrDan (Daniel Kwasniewski, Fresno City College): Dr. Dan's Chemistry Study Hub (https://itsdrdan.github.io/games/). Game design and chemistry by ItsDrDan; code written with AI assistance and checked by the author.",
+  "status": "credit incomplete",
+  "note": "Author and link are given; no license is stated. LICENSE.md says the games are all rights reserved (free to play) and the questions are CC BY 4.0. See finding."
+ },
+ {
+  "page": "597240",
+  "section": "10.13",
+  "kind": "credit",
+  "text": "Three game card icons (figures/cards/carboncosmos.svg, trailmixture.svg, periodicpursuit.svg)",
+  "source_given": "",
+  "status": "credit complete",
+  "note": "Decorative, uncaptioned, alt text empty; the author's own art under the book convention. Not listed in figures/CREDITS.md."
+ },
+ {
+  "page": "597240",
+  "section": "10.13",
+  "kind": "claim",
+  "text": "The games are free, work on a phone and keep score in the browser",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "All eight game URLs, the three practice URLs, the five short QR URLs and the report link returned HTTP 200 on 2026-12-25. Phone play and score saving were not tested."
+ }
+]

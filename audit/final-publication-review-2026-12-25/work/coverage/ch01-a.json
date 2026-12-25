@@ -1,0 +1,21 @@
+{
+ "packet": "ch01-a",
+ "pages_reviewed": [
+  "597039",
+  "597054",
+  "597055",
+  "597056",
+  "597057"
+ ],
+ "images_viewed": 73,
+ "images_total": 73,
+ "assessment_items": 69,
+ "not_reviewed": [
+  "Video content (5 embedded YouTube videos): not watched; run times, the 24 jump-to time stamps and caption availability were not checked. Only the video IDs, titles and channels were confirmed (YouTube oEmbed).",
+  "Read-aloud recordings (listen.html?s=1.1 to 1.4): the player page returns 200, but the audio was not listened to or compared with the page text.",
+  "Hands-on Lab: Lewis Structure Builder iframe on 1.3: URL returns 200; the lab itself was not played.",
+  "Try It set on 1.3: the 10 bank items were solved from bank/structure.json (all keys correct); the live practice player was not operated."
+ ],
+ "limits": "Review was done from the review text, the raw HTML and the image files, not in a browser. I could not confirm how the page renders: whether the LibreTexts \"Answer a/b\" lists inside Exercise boxes (1.1.1, 1.2.1 to 1.2.3, 1.3.1, 1.4.1) are collapsed on screen or shown in plain view under the question (they are plain <dl> lists, not the book's <details> buttons, and they are not in the print answer keys); how the Table 1.2.1 phone labels look; or colour contrast. Figure origins for the CK-12 and OpenStax images rest on file names, leftover attributes in the image tags, and the OpenStax and LibreTexts source pages fetched on 2026-12-25; the Pauling photograph's origin could not be traced. MedlinePlus pages were link-checked but not re-read for the exact numbers; the two ADA Standards of Care sections were read and match.",
+ "summary": "Five pages, 73 images, 69 assessed items. Every worked example, exercise, readiness question, find-the-error item, formal-charge check and the 10 embedded Try It questions was solved independently; all 68 keyed answers are correct (one prompt has no key). No Critical findings. All 73 figures were opened: every Lewis structure has the right atoms, bonds, lone pairs and electron count, question pictures do not leak answers, and alt text is accurate (one small slip on the Pauling photo; the electronegativity table alt lacks the values the exercises need). The two Major findings are credits on 1.4: Figures 1.4.3 and 1.4.4 are OpenStax Chemistry 2e figures credited to Ball, Hill and Scott. Related Moderate credit problems: two CK-12 figures on 1.4 and one on 1.2 credited to Ball, an untraced Pauling photograph, and a \"Written by Daniel Kwasniewski\" line on 1.4 although about 80% of the page follows the LibreTexts source. Other Moderate items: the solution to Example 1.1.1(b) sits outside the Solution button; the charge shortcut in 1.1 points the wrong way for a carbocation, which 1.3 and 1.10 use; 1.2 defines organic compounds as \"compounds with carbon atoms\" while calling CO2 inorganic on the same page; box titles are not headings. The rest is Minor: leftover \"mentioned previously\" wording from the source book, a stale 1.6 summary on the chapter page, all-capital and uneven heading levels on 1.2 and 1.3, notation and grammar slips in 1.3, a vague link text, and the Pauling DNA sentence that omits Rosalind Franklin. Rosa's chart values on the chapter page match the cited ADA 2026 Standards of Care sections. The science on these pages is sound and at the right level; the pages need the credit fixes and the small edits listed before release."
+}

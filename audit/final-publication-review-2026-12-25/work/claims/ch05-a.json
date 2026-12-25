@@ -1,0 +1,317 @@
+[
+ {
+  "page": "597043",
+  "section": "5",
+  "kind": "claim",
+  "text": "An A1c of 8.4% corresponds to an average glucose of about 194 mg/dL",
+  "source_given": "Nathan et al., Translating the A1C Assay Into Estimated Average Glucose Values, Diabetes Care, 2008, https://pmc.ncbi.nlm.nih.gov/articles/PMC2742903/",
+  "status": "sourced",
+  "note": "Checked with the paper's equation: 28.7 x 8.4 - 46.7 = 194.4 mg/dL."
+ },
+ {
+  "page": "597043",
+  "section": "5",
+  "kind": "claim",
+  "text": "Red blood cells live about 120 days, so A1c reflects average glucose over the past two to three months",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard and correct; the Nathan paper could carry it."
+ },
+ {
+  "page": "597043",
+  "section": "5",
+  "kind": "claim",
+  "text": "The open-chain aldehyde form of glucose reacts with amino groups on hemoglobin and attaches permanently",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct at this level (Schiff base, then a stable rearranged product)."
+ },
+ {
+  "page": "597043",
+  "section": "5",
+  "kind": "claim",
+  "text": "Urine sugar tablets that turned from blue to orange-red (older home test)",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Historically accurate (copper reduction tablets); story detail."
+ },
+ {
+  "page": "597043",
+  "section": "5",
+  "kind": "claim",
+  "text": "Glutaraldehyde and ortho-phthalaldehyde are high-level disinfectants",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct; a CDC disinfection guideline link would support it."
+ },
+ {
+  "page": "597043",
+  "section": "5",
+  "kind": "credit",
+  "text": "Chapter photo: 'Cassia bark - (1)' by trophygeek, Wikimedia Commons, CC BY 2.0",
+  "source_given": "Image: “Cassia bark - (1)” by trophygeek, via Wikimedia Commons (linked), CC BY 2.0 (linked)",
+  "status": "credit complete",
+  "note": "Opened the Commons page 2026-12-25: author trophygeek, CC BY 2.0. Matches."
+ },
+ {
+  "page": "597043",
+  "section": "5",
+  "kind": "credit",
+  "text": "Rosa illustration",
+  "source_given": "Illustration created with ChatGPT (OpenAI); released under CC0",
+  "status": "credit complete",
+  "note": "AI-generated image disclosed; no third-party source to check."
+ },
+ {
+  "page": "597102",
+  "section": "5.1",
+  "kind": "credit",
+  "text": "Section text adapted from Ball, Hill and Scott, 14.9",
+  "source_given": "Adapted from 14.9: Aldehydes and Ketones- Structure and Names in The Basics of General, Organic, and Biological Chemistry (Ball, Hill and Scott), CC BY-NC-SA 3.0; page licensed CC BY-NC-SA 4.0",
+  "status": "credit complete",
+  "note": "Title, authors, link, license and a statement of changes are all present. The six uncaptioned source images (lt-file) are covered by this line."
+ },
+ {
+  "page": "597102",
+  "section": "5.1",
+  "kind": "claim",
+  "text": "Acetone is the solvent in nail-polish remover",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Common knowledge; fine."
+ },
+ {
+  "page": "597102",
+  "section": "5.1",
+  "kind": "claim",
+  "text": "β-Hydroxybutyric acid is called a ketone body but has no ketone group",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct chemistry (it is a hydroxy acid)."
+ },
+ {
+  "page": "597103",
+  "section": "5.2",
+  "kind": "claim",
+  "text": "Table 5.2.1 boiling points: butane -1, ethyl methyl ether 7, propanal 49, acetone 56, 1-propanol 97 °C",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Reference values; all agree with standard data to within 1–2 °C."
+ },
+ {
+  "page": "597103",
+  "section": "5.2",
+  "kind": "claim",
+  "text": "Normal acetone concentration is less than 1 mg per 100 mL of blood",
+  "source_given": "ATSDR, Toxicological Profile for Acetone, 2022, https://www.atsdr.cdc.gov/toxprofiles/tp21.pdf",
+  "status": "sourced",
+  "note": "Cited document not re-opened in this review."
+ },
+ {
+  "page": "597103",
+  "section": "5.2",
+  "kind": "claim",
+  "text": "Acetone does not accumulate because it is oxidized to carbon dioxide and water",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "From the source text; simplified (much acetone is also breathed out or excreted). Acceptable at this level."
+ },
+ {
+  "page": "597103",
+  "section": "5.2",
+  "kind": "claim",
+  "text": "Formalin is a 37% to 40% solution of formaldehyde in water; used in embalming and specimen preservation",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard and correct."
+ },
+ {
+  "page": "597103",
+  "section": "5.2",
+  "kind": "claim",
+  "text": "Formaldehyde escaping from plywood and building materials causes coughing, wheezing and eye irritation in some people",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "From the source text; consistent with the ATSDR page cited later in the Valley Connection."
+ },
+ {
+  "page": "597103",
+  "section": "5.2",
+  "kind": "claim",
+  "text": "Creek Fire 2020: Valley Air District said smoke affected every county of the Valley air basin and told residents to stay indoors",
+  "source_given": "San Joaquin Valley Air Pollution Control District, Health caution: Creek Fire smoke, September 8, 2020, https://archive.valleyair.org/recent_news/Media_releases/2020/HC-Creek-Fire-09-08-20.pdf",
+  "status": "sourced",
+  "note": "Opened the PDF 2026-12-25: 'smoke impacts to all counties of the Valley air basin' and 'warns residents to stay indoors'. Matches."
+ },
+ {
+  "page": "597103",
+  "section": "5.2",
+  "kind": "claim",
+  "text": "EPA wildfire smoke guide names formaldehyde, acetaldehyde and acrolein among hazardous air pollutants of concern; N95 and P100 respirators remove only particles; organic-vapor cartridges can reduce aldehyde exposure; sensitive groups",
+  "source_given": "U.S. EPA and partners (AirNow), Wildfire Smoke: A Guide for Public Health Officials, revised 2019, https://document.airnow.gov/wildfire-smoke-guide-revised-2019-chapters-1-3.pdf",
+  "status": "sourced",
+  "note": "Opened the PDF 2026-12-25 and searched its text: 'acetaldehyde, acrolein, formaldehyde and benzene, are of concern'; 'organic vapor cartridge, which can reduce exposure to irritating gases in smoke, such as aldehydes. (Disposable N95 or P100 respirators remove only particles, not gases or vapors.)'. Matches."
+ },
+ {
+  "page": "597103",
+  "section": "5.2",
+  "kind": "claim",
+  "text": "Formaldehyde: nearly colorless gas; about 55% soluble in water at 20 °C; vapor irritates mucous membranes at once",
+  "source_given": "CDC/ATSDR, Medical Management Guidelines for Formaldehyde, https://wwwn.cdc.gov/TSP/MMG/MMGDetails.aspx?mmgid=216&toxid=39",
+  "status": "sourced",
+  "note": "Not re-opened; values match what I know of that document."
+ },
+ {
+  "page": "597103",
+  "section": "5.2",
+  "kind": "claim",
+  "text": "Breathing acrolein irritates the nose and throat and slows the breathing rate",
+  "source_given": "CDC/ATSDR, ToxFAQs for Acrolein, https://wwwn.cdc.gov/TSp/ToxFAQs/ToxFAQsDetails.aspx?faqid=555&toxid=102",
+  "status": "sourced",
+  "note": "Not re-opened."
+ },
+ {
+  "page": "597103",
+  "section": "5.2",
+  "kind": "claim",
+  "text": "Formaldehyde is classified as a known human carcinogen by IARC and the U.S. National Toxicology Program",
+  "source_given": "National Cancer Institute, Formaldehyde and Cancer Risk, https://www.cancer.gov/about-cancer/causes-prevention/risk/substances/formaldehyde/formaldehyde-fact-sheet",
+  "status": "sourced",
+  "note": "Not re-opened; correct (IARC Group 1; NTP 'known to be a human carcinogen')."
+ },
+ {
+  "page": "597103",
+  "section": "5.2",
+  "kind": "claim",
+  "text": "Acrolein, formaldehyde, benzene and hydrogen cyanide are the main gas-phase contributors to health risk in wildfire smoke",
+  "source_given": "O’Dell, K., et al., Hazardous Air Pollutants in Fresh and Aged Western US Wildfire Smoke and Implications for Long-Term Exposure, Environmental Science & Technology, 2020, https://doi.org/10.1021/acs.est.0c04497",
+  "status": "sourced",
+  "note": "Could not open (publisher returned 403). The DOI resolves to the right journal page."
+ },
+ {
+  "page": "597103",
+  "section": "5.2",
+  "kind": "claim",
+  "text": "Progesterone prepares the uterine wall for a fertilized egg; testosterone is the main male sex hormone",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Standard; from the source text."
+ },
+ {
+  "page": "597103",
+  "section": "5.2",
+  "kind": "claim",
+  "text": "Glutaraldehyde is a high-level disinfectant for heat-sensitive instruments such as endoscopes; kills bacteria, viruses and spores; irritates and can sensitize skin and airways",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct; a CDC or NIOSH link would support the safety statement."
+ },
+ {
+  "page": "597103",
+  "section": "5.2",
+  "kind": "claim",
+  "text": "Solubilities: propanal about 20 g per 100 mL; 2-butanone and 1-butanol about 7–27 g per 100 mL; hexanal and 2-hexanone 'a few grams per liter'",
+  "source_given": "",
+  "status": "doubtful",
+  "note": "First two agree with reference values. 2-Hexanone is about 14–20 g/L, more than 'a few' (finding filed)."
+ },
+ {
+  "page": "597103",
+  "section": "5.2",
+  "kind": "claim",
+  "text": "DKA: two ketone bodies are acids; acetone leaves through the lungs; urine strips detect acetoacetate (weakly acetone) but not β-hydroxybutyrate",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct and clinically important; a source (for example a clinical chemistry reference) would strengthen it."
+ },
+ {
+  "page": "597103",
+  "section": "5.2",
+  "kind": "claim",
+  "text": "Vanillin and benzaldehyde flavor toothpaste and mouth rinse",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "I could not confirm this from memory of standard sources. Cinnamaldehyde (cinnamon flavor in toothpaste, and the chapter's opening photo) is the better documented flavor aldehyde in oral care; the author may want to swap it in or add a source."
+ },
+ {
+  "page": "597103",
+  "section": "5.2",
+  "kind": "claim",
+  "text": "Acetone softens and dissolves acrylic dentures and appliances",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Chemically sound (acetone attacks acrylic)."
+ },
+ {
+  "page": "597103",
+  "section": "5.2",
+  "kind": "claim",
+  "text": "Camphorquinone, a diketone, is the photoinitiator in most light-cured dental composites and absorbs blue light",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct."
+ },
+ {
+  "page": "597103",
+  "section": "5.2",
+  "kind": "credit",
+  "text": "Figure 5.2.1 silvering photo",
+  "source_given": "Source: Photo courtesy of Krebs Glas Lauscha, commons.wikimedia.org/wiki/File:Silvering.jpg.",
+  "status": "credit incomplete",
+  "note": "No license named and the URL is not a link. Commons page (opened 2026-12-25): CC BY 3.0, author Krebs Glas Lauscha. Finding filed (Major)."
+ },
+ {
+  "page": "597103",
+  "section": "5.2",
+  "kind": "credit",
+  "text": "Section text adapted from Ball, Hill and Scott, 14.10",
+  "source_given": "Adapted from 14.10: Properties of Aldehydes and Ketones in The Basics of General, Organic, and Biological Chemistry (Ball, Hill and Scott), CC BY-NC-SA 3.0; 'The text is reproduced unchanged except for one added source citation'; page licensed CC BY-NC-SA 4.0",
+  "status": "credit incomplete",
+  "note": "Source, authors, link and license are present, but the statement of changes is not accurate (author's Valley Connection box inside the text, redrawn figures, a changed table value) and the Valley Connection and Molecule in the Clinic boxes are not credited in either line. Finding filed."
+ },
+ {
+  "page": "597103",
+  "section": "5.2",
+  "kind": "credit",
+  "text": "Figure 5.2.2 (five aldehydes) and the four-ketone figure in the To Your Health box",
+  "source_given": "none in the captions; page-bottom line 'Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted'",
+  "status": "credit complete",
+  "note": "Both are the author's redrawings (gh:figures/batchFS, batchGG). Structures checked and correct."
+ },
+ {
+  "page": "597104",
+  "section": "5.3",
+  "kind": "claim",
+  "text": "In water more than 99% of glucose is in the six-membered ring form",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct (open chain well under 1%, five-membered ring under 1%)."
+ },
+ {
+  "page": "597104",
+  "section": "5.3",
+  "kind": "claim",
+  "text": "Enzymes, not acid, hydrolyze the acetal links of starch and sugars, mostly in the near-neutral small intestine",
+  "source_given": "",
+  "status": "unsourced",
+  "note": "Correct."
+ },
+ {
+  "page": "597104",
+  "section": "5.3",
+  "kind": "credit",
+  "text": "Section text adapted from Malik, 4.6 Nucleophilic Addition Reactions",
+  "source_given": "Adapted from 4.6: Nucleophilic Addition Reactions in Introduction to Organic and Biochemistry (Malik), public domain (linked); changes described; repeated in the page-bottom line with the full author name",
+  "status": "credit complete",
+  "note": ""
+ },
+ {
+  "page": "597104",
+  "section": "5.3",
+  "kind": "credit",
+  "text": "Two embedded videos",
+  "source_given": "Video by Daniel Kwasniewski on the ItsDrDan YouTube channel. Turn on captions with the CC button.",
+  "status": "credit complete",
+  "note": "Author's own videos. The captions statement was not tested (videos not played)."
+ }
+]

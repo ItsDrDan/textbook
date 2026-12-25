@@ -1,0 +1,21 @@
+{
+ "packet": "ch10-a",
+ "pages_reviewed": [
+  "597048",
+  "597154",
+  "597155",
+  "597156",
+  "597157"
+ ],
+ "images_viewed": 61,
+ "images_total": 61,
+ "assessment_items": 77,
+ "not_reviewed": [
+  "Embedded videos (Amoeba Sisters hok2hyED9go on the chapter page; Y_bXmJDoANI on 10.2) were not played: content, captions and chapter time stamps not checked.",
+  "Read-aloud recordings (listen.html?s=10.1 to 10.4) were not played.",
+  "Interactive labs (pH Dial, Build the zwitterion, Condense and hydrolyze) were not opened or tested.",
+  "Try It question bank: I solved all 55 embedded questions against the keyed choice (including the 19 that use drawn structures, viewed on the card images), but I did not review every distractor explanation and hint line by line; that belongs to the bank-proteins packet."
+ ],
+ "limits": "The CDFA statistics PDF cited in 10.3 is too large for the fetch tool, so the 18.2% milk share, the Tulare County ranking and the Hispanic-style cheese ranking are not re-verified ($10.4 billion is consistent with the 2023–2024 edition). I did not read page 10.8, so the finding about its chapter-page blurb is about the blurb only. The learning-objective boxes are missing from the plain review text; I read them in the raw HTML. Audit tooling: the bank text export (scratchpad/bank/*.txt) marks choice 1 as [KEYED] whenever the item has k=1 (the calculator flag); 63 items across the bank are affected, 3 in proteins (fb-3B-0442 and fb-3B-0447 are on these pages). The real key is c[0] in the JSON, and both are correct.",
+ "summary": "No Critical or Major findings. 41 findings: 12 Moderate, 29 Minor.\nAll 20 amino acid structures in Table 10.1.1, their names, one-letter codes, molar masses and classes are correct; so are the Lecture Connection table (codes, R groups, 10 essential), every charge-state drawing (glycine, valine, alanine, threonine, lysine at the stated pH) and every peptide drawing and name (Ser-Ala-Cys, Gly-Ala, Gly-Asp-Ala, bradykinin).\nAll 22 worked-example, exercise and concept-check parts and all 55 embedded Try It questions have correct keys.\nMost important: the bold \"one rule\" in the 10.2 Lecture Connection (and two of the three bullet rules after the pI table) is true only far from the pI; read literally it gives the wrong structure for lysine and aspartate at pH 7.4, which the page's own examples draw correctly. Suggested wording is supplied.\nLearning objectives on 10.1, 10.2 and 10.4 leave out skills the page teaches and the course outline lists (codes, D/L, pI and charge, naming and drawing peptides).\nChapter-page blurbs: 10.4 says proteins have \"50 or more\" amino acids (the book says more than 40); 10.3 describes 10.2; 10.8 lists coordinate covalent bonds.\nSmaller science qualifiers: \"all\" natural sugars are D (Chapter 8 says almost always); the hydrophobic rule leaves out tryptophan; cheese making is not all acid precipitation; proline gives yellow with ninhydrin.\nFigures: Figure 10.4.3 (slide) has no plus sign and no water in its condensation row; Figure 10.1.3 alt text gives away part (a) of Example 2; Figure 10.1.1 caption does not name its three side chains.\nAny text edit in 10.1 to 10.4 means that section's read-aloud recording needs to be made again."
+}
