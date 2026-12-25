@@ -60,11 +60,11 @@ function pyranose({ c6 = 'CH_2OH', c1 = 'OH', hl = [] }) {
   return { svg: bg + o, w: ox + 150, h: oy + 100 };
 }
 /* furanose (fructose): c6 on C5 up, c1 on C2 down, OH on C2 up */
-function furanose({ c6 = 'CH_2OⓅ', c1 = 'CH_2OH', hl = [] }) {
+function furanose({ c6 = 'ⓅOCH_2', c1 = 'CH_2OH', hl = [] }) {
   const ox = 24, oy = 50; const V = { O: [ox + 70, oy - 2], C2: [ox + 132, oy + 26], C3: [ox + 110, oy + 72], C4: [ox + 32, oy + 72], C5: [ox + 10, oy + 26] };
   let bg = '', o = '';
   const sub = (C, dir, s, key, dx = 0) => { const [x, y] = V[C], y2 = y + dir * (C === 'C3' ? 22 : 26), fs = 15; o += line(x, y + dir * 2, x + dx, y2);
-    const lab = s === 'HO' ? label(x + dx + chW('O') * fs / 2, y2 + dir * 10, s, fs, { anchor: 'end' }) : label(x + dx - firstW(s, fs) / 2, y2 + dir * 10, s, fs); if (hl.includes(key)) bg += hlRect(lab.x0 - 5, y2 + dir * 10 - 12, lab.w + 10, 24); o += lab.svg; };
+    const lab = /^Ⓟ/.test(s) ? label(x + dx + textW('CH_2', fs) - firstW('C', fs) / 2, y2 + dir * 10, s, fs, { anchor: 'end' }) : s === 'HO' ? label(x + dx + chW('O') * fs / 2, y2 + dir * 10, s, fs, { anchor: 'end' }) : label(x + dx - firstW(s, fs) / 2, y2 + dir * 10, s, fs); if (hl.includes(key)) bg += hlRect(lab.x0 - 5, y2 + dir * 10 - 12, lab.w + 10, 24); o += lab.svg; };
   o += line(V.C5[0], V.C5[1], V.O[0] - 9, V.O[1] + 3) + line(V.O[0] + 9, V.O[1] + 3, V.C2[0], V.C2[1]);
   o += line(...V.C2, ...V.C3, 3.6) + line(...V.C3, ...V.C4, 5) + line(...V.C4, ...V.C5, 3.6);
   o += label(V.O[0], V.O[1], 'O', 16, { anchor: 'middle', color: RED }).svg;
@@ -233,7 +233,7 @@ const X_MOL = Object.assign({}, MOL, CAC_MOL, BOX_MOL, {
   malcoa: { name: 'Malonyl CoA', draw: h => chain([ACY('S–CoA'), CH2(), CR(h.includes(2))]) },
   acoa2: { name: 'Acetyl CoA', draw: h => chain([ACY('S–CoA', h.includes(0)), CH3(h.includes(1))]) },
   aacoa: { name: 'Acetoacetyl CoA', draw: h => chain([ACY('S–CoA'), CH2(h.includes(1)), { c: 'C', rd: 'O', on: h.includes(2) }, CH3()]) },
-  oaa2: { name: 'Oxaloacetate', draw: h => chain([CR(h.includes(0)), { c: 'C', rd: 'O' }, CH2(), CR()]) },
+  oaa2: { name: 'Oxaloacetate', draw: h => chain([CR(h.includes(0)), { c: 'C', rd: 'O' }, CH2(), CR(h.includes(3))]) },
   urea: { name: 'Urea', draw: h => chain([{ lab: 'NH_2' }, { c: 'C', rd: 'O' }, { lab: 'NH_2' }]) },
   arg: { name: 'Arginine', draw: h => chain([CR(), { c: 'C', l: NH3, r: 'H' }, CH2(), CH2(), CH2(), { lab: 'NH', on: h.includes(5) }, { c: 'C', rd: 'NH_2^+', on: h.includes(6) }, { lab: 'NH_2', on: h.includes(7) }]) },
   orn: { name: 'Ornithine', draw: h => chain([CR(), { c: 'C', l: NH3, r: 'H' }, CH2(), CH2(), CH2(), { lab: 'NH_3^+', on: h.includes(5) }]) }
@@ -260,7 +260,7 @@ const X_RXN = {
   'β-Hydroxybutyryl ACP|Crotonyl ACP': { from: ['hbacp', [1, 2]], to: [['cacp', [1, 2]]], outOnly: 'H_2O', enz: 'dehydratase (lipogenesis)' },
   'Crotonyl ACP|Butyryl ACP': { from: ['cacp', [1, 2]], to: [['bacp', [1, 2]]], inn: 'NADPH + H^+', out: 'NADP^+', enz: 'reductase (lipogenesis)' },
   'Acetoacetyl ACP|β-Hydroxybutyryl ACP': { from: ['aacp', [2]], to: [['hbacp', [2]]], inn: 'NADPH + H^+', out: 'NADP^+', enz: 'reductase (lipogenesis)' },
-  'Pyruvate + CO2|Oxaloacetate': { from: ['pyr2', []], to: [['oaa2', [0]]], inn: 'ATP', out: 'ADP + Ⓟ_i', below: 'CO_2', enz: 'pyruvate carboxylase' },
+  'Pyruvate + CO2|Oxaloacetate': { from: ['pyr2', []], to: [['oaa2', [3]]], inn: 'ATP', out: 'ADP + Ⓟ_i', below: 'CO_2', enz: 'pyruvate carboxylase' },
   'Acetyl CoA + CO2|Malonyl CoA': { from: ['acoa2', []], to: [['malcoa', [2]]], inn: 'ATP', out: 'ADP + Ⓟ_i', below: 'CO_2', enz: 'acetyl CoA carboxylase' },
   '2 Acetyl CoA|Acetoacetyl CoA + CoA–SH': { from: ['acoa2', [1]], to: [['aacoa', [1, 2]]], below: 'acetyl CoA', outBelow: 'CoA–SH', enz: 'thiolase (ketogenesis step 1)' },
   'Arginine + H2O|Urea + Ornithine': { from: ['arg', [5, 6, 7]], to: [['urea', []], ['orn', [5]]], below: 'H_2O', enz: 'arginase' }

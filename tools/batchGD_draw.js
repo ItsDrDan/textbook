@@ -109,14 +109,14 @@ const ribo = (x, y, w, h1, h2, gap) => `<path d="M${x + 6} ${y}V${y - h1 + 46}Q$
   // mRNA
   const m = 'AUGGCUAAU'; s += line(42, 176, 266, 176, 9, '#3b4a63'); [...m].forEach((b, i) => { const x = 52 + i * 24 + Math.floor(i / 3) * 6; s += line(x, 180, x, 190, 3) + tile(x, 202, b, 22, 24, 16); }); s += t(25, 176, '5′', 16, { color: RED, weight: 900 }) + t(284, 176, '3′', 16, { color: RED, weight: 900 });
   for (let k = 0; k < 3; k++) { const x = 40 + k * 78; s += P_(`M${x} 222v8h72v-8`, MUTED, 2.2) + t(x + 36, 246, 'codon', 15, { color: MUTED }); } s += t(154, 288, 'a single strand;', 15.5) + t(154, 308, '3 bases = 1 codon', 15.5);
-  // tRNA cloverleaf, 5' end at the left; the anticodon loop then reads 5' to 3' from left to right: UGC pairs with GCA (Ala)
-  must(comp([...'UGC'].reverse().join(''), true), 'GCA', 'Ala anticodon'); must(aa('GCA'), 'Ala', 'GCA');
-  { const c = 450, y = 208, T = '#2f7d58', w = 4.4, rr = (x1, y1, x2, y2) => line(x1, y1, x2, y2, 2.4, '#86c4a7'); let q = '';
+  // tRNA cloverleaf, turned so the anticodon loop reads 3' to 5' from left to right, as in codons-anticodons: CGA pairs with the codon GCU (Ala) in the mRNA panel
+  must(comp('CGA', true), 'GCU', 'Ala anticodon'); must(aa('GCU'), 'Ala', 'GCU');
+  { const c = 450, y = 203, T = '#2f7d58', w = 4.4, rr = (x1, y1, x2, y2) => line(x1, y1, x2, y2, 2.4, '#86c4a7'); let q = '';
     for (let k = 0; k < 5; k++) q += rr(c - 9, y - 62 + k * 11, c + 9, y - 62 + k * 11); for (let k = 0; k < 3; k++) q += rr(c - 26 - k * 10, y, c - 26 - k * 10, y + 18) + rr(c + 26 + k * 10, y, c + 26 + k * 10, y + 18); for (let k = 0; k < 4; k++) q += rr(c - 9, y + 34 + k * 10, c + 9, y + 34 + k * 10);
     q += P_(`M${c - 9} ${y - 68}V${y - 6}Q${c - 9} ${y} ${c - 16} ${y}H${c - 50}A17 17 0 1 0 ${c - 50} ${y + 18}H${c - 16}Q${c - 9} ${y + 18} ${c - 9} ${y + 26}V${y + 66}A19 19 0 1 0 ${c + 9} ${y + 66}V${y + 26}Q${c + 9} ${y + 18} ${c + 16} ${y + 18}H${c + 50}A17 17 0 1 0 ${c + 50} ${y}H${c + 16}Q${c + 9} ${y} ${c + 9} ${y - 6}V${y - 78}`, T, w);
-    s += q + bead(c + 9, y - 77 + 0, '', 1, 1) + t(c - 24, y - 64, '5′', 16, { color: RED, weight: 900 }) + t(c + 26, y - 58, '3′', 16, { color: RED, weight: 900 });
-    ['U', 'G', 'C'].forEach((b, i) => s += line(c - 24 + i * 24, y + 98 + (i === 1 ? 2 : 0), c - 24 + i * 24, y + 106, 3) + tile(c - 24 + i * 24, y + 116, b, 22, 22, 16));
-    s += bead(c + 9, y - 84, 'Ala', 1, 18) + L(c + 34, y - 84, 'amino acid', 15) + L(c + 46, y + 116, 'anticodon', 15, { weight: 900 }) + R_(c - 46, y + 116, '3 bases:', 15); }
+    s += `<g transform="translate(${2 * c} 0) scale(-1 1)">${q}</g>` + t(c + 24, y - 64, '5′', 16, { color: RED, weight: 900 }) + t(c - 26, y - 58, '3′', 16, { color: RED, weight: 900 });
+    ['C', 'G', 'A'].forEach((b, i) => s += line(c - 24 + i * 24, y + 98 + (i === 1 ? 2 : 0), c - 24 + i * 24, y + 106, 3) + tile(c - 24 + i * 24, y + 116, b, 22, 22, 16));
+    s += t(c - 46, y + 116, '3′', 15, { color: RED, weight: 900 }) + t(c + 46, y + 116, '5′', 15, { color: RED, weight: 900 }) + bead(c - 9, y - 84, 'Ala', 1, 18) + R_(c - 34, y - 84, 'amino acid', 15) + L(c + 60, y + 116, 'anticodon', 15, { weight: 900 }) + R_(c - 60, y + 116, '3 bases:', 15) + t(c, y + 139, 'pairs with the codon G C U', 15); }
   // ribosome
   s += ribo(650, 214, 192, 104, 48, 22) + P_('M682 194q10-22 20 0t20 0 20 0 20 0 20 0 20 0M690 158q10-22 20 0t20 0 20 0 20 0 20 0', '#3f8f6b', 3.6) + P_('M690 262q9-18 18 0t18 0 18 0 18 0 18 0 18 0', '#3f8f6b', 3.6) + line(626, 224, 866, 224, 7, '#3b4a63') + t(633, 246, 'mRNA', 15, { color: NAVY });
   s += t(746, 304, 'rRNA (the lines) + proteins', 15.5) + t(746, 324, '= a ribosome', 15.5);

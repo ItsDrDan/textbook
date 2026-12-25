@@ -20,7 +20,7 @@ function ring({ c6 = 'CH_2OH', c1 = 'OH', gal = false, hl = [] }) {
 }
 function ester3() { // triacylglycerol: three ester groups on a glycerol backbone
   let o = '', bg = ''; ['CH_2', 'CH', 'CH_2'].forEach((t, i) => { const y = 48 + i * 66, x = 30; if (i) o += line(x, y - 55, x, y - 11);
-    bg += hlRect(x + 34, y - 14, 86, 28); o += label(x - firstW(t, 16) / 2, y, t, 16).svg + line(x + 27, y, x + 40, y) + label(x + 50, y, 'O', 16, { anchor: 'middle', color: RED }).svg + line(x + 60, y, x + 84, y) + label(x + 94, y, 'C', 16, { anchor: 'middle' }).svg + dbl(x + 94, y - 11, x + 94, y - 28) + label(x + 94, y - 38, 'O', 16, { anchor: 'middle', color: RED }).svg + line(x + 104, y, x + 128, y) + label(x + 133, y, 'R', 16).svg; });
+    bg += hlRect(x + 34, y - 14, 86, 28); o += label(x - firstW(t, 16) / 2, y, t, 16).svg + line(x + (t === 'CH' ? 19 : 27), y, x + 40, y) + label(x + 50, y, 'O', 16, { anchor: 'middle', color: RED }).svg + line(x + 60, y, x + 84, y) + label(x + 94, y, 'C', 16, { anchor: 'middle' }).svg + dbl(x + 94, y - 11, x + 94, y - 28) + label(x + 94, y - 38, 'O', 16, { anchor: 'middle', color: RED }).svg + line(x + 104, y, x + 128, y) + label(x + 133, y, 'R', 16).svg; });
   return { svg: bg + o, w: 182, h: 200 };
 }
 function benz(oh, on) { // phenylalanine / tyrosine
@@ -157,7 +157,7 @@ fig('glycogen', 900, 670, 'Storing and releasing glucose', { a: { m: 'glc', x: 1
   { a: 'a', b: 'b', y: 175, n: 1, enz: 'hexokinase', at: [0, 28], sw: [sw('ATP', 'ADP', 'u')] }, { a: 'b', b: 'c', y: 175, n: 2, enz: 'mutase', at: [0, -26], both: 1 }, { a: 'c', b: 'd', x: 755, n: 3, enz: 'UDP-glucose|pyrophosphorylase', at: [-18, 20], sw: [sw('UTP', 'PP_i', 'r')] }, { a: 'd', b: 'e', y: 525, n: 4, enz: 'glycogen synthase', at: [0, 28], sw: [sw('glycogen', 'UDP', 'u', { d: 36 })] },
   { a: 'e', b: 'c', dash: 1, enz: 'release: glycogen|phosphorylase', at: [-62, -52], sw: [{ in: 'Ⓟ_i', side: 'u' }] }]);
 
-fig('gluconeogenesis-bypasses', 900, 890, 'The bypasses of gluconeogenesis', { a: { m: 'pyr2', x: 95, y: 175 }, b: { m: 'oaa2', x: 430, y: 175, hl: [0] }, c: { m: 'pep', x: 770, y: 175, hl: ['c2', 'c3'] }, d: { m: 'fbp', x: 170, y: 450, hl: ['c1'] }, e: { m: 'f6p', x: 700, y: 450, hl: ['c1'] }, f: { m: 'g6p', x: 170, y: 725, hl: ['c6'] }, g: { m: 'glc', x: 700, y: 725, hl: ['c6'] } }, [
+fig('gluconeogenesis-bypasses', 900, 890, 'The bypasses of gluconeogenesis', { a: { m: 'pyr2', x: 95, y: 175 }, b: { m: 'oaa2', x: 430, y: 175, hl: [3] }, c: { m: 'pep', x: 770, y: 175, hl: ['c2', 'c3'] }, d: { m: 'fbp', x: 170, y: 450, hl: ['c1'] }, e: { m: 'f6p', x: 700, y: 450, hl: ['c1'] }, f: { m: 'g6p', x: 170, y: 725, hl: ['c6'] }, g: { m: 'glc', x: 700, y: 725, hl: ['c6'] } }, [
   { a: 'a', b: 'b', y: 175, enz: 'pyruvate carboxylase', at: [0, 68], sw: [sw('ATP', 'ADP + Ⓟ_i', 'u', { d: 34 }), { in: 'CO_2', side: 'd' }] }, { a: 'b', b: 'c', y: 175, enz: 'PEP carboxykinase', at: [0, 68], sw: [sw('GTP', 'GDP', 'u'), { out: 'CO_2', side: 'd' }] }, { a: 'd', b: 'e', y: 450, enz: 'fructose 1,6-bisphosphatase', at: [0, 24], sw: [sw('H_2O', 'Ⓟ_i', 'u')] }, { a: 'f', b: 'g', y: 725, enz: 'glucose 6-phosphatase', at: [0, 24], sw: [sw('H_2O', 'Ⓟ_i', 'u')] }],
   { extra: [325, 595].map(y => `<line x1="18" y1="${y}" x2="882" y2="${y}" stroke="#d6dde8" stroke-width="1.6"/>`).join('') });
 
@@ -165,7 +165,7 @@ fig('fat-release', 860, 370, 'Releasing stored fat (lipolysis)', { a: { m: 'tag'
 
 fig('ketogenesis', 900, 930, 'Making the ketone bodies', { a: { m: 'acoa2', x: 110, y: 175, name: '2 Acetyl CoA' }, b: { m: 'aacoa', x: 425, y: 195, hl: [1, 2] }, c: { m: 'hmg', x: 755, y: 215, hl: [2, 3, 4] }, d: { m: 'acac', x: 740, y: 680, hl: [2] }, e: { m: 'bhb', x: 350, y: 540, hl: [2] }, f: { m: 'acetone', x: 350, y: 810, hl: [0] } }, [
   { a: 'a', b: 'b', y: 195, n: 1, enz: 'thiolase', at: [0, 28], sw: [{ out: 'CoA–SH', side: 'u' }] }, { a: 'b', b: 'c', y: 195, n: '2a', enz: 'HMG-CoA|synthase', at: [0, 80], sw: [sw('acetyl CoA', 'CoA–SH', 'u', { d: 42 }), { in: 'H_2O', side: 'd' }] }, { a: 'c', b: 'd', x: 750, n: '2b', enz: 'HMG-CoA lyase', at: [-18, 0], sw: [{ out: 'acetyl CoA', side: 'r' }] },
-  { a: 'd', b: 'e', n: 3, enz: 'dehydrogenase', at: [-8, 36], mid: 1, sw: [sw(N2, N1, 'u', { d: 30 })] }, { a: 'd', b: 'f', enz: 'on its own', at: [-34, -20], mid: 1, sw: [{ out: 'CO_2', side: 'd' }] }]);
+  { a: 'd', b: 'e', n: 3, enz: 'β-hydroxybutyrate|dehydrogenase', at: [-34, 44], mid: 1, sw: [sw(N2, N1, 'u', { d: 30 })] }, { a: 'd', b: 'f', enz: 'on its own', at: [-34, -20], mid: 1, sw: [{ out: 'CO_2', side: 'd' }] }]);
 
 const TA = [sw('amino acid', 'keto acid', 'u', { d: 47 })];
 fig('amino-acids-from-keto-acids', 900, 690, 'Building amino acids by changing one group', { a: { m: 'pyr2', x: 80, y: 190, hl: [1] }, b: { m: 'ala', x: 370, y: 190, hl: [1] }, c: { m: 'oaa', x: 530, y: 190, hl: [1] }, d: { m: 'asp', x: 825, y: 190, hl: [1] }, e: { m: 'akg2', x: 80, y: 500, hl: [1] }, f: { m: 'glu', x: 370, y: 500, hl: [1] }, g: { m: 'phe', x: 540, y: 500 }, h: { m: 'tyr', x: 825, y: 500 } }, [

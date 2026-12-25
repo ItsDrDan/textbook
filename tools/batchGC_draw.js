@@ -131,7 +131,7 @@ const CH = (nm, rows, hl) => { const at = {}, bo = []; rows.forEach((q, i) => { 
   same([[1, 'FA'], [1, 'ATP']], [[1, 'AcylAMP'], [1, 'PPi']], 'activation part 1');
   s = title('Activating a fatty acid, part 2: coenzyme A takes the place of AMP');
   s += place(ade(), 0, 140, 236, .98) + t(140, 308, 'Acyl adenylate', 15.5, NM) + arrow(256, 240, 600, 240) + sweep([350, 240], [1, 0], [0, -1], { in: 'CoA–SH', d: 40, h: 40 }) + place(amp(), 0, 520, 104, .98) + t(624, 106, '+ H^+', 15.5) + t(520, 176, 'AMP', 15.5, NM) + bend([410, 240], [450, 238], [490, 224], [506, 192]) + it(428, 266, 'acyl CoA synthetase') + place(ACOA(1), 0, 736, 229, .98) + t(736, 290, 'Fatty acyl CoA', 15.5, NM);
-  s += label(18, 344, 'Ad = adenosine. The new C–S bond (shaded) is a thioester.', 14, { color: MUTED, weight: 700 }).svg; save('activation-2', 360, s);
+  s += label(18, 344, 'Ad = adenosine. The new C(=O)–S group (shaded) is a thioester.', 14, { color: MUTED, weight: 700 }).svg; save('activation-2', 360, s);
   same([[1, 'AcylAMP'], [1, 'CoASH']], [[1, 'ACoA'], [1, 'AMP'], [1, 'proton']], 'activation part 2'); }
 
 /* ---------- 15.4: body mass index chart (boundaries computed from mass = BMI x height^2) ---------- */

@@ -31,7 +31,7 @@ s += L(424, 54, 'nicotinamide', 15, { color: PURPLE }) + L(424, 73, 'ring', 15, 
 const dir = path.join(process.argv[2] || '.', 'figures/batchGG'); fs.mkdirSync(dir, { recursive: true });
 const save = (n, w, h, x) => fs.writeFileSync(path.join(dir, n + '.svg'), PF.fixSvg(svgWrap(w, h, x, ALT[n])));
 save('nadh-whole', 560, 522, s);
-const ring = (x, y, red, want) => { const A = {}, B = []; add(A, B, '', 0, 0, ...NIC(red)); A.R = ['R', 0, 76, 'R']; B.push(['N1', 'R', 1]); return g(x, y, 1.12, (red ? Hs(0, -34) : shade(2, 34) + shade(0, -34)) + molecule(red ? 'NADH ring' : 'NAD+ ring', A, B, want)); };
+const ring = (x, y, red, want) => { const A = {}, B = []; add(A, B, '', 0, 0, ...NIC(red)); A.R = ['R', 0, 76, 'R']; B.push(['N1', 'R', 1]); return g(x, y, 1.12, (red ? Hs(0, -34) : shade(2, 34) + shade(0, -61) + line(0, -34, 0, -51, 2.3) + t(0, -61, 'H', 15.5, { color: INK })) + molecule(red ? 'NADH ring' : 'NAD+ ring', A, B, want)); };
 s = rect(2, 2, 776, 256, 18, '#f6f8fc', '#d6dde8', 1.5) + L(20, 26, 'The part that changes', 16, { weight: 900 });
 s += ring(140, 136, true, 'C6H7N2O1 0') + L(188, 200, 'NADH', 17, { color: BLUE, weight: 900 }) + L(188, 221, 'reduced form', 15, { color: MUTED });
 s += arrow(296, 136, 500, 136) + sweep([398, 136], [1, 0], [0, -1], { in: 'H^+', out: '2 H', d: 38, h: 34 });
