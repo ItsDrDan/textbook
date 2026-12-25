@@ -71,7 +71,7 @@ for p in order:
     for e in groups[p]:
         if e['kind'] == 'link': continue
         num += 1; a, b = prep(e['old'], sec), prep(e['new'], sec)
-        if e['kind'] in ('text', 'row') and 'data:image' not in a + b: a, b = diff(a, b)
+        if e['kind'] in ('text', 'row', 'objectives') and 'data:image' not in a + b: a, b = diff(a, b)
         fb = frag(b) if re.sub(r'<[^>]+>', '', b).strip() or '<img' in b else '<em>Removed.</em>'
         tags = ('<span class="tag teach">Changes what is taught</span>' if e['teach'] else '') + (f'<span class="tag">Same change in {e["count"]} places</span>' if e['count'] > 1 else '') + ('<span class="tag ask">Needs your answer</span>' if e['kind'] == 'ask' else '')
         rows += f'<div class="item" id="c{num}"><p class="why"><b>{num}.</b> {esc(e["why"])} {tags}</p><div class="two"><div class="old"><h4>Now</h4>{frag(a) or ""}</div><div class="new"><h4>Draft</h4>{fb}</div></div></div>'
