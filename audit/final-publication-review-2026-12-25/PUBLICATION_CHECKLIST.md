@@ -1,10 +1,10 @@
 # Publication Checklist
 
-*Audit date: December 25, 2026. Branch: `audit/2026-12-25-final-publication`. Nothing in this batch has been published.*
+*Audit date: December 25, 2026. Branch: `audit/2026-12-25-final-publication`. The correction batch (GU) was published to LibreTexts and GitHub on December 25, 2026, with the author's approval.*
 
 ## Publication gates
 
-| Gate | Live book today | After the batch | Why |
+| Gate | Before the batch | Live book now | Why |
 |---|---|---|---|
 | No known Critical science errors | Fails | Pass | Problem 3.59 |
 | No incorrect examples or keys | Fails | Pass | 3.59, 3.70, 6.65 and one pancreatic lipase item |
@@ -22,15 +22,15 @@
 
 - [x] All 201 pages and 1,249 questions reviewed
 - [x] Every Moderate or higher page and question finding checked a second time
-- [x] 1,268 findings fixed in the branch files
+- [x] 1,268 findings fixed and live
 - [x] 185 corrected pages pass the structure check, with no failures
-- [x] 125 changed questions answer correctly in the real widget
+- [x] 125 changed questions answer correctly in the live widget
+- [x] Correction batch approved by the author and published
 - [x] Print answer keys match the tap-to-open answers
 - [x] Glossary matches Key Terms
 
 ## Blockers, before calling it final
 
-- [ ] **You:** approve and publish the correction batch
 - [ ] **You:** check the new Problem 6.65 (e)
 - [ ] **You and the librarian:** settle the CK-12 text in 7.10 and the OpenStax credits
 - [ ] **You:** replace Figures 7.5.1 and 7.6.1
@@ -46,7 +46,8 @@
 
 ## After publishing
 
-- [ ] Sync page copies, ADAPT, Final Boss and the four inline widget copies
+- [x] Sync page copies in the repository
+- [ ] Update ADAPT, Final Boss and the four inline widget copies
 - [ ] Record 90 sections again
 - [ ] Rebuild the full PDF and chapter PDFs
 - [ ] Open the 20 links a machine could not confirm (filter `SOURCE_VERIFICATION.csv` by "open by hand")

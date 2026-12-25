@@ -1,4 +1,5 @@
 #!/bin/bash
+# NOTE: the batch was published 2026-12-25 and pages/live now holds the corrected text. Check out commit 2882961 before running this again.
 # Rebuild every derived audit file from the findings, second checks and lead rulings.
 # Run from the repository root of the audit branch.
 set -e

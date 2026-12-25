@@ -1,6 +1,6 @@
 # Curriculum Alignment Matrix
 
-*Audit date: December 25, 2026. Branch: `audit/2026-12-25-final-publication`. Nothing in this batch has been published.*
+*Audit date: December 25, 2026. Branch: `audit/2026-12-25-final-publication`. The correction batch (GU) was published to LibreTexts and GitHub on December 25, 2026, with the author's approval.*
 
 **Authority:** the approved Course Outline of Record for CHEM 3B (12851, Spring 2027), saved in `work/COR_CHEM3B_12851_SP2027.txt`.
 

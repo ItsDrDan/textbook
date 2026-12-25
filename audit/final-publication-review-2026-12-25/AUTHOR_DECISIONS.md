@@ -1,6 +1,6 @@
 # Decisions for Dr. Dan
 
-*Audit date: December 25, 2026. Branch: `audit/2026-12-25-final-publication`. Nothing in this batch has been published.*
+*Audit date: December 25, 2026. Branch: `audit/2026-12-25-final-publication`. The correction batch (GU) was published to LibreTexts and GitHub on December 25, 2026, with the author's approval.*
 
 533 findings need your judgment. They were not changed. The 306 Major and Moderate ones are listed here by chapter. The 227 Minor ones are in `MASTER_AUDIT_LOG.csv` (filter "Open: author decision"). Suggested wording is in the "Proposed fix" column.
 

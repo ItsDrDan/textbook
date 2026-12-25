@@ -1,13 +1,13 @@
 # Final Publication Report: CHEM 3B OER Textbook
 
-*Audit date: December 25, 2026. Branch: `audit/2026-12-25-final-publication`. Nothing in this batch has been published.*
+*Audit date: December 25, 2026. Branch: `audit/2026-12-25-final-publication`. The correction batch (GU) was published to LibreTexts and GitHub on December 25, 2026, with the author's approval.*
 
 ## Decision
 
-**Conditionally ready.** The book is complete and strong. Publish the correction batch before you call it final, because the live book still has the errors listed below. After that, the items under "Must be settled by a person" remain.
+**Conditionally ready.** The book is complete and strong. The correction batch is live. The items under "Must be settled by a person" remain before you call it final.
 
-- **Live book today:** does not pass the gate "no incorrect answer keys". Problem 3.59 (c) and (d) teach something wrong, Problems 3.70 (c) and 6.65 (e) have key errors, and one Try It question on fat digestion (fb-3B-0853) has a wrong statement in its question.
-- **After the batch is published:** no known wrong answer key and no known Critical science error remains. Four gates still need a person: licensing, accessibility testing, the lab coverage decision, and two source figures.
+- **Before the batch:** the book did not pass the gate "no incorrect answer keys". Problem 3.59 (c) and (d) taught something wrong, Problems 3.70 (c) and 6.65 (e) had key errors, and one Try It question on fat digestion (fb-3B-0853) had a wrong statement in its question.
+- **Live book now:** no known wrong answer key and no known Critical science error remains. Four gates still need a person: licensing, accessibility testing, the lab coverage decision, and two source figures.
 
 Quality score with the batch published: **88 out of 100**. This is an internal measure, not a certification. No law or standard is certified here.
 
@@ -30,7 +30,7 @@ Quality score with the batch published: **88 out of 100**. This is an internal m
 | Minor | 1952 | 967 | 227 | 271 | 487 |
 | **All** | 2573 | 1268 | 533 | 285 | 487 |
 
-"Fixed" means the correction is made and checked in the files of this branch: 185 pages and 16 question files. It is not live.
+"Fixed" means the correction is made and checked in the files of this branch: 185 pages and 16 question files. All of it is live. Every page was read back after saving. 184 matched exactly, and 2.9 differs only in section wrappers that LibreTexts added.
 
 ## Major strengths
 
@@ -156,7 +156,7 @@ Quality score with the batch published: **88 out of 100**. This is an internal m
 
 ## Recommended order
 
-1. Approve the batch. The page saves, the question bank and the widget fixes go live together.
+1. Done: the batch was approved and published. The page saves, the question bank and the widget fixes are live.
 2. Settle the licensing questions with the librarian.
 3. Test with a screen reader and update the accessibility report.
 4. Record the changed sections again and rebuild the PDFs.

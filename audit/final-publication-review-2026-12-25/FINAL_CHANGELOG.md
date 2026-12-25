@@ -1,6 +1,6 @@
 # Final Change Log
 
-*Audit date: December 25, 2026. Branch: `audit/2026-12-25-final-publication`. Nothing in this batch has been published.*
+*Audit date: December 25, 2026. Branch: `audit/2026-12-25-final-publication`. The correction batch (GU) was published to LibreTexts and GitHub on December 25, 2026, with the author's approval.*
 
 Every line describes the problem that was corrected. The new wording is in the "Actual correction" column of `MASTER_AUDIT_LOG.csv` and in `corrections/`.
 
@@ -8,7 +8,7 @@ Every line describes the problem that was corrected. The new wording is in the "
 
 | Part | Files |
 |---|---|
-| Page text | 185 pages in `corrections/pages/`. These go to LibreTexts after your OK |
+| Page text | 185 pages in `corrections/pages/`. Saved to LibreTexts on December 25, 2026. Fingerprints are in `tools/release_2026-12-25e.json` |
 | Question bank | 16 files in `bank/`, 125 questions |
 | Widget | `js/fbx.js` (spoken descriptions, cycle labels) and `js/engine.js` (combustion no longer offers "Oxidation" as a wrong choice) |
 | Figure | `figures/batchFL/met-ser-asp.svg` (aspartate side chain) |
@@ -397,9 +397,9 @@ Every line describes the problem that was corrected. The new wording is in the "
 - Moderate, whole book: On 13 Practice Problems pages, 152 entries in the print answer key give only the short answer ("C.", "True.", "lactase") while the tap-to-open answer on the web gives the answer and its explanation. (lead-global-F014)
 - Minor: editorial 5, accessibility 3, license 2, technical 1.
 
-## After publishing
+## Work after publishing
 
-1. Save the pages on LibreTexts, then sync `pages/live/`.
+1. Done: pages saved on LibreTexts and `pages/live/` synced.
 2. Replace the page summaries.
 3. Copy the changed questions to ADAPT and Final Boss. Copy the `js/fbx.js` changes to the inline copies in the carbohydrates, aminoacids, functionalgroups and organicreactions games.
 4. Rebuild the full PDF and the 17 chapter PDFs, and update the version number and page count.

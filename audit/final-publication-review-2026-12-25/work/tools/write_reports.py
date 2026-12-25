@@ -51,7 +51,7 @@ scores = [('Scientific accuracy', 20, 94, 'Every section, figure and answer was 
  ('Editorial consistency', 5, 92, 'Glossary, Key Terms and sections now agree. Headings are in order on every changed page.'),
  ('Technical publication quality', 5, 86, 'Widgets, links and page code pass. The full PDF, the read-aloud and the copies in ADAPT and Final Boss must be updated after publishing.')]
 total = sum(w * s for _, w, s, _ in scores) / 100
-stamp = '*Audit date: December 25, 2026. Branch: `audit/2026-12-25-final-publication`. Nothing in this batch has been published.*'
+stamp = '*Audit date: December 25, 2026. Branch: `audit/2026-12-25-final-publication`. The correction batch (GU) was published to LibreTexts and GitHub on December 25, 2026, with the author\'s approval.*'
 
 out('FINAL_PUBLICATION_REPORT.md', f"""# Final Publication Report: CHEM 3B OER Textbook
 
@@ -59,10 +59,10 @@ out('FINAL_PUBLICATION_REPORT.md', f"""# Final Publication Report: CHEM 3B OER T
 
 ## Decision
 
-**Conditionally ready.** The book is complete and strong. Publish the correction batch before you call it final, because the live book still has the errors listed below. After that, the items under "Must be settled by a person" remain.
+**Conditionally ready.** The book is complete and strong. The correction batch is live. The items under "Must be settled by a person" remain before you call it final.
 
-- **Live book today:** does not pass the gate "no incorrect answer keys". Problem 3.59 (c) and (d) teach something wrong, Problems 3.70 (c) and 6.65 (e) have key errors, and one Try It question on fat digestion (fb-3B-0853) has a wrong statement in its question.
-- **After the batch is published:** no known wrong answer key and no known Critical science error remains. Four gates still need a person: licensing, accessibility testing, the lab coverage decision, and two source figures.
+- **Before the batch:** the book did not pass the gate "no incorrect answer keys". Problem 3.59 (c) and (d) taught something wrong, Problems 3.70 (c) and 6.65 (e) had key errors, and one Try It question on fat digestion (fb-3B-0853) had a wrong statement in its question.
+- **Live book now:** no known wrong answer key and no known Critical science error remains. Four gates still need a person: licensing, accessibility testing, the lab coverage decision, and two source figures.
 
 Quality score with the batch published: **{total:.0f} out of 100**. This is an internal measure, not a certification. No law or standard is certified here.
 
@@ -78,7 +78,7 @@ Quality score with the batch published: **{total:.0f} out of 100**. This is an i
 ## Findings
 
 {sevtab}
-"Fixed" means the correction is made and checked in the files of this branch: {npages} pages and {nbank} question files. It is not live.
+"Fixed" means the correction is made and checked in the files of this branch: {npages} pages and {nbank} question files. All of it is live. Every page was read back after saving. 184 matched exactly, and 2.9 differs only in section wrappers that LibreTexts added.
 
 ## Major strengths
 
@@ -128,7 +128,7 @@ Quality score with the batch published: **{total:.0f} out of 100**. This is an i
 {table(['Category', 'Weight', 'Score', 'Evidence and limits'], [[a, f'{w}%', s, e] for a, w, s, e in scores] + [['**Weighted total**', '100%', f'**{total:.1f}**', 'With the batch published']])}
 ## Recommended order
 
-1. Approve the batch. The page saves, the question bank and the widget fixes go live together.
+1. Done: the batch was approved and published. The page saves, the question bank and the widget fixes are live.
 2. Settle the licensing questions with the librarian.
 3. Test with a screen reader and update the accessibility report.
 4. Record the changed sections again and rebuild the PDFs.
@@ -382,7 +382,7 @@ Every line describes the problem that was corrected. The new wording is in the "
 
 | Part | Files |
 |---|---|
-| Page text | {npages} pages in `corrections/pages/`. These go to LibreTexts after your OK |
+| Page text | {npages} pages in `corrections/pages/`. Saved to LibreTexts on December 25, 2026. Fingerprints are in `tools/release_2026-12-25e.json` |
 | Question bank | {nbank} files in `bank/`, 125 questions |
 | Widget | `js/fbx.js` (spoken descriptions, cycle labels) and `js/engine.js` (combustion no longer offers "Oxidation" as a wrong choice) |
 | Figure | `figures/batchFL/met-ser-asp.svg` (aspartate side chain) |
@@ -394,9 +394,9 @@ Every line describes the problem that was corrected. The new wording is in the "
 
 ## By chapter
 {clog}
-## After publishing
+## Work after publishing
 
-1. Save the pages on LibreTexts, then sync `pages/live/`.
+1. Done: pages saved on LibreTexts and `pages/live/` synced.
 2. Replace the page summaries.
 3. Copy the changed questions to ADAPT and Final Boss. Copy the `js/fbx.js` changes to the inline copies in the carbohydrates, aminoacids, functionalgroups and organicreactions games.
 4. Rebuild the full PDF and the 17 chapter PDFs, and update the version number and page count.
@@ -420,20 +420,20 @@ out('PUBLICATION_CHECKLIST.md', f"""# Publication Checklist
 
 ## Publication gates
 
-{table(['Gate', 'Live book today', 'After the batch', 'Why'], gate)}
+{table(['Gate', 'Before the batch', 'Live book now', 'Why'], gate)}
 ## Done
 
 - [x] All 201 pages and 1,249 questions reviewed
 - [x] Every Moderate or higher page and question finding checked a second time
-- [x] {n(st='fixed'):,} findings fixed in the branch files
+- [x] {n(st='fixed'):,} findings fixed and live
 - [x] {npages} corrected pages pass the structure check, with no failures
-- [x] 125 changed questions answer correctly in the real widget
+- [x] 125 changed questions answer correctly in the live widget
+- [x] Correction batch approved by the author and published
 - [x] Print answer keys match the tap-to-open answers
 - [x] Glossary matches Key Terms
 
 ## Blockers, before calling it final
 
-- [ ] **You:** approve and publish the correction batch
 - [ ] **You:** check the new Problem 6.65 (e)
 - [ ] **You and the librarian:** settle the CK-12 text in 7.10 and the OpenStax credits
 - [ ] **You:** replace Figures 7.5.1 and 7.6.1
@@ -449,7 +449,8 @@ out('PUBLICATION_CHECKLIST.md', f"""# Publication Checklist
 
 ## After publishing
 
-- [ ] Sync page copies, ADAPT, Final Boss and the four inline widget copies
+- [x] Sync page copies in the repository
+- [ ] Update ADAPT, Final Boss and the four inline widget copies
 - [ ] Record {len(audio)} sections again
 - [ ] Rebuild the full PDF and chapter PDFs
 - [ ] Open the 20 links a machine could not confirm (filter `SOURCE_VERIFICATION.csv` by "open by hand")
