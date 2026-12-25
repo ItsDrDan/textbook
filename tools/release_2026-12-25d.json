@@ -1,0 +1,147 @@
+{
+ "batch": "GT",
+ "pages": {
+  "597055": {
+   "section": "1.2",
+   "before": "b3ac161aea2981e54f5670924c18b435d23b4a694678edb0fab9b7dbc2c7ba6a",
+   "after": "d9762f050eb27b798c0af6f1d167d7c7b53c37be0673f1b3a18d9d9a494f1970"
+  },
+  "597061": {
+   "section": "1.8",
+   "before": "b305494fcd011e1b37bf98a73fde58daa70f1f916ed0824a17069d4f2a5dad2d",
+   "after": "44b1d538bae420a3facaf4e6127e080a43e484ceb49383c62eaee70ab14a8659"
+  },
+  "597066": {
+   "section": "2.2",
+   "before": "476354b9e47d550ec4539962b459412956199f271f3dd610d989274cd88764cf",
+   "after": "8f77a399002d1ab61ea5eb2dae9c0e640a9313c9dbc6037c87d2bd6f7c410277"
+  },
+  "597068": {
+   "section": "2.4",
+   "before": "f8b8dec79d36094dde40b5ed3932eb53be9aee83e29f131077fb3d93159c53a4",
+   "after": "a17a79967a5725de995c1a7fe48827b9d6b50a9206755677c9fdfad5cb3a188c"
+  },
+  "597069": {
+   "section": "2.5",
+   "before": "db322bde441ae942f612611bfe1905bb77502d4f111a83a664c870fa0bce16b1",
+   "after": "014b202374a431a34a14850bdb47fd2f547311eeab8821a6dec5b05ddaf92e0e"
+  },
+  "597070": {
+   "section": "2.6",
+   "before": "3a8c8632239a94b669c8419f4732fc22701456f33e47ac162645775c04470e91",
+   "after": "92017f544c7fe49da3c7cd5f7afe31287898b2c1e76382cd9ff2cd6cd67c6c64"
+  },
+  "597082": {
+   "section": "3.5",
+   "before": "056794ebb5cf1904f8395b49ac4c2f81a26bec6c4d397c736b641563140b056f",
+   "after": "0c6b08382c369a242012f009bdc12d0ac86b5769b32d1f75a721c45e87b3dc4d"
+  },
+  "597085": {
+   "section": "3.8",
+   "before": "69ff3b615b53379ea36b982a218d4a6f88c4b442ed1d0d2a28bc3a271df9832b",
+   "after": "a1f770011c2c34491fad102073501caf0b4397eb53f5d85c6a9f3b2ff054b612"
+  },
+  "597093": {
+   "section": "4.4",
+   "before": "1f87ae16bebf3bc7f713afe48a609e5d4c266fa10b9229bd18c04004d326b693",
+   "after": "816258c96ea3c27c5703878c7367758d36387050a9163b3bb35458a064d70546"
+  },
+  "597096": {
+   "section": "4.7",
+   "before": "2c32eadb847664b6f4b2ac8d1137e718d645d302422cadfaacdc5764cc959d1e",
+   "after": "1e4b606bb6a7e2cab6596ded2e9c6ff45857e2abd92720382c9fc74018490bdd"
+  },
+  "597099": {
+   "section": "4.10",
+   "before": "d87b6f71ca29cad96c6445a640de12b2100df30be0ab415dc1a9cdf17736d5ca",
+   "after": "4a89997dde00105fb3c400474d3105abb39ec4e77e689a09188890e858623fe1"
+  },
+  "597103": {
+   "section": "5.2",
+   "before": "aac4b0d9a688d40ed009714889c6f7c999462854e493a35782e36d8e800e7940",
+   "after": "8aa0ec0132f0e595ff9ed1a81021b7d359a4539a90ac8a72249617e66033743c"
+  },
+  "597105": {
+   "section": "5.4",
+   "before": "8aa3daf812b34cee6c70e7db9e00a0c733922c94f156da537b76331cc9a7fbc5",
+   "after": "97cf2e45f4c593f1c827be046d95b60d75fc35a609c076afc5539eecd872f39c"
+  },
+  "597113": {
+   "section": "6.5",
+   "before": "2a31512b6ee494b0ac2313309a21cc1ddc5aa06121f78593bb9392ec2c0375a0",
+   "after": "d26d2b6f1702bfa015d35c8403078343fd70e27c606740a81f51f54126bd9cde"
+  },
+  "597116": {
+   "section": "6.8",
+   "before": "c7cc9bcbb68e79804be078a7e9b3837c4de50ae0fd6a2db573c37b3a25583f61",
+   "after": "a82a770ef64136c9d83d300b4cc7e3e04d35e745b4a3ca080822af3fdd599f06"
+  },
+  "597121": {
+   "section": "7.1",
+   "before": "72014090bd657ff21b6fd2203ba4e1e2603b9c3146bd345980027d4681c122eb",
+   "after": "ea2a74a243e520b3a7b6ebe4df7c964e5468f595eb9a599876b7f3d13da36a35"
+  },
+  "597123": {
+   "section": "7.3",
+   "before": "75e7939bea83f3e0f3a61f28220ae4c99c0084287f3850a2ed9e0c06a1c342dc",
+   "after": "d745263ca7bc39a1b03759932c8a49458ac778f372435a6b4a277d4ff4927dcd"
+  },
+  "597139": {
+   "section": "8.6",
+   "before": "741330cc7c339751f5db29a585f01c20880b95f71aa616886af5725ab6c71e57",
+   "after": "cebc3c6cb653c66e6dddbffc19a79f112a855e834b02e2813c6f6c24ba170fc0"
+  },
+  "597140": {
+   "section": "8.7",
+   "before": "de46395bd90daaddf39fad3023a3ba8f0ab8e09b9ccd69f5c10a970e429fa2b1",
+   "after": "89e84b9d1693f005d0f69c3ce61a775a6dbda655e72b98e8ece6c9eda6efd3a0"
+  },
+  "597147": {
+   "section": "9.4",
+   "before": "9ea497ac52bb388e608244db79acd754458e5bf0f1355e88ebe4f14ec10115d2",
+   "after": "c4b8d94be46e79a7ee107ce98e01ca2139ea3bd20a3238c34aa5fca1118ac7d0"
+  },
+  "597148": {
+   "section": "9.5",
+   "before": "ca35742b03970c6a0aab5ed854da5bbb56da14efbac8d2fdc408e546037a1f57",
+   "after": "017b10ca2d11f79578450ef6c8925131fc5ca6447cdbf14cf4dc1b4936d5327e"
+  },
+  "597149": {
+   "section": "9.6",
+   "before": "cef632c64ebdfbdc1145a02bdb28eb21b243c0e86dd660a5539098a7aebbca59",
+   "after": "02b789514659d0368826f6c7223aea52062b45dd547758bd4fd4f90d4581a589"
+  },
+  "597212": {
+   "section": "15.2",
+   "before": "db5979eeba91707d54b66dca134d83d0d4f8accf9a1dcb1efcdc6f03b83f26cc",
+   "after": "df244aff67dcccbfa613ec29eb725383b9457f8d519c8256ae1a4bed55f2fe8b"
+  },
+  "597209": {
+   "section": "15.4",
+   "before": "109b275108f1ad7d57678a1a2830a7c3c6c1fe73187da939dc3a6cd2ddbb036d",
+   "after": "dd09af66a8e2d70ec5d224d0d3d3a7f12692bebed0d0806ec240c4d3a0505e5b"
+  },
+  "597215": {
+   "section": "15.7",
+   "before": "2120029e0f7600ea2836196cb6dca09454eafb1dac65f7f77e59cfe6b2730078",
+   "after": "5b5dccfd2306d53f133e6e50925251131aa77148cd244ec879fc6bd122d88883"
+  },
+  "597210": {
+   "section": "15.10",
+   "before": "b52bc4aa395c3d6e4d5007e810889b92fc60754821ed58ea4a073442452bc204",
+   "after": "8ed26330dc2854fd8245217634c82008a4199cb91aacae3c479dd69804a9da97"
+  }
+ },
+ "audio": {
+  "audio/2.6.m4a": "ea01097a1f9f6dd63d9d2b0c8deff029b05bfe6621675826ba9114c588ba8f87",
+  "audio/2.6.json": "614aae8b649381960a331a12cfa115bd79cdae5a1efbf58af4babb65082e9839",
+  "audio/3.5.m4a": "80b3637a58ee1371149431f7c6098aad01422f8c72af49c50ea32a852a5a05a8",
+  "audio/3.5.json": "aef4c44671ae384f85de90388503622331512ebb5438a1e67799f98e303b88e2",
+  "audio/5.4.m4a": "f0a73d36f5ddb45e8b74244e940bbd05e66cdc275640866735ff3afa4fc25c41",
+  "audio/5.4.json": "2ad27188472897b32a6ee04c229027c957632bbedd1fe09f70d8bc395f64edc5",
+  "audio/7.3.m4a": "7a8503a15d52ec42b7a9c79d09bdb5c2522295da9a13fe0186d7fb3e92b2c812",
+  "audio/7.3.json": "4734330f5a52dffd597a0bfcbceeff3dc23ca7845adfdfb8e4f024c50e6a3828",
+  "audio/15.10.m4a": "45c4bb33b9b72fbb53efb6ba60cc56ba092564915790d35fcf21c77226664f67",
+  "audio/15.10.json": "9b857b2032b3976ce137c1daa0cf485fc594cf07a61e96e747848dafa007001a"
+ }
+}
