@@ -1,0 +1,30 @@
+{
+ "batch": "GR",
+ "pages": {
+  "597200": {
+   "section": "14.1",
+   "before": "e51f4a4e1cf27b4731e8fb6a12683415ad6a4feaa9b398b0c0a1f4243a515d33",
+   "after": "cfbc796525eec1ba58e869bf7bca34ec1701968049fc96953ddea0dbdce048eb"
+  },
+  "597201": {
+   "section": "14.2",
+   "before": "5d82724d1f03a7798806007e1580726ea44404bf314708241b55726a2cea6e38",
+   "after": "f3bfc4ffeb7237767053bc8d146227f9fab318a58c18222575afc2356a6dec8c"
+  },
+  "597202": {
+   "section": "14.3",
+   "before": "4cfa8fba150d73b7eec796ef1d603bdad0e8b9844a40f3fcd088b40bb017c4a9",
+   "after": "b32843b6e5111089aa3315c08e9d1a3784f2ed1857e1d2b6557228b8b5c291ea"
+  },
+  "597203": {
+   "section": "14.4",
+   "before": "37e9454535e874ae25d86b23558431cc07f8bca6a5b3ec810976d98a1591e013",
+   "after": "1e232112f5f6cb8c0d1b651b9c33375645666c6ba8cfabc170c267b216cb58e4"
+  },
+  "597204": {
+   "section": "14.5",
+   "before": "33ddfb3ff5f52422edf08e290927e9030e4508ce214ef6543521aade69b37742",
+   "after": "c9b8fb9f996bf80982b9494769ddb46541e55f972fb22ab58ca7cacafaaf0b4d"
+  }
+ }
+}
