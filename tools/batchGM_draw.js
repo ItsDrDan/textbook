@@ -31,7 +31,7 @@ const SH = { linear: { x: [[180], [0]], ang: [-178, -2, 26], t: '180°', at: [0,
   planar: { x: [[-90], [30], [150]], ang: [-78, 18, 25], t: '120°', at: [44, -20], name: ['Trigonal planar'] },
   bent3: { x: [[30], [150]], lp: [-90], ang: [42, 138, 24], t: '<120°', at: [0, 39], name: ['Bent or angular'] },
   tetra: { x: [[-90], [22], [168, 'hash'], [112, 'wedge']], ang: [-78, 10, 25], t: '109.5°', at: [48, -22], name: ['Tetrahedral'] },
-  pyramid: { x: [[22], [160, 'hash'], [98, 'wedge']], lp: [-90], ang: [33, 86, 24], t: '<109.5°', at: [52, 42], name: ['Trigonal pyramid'] },
+  pyramid: { x: [[22], [160, 'hash'], [98, 'wedge']], lp: [-90], ang: [33, 86, 24], t: '<109.5°', at: [52, 42], name: ['Trigonal pyramidal'] },
   bent4: { x: [[37], [143]], lp: [-125, -55], ang: [49, 131, 24], t: '<109.5°', at: [0, 41], name: ['Bent or angular'] } };
 const shape = (k, X, Y) => { const q = SH[k], m = new Mol(), L = 44, A = m.node('A', X, Y); let s = '';
   for (const a of q.lp || []) { const c = rad(a), at2 = d => [X + d * Math.cos(c), Y + d * Math.sin(c)], [ex, ey] = at2(27); s += `<g transform="translate(${r1(ex)} ${r1(ey)}) rotate(${a + 90})"><path d="M0 16C-7 7 -13 0 -13 -7A13 13 0 0 1 13 -7C13 0 7 7 0 16Z" fill="#ffe680" stroke="#b58a00" stroke-width="1.4"/><circle cx="-4" cy="-6" r="2.1" fill="${INK}"/><circle cx="4" cy="-6" r="2.1" fill="${INK}"/></g>`; }
