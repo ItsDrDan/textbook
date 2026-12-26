@@ -670,5 +670,65 @@
   "why": "These two ketone body questions belong to Section 15.5.",
   "kind": "link",
   "teach": false
+ },
+ {
+  "batch": 2,
+  "page": "597140",
+  "id": "ch08-b-F033",
+  "title": "8.7: Polysaccharides",
+  "old": "<strong>carboxymethylcellulose</strong>, which thickens toothpaste and artificial saliva for patients with <em>xerostomia</em> (dry mouth).",
+  "new": "<strong>carboxymethylcellulose</strong>, a binder that keeps toothpaste from separating and a thickener in artificial saliva for patients with <em>xerostomia</em> (dry mouth).",
+  "count": 1,
+  "why": "Your choice: \"binder\", as the new source says.",
+  "kind": "text",
+  "teach": true
+ },
+ {
+  "batch": 2,
+  "page": "597140",
+  "id": "ch08-b-F033",
+  "title": "8.7: Polysaccharides",
+  "old": "<em>Marine Drugs</em>, 2018. W. Sarideechaigul",
+  "new": "<em>Marine Drugs</em>, 2018. E. Vranic and others, <a style=\"text-decoration:underline\" href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC7245492\" rel=\"noopener\" target=\"_blank\">Formulation Ingredients for Toothpastes and Mouthwashes</a>, <em>Bosnian Journal of Basic Medical Sciences</em>, 2004. W. Sarideechaigul",
+  "count": 1,
+  "why": "Source for the toothpaste statement.",
+  "kind": "text",
+  "teach": false
+ },
+ {
+  "batch": 2,
+  "page": "597195",
+  "id": "ch08-b-F005",
+  "title": "13.9: Regulation of Glucose Metabolism and Metabolism During Stress",
+  "old": "(roughly 180 mg/dL) spills into urine",
+  "new": "(roughly 160 to 180 mg/dL) spills into urine",
+  "count": 1,
+  "why": "Matches the range you approved for 8.5.",
+  "kind": "text",
+  "teach": true
+ },
+ {
+  "batch": 2,
+  "page": "597195",
+  "id": "ch08-b-F005",
+  "title": "13.9: Regulation of Glucose Metabolism and Metabolism During Stress",
+  "old": "when blood glucose rises above about 180 mg/dL, as in",
+  "new": "when blood glucose rises above about 160 to 180 mg/dL, as in",
+  "count": 1,
+  "why": "Matches the range you approved for 8.5.",
+  "kind": "text",
+  "teach": true
+ },
+ {
+  "batch": 2,
+  "page": "597192",
+  "id": "ch13-c-F025",
+  "title": "13.4: Stage II of Carbohydrate Catabolism",
+  "old": "<strong>Metformin</strong>, usually the first drug used, lowers",
+  "new": "<strong>Metformin</strong>, a widely used drug, lowers",
+  "count": 1,
+  "why": "Matches the metformin wording you approved for 13.8.",
+  "kind": "text",
+  "teach": true
  }
 ]

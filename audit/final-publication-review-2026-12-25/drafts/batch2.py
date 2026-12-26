@@ -123,4 +123,10 @@ for f, ids in {'597074a': ['fb-3B-0789'], '597231b': ['fb-3B-0789'], '597209a': 
     s = open(f'{ROOT}/t/{f}.html', encoding='utf-8').read(); n = s
     for i in ids: assert i + ',' in s, (f, i); n = n.replace(i + ',', '')
     open(f'{D}/t/{f}.html', 'w', encoding='utf-8').write(n)
+# After his review (December 25, 2026): toothpaste wording he chose, and three sentences that disagreed with rulings he approved
+ed('597140', 'ch08-b-F033', '<strong>carboxymethylcellulose</strong>, which thickens toothpaste and artificial saliva for patients with <em>xerostomia</em> (dry mouth).', '<strong>carboxymethylcellulose</strong>, a binder that keeps toothpaste from separating and a thickener in artificial saliva for patients with <em>xerostomia</em> (dry mouth).', 'Your choice: "binder", as the new source says.', teach=True)
+ed('597140', 'ch08-b-F033', '<em>Marine Drugs</em>, 2018. W. Sarideechaigul', '<em>Marine Drugs</em>, 2018. E. Vranic and others, ' + a(PMC + 'PMC7245492', 'Formulation Ingredients for Toothpastes and Mouthwashes') + ', <em>Bosnian Journal of Basic Medical Sciences</em>, 2004. W. Sarideechaigul', 'Source for the toothpaste statement.')
+ed('597195', 'ch08-b-F005', '(roughly 180 mg/dL) spills into urine', '(roughly 160 to 180 mg/dL) spills into urine', 'Matches the range you approved for 8.5.', teach=True)
+ed('597195', 'ch08-b-F005', 'when blood glucose rises above about 180 mg/dL, as in', 'when blood glucose rises above about 160 to 180 mg/dL, as in', 'Matches the range you approved for 8.5.', teach=True)
+ed('597192', 'ch13-c-F025', '<strong>Metformin</strong>, usually the first drug used, lowers', '<strong>Metformin</strong>, a widely used drug, lowers', 'Matches the metformin wording you approved for 13.8.', teach=True)
 if __name__ == '__main__': finish(2)

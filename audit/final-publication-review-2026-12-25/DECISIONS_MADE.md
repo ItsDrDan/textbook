@@ -75,6 +75,38 @@ He went through all 20 items in `drafts/REVIEW-BATCH-1.html` and approved every 
 | 19. Accessibility report and About This Book | Drafts say only what was tested and when |
 | 20. Page summaries | All 85 |
 
+## Draft batch 2 review (December 25, 2026)
+
+He went through all 26 items in `drafts/REVIEW-BATCH-2.html`. All approved as drafted, except item 22, where he chose new wording. Do not ask these again. Approving the draft is not an OK to publish.
+
+| Item | Approved draft |
+|---|---|
+| 1. Propylene glycol, 4.6 | Much less toxic, with the caution for large IV doses |
+| 2. Clinitest, 5.4, 5.7 | In the past; no longer sold |
+| 3. Salicylate, 6.10 | Fast breathing first; a normal early pH does not rule out an overdose |
+| 4. Cocaine, 7.3 | Person-first wording from NIDA |
+| 5. Articaine, 7.7 | The exception to the liver rule |
+| 6. Kidney threshold, 8.5 | About 160 to 180 mg/dL (13.9 now matches) |
+| 7. Plaque pH, 8.6 | 20 to 40 minutes |
+| 8. Glycogen, 8.7 | Helps through the first day |
+| 9. Asthma and NSAIDs, 9.1, 9.8 | One reason, plus the caution |
+| 10. Vitamin D and MS, 9.4 | Linked to risk; treatment results mixed |
+| 11. Heat stroke, 11.3 | Above 40 °C with brain signs |
+| 12. G6PD drugs, 13.6 | Primaquine, dapsone, rasburicase, methylene blue; Exercise 6 uses primaquine |
+| 13. Metformin, 13.8 | Draft wording, 2026 edition cited (13.4 now matches). Update the year once someone reads the 2027 text |
+| 14. Thiamine, 14.1 | "In rare cases" |
+| 15. Biofilm question, 14.7 | New part (c) and answer |
+| 16. High triglycerides, 15.1 | Many causes; lipoprotein lipase "less active" |
+| 17. Fruity breath, 15.2 | Emergency room or 911 |
+| 18. BMI, 15.4 | A screening number |
+| 19. Vitamin shortages, 15.7 | "Can show up" |
+| 20, 21. New ideas | Enantiomers and polarized light (5.5); amphoteric (4.10, Glossary) |
+| 22. Toothpaste, 8.7 | His choice: carboxymethylcellulose is a binder in toothpaste and a thickener in artificial saliva. Source: Vranic 2004 |
+| 23. Source lines | All 18 |
+| 24. Small wording | 2.6, 4.6, 8.5, 8.6 twice, 13.8, 15.5 |
+| 25. Questions ahead of the book | 0789, 0159, 0179 moved; 0456, 0872, 0433 reworded |
+| 26. Guessable number questions | 0177, 0303, 0317, 0465, 0582, 0584, 0586, 0588 |
+
 ## Defaults that follow from these
 
 - Aspartic acid pI: use 3.0 everywhere, to match Section 10.2 (bank-proteins-1-F019, F020).
