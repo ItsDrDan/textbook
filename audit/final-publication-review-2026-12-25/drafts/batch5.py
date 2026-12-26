@@ -1,4 +1,4 @@
-"""Batch 5: the 11 wording points found while updating the recordings. Drafts only. Run: python3 batch5.py"""
+"""Batch 5: the 11 wording points found while updating the recordings. Published 2026-12-25 as batch GY. pages/live now holds the new text, so this runs again only from commit 9046c9b."""
 import json, lib
 from lib import ed, D
 lib.BATCH[0] = 5
@@ -17,7 +17,7 @@ ed('597196', 'rec-13.7', 'a marathon runner at mile 20,', 'a marathon runner at 
 ed('597216', 'rec-15.9', 'In cirrhosis, current guidelines advise against limiting protein, because these patients need it to keep their muscle.', 'In cirrhosis, liver societies advise against a long-term low-protein diet, because these patients need protein to keep their muscle (Source: American and European liver societies, <a style="text-decoration:underline" href="https://doi.org/10.1002/hep.27210" rel="noopener" target="_blank">Hepatic encephalopathy in chronic liver disease: 2014 practice guideline</a>, <em>Hepatology</em>, 2014).', 'Adds the source. The guideline says low-protein nutrition should be avoided, and that long-term restriction is harmful because of muscle loss.')
 lib.finish(5)
 json.dump({'title': '11 wording points found while updating the recordings', 'look': [
- '<b>Reviewed December 25, 2026:</b> all 13 changes approved, including the halogen equation in 3.6 and taking amines out of the 6.4 objective. Nothing is live yet.',
+ '<b>Reviewed December 25, 2026:</b> all 13 changes approved, including the halogen equation in 3.6 and taking amines out of the 6.4 objective. Published the same day as batch GY.',
  '<b>One new source:</b> 15.9 now cites the 2014 guideline of the American and European liver societies. I read its nutrition part, not the whole guideline.',
  '<b>Section 1.5 does not change.</b> The fix for 1.5 and 2.8 is on the 2.8 page.',
  '<b>Recordings:</b> six sections would need one line recorded again: 2.8, 3.6, 4.8, 6.4, 13.7 and 15.9.'], 'held': []}, open(D + '/batch5_meta.json', 'w'), indent=1, ensure_ascii=False)

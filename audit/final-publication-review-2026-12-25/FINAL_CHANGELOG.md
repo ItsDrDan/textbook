@@ -421,6 +421,13 @@ The author reviewed 311 changes and approved all of them. Old and new text side 
 - Moderate, whole book: On 13 Practice Problems pages, 152 entries in the print answer key give only the short answer ("C.", "True.", "lactase") while the tap-to-open answer on the web gives the answer and its explanation. (lead-global-F014)
 - Minor: editorial 5, accessibility 3, license 2, technical 1.
 
+## Batch GY (published December 25, 2026, "Publish batch 5")
+
+- 11 wording points found while updating the recordings: 13 changes on 11 pages (2.8, 3.6, 4.8, 4.10, 6.4, 9.2, 10.6, 11.3, 12.9, 13.7, 15.9). All approved in review.
+- 3.6 now shows a halogen adding to an alkyne. 6.4 no longer names amines in its objective. 15.9 cites the 2014 AASLD and EASL guideline.
+- One line recorded again in 2.8, 3.6, 4.8, 6.4, 13.7 and 15.9.
+- Release list: `tools/release_2026-12-25i.json`. The PDFs still have the old wording.
+
 ## Work after publishing
 
 1. Done: pages saved on LibreTexts and `pages/live/` synced.
