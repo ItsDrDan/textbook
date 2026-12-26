@@ -54,5 +54,5 @@
 - [x] Sync page copies in the repository
 - [ ] Update ADAPT, Final Boss and the four inline widget copies
 - [ ] Record 125 sections again
-- [ ] Rebuild the full PDF and chapter PDFs
+- [x] Rebuild the full PDF and chapter PDFs (2026-12-26)
 - [ ] Open the 20 links a machine could not confirm (filter `SOURCE_VERIFICATION.csv` by "open by hand")

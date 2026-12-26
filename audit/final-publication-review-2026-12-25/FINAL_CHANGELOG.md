@@ -433,7 +433,7 @@ The author reviewed 311 changes and approved all of them. Old and new text side 
 1. Done: pages saved on LibreTexts and `pages/live/` synced.
 2. Replace the page summaries.
 3. Copy the changed questions to ADAPT and Final Boss. Copy the `js/fbx.js` changes to the inline copies in the carbohydrates, aminoacids, functionalgroups and organicreactions games.
-4. Rebuild the full PDF and the 17 chapter PDFs, and update the version number and page count.
+4. Done 2026-12-26: full PDF rebuilt (1,652 pages), 17 chapter PDFs replaced, version number and page counts updated.
 5. Done: recorded again and published on 2026-12-25 (batch GX, 5b104b1): 124 sections (batches GU, GV and GW). Section 3.9 was on the first list by mistake: it is the chapter summary page and has never had a recording. 3.6, 8.4, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 2.8, 2.9, 3.1, 3.2, 3.3, 3.4, 3.5, 3.7, 3.8, 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 4.7, 4.8, 4.9, 4.10, 5.1, 5.2, 5.3, 5.4, 5.5, 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7, 6.8, 6.9, 6.10, 7.1, 7.2, 7.3, 7.4, 7.5, 7.6, 7.7, 7.8, 7.9, 7.10, 7.11, 8.1, 8.2, 8.3, 8.5, 8.6, 8.7, 9.1, 9.2, 9.3, 9.4, 9.5, 9.6, 10.1, 10.2, 10.3, 10.4, 10.5, 10.6, 10.7, 10.8, 10.9, 10.10, 11.1, 11.2, 11.3, 11.4, 11.5, 11.6, 11.7, 12.1, 12.2, 12.3, 12.4, 12.5, 12.6, 12.7, 12.8, 12.9, 13.1, 13.2, 13.3, 13.4, 13.5, 13.6, 13.7, 13.8, 13.9, 14.1, 14.2, 14.3, 14.4, 14.5, 15.1, 15.2, 15.3, 15.4, 15.5, 15.6, 15.7, 15.8, 15.9, 15.10.
 
 ## Scripts that can undo a fix
@@ -446,4 +446,4 @@ Do not run these before their own data is updated: `tools/glossary_terms.py`, `t
 - The first version 1.5 compile left out 35 pictures on 8 pages. The cause was batch GU, which removed `role="group"` from side-by-side figures on December 25. The LibreTexts PDF maker needs it.
 - Batch 7 put the mark back on 18 figures on 10 pages, set the four sugars in 8.5 two by two in print, and added a note to the accessibility report (`tools/release_2026-12-26b.json`).
 - The second compile is the public full PDF: 1,652 pages, 2,604 figures, all with descriptions, no picture missing.
-- The 17 chapter PDFs were cut from it and every page matches the full book. They are in `work/chapter-pdfs-v1.5/` on this Mac only, waiting for approval. The files in `pdf/` are still version 1.3.
+- The 17 chapter PDFs were cut from it, and every page matches the full book. On his approval they replaced the version 1.3 files in `pdf/`, and the download page and README were updated (`tools/update_download_page.py`).
