@@ -1,0 +1,19 @@
+{
+ "release": "2026-12-26a",
+ "what": "Version 1.5 on the title page, About This Book and the Accessibility Conformance Report",
+ "pages": {
+  "488226": {
+   "before": "2ae11b82aeb29ae5ae6897cc59b97c8c47b8b70c55c9ece24d9686ce1e2c61b7",
+   "after": "2193eaa53928a1bb6e8fe581ef4417bd1ffc97cab37ef28b069177b24a5eb187"
+  },
+  "597270": {
+   "before": "4535ac655aa6c225fdb5864ca36e8020a55761434aa222e0fa685683ca9dbee3",
+   "after": "6b7dfcce30628d17dcbec861d12c918a42b4ebe0ebe2466c50130154c8a6a7e2"
+  },
+  "598376": {
+   "before": "4242ec747bee6187e30ceedaff6403bdd869e7b452ba6f7bf134c958b947f1d1",
+   "after": "f480d65167620b95ae7556227db8dbd7de6e2b1031f70b5e0aabc40396fe4431"
+  }
+ },
+ "published": "2026-12-26"
+}
