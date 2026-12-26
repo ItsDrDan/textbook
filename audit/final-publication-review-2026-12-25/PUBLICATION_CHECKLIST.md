@@ -32,10 +32,11 @@
 ## Blockers, before calling it final
 
 - [ ] **You:** check the new Problem 6.65 (e)
-- [ ] **You and the librarian:** settle the CK-12 text in 7.10 and the OpenStax credits
-- [ ] **You:** replace Figures 7.5.1 and 7.6.1
-- [ ] **You:** save the new page summaries. 22 are wrong and 48 partly wrong today
-- [ ] **You:** correct the accessibility statement and report (597270, 598376)
+- [x] 7.10 rewritten in new words, now CC BY 4.0; OpenStax credits added (batch GV)
+- [ ] **Librarian:** confirm the final wording of the OpenStax credits
+- [x] Figures 7.5.1 and 7.6.1 redrawn (batch GV)
+- [x] 85 page summaries replaced (batch GV)
+- [x] Accessibility statement and report corrected (batch GV)
 
 ## Needs another person
 
@@ -48,6 +49,6 @@
 
 - [x] Sync page copies in the repository
 - [ ] Update ADAPT, Final Boss and the four inline widget copies
-- [ ] Record 90 sections again
+- [ ] Record 123 sections again
 - [ ] Rebuild the full PDF and chapter PDFs
 - [ ] Open the 20 links a machine could not confirm (filter `SOURCE_VERIFICATION.csv` by "open by hand")

@@ -96,7 +96,8 @@
   },
   "597081": {
    "before": "fc544f0fcd8f82a65fabdee25919f39abff852d16cf1ddaedf955f33eab64137",
-   "after": "d07fa87d5136bc42af44ef0aad1c7acb740e0fe92c31eeb3818c8c8c68dbc0da"
+   "after": "a5474458ab4d21e3158c281109ef3cfc73545c2f3780e3ace727d246d85344b5",
+   "note": "LibreTexts respelled symbol codes in alt text; same text"
   },
   "597082": {
    "before": "0aee4d65cedb58315679a68b940ff0b6c8153c3d13f92ee3191dfa2307f83613",
@@ -212,7 +213,8 @@
   },
   "597119": {
    "before": "94425d55c90d721f0bd2e45a91e6712c3bd2ee67a521a44a787c889b6176e4ff",
-   "after": "c53e66ef53b0b9d53129d8af804e256a64d60bac07987e2ec30a4116bd318a4e"
+   "after": "d591a3e24294f08594103d2ed308c7b0276af59dd75569389b06d0eebb6b22ad",
+   "note": "LibreTexts respelled symbol codes in alt text; same text"
   },
   "597121": {
    "before": "7e2a9919e07304c6a799af3f784a32a3abef09f2dc556a6b4bcdfb6f5ed82c74",
@@ -1026,5 +1028,11 @@
    "old": "[div.showprint answer-key] ## Answers",
    "new": "Free study games for this chapter: Metabolic Marathon, Final Boss and the CHEM 3B Daily 5, plus the review games Carbon Cosmos! and Trail Mixture! and two quick practice sets from the chapter."
   }
- ]
+ ],
+ "published": "2026-12-25",
+ "license_tag": {
+  "page": "597130",
+  "from": "license:ccbyncsa",
+  "to": "license:ccby"
+ }
 }

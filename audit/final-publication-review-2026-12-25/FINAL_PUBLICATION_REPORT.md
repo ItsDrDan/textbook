@@ -156,8 +156,8 @@ Quality score with the batch published: **88 out of 100**. This is an internal m
 
 ## Recommended order
 
-1. Done: the batch was approved and published. The page saves, the question bank and the widget fixes are live.
-2. Settle the licensing questions with the librarian.
+1. Done: batches GU and GV were approved and published on December 25, 2026. The counts above describe batch GU. Batch GV is described in `FINAL_CHANGELOG.md`.
+2. Done in batch GV: 7.10 is rewritten and the OpenStax credits are added. The librarian still confirms the final credit wording.
 3. Test with a screen reader and update the accessibility report.
 4. Record the changed sections again and rebuild the PDFs.
 5. Then call it the final edition.

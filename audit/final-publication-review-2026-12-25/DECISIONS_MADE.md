@@ -119,6 +119,10 @@ He went through `drafts/REVIEW-BATCH-3.html` and approved all of it. Do not ask 
 | Thiol line, 4.9 | Now "Predict the disulfide formed when a thiol is mildly oxidized." |
 | Ten more sections | Reworded in the same style: 2.1, 2.5, 2.6, 3.5, 4.1, 6.2, 8.1, 10.7, 10.8, 11.3 |
 
+## Published (December 25, 2026)
+
+His words: "Publish the batches. Saves 128 pages, 85 summaries and the 7.10 tag, then pushes to GitHub main." Done the same day as batch GV.
+
 ## Defaults that follow from these
 
 - Aspartic acid pI: use 3.0 everywhere, to match Section 10.2 (bank-proteins-1-F019, F020).

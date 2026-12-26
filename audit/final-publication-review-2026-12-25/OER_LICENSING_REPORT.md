@@ -1,5 +1,7 @@
 # OER and Licensing Report
 
+*Update, December 25, 2026: batch GV rewrote 7.10 in new words. The page is now CC BY 4.0. The findings below describe the book before that.*
+
 *Audit date: December 25, 2026. Branch: `audit/2026-12-25-final-publication`. The correction batch (GU) was published to LibreTexts and GitHub on December 25, 2026, with the author's approval.*
 
 *This is not legal advice. The open questions belong to you and the OER librarian.*

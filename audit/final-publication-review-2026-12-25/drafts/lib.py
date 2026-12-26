@@ -1,4 +1,5 @@
-"""Draft builder. Each batch file calls ed()/rx() to list edits. Nothing here writes to pages/live or bank/; drafts go to drafts/pages and drafts/bank."""
+"""Draft builder. Each batch file calls ed()/rx() to list edits. Nothing here writes to pages/live or bank/; drafts go to drafts/pages and drafts/bank.
+Published 2026-12-25 as batch GV. pages/live now holds the new text, so these scripts only run again from commit 9709761."""
 import re, json, html, os
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '../../..')); D = os.path.dirname(os.path.abspath(__file__)); LIVE = ROOT + '/pages/live/'
 REG = {str(r['id']): r['title'] for r in json.load(open(D + '/../work/inventory/register.json'))}
