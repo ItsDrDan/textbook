@@ -1,0 +1,1030 @@
+{
+ "release": "2026-12-25f",
+ "what": "Draft batches 1 to 3 (approved 2026-12-25)",
+ "pages": {
+  "488232": {
+   "before": "cea1722ac08e2b6a436fc9acf1e6194f2c41f967efa224189b203bbb76133443",
+   "after": "f2eb70acf47232f818f216133bdb8c0168329cfcc500c454fb326d01dcb23a04"
+  },
+  "597054": {
+   "before": "9acd8824e94b8c394d734504d4789456a4c18847c0d4f4e0a0deeea2c2d89f89",
+   "after": "b42e5470ec1c536f6eb2a17e9a00e3ae8068f8ae4f43f3d451b2a73c4bf79520"
+  },
+  "597055": {
+   "before": "2617a16bf34ce064172078dcb68d3b468dd6426e42897e588ae468f333bb1e85",
+   "after": "ed210d99f4223f43e15ddd8640dd1d8f168d136afff39e003c7bb163bb82a80e"
+  },
+  "597056": {
+   "before": "29f433fca7e6ba4ec3aac335272d0b0f33b8a15f0f3cded44ffe2519b392bf75",
+   "after": "62726d52d9c1805f19e5e393b2c85b04b14f3e55ef0c13c492cd7579538790ea"
+  },
+  "597057": {
+   "before": "ffb5423802c848aef2105356b14cf92a306d5b1d3cec236fa0bee25b793b2e83",
+   "after": "80c7a391a34d764ad8d97e96783e8b6acf3cd682244c68f63a4d52cbf4b6a47f"
+  },
+  "597058": {
+   "before": "1f38c48b86864396a4647875486815380803d9c84e7b9d3e6df4a0af01a3d96b",
+   "after": "240c1d7e18ca41cf08a7527800c879dcba5bd9914ca0cc67372c64191317f73b"
+  },
+  "597059": {
+   "before": "4e77c8c25d5eace4b1c82ccdd7e45d7d4daa841c3ff4218d48da44b260373617",
+   "after": "db1267142caa5284167f69881b389296113aecb1e91dc7bdad5f64159b5ec44c"
+  },
+  "597060": {
+   "before": "8fd5b6a6666cead3b2dae2fabcdf1893c8d1841c8b1418e97057d6f676c83b8c",
+   "after": "0736a47348ec1f951790abb2bdac5efc452120f5399cf5a28f4302522ce43f2b"
+  },
+  "597061": {
+   "before": "ab733af61b4d35c57ada4637947c50f9e318b0efbe8c64ba48eb96952589fd3f",
+   "after": "2a8b0cbf62a5ada9fe1b2bb2a6ade6b2735e727a2e2d2729bb737d0cd2dc3262"
+  },
+  "597062": {
+   "before": "f3338b2d88416c4f6acfaf28727a144f830812f0ede8d58a6b89f9b43063919b",
+   "after": "e7f2059ab3e0e4f40ba01ea3e45fe9555b587ebbe74eee4aff858e16f1d1da4f"
+  },
+  "597063": {
+   "before": "5cd35a2de1b11bdc8ab7bdf61c74716d65e7192d1982189e2b631b56faf263b4",
+   "after": "a24eec62609105ff6484d14b456a16ef3a7a4ba8f7db8c7470111c393a6d54a5"
+  },
+  "597065": {
+   "before": "280726aabe45c00eb2e93f86a7e591a4c26587992a716c066a8fe9a28f62284e",
+   "after": "826d8a14b13f846192cc71f5b926fd327ee651b0e230c9f8a907c25af6e9db1e"
+  },
+  "597066": {
+   "before": "9cda01340dd41461f842f76d8cf3c6f63698b26107e379b28381ef838a6e34c4",
+   "after": "1380b16d14b72c32dcb2bf5b7ea6db1d36d6b8611b4645431f6ceb9f44084978"
+  },
+  "597067": {
+   "before": "2bc3ce7628a634245c9ad82f560ced6ccd8695a0a3b6a88f2e83a1d2a0b2f0b8",
+   "after": "2d01d7ccc7368074fd2099b9c5cf86437e04a74ff869cef06a6085567a0b5743"
+  },
+  "597068": {
+   "before": "27c95668c21de98987946d7f2e9522f1af1bac68e718a1aae7703db68e72e19e",
+   "after": "ceea6b75e7c399a388025c8bd62394893cbc16b84d44ba3f9e46122aa4701d3c"
+  },
+  "597069": {
+   "before": "f9a35e82ebe3b5d37dca1ca102cf86349edb47efc316716c2eecbe239bd96bea",
+   "after": "211d3bd387872d958933b76442913676505ce83c3c6144f32aaa8641cd883447"
+  },
+  "597070": {
+   "before": "84261ceb3776708c6ecf2abfec35b41295d26978878657cae9f36e2af8c41ab2",
+   "after": "a7718475e207c0b9ccfc03994c5cb5da05065c041e32c4bb5f1426a4b9a3bdd2"
+  },
+  "597071": {
+   "before": "e49320d5151e3594f764cddd1adf582da24377c126e8fbfc1acfd9dedc4c7057",
+   "after": "780b6a36f1e006bb78485094aa895e7d641fe0c4bfa33d0c3904a9c155c49310"
+  },
+  "597072": {
+   "before": "6659e9348640973c791ed072697ac3e3ae1b8e5331e6b93ea2f9610a11a5e013",
+   "after": "4192df1ceb6869fae0ab97b99753602ad3b93fd813bcfec846a3b93966ad1e84"
+  },
+  "597073": {
+   "before": "5b93035065aa7941264d9be4cb258a30048d044c9923957a69aca9a231b16bcb",
+   "after": "556b5b143fa27a7198bb7775b431f285ca1a1f7e006b2635f7e0e50841e3cb1a"
+  },
+  "597074": {
+   "before": "a017cad875c812209168dcad8e915007cf052e58f95ffd7b4ad50630e0393f7f",
+   "after": "3629f82f1045e4517124ed20b92e8d683e3fc22c29969d78f2dcd77bf790c493"
+  },
+  "597078": {
+   "before": "06d59d03020b5d74baa2d30ce5d125f9792b930478ac49b35593928ae1b90129",
+   "after": "35167c99cde30340520fda2c2fbb018cfa930d8e320b3a7229925eedadf347a2"
+  },
+  "597080": {
+   "before": "062dfdf8014d110fd38a9f96aca5c99ac750c53ce9b57b22483556c9da51ec8c",
+   "after": "711f24fd64a3a774cbca538c2f735c2ee15fc53e042d3ca9318d67a8373a2e56"
+  },
+  "597081": {
+   "before": "fc544f0fcd8f82a65fabdee25919f39abff852d16cf1ddaedf955f33eab64137",
+   "after": "d07fa87d5136bc42af44ef0aad1c7acb740e0fe92c31eeb3818c8c8c68dbc0da"
+  },
+  "597082": {
+   "before": "0aee4d65cedb58315679a68b940ff0b6c8153c3d13f92ee3191dfa2307f83613",
+   "after": "e8071d7cd01a055a294cb10a7b97e38da9b3f9d02af2563ae8a25da7417b6527"
+  },
+  "597084": {
+   "before": "aa30b0a9067659eee37bd7459ab45d3402139a39a240e25b6856261322512299",
+   "after": "738af0c635475aa2e6fece5ec14821ef978c7c8315d67dcb386802e43dbd42b6"
+  },
+  "597085": {
+   "before": "71ca4d087c6503f362609fe5f9281d1236a7f781e76471ba1557225956241bd4",
+   "after": "2ec513b2bc4fa245fd77b39e8f7f99ba1301112df849b66611d491ca5c5c5c86"
+  },
+  "597090": {
+   "before": "85a1a43c88dc522194d2eb7dee005ca7282930a9de0d1beea40d182f398503a0",
+   "after": "83251299a29f6930f392ac9d76022c58db52414ef7f05d5097feca9d0a7367f1"
+  },
+  "597091": {
+   "before": "eb59ccac709d254a8055eee05b57f98eb78059ac0280f889d2f531443b5ac29c",
+   "after": "acbdfd13433d5c532446246c9b822da8bb8270173cdb0582f34ba5bc6358aed6"
+  },
+  "597092": {
+   "before": "9370b10f0d4611f00c9a92d0d9bd06f2605df46abba8454d341b30f3a870700e",
+   "after": "4a72a939f0145ee00a9718a54daceb56750276b9d5ddc30c76499fb42812e10c"
+  },
+  "597093": {
+   "before": "2cf2a0ea064e63d2a8c425657977e7cd79dd4eb3e4e74dd1259f8972cebca95e",
+   "after": "44e14978a19d4987486089ef94fd111d30b6eed71fb53dc1e6cfca2e42dc7218"
+  },
+  "597094": {
+   "before": "77b9998e2c6f842dd322f5129f21debf4eb9f4e94fb1267b0a5731032dc993a0",
+   "after": "67b15219674c724767dde270eec867ee8edb811b1db51d737763ab416129fd12"
+  },
+  "597095": {
+   "before": "48e4047256d3bf97ad2a0721e8d7fbeacf8221344aaeec66ebec1795c6d93a4b",
+   "after": "46b3d6de48305337e59fcfe593a27ef60e7fe0a01619bf2701846b29a1d57835"
+  },
+  "597096": {
+   "before": "9a949dbdb1050e9218e88d33ea4f9bbee7b4f4d5606da691e541f87b094e96d0",
+   "after": "d7287dafee39014e435f4eed70d3bf6f857031c8053eac2bb5155586c8809a21"
+  },
+  "597097": {
+   "before": "abf48b4807a5efc368b9a49a795b27038244bf0e145c00998708a6a6d0aa8ee6",
+   "after": "d7c70e7535141e06b6c08928c420b8de46a351af2a9ac12c6b7d5e319ed860c1"
+  },
+  "597098": {
+   "before": "ef944435be8fa72abaf6df2c5516e3b398da835cd58c4403a735a6460306cd00",
+   "after": "04de0535953e81103bcdeeafc3fbbfdc5465ada204d0d64f3c391eb2a6aa91c0"
+  },
+  "597099": {
+   "before": "b950fee8b40afbf4bbe6a09b00c4e24a566fab9d5184f12da1bccb40904d0293",
+   "after": "8717de53b2749c3a3b95600da07129315ceb703f73513786f2ea0d9defa763c8"
+  },
+  "597102": {
+   "before": "bd9c694dbeca311a7167f675b4d9df0da8151367bc8700c34d5ede0bdbb20c5f",
+   "after": "ed79d652af697e64a95e6a38fab21f007dcfa598ebd031edc1b249257fa39c85"
+  },
+  "597103": {
+   "before": "d987dbfe759f72b578bd6217ec7718a56bcefbd39760a99e288196be8cb853b9",
+   "after": "d5bd8c4b3024c5b9b38dbfdc1cf4c1ce503b73c0a6a073413c49a90c291f377e"
+  },
+  "597105": {
+   "before": "89b99790b354f5f29f2aa3c646d66fa21a6f2b33f2d5f0fe52a107b3c18a0301",
+   "after": "a8fdfec111c0b4d066cc8f04c97c711537719946b7cb19e6b467161e9fcf3ded"
+  },
+  "597106": {
+   "before": "e54627001503e2011745c13f635673a5747c71c9607bc5a3195878d8b721fac4",
+   "after": "d4de0d8244aa6ad1bd24d798c1579cf8906a93749344e5a9c5c1803c71311f3f"
+  },
+  "597108": {
+   "before": "f4f48d51841696b0d50b150ee54a95c7f93fee8ff65c47395ec55a3e1f0d2072",
+   "after": "e1cc4618bff23f6f4ceaeb68d843b3be4d4a8e34e67e3fab203b92bdc649a1a7"
+  },
+  "597109": {
+   "before": "976b6de9e0b4a31c5345447b5e8450dcdc2a6d7d4d0d2b7bc800697344c12993",
+   "after": "af492255637f7bb4c69a51a4ce23298b9758ec313b5f2e3a156c59ca149c127b"
+  },
+  "597110": {
+   "before": "6f1a7dd256c82d14f6aa0558a44d438f80e1a78ab66babb68cc711ffc0b7c512",
+   "after": "506a91c617d5f151a0e1149fe528c94b7cab7afc8754eddca46be1e137b6561c"
+  },
+  "597111": {
+   "before": "b9b3458f37f392a1ab8992b10abe2d0d0227fdfbee2e1ca5495b22c4b9112635",
+   "after": "13235844b058f757c534301a2d6b4c51f6a065adcecdc532c213db7a48c8644f"
+  },
+  "597112": {
+   "before": "051f464d41760c83015098ef2756ab817b1e2e3f9bab087c8b727de7471e1dd1",
+   "after": "51fa9fcd557542cbcbbdbd7d0c252ec5101f4dbcfa633d8790e769b3ea365c4b"
+  },
+  "597113": {
+   "before": "af6b0530e0ceb79ccc5573d5ad130357a917f8826bedc635226e6412dc9c0a67",
+   "after": "c14c62ec60428d576f58b88885200d0cd88a3f5ba151b5bd39d0540402f4b7e8"
+  },
+  "597114": {
+   "before": "faa606d15bc3a88013c48243ec942ca367991c1f80c2948da5029e3ef58f6f93",
+   "after": "7e1aea6bba9317ef6bca1fea65fbc52a7d3375a3d266691e63a92a71867b87ae"
+  },
+  "597115": {
+   "before": "b9309734e3d4ab788a322c655b0e4af3dcaa886c7246656bef47971f5ff3362d",
+   "after": "5c1b531e44dc0a287b8daf97f0cab3bcc07f7953d1f25a58301a92772c7f7400"
+  },
+  "597116": {
+   "before": "8fffe8196e20909371dbf4481191e36508f161eddcd5589f1d028190a61a525e",
+   "after": "b1e6fafb0fa7b7d244bb32e0d78945f326bd154534f9b2fbe5e66458f9eaf48e"
+  },
+  "597117": {
+   "before": "63f4fb5b4b660b945c691f5db48f57f7f32667bcb7224be7bcbdeeafa55c4659",
+   "after": "15e342457cb12281d34bec595dde209f48e8c9e62e7d761ba55d78d476cc7d53"
+  },
+  "597118": {
+   "before": "da332a12e88830ae9d8ae1af43ef16a3533521b0fd93a157810fa51caa3369a4",
+   "after": "ad3611962373915e3ffdfa694e20e769d20f0b696509be069f2d1bba32091a63"
+  },
+  "597119": {
+   "before": "94425d55c90d721f0bd2e45a91e6712c3bd2ee67a521a44a787c889b6176e4ff",
+   "after": "c53e66ef53b0b9d53129d8af804e256a64d60bac07987e2ec30a4116bd318a4e"
+  },
+  "597121": {
+   "before": "7e2a9919e07304c6a799af3f784a32a3abef09f2dc556a6b4bcdfb6f5ed82c74",
+   "after": "c2c5753e4497d1804d68bc960f8471d7a66ad9e11347da254da68e485a325562"
+  },
+  "597122": {
+   "before": "f69ddebc39fb15a639f3c11cb67f84fe78c1adc0be1e01b1690d077a261fe3e2",
+   "after": "a44b871b6d139d0c179eb064039d860bc8ee0195fe64251a90e7e365808be97c"
+  },
+  "597123": {
+   "before": "355366066f603adf15e0cc2c270668b6863f582cc3f8663dd1b6e72137de48d5",
+   "after": "dde1fcbe6e228f563d7779ce1ef6b3c33e34c9b49d08d3d1a486445c739c16a6"
+  },
+  "597124": {
+   "before": "9acdb87f38f4415072d29d77a48ac25a03f56fb4fe39196f371427ea86e2ff62",
+   "after": "0ececc914cf40213ff4a14ee7d9de47e0517aee5782402bab62aab682498f2d4"
+  },
+  "597125": {
+   "before": "8b20ff4cc8b0fbf22f11b057e1f85fca52c85d11889f1823d6eb643a7938a252",
+   "after": "696510b8281ecec16127842e3ea9ed8b8b6a357a7ecc77f293ba95b8adc5a18e"
+  },
+  "597126": {
+   "before": "4c5483827a5388ca23f0c602f1e85d4519ab85ee2a20804dbe18d729e23f7dd2",
+   "after": "99dd57d2f1740a38d0a01bac07df842f921a01c682144315350ebe343079d3fd"
+  },
+  "597127": {
+   "before": "b51b99e3a6c4fe5d6665c1c20a2666c97c71faa9e4aea1c303fd4608eaaaaa84",
+   "after": "5b4ea49c7345eacf67714cef5f497c1fd353494cdaff44da2b7c84c1067bf354"
+  },
+  "597129": {
+   "before": "dd2e5e982d33779e02d44adbcbbabb8f5a997097f67e2b3543e76d3aacc8bfbe",
+   "after": "df2ac7c44d6b8497a641e03849727880280a31ea6e08985b6121b84d7e96cc58"
+  },
+  "597130": {
+   "before": "1e4ca239c3d5e79775b6afb6febd112dd18b88e690d65190660de454dcdacf2a",
+   "after": "fc19452b30cb02b51115347ad5bf03d3201deb9d8575e80ba8e3fd88bc0b8025"
+  },
+  "597131": {
+   "before": "6a3db5a176c2b2839fce0eaed32cf8410353b8f164cede2348a41ef0dfc6f9a9",
+   "after": "084b05f15aebbc03bd808bf3d395a9b30d0c44fe68b4be4349f47111e1409887"
+  },
+  "597132": {
+   "before": "808e6b7df2d8219de2254bffb97d43c5bbd74d2d25fdeb86e4566ef5f45ce806",
+   "after": "80555124e7d34cc48a63cb3f5133dbe7966cae899acd44df90d8a8e57f4c5ee8"
+  },
+  "597134": {
+   "before": "d0fbe69e0e96fa857c9c4413a744fb93eb821809ae5b29dc6e4d44098aed41b3",
+   "after": "c99f53a383e1507f2df004a8bf6bc9745d1d390f204d2db6820838825112899b"
+  },
+  "597135": {
+   "before": "8c71aa816fe4d9e41b68bf28d7d3f0b4c1d94b836ff15a988183f917beb21228",
+   "after": "93a22b5c0976d51d4946f51e08b33003d7135755b76c404355cd10b3a3c35549"
+  },
+  "597136": {
+   "before": "05ba4b5382eaec248d5362e2fc2ca22689fb36999d90fa368fd594b2eb21fcf4",
+   "after": "fe0303ff9dd66d5cb0e7e23d911d97ccbec2949707974337c7c732af00ab0d12"
+  },
+  "597138": {
+   "before": "d6a5cfc97651df2cb4821cbf9a4209af00d780ea5ec72c7ffe1c50495751e560",
+   "after": "88912978112e16928b06cff7ff9cdbf5eb64af2fe0f2c27e767fc10345ba8a62"
+  },
+  "597139": {
+   "before": "e64d27231117bd08eef54bba9c513ae35e80b79f1af575b8c3e54c93788e227c",
+   "after": "1c3ce23b7de31fbeea8a16d774334c1974068b4e8583eb34dc719b15549c2877"
+  },
+  "597140": {
+   "before": "f0175ff9498579283cf2f310b0e6dd4449886c5f3aa20447f73738b772a065b3",
+   "after": "4999fae8e8619bd6a30c7c849f0ffddfcfbad63ffec4d3de1524712a493aa047"
+  },
+  "597144": {
+   "before": "1f5efad45a44a1a425c73df8647a15ef215c6ba19595c93c509b6d468bd71250",
+   "after": "5d4fe055d247476634e880c1b8c387dc744f2c9677647344750847e1d3abdec9"
+  },
+  "597145": {
+   "before": "ca66c6f8b44833f38ed1ed5e86a417d1abe5620943d32a4d0bff44d9593d6548",
+   "after": "1f2538a7c9ce1447f627934f300c52f62f75626374b268900586aa81d85ede04"
+  },
+  "597146": {
+   "before": "d62356a8f96ddcfcd9498651c6dfea1e3accee5ad5b25dd70431d4fdfb73fa3a",
+   "after": "447cdb31f804397a4a383aeb43807b08924263c53d908a88af7785bc54420594"
+  },
+  "597147": {
+   "before": "158699e6e85fc077328465327ce207c7f9be0fd62db29ed84dbff4d2528ccc1c",
+   "after": "128f1c7b967ae5184cf2efe8cb57d8d90b0b34971ce33eb1e84f5f3b361fc2fa"
+  },
+  "597148": {
+   "before": "ecc2f7ae19fd3bae894deb309b957f1eef8218852a01f4697879b5550f42baa8",
+   "after": "cb78fad6d0c34ec19aee6e69e196ce4956399da9577e6981af27abd9a3c59f0a"
+  },
+  "597149": {
+   "before": "83f1d7e1508e07b4ed56b53313ec7ed3607dffc0138be1e6943cf9a18f04f5e3",
+   "after": "007b29ec492334a2656d478bf323edd5f54c8b61cb3d94a1a65c9eb943907566"
+  },
+  "597151": {
+   "before": "1ce751ee60c68d5612e0238bbc095fd09948beca7139eb03bd99f97686c5f07e",
+   "after": "6afc36aa69b32e21ff27f98f52b177a7ebd38e35fc347d8d49de0b1fcd8ae98c"
+  },
+  "597154": {
+   "before": "3a90d70de2ad03dceb6ec58502d20aae04083e09dc8e38214a0116dafec577a8",
+   "after": "86cbc82ae0dd8c2f0761e13c433c3ec02a263b9fa140c033cbf902962206912a"
+  },
+  "597155": {
+   "before": "24474bb16237a23ac6ecfab42c4f4ffc2009a3853b5360edcabffe15d9da655a",
+   "after": "5983d3e576a7aedc3c557958df371d7e3018b8e8871e82b332db1ca428c99c3d"
+  },
+  "597156": {
+   "before": "a0fe84150f2c6a7c8004139c1238e11a8621194618ff7d8dcffcedd0b7ccc642",
+   "after": "09032b7164c59442f89d4ba8332d3139841ed13487518e12240a02d1dddf77d2"
+  },
+  "597157": {
+   "before": "c0e945d26353a636f28a7ee0a1970e6fe5790f6d7c71498b3ed16acd9099e1fe",
+   "after": "9435813a1ff058f7133c4b13d78605e78a1033fce944711b5daf1ab71fec4bc4"
+  },
+  "597158": {
+   "before": "787473f5faa58962d5c73fb191ac000326fd71e38a467fe396cb52dc971e3e6b",
+   "after": "b33a9ff1f73ce036bcbfca04e7877daac02e1bd668819a1025c299cc3292bd63"
+  },
+  "597160": {
+   "before": "94edabd0bc48c992404777ff1aa33f7f5696bea5cd875ec37ee5994d11d879d2",
+   "after": "ce60c3773ee119c487e9ab33f0f597825883f7a18714833f9bd675d02557a060"
+  },
+  "597161": {
+   "before": "b17e488ace2afde2d779e67565a695b1619454d8748b81f0d00114ebe2ad62ff",
+   "after": "a9b29d1a5df698c8c8bf26e02daaf8021ab648dd665b29ac0cc33fbe777af4f9"
+  },
+  "597162": {
+   "before": "c5ea32cc020a9930dbd56a328dca02aa134eb5e5315a709f675ad7e0eace6738",
+   "after": "c82099eb4a4a6ff3bb3537ab2381d858e7b375458dae675899a6ca37548dc366"
+  },
+  "597163": {
+   "before": "025201cf69f66d2b4a5fb7b23e5a80fccc5b5f806a80693ec034da1b5dda4a48",
+   "after": "7738ecd600713dfd2258aa16fe8015f4ab67b493e42ed2c6fe341169611ea5e5"
+  },
+  "597164": {
+   "before": "c9b61c26ccf1d5011ed1b38c3ea06f17f17dbd20de43b1da5e3d2a4529c1193d",
+   "after": "25b1b8a3a1fcaccb3a6ed7d086ab134356a07876d10ddd8f6128a651f266c37e"
+  },
+  "597167": {
+   "before": "d6be35dc457edced0c8152875fbf57131bf03e03947de2e856e072df7b5b145d",
+   "after": "19894d365ad60cd9c47c5d8f31fbe5446ef26ce98e0b7bf9fc1451fe146de45b"
+  },
+  "597168": {
+   "before": "bd122f056bc52fd783dce8b3659c314d0fb1b34c813608221fc5da5991521e6b",
+   "after": "59902b3f1cf1a85941ac06efd6a5d500a953bbd30997a74a076afb5c22c62fbf"
+  },
+  "597169": {
+   "before": "bb0b4b8ca7028da3e468e7066954de140ee72d6431e9f0ca27c0d3d1c33fd247",
+   "after": "5a42724277fb7375bfae738049a12ac8f02245a78247db9eddcd3472ea459d4a"
+  },
+  "597170": {
+   "before": "a1abab817fb75183c0b0391c403b92f4076450f8044d8411b622148c89878a33",
+   "after": "84c68b0a4f437ef959977c3083bc1966bdfa011fa23fa7b6273f0d5d19099618"
+  },
+  "597173": {
+   "before": "215b10adc4df04adf352bd3d4b4b97906ac4ce97838ba8d0b933dbe3803b279e",
+   "after": "f2c8d5a822ef2e3ed85693459dd0d6f95239f87fe7226a9ad4d9cdf54be8709c"
+  },
+  "597175": {
+   "before": "e243e8c98c9b86bbe553135f890b65578cc9c236f1844bc628d3db03bc022ba1",
+   "after": "195ac1692d5cbc122ce37f6586e15cfb69393a45624eb179e6901d0c35908ff3"
+  },
+  "597176": {
+   "before": "eac3a7c74a908dd410d8e91670b3fcfafdfed7760d84dc25d8967de09974ac06",
+   "after": "c7a82694ba338929a4461338c073aaab127bf6c16f421b9e3142ab3a45376434"
+  },
+  "597177": {
+   "before": "2ea6766915824320806e717dc005065a174f1624b47ebfed32bd1c9ef19d4869",
+   "after": "4b7c5117330b35609af7bbc7ec6fd07a4bf39d9c1c44acafd34acdd70e3be6d1"
+  },
+  "597178": {
+   "before": "3ef4b178f520de3f78e1e284f6980036d21a3284324b6daf498e3b56bf8a6841",
+   "after": "ab4fc8a2a588041e06a41e0fad2a7699458d6f08442aef0ead7f030eff098afd"
+  },
+  "597179": {
+   "before": "d11f98e996d92673dfc6363cdecce66bc0194a93d165a925a4f6e8fbe8033ac3",
+   "after": "aded6ce94b66ac6deab74585b0e51c0fb14296e55e84e7c09528fedc6b5cad75"
+  },
+  "597180": {
+   "before": "e8218ce3ef3b32ab758caf53053ae09f0739a7da4ac1d1cfd0cd439d07618538",
+   "after": "fe1f300194869494a67f3db8d59e0ce64ae47dee4ec68d6b96da5ef000b9f2a8"
+  },
+  "597181": {
+   "before": "42fba365db426d813968b20ac66f80df1c0f72da08f3225a7425efad52547412",
+   "after": "00098e3cec424bfe0df2f32158af30e49817695993b9d1a08e32afc389556a42"
+  },
+  "597182": {
+   "before": "85a7d946aeaa4a3d7bcabca02e5da3479adf0b9dd43fd4ba4b4086d752a33afa",
+   "after": "7eb9c21469a70e09f1694996ce8f718b5fb6446548f183c77c4e75c2bfa8c63a"
+  },
+  "597183": {
+   "before": "9ffbb451a831a9d04d7fa44de6bd96de0bfb00822aa456738e201ed376ada329",
+   "after": "4742d760c55aa846747be9f98038486c6ecec8b802338261ba2f433c1269175c"
+  },
+  "597188": {
+   "before": "78bb314c03fb5ddd231f0ba5889c7db1a87392ab29307a160500418e411ae9df",
+   "after": "cee27372ae7c1a1d4d7dc24ac594de9bd17c6011e92913a247ffd2a02a887552"
+  },
+  "597189": {
+   "before": "60658a5bd2572c99538996f7aa5b3d2b39dca7a4b72ad8f59f27200054101e6a",
+   "after": "0e36fd0f299403a8a851d4b2eb78bead9370cd89890e21062013fa67cb0e7434"
+  },
+  "597191": {
+   "before": "7afe1511fcf97a6ccf8795bf7245e7557641f5d696fe94d77202f18d9501b324",
+   "after": "738628d972b5f780b5fe4ba757230199bde1b6d33b1d3a86217d348821478892"
+  },
+  "597192": {
+   "before": "cb042bf84dd0ef0aa5957113f47123a7f11c3a4a7afb9d0f97e06f0d549903f9",
+   "after": "61fafc8b1e2007ec0412a34d8e302c81ceaee9b93c349bb363115b7e6b1457f5"
+  },
+  "597193": {
+   "before": "18f03faca375605d6aac96980802d1eb416ae8d026123d560ec0c97b288fdd33",
+   "after": "ccc6f59fdbd92539c6b7c4dbb9a1b868a141946a7b428d0b4880f69203066556"
+  },
+  "597194": {
+   "before": "e443d6eae4670c8b237099b31c8e524fab4b2d8a45980d785d95095fba9ffa8b",
+   "after": "2d5c39d73b28a89e1c840cbf4acd885eb8eb3caa28bec931d020e0de2df8ed64"
+  },
+  "597195": {
+   "before": "652695efad357e066d43b361c8b340d4d87e068b8152a076646f00480cd3e865",
+   "after": "6ddf9d2b8abee526d5a89efeb37a8f1c7f2c933e0a10b1cdd984a8d2fa93a891"
+  },
+  "597197": {
+   "before": "9332feb3b654183e90e23229b57032bf78889ea95d95b223360dd54deaf4b03a",
+   "after": "4c95ec3521bf2bcaaf3691ec48425c09273c053afae2a69ea6faf269de502ad6"
+  },
+  "597200": {
+   "before": "2a5f49b2d1bd9f59afa67fb39c2946c00aaf6698b02af4a1a599df079381ac72",
+   "after": "5a81ba17110ac72d215b889886979e475dc2c957447f44dc7ff3f279f5c619c3"
+  },
+  "597201": {
+   "before": "0c0e4191526a778d6b2431e648a93f84834c9b93f77c8ef918e97acf7c74ad15",
+   "after": "a355bf8d959426888bc547f37a6df577d305001a6f63d87b11b72154ef8a1d1b"
+  },
+  "597202": {
+   "before": "5d0ea172ba55cbfb83dc6f1bbbf0542e9e33e356c859c2af3c973075e5795853",
+   "after": "b0d885c4327ba1b5be904e74958752f8cc79a16be1340ef6640b847207682fb0"
+  },
+  "597203": {
+   "before": "a279dc584b7e3050ad3159fd4c646b96d65582332266fa0963887e93723621fe",
+   "after": "c141c4b3c6f2df5aceab68bfead47d1554b0295fe37a5830679f48aa404384db"
+  },
+  "597204": {
+   "before": "27db5c19d74a52c33c2ec09b0b5ffcf535aa0ed789337a24dd1035431946823f",
+   "after": "03595aa045f0807f8bbdc8834ec2daca0706a351828576d201c11c76e86bdb34"
+  },
+  "597205": {
+   "before": "55c69729c994d776dffc12b407ce959bbd2139b3b5febebce7f8034647925f2a",
+   "after": "67ffe23b8059dadb59324239628627a9fc297f946220c10cf1f5a88ca8168bfd"
+  },
+  "597206": {
+   "before": "4920b1591bf0ec77ec8e22086edfb66a7a48af99ba984ff4c2d805bed32c007e",
+   "after": "498a0d685472065b581ed159f5286f76769c5277479fab1696b6769a8f6b14bc"
+  },
+  "597208": {
+   "before": "a5c9f8703d21611a3563eabe39cfef535c8169a283c817dc939ebc78471efd75",
+   "after": "4e5650c97282bef5d65fea4dc628b25acf8e2329ab02c8d70d875e0496c3a294"
+  },
+  "597209": {
+   "before": "34a77b27bb54d710f57698926d7577798f17c873faae94af7dcb9243a52bd8c5",
+   "after": "eba367bd2092e798fbe5127ef37b0b06fcd35e11b87f3c00e4618f595ddb35fe"
+  },
+  "597210": {
+   "before": "7d412ff177d95c57bc6f940a5e955b3900984c7100cf071693488dbdeb72fb06",
+   "after": "a78af9c1b999752b88dbdce5d466ee7a5a952bcfa6b90205b18d21eb361ce6f8"
+  },
+  "597211": {
+   "before": "16f12b3fcb20ea4c901878713e6e4f0235e10f31ee0bc0c1f28c4d99d7e7557f",
+   "after": "179a233fdf5ffb9e6f34514db3815d8345821689277b5747fa6ac7643a6ab871"
+  },
+  "597212": {
+   "before": "424a304f6dfdb4d81e099941abf45a86ee5fd520aa840b41c4345ecc9577c86d",
+   "after": "a8099ce19a0f858e0de1728a138fbb9cd5d8c7f39a9587906a35b05ab5164fed"
+  },
+  "597213": {
+   "before": "4d863bd0cee306614fb54fc31dc64cc723f179b3b004f361b752ad7d93a43965",
+   "after": "7bbe63d832d3837503c1ca0e79c55249a5f1def3d75cc27215bc54969ff41484"
+  },
+  "597215": {
+   "before": "f5b7511df1a6d81ed68a4614b822da080b471c4dae007feafe1b4258527f27a5",
+   "after": "0f0225721179ed068a3afa6e61adc5442f32d099319b43e355bb092d3b550c73"
+  },
+  "597231": {
+   "before": "1b86ce0c3145317453f89fa1ff59a8109edecc189abf45bd53b1edad21bbee31",
+   "after": "15429047abbb07318fe734cf8153c2c79f5a910aafbeb9afe97bda870dc0ce1a"
+  },
+  "597270": {
+   "before": "649f1c8412acb02db61c126ed2dd154be5a9b0046b186447e0b19185e9d17a6b",
+   "after": "9beb72f8d4fcf6f76d261b3abc50f80c165fdbc7a06243d8e5dd77713b2a38f2"
+  },
+  "597271": {
+   "before": "220710c356fe285cf197d3ba11526cd0d8814a81de9ebbe6fcfcddd2ae9ed6bf",
+   "after": "255124f4839d8695ade3640663a92dd2bfd679063c7d9058dfec7e8967a74650"
+  },
+  "597272": {
+   "before": "ac7ad9022dda3975ca55fa88f605bdb0de1a8a836f056a9f545178ccc0cf2fc6",
+   "after": "e2fe99a05a3f720d87161249052fc7431f56f2750951ac53c8beaf072d099a7d"
+  },
+  "598376": {
+   "before": "3e77042b53988cb3561ab3faab1cc7b7b8e4025edab9c21f1577bde6ef426473",
+   "after": "78fe3eb39e5155ac1f484217dcbe0dc93d9d75de2294e1fdec88f36699583524"
+  }
+ },
+ "summaries": [
+  {
+   "page": "597057",
+   "title": "1.4: Characteristics of Covalent Bonds",
+   "old": "This page covers covalent bond characteristics, emphasizing bond length, polarity, and electronegativity. It explains how bond lengths vary with bond type and strength, decreasing with increased strength. Electronegativity measures an atom's electron attraction, classifying bonds as nonpolar, polar, or ionic based on differences in electronegativity (EN). The overall molecular polarity results from bond polarity and geometry, impacting properties like boiling points.",
+   "new": "How bond length changes from single to double to triple bonds, and how electronegativity differences make a bond nonpolar, polar or ionic. Lists the bonds treated as polar in this course."
+  },
+  {
+   "page": "597059",
+   "title": "1.6: Introduction to Organic Chemistry",
+   "old": "This page covers organic chemistry, emphasizing carbon compounds and their bonding properties, including hydrocarbons and functional groups like hydroxyl and carboxyl. It explains how these factors affect molecule reactivity and health. Additionally, it addresses the role of forensic chemists, who analyze materials and testify in court, requiring effective communication and a solid chemistry foundation.",
+   "new": "What organic chemistry is and why carbon forms so many compounds. Introduces alkanes, alkenes, alkynes, alcohols and carboxylic acids, then the full table of functional groups to recognize in drugs and biological molecules."
+  },
+  {
+   "page": "597063",
+   "title": "1.10: Practice Problems",
+   "old": "",
+   "new": "Ungraded practice problems for Chapter 1, with answers: Lewis structures and charges, shapes and polarity, intermolecular forces, functional groups and clinical questions. The graded homework for the chapter is in ADAPT."
+  },
+  {
+   "page": "597232",
+   "title": "1.11: Practice Games",
+   "old": "[div.showprint answer-key] ## Answers",
+   "new": "Free practice games for Chapter 1: Lewis Structure Studio, Organic Origins, Functional Group Flashcards, Sticky Molecules and Final Boss. Also three review games and quick check question sets from the chapter."
+  },
+  {
+   "page": "597067",
+   "title": "2.3: Branched-Chain Alkanes",
+   "old": "This page discusses the structure of alkanes, focusing on butane (C₄H₁₀) and its branched isomer isobutane, illustrating isomerism. It explains that lower alkanes like methane, ethane, and propane lack isomers due to simpler structures. The text also presents pentane and its isomers, isopentane and neopentane, emphasizing their unique properties despite having the same molecular formula. Straight-chain alkanes are noted, with butane referred to as n-butane, though the prefix is often omitted.",
+   "new": "How four or more carbons can form branched chains, giving isomers such as butane and 2-methylpropane. Tells skeletal isomers from positional isomers, and isomers from conformations of the same molecule."
+  },
+  {
+   "page": "597075",
+   "title": "2.11: Practice Problems",
+   "old": "",
+   "new": "Ungraded practice problems for Chapter 2, with answers: naming and drawing alkanes and haloalkanes, formulas and isomers, combustion and halogenation, clinical questions, and a cumulative review of Chapters 1 and 2."
+  },
+  {
+   "page": "597231",
+   "title": "2.12: Practice Games",
+   "old": "[div.showprint answer-key] ## Answers",
+   "new": "Free practice games for Chapter 2: Organic Origins, Functional Group Flashcards and Bond Voyage! Also the review games Carbon Cosmos! and Trail Mixture!, and quick check question sets from the chapter."
+  },
+  {
+   "page": "597081",
+   "title": "3.4: Chemical Properties of Alkenes",
+   "old": "This page discusses the significance of alkenes in addition reactions, highlighting how their double bonds facilitate the attachment of new atoms or groups. Key reactions include hydrogenation, halogenation, and hydration, leading to products like alkanes and alcohols while preserving the alkene's carbon skeleton. Mastering the equations for these reactions is crucial for a deeper understanding of alkene chemistry.",
+   "new": "Addition reactions of alkenes: hydrogenation, halogenation, hydrohalogenation and hydration, with Markovnikov's rule for the major product. Also covers elimination, the reverse of addition, and Zaitsev's rule."
+  },
+  {
+   "page": "597087",
+   "title": "3.10: Practice Problems",
+   "old": "",
+   "new": "Ungraded practice problems for Chapter 3, with answers: naming alkenes, alkynes and aromatic compounds, cis and trans isomers, addition and elimination reactions, clinical questions, and a cumulative review of Chapters 1 to 3."
+  },
+  {
+   "page": "597233",
+   "title": "3.11: Practice Games",
+   "old": "[div.showprint answer-key] ## Answers",
+   "new": "Free practice games for Chapter 3: Bond Voyage!, Organic Origins, Mirror Match and Final Boss. Also the review games Carbon Cosmos!, Trail Mixture! and Periodic Pursuit!, and quick check question sets from the chapter."
+  },
+  {
+   "page": "597090",
+   "title": "4.1: Organic Compounds with Functional Groups",
+   "old": "This page explores functional groups in organic chemistry, emphasizing their role in determining the reactivity and properties of organic compounds. It defines functional groups as specific atom arrangements that influence chemical behavior, and offers a systematic overview of organic compound families categorized by common functional groups, particularly those with oxygen and nitrogen. Additionally, a table is included that lists different families, their general formulas, and suffixes.",
+   "new": "How a functional group gives a family of organic compounds its typical properties. Introduces the four families of this chapter (alcohols, phenols, ethers and thiols), their name endings, and how to sort a molecule into the right family."
+  },
+  {
+   "page": "597091",
+   "title": "4.2: Alcohols: Nomenclature and Classification",
+   "old": "This page explains that alcohols are organic compounds identified by a hydroxyl (OH) group, classified as primary, secondary, or tertiary based on carbon attachment. They are named according to IUPAC rules, which modify the parent alkane name with the suffix -ol. It highlights the difference between common names and systematic IUPAC names, providing examples like methanol and ethanol. Understanding these principles is crucial for recognizing and naming alcohols in organic chemistry.",
+   "new": "How to name alcohols with IUPAC and common names, and how to classify them as primary, secondary or tertiary by counting the carbons on the OH carbon. Also the three kinds of constitutional isomers of alcohols."
+  },
+  {
+   "page": "597093",
+   "title": "4.4: Reactions that Form Alcohols",
+   "old": "This page discusses the preparation of alcohols from alkenes via hydration processes, particularly focusing on methanol and ethanol. Methanol can be produced from hydrogen gas and carbon monoxide, while ethanol is obtained from ethylene or sugar fermentation. Both methanol and ethanol pose health risks; methanol is highly toxic and can result in blindness or death, and ethanol can impair respiratory control and cognitive functions.",
+   "new": "How alcohols are made by adding water to alkenes (hydration), with Markovnikov's rule to predict the product. Also how methanol and ethanol are made, how the body oxidizes them, and why methanol is poisonous."
+  },
+  {
+   "page": "597094",
+   "title": "4.5: Reactions of Alcohols",
+   "old": "This page discusses the reactions of alcohols, primarily dehydration and oxidation. Dehydration leads to alkenes or ethers depending on conditions, while oxidation converts primary alcohols to aldehydes and secondary to ketones, with tertiary alcohols resistant to oxidation. These processes are crucial in biological metabolism. Understanding the functional groups of alcohols is essential for grasping their potential reactions.",
+   "new": "The reactions of alcohols: combustion, dehydration to alkenes with Zaitsev's rule, and oxidation. Primary alcohols give aldehydes and then carboxylic acids, secondary alcohols give ketones, and tertiary alcohols are not oxidized."
+  },
+  {
+   "page": "597098",
+   "title": "4.9: Organic Sulfur Compounds",
+   "old": "This page discusses the chemical properties of thiols and thioethers, noting the significance of disulfides in protein structure. It also highlights the role of paramedics, who undergo 2-4 years of training, including EMT experience, to provide emergency medical treatment. Their education covers anatomy, physiology, and chemistry, preparing them to handle traumatic injuries while working under medical directors in various employment settings.",
+   "new": "Thiols contain an SH group. Covers how to name thiols, their strong odors, their mild oxidation to disulfides, the disulfide bonds that help hold proteins in shape, and thioethers."
+  },
+  {
+   "page": "597099",
+   "title": "4.10: Acidity of Alcohols and Phenols",
+   "old": "Why alcohols are essentially neutral while phenols (and thiols) are weak acids, the pKa scale, and how NaOH distinguishes a phenol from an alcohol in the lab.",
+   "new": "Why alcohols are treated as neutral while phenols and thiols are weak acids. Ranks acid strength from alcohols up to carboxylic acids, and shows how sodium hydroxide (NaOH) tells a phenol from an alcohol."
+  },
+  {
+   "page": "597101",
+   "title": "4.12: Practice Problems",
+   "old": "",
+   "new": "Ungraded practice problems for Chapter 4, with answers: naming and classifying alcohols, phenols, ethers and thiols, their reactions, properties and isomers, clinical questions, and a cumulative review of Chapters 1 to 4."
+  },
+  {
+   "page": "597234",
+   "title": "4.13: Practice Games",
+   "old": "[div.showprint answer-key] ## Answers",
+   "new": "Free practice games for Chapter 4: Bond Voyage!, Organic Origins, Sticky Molecules and Final Boss. Also the review games Carbon Cosmos!, Trail Mixture! and Periodic Pursuit!, and quick check question sets from the chapter."
+  },
+  {
+   "page": "597102",
+   "title": "5.1: Aldehydes and Ketones: Structure and Names",
+   "old": "This page covers the structure, naming conventions, and properties of aldehydes and ketones, organic compounds with a carbonyl group (C=O). Aldehydes have one hydrogen atom bonded to the carbonyl carbon, while ketones have two carbon groups. It describes IUPAC naming rules, where aldehydes end in -al and ketones in -one, along with examples and classification methods, highlighting their importance in biological molecules.",
+   "new": "How to tell an aldehyde from a ketone by what is attached to the carbonyl group (C=O), and how to name both with common and IUPAC names. Aldehyde names end in -al and ketone names end in -one."
+  },
+  {
+   "page": "597104",
+   "title": "5.3: Adding Alcohols to Aldehydes and Ketones: Hemiacetals and Acetals",
+   "old": "Nucleophilic addition reaction mechanisms under base-promoted and acid-catalyzed conditions are described and applied to cyanohydrin, hydrates, hemiacetals, and acetals formation.",
+   "new": "How an alcohol adds to an aldehyde or ketone to form a hemiacetal, and how a second alcohol gives an acetal. Also how water and acid split an acetal (hydrolysis), and how cyclic hemiacetals preview the ring forms of sugars."
+  },
+  {
+   "page": "597105",
+   "title": "5.4: Reduction and Oxidation (Redox) Reactions",
+   "old": "The redox process is defined, and examples of organic redox reactions, including reduction of alkenes, carbonyl compounds, thiols, and oxidation of alcohols, aldehydes, and disulfide are described.",
+   "new": "How to spot oxidation and reduction in organic molecules. Covers adding hydrogen to alkenes, reducing aldehydes and ketones to alcohols, oxidizing alcohols, aldehydes and thiols, and the Tollens' and Benedict's tests."
+  },
+  {
+   "page": "597108",
+   "title": "5.7: Practice Problems",
+   "old": "",
+   "new": "Ungraded practice problems for Chapter 5, with answers: naming aldehydes and ketones, their reactions, hemiacetals and acetals, chirality, clinical questions, and a cumulative review of Chapters 1 to 5."
+  },
+  {
+   "page": "597235",
+   "title": "5.8: Practice Games",
+   "old": "[div.showprint answer-key] ## Answers",
+   "new": "Free practice games for Chapter 5: Mirror Match, Bond Voyage!, Organic Origins and Final Boss. Also the review games Carbon Cosmos!, Trail Mixture! and Periodic Pursuit!, and quick check question sets from the chapter."
+  },
+  {
+   "page": "597111",
+   "title": "6.3: Physical Properties of Carboxylic Acids",
+   "old": "This page discusses carboxylic acids, which are colorless liquids with strong odors, particularly those containing 5 to 10 carbon atoms. They have high boiling points due to hydrogen bonding and greater water solubility than alkanes and alcohols of similar molar mass. Acids with 1 to 4 carbon atoms are completely miscible with water, while solubility decreases with longer carbon chains. Their boiling points increase with molar mass, but melting points vary unpredictably.",
+   "new": "Why carboxylic acids have high boiling points (strong hydrogen bonding in pairs called dimers) and how water solubility falls as the carbon chain grows. Acids with about five carbons or fewer dissolve in water."
+  },
+  {
+   "page": "597113",
+   "title": "6.5: Esters: Structures and Names",
+   "old": "This page discusses esters, organic compounds with the formula RCOOR′ and a carbon-to-oxygen double bond. They are common in nature, imparting pleasant scents to fruits and flowers, and are utilized in perfumes and flavorings. Esters are named by placing the alkyl or aryl group name before the acid part while changing the -ic ending to -ate. Examples include methyl acetate and ethyl acetate. Knowledge of their structure and naming is crucial in organic chemistry.",
+   "new": "The general structure of an ester, RCOOR′, and how to name one in two words: the alkyl group from the alcohol first, then the acid part ending in -ate (ethyl acetate, ethyl ethanoate)."
+  },
+  {
+   "page": "597114",
+   "title": "6.6: Physical Properties of Esters",
+   "old": "This page discusses the characteristics of esters, highlighting their polar nature and inability to hydrogen bond with themselves, leading to lower boiling points than carboxylic acids. It notes their solubility in water, particularly for low molar mass esters, and their role as common solvents in applications like caffeine extraction and plasticizers. The page also mentions the variability in boiling points and aromas among different esters.",
+   "new": "Esters are polar but cannot hydrogen bond with each other, so they boil lower than carboxylic acids and alcohols of similar size. Small esters dissolve somewhat in water, and many smell like fruit."
+  },
+  {
+   "page": "597116",
+   "title": "6.8: Hydrolysis of Esters",
+   "old": "This page discusses the hydrolysis of esters, which involves replacing the alkoxy group with water. Acidic hydrolysis results in a carboxylic acid and alcohol, while basic hydrolysis (saponification) yields a carboxylate salt and alcohol, with the latter being irreversible. Key examples highlight the products formed, such as butyric acid and sodium acetate from different esters.",
+   "new": "Hydrolysis splits an ester with water. Acid gives a carboxylic acid and an alcohol in a reversible reaction; base (saponification) gives a carboxylate salt and an alcohol and goes to completion."
+  },
+  {
+   "page": "597117",
+   "title": "6.9: Esters of Phosphoric Acid",
+   "old": "This page discusses the importance of phosphate esters in biochemistry, noting their presence in all living cells where they serve as intermediates in energy transformation and as structural components of phospholipids and nucleic acids. It highlights ATP's role as a key molecule that releases energy through high-energy bonds for biological processes.",
+   "new": "Phosphoric acid forms esters with alcohols, just as carboxylic acids do. A preview of the C-O-P link you will meet in sugar phosphates, DNA and RNA, and phospholipids, with a first look at ATP."
+  },
+  {
+   "page": "597118",
+   "title": "6.10: Acid-Base Reactions",
+   "old": "Proton exchange reactions, i.e., acid-base reactions, factors that affect the strength of acids, direction of acid-base equilibrium based on the pKa of acids involved, and some simple organic acid-base elementary reaction steps are described. The ionization of amino acids and phosphate groups under physiological conditions is discussed.",
+   "new": "Ranks acid strength: carboxylic acids are stronger than phenols, which are stronger than alcohols. Gives the body pH rule: at pH 7.4 carboxylic acids are carboxylate ions and amines are ammonium ions."
+  },
+  {
+   "page": "597120",
+   "title": "6.12: Practice Problems",
+   "old": "",
+   "new": "Ungraded practice problems with answers for Chapter 6: multiple choice, short answer, naming, esterification and hydrolysis, clinical questions, Find the Error and a cumulative review. Also describes the graded ADAPT homework."
+  },
+  {
+   "page": "597236",
+   "title": "6.13: Practice Games",
+   "old": "[div.showprint answer-key] ## Answers",
+   "new": "Free practice games for Chapter 6: Bond Voyage!, Organic Origins, Proton Patrol and Final Boss, plus three story review games and quick checks. Each game lists the mode to use for this chapter."
+  },
+  {
+   "page": "597121",
+   "title": "7.1: Amines: Structures and Names",
+   "old": "This page discusses the classification of amines as primary, secondary, or tertiary based on the number of carbon groups bonded to nitrogen. Naming involves specifying the attached alkyl groups followed by the suffix -amine, with special rules for aryl amines like aniline. It also covers the naming of ammonium ions, which reflects the alkyl groups attached to nitrogen. Understanding amine structure and nomenclature is crucial in organic chemistry.",
+   "new": "Amines are classified as primary, secondary or tertiary by counting the carbon groups on the nitrogen. Covers common names, IUPAC names with the N- locant, aniline and ammonium ions."
+  },
+  {
+   "page": "597122",
+   "title": "7.2: Physical Properties of Amines",
+   "old": "This page explains that amines have higher boiling points than alkanes and ethers due to hydrogen bonding but lower than alcohols because of the electronegative nature of oxygen. Tertiary amines have boiling points similar to alkanes and ethers. Low molar mass amines are water-soluble due to their ability to hydrogen bond with water. Furthermore, amines possess unique odors, and some aromatic amines are toxic and carcinogenic.",
+   "new": "Primary and secondary amines hydrogen bond, so they boil higher than alkanes and ethers of similar size but lower than alcohols; tertiary amines boil about like ethers. Amines with up to about five or six carbons dissolve in water."
+  },
+  {
+   "page": "597128",
+   "title": "7.8: Heterocyclic Nitrogen Compounds",
+   "old": "This page covers heterocyclic amines, which are ring structures containing nitrogen, oxygen, or sulfur, differentiating them from purely carbon-based cyclic hydrocarbons. It highlights their significance in medicine and biochemistry, identifying notable examples like caffeine, nicotine, and cocaine, which are classified as alkaloids due to their basic properties.",
+   "new": "Heterocyclic amines have one or more nitrogen atoms in a ring. Covers six rings to recognize (pyridine, pyrimidine, purine, pyrrole, imidazole, indole), where each is found, and whether a ring nitrogen is basic."
+  },
+  {
+   "page": "597133",
+   "title": "7.13: Practice Problems",
+   "old": "",
+   "new": "Ungraded practice problems with answers for Chapter 7: multiple choice, short answer, naming, amines as bases, amides, clinical questions, Find the Error and a cumulative review. Also describes the graded ADAPT homework."
+  },
+  {
+   "page": "597237",
+   "title": "7.14: Practice Games",
+   "old": "[div.showprint answer-key] ## Answers",
+   "new": "Free practice games for Chapter 7: Bond Voyage!, Organic Origins, Proton Patrol, Sticky Molecules and Final Boss, plus three story review games and quick checks. Each game lists the mode to use for this chapter."
+  },
+  {
+   "page": "597135",
+   "title": "8.2: Classes of Monosaccharides",
+   "old": "This page discusses the classification of monosaccharides by carbon content and carbonyl groups, highlighting the presence of chiral carbons that create stereoisomers, including enantiomers. It mentions the Fischer projection as a common representation and explains how optically active substances can rotate plane-polarized light, distinguishing them as dextrorotatory or levorotatory. This classification system is essential for studying the structural properties of sugars.",
+   "new": "Monosaccharides are classified as aldoses or ketoses and by number of carbons (triose to hexose). Covers chiral carbons, enantiomers, Fischer projections, D and L sugars, and epimers."
+  },
+  {
+   "page": "597138",
+   "title": "8.5: Properties of Monosaccharides",
+   "old": "This page discusses monosaccharides such as glucose and fructose, highlighting their crystalline structure, high solubility in water, and the influence of functional groups on their chemical behavior. It describes how their aldehyde groups can be oxidized, which can be tested with mild oxidizing agents like Tollens’ and Benedict’s reagents. These tests are used to detect reducing sugars, such as glucose, in blood or urine, indicated by observable color changes.",
+   "new": "Monosaccharides are crystalline solids that dissolve well in water. They are reducing sugars (positive Benedict's test), can be oxidized to sugar acids and can be reduced to sugar alcohols such as sorbitol."
+  },
+  {
+   "page": "597139",
+   "title": "8.6: Disaccharides",
+   "old": "This page discusses the enzyme sucrase's role in hydrolyzing sucrose into glucose and fructose, forming invert sugar that enhances food sweetness and remains dissolved. It highlights disaccharides like maltose and lactose, which provide energy and have distinct structures. It also addresses health concerns linked to high sucrose intake in American diets, contributing to obesity and dental issues, and notes the conditions affecting sugar digestion, such as lactose intolerance and galactosemia.",
+   "new": "Maltose, lactose and sucrose: which two monosaccharides each contains, the glycosidic linkage that joins them, and why maltose and lactose are reducing sugars but sucrose is not. Also covers lactose intolerance and tooth decay."
+  },
+  {
+   "page": "597142",
+   "title": "8.9: Practice Problems",
+   "old": "",
+   "new": "Ungraded practice problems with answers for Chapter 8: multiple choice, short answer, rings and anomers, reactions, a board-style case, Find the Error and a cumulative review. Also describes the graded ADAPT homework."
+  },
+  {
+   "page": "597238",
+   "title": "8.10: Practice Games",
+   "old": "[div.showprint answer-key] ## Answers",
+   "new": "Free practice games for Chapter 8: Sweet Structures, Mirror Match, Sticky Molecules and Final Boss, plus three story review games and quick checks. Each game lists the mode to use for this chapter."
+  },
+  {
+   "page": "597145",
+   "title": "9.2: Fats and Oils",
+   "old": "This page discusses triglycerides, comprising three fatty acids and glycerol, differing in melting points and sources: saturated fats are animal-based and unsaturated oils are plant-based. It highlights the health concerns over saturated and trans fats from margarine and hydrogenated oils. Consumers are encouraged to use polyunsaturated oils and reduce fat intake.",
+   "new": "Fats and oils are triglycerides: esters of glycerol and three fatty acids. Covers why fats are solid and oils are liquid, and the reactions of hydrolysis, saponification (soap), hydrogenation and oxidation (rancidity)."
+  },
+  {
+   "page": "597146",
+   "title": "9.3: Glycerophospholipids",
+   "old": "Glycerophospholipids are defined, and classification, structural features, and their role in snake poisoning and infant respiratory distress syndrome are described that allow them to organize into lipid bilayers in the watery environment of cells.",
+   "new": "Glycerophospholipids have glycerol, two fatty acids and a phosphate joined to a small molecule such as choline. Their polar head and two nonpolar tails let them form the lipid bilayer of cell membranes."
+  },
+  {
+   "page": "597148",
+   "title": "9.5: Membranes and Membrane Lipids",
+   "old": "This page discusses the structure and function of cell membranes, emphasizing their lipid and protein composition. Membrane lipids, primarily phospholipids and sphingolipids, create a bilayer that provides fluidity and facilitates various cellular functions. Integral and peripheral proteins allow the transport of ions and molecules, while lipid diversity aids in cell recognition and communication.",
+   "new": "Cell membranes are a bilayer of amphipathic lipids, with polar heads facing water and nonpolar tails inside, plus cholesterol and proteins. Covers diffusion, facilitated transport, active transport and osmosis."
+  },
+  {
+   "page": "597151",
+   "title": "9.8: Practice Problems",
+   "old": "",
+   "new": "Ungraded practice problems with answers for Chapter 9: multiple choice, short answer, fatty acids, triacylglycerols, membranes, a board-style case, Find the Error and a cumulative review. Also describes the graded ADAPT homework."
+  },
+  {
+   "page": "597239",
+   "title": "9.9: Practice Games",
+   "old": "[div.showprint answer-key] ## Answers",
+   "new": "Free practice games for Chapter 9: Lipid Lab, Sticky Molecules, Final Boss and the CHEM 3B Daily 5, plus three story review games and quick checks. Each game lists the mode to use for this chapter."
+  },
+  {
+   "page": "597155",
+   "title": "10.2: Acid-Base Properties of Amino Acids",
+   "old": "This page discusses the dual functionality of amino acids as acids and bases, influenced by pH levels. It defines the isoelectric point (pI) where amino acids exist as zwitterions. Fluctuations in pH affect the charge of amino acids by altering hydrogen ion presence. The properties of their functional groups, typical of carboxylic acids and amines, are essential in peptide synthesis and are applicable in chemical tests, such as the ninhydrin test for identifying amino acids.",
+   "new": "An amino acid can act as an acid or as a base. Covers the zwitterion, the isoelectric point (pI), and how to find the charge on an amino acid at a pH below, at or above its pI."
+  },
+  {
+   "page": "597156",
+   "title": "10.3: Reactions of Amino Acids",
+   "old": "This page discusses the dual functionality of amino acids as acids and bases due to their amino and carboxyl groups. At the isoelectric point (pI), amino acids predominantly exist as zwitterions. pI values differ among amino acids, with neutral ones ranging from 5.0 to 6.5, and basic or acidic ones having higher or lower pIs, respectively. The reactive functional groups of amino acids are essential for peptide and protein formation, which can be analyzed using techniques like the ninhydrin test.",
+   "new": "Three reactions of amino acids: acid-base reactions, joining by condensation to form a peptide bond, and oxidation of two cysteines to a disulfide bond. Also covers the ninhydrin test for amino acids."
+  },
+  {
+   "page": "597157",
+   "title": "10.4: Peptides",
+   "old": "This page explains that peptides are formed through peptide bonds between amino acids, releasing water in the process. The sequence of amino acids is critical for protein function, with even slight variations potentially causing diseases like sickle cell anemia. While \"peptide\" is a broader term, proteins or polypeptides typically include 50 or more amino acids, emphasizing the importance of the correct amino acid order for physiological activity.",
+   "new": "Amino acids join through peptide bonds, losing water, to form peptides written from the N-terminus to the C-terminus. Covers naming peptides, why the amino acid order matters, and the size ranges for peptides and proteins."
+  },
+  {
+   "page": "597161",
+   "title": "10.8: Tertiary Structure of Proteins",
+   "old": "The tertiary structure of proteins and interaction, including disulfide bonds, salt bridges, coordinate covalent bonds, hydrogen bonding, and hydrophobic interaction, are described as responsible for forming and maintaining the tertiary structure of proteins.",
+   "new": "Tertiary structure is the overall three-dimensional folding of one polypeptide chain. It is held by four R-group interactions: hydrophobic interactions, hydrogen bonds, salt bridges and disulfide bonds."
+  },
+  {
+   "page": "597165",
+   "title": "10.12: Practice Problems",
+   "old": "",
+   "new": "Ungraded practice problems with answers for Chapter 10: multiple choice, short answer, charge and pI, peptides, a board-style case, Find the Error and a cumulative review. Also describes the graded ADAPT homework."
+  },
+  {
+   "page": "597240",
+   "title": "10.13: Practice Games",
+   "old": "[div.showprint answer-key] ## Answers",
+   "new": "Free practice games for Chapter 10: Peptide Party, Mirror Match, Proton Patrol, Sticky Molecules and Final Boss, plus three story review games and quick checks. Each game lists the mode to use for this chapter."
+  },
+  {
+   "page": "597166",
+   "title": "11.1: Enzymes",
+   "old": "This page discusses enzymes as biological catalysts that accelerate chemical reactions at body temperature and physiological pH without undergoing changes. Highly specific to certain substrates, they play a key role in drug development like AIDS treatments targeting HIV enzymes. Enzymes are categorized into six groups based on their reactions, following a systematic naming system by the International Union of Biochemistry that includes a four-digit classification and an '-ase' suffix.",
+   "new": "Enzymes are biological catalysts that lower the activation energy of a reaction without being used up. Learn to read an enzyme name that ends in -ase and to sort enzymes into the six classes by the reaction they catalyze."
+  },
+  {
+   "page": "597173",
+   "title": "11.8: Chapter Guide - Enzymes and Vitamins",
+   "old": "Study guide for Chapter 11: objectives, key ideas, worked examples, clinical connections for nursing and dental hygiene, video lessons and Try It practice.",
+   "new": "Study guide for Chapter 11: learning objectives, the key ideas in short form, a concept map, key terms, worked examples, common mistakes, a Try It practice set and case questions from Rosa’s story."
+  },
+  {
+   "page": "597174",
+   "title": "11.9: Practice Problems",
+   "old": "",
+   "new": "Practice problems for Chapter 11 with answers: multiple choice, true or false, matching, short answer, more practice by topic, a board-style case set, Find the Error and a cumulative review of Chapters 1 to 11."
+  },
+  {
+   "page": "597241",
+   "title": "11.10: Practice Games",
+   "old": "[div.showprint answer-key] ## Answers",
+   "new": "Free study games for this chapter: Enzyme Engine, Final Boss and the CHEM 3B Daily 5, plus the review games Carbon Cosmos! and Trail Mixture! and two quick practice sets from the chapter."
+  },
+  {
+   "page": "597180",
+   "title": "12.7: Mutations and Genetic Diseases",
+   "old": "This page explores genetic mutations' impacts on genetic diseases, highlighting common types and their effects, including conditions like PKU and Tay-Sachs. It discusses recombinant DNA technology for creating DNA libraries, where different bacterial colonies contain various DNA fragments. Researchers can screen these for desired genes for replication in host organisms, facilitating the production of crucial proteins and enhancing agricultural traits.",
+   "new": "How a change in DNA changes a protein: point mutations, insertions and deletions, and silent, missense, nonsense and frameshift effects. Covers mutagens such as UV light and genetic diseases such as PKU and sickle cell disease."
+  },
+  {
+   "page": "597181",
+   "title": "12.8: Viruses",
+   "old": "This page discusses viruses as microscopic entities classified into DNA or RNA types, detailing RNA virus replication and retroviruses' reverse transcription. It highlights treatments for HIV, such as AZT and Raltegravir, and the challenge of drug resistance, promoting combination therapies. Additionally, it mentions the role of genetics counselors in aiding families with genetic disorders, which requires a master's degree.",
+   "new": "A virus is nucleic acid in a protein coat that can copy itself only inside a host cell. Compares DNA viruses, RNA viruses and retroviruses such as HIV, and shows how drugs such as AZT and acyclovir stop viral DNA from being made."
+  },
+  {
+   "page": "597184",
+   "title": "12.10: Chapter Guide - Nucleic Acids and Protein Synthesis",
+   "old": "Study guide for Chapter 12: objectives, key ideas, worked examples, clinical connections for nursing and dental hygiene, video lessons and Try It practice.",
+   "new": "Study guide for Chapter 12: learning objectives, the key ideas in short form, a concept map, key terms, the genetic code table, worked examples, common mistakes, a Try It practice set and case questions from Rosa’s story."
+  },
+  {
+   "page": "597185",
+   "title": "12.11: Practice Problems",
+   "old": "",
+   "new": "Practice problems for Chapter 12 with answers: multiple choice, true or false, matching, short answer, more practice by topic, a board-style case set, Find the Error and a cumulative review of Chapters 1 to 12."
+  },
+  {
+   "page": "597242",
+   "title": "12.12: Practice Games",
+   "old": "[div.showprint answer-key] ## Answers",
+   "new": "Free study games for this chapter: Helix Hustle, Peptide Party, Sticky Molecules and Final Boss, plus three review games (Carbon Cosmos!, Trail Mixture! and Periodic Pursuit!) and two quick practice sets."
+  },
+  {
+   "page": "597189",
+   "title": "13.2: ATP: The Universal Energy Currency",
+   "old": "This page explains that adenosine triphosphate (ATP) is an essential energy-rich compound in living organisms, composed of adenine, ribose, and three phosphate groups. Hydrolysis of ATP releases around 7.4 kcal/mol of energy, powering biological processes like carbohydrate synthesis and muscle contractions. ATP acts as the primary energy currency of cells, though other high-energy compounds also play a role in metabolism.",
+   "new": "ATP is the energy currency of the cell: its hydrolysis to ADP releases 7.3 kcal/mol. Ranks ATP, ADP and AMP by energy and shows how cells couple ATP hydrolysis to reactions that need energy."
+  },
+  {
+   "page": "597191",
+   "title": "13.3: Digestion (Stage I of Catabolism)",
+   "old": "This page outlines the digestion process of carbohydrates, proteins, and lipids, referred to as catabolism, occurring in three stages. It describes how these macromolecules are broken down into monomers: carbohydrates to sugars, proteins to amino acids, and fats to fatty acids and glycerol.",
+   "new": "Digestion is Stage 1 of catabolism: hydrolysis breaks food into small molecules. Follows carbohydrates from salivary amylase in the mouth to maltase, sucrase and lactase in the small intestine, with a preview of proteins and fats."
+  },
+  {
+   "page": "597192",
+   "title": "13.4: Stage II of Carbohydrate Catabolism",
+   "old": "This page explains glycolysis, a metabolic pathway converting glucose to pyruvate, yielding ATP and NADH. It has two phases: an ATP-consuming phase and an ATP-yielding phase, influenced by oxygen availability. The page also covers diabetes, distinguishing between Type 1 (autoimmune destruction of insulin cells) and Type 2 (insulin resistance), both needing blood sugar monitoring.",
+   "new": "Glycolysis turns glucose into two pyruvate with a net gain of 2 ATP and 2 NADH. Explains what happens to pyruvate with oxygen (acetyl CoA) and without it (lactate, or ethanol in yeast), and why oxygen raises the yield to 30 to 32 ATP."
+  },
+  {
+   "page": "597197",
+   "title": "13.8: Gluconeogenesis: Glucose Synthesis from Noncarbohydrates",
+   "old": "Making glucose from lactate, glycerol and amino acids: the three bypass enzymes, the energy cost, reciprocal regulation and the Cori cycle.",
+   "new": "How the liver makes glucose from lactate, glycerol and amino acids. Covers the four enzymes that bypass the three irreversible steps of glycolysis, the cost of 6 ATP equivalents per glucose, how it is controlled, and the Cori cycle."
+  },
+  {
+   "page": "597198",
+   "title": "13.10: Chapter Guide - Carbohydrate Metabolism",
+   "old": "Study guide for Chapter 13: objectives, key ideas, worked examples, clinical connections for nursing and dental hygiene, video lessons and Try It practice.",
+   "new": "Study guide for Chapter 13: learning objectives, the key ideas in short form, a concept map, key terms, worked examples, common mistakes, a Try It practice set and case questions from Rosa’s story."
+  },
+  {
+   "page": "597199",
+   "title": "13.11: Practice Problems",
+   "old": "",
+   "new": "Practice problems for Chapter 13 with answers: multiple choice, true or false, matching, short answer, more practice by topic, a board-style case set, Find the Error and a cumulative review of Chapters 1 to 13."
+  },
+  {
+   "page": "597243",
+   "title": "13.12: Practice Games",
+   "old": "[div.showprint answer-key] ## Answers",
+   "new": "Free study games for this chapter: Metabolic Marathon, Final Boss and the CHEM 3B Daily 5, plus three review games (Carbon Cosmos!, Trail Mixture! and Periodic Pursuit!) and two quick practice sets."
+  },
+  {
+   "page": "597200",
+   "title": "14.1: Overview of Stage II of Catabolism",
+   "old": "This page discusses the significance of Acetyl-CoA in metabolism as an intermediary from the breakdown of carbohydrates, fats, and proteins. It highlights glycolysis as the primary pathway producing Acetyl-CoA aerobically, and explains how fats through beta-oxidation also contribute to its production. Additionally, it mentions the role of Thiolase in cleaving Acetyl-CoA to form Acyl-CoA, enabling entry into the TCA and ETC pathways for energy production.",
+   "new": "Acetyl CoA is the common product that carbohydrates, fats and proteins are broken down to. Shows how pyruvate enters the mitochondrion and becomes acetyl CoA, releasing CO₂ and making NADH, and follows the six carbons of glucose."
+  },
+  {
+   "page": "597201",
+   "title": "14.2: Stage III of Catabolism",
+   "old": "This page explains the citric acid cycle (Krebs cycle) and the electron transport chain (ETC) within cellular respiration. The citric acid cycle oxidizes acetyl-CoA to produce ATP, NADH, and FADH₂, recycling oxaloacetate. The ETC reoxidizes NADH and FADH₂, creating a proton gradient necessary for ATP synthesis via ATP synthase. Each NADH can yield approximately 2.5–3 ATP, while FADH₂ yields 1.5–2 ATP, highlighting the efficient energy production in mitochondria from organic molecules.",
+   "new": "Overview of Stage 3: the citric acid cycle loads NADH and FADH₂, and the electron transport chain uses them to make ATP by oxidative phosphorylation. Course values: 2.5 ATP per NADH, 1.5 per FADH₂ and 10 per acetyl CoA."
+  },
+  {
+   "page": "597203",
+   "title": "14.4: Oxidative Phosphorylation",
+   "old": "Forth stage of food catabolism, i.e., i) electron transport chain through complexes I through IV, higher energy molecules involved in the process, including flavin mononucleotide, coenzyme Q, iron-sulfur clusters, and their redox chemistry, and ii) ATP synthesis mechanism in complex V, along with accounting for ATP yield, body heating by brown fat, and reactive oxygen species produced in the process are described.",
+   "new": "How electrons from NADH and FADH₂ pass through complexes I to IV to oxygen while H⁺ is pumped out, and how ATP synthase uses the H⁺ flow to make ATP. Also covers cyanide and carbon monoxide, uncouplers and heat from brown fat."
+  },
+  {
+   "page": "597205",
+   "title": "14.6: Chapter Guide - Metabolism and Energy Production",
+   "old": "Study guide for Chapter 14: objectives, key ideas, worked examples, clinical connections for nursing and dental hygiene, video lessons and Try It practice.",
+   "new": "Study guide for Chapter 14: learning objectives, the key ideas in short form, a concept map, key terms, worked examples, common mistakes, a Try It practice set and case questions from Rosa’s story."
+  },
+  {
+   "page": "597206",
+   "title": "14.7: Practice Problems",
+   "old": "",
+   "new": "Practice problems for Chapter 14 with answers: multiple choice, true or false, matching, short answer, more practice by topic, a board-style case set, Find the Error and a cumulative review of Chapters 1 to 14."
+  },
+  {
+   "page": "597244",
+   "title": "14.8: Practice Games",
+   "old": "[div.showprint answer-key] ## Answers",
+   "new": "Free study games for this chapter: Metabolic Marathon, Final Boss and the CHEM 3B Daily 5, plus three review games (Carbon Cosmos!, Trail Mixture! and Periodic Pursuit!) and two quick practice sets."
+  },
+  {
+   "page": "597211",
+   "title": "15.1: Digestion of Lipids and Lipoprotein Transport",
+   "old": "This page reviews the five lipoprotein classes critical for lipid transport in the bloodstream: chylomicrons, VLDLs, IDLs, LDLs, and HDLs. It explains their compositions, functions, and the distinction between \"good\" HDL and \"bad\" LDL cholesterol. The page underscores the importance of managing cholesterol levels and recommends omega-3 fatty acids for better LDL and HDL balance.",
+   "new": "How dietary fat is digested: bile salts emulsify it, pancreatic lipase hydrolyzes it, and chylomicrons carry it to the blood. Compares the five classes of lipoproteins, including HDL and LDL, often called good and bad cholesterol."
+  },
+  {
+   "page": "597207",
+   "title": "15.3: Fatty Acid Activation and Transport",
+   "old": "This page details fatty acid oxidation in the mitochondria, where fatty acids are converted into carbon dioxide, water, and energy through a series of reactions starting with the activation to fatty acyl-CoA and followed by β-oxidation. This process yields acetyl-CoA, which can either enter the citric acid cycle or be transformed into ketone bodies.",
+   "new": "Before a fatty acid can be oxidized, it is activated by joining it to coenzyme A, at a cost of 2 ATP. The carnitine shuttle then carries it into the mitochondrial matrix, where β-oxidation takes place."
+  },
+  {
+   "page": "597209",
+   "title": "15.4: Oxidation of Fatty Acids",
+   "old": "Stage two of fat's catabolism, including beta-oxidation of fatty acids, ATP yield per fatty acid, ketogenesis causing ketosis or ketoacidosis, and catabolism of glycerol, are described.",
+   "new": "β-Oxidation removes two carbons at a time from a fatty acid as acetyl CoA, in four repeated reactions. Learn to count the repetitions, the acetyl CoA and the ATP (106 for palmitate), and how glycerol enters glycolysis."
+  },
+  {
+   "page": "597213",
+   "title": "15.5: Ketone Bodies and Ketoacidosis",
+   "old": "This page explains the structure and function of ketone bodies—acetoacetate, β-hydroxybutyrate, and acetone—produced in the liver from acetyl-CoA during fatty acid oxidation. During prolonged starvation or diabetes, increased fatty acid oxidation leads to elevated ketone levels and ketosis. This condition can cause acidosis, reducing blood pH and impairing hemoglobin function, resulting in health complications like lethargy and dehydration, which may necessitate urgent medical care.",
+   "new": "When acetyl CoA builds up during fasting or uncontrolled diabetes, the liver makes the ketone bodies acetoacetate, β-hydroxybutyrate and acetone. Explains ketosis versus ketoacidosis, including diabetic ketoacidosis (DKA)."
+  },
+  {
+   "page": "597214",
+   "title": "15.6: Biosynthesis of Fatty Acids",
+   "old": "This page discusses the synthesis and breakdown of fatty acids, focusing on lipogenesis in the cytoplasm and endoplasmic reticulum. It explains the construction of fatty acids from acetyl-CoA, highlighting acetyl-CoA carboxylase as a critical regulatory enzyme. Additionally, the page covers elongation and desaturation processes in the endoplasmic reticulum, noting that certain essential fatty acids must be acquired from the diet due to human enzymatic limitations.",
+   "new": "Lipogenesis builds fatty acids two carbons at a time in the cytosol from acetyl CoA, using malonyl CoA and NADPH. Compares it with β-oxidation and shows how insulin turns it on and glucagon and epinephrine turn it off."
+  },
+  {
+   "page": "597215",
+   "title": "15.7: Digestion of Proteins",
+   "old": "This page explains protein digestion, starting in the stomach with gastric juice that contains HCl and pepsin, hydrolyzing about 10% of peptide bonds. HCl denatures proteins, and pepsin activates specific peptide linkages. The process continues in the small intestine with pancreatic enzymes activated by enteropeptidase, further breaking down peptides, while aminopeptidases finalize the digestion, releasing free amino acids for absorption into the bloodstream for protein synthesis.",
+   "new": "Protein digestion starts in the stomach, where HCl unfolds proteins and pepsin begins hydrolysis, and ends in the small intestine with trypsin, chymotrypsin and the peptidases. Also covers the amino acid pool and nitrogen balance."
+  },
+  {
+   "page": "597208",
+   "title": "15.8: Removing the Nitrogen: Transamination and Oxidative Deamination",
+   "old": "This page discusses the metabolism of excess amino acids in the liver, highlighting processes like transamination and oxidative deamination. The amino group's final acceptor is α-ketoglutarate, producing glutamate, which is further processed to release ammonium ions. Amino acids are categorized as glucogenic or ketogenic based on their metabolic pathways. Exercise physiologists utilize these metabolic principles to create exercise plans aimed at disease prevention.",
+   "new": "The first step in breaking down an amino acid is removing its nitrogen. Transamination moves the amino group to α-ketoglutarate to make glutamate, and oxidative deamination releases it as ammonium ion. Explains the ALT and AST lab tests."
+  },
+  {
+   "page": "597210",
+   "title": "15.10: Fates of the Amino Acid Carbon Skeletons",
+   "old": "Stage two of catabolism of proteins, i.e., catabolism of amino acids, including transamination, oxidative amination, and urea cycle that takes care of the N and processing of the carbon skeleton of the amino acid to intermediates that enter into citric acid cycle for energy production are described.",
+   "new": "Once the nitrogen is removed, the carbon skeleton of each amino acid becomes pyruvate, acetyl CoA or a citric acid cycle intermediate. Sorts amino acids as glucogenic or ketogenic and shows where the pathways for all three fuels meet."
+  },
+  {
+   "page": "597218",
+   "title": "15.12: Chapter Guide - Metabolism of Lipids and Proteins",
+   "old": "Study guide for Chapter 15: objectives, key ideas, worked examples, clinical connections for nursing and dental hygiene, video lessons and Try It practice.",
+   "new": "Study guide for Chapter 15: learning objectives, the key ideas in short form, a concept map, key terms, worked examples, common mistakes, a Try It practice set and case questions from Rosa’s story."
+  },
+  {
+   "page": "597219",
+   "title": "15.13: Practice Problems",
+   "old": "",
+   "new": "Practice problems for Chapter 15 with answers: multiple choice, true or false, matching, short answer, more practice by topic, a board-style case set, Find the Error and a cumulative review of Chapters 1 to 15."
+  },
+  {
+   "page": "597245",
+   "title": "15.14: Practice Games",
+   "old": "[div.showprint answer-key] ## Answers",
+   "new": "Free study games for this chapter: Metabolic Marathon, Final Boss and the CHEM 3B Daily 5, plus the review games Carbon Cosmos! and Trail Mixture! and two quick practice sets from the chapter."
+  }
+ ]
+}
