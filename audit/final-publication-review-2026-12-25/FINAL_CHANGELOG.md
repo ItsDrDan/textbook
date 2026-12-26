@@ -439,3 +439,11 @@ The author reviewed 311 changes and approved all of them. Old and new text side 
 ## Scripts that can undo a fix
 
 Do not run these before their own data is updated: `tools/glossary_terms.py`, `tools/glossary_es.py`, `tools/bank_sec_tags_2026-11-13.json` and `tools/answerkey.js` (line 51). `answerkey.js` also doubles answers if it is run on a live page.
+
+## December 26, 2026: version 1.5 and the full-book PDF
+
+- Version 1.5 is on the title page, the About page and the accessibility report (`tools/release_2026-12-26a.json`).
+- The first version 1.5 compile left out 35 pictures on 8 pages. The cause was batch GU, which removed `role="group"` from side-by-side figures on December 25. The LibreTexts PDF maker needs it.
+- Batch 7 put the mark back on 18 figures on 10 pages, set the four sugars in 8.5 two by two in print, and added a note to the accessibility report (`tools/release_2026-12-26b.json`).
+- The second compile is the public full PDF: 1,652 pages, 2,604 figures, all with descriptions, no picture missing.
+- The 17 chapter PDFs were cut from it and every page matches the full book. They are in `work/chapter-pdfs-v1.5/` on this Mac only, waiting for approval. The files in `pdf/` are still version 1.3.
