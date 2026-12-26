@@ -12,7 +12,8 @@
   },
   "488232": {
    "before": "f2eb70acf47232f818f216133bdb8c0168329cfcc500c454fb326d01dcb23a04",
-   "after": "e4cb51ce109f7833cdf8a826ccbec8fdf0a6d816c5df7f734b58cf8122bdbab8"
+   "after": "e4cb51ce109f7833cdf8a826ccbec8fdf0a6d816c5df7f734b58cf8122bdbab8",
+   "live": "7d748c850e76435a754ab5c65948046a204b089229de9dabc2712303268b100c"
   },
   "597052": {
    "before": "037f2d6e03a3821fcc7b74bb88e6fd07f64e2c5e337a601a4a584f159cad9280",
@@ -40,7 +41,8 @@
   },
   "597061": {
    "before": "2a8b0cbf62a5ada9fe1b2bb2a6ade6b2735e727a2e2d2729bb737d0cd2dc3262",
-   "after": "35d44c4ed08552449b9fbdeedc4a0dce0cfbdb2ee4180cbc0fc93860a6be6809"
+   "after": "35d44c4ed08552449b9fbdeedc4a0dce0cfbdb2ee4180cbc0fc93860a6be6809",
+   "live": "7c14320d8f4ccf32a6eb49779f3329ed84e7be382a1a36886a2a3c95ec0bad27"
   },
   "597063": {
    "before": "a24eec62609105ff6484d14b456a16ef3a7a4ba8f7db8c7470111c393a6d54a5",
@@ -72,7 +74,8 @@
   },
   "597074": {
    "before": "3629f82f1045e4517124ed20b92e8d683e3fc22c29969d78f2dcd77bf790c493",
-   "after": "47c9225b212aae3a741b7790078104d5ad26f9ad1d54577470bcfd80a158d5aa"
+   "after": "47c9225b212aae3a741b7790078104d5ad26f9ad1d54577470bcfd80a158d5aa",
+   "live": "d5b4ef5057f952bd441c3cc1b8c74605d6f8bea8f2871ee01de4fcbae41a6ae5"
   },
   "597079": {
    "before": "9e1c4e211c7efcba12ccfd7131687c272886255e2106cec12714b5feff355d5f",
@@ -240,7 +243,8 @@
   },
   "597150": {
    "before": "f002913f11ec268d5e186236af2db7a4c6acc1a8dc912c0e5cf900de3003272e",
-   "after": "e1bf6608e4adf05538bdbd94579c629a94f593f1ab6c7c75b0b6da89fc764cea"
+   "after": "e1bf6608e4adf05538bdbd94579c629a94f593f1ab6c7c75b0b6da89fc764cea",
+   "live": "a256cb297b0694e5d9662b51813251d3d16868c3031856579da7d27f80b180ab"
   },
   "597151": {
    "before": "6afc36aa69b32e21ff27f98f52b177a7ebd38e35fc347d8d49de0b1fcd8ae98c",
@@ -268,7 +272,8 @@
   },
   "597164": {
    "before": "25b1b8a3a1fcaccb3a6ed7d086ab134356a07876d10ddd8f6128a651f266c37e",
-   "after": "80ab57751e11ecdc0873f2e50b8f2b1e6f5e24535007fc6c4bc46b26a90d66dd"
+   "after": "80ab57751e11ecdc0873f2e50b8f2b1e6f5e24535007fc6c4bc46b26a90d66dd",
+   "live": "c3284c5a99f13fe42c51bc91798d154bebb8bb2a522ae6818d74970b0361f943"
   },
   "597165": {
    "before": "1b58cabc0358e4335df429fdf3d50a6304e0a5188a44160da5a4495ecff9356c",
@@ -304,7 +309,8 @@
   },
   "597174": {
    "before": "0578bdd14ffba55a98bfc42a7efa39dee60fe1099d359906747eeaabb77b07b6",
-   "after": "1f271a649bd9a556b2ffc857acba70d55b432206329ec25d086313a64478b834"
+   "after": "1f271a649bd9a556b2ffc857acba70d55b432206329ec25d086313a64478b834",
+   "live": "579d63b9694a186908e051f70be383421fa2b6a60b918e67332080153a574035"
   },
   "597181": {
    "before": "00098e3cec424bfe0df2f32158af30e49817695993b9d1a08e32afc389556a42",
@@ -316,7 +322,8 @@
   },
   "597184": {
    "before": "f9333ae4cb4df7184ab7234ef4a68536c9bc9e6876d9dbd57b381ac69c619780",
-   "after": "88c09fcb1d9683db81ca5bc1325b7e18da93739170c169df793ab89fe08f7eb9"
+   "after": "88c09fcb1d9683db81ca5bc1325b7e18da93739170c169df793ab89fe08f7eb9",
+   "live": "0fc99861846ab693fa6371db8c7ddfa23fe0c50ae73a66545275bc0929837368"
   },
   "597185": {
    "before": "9f0c6d0a3e29241e1fdb2873604f5c9a118aba3168b00b0c0b620581d772bdd4",
@@ -586,5 +593,7 @@
    "remove_from": null,
    "add_to": "597180"
   }
- ]
+ ],
+ "published": "2026-12-25",
+ "note": "\"live\" = LibreTexts stored the same text with its own markup (named accents, or section nesting)."
 }

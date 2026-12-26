@@ -30,6 +30,18 @@ The author reviewed three draft batches item by item and approved all of them (s
 
 `pages/live/` was first brought up to date with the public site (31 stale copies), in commit fece02b.
 
+## Batch GW (published December 25, 2026, "Publish batch 4")
+
+The author reviewed 311 changes and approved all of them. Old and new text side by side: `drafts/REVIEW-BATCH-4.html`. Fingerprints: `tools/release_2026-12-25g.json`.
+
+| Part | What changed |
+|---|---|
+| Page text | 123 pages: 240 smaller findings, 17 new practice problems, the award sentence. Every page was read back. 116 match exactly. On 7 pages LibreTexts stored the same text with its own markup |
+| Heading test | 8 Chapter 1 pages. LibreTexts keeps the heading code, and the look does not change. 4 pages (1, 1.3, 1.6, 1.9) are not published yet |
+| Glossary | 12 new entries, section numbers and other names. 18 key term tags moved or added |
+| Question bank | 88 questions in 11 files, all answered right on the live site, and 2 print practice links |
+| Widget | `js/fbx.js` (lettered rings are described by ring order) and `anim.html` (main area and heading) |
+
 ## By chapter
 
 ### Front matter (5 fixes)
@@ -415,7 +427,7 @@ The author reviewed three draft batches item by item and approved all of them (s
 2. Replace the page summaries.
 3. Copy the changed questions to ADAPT and Final Boss. Copy the `js/fbx.js` changes to the inline copies in the carbohydrates, aminoacids, functionalgroups and organicreactions games.
 4. Rebuild the full PDF and the 17 chapter PDFs, and update the version number and page count.
-5. Record these 123 sections again (batches GU and GV): 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 2.8, 2.9, 3.1, 3.2, 3.3, 3.4, 3.5, 3.7, 3.8, 3.9, 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 4.7, 4.8, 4.9, 4.10, 5.1, 5.2, 5.3, 5.4, 5.5, 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7, 6.8, 6.9, 6.10, 7.1, 7.2, 7.3, 7.4, 7.5, 7.6, 7.7, 7.8, 7.9, 7.10, 7.11, 8.1, 8.2, 8.3, 8.5, 8.6, 8.7, 9.1, 9.2, 9.3, 9.4, 9.5, 9.6, 10.1, 10.2, 10.3, 10.4, 10.5, 10.6, 10.7, 10.8, 10.9, 10.10, 11.1, 11.2, 11.3, 11.4, 11.5, 11.6, 11.7, 12.1, 12.2, 12.3, 12.4, 12.5, 12.6, 12.7, 12.8, 12.9, 13.1, 13.2, 13.3, 13.4, 13.5, 13.6, 13.7, 13.8, 13.9, 14.1, 14.2, 14.3, 14.4, 14.5, 15.1, 15.2, 15.3, 15.4, 15.5, 15.6, 15.7, 15.8, 15.9, 15.10.
+5. Record these 125 sections again (batches GU, GV and GW): 3.6, 8.4, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8, 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 2.8, 2.9, 3.1, 3.2, 3.3, 3.4, 3.5, 3.7, 3.8, 3.9, 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 4.7, 4.8, 4.9, 4.10, 5.1, 5.2, 5.3, 5.4, 5.5, 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7, 6.8, 6.9, 6.10, 7.1, 7.2, 7.3, 7.4, 7.5, 7.6, 7.7, 7.8, 7.9, 7.10, 7.11, 8.1, 8.2, 8.3, 8.5, 8.6, 8.7, 9.1, 9.2, 9.3, 9.4, 9.5, 9.6, 10.1, 10.2, 10.3, 10.4, 10.5, 10.6, 10.7, 10.8, 10.9, 10.10, 11.1, 11.2, 11.3, 11.4, 11.5, 11.6, 11.7, 12.1, 12.2, 12.3, 12.4, 12.5, 12.6, 12.7, 12.8, 12.9, 13.1, 13.2, 13.3, 13.4, 13.5, 13.6, 13.7, 13.8, 13.9, 14.1, 14.2, 14.3, 14.4, 14.5, 15.1, 15.2, 15.3, 15.4, 15.5, 15.6, 15.7, 15.8, 15.9, 15.10.
 
 ## Scripts that can undo a fix
 

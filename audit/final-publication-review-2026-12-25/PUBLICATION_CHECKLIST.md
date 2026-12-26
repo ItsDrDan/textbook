@@ -37,6 +37,9 @@
 - [x] Figures 7.5.1 and 7.6.1 redrawn (batch GV)
 - [x] 85 page summaries replaced (batch GV)
 - [x] Accessibility statement and report corrected (batch GV)
+- [x] Award sentence, picture license and recording license added (batch GW)
+- [ ] **You:** read the two thiamine abstracts cited in Problem 13.52
+- [ ] **You:** decide on the last 4 pages of the Chapter 1 heading test, and listen to one page with a screen reader
 
 ## Needs another person
 
@@ -49,6 +52,6 @@
 
 - [x] Sync page copies in the repository
 - [ ] Update ADAPT, Final Boss and the four inline widget copies
-- [ ] Record 123 sections again
+- [ ] Record 125 sections again
 - [ ] Rebuild the full PDF and chapter PDFs
 - [ ] Open the 20 links a machine could not confirm (filter `SOURCE_VERIFICATION.csv` by "open by hand")

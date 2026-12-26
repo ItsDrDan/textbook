@@ -1,0 +1,22 @@
+{
+ "release": "2026-12-25h",
+ "what": "Chapter 1 heading test: the four pages with only the heading change (left out of batch GW)",
+ "pages": {
+  "597039": {
+   "before": "7059b2ab9198ec5139bfc593b245a6606f5161798c288bce3ef7a0c2e65ec535",
+   "after": "be535cf889db2d70ce66187802711d8ddd9a21ec4a8a48c3c9b732bac60f7986"
+  },
+  "597056": {
+   "before": "62726d52d9c1805f19e5e393b2c85b04b14f3e55ef0c13c492cd7579538790ea",
+   "after": "70a461579967c7d560f841de558d4fe05beaa72fa720d09cc0de69c5344ba039"
+  },
+  "597059": {
+   "before": "db1267142caa5284167f69881b389296113aecb1e91dc7bdad5f64159b5ec44c",
+   "after": "84788fe65d125952f317598946da73d84b29dfda8d48c753d8b2132a1f60e920"
+  },
+  "597062": {
+   "before": "e7f2059ab3e0e4f40ba01ea3e45fe9555b587ebbe74eee4aff858e16f1d1da4f",
+   "after": "62327642513671e46bcd2f8c18fcf5f4811aa12b8b25cc5ebe7241b9c1fbdbb1"
+  }
+ }
+}
