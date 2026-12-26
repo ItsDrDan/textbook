@@ -1,0 +1,51 @@
+{
+ "release": "2026-12-25i",
+ "what": "Batch GY: 11 wording points found while updating the recordings (draft batch 5), 13 changes on 11 pages, six recordings",
+ "pages": {
+  "597072": {
+   "before": "3171fe3d2c15ae5dd6269b943dee36179b5ecda42b9a5eb6c618ff6dde28c962",
+   "after": "a8b47f8332c208536d2358b9069546a9a383c4131b072f2a517ce881ec6610a7"
+  },
+  "597083": {
+   "before": "a87abf2fb039363f1e3893f704f2cdfa8125f97a5dad2765adf1a2d340164fca",
+   "after": "d9990d0dd0c3b74d5748043ba4b6af17ff95df9f77f104bc3e603c3a0a9e4659"
+  },
+  "597097": {
+   "before": "1c663dc099f4cdc8d27b47cefab2a538404aff611e1d1c563afb56d622926a91",
+   "after": "511401a29533851c223a63c8e06ff0ba1aa8d4473f6a81f7722a9cc6011ca15d"
+  },
+  "597099": {
+   "before": "986aa7bda303fe449d6f8f52bd840ac74258dae740f706384cb441c8e78d898a",
+   "after": "fffe5ade8ea49f147954dcaef6d1876966a6992f4c162706aaecaaa7632038c7"
+  },
+  "597112": {
+   "before": "51fa9fcd557542cbcbbdbd7d0c252ec5101f4dbcfa633d8790e769b3ea365c4b",
+   "after": "ec8a1fc611c360c325a0e1586245f486ba9abb178c178655ea22074833623f04"
+  },
+  "597145": {
+   "before": "de5300fafab51be4ea659321412b6137c2712238ac6460612612c851297c5695",
+   "after": "860f22c44ff90c91831a0ebe8a32523465a5bc6874feaeced884e34032390fcd"
+  },
+  "597159": {
+   "before": "21d62c1a5067d9a22a6c9ffae0559064544719861bcd60b33b7a3759429b8a4b",
+   "after": "91e7c6bc5023ef2c7debc5400a691af0ecc8d1fdf58b42a911f9619a0c5872c9"
+  },
+  "597168": {
+   "before": "7933dfd8fceb89d005e76095dd29f441e3471869c54f67206b143c5b384bdc23",
+   "after": "b08f8281357e83382bb293226326eaa16ae1a50d778b2054d90901e4cac474aa"
+  },
+  "597182": {
+   "before": "7eb9c21469a70e09f1694996ce8f718b5fb6446548f183c77c4e75c2bfa8c63a",
+   "after": "b3404a5952dc9cd07634c1fd1a12ed1ce6ad31ce7e10e64ff3336631082ef94e"
+  },
+  "597196": {
+   "before": "47547bd399cb5338a26129290afb53cb7e4cd6dcfe8d92884c9337f86c53dc80",
+   "after": "8d45f49b99e9878fa52a0dcf1b1c0131a8317c0600ed934f74ae63471cb38d5f"
+  },
+  "597216": {
+   "before": "16483d440ba2b1b6196449a4403986fe0be2e7c575931899770fee315dd77a30",
+   "after": "062524174ca833768ae176626a93225eeecd3d4fa4f2e189e9befc9664ad07e0"
+  }
+ },
+ "published": "2026-12-25"
+}
