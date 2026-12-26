@@ -174,3 +174,13 @@ When the answer choices are drawn structures, the A–D grid is shuffled for eac
 - **Save order:** the editor first calls POST `/api/questions/set-question-updated-at-session` with `loaded_question_updated_at` (seconds, from `updated_at`), then PATCHes the question. `assignment_id` was 0 this time, as the editor itself sends from an assignment page.
 - **Speed limit:** saves one at a time (about 4 seconds each) were fine. Reading 6 questions at a time brought up "Too Many Requests" and signed the tab out. Read one at a time, or no more than 4.
 - **Exports:** 35 QTI zips and the CSV updated to match. The files keep their own question list (1,235 items; the newer bank questions fb-3B-2324 to 2376 are not in ADAPT or in these files). `tools/adapt_sync_exports.py` stops when the question lists differ, so the changed questions were swapped in one by one. All 1,235 exported questions were then checked against the bank: no mismatches. In the Chapter 3 files, the answer pictures of 0659 and 0719 use the same A to D order as the live course.
+
+## Update of 2026-12-26 (later): 61 newer questions created live
+
+- **Live course now holds 1,170 questions:** Ch1 114, Ch2 83, Ch3 91, Ch4 70, Ch5 98, Ch6 73, Ch7 65, Ch8 89, Ch9 75, Ch10 84, Ch11 82, Ch12 61, Ch13 61, Ch14 56, Ch15 68. Random-draw sizes per student are unchanged.
+- **Added:** fb-3B-2316 to 2376 (ADAPT 366934 to 366994, in the same order), each in the chapter of its `sec` tag. Public, CC BY 4.0, author Daniel Kwasniewski, bank hint in Show Hint. 2316 to 2323 have a drawn structure with alt text. The list is `adapt_added_2026-12-26.json`.
+- fb-3B-2316 was created first and checked on its page. Then the rest, one at a time (about 4 seconds each).
+- **Read back:** all 61 match the bank (question, choices, key, feedback, hint, pictures), no duplicate titles, and the other 1,109 did not change.
+- The picture address holds a 7-day expiry, but ADAPT writes a fresh one each time a question is opened. A picture from November 4 still loads.
+- **Exports:** `CHEM3B_ChNN_dec26_QTI.zip` (12 chapters) and 61 new rows in the CSV, built by `tools/adapt_dec26.py`. Same choice order as the live course.
+- The "Graded Homework in ADAPT" box on 12 chapter pages gives the bank size, so it changes with every addition (edits in `tools/release_2026-12-26c.json`).

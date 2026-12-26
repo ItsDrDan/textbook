@@ -1,0 +1,2259 @@
+[
+{
+"id": "fb-3B-2316",
+"ch": 2,
+"img": "fb-3B-2316_s.png",
+"qti": {
+"prompt": "<p>What is the IUPAC name of the compound drawn?</p>\n<p style=\"text-align:center\"><img alt=\"Skeletal structure, C&#8327;H&#8321;&#8326;: a zigzag chain of 6 carbon atoms; counting from the left, a methyl group (CH&#8323;) on the third carbon.\" src=\"{IMG}\" style=\"max-width:100%\" /></p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2316_0",
+"value": "<p>4-methylhexane</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2316_1",
+"value": "<p>2-ethylpentane</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2316_2",
+"value": "<p>3-methylhexane</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2316_3",
+"value": "<p>3-methylheptane</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2316_2": "<p>Correct! The longest chain has six carbons (hexane). Numbering from the end nearer the branch puts the CH3 on carbon 3: <b>3-methylhexane</b>.</p>\n",
+"incorrect": "<p>Not quite. Hint: Trace the longest chain, then number from the end nearer the branch.</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>Trace the longest chain, then number from the end nearer the branch.</p>"
+},
+{
+"id": "fb-3B-2317",
+"ch": 2,
+"img": "fb-3B-2317_s.png",
+"qti": {
+"prompt": "<p>What is the IUPAC name of the compound drawn?</p>\n<p style=\"text-align:center\"><img alt=\"Skeletal structure, C&#8327;H&#8321;&#8326;: a zigzag chain of 5 carbon atoms; counting from the left, a methyl group (CH&#8323;) on the second carbon and another on the third carbon.\" src=\"{IMG}\" style=\"max-width:100%\" /></p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2317_0",
+"value": "<p>2-ethyl-3-methylbutane</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2317_1",
+"value": "<p>2,3-dimethylpentane</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2317_2",
+"value": "<p>2,3-methylpentane</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2317_3",
+"value": "<p>3,4-dimethylpentane</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2317_1": "<p>Correct! The longest chain has five carbons, with a CH3 on carbon 2 and on carbon 3: <b>2,3-dimethylpentane</b>.</p>\n",
+"incorrect": "<p>Not quite. Hint: Number from the end that gives the first branch the lower number.</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>Number from the end that gives the first branch the lower number.</p>"
+},
+{
+"id": "fb-3B-2318",
+"ch": 2,
+"img": "fb-3B-2318_s.png",
+"qti": {
+"prompt": "<p>What is the IUPAC name of the compound drawn?</p>\n<p style=\"text-align:center\"><img alt=\"Skeletal structure, C&#8329;H&#8322;&#8320;: a zigzag chain of 6 carbon atoms; counting from the left, a methyl group (CH&#8323;) on the second carbon and a two-carbon branch on the fourth carbon.\" src=\"{IMG}\" style=\"max-width:100%\" /></p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2318_0",
+"value": "<p>4-ethyl-2-methylhexane</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2318_1",
+"value": "<p>2-methyl-4-ethylhexane</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2318_2",
+"value": "<p>4-ethyl-2-methylheptane</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2318_3",
+"value": "<p>3-ethyl-5-methylhexane</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2318_0": "<p>Correct! The longest chain has six carbons. Numbering from the end nearer the CH3 gives 2 and 4, and ethyl comes before methyl in the alphabet: <b>4-ethyl-2-methylhexane</b>.</p>\n",
+"incorrect": "<p>Not quite. Hint: Find the lower set of numbers. Then list the groups in alphabetical order.</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>Find the lower set of numbers. Then list the groups in alphabetical order.</p>"
+},
+{
+"id": "fb-3B-2319",
+"ch": 2,
+"img": "fb-3B-2319_s.png",
+"qti": {
+"prompt": "<p>What is the IUPAC name of the compound drawn?</p>\n<p style=\"text-align:center\"><img alt=\"Skeletal structure, C&#8325;H&#8321;&#8321;Br: a zigzag chain of 4 carbon atoms; counting from the left, a Br atom on the second carbon and a methyl group (CH&#8323;) on the third carbon.\" src=\"{IMG}\" style=\"max-width:100%\" /></p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2319_0",
+"value": "<p>3-bromo-2-methylbutane</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2319_1",
+"value": "<p>2-bromo-3-methylpentane</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2319_2",
+"value": "<p>2-bromo-3-methylbutane</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2319_3",
+"value": "<p>2-methyl-3-bromobutane</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2319_2": "<p>Correct! The four-carbon chain carries Br and CH3 on carbons 2 and 3 from either end. When there is a tie, the group that comes first in the alphabet gets the lower number: <b>2-bromo-3-methylbutane</b>.</p>\n",
+"incorrect": "<p>Not quite. Hint: Both directions give the numbers 2 and 3. What breaks the tie?</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>Both directions give the numbers 2 and 3. What breaks the tie?</p>"
+},
+{
+"id": "fb-3B-2320",
+"ch": 2,
+"img": "fb-3B-2320_s.png",
+"qti": {
+"prompt": "<p>What is the IUPAC name of the compound drawn?</p>\n<p style=\"text-align:center\"><img alt=\"Skeletal structure, C&#8327;H&#8321;&#8323;Br: a six-membered ring of carbon atoms with single bonds only; a Br atom on the top carbon; going clockwise, a methyl group (CH&#8323;) two carbons away.\" src=\"{IMG}\" style=\"max-width:100%\" /></p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2320_0",
+"value": "<p>1-bromo-3-methylcyclohexane</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2320_1",
+"value": "<p>3-bromo-1-methylcyclohexane</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2320_2",
+"value": "<p>1-bromo-5-methylcyclohexane</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2320_3",
+"value": "<p>1-bromo-3-methylcyclopentane</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2320_0": "<p>Correct! The ring has six carbons. Bromo comes before methyl in the alphabet, so it is on C1. Going the shorter way around puts the CH3 on C3: <b>1-bromo-3-methylcyclohexane</b>.</p>\n",
+"incorrect": "<p>Not quite. Hint: On a ring with two different groups, the group that is first in the alphabet gets carbon 1.</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>On a ring with two different groups, the group that is first in the alphabet gets carbon 1.</p>"
+},
+{
+"id": "fb-3B-2321",
+"ch": 2,
+"img": "fb-3B-2321_s.png",
+"qti": {
+"prompt": "<p>What is the IUPAC name of the compound drawn?</p>\n<p style=\"text-align:center\"><img alt=\"Skeletal structure, C&#8328;H&#8321;&#8326;: a five-membered ring of carbon atoms with single bonds only; a two-carbon branch on the top carbon; a methyl group (CH&#8323;) on the next carbon clockwise.\" src=\"{IMG}\" style=\"max-width:100%\" /></p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2321_0",
+"value": "<p>1-ethyl-2-methylcyclohexane</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2321_1",
+"value": "<p>1-ethyl-5-methylcyclopentane</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2321_2",
+"value": "<p>2-ethyl-1-methylcyclopentane</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2321_3",
+"value": "<p>1-ethyl-2-methylcyclopentane</p>\n",
+"correctResponse": true
+}
+],
+"feedback": {
+"ifb3B2321_3": "<p>Correct! The ring has five carbons. Ethyl comes before methyl, so ethyl is on C1 and the CH3 is on C2: <b>1-ethyl-2-methylcyclopentane</b>.</p>\n",
+"incorrect": "<p>Not quite. Hint: Which group comes first in the alphabet, ethyl or methyl?</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>Which group comes first in the alphabet, ethyl or methyl?</p>"
+},
+{
+"id": "fb-3B-2322",
+"ch": 2,
+"img": "fb-3B-2322_s.png",
+"qti": {
+"prompt": "<p>What is the IUPAC name of the compound drawn?</p>\n<p style=\"text-align:center\"><img alt=\"Skeletal structure, C&#8328;H&#8321;&#8325;Cl: a six-membered ring of carbon atoms with single bonds only; a Cl atom on the top carbon; a two-carbon branch on the bottom carbon, directly across the ring.\" src=\"{IMG}\" style=\"max-width:100%\" /></p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2322_0",
+"value": "<p>1-chloro-4-ethylcyclohexane</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2322_1",
+"value": "<p>4-chloro-1-ethylcyclohexane</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2322_2",
+"value": "<p>1-chloro-4-ethylbenzene</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2322_3",
+"value": "<p>1-chloro-3-ethylcyclohexane</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2322_0": "<p>Correct! The groups are on opposite corners of a six-carbon ring (1 and 4). Chloro comes before ethyl, so Cl is on C1: <b>1-chloro-4-ethylcyclohexane</b>.</p>\n",
+"incorrect": "<p>Not quite. Hint: The two groups are straight across the ring from each other. Which one gets number 1?</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>The two groups are straight across the ring from each other. Which one gets number 1?</p>"
+},
+{
+"id": "fb-3B-2323",
+"ch": 2,
+"img": "fb-3B-2323_s.png",
+"qti": {
+"prompt": "<p>What is the IUPAC name of the compound drawn?</p>\n<p style=\"text-align:center\"><img alt=\"Skeletal structure, C&#8329;H&#8321;&#8328;: a six-membered ring of carbon atoms with single bonds only; methyl groups (CH&#8323;) on the top carbon, on the next carbon clockwise, and on the bottom carbon.\" src=\"{IMG}\" style=\"max-width:100%\" /></p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2323_0",
+"value": "<p>1,2,4-trimethylcyclohexane</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2323_1",
+"value": "<p>1,3,4-trimethylcyclohexane</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2323_2",
+"value": "<p>1,2,5-trimethylcyclohexane</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2323_3",
+"value": "<p>1,2,4-methylcyclohexane</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2323_0": "<p>Correct! Three CH3 groups on a six-carbon ring. The lowest possible set of numbers is 1,2,4: <b>1,2,4-trimethylcyclohexane</b>.</p>\n",
+"incorrect": "<p>Not quite. Hint: Try each CH3 carbon as C1, in both directions. Which set of numbers is lowest?</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>Try each CH3 carbon as C1, in both directions. Which set of numbers is lowest?</p>"
+},
+{
+"id": "fb-3B-2324",
+"ch": 3,
+"img": null,
+"qti": {
+"prompt": "<p>Benzene melts at 5.5 &#176;C, toluene at &#8722;95 &#176;C and naphthalene at 80 &#176;C. Which of them are liquids at 25 &#176;C? (All three boil above 79 &#176;C.)</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2324_0",
+"value": "<p>benzene and toluene only</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2324_1",
+"value": "<p>naphthalene only</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2324_2",
+"value": "<p>all three</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2324_3",
+"value": "<p>toluene only</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2324_0": "<p>Correct! At 25 &#176;C, <b>benzene and toluene</b> are above their melting points, so they have melted. Naphthalene does not melt until 80 &#176;C, so it is a solid.</p>\n",
+"incorrect": "<p>Not quite. Hint: A liquid is above its melting point and below its boiling point.</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>A liquid is above its melting point and below its boiling point.</p>"
+},
+{
+"id": "fb-3B-2325",
+"ch": 4,
+"img": null,
+"qti": {
+"prompt": "<p>Which list ranks these compounds from lowest to highest melting point? Their molar masses are 44 to 46 g/mol.</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2325_0",
+"value": "<p>propane, dimethyl ether, ethanol</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2325_1",
+"value": "<p>propane, ethanol, dimethyl ether</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2325_2",
+"value": "<p>dimethyl ether, propane, ethanol</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2325_3",
+"value": "<p>ethanol, dimethyl ether, propane</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2325_0": "<p>Correct! Propane has only dispersion forces (&#8722;188 &#176;C), dimethyl ether adds dipole&#8211;dipole forces (&#8722;141 &#176;C), and ethanol can hydrogen bond (&#8722;114 &#176;C). The order is <b>propane, dimethyl ether, ethanol</b>.</p>\n",
+"incorrect": "<p>Not quite. Hint: Stronger attractions between molecules give a higher melting point. What is the strongest force in each compound?</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>Stronger attractions between molecules give a higher melting point. What is the strongest force in each compound?</p>"
+},
+{
+"id": "fb-3B-2326",
+"ch": 4,
+"img": null,
+"qti": {
+"prompt": "<p>Phenol, C<sub>6</sub>H<sub>5</sub>OH, melts at 41 &#176;C. 1-Hexanol, CH<sub>3</sub>(CH<sub>2</sub>)<sub>5</sub>OH, melts at about &#8722;45 &#176;C. What is the best explanation?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2326_0",
+"value": "<p>The flat rings of phenol pack more closely in a solid.</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2326_1",
+"value": "<p>Phenol has more carbons than 1-hexanol.</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2326_2",
+"value": "<p>Phenol is held together by ionic bonds.</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2326_3",
+"value": "<p>1-Hexanol cannot form hydrogen bonds.</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2326_0": "<p>Correct! Both have six carbons and one OH, so size and hydrogen bonding are similar. The difference is shape: <b>the flat, rigid rings of phenol pack more closely</b> in a solid than flexible chains do.</p>\n",
+"incorrect": "<p>Not quite. Hint: Compare the number of carbons and the number of OH groups first. What is left that differs?</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>Compare the number of carbons and the number of OH groups first. What is left that differs?</p>"
+},
+{
+"id": "fb-3B-2327",
+"ch": 3,
+"img": null,
+"qti": {
+"prompt": "<p>Which reagents convert benzene into benzenesulfonic acid?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2327_0",
+"value": "<p>HNO<sub>3</sub> and H<sub>2</sub>SO<sub>4</sub></p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2327_1",
+"value": "<p>Br<sub>2</sub> and FeBr<sub>3</sub></p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2327_2",
+"value": "<p>SO<sub>3</sub> and H<sub>2</sub>SO<sub>4</sub></p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2327_3",
+"value": "<p>H<sub>2</sub> and Pt</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2327_2": "<p>Correct! Sulfonation replaces a ring H with &#8211;SO<sub>3</sub>H. The reagent is <b>SO<sub>3</sub> in H<sub>2</sub>SO<sub>4</sub></b>.</p>\n",
+"incorrect": "<p>Not quite. Hint: The new group is &#8211;SO<sub>3</sub>H. Which reagent can supply it?</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>The new group is &#8211;SO<sub>3</sub>H. Which reagent can supply it?</p>"
+},
+{
+"id": "fb-3B-2328",
+"ch": 3,
+"img": null,
+"qti": {
+"prompt": "<p>Benzene reacts with SO<sub>3</sub> in H<sub>2</sub>SO<sub>4</sub>. What is the formula of the organic product?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2328_0",
+"value": "<p>C<sub>6</sub>H<sub>6</sub>SO<sub>3</sub>H</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2328_1",
+"value": "<p>C<sub>6</sub>H<sub>5</sub>NO<sub>2</sub></p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2328_2",
+"value": "<p>C<sub>6</sub>H<sub>5</sub>SO<sub>3</sub>H</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2328_3",
+"value": "<p>C<sub>6</sub>H<sub>5</sub>OH</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2328_2": "<p>Correct! One of the six ring H atoms is replaced by &#8211;SO<sub>3</sub>H, which leaves five on the ring: <b>C<sub>6</sub>H<sub>5</sub>SO<sub>3</sub>H</b>, benzenesulfonic acid.</p>\n",
+"incorrect": "<p>Not quite. Hint: One ring H is replaced. How many H atoms are left on the ring?</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>One ring H is replaced. How many H atoms are left on the ring?</p>"
+},
+{
+"id": "fb-3B-2329",
+"ch": 3,
+"img": null,
+"qti": {
+"prompt": "<p>Sulfonation of benzene is classified as a substitution and not as an addition. Which observation supports this?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2329_0",
+"value": "<p>The reaction releases H<sub>2</sub> gas.</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2329_1",
+"value": "<p>The product has two new groups, one on each carbon of a former double bond.</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2329_2",
+"value": "<p>The product still has the benzene ring; one ring H has been replaced.</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2329_3",
+"value": "<p>The ring opens to form a six-carbon chain.</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2329_2": "<p>Correct! In a substitution, one group takes the place of an H and <b>the aromatic ring stays intact</b>. An addition would use up a double bond and break up the ring of shared electrons.</p>\n",
+"incorrect": "<p>Not quite. Hint: What happens to the stable ring of shared electrons?</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>What happens to the stable ring of shared electrons?</p>"
+},
+{
+"id": "fb-3B-2330",
+"ch": 3,
+"img": null,
+"qti": {
+"prompt": "<p>Benzo[<i>a</i>]pyrene in tobacco smoke is a polycyclic aromatic hydrocarbon (PAH). What feature do all PAHs share?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2330_0",
+"value": "<p>several rings joined by oxygen atoms</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2330_1",
+"value": "<p>one benzene ring with a long carbon chain</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2330_2",
+"value": "<p>an &#8211;OH group bonded to a benzene ring</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2330_3",
+"value": "<p>two or more benzene rings that share sides</p>\n",
+"correctResponse": true
+}
+],
+"feedback": {
+"ifb3B2330_3": "<p>Correct! PAHs have <b>two or more benzene rings fused together</b>, so that neighboring rings share a side. Naphthalene (two rings) is the simplest.</p>\n",
+"incorrect": "<p>Not quite. Hint: Poly- means many and -cyclic means rings.</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>Poly- means many and -cyclic means rings.</p>"
+},
+{
+"id": "fb-3B-2331",
+"ch": 3,
+"img": null,
+"qti": {
+"prompt": "<p>Which activity is most likely to produce cancer-causing PAHs such as benzo[<i>a</i>]pyrene?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2331_0",
+"value": "<p>fermenting sugar to make ethanol</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2331_1",
+"value": "<p>burning hydrogen gas in pure oxygen</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2331_2",
+"value": "<p>burning tobacco or wood with too little oxygen</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2331_3",
+"value": "<p>boiling vegetables in water</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2331_2": "<p>Correct! PAHs form when organic matter burns <b>incompletely</b>. Tobacco smoke and wood smoke are common sources.</p>\n",
+"incorrect": "<p>Not quite. Hint: PAHs form when organic matter does not burn completely.</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>PAHs form when organic matter does not burn completely.</p>"
+},
+{
+"id": "fb-3B-2332",
+"ch": 4,
+"img": null,
+"qti": {
+"prompt": "<p>Which list ranks these compounds from lowest to highest boiling point?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2332_0",
+"value": "<p>1-propanol, ethylene glycol, glycerol</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2332_1",
+"value": "<p>1-propanol, glycerol, ethylene glycol</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2332_2",
+"value": "<p>ethylene glycol, 1-propanol, glycerol</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2332_3",
+"value": "<p>glycerol, ethylene glycol, 1-propanol</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2332_0": "<p>Correct! They have one, two and three O&#8211;H groups, so hydrogen bonding gets stronger in the order <b>1-propanol (97 &#176;C), ethylene glycol (198 &#176;C), glycerol (290 &#176;C)</b>.</p>\n",
+"incorrect": "<p>Not quite. Hint: Count the O&#8211;H groups in each molecule.</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>Count the O&#8211;H groups in each molecule.</p>"
+},
+{
+"id": "fb-3B-2333",
+"ch": 4,
+"img": null,
+"qti": {
+"prompt": "<p>Why does ethylene glycol poisoning damage the kidneys?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2333_0",
+"value": "<p>It dissolves the fat in kidney cell membranes.</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2333_1",
+"value": "<p>It is reduced to ethanol, which is toxic in small amounts.</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2333_2",
+"value": "<p>The liver oxidizes it to oxalic acid, which forms calcium oxalate crystals.</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2333_3",
+"value": "<p>It is hydrolyzed to glycerol, which blocks the kidneys.</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2333_2": "<p>Correct! Ethylene glycol has two 1&#176; alcohol groups. Liver enzymes <b>oxidize them to oxalic acid</b>, and oxalate forms solid calcium oxalate in the kidneys.</p>\n",
+"incorrect": "<p>Not quite. Hint: The harm comes from a product that liver enzymes make. What happens to a 1&#176; alcohol in the liver?</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>The harm comes from a product that liver enzymes make. What happens to a 1&#176; alcohol in the liver?</p>"
+},
+{
+"id": "fb-3B-2334",
+"ch": 4,
+"img": null,
+"qti": {
+"prompt": "<p>A benzene ring has an OH on one carbon and an ethyl group on each of the two neighboring carbons. What is its name?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2334_0",
+"value": "<p>2,6-diethylcyclohexanol</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2334_1",
+"value": "<p>1,3-diethylphenol</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2334_2",
+"value": "<p>2,4-diethylphenol</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2334_3",
+"value": "<p>2,6-diethylphenol</p>\n",
+"correctResponse": true
+}
+],
+"feedback": {
+"ifb3B2334_3": "<p>Correct! Phenol is the parent, so the OH carbon is C1. The carbons on either side are C2 and C6: <b>2,6-diethylphenol</b>.</p>\n",
+"incorrect": "<p>Not quite. Hint: The OH carbon is C1. Which numbers do its two neighbors get?</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>The OH carbon is C1. Which numbers do its two neighbors get?</p>"
+},
+{
+"id": "fb-3B-2335",
+"ch": 4,
+"img": null,
+"qti": {
+"prompt": "<p>A benzene ring has OH on one carbon, Cl on C3 and CH<sub>3</sub> on C4. What is its correct IUPAC name?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2335_0",
+"value": "<p>3-chloro-4-methylphenol</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2335_1",
+"value": "<p>2-chloro-4-hydroxytoluene</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2335_2",
+"value": "<p>4-methyl-3-chlorophenol</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2335_3",
+"value": "<p>3-chloro-4-methyl-1-hydroxybenzene</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2335_0": "<p>Correct! The OH makes the parent phenol, with the OH carbon as C1. Chloro is listed before methyl: <b>3-chloro-4-methylphenol</b>.</p>\n",
+"incorrect": "<p>Not quite. Hint: When an OH is on the ring, what is the parent name? List the other groups alphabetically.</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>When an OH is on the ring, what is the parent name? List the other groups alphabetically.</p>"
+},
+{
+"id": "fb-3B-2336",
+"ch": 5,
+"img": null,
+"qti": {
+"prompt": "<p>A molecule contains an alcohol, a ketone and an amine. Which ending does its IUPAC name have?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2336_0",
+"value": "<p>-amine</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2336_1",
+"value": "<p>-al</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2336_2",
+"value": "<p>-one</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2336_3",
+"value": "<p>-ol</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2336_2": "<p>Correct! The order is ketone &gt; alcohol &gt; amine. The ketone gives the ending <b>-one</b>. The others become hydroxy- and amino-.</p>\n",
+"incorrect": "<p>Not quite. Hint: Only the highest-priority group gives the ending. Which of the three is the most oxidized?</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>Only the highest-priority group gives the ending. Which of the three is the most oxidized?</p>"
+},
+{
+"id": "fb-3B-2337",
+"ch": 5,
+"img": null,
+"qti": {
+"prompt": "<p>What is the IUPAC name of CH<sub>3</sub>CH(OH)CH<sub>2</sub>CHO?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2337_0",
+"value": "<p>3-hydroxy-2-butanone</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2337_1",
+"value": "<p>2-hydroxy-4-butanal</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2337_2",
+"value": "<p>4-oxo-2-butanol</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2337_3",
+"value": "<p>3-hydroxybutanal</p>\n",
+"correctResponse": true
+}
+],
+"feedback": {
+"ifb3B2337_3": "<p>Correct! An aldehyde outranks an alcohol. The CHO carbon is C1, so the OH is on C3: <b>3-hydroxybutanal</b>.</p>\n",
+"incorrect": "<p>Not quite. Hint: Which group has the higher priority, CHO or OH? That carbon is C1.</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>Which group has the higher priority, CHO or OH? That carbon is C1.</p>"
+},
+{
+"id": "fb-3B-2338",
+"ch": 5,
+"img": null,
+"qti": {
+"prompt": "<p>Rank these groups from highest to lowest priority when naming a compound: alcohol, carboxylic acid, amine, aldehyde.</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2338_0",
+"value": "<p>aldehyde, carboxylic acid, alcohol, amine</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2338_1",
+"value": "<p>carboxylic acid, aldehyde, alcohol, amine</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2338_2",
+"value": "<p>amine, alcohol, aldehyde, carboxylic acid</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2338_3",
+"value": "<p>carboxylic acid, alcohol, aldehyde, amine</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2338_1": "<p>Correct! The more oxidized carbon ranks higher: <b>carboxylic acid (3 C&#8211;O bonds) &gt; aldehyde (2) &gt; alcohol (1)</b>. The amine is below them.</p>\n",
+"incorrect": "<p>Not quite. Hint: In general, a carbon with more C&#8211;O bonds has higher priority.</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>In general, a carbon with more C&#8211;O bonds has higher priority.</p>"
+},
+{
+"id": "fb-3B-2339",
+"ch": 5,
+"img": null,
+"qti": {
+"prompt": "<p>What is the IUPAC name of CH<sub>3</sub>OCH<sub>2</sub>CH<sub>2</sub>CHO?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2339_0",
+"value": "<p>1-methoxypropanal</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2339_1",
+"value": "<p>4-oxobutanal</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2339_2",
+"value": "<p>3-methoxypropanal</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2339_3",
+"value": "<p>methyl propanoate</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2339_2": "<p>Correct! The parent is the three-carbon aldehyde, propanal. The &#8211;OCH<sub>3</sub> group is on C3: <b>3-methoxypropanal</b>.</p>\n",
+"incorrect": "<p>Not quite. Hint: The CHO carbon is C1. An &#8211;OCH<sub>3</sub> group is named methoxy-.</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>The CHO carbon is C1. An &#8211;OCH<sub>3</sub> group is named methoxy-.</p>"
+},
+{
+"id": "fb-3B-2340",
+"ch": 5,
+"img": null,
+"qti": {
+"prompt": "<p>What is the IUPAC name of CH<sub>3</sub>COCH<sub>2</sub>OCH<sub>2</sub>CH<sub>3</sub>?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2340_0",
+"value": "<p>1-ethoxypropanal</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2340_1",
+"value": "<p>1-ethoxy-2-propanone</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2340_2",
+"value": "<p>3-ethoxy-2-propanone</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2340_3",
+"value": "<p>ethyl propanoate</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2340_1": "<p>Correct! The parent ketone has three carbons, with C=O on C2 from either end. Number so that the ethoxy group has the lower number: <b>1-ethoxy-2-propanone</b>.</p>\n",
+"incorrect": "<p>Not quite. Hint: Name the ketone first. Which end gives the ethoxy group the lower number?</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>Name the ketone first. Which end gives the ethoxy group the lower number?</p>"
+},
+{
+"id": "fb-3B-2341",
+"ch": 6,
+"img": null,
+"qti": {
+"prompt": "<p>Which alcohol gives 3-methylbutanoic acid when it is oxidized with excess [O]?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2341_0",
+"value": "<p>1-butanol</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2341_1",
+"value": "<p>3-methyl-2-butanol</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2341_2",
+"value": "<p>3-methyl-1-butanol</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2341_3",
+"value": "<p>2-methyl-2-butanol</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2341_2": "<p>Correct! Only a 1&#176; alcohol can be oxidized to an acid. With the same carbon skeleton, that is <b>3-methyl-1-butanol</b>.</p>\n",
+"incorrect": "<p>Not quite. Hint: Keep every carbon and turn the COOH into CH<sub>2</sub>OH.</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>Keep every carbon and turn the COOH into CH<sub>2</sub>OH.</p>"
+},
+{
+"id": "fb-3B-2342",
+"ch": 6,
+"img": null,
+"qti": {
+"prompt": "<p>Butanal, 2-butanol and 1-butanol are each treated with excess [O]. Which ones form butanoic acid?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2342_0",
+"value": "<p>all three</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2342_1",
+"value": "<p>1-butanol and 2-butanol</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2342_2",
+"value": "<p>butanal and 1-butanol</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2342_3",
+"value": "<p>butanal only</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2342_2": "<p>Correct! <b>1-Butanol and butanal</b> are both on the ladder that leads to butanoic acid. 2-Butanol is a 2&#176; alcohol and stops at butanone.</p>\n",
+"incorrect": "<p>Not quite. Hint: Place each compound on the ladder: 1&#176; alcohol, aldehyde, carboxylic acid.</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>Place each compound on the ladder: 1&#176; alcohol, aldehyde, carboxylic acid.</p>"
+},
+{
+"id": "fb-3B-2343",
+"ch": 6,
+"img": null,
+"qti": {
+"prompt": "<p>In the liver, ethanol is oxidized in two steps. What is made first, and what is made second?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2343_0",
+"value": "<p>acetaldehyde, then acetic acid</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2343_1",
+"value": "<p>acetone, then acetic acid</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2343_2",
+"value": "<p>ethyl acetate, then acetic acid</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2343_3",
+"value": "<p>acetic acid, then acetaldehyde</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2343_0": "<p>Correct! Alcohol dehydrogenase makes <b>acetaldehyde</b>. Aldehyde dehydrogenase then makes <b>acetic acid</b>.</p>\n",
+"incorrect": "<p>Not quite. Hint: Follow the ladder: 1&#176; alcohol, aldehyde, carboxylic acid.</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>Follow the ladder: 1&#176; alcohol, aldehyde, carboxylic acid.</p>"
+},
+{
+"id": "fb-3B-2344",
+"ch": 6,
+"img": null,
+"qti": {
+"prompt": "<p>Methyl acetate, 1-butanol and propanoic acid each have a molar mass of 74 g/mol. Which list ranks them from lowest to highest boiling point?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2344_0",
+"value": "<p>propanoic acid, 1-butanol, methyl acetate</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2344_1",
+"value": "<p>methyl acetate, 1-butanol, propanoic acid</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2344_2",
+"value": "<p>methyl acetate, propanoic acid, 1-butanol</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2344_3",
+"value": "<p>1-butanol, methyl acetate, propanoic acid</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2344_1": "<p>Correct! The ester has no O&#8211;H and cannot hydrogen bond with itself (57 &#176;C). The alcohol can (118 &#176;C). The acid forms two hydrogen bonds with a partner (141 &#176;C). The order is <b>methyl acetate, 1-butanol, propanoic acid</b>.</p>\n",
+"incorrect": "<p>Not quite. Hint: Which of the three has no O&#8211;H group?</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>Which of the three has no O&#8211;H group?</p>"
+},
+{
+"id": "fb-3B-2345",
+"ch": 7,
+"img": null,
+"qti": {
+"prompt": "<p>These amides all have a molar mass of 73 g/mol. Which has the lowest boiling point?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2345_0",
+"value": "<p>N-methylethanamide, CH<sub>3</sub>CONHCH<sub>3</sub></p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2345_1",
+"value": "<p>N,N-dimethylmethanamide, HCON(CH<sub>3</sub>)<sub>2</sub></p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2345_2",
+"value": "<p>propanamide, CH<sub>3</sub>CH<sub>2</sub>CONH<sub>2</sub></p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2345_3",
+"value": "<p>N-ethylmethanamide, HCONHCH<sub>2</sub>CH<sub>3</sub></p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2345_1": "<p>Correct! A 3&#176; amide has no N&#8211;H, so its molecules cannot hydrogen bond with each other. That gives <b>N,N-dimethylmethanamide</b> the lowest boiling point.</p>\n",
+"incorrect": "<p>Not quite. Hint: Which one has no N&#8211;H bond?</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>Which one has no N&#8211;H bond?</p>"
+},
+{
+"id": "fb-3B-2346",
+"ch": 7,
+"img": null,
+"qti": {
+"prompt": "<p>Ethanamide is a solid at room temperature, but propylamine is a liquid. Both have a molar mass of 59 g/mol. Why?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2346_0",
+"value": "<p>Ethanamide is an ionic compound.</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2346_1",
+"value": "<p>Ethanamide has more carbons.</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2346_2",
+"value": "<p>Propylamine cannot form hydrogen bonds.</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2346_3",
+"value": "<p>The C=O of ethanamide makes its hydrogen bonding stronger.</p>\n",
+"correctResponse": true
+}
+],
+"feedback": {
+"ifb3B2346_3": "<p>Correct! <b>The C=O pulls electrons from the N&#8211;H bonds, which makes them more polar, and its O accepts hydrogen bonds.</b> The attractions between ethanamide molecules are therefore much stronger.</p>\n",
+"incorrect": "<p>Not quite. Hint: Compare the groups next to the nitrogen in each molecule.</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>Compare the groups next to the nitrogen in each molecule.</p>"
+},
+{
+"id": "fb-3B-2347",
+"ch": 7,
+"img": null,
+"qti": {
+"prompt": "<p>Plant material that contains an alkaloid is stirred with dilute HCl. Why does the alkaloid move into the water?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2347_0",
+"value": "<p>The amine accepts H<sup>+</sup> and becomes an ionic, water-soluble salt.</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2347_1",
+"value": "<p>The amine loses H<sup>+</sup> and becomes a negative ion.</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2347_2",
+"value": "<p>The acid hydrolyzes the alkaloid into small amino acids.</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2347_3",
+"value": "<p>The acid oxidizes the amine to an alcohol.</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2347_0": "<p>Correct! An alkaloid is an amine, and amines are bases. <b>It accepts H<sup>+</sup> and becomes an ammonium salt</b>, which is ionic and dissolves in water.</p>\n",
+"incorrect": "<p>Not quite. Hint: An amine is a base. What does a base do with H<sup>+</sup>?</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>An amine is a base. What does a base do with H<sup>+</sup>?</p>"
+},
+{
+"id": "fb-3B-2348",
+"ch": 7,
+"img": null,
+"qti": {
+"prompt": "<p>An alkaloid has been extracted into water as its hydrochloride salt. Which reagent frees the neutral amine?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2348_0",
+"value": "<p>H<sub>2</sub> with Pt</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2348_1",
+"value": "<p>NaCl</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2348_2",
+"value": "<p>HCl</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2348_3",
+"value": "<p>NaOH</p>\n",
+"correctResponse": true
+}
+],
+"feedback": {
+"ifb3B2348_3": "<p>Correct! A base takes the H<sup>+</sup> back: R<sub>3</sub>NH<sup>+</sup> + OH<sup>&#8722;</sup> &#8594; R<sub>3</sub>N + H<sub>2</sub>O. <b>NaOH</b> supplies the OH<sup>&#8722;</sup>.</p>\n",
+"incorrect": "<p>Not quite. Hint: You need to remove an H<sup>+</sup> from the nitrogen.</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>You need to remove an H<sup>+</sup> from the nitrogen.</p>"
+},
+{
+"id": "fb-3B-2349",
+"ch": 7,
+"img": null,
+"qti": {
+"prompt": "<p>Which pair of monomers forms a polyester?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2349_0",
+"value": "<p>two different alkenes</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2349_1",
+"value": "<p>a dicarboxylic acid and a diamine</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2349_2",
+"value": "<p>a dicarboxylic acid and a diol</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2349_3",
+"value": "<p>two different diols</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2349_2": "<p>Correct! An ester link forms from a &#8211;COOH and an &#8211;OH. To build a chain, each monomer needs two of its group: <b>a diacid and a diol</b>.</p>\n",
+"incorrect": "<p>Not quite. Hint: An ester forms from an acid and an alcohol. Each monomer needs two reactive ends.</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>An ester forms from an acid and an alcohol. Each monomer needs two reactive ends.</p>"
+},
+{
+"id": "fb-3B-2350",
+"ch": 7,
+"img": null,
+"qti": {
+"prompt": "<p>A polymer has the repeating unit &#8211;C(=O)&#8211;(CH<sub>2</sub>)<sub>4</sub>&#8211;C(=O)&#8211;NH&#8211;(CH<sub>2</sub>)<sub>6</sub>&#8211;NH&#8211;. What type of polymer is it?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2350_0",
+"value": "<p>a polyamide</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2350_1",
+"value": "<p>an addition polymer</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2350_2",
+"value": "<p>a polysaccharide</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2350_3",
+"value": "<p>a polyester</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2350_0": "<p>Correct! Each C=O is bonded to an N, so the links are amides: <b>a polyamide</b>. This one is nylon-6,6.</p>\n",
+"incorrect": "<p>Not quite. Hint: Look at the atom bonded to each C=O.</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>Look at the atom bonded to each C=O.</p>"
+},
+{
+"id": "fb-3B-2351",
+"ch": 7,
+"img": null,
+"qti": {
+"prompt": "<p>Polyethylene terephthalate (PET) has the repeating unit &#8211;C(=O)&#8211;C<sub>6</sub>H<sub>4</sub>&#8211;C(=O)&#8211;O&#8211;CH<sub>2</sub>CH<sub>2</sub>&#8211;O&#8211;. Which monomers form when it is completely hydrolyzed?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2351_0",
+"value": "<p>HOCH<sub>2</sub>&#8211;C<sub>6</sub>H<sub>4</sub>&#8211;CH<sub>2</sub>OH and HOCH<sub>2</sub>CH<sub>2</sub>OH</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2351_1",
+"value": "<p>HOOC&#8211;C<sub>6</sub>H<sub>4</sub>&#8211;COOH and HOCH<sub>2</sub>CH<sub>2</sub>OH</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2351_2",
+"value": "<p>C<sub>6</sub>H<sub>6</sub> and HOOC&#8211;CH<sub>2</sub>CH<sub>2</sub>&#8211;COOH</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2351_3",
+"value": "<p>HOOC&#8211;C<sub>6</sub>H<sub>4</sub>&#8211;COOH and H<sub>2</sub>NCH<sub>2</sub>CH<sub>2</sub>NH<sub>2</sub></p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2351_1": "<p>Correct! Hydrolysis breaks each ester into an acid and an alcohol: <b>HOOC&#8211;C<sub>6</sub>H<sub>4</sub>&#8211;COOH and HOCH<sub>2</sub>CH<sub>2</sub>OH</b>.</p>\n",
+"incorrect": "<p>Not quite. Hint: Cut each C(=O)&#8211;O bond. Put &#8211;OH on the C=O and H on the O.</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>Cut each C(=O)&#8211;O bond. Put &#8211;OH on the C=O and H on the O.</p>"
+},
+{
+"id": "fb-3B-2352",
+"ch": 7,
+"img": null,
+"qti": {
+"prompt": "<p>A polyglycolic acid suture is absorbed by the body within a few months, but a nylon suture must be removed. What explains the difference?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2352_0",
+"value": "<p>Ester bonds are hydrolyzed much more easily than amide bonds.</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2352_1",
+"value": "<p>Nylon has no bonds that can be hydrolyzed.</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2352_2",
+"value": "<p>Polyglycolic acid is a small molecule and not a polymer.</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2352_3",
+"value": "<p>Amide bonds are ionic and hold the nylon together.</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2352_0": "<p>Correct! Polyglycolic acid is a polyester, and <b>water in tissue fluid slowly hydrolyzes its ester bonds</b>. The amide bonds of nylon are much harder to hydrolyze.</p>\n",
+"incorrect": "<p>Not quite. Hint: One suture is a polyester and the other is a polyamide. Compare how easily water breaks each link.</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>One suture is a polyester and the other is a polyamide. Compare how easily water breaks each link.</p>"
+},
+{
+"id": "fb-3B-2353",
+"ch": 8,
+"img": null,
+"qti": {
+"prompt": "<p>Pure &#945;-D-glucose (+112&#176;) and pure &#946;-D-glucose (+18.7&#176;) are dissolved in separate beakers of water. What happens to the rotation of the two solutions?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2353_0",
+"value": "<p>Both stay at their starting values.</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2353_1",
+"value": "<p>The &#945; solution reaches +18.7&#176; and the &#946; solution reaches +112&#176;.</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2353_2",
+"value": "<p>Both fall to zero.</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2353_3",
+"value": "<p>Both change until they reach the same value, +52.7&#176;.</p>\n",
+"correctResponse": true
+}
+],
+"feedback": {
+"ifb3B2353_3": "<p>Correct! The rings open and close until each beaker holds the same equilibrium mixture of &#945; and &#946;. <b>Both solutions reach +52.7&#176;.</b> This is mutarotation.</p>\n",
+"incorrect": "<p>Not quite. Hint: In water, each ring can open and close again as either form.</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>In water, each ring can open and close again as either form.</p>"
+},
+{
+"id": "fb-3B-2354",
+"ch": 8,
+"img": null,
+"qti": {
+"prompt": "<p>What must happen to a molecule of &#945;-D-glucose before it can become &#946;-D-glucose in water?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2354_0",
+"value": "<p>The ring opens to the aldehyde form and closes again.</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2354_1",
+"value": "<p>The &#8211;OH on C4 changes sides.</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2354_2",
+"value": "<p>The molecule is hydrolyzed into two smaller sugars.</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2354_3",
+"value": "<p>The aldehyde is oxidized to a carboxylic acid.</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2354_0": "<p>Correct! C1 is part of a hemiacetal, which can open. <b>The ring opens to the open-chain aldehyde</b>, and when it closes, the new OH on C1 can point up or down.</p>\n",
+"incorrect": "<p>Not quite. Hint: The &#945; and &#946; forms differ only at the anomeric carbon. How can that carbon change?</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>The &#945; and &#946; forms differ only at the anomeric carbon. How can that carbon change?</p>"
+},
+{
+"id": "fb-3B-2355",
+"ch": 8,
+"img": null,
+"qti": {
+"prompt": "<p>At equilibrium in water, D-glucose is about 36% &#945;, 64% &#946; and less than 0.02% open chain. What does this show?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2355_0",
+"value": "<p>The &#946; form is favored, and almost all of the molecules are rings.</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2355_1",
+"value": "<p>The two ring forms are present in equal amounts.</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2355_2",
+"value": "<p>The &#945; form is favored, and almost all of the molecules are rings.</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2355_3",
+"value": "<p>Most of the molecules are in the open-chain form.</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2355_0": "<p>Correct! 64% is more than 36%, so <b>&#946; is favored</b>, and less than 0.02% of the molecules are open chains at any moment.</p>\n",
+"incorrect": "<p>Not quite. Hint: Compare the three percentages. Which form is the largest?</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>Compare the three percentages. Which form is the largest?</p>"
+},
+{
+"id": "fb-3B-2356",
+"ch": 10,
+"img": null,
+"qti": {
+"prompt": "<p>Which level of protein structure is correctly matched with what holds it together?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2356_0",
+"value": "<p>secondary structure: disulfide bonds</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2356_1",
+"value": "<p>secondary structure: salt bridges</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2356_2",
+"value": "<p>primary structure: hydrogen bonds</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2356_3",
+"value": "<p>primary structure: peptide bonds</p>\n",
+"correctResponse": true
+}
+],
+"feedback": {
+"ifb3B2356_3": "<p>Correct! The sequence of amino acids is joined by <b>peptide bonds</b>. Secondary structure is held by hydrogen bonds between backbone C=O and N&#8211;H groups.</p>\n",
+"incorrect": "<p>Not quite. Hint: Primary structure is the order of the amino acids. What joins one amino acid to the next?</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>Primary structure is the order of the amino acids. What joins one amino acid to the next?</p>"
+},
+{
+"id": "fb-3B-2357",
+"ch": 10,
+"img": null,
+"qti": {
+"prompt": "<p>Collagen is tough, stringy and insoluble in water. Albumin is compact and dissolves in blood. How are they classified?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2357_0",
+"value": "<p>Both are fibrous.</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2357_1",
+"value": "<p>Collagen is globular; albumin is fibrous.</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2357_2",
+"value": "<p>Collagen is fibrous; albumin is globular.</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2357_3",
+"value": "<p>Both are globular.</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2357_2": "<p>Correct! Long, insoluble proteins that give support are <b>fibrous</b> (collagen). Compact, soluble proteins are <b>globular</b> (albumin).</p>\n",
+"incorrect": "<p>Not quite. Hint: Which shape is suited to structure and support, and which to moving through blood?</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>Which shape is suited to structure and support, and which to moving through blood?</p>"
+},
+{
+"id": "fb-3B-2358",
+"ch": 10,
+"img": null,
+"qti": {
+"prompt": "<p>Two peptides each contain one Ala, one Gly and one Ser. One is Ala-Gly-Ser and the other is Ser-Gly-Ala. How do they compare?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2358_0",
+"value": "<p>They have different primary structures, so they are different compounds.</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2358_1",
+"value": "<p>They have the same primary structure but a different secondary structure.</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2358_2",
+"value": "<p>They have different molecular formulas.</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2358_3",
+"value": "<p>They are the same compound written in two directions.</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2358_0": "<p>Correct! Primary structure is the order from the N-terminal end to the C-terminal end. Ala is at the N-terminal end of one and at the C-terminal end of the other, so <b>they are different compounds</b>.</p>\n",
+"incorrect": "<p>Not quite. Hint: A peptide has two different ends. The name starts at the N-terminal end.</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>A peptide has two different ends. The name starts at the N-terminal end.</p>"
+},
+{
+"id": "fb-3B-2359",
+"ch": 10,
+"img": null,
+"qti": {
+"prompt": "<p>What information does the primary structure of a protein give?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2359_0",
+"value": "<p>the position of its &#945;-helices and &#946;-pleated sheets</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2359_1",
+"value": "<p>the three-dimensional shape of the folded chain</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2359_2",
+"value": "<p>the order of its amino acids from the N-terminal to the C-terminal end</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2359_3",
+"value": "<p>the number of polypeptide chains it contains</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2359_2": "<p>Correct! Primary structure is <b>the sequence of amino acids</b>, written from the N-terminal end to the C-terminal end.</p>\n",
+"incorrect": "<p>Not quite. Hint: Primary structure is the simplest level. It can be written as a list.</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>Primary structure is the simplest level. It can be written as a list.</p>"
+},
+{
+"id": "fb-3B-2360",
+"ch": 12,
+"img": null,
+"qti": {
+"prompt": "<p>Which list matches each virus with its type?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2360_0",
+"value": "<p>HIV: retrovirus; influenza: DNA virus; herpes simplex: RNA virus</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2360_1",
+"value": "<p>HIV: RNA virus with no reverse transcriptase; influenza: DNA virus; herpes simplex: retrovirus</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2360_2",
+"value": "<p>HIV: retrovirus; influenza: RNA virus; herpes simplex: DNA virus</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2360_3",
+"value": "<p>HIV: DNA virus; influenza: retrovirus; herpes simplex: RNA virus</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2360_2": "<p>Correct! <b>HIV is a retrovirus, influenza is an RNA virus, and herpes simplex is a DNA virus.</b></p>\n",
+"incorrect": "<p>Not quite. Hint: Start with HIV. It carries reverse transcriptase.</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>Start with HIV. It carries reverse transcriptase.</p>"
+},
+{
+"id": "fb-3B-2361",
+"ch": 12,
+"img": null,
+"qti": {
+"prompt": "<p>AZT enters a growing DNA chain in place of thymidine. It has no 3&#8242;-OH group. What happens next?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2361_0",
+"value": "<p>No more nucleotides can be added, so the chain stops.</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2361_1",
+"value": "<p>The DNA is translated into protein.</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2361_2",
+"value": "<p>The two DNA strands separate.</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2361_3",
+"value": "<p>The chain grows from its 5&#8242; end instead.</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2361_0": "<p>Correct! The next phosphodiester bond must form at the 3&#8242;-OH. AZT does not have one, so <b>the chain stops growing</b>.</p>\n",
+"incorrect": "<p>Not quite. Hint: Each new nucleotide bonds to a specific group at the end of the chain.</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>Each new nucleotide bonds to a specific group at the end of the chain.</p>"
+},
+{
+"id": "fb-3B-2362",
+"ch": 12,
+"img": null,
+"qti": {
+"prompt": "<p>A sample has 4 copies of a DNA segment. How many copies are there after 5 cycles of PCR?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2362_0",
+"value": "<p>40</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2362_1",
+"value": "<p>1024</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2362_2",
+"value": "<p>128</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2362_3",
+"value": "<p>20</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2362_2": "<p>Correct! Five doublings multiply the DNA by 2<sup>5</sup> = 32. So 4 &#215; 32 = <b>128 copies</b>.</p>\n",
+"incorrect": "<p>Not quite. Hint: Each cycle doubles the number of copies.</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>Each cycle doubles the number of copies.</p>"
+},
+{
+"id": "fb-3B-2363",
+"ch": 13,
+"img": null,
+"qti": {
+"prompt": "<p>In one turn of the Cori cycle, the muscle gains 2 ATP from glycolysis and the liver spends 6 ATP to rebuild glucose. What is the net result for the body?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2363_0",
+"value": "<p>a loss of 4 ATP</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2363_1",
+"value": "<p>a gain of 4 ATP</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2363_2",
+"value": "<p>no change</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2363_3",
+"value": "<p>a gain of 8 ATP</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2363_0": "<p>Correct! 2 made &#8722; 6 spent = &#8722;4. The body has a net <b>loss of 4 ATP</b> per turn, but the working muscle gets the ATP it needs right away.</p>\n",
+"incorrect": "<p>Not quite. Hint: Add the ATP made and subtract the ATP spent.</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>Add the ATP made and subtract the ATP spent.</p>"
+},
+{
+"id": "fb-3B-2364",
+"ch": 13,
+"img": null,
+"qti": {
+"prompt": "<p>Why does lactate from a sprinting muscle travel to the liver?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2364_0",
+"value": "<p>Muscle cannot turn lactate back into glucose, but the liver can.</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2364_1",
+"value": "<p>The liver turns lactate into urea.</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2364_2",
+"value": "<p>The liver needs lactate because it cannot use fatty acids.</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2364_3",
+"value": "<p>The liver turns the lactate into fatty acids for the muscle to burn.</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2364_0": "<p>Correct! Rebuilding glucose from lactate is gluconeogenesis. <b>Muscle cannot do it, but the liver can.</b> The liver then releases the glucose into the blood.</p>\n",
+"incorrect": "<p>Not quite. Hint: Which organ carries out gluconeogenesis?</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>Which organ carries out gluconeogenesis?</p>"
+},
+{
+"id": "fb-3B-2365",
+"ch": 13,
+"img": null,
+"qti": {
+"prompt": "<p>Put the steps of the Cori cycle in order, starting in a muscle that is short of oxygen: (1) lactate travels in the blood to the liver; (2) glucose returns to the muscle; (3) glucose is broken down to lactate; (4) the liver converts lactate to glucose.</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2365_0",
+"value": "<p>3, 1, 4, 2</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2365_1",
+"value": "<p>1, 3, 2, 4</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2365_2",
+"value": "<p>4, 2, 3, 1</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2365_3",
+"value": "<p>3, 4, 1, 2</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2365_0": "<p>Correct! Muscle makes lactate (3), the blood carries it to the liver (1), the liver makes glucose (4), and the glucose returns to the muscle (2): <b>3, 1, 4, 2</b>.</p>\n",
+"incorrect": "<p>Not quite. Hint: Begin with what the muscle does to glucose when oxygen is short.</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>Begin with what the muscle does to glucose when oxygen is short.</p>"
+},
+{
+"id": "fb-3B-2366",
+"ch": 14,
+"img": null,
+"qti": {
+"prompt": "<p>A muscle starts to work hard and its ADP level rises. How does the citric acid cycle respond?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2366_0",
+"value": "<p>It speeds up, because ADP activates isocitrate dehydrogenase.</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2366_1",
+"value": "<p>It slows down, because ADP inhibits isocitrate dehydrogenase.</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2366_2",
+"value": "<p>It does not change, because the cycle is not regulated.</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2366_3",
+"value": "<p>It stops, because ADP blocks electron transport.</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2366_0": "<p>Correct! High ADP signals that more ATP is needed. <b>ADP activates isocitrate dehydrogenase</b> (and citrate synthase), so the cycle runs faster.</p>\n",
+"incorrect": "<p>Not quite. Hint: High ADP means that the cell has used a lot of ATP. What does the cell need?</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>High ADP means that the cell has used a lot of ATP. What does the cell need?</p>"
+},
+{
+"id": "fb-3B-2367",
+"ch": 14,
+"img": null,
+"qti": {
+"prompt": "<p>Which molecule inhibits isocitrate dehydrogenase when the cell already has enough energy?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2367_0",
+"value": "<p>NADH</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2367_1",
+"value": "<p>ADP</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2367_2",
+"value": "<p>CO<sub>2</sub></p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2367_3",
+"value": "<p>NAD<sup>+</sup></p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2367_0": "<p>Correct! <b>NADH</b> is a product of this step. When it builds up, it slows the enzyme.</p>\n",
+"incorrect": "<p>Not quite. Hint: Which product of the cycle carries electrons to the electron transport chain?</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>Which product of the cycle carries electrons to the electron transport chain?</p>"
+},
+{
+"id": "fb-3B-2368",
+"ch": 14,
+"img": null,
+"qti": {
+"prompt": "<p>Two enzymes control the rate of the citric acid cycle in this course. Which pair is it?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2368_0",
+"value": "<p>hexokinase and phosphofructokinase</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2368_1",
+"value": "<p>aconitase and fumarase</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2368_2",
+"value": "<p>citrate synthase and isocitrate dehydrogenase</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2368_3",
+"value": "<p>fumarase and malate dehydrogenase</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2368_2": "<p>Correct! <b>Citrate synthase (step 1)</b> is inhibited by ATP, and <b>isocitrate dehydrogenase (step 3)</b> is inhibited by NADH. ADP activates both.</p>\n",
+"incorrect": "<p>Not quite. Hint: Think of step 1 and step 3.</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>Think of step 1 and step 3.</p>"
+},
+{
+"id": "fb-3B-2369",
+"ch": 14,
+"img": null,
+"qti": {
+"prompt": "<p>A resting cell has very little ADP. What happens to electron transport and O<sub>2</sub> use?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2369_0",
+"value": "<p>Electron transport speeds up and O<sub>2</sub> use slows.</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2369_1",
+"value": "<p>Both slow down.</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2369_2",
+"value": "<p>Both speed up.</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2369_3",
+"value": "<p>Electron transport slows and O<sub>2</sub> use speeds up.</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2369_1": "<p>Correct! Without ADP, ATP synthase slows and H<sup>+</sup> does not flow back. The gradient stays high, so the chain slows. Less O<sub>2</sub> is reduced to water, so <b>both slow down</b>.</p>\n",
+"incorrect": "<p>Not quite. Hint: Without ADP, ATP synthase cannot make ATP. What happens to the H<sup>+</sup> gradient?</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>Without ADP, ATP synthase cannot make ATP. What happens to the H<sup>+</sup> gradient?</p>"
+},
+{
+"id": "fb-3B-2370",
+"ch": 14,
+"img": null,
+"qti": {
+"prompt": "<p>An uncoupler such as 2,4-dinitrophenol carries H<sup>+</sup> across the inner mitochondrial membrane. What happens in the cell?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2370_0",
+"value": "<p>More ATP is made, because more H<sup>+</sup> crosses the membrane.</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2370_1",
+"value": "<p>ATP production stays the same, but no O<sub>2</sub> is used.</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2370_2",
+"value": "<p>Electron transport continues, but less ATP is made and heat is released.</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2370_3",
+"value": "<p>Electron transport stops, and no O<sub>2</sub> is used.</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2370_2": "<p>Correct! The H<sup>+</sup> returns without passing through ATP synthase. <b>Electron transport keeps going, little ATP is made, and the energy is released as heat.</b></p>\n",
+"incorrect": "<p>Not quite. Hint: ATP is made only when H<sup>+</sup> flows back through ATP synthase.</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>ATP is made only when H<sup>+</sup> flows back through ATP synthase.</p>"
+},
+{
+"id": "fb-3B-2371",
+"ch": 15,
+"img": null,
+"qti": {
+"prompt": "<p>Pancreatic lipase digests one triacylglycerol in the intestine. What are the products?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2371_0",
+"value": "<p>three fatty acids and one monoacylglycerol</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2371_1",
+"value": "<p>one fatty acid and one diacylglycerol</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2371_2",
+"value": "<p>three fatty acids and one glycerol</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2371_3",
+"value": "<p>two fatty acids and one monoacylglycerol</p>\n",
+"correctResponse": true
+}
+],
+"feedback": {
+"ifb3B2371_3": "<p>Correct! Pancreatic lipase breaks the two outer ester bonds and leaves the middle one: <b>two fatty acids and one monoacylglycerol</b>.</p>\n",
+"incorrect": "<p>Not quite. Hint: Digestion in the intestine is not complete. Only the two outer ester bonds are broken.</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>Digestion in the intestine is not complete. Only the two outer ester bonds are broken.</p>"
+},
+{
+"id": "fb-3B-2372",
+"ch": 15,
+"img": null,
+"qti": {
+"prompt": "<p>What do bile salts do during the digestion of fat?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2372_0",
+"value": "<p>They break large fat droplets into small ones, so lipase can reach more surface.</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2372_1",
+"value": "<p>They oxidize fatty acids to acetyl CoA.</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2372_2",
+"value": "<p>They hydrolyze the ester bonds of triacylglycerols.</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2372_3",
+"value": "<p>They carry triacylglycerols through the blood.</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2372_0": "<p>Correct! Bile salts <b>emulsify fat</b>. Many small droplets have more surface than a few large ones, so the water-soluble lipase can work faster. No covalent bonds are broken.</p>\n",
+"incorrect": "<p>Not quite. Hint: Bile salts act like soap. Is that a chemical or a physical change?</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>Bile salts act like soap. Is that a chemical or a physical change?</p>"
+},
+{
+"id": "fb-3B-2373",
+"ch": 15,
+"img": null,
+"qti": {
+"prompt": "<p>How much ATP does it cost to activate one molecule of an 18-carbon fatty acid, compared with a 12-carbon fatty acid?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2373_0",
+"value": "<p>More: 9 ATP compared with 6 ATP</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2373_1",
+"value": "<p>Nothing: activation releases ATP</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2373_2",
+"value": "<p>The same: the equivalent of 2 ATP for each</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2373_3",
+"value": "<p>More: 18 ATP compared with 12 ATP</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2373_2": "<p>Correct! Activation happens once per fatty acid, when it is joined to coenzyme A. The cost is <b>the equivalent of 2 ATP</b>, whatever the length of the chain.</p>\n",
+"incorrect": "<p>Not quite. Hint: How many times is each fatty acid activated?</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>How many times is each fatty acid activated?</p>"
+},
+{
+"id": "fb-3B-2374",
+"ch": 15,
+"img": null,
+"qti": {
+"prompt": "<p>Which sequence describes the carnitine shuttle?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2374_0",
+"value": "<p>carnitine splits the acyl group into two-carbon units as it crosses</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2374_1",
+"value": "<p>acyl group moves from CoA to carnitine; crosses the inner membrane; moves back to CoA in the matrix</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2374_2",
+"value": "<p>carnitine carries acetyl CoA from the matrix to the cytosol</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2374_3",
+"value": "<p>acyl CoA crosses the inner membrane; moves to carnitine in the matrix</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2374_1": "<p>Correct! <b>Carnitine picks up the acyl group outside, carries it across the inner membrane, and gives it back to CoA in the matrix.</b></p>\n",
+"incorrect": "<p>Not quite. Hint: Acyl CoA cannot cross the inner membrane by itself. What carries the acyl group?</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>Acyl CoA cannot cross the inner membrane by itself. What carries the acyl group?</p>"
+},
+{
+"id": "fb-3B-2375",
+"ch": 15,
+"img": null,
+"qti": {
+"prompt": "<p>Palmitic acid (16:0) gives 106 ATP. How many ATP does palmitoleic acid (16:1) give?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2375_0",
+"value": "<p>107.5</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2375_1",
+"value": "<p>103.5</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2375_2",
+"value": "<p>104.5</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2375_3",
+"value": "<p>106</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2375_2": "<p>Correct! The chain length is the same, but one FAD step is skipped. One FADH<sub>2</sub> is worth 1.5 ATP: 106 &#8722; 1.5 = <b>104.5 ATP</b>.</p>\n",
+"incorrect": "<p>Not quite. Hint: In this course, each C=C that is already present means one fewer FADH<sub>2</sub>.</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>In this course, each C=C that is already present means one fewer FADH<sub>2</sub>.</p>"
+},
+{
+"id": "fb-3B-2376",
+"ch": 15,
+"img": null,
+"qti": {
+"prompt": "<p>Oleic acid (18:1) and stearic acid (18:0) are both oxidized completely. Which quantity is different for the two?</p>\n",
+"simpleChoice": [
+{
+"identifier": "ifb3B2376_0",
+"value": "<p>the number of acetyl CoA</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2376_1",
+"value": "<p>the number of FADH<sub>2</sub> from &#946;-oxidation</p>\n",
+"correctResponse": true
+},
+{
+"identifier": "ifb3B2376_2",
+"value": "<p>the cost of activation</p>\n",
+"correctResponse": false
+},
+{
+"identifier": "ifb3B2376_3",
+"value": "<p>the number of repetitions of &#946;-oxidation</p>\n",
+"correctResponse": false
+}
+],
+"feedback": {
+"ifb3B2376_1": "<p>Correct! The first step makes a C=C and an FADH<sub>2</sub>. Oleic acid already has a C=C, so one of these steps is skipped and <b>it gives one fewer FADH<sub>2</sub></b>.</p>\n",
+"incorrect": "<p>Not quite. Hint: Which step of &#946;-oxidation makes a C=C?</p>\n"
+},
+"questionType": "multiple_choice",
+"jsonType": "question_json"
+},
+"hint": "<p>Which step of &#946;-oxidation makes a C=C?</p>"
+}
+]

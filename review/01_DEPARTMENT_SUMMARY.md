@@ -20,7 +20,7 @@
 | Chapters / pages | 15 chapters; each has section pages, a Chapter Guide, a Practice Problems page and a Practice Games page (201 pages including front and back matter); the PDF is 1,386 pages (November 30 compile) |
 | Worked examples and exercises | 288 worked examples; 1,640 exercises and practice problems with a worked answer behind an "Answer" button (67–83 original practice problems per chapter); in print the answers move to an answer key at the end of each page |
 | Try It boxes | about 120 auto-graded practice boxes; every answer choice explained, no login |
-| ADAPT homework | one auto-graded assignment per chapter from a public CC BY 4.0 question bank (1,109 questions in ADAPT, counted live on November 29), opened from Canvas |
+| ADAPT homework | one auto-graded assignment per chapter from a public CC BY 4.0 question bank (1,170 questions in ADAPT, counted live on December 26), opened from Canvas |
 | Lecture Connection blocks | on every adapted section page: the course's emphasis, worked examples, Professor Tips |
 | Clinical and local context | about 100 clinical-connection boxes; 25 Valley Connection boxes (San Joaquin Valley chemistry, each with cited sources and a "Think about it" question); the Rosa patient case in every chapter |
 | Lab tie-ins | 30 "In the Lab" boxes: 28 link the 15 experiments and 2 workshops of the free CHEM 3B Laboratory Manual (CC BY 4.0), and all 30 link an interactive simulation in the CHEM 3B Virtual Lab Hub (20 simulations, CC BY 4.0) |

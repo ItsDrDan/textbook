@@ -1,0 +1,74 @@
+{
+ "597075": {
+  "old": "drawn from a bank of 75",
+  "new": "drawn from a bank of 83",
+  "before": "eabadf0375e2385bd20778fd3aab10025109a2c2f9ed8460b4efcc39a105196c",
+  "after": "40031433ad692496efd948d82e28112a2d0266a026c02742168db9851eb370b8"
+ },
+ "597087": {
+  "old": "drawn from a bank of 85",
+  "new": "drawn from a bank of 91",
+  "before": "01738f0b94f83c6e7ffcb3314ec8cc5dfa92b57d493aec6e5352483b00856c49",
+  "after": "9b2ad6b0d4fa0814a27d35895d819e0320f0fd90b01540d88450fb85f40f8edf"
+ },
+ "597101": {
+  "old": "drawn from a bank of 64",
+  "new": "drawn from a bank of 70",
+  "before": "a9ea29e2ba7b5beae802f4e6cfca0111b198413120bd06b8c23019c3be6a1a93",
+  "after": "ee90a38262979c0fc128a1deca192dd513044ababf023920fb72c7faacf6763d"
+ },
+ "597108": {
+  "old": "drawn from a bank of 93",
+  "new": "drawn from a bank of 98",
+  "before": "0dc1fead9f7a45b7e3dec4e509390be2ff0a73b879e4b3700d9f9cff7e7b983e",
+  "after": "85ff2cf080ba7fdd671c9c17943efc0027fa2f8d8e36d7ded0fd72c5da49b1bf"
+ },
+ "597120": {
+  "old": "drawn from a bank of 69",
+  "new": "drawn from a bank of 73",
+  "before": "7fb4d4efdae78216d020a93b19fe28c097903efe7cc29f76a5aee03bdce7e63e",
+  "after": "8385a9c08f570e1da9fab088919dcf8079dc2d4a15058452936c9e85442ed992"
+ },
+ "597133": {
+  "old": "drawn from a bank of 57",
+  "new": "drawn from a bank of 65",
+  "before": "411ed38e3084bae5a0d945faa0032893d50155ab25a509ca906e324cadfa03e8",
+  "after": "218b4ca0951eca04e69b4defd4da720a0a0003b0f243ac548db89d7d2437a3f0"
+ },
+ "597142": {
+  "old": "drawn from a bank of 86",
+  "new": "drawn from a bank of 89",
+  "before": "81c40dca781be9acac50c391df735524e2f7d35eeeb22777fedf241ce0f57191",
+  "after": "b12a840f5eb68c698fd32f16e9e816029e89d234e8b5ebf798a6e73f9dadc7dd"
+ },
+ "597165": {
+  "old": "drawn from a bank of 80",
+  "new": "drawn from a bank of 84",
+  "before": "e9b1896c24dfd79da68da9700983bcd4888e021247d05d0db856570517227041",
+  "after": "204eb1279d2fa7429e541927b701225084307cb0cef4681e179603357185c325"
+ },
+ "597185": {
+  "old": "drawn from a bank of 58",
+  "new": "drawn from a bank of 61",
+  "before": "64840595a075a3bb939379d8eb13c11d1a35e6a09ed7da796455bd5a3196129b",
+  "after": "6d98e34979e9e41a49df8aa74774c0f9897b1b995df3f591c29a32fb6868a26c"
+ },
+ "597199": {
+  "old": "drawn from a bank of 58",
+  "new": "drawn from a bank of 61",
+  "before": "e1013abe872df39f74198173c39132a983a0cda4482000b3b14843d88a1d3000",
+  "after": "cc35e17f9245701412007f587f1c414097375d06968ab101f8c117841d9e4eff"
+ },
+ "597206": {
+  "old": "drawn from a bank of 51",
+  "new": "drawn from a bank of 56",
+  "before": "498a0d685472065b581ed159f5286f76769c5277479fab1696b6769a8f6b14bc",
+  "after": "66f62a2feb384b8b2d248dfe65a838173425b0b3c037316f8f2fa966755afffd"
+ },
+ "597219": {
+  "old": "drawn from a bank of 62",
+  "new": "drawn from a bank of 68",
+  "before": "be9aee8b98e3951520bba52a0bcb13f877e93fd9ebe88817e61581822beb8413",
+  "after": "0c26294604dceb8d334f94dcf699ca96d2b03437200fa0fc426c01ca49cd6dc4"
+ }
+}
