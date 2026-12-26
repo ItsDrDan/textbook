@@ -6,7 +6,7 @@ Run with the editor's own checker, option "All accessibility issues". Color cont
 
 | Checker rule | Flags | Pages | Reading |
 |---|---|---|---|
-| pNotUsedAsHeader | 4,650 | 191 | Warning only. The rule flags any paragraph whose style differs from the one before it. 1,787 are bold labels alone on a line ("Problem 8.18", "Exercise 3"). Making them headings goes with the open heading decision |
+| pNotUsedAsHeader | 4,650 | 191 | Warning only. The rule flags any paragraph whose style differs from the one before it. 1,787 are bold labels alone on a line ("Problem 8.18", "Exercise 3"). Correction: 1,659 of them are in the print-only answer keys, hidden on the web page, so making them headings would not help web readers. Leave them |
 | aLinksDontOpenNewWindow | 2,170 | 193 | Links that open a new tab. Advice, not a WCAG AA failure |
 | imgAltIsTooLong | 1,541 | 168 | Limit is 100 characters. 842 are over 150, 63 are over 600. Structures need the length |
 | boxLegendHasHeader | 294 | 114 | LibreTexts wants h5 for box titles. Ours are h2 to h4 so the heading order is right |
