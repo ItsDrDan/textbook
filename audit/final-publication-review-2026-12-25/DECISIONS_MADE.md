@@ -123,9 +123,23 @@ He went through `drafts/REVIEW-BATCH-3.html` and approved all of it. Do not ask 
 
 His words: "Publish the batches. Saves 128 pages, 85 summaries and the 7.10 tag, then pushes to GitHub main." Done the same day as batch GV.
 
-## Draft batch 4 (December 25, 2026): drafted, not reviewed yet
+## Draft batch 4 (December 25, 2026): reviewed, all 311 changes approved, not live
 
-His words: "Draft the smaller items. About 350 items, the heading test and the award sentence; nothing goes live." Of the 349 open items, 240 are drafted, 97 were already settled, and 12 are held. The review page is `drafts/REVIEW-BATCH-4.html`. The outcome of each item is in `drafts/batch4_outcomes.json`. Nothing here is approved or live.
+His words: "Draft the smaller items. About 350 items, the heading test and the award sentence; nothing goes live." Of the 349 open items, 240 are drafted, 97 were already settled, and 12 are held. The review page is `drafts/REVIEW-BATCH-4.html`. The outcome of each item is in `drafts/batch4_outcomes.json`. He approved the draft wording on December 25, 2026. This is not an OK to publish.
+
+| Item | Changes on the review page | Decision |
+|---|---|---|
+| Thiamine safety sentence (13.11) | 160 | Keep it and cite both: Schabelman and Kuo 2012, and Jasti and others 2025 (his link). The papers were not opened (PubMed and the journal block page readers). Check both abstracts before publishing |
+| License for uncaptioned and redrawn pictures | 230 | Use the draft: the license of the page they are on |
+| Recordings line | 255 | Use the draft: same license as the page |
+| Original authors for 7.8, 7.9, 10.2, 15.5, 15.6, 15.7 | 257 | Use the names. 11.6, 15.1, 15.9 and 15.11 go on the librarian's list |
+| Shoe picture (11.6) | 125 | Use the laces |
+| Nitrogen comes off first (15.10, 15.12) | 195, 196, 198 | Use the draft |
+| Resonance (6.10) | 62 | Add it |
+| Award sentence | 231, 256 | Use it |
+| Chapters 1 to 15 | 1 to 200 | All approved |
+| Glossary, front and back pages | 201 to 257 | All approved |
+| Try It questions | 258 to 311 | All approved |
 
 When it is published, four things go together: the page tags in `drafts/batch4_tags.json`, the widget files in `drafts/js` and `drafts/anim.html`, the short links in `drafts/t`, and the copies of `fbx.js` in Mole-ky Way!, Carbon Cosmos! and the CHEM 3A book.
 

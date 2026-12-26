@@ -2501,10 +2501,10 @@
   "id": "ch13-e-F003",
   "title": "13.11: Practice Problems",
   "old": "Giving thiamine first restores the coenzyme so the glucose can be used safely.",
-  "new": "Giving thiamine before or along with the dextrose restores the coenzyme so the glucose can be used safely. If the blood glucose is dangerously low, the dextrose is not held back to wait for the thiamine.",
+  "new": "Giving thiamine before or along with the dextrose restores the coenzyme so the glucose can be used safely. If the blood glucose is dangerously low, the dextrose is not held back to wait for the thiamine. (Sources: E. Schabelman and D. Kuo, <a style=\"text-decoration:underline\" href=\"https://pubmed.ncbi.nlm.nih.gov/22104258/\" rel=\"noopener\" target=\"_blank\">Glucose before thiamine for Wernicke encephalopathy: a literature review</a>, <em>Journal of Emergency Medicine</em>, 2012; J. Jasti and others, <a style=\"text-decoration:underline\" href=\"https://pubmed.ncbi.nlm.nih.gov/40873301/\" rel=\"noopener\" target=\"_blank\">Prevalence of Wernicke&rsquo;s Encephalopathy When Receiving Dextrose Before Thiamine: A National Study of Veterans</a>, <em>Academic Emergency Medicine</em>, 2025.)",
   "count": 2,
-  "why": "The new last sentence is a safety note that I did not find a source for. Keep it or cut it.",
-  "kind": "ask",
+  "why": "A safety note, now with the two sources you approved.",
+  "kind": "text",
   "teach": true
  },
  {
@@ -8216,7 +8216,7 @@
   "new": "<li><strong>Pictures without a caption, and figures redrawn from a source-book figure,</strong> carry the license of the page they are on (CC BY-NC-SA 4.0 on the 95 adapted pages).</li>\n<li>Nothing in this book implies that the authors of the source texts endorse this adaptation.</li>",
   "count": 1,
   "why": "The license for these pictures was not stated. This is the careful choice. The OER librarian may want to check it.",
-  "kind": "ask",
+  "kind": "text",
   "teach": false
  },
  {
@@ -8552,7 +8552,7 @@
   "new": "<li><strong>&ldquo;Listen to this section&rdquo; recordings</strong> were made by the author from the page text with a computer (text-to-speech) voice and are served from itsdrdan.github.io. Each recording has the same license as its page.</li><li><strong>Try It practice widgets and the study games</strong>",
   "count": 1,
   "why": "The list left out the recordings.",
-  "kind": "ask",
+  "kind": "text",
   "teach": false
  },
  {
@@ -8576,7 +8576,7 @@
   "new": "<tr><td>7.8: Heterocyclic Nitrogen Compounds</td><td><a style=\"text-decoration:underline\" target=\"_blank\" rel=\"noopener\" href=\"/Bookshelves/Introductory_Chemistry/Fundamentals_of_General_Organic_and_Biological_Chemistry_(LibreTexts)/16%3A_Amines/16.04%3A_Heterocyclic_Nitrogen_Compounds\">16.04: Heterocyclic Nitrogen Compounds</a></td><td><em>Fundamentals of General, Organic, and Biological Chemistry</em></td><td>LibreTexts; includes text by David W. Ball, John W. Hill and Rhonda J. Scott</td><td><a style=\"text-decoration:underline\" href=\"https://creativecommons.org/licenses/by-nc-sa/3.0/\" target=\"_blank\" rel=\"noopener\">CC BY-NC-SA 3.0</a></td></tr>",
   "count": 1,
   "why": "Names the original authors, where we could trace them. 11.6, 15.1, 15.9 and 15.11 could not be traced.",
-  "kind": "ask",
+  "kind": "text",
   "teach": false
  },
  {

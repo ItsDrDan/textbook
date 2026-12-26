@@ -76,7 +76,7 @@ fx('front-a-F009', 'A legal statement, so the wording is careful.')
 fx('front-a-F010', 'Adapted sections keep some exercises from their source books.')
 fx('front-a-F011', 'The old caption wordings are mostly gone from the book.', new='and the figures covered by the credit line near the foot of the page (&ldquo;Captioned figures: Daniel Kwasniewski, CC BY 4.0, unless noted&rdquo;), which include the lecture-slide figures and the drawings made with the Bond Voyage! engine. A captioned figure from another source names its source and license in its caption.')
 o = '<li>Nothing in this book implies that the authors of the source texts endorse this adaptation.</li>'
-ed(P, 'front-a-F012', o, '<li><strong>Pictures without a caption, and figures redrawn from a source-book figure,</strong> carry the license of the page they are on (CC BY-NC-SA 4.0 on the 95 adapted pages).</li>\n' + o, 'The license for these pictures was not stated. This is the careful choice. The OER librarian may want to check it.', kind='ask')
+ed(P, 'front-a-F012', o, '<li><strong>Pictures without a caption, and figures redrawn from a source-book figure,</strong> carry the license of the page they are on (CC BY-NC-SA 4.0 on the 95 adapted pages).</li>\n' + o, 'The license for these pictures was not stated. This is the careful choice. The OER librarian may want to check it.', kind='text')
 o = 'Development of this book was supported by the Fresno City College OER Award Program, funded by the State of California.'
 ed(P, 'front-a-F013', o, o + ' The study games and the Try It code were built outside that award. The code is &copy; ItsDrDan, all rights reserved. The Try It questions are CC BY 4.0.', 'The award sentence. It says what the award paid for, in the way you decided.')
 fx('front-a-F016', 'The front matter never said how the recordings are made.')
@@ -121,12 +121,12 @@ lib.ed(P, 'cur-c-F054', o, o + ' Sections <a style="text-decoration:underline" h
 # ---- Source Attributions
 P = '597271'
 o = '<li><strong>Try It practice widgets and the study games</strong>'
-ed(P, 'back-b-F020', o, '<li><strong>&ldquo;Listen to this section&rdquo; recordings</strong> were made by the author from the page text with a computer (text-to-speech) voice and are served from itsdrdan.github.io. Each recording has the same license as its page.</li>' + o, 'The list left out the recordings.', kind='ask')
+ed(P, 'back-b-F020', o, '<li><strong>&ldquo;Listen to this section&rdquo; recordings</strong> were made by the author from the page text with a computer (text-to-speech) voice and are served from itsdrdan.github.io. Each recording has the same license as its page.</li>' + o, 'The list left out the recordings.', kind='text')
 o = 'The question bank used by the widgets was written by the author.'
 lib.ed(P, 'front-a-F013', o, 'The questions in the widgets were written by the author and are CC BY 4.0.', 'Matches the award sentence on About This Book.')
 BA = 'LibreTexts; includes text by David W. Ball, John W. Hill and Rhonda J. Scott'
 for t, a in (('7.8', BA), ('10.2', BA), ('15.5', BA), ('15.7', BA), ('7.9', 'LibreTexts; includes text from OpenStax, <em>Chemistry 2e</em>'), ('15.6', 'LibreTexts; includes text by Kevin Ahern, Indira Rajagopal and Taralyn Tan')):
-    s = src(P); m = re.search(r'<tr><td[^>]*>' + re.escape(t) + r': .*?</tr>', s, re.S); r = m[0]; c = re.search(r'(<td[^>]*>)LibreTexts</td>', r); lib.ed(P, 'back-b-F008', r, r.replace(c[0], c[1] + a + '</td>'), 'Names the original authors, where we could trace them. 11.6, 15.1, 15.9 and 15.11 could not be traced.' if t == '7.8' else 'Same kind of change.', kind='ask' if t == '7.8' else 'link')
+    s = src(P); m = re.search(r'<tr><td[^>]*>' + re.escape(t) + r': .*?</tr>', s, re.S); r = m[0]; c = re.search(r'(<td[^>]*>)LibreTexts</td>', r); lib.ed(P, 'back-b-F008', r, r.replace(c[0], c[1] + a + '</td>'), 'Names the original authors, where we could trace them. 11.6, 15.1, 15.9 and 15.11 could not be traced.' if t == '7.8' else 'Same kind of change.', kind='text' if t == '7.8' else 'link')
 mark('back-b-F008', 'drafted')
 # ---- held
 hold('back-b-F010', 'A question for the OER librarian: whether to name the three Saylor authors.')

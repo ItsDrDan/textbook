@@ -1,7 +1,8 @@
 """Lists the audit items that were still open before batch 4, with their suggested edits, and whether the quoted text is still live. Usage: python3 open_items.py <chapter,...>"""
 import csv, json, re, glob, sys, os
 D = os.path.dirname(os.path.abspath(__file__)); A = D + '/../'; ROOT = A + '../../'
-R = [r for r in csv.DictReader(open(A + 'MASTER_AUDIT_LOG.csv', encoding='utf-8-sig', newline='')) if r['Final status'] == 'Open: author decision']
+IDS = set(json.load(open(A + 'drafts/batch4_outcomes.json')))  # the 349 items open when batch 4 was drafted
+R = [r for r in csv.DictReader(open(A + 'MASTER_AUDIT_LOG.csv', encoding='utf-8-sig', newline='')) if r['ID'] in IDS]
 F = {}
 for f in glob.glob(A + 'work/findings/*.json') + glob.glob(A + 'work/curriculum/*.json'):
     d = json.load(open(f)); L = d if isinstance(d, list) else d.get('findings', [])
