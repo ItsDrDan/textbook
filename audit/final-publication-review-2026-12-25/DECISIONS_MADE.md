@@ -125,7 +125,7 @@ His words: "Publish the batches. Saves 128 pages, 85 summaries and the 7.10 tag,
 
 ## Draft batch 4 (December 25, 2026): reviewed, all 311 changes approved, published as batch GW
 
-His words: "Draft the smaller items. About 350 items, the heading test and the award sentence; nothing goes live." Of the 349 open items, 240 are drafted, 97 were already settled, and 12 are held. The review page is `drafts/REVIEW-BATCH-4.html`. The outcome of each item is in `drafts/batch4_outcomes.json`. He approved the draft wording on December 25, 2026, and then said "Publish batch 4". It is live as batch GW, except for four Chapter 1 pages (1, 1.3, 1.6 and 1.9) that have only the heading change. The build script left them out of the 123 pages he approved. They wait in `drafts/pages/` with `tools/release_2026-12-25h.json`.
+His words: "Draft the smaller items. About 350 items, the heading test and the award sentence; nothing goes live." Of the 349 open items, 240 are drafted, 97 were already settled, and 12 are held. The review page is `drafts/REVIEW-BATCH-4.html`. The outcome of each item is in `drafts/batch4_outcomes.json`. He approved the draft wording on December 25, 2026, and then said "Publish batch 4". It is live as batch GW. Four Chapter 1 pages followed separately (1, 1.3, 1.6 and 1.9) that have only the heading change. The build script left them out of the 123 pages he approved. He then said "Save the four pages", and they are live too (`tools/release_2026-12-25h.json`).
 
 | Item | Changes on the review page | Decision |
 |---|---|---|

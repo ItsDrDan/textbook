@@ -39,7 +39,8 @@
 - [x] Accessibility statement and report corrected (batch GV)
 - [x] Award sentence, picture license and recording license added (batch GW)
 - [ ] **You:** read the two thiamine abstracts cited in Problem 13.52
-- [ ] **You:** decide on the last 4 pages of the Chapter 1 heading test, and listen to one page with a screen reader
+- [x] Heading test live on all 12 Chapter 1 pages
+- [ ] **You:** listen to one Chapter 1 page with a screen reader, then decide on Chapters 2 to 15
 
 ## Needs another person
 

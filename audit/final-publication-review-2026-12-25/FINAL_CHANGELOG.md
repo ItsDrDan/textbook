@@ -37,7 +37,7 @@ The author reviewed 311 changes and approved all of them. Old and new text side 
 | Part | What changed |
 |---|---|
 | Page text | 123 pages: 240 smaller findings, 17 new practice problems, the award sentence. Every page was read back. 116 match exactly. On 7 pages LibreTexts stored the same text with its own markup |
-| Heading test | 8 Chapter 1 pages. LibreTexts keeps the heading code, and the look does not change. 4 pages (1, 1.3, 1.6, 1.9) are not published yet |
+| Heading test | 12 Chapter 1 pages. LibreTexts keeps the heading code, and the look does not change. Pages 1, 1.3, 1.6 and 1.9 were saved last (`tools/release_2026-12-25h.json`) |
 | Glossary | 12 new entries, section numbers and other names. 18 key term tags moved or added |
 | Question bank | 88 questions in 11 files, all answered right on the live site, and 2 print practice links |
 | Widget | `js/fbx.js` (lettered rings are described by ring order) and `anim.html` (main area and heading) |
