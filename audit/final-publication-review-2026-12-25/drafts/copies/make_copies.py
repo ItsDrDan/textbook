@@ -50,6 +50,8 @@ for x in fixes:
         if o is None: o = stored(n, 'k') or stored(n, 't'); nw = o + ',' + nw
         assert o; fx.append(dict(id=x['id'], field='raw', old=o, new=nw, why=why))
     else: fx.append(dict(id=x['id'], field=x['field'], old=x['old'], new=x['new'], why=why))
+o = stored(1161, 'src'); assert 'hybridization of each carbon' in FB[1161]['q'] and o
+fx.append(dict(id='3B-1161', field='raw', old=o, new=o + ',"off":1', why='Retired: CHEM 3B does not teach hybridization (Dr. Dan, 2026-12-26). The question keeps its place so no id moves.'))
 json.dump(fx, open('finalboss_fixes.json', 'w'), indent=1, ensure_ascii=False)
 O, N = OLDJS.splitlines(), NEWJS.splitlines(); hp = FD + '/index.html'; h = open(hp).read(); L = h.splitlines()
 done = skipped = 0

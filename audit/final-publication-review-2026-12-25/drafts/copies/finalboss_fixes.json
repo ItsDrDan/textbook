@@ -2273,5 +2273,12 @@
   "old": "Tetrahedral needs four electron groups, as in an sp<sup>3</sup> carbon with four single bonds.",
   "new": "Tetrahedral needs four electron groups, as in a carbon with four single bonds.",
   "why": "CHEM 3B counts electron groups and does not use sp², sp³ or sp."
+ },
+ {
+  "id": "3B-1161",
+  "field": "raw",
+  "old": "\"src\":\"aromatic-2026-12\"",
+  "new": "\"src\":\"aromatic-2026-12\",\"off\":1",
+  "why": "Retired: CHEM 3B does not teach hybridization (Dr. Dan, 2026-12-26). The question keeps its place so no id moves."
  }
 ]
