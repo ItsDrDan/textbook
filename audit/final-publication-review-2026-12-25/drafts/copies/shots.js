@@ -1,0 +1,10 @@
+/* node shots.js <copies folder> <out folder>: phone and desktop pictures of changed questions in the real pages */
+const { chromium } = require('playwright'); const { spawn } = require('child_process'); const [D, O] = process.argv.slice(2);
+(async () => { const s = spawn('python3', ['-m', 'http.server', '8791', '--bind', '127.0.0.1', '-d', D], { stdio: 'ignore' }); await new Promise(r => setTimeout(r, 900)); const b = await chromium.launch();
+  const shot = async (r, w, ids) => { const c = await b.newContext({ viewport: { width: w, height: 800 }, deviceScaleFactor: 1 }); await c.route(/script\.google|firebase|firestore/, x => x.abort()); const p = await c.newPage(); await p.goto(`http://127.0.0.1:8791/${r}/index.html?preview=1&mute=1`); await p.waitForTimeout(900);
+    await p.evaluate(([ids, r]) => { const box = document.createElement('div'); box.id = 'zz'; box.style.cssText = 'position:absolute;left:0;top:0;z-index:99999;background:#fff;width:100%;padding:8px;box-sizing:border-box;display:grid;gap:10px' + (innerWidth > 700 ? ';grid-template-columns:1fr 1fr' : ''); document.body.appendChild(box);
+      if (r === 'finalexam') return fetch('data/bank-3B.json').then(x => x.json()).then(B => ids.forEach(i => { const h = document.createElement('div'); h.innerHTML = '<b>3B-' + i + '</b> ' + qHTML(B[i]); box.appendChild(h); }));
+      const d = JSON.parse(document.getElementById('fbxItems').textContent); ids.forEach(i => { const h = document.createElement('div'); box.appendChild(h); FBX.mount(h, [d.items.find(q => q.id === 'fb-3B-' + i)], { topics: d.topics, storageKey: 't' + i, shuffle: false }); h.querySelector('.fbx-opt[data-k="0"]').click(); h.querySelector('.fbx-check').click(); }); }, [ids, r]);
+    await p.waitForTimeout(500); await p.locator('#zz').screenshot({ path: `${O}/${r}-${w}.png` }); await c.close(); };
+  await Promise.all([shot('organicreactions', 390, ['0237', '0914', '0681']), shot('functionalgroups', 1200, ['0917', '0396', '0782', '0777']), shot('aminoacids', 390, ['0445', '0195']), shot('finalexam', 1200, [312, 480, 819, 820, 842, 875])]);
+  await b.close(); s.kill(); })();

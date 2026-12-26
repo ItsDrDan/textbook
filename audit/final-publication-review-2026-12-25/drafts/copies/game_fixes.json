@@ -1,0 +1,6833 @@
+[
+ {
+  "game": "carbohydrates",
+  "id": "fb-3B-0185",
+  "kind": "text",
+  "field": "q",
+  "old": "In poorly controlled diabetes, excess glucose in the lens of the eye is converted to sorbitol, which contributes to cataracts. Sorbitol is",
+  "new": "When blood glucose stays high in diabetes, excess glucose in the lens of the eye is converted to sorbitol, which contributes to cataracts. Sorbitol is"
+ },
+ {
+  "game": "carbohydrates",
+  "id": "fb-3B-0420",
+  "kind": "text",
+  "field": "q",
+  "old": "A Haworth projection of a D-hexopyranose shows the –OH on C1 pointing up, the –OH on C2 pointing down, the –OH on C3 pointing up and the –OH on C4 pointing up. Which sugar is it?",
+  "new": "A Haworth projection of a D-aldohexose in its six-membered (pyranose) ring shows the –OH on C1 pointing up, the –OH on C2 pointing down, the –OH on C3 pointing up and the –OH on C4 pointing up. Which sugar is it?"
+ },
+ {
+  "game": "carbohydrates",
+  "id": "fb-3B-0421",
+  "kind": "text",
+  "field": "q",
+  "old": "A food-science student heats four sugar solutions with Benedict's reagent (blue Cu<sup>2+</sup>). Which solution forms an orange-red precipitate?",
+  "new": "A food-science student heats four solutions with Benedict's reagent (blue Cu<sup>2+</sup>). Which solution forms a brick-red precipitate?"
+ },
+ {
+  "game": "carbohydrates",
+  "id": "fb-3B-0426",
+  "kind": "text",
+  "field": "w",
+  "old": "Sucrose + H<sub>2</sub>O → glucose + fructose, a 1 : 1 ratio. 34.2 g ÷ 342.3 g mol⁻¹ = 0.0999 mol sucrose → 0.0999 mol glucose × 180.16 g mol⁻¹ = <b>18.0 g</b>. 36.0 g assumes two glucose per sucrose, which is true for maltose, not sucrose.",
+  "new": "Sucrose + H<sub>2</sub>O → glucose + fructose, a 1 : 1 ratio. 34.2 g ÷ 342.3 g/mol = 0.0999 mol sucrose → 0.0999 mol glucose × 180.16 g/mol = <b>18.0 g</b>. 36.0 g assumes two glucose per sucrose, which is true for maltose, not sucrose."
+ },
+ {
+  "game": "carbohydrates",
+  "id": "fb-3B-0426",
+  "kind": "text",
+  "field": "f",
+  "old": [
+   {
+    "type": "table",
+    "head": [
+     "Substance",
+     "Molar mass (g mol<sup>−1</sup>)"
+    ],
+    "rows": [
+     [
+      "sucrose",
+      "342.3"
+     ],
+     [
+      "glucose",
+      "180.16"
+     ]
+    ]
+   }
+  ],
+  "new": [
+   {
+    "type": "table",
+    "head": [
+     "Substance",
+     "Molar mass (g/mol)"
+    ],
+    "rows": [
+     [
+      "sucrose",
+      "342.3"
+     ],
+     [
+      "glucose",
+      "180.16"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "game": "carbohydrates",
+  "id": "fb-3B-0980",
+  "kind": "text",
+  "field": "x[1]",
+  "old": "A β(1→4) glucose pair is cellobiose, from cellulose. Maltase does not break β bonds, and humans cannot digest them.",
+  "new": "A β(1→4) glucose pair is cellobiose, from cellulose. Maltase does not break β bonds, and no human enzyme breaks the β(1→4) links of cellulose."
+ },
+ {
+  "game": "aminoacids",
+  "id": "fb-3B-0147",
+  "kind": "text",
+  "field": "q",
+  "old": "Not counting the stop codon, how many mRNA nucleotides are needed to code for a polypeptide of 50 amino acids?",
+  "new": "Not counting the stop codon, how many mRNA nucleotides are needed to code for a protein chain of 50 amino acids?"
+ },
+ {
+  "game": "aminoacids",
+  "id": "fb-3B-0192",
+  "kind": "text",
+  "field": "w",
+  "old": "<b>Lysine</b> is essential (along with His, Ile, Leu, Met, Phe, Thr, Trp and Val). Alanine, glutamate and serine are made from pyruvate, α-ketoglutarate and a glycolysis intermediate. Corn is low in lysine, so corn-based diets need complementary proteins.",
+  "new": "<b>Lysine</b> is essential (along with His, Ile, Leu, Met, Phe, Thr, Trp and Val, plus Arg, which this course counts as the conditionally essential tenth). Alanine, glutamate and serine are made from pyruvate, α-ketoglutarate and a glycolysis intermediate. Corn is low in lysine, so corn-based diets need complementary proteins."
+ },
+ {
+  "game": "aminoacids",
+  "id": "fb-3B-0195",
+  "kind": "text",
+  "field": "f",
+  "old": [
+   {
+    "type": "table",
+    "head": [
+     "Amino acid",
+     "pI"
+    ],
+    "rows": [
+     [
+      "lysine",
+      "9.7"
+     ],
+     [
+      "glycine",
+      "6.0"
+     ],
+     [
+      "aspartic acid",
+      "2.8"
+     ]
+    ]
+   }
+  ],
+  "new": [
+   {
+    "type": "table",
+    "head": [
+     "Amino acid",
+     "pI"
+    ],
+    "rows": [
+     [
+      "lysine",
+      "9.7"
+     ],
+     [
+      "glycine",
+      "6.0"
+     ],
+     [
+      "aspartic acid",
+      "3.0"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "game": "aminoacids",
+  "id": "fb-3B-0445",
+  "kind": "text",
+  "field": "c[2]",
+  "old": "the folded three-dimensional shape",
+  "new": "quaternary structure (if the subunits are joined by disulfides)"
+ },
+ {
+  "game": "aminoacids",
+  "id": "fb-3B-0445",
+  "kind": "text",
+  "field": "h",
+  "old": "The primary structure is the amino acid sequence held by peptide bonds. Are disulfide bonds part of that chain?",
+  "new": "For each level of structure, ask what holds it together. Which level would still be the same if every –S–S– link were cut?"
+ },
+ {
+  "game": "aminoacids",
+  "id": "fb-3B-0445",
+  "kind": "text",
+  "field": "x[2]",
+  "old": "The folded 3-D shape depends partly on disulfide bonds, so breaking them changes it.",
+  "new": "Disulfides between separate chains help hold quaternary structure, so cutting them can change it. Look for the level held only by peptide bonds."
+ },
+ {
+  "game": "aminoacids",
+  "id": "fb-3B-0447",
+  "kind": "text",
+  "field": "c[0]",
+  "old": "189.17 g mol⁻¹",
+  "new": "189.17 g/mol"
+ },
+ {
+  "game": "aminoacids",
+  "id": "fb-3B-0447",
+  "kind": "text",
+  "field": "c[1]",
+  "old": "225.21 g mol⁻¹",
+  "new": "225.21 g/mol"
+ },
+ {
+  "game": "aminoacids",
+  "id": "fb-3B-0447",
+  "kind": "text",
+  "field": "c[2]",
+  "old": "207.19 g mol⁻¹",
+  "new": "207.19 g/mol"
+ },
+ {
+  "game": "aminoacids",
+  "id": "fb-3B-0447",
+  "kind": "text",
+  "field": "c[3]",
+  "old": "243.23 g mol⁻¹",
+  "new": "243.23 g/mol"
+ },
+ {
+  "game": "aminoacids",
+  "id": "fb-3B-0447",
+  "kind": "text",
+  "field": "w",
+  "old": "A tripeptide has 2 peptide bonds, so 2 H<sub>2</sub>O are lost: 3(75.07) − 2(18.02) = 225.21 − 36.04 = <b>189.17 g mol⁻¹</b>. 225.21 forgets the water lost; 207.19 removes only one water; 243.23 adds a water instead of removing them.",
+  "new": "A tripeptide has 2 peptide bonds, so 2 H<sub>2</sub>O are lost: 3(75.07) − 2(18.02) = 225.21 − 36.04 = <b>189.17 g/mol</b>. 225.21 forgets the water lost; 207.19 removes only one water; 243.23 adds a water instead of removing them."
+ },
+ {
+  "game": "aminoacids",
+  "id": "fb-3B-0447",
+  "kind": "text",
+  "field": "f",
+  "old": [
+   {
+    "type": "table",
+    "head": [
+     "Substance",
+     "Molar mass (g mol<sup>−1</sup>)"
+    ],
+    "rows": [
+     [
+      "glycine",
+      "75.07"
+     ],
+     [
+      "water",
+      "18.02"
+     ]
+    ]
+   }
+  ],
+  "new": [
+   {
+    "type": "table",
+    "head": [
+     "Substance",
+     "Molar mass (g/mol)"
+    ],
+    "rows": [
+     [
+      "glycine",
+      "75.07"
+     ],
+     [
+      "water",
+      "18.02"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "game": "aminoacids",
+  "id": "fb-3B-0745",
+  "kind": "text",
+  "field": "c[2]",
+  "old": "Polar acidic",
+  "new": "Acidic"
+ },
+ {
+  "game": "aminoacids",
+  "id": "fb-3B-0745",
+  "kind": "text",
+  "field": "c[3]",
+  "old": "Polar basic",
+  "new": "Basic"
+ },
+ {
+  "game": "aminoacids",
+  "id": "fb-3B-0745",
+  "kind": "text",
+  "field": "x[1]",
+  "old": "Nonpolar side chains contain only C and H. This side chain, –CH<sub>2</sub>OH, has an O–H group.",
+  "new": "Nonpolar side chains are almost all C and H. This side chain, –CH<sub>2</sub>OH, has an O–H group."
+ },
+ {
+  "game": "aminoacids",
+  "id": "fb-3B-0746",
+  "kind": "text",
+  "field": "c[0]",
+  "old": "Polar acidic",
+  "new": "Acidic"
+ },
+ {
+  "game": "aminoacids",
+  "id": "fb-3B-0746",
+  "kind": "text",
+  "field": "c[3]",
+  "old": "Polar basic",
+  "new": "Basic"
+ },
+ {
+  "game": "aminoacids",
+  "id": "fb-3B-0746",
+  "kind": "text",
+  "field": "x[1]",
+  "old": "A nonpolar side chain has only C and H. This side chain ends in a charged –COO<sup>−</sup> group.",
+  "new": "A nonpolar side chain is almost all C and H. This side chain ends in a charged –COO<sup>−</sup> group."
+ },
+ {
+  "game": "aminoacids",
+  "id": "fb-3B-0747",
+  "kind": "text",
+  "field": "c[0]",
+  "old": "Polar basic",
+  "new": "Basic"
+ },
+ {
+  "game": "aminoacids",
+  "id": "fb-3B-0747",
+  "kind": "text",
+  "field": "c[3]",
+  "old": "Polar acidic",
+  "new": "Acidic"
+ },
+ {
+  "game": "aminoacids",
+  "id": "fb-3B-0747",
+  "kind": "text",
+  "field": "x[1]",
+  "old": "A nonpolar side chain has only C and H. This side chain ends in a charged –NH<sub>3</sub><sup>+</sup> group.",
+  "new": "A nonpolar side chain is almost all C and H. This side chain ends in a charged –NH<sub>3</sub><sup>+</sup> group."
+ },
+ {
+  "game": "aminoacids",
+  "id": "fb-3B-0748",
+  "kind": "text",
+  "field": "c[2]",
+  "old": "Polar acidic",
+  "new": "Acidic"
+ },
+ {
+  "game": "aminoacids",
+  "id": "fb-3B-0748",
+  "kind": "text",
+  "field": "c[3]",
+  "old": "Polar basic",
+  "new": "Basic"
+ },
+ {
+  "game": "aminoacids",
+  "id": "fb-3B-0749",
+  "kind": "text",
+  "field": "c[2]",
+  "old": "Polar acidic",
+  "new": "Acidic"
+ },
+ {
+  "game": "aminoacids",
+  "id": "fb-3B-0749",
+  "kind": "text",
+  "field": "c[3]",
+  "old": "Polar basic",
+  "new": "Basic"
+ },
+ {
+  "game": "aminoacids",
+  "id": "fb-3B-0749",
+  "kind": "text",
+  "field": "x[1]",
+  "old": "Nonpolar side chains contain only C and H. This side chain ends in a –CONH<sub>2</sub> group with polar C=O and N–H bonds.",
+  "new": "Nonpolar side chains are almost all C and H. This side chain ends in a –CONH<sub>2</sub> group with polar C=O and N–H bonds."
+ },
+ {
+  "game": "aminoacids",
+  "id": "fb-3B-0750",
+  "kind": "text",
+  "field": "h",
+  "old": "A nonpolar side chain contains only carbon and hydrogen.",
+  "new": "Look for the side chain made only of carbon and hydrogen."
+ },
+ {
+  "game": "aminoacids",
+  "id": "fb-3B-0869",
+  "kind": "text",
+  "field": "h",
+  "old": "The coil is the helix; the side-by-side strands are the sheet. Both are backbone hydrogen-bond patterns, so they belong to the same structural level.",
+  "new": "Match each shape to its name. Then ask what holds both patterns together: backbone C=O and N–H groups, or side chains?"
+ },
+ {
+  "game": "aminoacids",
+  "id": "fb-3B-0872",
+  "kind": "text",
+  "field": "w",
+  "old": "Curve 2 lies to the right: at any O<sub>2</sub> pressure hemoglobin is <b>less saturated</b>, so it holds O<sub>2</sub> less tightly and unloads it more readily where CO<sub>2</sub> and H<sup>+</sup> are high (the Bohr effect), delivering O<sub>2</sub> where it is needed. Curve 2 still reaches high saturation at high O<sub>2</sub> pressure, so hemoglobin is not denatured.",
+  "new": "Curve 2 lies to the right: at any O<sub>2</sub> pressure hemoglobin is <b>less saturated</b>, so it holds O<sub>2</sub> less tightly and unloads it more readily where CO<sub>2</sub> and H<sup>+</sup> are high, delivering O<sub>2</sub> where it is needed. Curve 2 still reaches high saturation at high O<sub>2</sub> pressure, so hemoglobin is not denatured."
+ },
+ {
+  "game": "aminoacids",
+  "id": "fb-3B-0873",
+  "kind": "text",
+  "field": "w",
+  "old": "From the curve, saturation is about 98% at 100 mmHg (lungs) and about 77% at 40 mmHg (tissue). The difference, roughly 98 − 77 ≈ <b>20%</b>, is the fraction of sites that released O<sub>2</sub>. \"75%\" is the saturation remaining in the tissue, not the amount unloaded; the sigmoid shape means most of the O<sub>2</sub> stays bound until the pressure falls further, as in exercising muscle.",
+  "new": "From the curve, saturation is about 98% at 100 mmHg (lungs) and about 77% at 40 mmHg (tissue). The difference, roughly 98 − 77 ≈ <b>20%</b>, is the fraction of sites that released O<sub>2</sub>. \"75%\" is the saturation remaining in the tissue, not the amount unloaded; the S shape of the curve means most of the O<sub>2</sub> stays bound until the pressure falls further, as in exercising muscle."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0003",
+  "kind": "text",
+  "field": "h",
+  "old": "Look for an electronegative atom (F, N, O) whose bond dipole is not canceled by symmetry.",
+  "new": "Look for an electronegative atom (such as O, N, F or Cl) whose bond dipole is not canceled by symmetry."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0033",
+  "kind": "text",
+  "field": "w",
+  "old": "Naphthalene (C<sub>10</sub>H<sub>8</sub>) is <b>two benzene rings sharing one side</b>. Larger fused-ring aromatics, such as benzo[a]pyrene in cigarette smoke, are carcinogens.",
+  "new": "Naphthalene (C<sub>10</sub>H<sub>8</sub>) is <b>two benzene rings sharing one side</b>. Many larger fused-ring aromatics, such as benzo[a]pyrene in cigarette smoke, are carcinogens."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0039",
+  "kind": "text",
+  "field": "x[3]",
+  "old": "A sulfide has S between two carbon groups, with no H on S. Here the S carries an H.",
+  "new": "A thioether has S between two carbon groups, with no H on S. Here the S carries an H."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0041",
+  "kind": "text",
+  "field": "w",
+  "old": "Phenol partly ionizes to phenoxide and H<sub>3</sub>O<sup>+</sup>, so <b>phenol is a weak acid</b>; ethanol does not ionize appreciably. This mild acidity is part of why phenols act as antiseptics.",
+  "new": "Phenol partly ionizes to phenoxide and H<sub>3</sub>O<sup>+</sup>, so <b>phenol is a weak acid</b>; ethanol does not ionize appreciably. Phenols are also antiseptics: they pass into bacterial cells and denature proteins."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0063",
+  "kind": "text",
+  "field": "q",
+  "old": "Only one enantiomer of many drugs (for example, the S form of ibuprofen) is responsible for the drug's effect. Why can enantiomers act differently in the body?",
+  "new": "Only one enantiomer of many drugs (for example, ibuprofen) is responsible for the drug's effect. Why can enantiomers act differently in the body?"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0089",
+  "kind": "text",
+  "field": "q",
+  "old": "Nylon 6,6, used in sutures, is a polyamide made from hexanedioic acid and 1,6-hexanediamine. What linkage joins the monomers?",
+  "new": "Nylon-6,6, used in sutures, is a polyamide made from hexanedioic acid and 1,6-hexanediamine. What linkage joins the monomers?"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0227",
+  "kind": "text",
+  "field": "w",
+  "old": "Ethylene glycol has two –OH groups on only two carbons and mixes with water in all proportions: <b>HOCH<sub>2</sub>CH<sub>2</sub>OH</b>. 1-Butanol and diethyl ether dissolve only slightly (about 7 g per 100 mL); pentane is nonpolar and insoluble.",
+  "new": "Ethylene glycol has two –OH groups on only two carbons and mixes with water in all proportions: <b>HOCH<sub>2</sub>CH<sub>2</sub>OH</b>. 1-Butanol and diethyl ether are only moderately soluble (about 7 to 8 g per 100 mL); pentane is nonpolar and insoluble."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0228",
+  "kind": "text",
+  "field": "w",
+  "old": "Oxygen has 2 bonding groups and 2 lone pairs = 4 electron groups (tetrahedral arrangement), so the molecular shape is <b>bent, about 109°</b>, like water. Because it is bent, the C–O dipoles do not cancel and the ether is polar.",
+  "new": "Oxygen has 2 bonding groups and 2 lone pairs = 4 electron groups (tetrahedral arrangement), so the molecular shape is <b>bent, about 109°</b> (the same four-group pattern as water, whose angle is squeezed to about 105°). Because it is bent, the C–O dipoles do not cancel and the ether is polar."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0234",
+  "kind": "text",
+  "field": "c[0]",
+  "old": "151.16 g mol⁻¹",
+  "new": "151.16 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0234",
+  "kind": "text",
+  "field": "c[1]",
+  "old": "135.16 g mol⁻¹",
+  "new": "135.16 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0234",
+  "kind": "text",
+  "field": "c[2]",
+  "old": "43.03 g mol⁻¹",
+  "new": "43.03 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0234",
+  "kind": "text",
+  "field": "c[3]",
+  "old": "137.15 g mol⁻¹",
+  "new": "137.15 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0234",
+  "kind": "text",
+  "field": "w",
+  "old": "8(12.01) + 9(1.008) + 1(14.01) + 2(16.00) = 96.08 + 9.072 + 14.01 + 32.00 = <b>151.16 g mol⁻¹</b>. 43.03 comes from adding one of each atom without the subscripts; 135.16 uses only one O; 137.15 leaves out the nitrogen.",
+  "new": "8(12.01) + 9(1.008) + 1(14.01) + 2(16.00) = 96.08 + 9.072 + 14.01 + 32.00 = <b>151.16 g/mol</b>. 43.03 comes from adding one of each atom without the subscripts; 135.16 uses only one O; 137.15 leaves out the nitrogen."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0235",
+  "kind": "text",
+  "field": "c[0]",
+  "old": "90.08 g mol⁻¹",
+  "new": "90.08 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0235",
+  "kind": "text",
+  "field": "c[1]",
+  "old": "89.07 g mol⁻¹",
+  "new": "89.07 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0235",
+  "kind": "text",
+  "field": "c[2]",
+  "old": "88.06 g mol⁻¹",
+  "new": "88.06 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0235",
+  "kind": "text",
+  "field": "c[3]",
+  "old": "74.08 g mol⁻¹",
+  "new": "74.08 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0235",
+  "kind": "text",
+  "field": "w",
+  "old": "Formula C<sub>3</sub>H<sub>6</sub>O<sub>3</sub>: 3(12.01) + 6(1.008) + 3(16.00) = 36.03 + 6.048 + 48.00 = <b>90.08 g mol⁻¹</b>. Missing one H on an –OH gives 89.07; dropping one O (C<sub>3</sub>H<sub>6</sub>O<sub>2</sub>) gives 74.08.",
+  "new": "Formula C<sub>3</sub>H<sub>6</sub>O<sub>3</sub>: 3(12.01) + 6(1.008) + 3(16.00) = 36.03 + 6.048 + 48.00 = <b>90.08 g/mol</b>. Missing one H on an –OH gives 89.07; dropping one O (C<sub>3</sub>H<sub>6</sub>O<sub>2</sub>) gives 74.08."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0250",
+  "kind": "text",
+  "field": "w",
+  "old": "1-Propanethiol has an –SH group: <b>CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>SH</b>. CH<sub>3</sub>CH<sub>2</sub>SCH<sub>3</sub> has S between two carbons (a sulfide), CH<sub>3</sub>SSCH<sub>3</sub> is a disulfide, and the –OH compound is an alcohol.",
+  "new": "1-Propanethiol has an –SH group: <b>CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>SH</b>. CH<sub>3</sub>CH<sub>2</sub>SCH<sub>3</sub> has S between two carbons (a thioether), CH<sub>3</sub>SSCH<sub>3</sub> is a disulfide, and the –OH compound is an alcohol."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0250",
+  "kind": "text",
+  "field": "x[1]",
+  "old": "Here the S is between two carbons with no H on it, so this is a sulfide, the sulfur version of an ether.",
+  "new": "Here the S is between two carbons with no H on it, so this is a thioether, the sulfur version of an ether."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0383",
+  "kind": "text",
+  "field": "w",
+  "old": "The N is bonded to two carbons (the CH and the CH<sub>3</sub>) and one H: <b>secondary (2°)</b>. Calling it 1° comes from using the alcohol rule (looking at the carbon) instead of counting carbons on N.",
+  "new": "The N is bonded to two carbons (the CH and the CH<sub>3</sub>) and one H: <b>secondary (2°)</b>. Calling it 1° misses the CH<sub>3</sub> on N: every carbon bonded directly to the nitrogen counts."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0383",
+  "kind": "text",
+  "field": "x[1]",
+  "old": "That comes from counting carbons on the neighboring carbon, the alcohol rule. For amines, count carbons bonded directly to N: here CH and CH<sub>3</sub>.",
+  "new": "A primary amine has only one carbon on N (an –NH<sub>2</sub> group). This N is bonded to two carbons, the chain CH and a CH<sub>3</sub>, and has one H."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0392",
+  "kind": "text",
+  "field": "c[3]",
+  "old": "enantiomers",
+  "new": "different compounds, not isomers"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0392",
+  "kind": "text",
+  "field": "x[3]",
+  "old": "Enantiomers are mirror images with identical connections. Here the atoms are connected differently.",
+  "new": "Count the atoms: both are C<sub>4</sub>H<sub>8</sub>O. Compounds with the same formula are isomers of some kind."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0393",
+  "kind": "text",
+  "field": "q",
+  "old": "A student writes 2-butanol two ways: CH<sub>3</sub>CH<sub>2</sub>CH(OH)CH<sub>3</sub> and CH<sub>3</sub>CH(OH)CH<sub>2</sub>CH<sub>3</sub>. How are these two formulas related?",
+  "new": "A student writes two condensed formulas: CH<sub>3</sub>CH<sub>2</sub>CH(OH)CH<sub>3</sub> and CH<sub>3</sub>CH(OH)CH<sub>2</sub>CH<sub>3</sub>. How are these two formulas related?"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0396",
+  "kind": "replace",
+  "old": {
+   "id": "fb-3B-0396",
+   "t": "isomers",
+   "q": "Which of these alkene names is invalid, because the molecule cannot have cis and trans forms?",
+   "c": [
+    "cis-2-methyl-2-butene",
+    "cis-3-methyl-2-pentene",
+    "trans-4-methyl-2-pentene",
+    "trans-2-butene"
+   ],
+   "h": "Cis–trans isomerism needs each C=C carbon to carry two different groups.",
+   "w": "In 2-methyl-2-butene, (CH<sub>3</sub>)<sub>2</sub>C=CHCH<sub>3</sub>, C2 carries two identical CH<sub>3</sub> groups, so swapping sides gives the same molecule. <b>cis-2-Methyl-2-butene</b> is therefore not a valid name. In the other three, each C=C carbon has two different groups (e.g. 3-methyl-2-pentene: H/CH<sub>3</sub> on C2, CH<sub>3</sub>/CH<sub>2</sub>CH<sub>3</sub> on C3).",
+   "k": 0,
+   "d": 3
+  },
+  "new": {
+   "id": "fb-3B-0396",
+   "t": "isomers",
+   "q": "Which of these alkene names is invalid, because the molecule cannot have cis and trans forms?",
+   "c": [
+    "cis-2-methyl-2-butene",
+    "cis-2-pentene",
+    "trans-4-methyl-2-pentene",
+    "trans-2-butene"
+   ],
+   "h": "Cis–trans isomerism needs each C=C carbon to carry two different groups.",
+   "w": "In 2-methyl-2-butene, (CH<sub>3</sub>)<sub>2</sub>C=CHCH<sub>3</sub>, C2 carries two identical CH<sub>3</sub> groups, so swapping sides gives the same molecule. <b>cis-2-Methyl-2-butene</b> is therefore not a valid name. In the other three, each C=C carbon has two different groups (e.g. 2-pentene: H/CH<sub>3</sub> on C2, H/CH<sub>2</sub>CH<sub>3</sub> on C3).",
+   "k": 0,
+   "d": 3,
+   "y": [
+    "2-Pentene has H and CH<sub>3</sub> on one C=C carbon and H and CH<sub>2</sub>CH<sub>3</sub> on the other, so it does have cis and trans forms.",
+    "4-Methyl-2-pentene has two different groups on each C=C carbon, so a trans form exists. Check each name for a C=C carbon with two identical groups.",
+    "2-Butene has H and CH<sub>3</sub> on each C=C carbon, so it does have cis and trans forms."
+   ]
+  }
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0402",
+  "kind": "text",
+  "field": "q",
+  "old": "A <b>chiral</b> molecule (not meso) has exactly two chiral carbons. In a wedge-and-dash drawing, you swap two groups on BOTH chiral carbons. The new structure is",
+  "new": "A <b>chiral</b> molecule has exactly two chiral carbons. In a wedge-and-dash drawing, you swap two groups on BOTH chiral carbons. The new structure is"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0402",
+  "kind": "text",
+  "field": "w",
+  "old": "Each swap inverts one chiral carbon. Inverting both (all) chiral carbons gives the mirror image, and because the molecule is chiral, that mirror image is <b>the enantiomer</b>. (For a meso compound the mirror image is the same compound, which is why the stem says the molecule is chiral.) Inverting only one of the two would give a diastereomer; connectivity never changes, so it is not a constitutional isomer.",
+  "new": "Each swap inverts one chiral carbon. Inverting both (all) chiral carbons gives the mirror image, and because the molecule is chiral, that mirror image is <b>the enantiomer</b>. Inverting only one of the two would give a diastereomer; connectivity never changes, so it is not a constitutional isomer."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0408",
+  "kind": "text",
+  "field": "f",
+  "old": [
+   {
+    "type": "table",
+    "head": [
+     "Compound",
+     "Molar mass (g mol<sup>−1</sup>)"
+    ],
+    "rows": [
+     [
+      "acetic acid",
+      "60"
+     ],
+     [
+      "1-propanol",
+      "60"
+     ],
+     [
+      "propanal",
+      "58"
+     ],
+     [
+      "butane",
+      "58"
+     ]
+    ]
+   }
+  ],
+  "new": [
+   {
+    "type": "table",
+    "head": [
+     "Compound",
+     "Molar mass (g/mol)"
+    ],
+    "rows": [
+     [
+      "acetic acid",
+      "60"
+     ],
+     [
+      "1-propanol",
+      "60"
+     ],
+     [
+      "propanal",
+      "58"
+     ],
+     [
+      "butane",
+      "58"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0409",
+  "kind": "text",
+  "field": "c[0]",
+  "old": "234.34 g mol⁻¹",
+  "new": "234.34 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0409",
+  "kind": "text",
+  "field": "c[1]",
+  "old": "220.33 g mol⁻¹",
+  "new": "220.33 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0409",
+  "kind": "text",
+  "field": "c[2]",
+  "old": "218.34 g mol⁻¹",
+  "new": "218.34 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0409",
+  "kind": "text",
+  "field": "c[3]",
+  "old": "250.34 g mol⁻¹",
+  "new": "250.34 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0409",
+  "kind": "text",
+  "field": "w",
+  "old": "14(12.01) + 22(1.008) + 2(14.01) + 16.00 = 168.14 + 22.176 + 28.02 + 16.00 = <b>234.34 g mol⁻¹</b>. Counting only one N gives 220.33 g mol⁻¹.",
+  "new": "14(12.01) + 22(1.008) + 2(14.01) + 16.00 = 168.14 + 22.176 + 28.02 + 16.00 = <b>234.34 g/mol</b>. Counting only one N gives 220.33 g/mol."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0411",
+  "kind": "text",
+  "field": "h",
+  "old": "Molecules with O or N are generally polar. Which choice contains only C and H?",
+  "new": "Dipole–dipole forces and hydrogen bonds both need polar bonds. Which molecule has none?"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0412",
+  "kind": "text",
+  "field": "h",
+  "old": "Ortho = neighbors (1,2), meta = one carbon in between (1,3), para = opposite (1,4).",
+  "new": "Start at carbon 1 and count around the ring to carbon 4. Are the two Cl atoms neighbors, one carbon apart, or directly across the ring?"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0540",
+  "kind": "text",
+  "field": "w",
+  "old": "Two carbons on one side of the O and three on the other: <b>ethyl propyl ether</b>. Moving the O so it has one carbon on one side gives methyl butyl ether (same formula, wrong structure); diethyl ether has only four carbons; 1-pentanol has an OH at the end, not an O between carbons.",
+  "new": "Two carbons on one side of the O and three on the other: <b>ethyl propyl ether</b>. Moving the O so it has one carbon on one side gives butyl methyl ether (same formula, wrong structure); diethyl ether has only four carbons; 1-pentanol has an OH at the end, not an O between carbons."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0540",
+  "kind": "text",
+  "field": "x[1]",
+  "old": "Here the O has one carbon on one side and four on the other (methyl butyl ether). The formula has two carbons on one side and three on the other.",
+  "new": "Here the O has one carbon on one side and four on the other (butyl methyl ether). The formula has two carbons on one side and three on the other."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0551",
+  "kind": "text",
+  "field": "w",
+  "old": "The O is bonded to a CH<sub>2</sub> on one side and a CH<sub>3</sub> on the other, with no H on O: an ether, <b>ethyl methyl ether</b>. 1-Propanol and 2-propanol have the same formula (C<sub>3</sub>H<sub>8</sub>O) but contain O–H; the last drawing has an extra CH<sub>2</sub>.",
+  "new": "The O is bonded to a CH<sub>2</sub> on one side and a CH<sub>3</sub> on the other, with no H on O: an ether, <b>ethyl methyl ether</b>. 1-Propanol and 2-propanol have the same formula (C<sub>3</sub>H<sub>8</sub>O) but contain O–H; the remaining drawing has an extra CH<sub>2</sub>."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0558",
+  "kind": "text",
+  "field": "w",
+  "old": "Oxygen a has two bonds and two lone pairs, four groups arranged roughly tetrahedrally, so the C–O–C angle is <b>about 109.5°</b> (bent; the real value is a bit larger). Choosing 180° counts only the two bonds and ignores the lone pairs.",
+  "new": "Oxygen a has two bonds and two lone pairs, four groups arranged roughly tetrahedrally, so the C–O–C angle is <b>about 109.5°</b> (bent). Choosing 180° counts only the two bonds and ignores the lone pairs."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0560",
+  "kind": "text",
+  "field": "c[0]",
+  "old": "about 109.5° (pyramidal)",
+  "new": "about 109.5° (trigonal pyramidal)"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0560",
+  "kind": "text",
+  "field": "h",
+  "old": "This nitrogen has two bonds to carbon, one hidden H and one lone pair. How many groups is that?",
+  "new": "This nitrogen has two bonds to carbon, one H and one lone pair. How many groups is that?"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0560",
+  "kind": "text",
+  "field": "w",
+  "old": "N a has three bonds (two C and one H) plus one lone pair: four groups, pointing toward the corners of a tetrahedron, so the angle is <b>about 109.5°</b> (slightly less) and the shape around N is pyramidal. 120° trusts the zig-zag drawing and ignores the hidden H and the lone pair.",
+  "new": "N a has three bonds (two C and one H) plus one lone pair: four groups, pointing toward the corners of a tetrahedron, so the angle is <b>about 109.5°</b> (slightly less) and the shape around N is trigonal pyramidal. 120° trusts the zig-zag drawing and ignores the H on N and the lone pair."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0560",
+  "kind": "text",
+  "field": "x[1]",
+  "old": "Trigonal planar trusts the zig-zag drawing. This N also has a hidden H and a lone pair; count every group.",
+  "new": "Trigonal planar trusts the zig-zag drawing. This N also has an H and a lone pair; count every group."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0560",
+  "kind": "text",
+  "field": "x[2]",
+  "old": "180° would need only two electron groups. N <b>a</b> has two C, one hidden H and a lone pair.",
+  "new": "180° would need only two electron groups. N <b>a</b> has two C, one H and a lone pair."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0568",
+  "kind": "text",
+  "field": "w",
+  "old": "Both are five-carbon chains with the OH on C2 (2-pentanol); II is simply drawn from the other end. They are <b>the same compound drawn two ways</b>. Flipping a drawing left-to-right never makes an isomer.",
+  "new": "Both are five-carbon chains with the OH on C2 (2-pentanol); II is simply drawn from the other end. They are <b>the same compound drawn two ways</b>. Turning a drawing around on the page never makes an isomer."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0570",
+  "kind": "text",
+  "field": "x[1]",
+  "old": "Turn §B around: the branch is on the second carbon from the right end, so it is 2-methylpentane again, the same compound.",
+  "new": "Turn §B around: the branch is on the second carbon from the left end, so it is 2-methylpentane again, the same compound."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0575",
+  "kind": "text",
+  "field": "w",
+  "old": "Numbering from the end nearer the C=C puts it at C2 (never \"3-pentene\"). The CH<sub>3</sub> and the CH<sub>2</sub>CH<sub>3</sub> are on opposite sides, so it is <b>trans-2-pentene</b>. Choosing cis comes from looking at the H atoms (not drawn) instead of the carbon chain.",
+  "new": "Numbering from the end nearer the C=C puts it at C2 (never \"3-pentene\"). The CH<sub>3</sub> and the CH<sub>2</sub>CH<sub>3</sub> are on opposite sides, so it is <b>trans-2-pentene</b>. Choosing cis comes from comparing a carbon group on one double-bond carbon with the H (not drawn) on the other. Compare the two carbon groups with each other."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0576",
+  "kind": "text",
+  "field": "q",
+  "old": "<i>cis</i>-3-Hexen-1-ol gives freshly cut grass its smell. The hydrocarbon part is drawn below without the OH. What is its name?",
+  "new": "One compound that gives freshly cut grass its smell is an alcohol. Its hydrocarbon part is drawn below without the OH. What is the name of the hydrocarbon drawn?"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0581",
+  "kind": "text",
+  "field": "c[0]",
+  "old": "180.15 g mol⁻¹",
+  "new": "180.15 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0581",
+  "kind": "text",
+  "field": "c[1]",
+  "old": "173.10 g mol⁻¹",
+  "new": "173.10 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0581",
+  "kind": "text",
+  "field": "c[2]",
+  "old": "168.14 g mol⁻¹",
+  "new": "168.14 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0581",
+  "kind": "text",
+  "field": "c[3]",
+  "old": "94.00 g mol⁻¹",
+  "new": "94.00 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0581",
+  "kind": "text",
+  "field": "w",
+  "old": "Counting every carbon and every hidden H gives C<sub>9</sub>H<sub>8</sub>O<sub>4</sub>: 9(12.01) + 8(1.008) + 4(16.00) = <b>180.15 g mol⁻¹</b>. 173.10 g mol⁻¹ counts only the H atoms written on O or N and forgets the H atoms hidden on the carbons (the most common mistake); 168.14 g mol⁻¹ misses one carbon (count every corner and line end); 94 g mol⁻¹ adds atomic numbers instead of atomic masses.",
+  "new": "Counting every carbon and every hidden H gives C<sub>9</sub>H<sub>8</sub>O<sub>4</sub>: 9(12.01) + 8(1.008) + 4(16.00) = <b>180.15 g/mol</b>. 173.10 g/mol counts only the H atoms written on O or N and forgets the H atoms hidden on the carbons (the most common mistake); 168.14 g/mol misses one carbon (count every corner and line end); 94 g/mol adds atomic numbers instead of atomic masses."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0582",
+  "kind": "text",
+  "field": "c[0]",
+  "old": "151.16 g mol⁻¹",
+  "new": "151.16 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0582",
+  "kind": "text",
+  "field": "c[1]",
+  "old": "144.11 g mol⁻¹",
+  "new": "144.11 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0582",
+  "kind": "text",
+  "field": "c[2]",
+  "old": "139.15 g mol⁻¹",
+  "new": "139.15 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0582",
+  "kind": "text",
+  "field": "c[3]",
+  "old": "80.00 g mol⁻¹",
+  "new": "163.17 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0582",
+  "kind": "text",
+  "field": "w",
+  "old": "Counting every carbon and every hidden H gives C<sub>8</sub>H<sub>9</sub>NO<sub>2</sub>: 8(12.01) + 9(1.008) + 1(14.01) + 2(16.00) = <b>151.16 g mol⁻¹</b>. 144.11 g mol⁻¹ counts only the H atoms written on O or N and forgets the H atoms hidden on the carbons (the most common mistake); 139.15 g mol⁻¹ misses one carbon (count every corner and line end); 80 g mol⁻¹ adds atomic numbers instead of atomic masses.",
+  "new": "Counting every carbon and every hidden H gives C<sub>8</sub>H<sub>9</sub>NO<sub>2</sub>: 8(12.01) + 9(1.008) + 1(14.01) + 2(16.00) = <b>151.16 g/mol</b>. 144.11 g/mol counts only the H atoms written on O or N and forgets the H atoms hidden on the carbons (the most common mistake); 139.15 g/mol misses one carbon (count every corner and line end); 163.17 g/mol counts one carbon too many (9 instead of 8)."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0582",
+  "kind": "text",
+  "field": "x[3]",
+  "old": "That is what you get by adding atomic numbers. Use the atomic masses from the table, multiplied by the number of each atom.",
+  "new": "That total has one carbon too many. Count each corner and each line end once, and do not count the O or N atoms as carbons."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0583",
+  "kind": "text",
+  "field": "c[0]",
+  "old": "206.27 g mol⁻¹",
+  "new": "206.27 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0583",
+  "kind": "text",
+  "field": "c[1]",
+  "old": "189.14 g mol⁻¹",
+  "new": "189.14 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0583",
+  "kind": "text",
+  "field": "c[2]",
+  "old": "194.26 g mol⁻¹",
+  "new": "194.26 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0583",
+  "kind": "text",
+  "field": "c[3]",
+  "old": "112.00 g mol⁻¹",
+  "new": "112.00 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0583",
+  "kind": "text",
+  "field": "w",
+  "old": "Counting every carbon and every hidden H gives C<sub>13</sub>H<sub>18</sub>O<sub>2</sub>: 13(12.01) + 18(1.008) + 2(16.00) = <b>206.27 g mol⁻¹</b>. 189.14 g mol⁻¹ counts only the H atoms written on O or N and forgets the H atoms hidden on the carbons (the most common mistake); 194.26 g mol⁻¹ misses one carbon (count every corner and line end); 112 g mol⁻¹ adds atomic numbers instead of atomic masses.",
+  "new": "Counting every carbon and every hidden H gives C<sub>13</sub>H<sub>18</sub>O<sub>2</sub>: 13(12.01) + 18(1.008) + 2(16.00) = <b>206.27 g/mol</b>. 189.14 g/mol counts only the H atoms written on O or N and forgets the H atoms hidden on the carbons (the most common mistake); 194.26 g/mol misses one carbon (count every corner and line end); 112 g/mol adds atomic numbers instead of atomic masses."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0584",
+  "kind": "text",
+  "field": "c[0]",
+  "old": "162.23 g mol⁻¹",
+  "new": "162.23 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0584",
+  "kind": "text",
+  "field": "c[1]",
+  "old": "148.12 g mol⁻¹",
+  "new": "148.12 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0584",
+  "kind": "text",
+  "field": "c[2]",
+  "old": "150.22 g mol⁻¹",
+  "new": "150.22 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0584",
+  "kind": "text",
+  "field": "c[3]",
+  "old": "88.00 g mol⁻¹",
+  "new": "174.24 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0584",
+  "kind": "text",
+  "field": "w",
+  "old": "Counting every carbon and every hidden H gives C<sub>10</sub>H<sub>14</sub>N<sub>2</sub>: 10(12.01) + 14(1.008) + 2(14.01) = <b>162.23 g mol⁻¹</b>. 148.12 g mol⁻¹ counts only the H atoms written on O or N and forgets the H atoms hidden on the carbons (the most common mistake); 150.22 g mol⁻¹ misses one carbon (count every corner and line end); 88 g mol⁻¹ adds atomic numbers instead of atomic masses. Both N atoms count, including the ring N that has no H.",
+  "new": "Counting every carbon and every hidden H gives C<sub>10</sub>H<sub>14</sub>N<sub>2</sub>: 10(12.01) + 14(1.008) + 2(14.01) = <b>162.23 g/mol</b>. 148.12 g/mol leaves out every H atom: none is written in this drawing, so all 14 are hidden on the carbons (the most common mistake); 150.22 g/mol misses one carbon (count every corner and line end); 174.24 g/mol counts one carbon too many (11 instead of 10). Both N atoms count; neither one has an H."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0584",
+  "kind": "text",
+  "field": "x[3]",
+  "old": "That is what you get by adding atomic numbers. Use the atomic masses from the table, multiplied by the number of each atom.",
+  "new": "That total has one carbon too many. Count each corner and each line end once, and do not count the O or N atoms as carbons."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0585",
+  "kind": "text",
+  "field": "c[0]",
+  "old": "153.18 g mol⁻¹",
+  "new": "153.18 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0585",
+  "kind": "text",
+  "field": "c[1]",
+  "old": "146.12 g mol⁻¹",
+  "new": "146.12 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0585",
+  "kind": "text",
+  "field": "c[2]",
+  "old": "141.17 g mol⁻¹",
+  "new": "141.17 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0585",
+  "kind": "text",
+  "field": "c[3]",
+  "old": "82.00 g mol⁻¹",
+  "new": "82.00 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0585",
+  "kind": "text",
+  "field": "w",
+  "old": "Counting every carbon and every hidden H gives C<sub>8</sub>H<sub>11</sub>NO<sub>2</sub>: 8(12.01) + 11(1.008) + 1(14.01) + 2(16.00) = <b>153.18 g mol⁻¹</b>. 146.12 g mol⁻¹ counts only the H atoms written on O or N and forgets the H atoms hidden on the carbons (the most common mistake); 141.17 g mol⁻¹ misses one carbon (count every corner and line end); 82 g mol⁻¹ adds atomic numbers instead of atomic masses.",
+  "new": "Counting every carbon and every hidden H gives C<sub>8</sub>H<sub>11</sub>NO<sub>2</sub>: 8(12.01) + 11(1.008) + 1(14.01) + 2(16.00) = <b>153.18 g/mol</b>. 146.12 g/mol counts only the H atoms written on O or N and forgets the H atoms hidden on the carbons (the most common mistake); 141.17 g/mol misses one carbon (count every corner and line end); 82 g/mol adds atomic numbers instead of atomic masses."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0586",
+  "kind": "text",
+  "field": "c[0]",
+  "old": "90.08 g mol⁻¹",
+  "new": "90.08 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0586",
+  "kind": "text",
+  "field": "c[1]",
+  "old": "86.05 g mol⁻¹",
+  "new": "86.05 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0586",
+  "kind": "text",
+  "field": "c[2]",
+  "old": "78.07 g mol⁻¹",
+  "new": "78.07 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0586",
+  "kind": "text",
+  "field": "c[3]",
+  "old": "48.00 g mol⁻¹",
+  "new": "102.09 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0586",
+  "kind": "text",
+  "field": "w",
+  "old": "Counting every carbon and every hidden H gives C<sub>3</sub>H<sub>6</sub>O<sub>3</sub>: 3(12.01) + 6(1.008) + 3(16.00) = <b>90.08 g mol⁻¹</b>. 86.05 g mol⁻¹ counts only the H atoms written on O or N and forgets the H atoms hidden on the carbons (the most common mistake); 78.07 g mol⁻¹ misses one carbon (count every corner and line end); 48 g mol⁻¹ adds atomic numbers instead of atomic masses.",
+  "new": "Counting every carbon and every hidden H gives C<sub>3</sub>H<sub>6</sub>O<sub>3</sub>: 3(12.01) + 6(1.008) + 3(16.00) = <b>90.08 g/mol</b>. 86.05 g/mol counts only the H atoms written on O or N and forgets the H atoms hidden on the carbons (the most common mistake); 78.07 g/mol misses one carbon (count every corner and line end); 102.09 g/mol counts one carbon too many (4 instead of 3)."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0586",
+  "kind": "text",
+  "field": "x[3]",
+  "old": "That is what you get by adding atomic numbers. Use the atomic masses from the table, multiplied by the number of each atom.",
+  "new": "That total has one carbon too many. Count each corner and each line end once, and do not count the O or N atoms as carbons."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0587",
+  "kind": "text",
+  "field": "c[0]",
+  "old": "194.20 g mol⁻¹",
+  "new": "194.20 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0587",
+  "kind": "text",
+  "field": "c[1]",
+  "old": "136.17 g mol⁻¹",
+  "new": "136.17 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0587",
+  "kind": "text",
+  "field": "c[2]",
+  "old": "182.19 g mol⁻¹",
+  "new": "182.19 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0587",
+  "kind": "text",
+  "field": "c[3]",
+  "old": "102.00 g mol⁻¹",
+  "new": "102.00 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0587",
+  "kind": "text",
+  "field": "w",
+  "old": "8(12.01) + 10(1.008) + 4(14.01) + 2(16.00) = <b>194.20 g mol⁻¹</b>. 136.17 g mol⁻¹ ignores the subscripts on N and O; 182.19 g mol⁻¹ uses 7 carbons instead of 8; 102 g mol⁻¹ adds atomic numbers, not atomic masses.",
+  "new": "8(12.01) + 10(1.008) + 4(14.01) + 2(16.00) = <b>194.20 g/mol</b>. 136.17 g/mol ignores the subscripts on N and O; 182.19 g/mol uses 7 carbons instead of 8; 102 g/mol adds atomic numbers, not atomic masses."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0588",
+  "kind": "text",
+  "field": "c[0]",
+  "old": "234.34 g mol⁻¹",
+  "new": "234.34 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0588",
+  "kind": "text",
+  "field": "c[1]",
+  "old": "213.17 g mol⁻¹",
+  "new": "213.17 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0588",
+  "kind": "text",
+  "field": "c[2]",
+  "old": "222.33 g mol⁻¹",
+  "new": "222.33 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0588",
+  "kind": "text",
+  "field": "c[3]",
+  "old": "128.00 g mol⁻¹",
+  "new": "246.35 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0588",
+  "kind": "text",
+  "field": "w",
+  "old": "Counting every carbon and every hidden H gives C<sub>14</sub>H<sub>22</sub>N<sub>2</sub>O: 14(12.01) + 22(1.008) + 2(14.01) + 1(16.00) = <b>234.34 g mol⁻¹</b>. 213.17 g mol⁻¹ counts only the H atoms written on O or N and forgets the H atoms hidden on the carbons (the most common mistake); 222.33 g mol⁻¹ misses one carbon (count every corner and line end); 128 g mol⁻¹ adds atomic numbers instead of atomic masses.",
+  "new": "Counting every carbon and every hidden H gives C<sub>14</sub>H<sub>22</sub>N<sub>2</sub>O: 14(12.01) + 22(1.008) + 2(14.01) + 1(16.00) = <b>234.34 g/mol</b>. 213.17 g/mol counts only the H atoms written on O or N and forgets the H atoms hidden on the carbons (the most common mistake); 222.33 g/mol misses one carbon (count every corner and line end); 246.35 g/mol counts one carbon too many (15 instead of 14)."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0588",
+  "kind": "text",
+  "field": "x[3]",
+  "old": "That is what you get by adding atomic numbers. Use the atomic masses from the table, multiplied by the number of each atom.",
+  "new": "That total has one carbon too many. Count each corner and each line end once, and do not count the O or N atoms as carbons."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0599",
+  "kind": "text",
+  "field": "q",
+  "old": "Diethyl ether (ethoxyethane) is slightly soluble in water. Which picture shows a correct hydrogen bond (dotted line)?",
+  "new": "Diethyl ether (ethoxyethane) is moderately soluble in water. Which picture shows a correct hydrogen bond (dotted line)?"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0606",
+  "kind": "text",
+  "field": "q",
+  "old": "Water and N,N-dimethylethylamine (a 3° amine) are shown with a dotted line between them. Is the dotted line a hydrogen bond?",
+  "new": "Water and N,N-dimethylethanamine (a 3° amine) are shown with a dotted line between them. Is the dotted line a hydrogen bond?"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0609",
+  "kind": "text",
+  "field": "h",
+  "old": "Water can donate its H to any O or N lone pair. Which molecule has no O or N?",
+  "new": "Water can donate its H to a lone pair on O or N. What does a molecule need in order to accept it?"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0610",
+  "kind": "text",
+  "field": "w",
+  "old": "The <b>3° amine (N,N-dimethylethylamine)</b> has three carbons on N and no N–H, so it cannot donate a hydrogen bond to another molecule of itself. The 1° amine (two N–H) and the 2° amines (one N–H) can. A 3° amine still accepts hydrogen bonds from water through its N lone pair.",
+  "new": "The <b>3° amine (N,N-dimethylethanamine)</b> has three carbons on N and no N–H, so it cannot donate a hydrogen bond to another molecule of itself. The 1° amine (two N–H) and the 2° amines (one N–H) can. A 3° amine still accepts hydrogen bonds from water through its N lone pair."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0610",
+  "kind": "text",
+  "field": "x[2]",
+  "old": "This is a 2° amine (N-methylpropylamine). Its one N–H lets molecules hydrogen bond to each other.",
+  "new": "This is a 2° amine (methylpropylamine). Its one N–H lets molecules hydrogen bond to each other."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0614",
+  "kind": "text",
+  "field": "w",
+  "old": "Ethanol's O–H lets its molecules <b>hydrogen bond to each other</b>, which takes much more energy to overcome. The two have identical molar masses (46.07 g mol⁻¹), so dispersion cannot explain it. Dimethyl ether is actually polar (bent C–O–C), so it has dipole–dipole attractions, just no hydrogen bonds. Boiling never breaks covalent bonds.",
+  "new": "Ethanol's O–H lets its molecules <b>hydrogen bond to each other</b>, which takes much more energy to overcome. The two have identical molar masses (46.07 g/mol), so dispersion cannot explain it. Dimethyl ether is actually polar (bent C–O–C), so it has dipole–dipole attractions, just no hydrogen bonds. Boiling never breaks covalent bonds."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0615",
+  "kind": "text",
+  "field": "w",
+  "old": "Replacing the O–H hydrogen with CH<sub>3</sub> removes the hydrogen-bond donor, so anisole molecules <b>cannot hydrogen bond to each other</b> and anisole boils lower. Molar mass points the other way (anisole 108.13 g mol⁻¹ vs phenol 94.11 g mol⁻¹). Anisole is still polar (dipole–dipole), and both compounds have a benzene ring.",
+  "new": "Replacing the O–H hydrogen with CH<sub>3</sub> removes the hydrogen-bond donor, so anisole molecules <b>cannot hydrogen bond to each other</b> and anisole boils lower. Molar mass points the other way (anisole 108.13 g/mol vs phenol 94.11 g/mol). Anisole is still polar (dipole–dipole), and both compounds have a benzene ring."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0615",
+  "kind": "text",
+  "field": "x[1]",
+  "old": "Anisole is actually heavier (108 vs 94 g mol⁻¹), so molar mass would predict the opposite. Look at what the CH<sub>3</sub> replaced.",
+  "new": "Anisole is actually heavier (108 vs 94 g/mol), so molar mass would predict the opposite. Look at what the CH<sub>3</sub> replaced."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0622",
+  "kind": "text",
+  "field": "w",
+  "old": "<b>Butanoic acid</b> mixes with water in all proportions: its –COOH group has both a C=O and an O–H, so it accepts and donates hydrogen bonds to water. 1-Butanol (about 77 g L⁻¹) and butanal (about 71 g L⁻¹) are only partly soluble. Butane has no O or N and is nearly insoluble.",
+  "new": "<b>Butanoic acid</b> mixes with water in all proportions: its –COOH group has both a C=O and an O–H, so it accepts and donates hydrogen bonds to water. 1-Butanol (about 77 g/L) and butanal (about 71 g/L) are only partly soluble. Butane has no O or N and is nearly insoluble."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0623",
+  "kind": "text",
+  "field": "w",
+  "old": "<b>Hexane</b> has only C and H; it is nonpolar and cannot hydrogen bond with water, so it is essentially insoluble. 1-Hexanol, hexanoic acid and hexylamine each have a polar group that hydrogen bonds with water (all three are slightly soluble, about 6–12 g L⁻¹), even though their six-carbon chains limit how much dissolves.",
+  "new": "<b>Hexane</b> has only C and H; it is nonpolar and cannot hydrogen bond with water, so it is essentially insoluble. 1-Hexanol, hexanoic acid and hexylamine each have a polar group that hydrogen bonds with water (all three are slightly soluble, about 6–12 g/L), even though their six-carbon chains limit how much dissolves."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0624",
+  "kind": "text",
+  "field": "w",
+  "old": "Each has one –OH that hydrogen bonds with water, but the nonpolar chain gets longer from methanol (II, miscible) to 1-butanol (IV, about 77 g L⁻¹) to 1-hexanol (I, about 6 g L⁻¹) to 1-octanol (III, about 0.5 g L⁻¹). So <b>II > IV > I > III</b>. The reverse order comes from thinking bigger molecules have \"more\" to attract water; only the –OH does.",
+  "new": "Each has one –OH that hydrogen bonds with water, but the nonpolar chain gets longer from methanol (II, miscible) to 1-butanol (IV, about 77 g/L) to 1-hexanol (I, about 6 g/L) to 1-octanol (III, about 0.5 g/L). So <b>II > IV > I > III</b>. The reverse order comes from thinking bigger molecules have \"more\" to attract water; only the –OH does."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0625",
+  "kind": "text",
+  "field": "w",
+  "old": "<b>1,5-Pentanediol</b> has two –OH groups, one at each end, so it hydrogen bonds with water strongly enough to mix in all proportions. 1-Pentanol, with one –OH, dissolves only about 22 g L⁻¹; pentanal (one C=O, no O–H) about 12 g L⁻¹; pentane is insoluble. More polar groups on the same chain beat one polar group.",
+  "new": "<b>1,5-Pentanediol</b> has two –OH groups, one at each end, so it hydrogen bonds with water strongly enough to mix in all proportions. 1-Pentanol, with one –OH, dissolves only about 22 g/L; pentanal (one C=O, no O–H) about 12 g/L; pentane is insoluble. More polar groups on the same chain beat one polar group."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0626",
+  "kind": "text",
+  "field": "w",
+  "old": "The three alcohols hydrogen bond with water, and the shorter the chain the better: ethanol (III, miscible) > 1-butanol (IV, about 77 g L⁻¹) > 1-hexanol (I, about 6 g L⁻¹). Hexane (II) cannot hydrogen bond and is nearly insoluble: <b>III > IV > I > II</b>. Ranking IV above III assumes a bigger alcohol dissolves better; the extra CH<sub>2</sub> groups are nonpolar.",
+  "new": "The three alcohols hydrogen bond with water, and the shorter the chain the better: ethanol (III, miscible) > 1-butanol (IV, about 77 g/L) > 1-hexanol (I, about 6 g/L). Hexane (II) cannot hydrogen bond and is nearly insoluble: <b>III > IV > I > II</b>. Ranking IV above III assumes a bigger alcohol dissolves better; the extra CH<sub>2</sub> groups are nonpolar."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0627",
+  "kind": "text",
+  "field": "q",
+  "old": "1-Octanol, shown, has an –OH group but is almost insoluble in water (about 0.5 g L⁻¹). Why?",
+  "new": "1-Octanol, shown, has an –OH group but is almost insoluble in water (about 0.5 g/L). Why?"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0627",
+  "kind": "text",
+  "field": "w",
+  "old": "The –OH does hydrogen bond with water, but the 8-carbon chain is nonpolar and must push water molecules apart without forming hydrogen bonds. <b>The large nonpolar part dominates</b>, so 1-octanol barely dissolves. The –OH works fine at the end of a chain (methanol and ethanol mix completely), and size alone is not the issue: glucose (180 g mol⁻¹) dissolves easily.",
+  "new": "The –OH does hydrogen bond with water, but the 8-carbon chain is nonpolar and must push water molecules apart without forming hydrogen bonds. <b>The large nonpolar part dominates</b>, so 1-octanol barely dissolves. The –OH works fine at the end of a chain (methanol and ethanol mix completely), and size alone is not the issue: glucose (180 g/mol) dissolves easily."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0627",
+  "kind": "text",
+  "field": "x[3]",
+  "old": "Size alone does not stop a molecule from dissolving: glucose (180 g mol⁻¹) dissolves easily. What matters is how much of the molecule is nonpolar.",
+  "new": "Size alone does not stop a molecule from dissolving: glucose (180 g/mol) dissolves easily. What matters is how much of the molecule is nonpolar."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0628",
+  "kind": "text",
+  "field": "w",
+  "old": "<b>Propylamine</b> mixes with water in all proportions: its –NH<sub>2</sub> both donates and accepts hydrogen bonds. 1-Chloropropane (about 2.7 g L⁻¹) and 1-propanethiol (about 1.9 g L⁻¹) are only slightly soluble because S and Cl do not form useful hydrogen bonds; the –SH looks like –OH but sulfur is not electronegative enough. Butane is nearly insoluble.",
+  "new": "<b>Propylamine</b> mixes with water in all proportions: its –NH<sub>2</sub> both donates and accepts hydrogen bonds. 1-Chloropropane (about 2.7 g/L) and 1-propanethiol (about 1.9 g/L) are only slightly soluble because S and Cl do not form useful hydrogen bonds; the –SH looks like –OH but sulfur is not electronegative enough. Butane is nearly insoluble."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0630",
+  "kind": "text",
+  "field": "q",
+  "old": "Cholesterol, shown, is found in every cell membrane. How is cholesterol best described?",
+  "new": "Cholesterol, shown, is found in the membranes of your cells. How is cholesterol best described?"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0631",
+  "kind": "text",
+  "field": "w",
+  "old": "Vitamin C (C<sub>6</sub>H<sub>8</sub>O<sub>6</sub>) has <b>four –OH groups and two more O atoms on only six carbons</b>, so it hydrogen bonds extensively with water. Retinol (C<sub>20</sub>H<sub>30</sub>O) has a single –OH at the end of a 20-carbon hydrocarbon, so the nonpolar part wins. Retinol does have an O, and it is actually heavier (286 vs 176 g mol⁻¹); C=C bonds are nonpolar.",
+  "new": "Vitamin C (C<sub>6</sub>H<sub>8</sub>O<sub>6</sub>) has <b>four –OH groups and two more O atoms on only six carbons</b>, so it hydrogen bonds extensively with water. Retinol (C<sub>20</sub>H<sub>30</sub>O) has a single –OH at the end of a 20-carbon hydrocarbon, so the nonpolar part wins. Retinol does have an O, and it is actually heavier (286 vs 176 g/mol); C=C bonds are nonpolar."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0631",
+  "kind": "text",
+  "field": "x[2]",
+  "old": "Vitamin C is actually the lighter molecule (176 vs 286 g mol⁻¹). Molar mass is not what controls solubility here.",
+  "new": "Vitamin C is actually the lighter molecule (176 vs 286 g/mol). Molar mass is not what controls solubility here."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0634",
+  "kind": "text",
+  "field": "w",
+  "old": "Only the <b>–COOH group</b> has O atoms: its O–H donates and both oxygens accept hydrogen bonds. The benzene ring, the isobutyl group and the CH<sub>3</sub> are all hydrocarbon and nonpolar. Because 12 of its 13 carbons are in nonpolar parts and only one group is polar, ibuprofen dissolves poorly in water (about 0.02 g L⁻¹).",
+  "new": "Only the <b>–COOH group</b> has O atoms: its O–H donates and both oxygens accept hydrogen bonds. The benzene ring, the isobutyl group and the CH<sub>3</sub> are all hydrocarbon and nonpolar. Because 12 of its 13 carbons are in nonpolar parts and only one group is polar, ibuprofen dissolves poorly in water (about 0.02 g/L)."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0637",
+  "kind": "text",
+  "field": "c[3]",
+  "old": "Its molar mass is over 1000 g mol⁻¹, too large to dissolve in water.",
+  "new": "Its molar mass is over 1000 g/mol, too large to dissolve in water."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0637",
+  "kind": "text",
+  "field": "w",
+  "old": "Propofol (C<sub>12</sub>H<sub>18</sub>O) has a <b>single –OH on a 12-carbon hydrocarbon</b>, and the two bulky isopropyl groups crowd around it, so the molecule is mostly nonpolar. It does have an oxygen that can hydrogen bond, so \"no O or N\" is wrong. It is a neutral molecule (not ionic), and its molar mass is only 178.3 g mol⁻¹.",
+  "new": "Propofol (C<sub>12</sub>H<sub>18</sub>O) has a <b>single –OH on a 12-carbon hydrocarbon</b>, and the two bulky isopropyl groups crowd around it, so the molecule is mostly nonpolar. It does have an oxygen that can hydrogen bond, so \"no O or N\" is wrong. It is a neutral molecule (not ionic), and its molar mass is only 178.3 g/mol."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0637",
+  "kind": "text",
+  "field": "x[3]",
+  "old": "Propofol is small: C<sub>12</sub>H<sub>18</sub>O is about 178 g mol⁻¹. Its insolubility comes from its mostly nonpolar structure.",
+  "new": "Propofol is small: C<sub>12</sub>H<sub>18</sub>O is about 178 g/mol. Its insolubility comes from its mostly nonpolar structure."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0638",
+  "kind": "text",
+  "field": "q",
+  "old": "Acetaminophen (I) dissolves in water at about 14 g L⁻¹, while ibuprofen (II) dissolves at only about 0.02 g L⁻¹. Which explanation fits their structures?",
+  "new": "Acetaminophen (I) dissolves in water at about 14 g/L, while ibuprofen (II) dissolves at only about 0.02 g/L. Which explanation fits their structures?"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0640",
+  "kind": "text",
+  "field": "q",
+  "old": "<i>m</i>-Cresol is the preservative that keeps multi-dose insulin vials sterile. It is a phenol with a methyl group on the ring. Which structure is <i>m</i>-cresol?",
+  "new": "<i>m</i>-Cresol is a preservative in many multi-dose insulin vials. It keeps bacteria from growing in the vial. It is a phenol with a methyl group on the ring. Which structure is <i>m</i>-cresol?"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0643",
+  "kind": "text",
+  "field": "w",
+  "old": "In <b><i>ortho</i>-dichlorobenzene</b> the two C–Cl dipoles are only 60° apart, so they add up to the largest total (about 2.5 D). In the <i>meta</i> isomer they are 120° apart and partly cancel (about 1.7 D), and in <i>para</i> they cancel completely (0 D). Two polar bonds are not automatically more polar than one: chlorobenzene (1.7 D) beats the <i>para</i> isomer.",
+  "new": "In <b><i>ortho</i>-dichlorobenzene</b> the two C–Cl dipoles are only 60° apart, so they add up to the largest total (about 2.5 D; D is the debye, the unit of dipole moment). In the <i>meta</i> isomer they are 120° apart and partly cancel (about 1.7 D), and in <i>para</i> they cancel completely (0 D). Two polar bonds are not automatically more polar than one: chlorobenzene (1.7 D) beats the <i>para</i> isomer."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0643",
+  "kind": "text",
+  "field": "x[1]",
+  "old": "In this <i>meta</i> isomer the C–Cl dipoles are 120° apart and partly cancel (about 1.7 D). Is there an isomer whose dipoles point more nearly the same way?",
+  "new": "In this <i>meta</i> isomer the C–Cl dipoles are 120° apart and partly cancel. Is there an isomer whose dipoles point more nearly the same way?"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0643",
+  "kind": "text",
+  "field": "x[2]",
+  "old": "In this <i>para</i> isomer the two C–Cl dipoles point in exactly opposite directions and cancel completely: 0 D, nonpolar.",
+  "new": "In this <i>para</i> isomer the two C–Cl dipoles point in exactly opposite directions and cancel completely, so it is nonpolar."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0643",
+  "kind": "text",
+  "field": "x[3]",
+  "old": "Chlorobenzene's single C–Cl dipole gives about 1.7 D. Two dipoles that point nearly the same way can add up to more than one.",
+  "new": "Chlorobenzene has only one C–Cl dipole. Two dipoles that point nearly the same way can add up to more than one."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0644",
+  "kind": "text",
+  "field": "w",
+  "old": "III is <i>ortho</i> (C–F dipoles 60° apart, add strongly, about 2.5 D), I is <i>meta</i> (120°, partly cancel, about 1.6 D), II is <i>para</i> (180°, cancel to 0 D): <b>III > I > II</b>. Ranking <i>para</i> first assumes groups far apart give a bigger dipole, but opposite arrows cancel.",
+  "new": "III is <i>ortho</i> (C–F dipoles 60° apart, add strongly, about 2.5 D; D is the debye, the unit of dipole moment), I is <i>meta</i> (120°, partly cancel, about 1.6 D), II is <i>para</i> (180°, cancel to 0 D): <b>III > I > II</b>. Ranking <i>para</i> first assumes groups far apart give a bigger dipole, but opposite arrows cancel."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0644",
+  "kind": "text",
+  "field": "x[1]",
+  "old": "This order is upside down: it puts <i>para</i> first. In <i>para</i> the two C–F dipoles point in opposite directions and cancel to 0 D.",
+  "new": "This order is upside down: it puts <i>para</i> first. In <i>para</i> the two C–F dipoles point in opposite directions and cancel completely."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0644",
+  "kind": "text",
+  "field": "x[3]",
+  "old": "<i>Para</i> cannot rank above <i>meta</i>: <i>para</i> dipoles cancel completely (0 D), while <i>meta</i> dipoles only partly cancel.",
+  "new": "<i>Para</i> cannot rank above <i>meta</i>: <i>para</i> dipoles cancel completely, while <i>meta</i> dipoles only partly cancel."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0777",
+  "kind": "text",
+  "field": "h",
+  "old": "Compare each chiral carbon. Are both wedges/dashes switched, or only one? Then ask whether the molecule has an internal mirror plane.",
+  "new": "Compare each chiral carbon. Are both wedges/dashes switched, or only one?"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0777",
+  "kind": "text",
+  "field": "w",
+  "old": "Both wedge/dash bonds are switched, so II is the mirror image of I. This form of 2,3-butanediol has no internal mirror plane, so the mirror image is not superimposable: <b>enantiomers</b>. Compare the meso form, where switching both gives the same compound.",
+  "new": "Both wedge/dash bonds are switched, so II is the mirror image of I. No turn or flip of II makes it match I, so the mirror image is not superimposable: <b>enantiomers</b>."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0777",
+  "kind": "text",
+  "field": "x[2]",
+  "old": "Identical would require II to be superimposable on I. Ask whether this form of 2,3-butanediol has an internal mirror plane.",
+  "new": "Identical would require II to be superimposable on I. Try turning II on the page and flipping it over: neither makes it match I."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0778",
+  "kind": "remove",
+  "old": "What is the relationship between molecules I and II?",
+  "new": null
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0779",
+  "kind": "remove",
+  "old": "Molecules I and II are drawn with wedge and dash bonds. How are they related?",
+  "new": null
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0780",
+  "kind": "text",
+  "field": "s",
+  "old": [
+   {
+    "skel": true,
+    "a": [
+     [
+      "C",
+      1.5,
+      -1.299,
+      0,
+      0
+     ],
+     [
+      "C",
+      0.75,
+      0,
+      0,
+      0
+     ],
+     [
+      "Br",
+      1.5,
+      1.299,
+      0,
+      0
+     ],
+     [
+      "C",
+      -0.75,
+      0,
+      0,
+      0
+     ],
+     [
+      "Br",
+      -1.5,
+      -1.299,
+      0,
+      0
+     ],
+     [
+      "C",
+      -1.5,
+      1.299,
+      0,
+      0
+     ]
+    ],
+    "b": [
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      2,
+      4
+     ],
+     [
+      1,
+      3,
+      1
+     ],
+     [
+      3,
+      4,
+      4
+     ],
+     [
+      3,
+      5,
+      1
+     ]
+    ],
+    "cap": "I"
+   },
+   {
+    "skel": true,
+    "a": [
+     [
+      "C",
+      -1.5,
+      1.299,
+      0,
+      0
+     ],
+     [
+      "C",
+      -0.75,
+      0,
+      0,
+      0
+     ],
+     [
+      "Br",
+      -1.5,
+      -1.299,
+      0,
+      0
+     ],
+     [
+      "C",
+      0.75,
+      0,
+      0,
+      0
+     ],
+     [
+      "Br",
+      1.5,
+      1.299,
+      0,
+      0
+     ],
+     [
+      "C",
+      1.5,
+      -1.299,
+      0,
+      0
+     ]
+    ],
+    "b": [
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      2,
+      4
+     ],
+     [
+      1,
+      3,
+      1
+     ],
+     [
+      3,
+      4,
+      4
+     ],
+     [
+      3,
+      5,
+      1
+     ]
+    ],
+    "cap": "II"
+   }
+  ],
+  "new": [
+   {
+    "skel": true,
+    "a": [
+     [
+      "C",
+      1.5,
+      -1.299,
+      0,
+      0
+     ],
+     [
+      "C",
+      0.75,
+      -0.0,
+      0,
+      0
+     ],
+     [
+      "Br",
+      1.5,
+      1.299,
+      0,
+      0
+     ],
+     [
+      "C",
+      -0.75,
+      0.0,
+      0,
+      0
+     ],
+     [
+      "Cl",
+      -1.5,
+      -1.299,
+      0,
+      0
+     ],
+     [
+      "C",
+      -1.5,
+      1.299,
+      0,
+      0
+     ]
+    ],
+    "b": [
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      2,
+      4
+     ],
+     [
+      1,
+      3,
+      1
+     ],
+     [
+      3,
+      4,
+      4
+     ],
+     [
+      3,
+      5,
+      1
+     ]
+    ],
+    "cap": "I"
+   },
+   {
+    "skel": true,
+    "a": [
+     [
+      "C",
+      -1.5,
+      1.299,
+      0,
+      0
+     ],
+     [
+      "C",
+      -0.75,
+      0.0,
+      0,
+      0
+     ],
+     [
+      "Br",
+      -1.5,
+      -1.299,
+      0,
+      0
+     ],
+     [
+      "C",
+      0.75,
+      -0.0,
+      0,
+      0
+     ],
+     [
+      "Cl",
+      1.5,
+      1.299,
+      0,
+      0
+     ],
+     [
+      "C",
+      1.5,
+      -1.299,
+      0,
+      0
+     ]
+    ],
+    "b": [
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      2,
+      4
+     ],
+     [
+      1,
+      3,
+      1
+     ],
+     [
+      3,
+      4,
+      4
+     ],
+     [
+      3,
+      5,
+      1
+     ]
+    ],
+    "cap": "II"
+   }
+  ]
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0781",
+  "kind": "text",
+  "field": "w",
+  "old": "II is the reflection of I in a vertical mirror: the left–right layout is reversed and the wedges stay wedges. This form of 2,3-dibromobutane has no internal mirror plane, so the reflection is not superimposable: <b>enantiomers</b>.",
+  "new": "II is the reflection of I in a vertical mirror: the left–right layout is reversed and the wedges stay wedges. No turn or flip of II makes it match I, so the reflection is not superimposable: <b>enantiomers</b>."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0781",
+  "kind": "text",
+  "field": "x[2]",
+  "old": "II is the mirror image of I. This form of 2,3-dibromobutane has no internal mirror plane, so check whether the reflection can be superimposed.",
+  "new": "II is the mirror image of I. Try turning II on the page and flipping it over: neither makes it match I, so they are not the same compound."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0782",
+  "kind": "text",
+  "field": "h",
+  "old": "Count how many chiral carbons are switched. Could this molecule be meso when one carbon has Br and the other has Cl?",
+  "new": "Count how many chiral carbons are switched. If every one is switched, you have drawn the mirror image."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0782",
+  "kind": "text",
+  "field": "w",
+  "old": "Both wedge/dash bonds are switched, which gives the mirror image. 2-Bromo-3-chlorobutane cannot be meso, because its two chiral carbons carry different groups (Br vs Cl), so no internal mirror plane exists: <b>enantiomers</b>.",
+  "new": "Both wedge/dash bonds are switched, which gives the mirror image. 2-Bromo-3-chlorobutane is chiral, so its mirror image is not superimposable: <b>enantiomers</b>."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0786",
+  "kind": "text",
+  "field": "h",
+  "old": "Both methyls change between wedge and dash. Is this ring compound cis or trans, and does it have an internal mirror plane?",
+  "new": "Both methyls change between wedge and dash. Is the ring compound cis or trans in each drawing? Then compare the two chiral carbons one at a time."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0786",
+  "kind": "text",
+  "field": "w",
+  "old": "In I one methyl is a wedge and one is a dash (trans); in II both are switched. The trans isomer has no internal mirror plane, so switching both chiral carbons gives a non-superimposable mirror image: <b>enantiomers</b>.",
+  "new": "In I one methyl is a wedge and one is a dash (trans); in II both are switched. Switching both chiral carbons gives the mirror image, and no turn or flip makes the two trans drawings match: <b>enantiomers</b>."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0786",
+  "kind": "text",
+  "field": "x[2]",
+  "old": "This trans compound has no internal mirror plane, so switching both chiral carbons gives a different 3-D arrangement, not the same molecule.",
+  "new": "Switching both chiral carbons of this trans compound gives its mirror image, and no turn or flip makes that match the original, so it is not the same molecule."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0787",
+  "kind": "remove",
+  "old": "What is the relationship between molecules I and II?",
+  "new": null
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0790",
+  "kind": "remove",
+  "old": "What is the relationship between molecules I and II?",
+  "new": null
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0791",
+  "kind": "text",
+  "field": "w",
+  "old": "Both are trans (one OH wedge, one dash). After turning II 180° in the page, each OH sits where it does in I but with the opposite wedge/dash. Both chiral carbons are switched and trans-1,2-cyclopentanediol has no mirror plane, so they are <b>enantiomers</b>.",
+  "new": "Both are trans (one OH wedge, one dash). After turning II 180° in the page, each OH sits where it does in I but with the opposite wedge/dash. Both chiral carbons are switched, and no turn or flip makes the two match, so they are <b>enantiomers</b>."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0791",
+  "kind": "text",
+  "field": "x[2]",
+  "old": "Both are trans, and trans-1,2-cyclopentanediol has no internal mirror plane. After lining them up, every wedge/dash is opposite, so they are not superimposable.",
+  "new": "Both are trans. After lining them up, every wedge/dash is opposite, so they are mirror images that cannot be superimposed."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0804",
+  "kind": "remove",
+  "old": "Which compound is a <b>meso</b> compound?",
+  "new": null
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0805",
+  "kind": "remove",
+  "old": "Which molecule is achiral even though it has chiral carbons?",
+  "new": null
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0806",
+  "kind": "remove",
+  "old": "Which of these five-membered ring compounds is a <b>meso</b> compound?",
+  "new": null
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0807",
+  "kind": "remove",
+  "old": "Tartaric acid is found in grapes and is used in baking powder. Which drawing shows <b>meso</b>-tartaric acid?",
+  "new": null
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0808",
+  "kind": "remove",
+  "old": "Erythritol, the zero-calorie sweetener shown, has two chiral carbons. Which statement about erythritol is true?",
+  "new": null
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0809",
+  "kind": "remove",
+  "old": "How many stereoisomers are possible for 2,3-butanediol, shown?",
+  "new": null
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0810",
+  "kind": "text",
+  "field": "h",
+  "old": "Count the chiral carbons and use 2<sup>n</sup>. Could a meso form exist when the two chiral carbons carry different groups?",
+  "new": "Count the chiral carbons and use 2<sup>n</sup>."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0810",
+  "kind": "text",
+  "field": "w",
+  "old": "2 chiral carbons give 2<sup>2</sup> = <b>4</b> stereoisomers (two pairs of enantiomers). Unlike 2,3-butanediol, no meso form is possible, because one chiral carbon has Br and the other has Cl, so no internal mirror plane can exist.",
+  "new": "2 chiral carbons give 2<sup>2</sup> = <b>4</b> stereoisomers (two pairs of enantiomers)."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0811",
+  "kind": "remove",
+  "old": "How many stereoisomers are possible for 1,2-dimethylcyclohexane, shown?",
+  "new": null
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0812",
+  "kind": "remove",
+  "old": "Tartaric acid, shown, is the sour acid in grapes. How many stereoisomers of tartaric acid are possible?",
+  "new": null
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0813",
+  "kind": "text",
+  "field": "h",
+  "old": "Find every carbon with four different groups, then use 2<sup>n</sup>. Check whether a meso form is possible.",
+  "new": "Find every carbon with four different groups, then use 2<sup>n</sup>."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0813",
+  "kind": "text",
+  "field": "w",
+  "old": "Threonine has 2 chiral carbons (the one with NH<sub>2</sub> and the one with OH), so 2<sup>2</sup> = <b>4</b>. The two chiral carbons carry different groups, so there is no meso form; the four are two pairs of enantiomers, and only one is used in proteins.",
+  "new": "Threonine has 2 chiral carbons (the one with NH<sub>2</sub> and the one with OH), so 2<sup>2</sup> = <b>4</b>. The four are two pairs of enantiomers, and only one is used in proteins."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0821",
+  "kind": "text",
+  "field": "x[1]",
+  "old": "Diastereomers need at least two chiral carbons. 2-Bromobutane has only one.",
+  "new": "For a molecule like this, a diastereomer needs at least two chiral carbons. 2-Bromobutane has only one."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0896",
+  "kind": "text",
+  "field": "h",
+  "old": "Look at each heteroatom: a C=O bonded to N is an amide; O between two carbons is an ether; OH on the ring is a phenol.",
+  "new": "Look at each O and N. What is the C=O carbon bonded to? Is each other oxygen bonded to an H or to two carbons, and is it on the ring? Then check the chain for a double or triple bond."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0898",
+  "kind": "text",
+  "field": "w",
+  "old": "Only the first structure has <b>N bonded to a C=O carbon</b>: it is N-methylpropanamide. The compound with N but no C=O is an amine; the one with –O– next to C=O is an ester; the C=O flanked by two carbons is a ketone.",
+  "new": "Only one structure has <b>N bonded to a C=O carbon</b>: it is N-methylpropanamide. The compound with N but no C=O is an amine; the one with –O– next to C=O is an ester; the C=O flanked by two carbons is a ketone."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0900",
+  "kind": "text",
+  "field": "x[3]",
+  "old": "This numbers from the wrong end. The –CHO carbon must be C1, so count from the aldehyde end.",
+  "new": "Carbon 4 is the CH<sub>3</sub> at the far end, and it has no –OH. Count from the –CHO carbon as C1 to find the carbon that carries the –OH."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0902",
+  "kind": "text",
+  "field": "h",
+  "old": "Pick the longest chain that includes the OH carbon, then number from the end that gives the OH the lower number.",
+  "new": "Pick the longest chain that includes the OH carbon, then number from the end that gives the OH the lower number. If the OH gets the same number from both ends, give the branch the lower number."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0902",
+  "kind": "text",
+  "field": "w",
+  "old": "The longest chain through the OH carbon has <b>five</b> carbons; numbering from the right puts the OH on C3 and the methyl on C2: <b>2-methyl-3-pentanol</b>. Numbering from the other end gives 4-methyl-3-pentanol (same OH locant, but the substituent gets the higher number, so it is wrong). 3-Ethyl-2-butanol uses a shorter chain, and \"hexanol\" counts six carbons that are not there.",
+  "new": "The longest chain through the OH carbon has <b>five</b> carbons; numbering from the end nearer the branch puts the OH on C3 and the methyl on C2: <b>2-methyl-3-pentanol</b>. Numbering from the other end gives 4-methyl-3-pentanol (same OH locant, but the substituent gets the higher number, so it is wrong). 3-Ethyl-2-butanol has a four-carbon parent and is a different compound (3-methyl-2-pentanol), and \"hexanol\" counts six carbons that are not there."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0902",
+  "kind": "text",
+  "field": "x[2]",
+  "old": "This uses a four-carbon chain. A longer chain through the C–OH carbon is possible if you follow the branch.",
+  "new": "This name has a four-carbon parent, and it does not match the drawing: it belongs to a different compound (3-methyl-2-pentanol, with a CH<sub>3</sub> on the C–OH carbon). Here the longest chain through the C–OH carbon has five carbons."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0905",
+  "kind": "text",
+  "field": "c[0]",
+  "old": "HBr",
+  "new": "HCl"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0905",
+  "kind": "text",
+  "field": "c[2]",
+  "old": "HF",
+  "new": "C<sub>6</sub>H<sub>5</sub>OH"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0905",
+  "kind": "text",
+  "field": "h",
+  "old": "Only a short list of inorganic acids ionize completely. Carboxylic acids never do.",
+  "new": "Strong acids ionize completely. Carboxylic acids and phenols do not."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0905",
+  "kind": "text",
+  "field": "w",
+  "old": "<b>HBr</b> (like HCl, HI, HNO<sub>3</sub>, H<sub>2</sub>SO<sub>4</sub>, HClO<sub>4</sub>) ionizes essentially 100% in water, so it is strong. Propanoic acid and benzoic acid are carboxylic acids: organic acids are weak. HF is the tempting one: it is a hydrogen halide, but it is a <i>weak</i> acid, unlike HCl, HBr and HI.",
+  "new": "<b>HCl</b> ionizes essentially 100% in water, so it is a strong acid. Propanoic acid and benzoic acid are carboxylic acids, and phenol is even weaker. All three ionize only slightly, so they are weak acids."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0905",
+  "kind": "text",
+  "field": "x[2]",
+  "old": "HF is a hydrogen halide, but unlike HCl, HBr and HI it ionizes only partly: it is a weak acid.",
+  "new": "C<sub>6</sub>H<sub>5</sub>OH is phenol. Phenols are weak acids, even weaker than carboxylic acids."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0907",
+  "kind": "text",
+  "field": "w",
+  "old": "Hexanoic acid has an O–H donor and two oxygens; its molecules pair up through two hydrogen bonds each, giving the strongest attractions and the <b>highest melting point</b> (about −3 °C). 1-Hexanol can hydrogen bond, but only one O–H per molecule (−47 °C); hexanal has a polar C=O but no O–H (−56 °C); hexane has only dispersion forces (−95 °C). The same ranking applies to boiling points.",
+  "new": "Hexanoic acid has an O–H donor and two oxygens; its molecules pair up through two hydrogen bonds each, giving the strongest attractions and the <b>highest melting point</b> (about −3 °C). 1-Hexanol can hydrogen bond, but only one O–H per molecule (about −45 °C); hexanal has a polar C=O but no O–H (−56 °C); hexane has only dispersion forces (−95 °C). The same ranking applies to boiling points."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0908",
+  "kind": "text",
+  "field": "c[0]",
+  "old": "152.14 g mol<sup>−1</sup>",
+  "new": "152.14 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0908",
+  "kind": "text",
+  "field": "c[1]",
+  "old": "148.11 g mol<sup>−1</sup>",
+  "new": "148.11 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0908",
+  "kind": "text",
+  "field": "c[2]",
+  "old": "160.21 g mol<sup>−1</sup>",
+  "new": "160.21 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0908",
+  "kind": "text",
+  "field": "c[3]",
+  "old": "136.14 g mol<sup>−1</sup>",
+  "new": "136.14 g/mol"
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0908",
+  "kind": "text",
+  "field": "w",
+  "old": "The formula is C<sub>8</sub>H<sub>8</sub>O<sub>3</sub>: 8(12.01) + 8(1.008) + 3(16.00) = 96.08 + 8.06 + 48.00 = <b>152.14 g mol<sup>−1</sup></b>. Forgetting the four hidden H atoms on the ring gives 148.11; missing one oxygen gives 136.14; doubling the H count gives 160.21.",
+  "new": "The formula is C<sub>8</sub>H<sub>8</sub>O<sub>3</sub>: 8(12.01) + 8(1.008) + 3(16.00) = 96.08 + 8.06 + 48.00 = <b>152.14 g/mol</b>. Forgetting the four hidden H atoms on the ring gives 148.11; missing one oxygen gives 136.14; doubling the H count gives 160.21."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0908",
+  "kind": "text",
+  "field": "f",
+  "old": [
+   {
+    "type": "table",
+    "head": [
+     "Element",
+     "Atomic mass (g mol<sup>−1</sup>)"
+    ],
+    "rows": [
+     [
+      "H",
+      "1.008"
+     ],
+     [
+      "C",
+      "12.01"
+     ],
+     [
+      "O",
+      "16.00"
+     ]
+    ]
+   }
+  ],
+  "new": [
+   {
+    "type": "table",
+    "head": [
+     "Element",
+     "Atomic mass (g/mol)"
+    ],
+    "rows": [
+     [
+      "H",
+      "1.008"
+     ],
+     [
+      "C",
+      "12.01"
+     ],
+     [
+      "O",
+      "16.00"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0917",
+  "kind": "replace",
+  "old": {
+   "id": "fb-3B-0917",
+   "t": "hydrocarbons",
+   "q": "Which of the following reactions is a dehydrohalogenation?",
+   "c": [
+    "CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>Cl + KOH → CH<sub>3</sub>CH=CH<sub>2</sub> + KCl + H<sub>2</sub>O",
+    "CH<sub>3</sub>CH=CH<sub>2</sub> + HCl → CH<sub>3</sub>CHClCH<sub>3</sub>",
+    "CH<sub>3</sub>CHClCH<sub>2</sub>Cl + Zn → CH<sub>3</sub>CH=CH<sub>2</sub> + ZnCl<sub>2</sub>",
+    "CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>OH → CH<sub>3</sub>CH=CH<sub>2</sub> + H<sub>2</sub>O"
+   ],
+   "h": "The name tells you what leaves: de-hydro-halogen = an H and a halogen are removed from neighboring carbons.",
+   "w": "In the first reaction an H and a Cl are removed from 1-chloropropane (the base KOH picks them up as H<sub>2</sub>O + KCl), leaving a C=C: <b>dehydrohalogenation</b>. The second reaction <i>adds</i> HCl (hydrohalogenation). Removing two Cl atoms is dehalogenation, and removing H<sub>2</sub>O from an alcohol is dehydration; all three eliminations give propene here, so you must look at what left.",
+   "k": 0,
+   "d": 2
+  },
+  "new": {
+   "id": "fb-3B-0917",
+   "t": "hydrocarbons",
+   "q": "Which of the following reactions is a substitution?",
+   "c": [
+    "CH<sub>3</sub>CH<sub>3</sub> + Br<sub>2</sub> → CH<sub>3</sub>CH<sub>2</sub>Br + HBr (light)",
+    "CH<sub>2</sub>=CH<sub>2</sub> + HBr → CH<sub>3</sub>CH<sub>2</sub>Br",
+    "CH<sub>3</sub>CH<sub>2</sub>OH → CH<sub>2</sub>=CH<sub>2</sub> + H<sub>2</sub>O (conc. H<sub>2</sub>SO<sub>4</sub>, heat)",
+    "CH<sub>2</sub>=CH<sub>2</sub> + H<sub>2</sub> → CH<sub>3</sub>CH<sub>3</sub> (Pt)"
+   ],
+   "h": "In a substitution, one atom or group replaces another, so there are two products.",
+   "w": "In the reaction of ethane with Br<sub>2</sub>, a Br atom <b>replaces an H atom</b> on ethane and HBr is released: the halogenation of an alkane, a substitution. The HBr and H<sub>2</sub> reactions add to a C=C (addition), and the ethanol reaction removes water to form a C=C (elimination, dehydration).",
+   "k": 0,
+   "d": 2,
+   "y": [
+    "Here HBr adds across a C=C and only one product forms. That is an addition (hydrohalogenation).",
+    "Here an alcohol loses H<sub>2</sub>O and a C=C forms. That is an elimination (dehydration).",
+    "Here H<sub>2</sub> adds across a C=C. That is an addition (hydrogenation)."
+   ]
+  }
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0922",
+  "kind": "text",
+  "field": "w",
+  "old": "Only the first structure has an <b>–SH group</b> (1-butanethiol, a skunk-like odorant). The –OH compound is an alcohol; the C–S–C compound is a sulfide (thioether); the S–S compound is a disulfide, the product of oxidizing two thiols.",
+  "new": "Only one structure has an <b>–SH group</b> (1-butanethiol, a skunk-like odorant). The –OH compound is an alcohol; the C–S–C compound is a thioether; the S–S compound is a disulfide, the product of oxidizing two thiols."
+ },
+ {
+  "game": "functionalgroups",
+  "id": "fb-3B-0922",
+  "kind": "text",
+  "field": "x[2]",
+  "old": "Here the S is between two carbons with no H on it, so this is a sulfide.",
+  "new": "Here the S is between two carbons with no H on it, so this is a thioether."
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0024",
+  "kind": "text",
+  "field": "h",
+  "old": "Remember the phrase: “the rich get richer.”",
+  "new": "The rule compares how many H atoms each double-bond carbon already has. Some people remember it as “the rich get richer.”"
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0034",
+  "kind": "text",
+  "field": "w",
+  "old": "Benzene undergoes <b>substitution</b>: one H is replaced by Cl, giving <b>chlorobenzene + HCl</b>. Addition products such as dichlorocyclohexane would destroy the aromatic ring.",
+  "new": "Benzene undergoes <b>substitution</b>: one H is replaced by Cl, giving <b>chlorobenzene + HCl</b>. Adding Cl<sub>2</sub> across a ring double bond, the way an alkene reacts, would break up the aromatic ring."
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0048",
+  "kind": "text",
+  "field": "q",
+  "old": "When two thiol (–SH) groups are oxidized, as happens when permanent-wave solution reshapes hair keratin, the product contains a(n)",
+  "new": "When two thiol (–SH) groups are oxidized, as happens in the last step of a hair permanent wave, the product contains a(n)"
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0048",
+  "kind": "text",
+  "field": "w",
+  "old": "2 R–SH → R–S–S–R + 2 H: a <b>disulfide bond</b>. In hair, disulfide bonds between cysteine side chains are broken and re-formed in new positions.",
+  "new": "2 R–SH + [O] → R–S–S–R + H<sub>2</sub>O: a <b>disulfide bond</b>. In hair, disulfide bonds between cysteine side chains are broken and re-formed in new positions."
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0058",
+  "kind": "text",
+  "field": "x[3]",
+  "old": "CH<sub>3</sub>CH<sub>2</sub>OCH<sub>3</sub> has only one oxygen and has lost the original carbonyl oxygen. Alcohols add oxygen groups to the carbonyl carbon.",
+  "new": "CH<sub>3</sub>CH<sub>2</sub>OCH<sub>3</sub> is an ether with only one oxygen. In an acetal, the former carbonyl carbon is bonded to two –OR groups, one from each methanol."
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0086",
+  "kind": "text",
+  "field": "c[3]",
+  "old": "propylmethylamine",
+  "new": "methylpropylamine"
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0237",
+  "kind": "replace",
+  "old": {
+   "id": "fb-3B-0237",
+   "t": "hydrocarbons",
+   "q": "Heating bromoethane, CH<sub>3</sub>CH<sub>2</sub>Br, with a strong base such as KOH can cause elimination (dehydrohalogenation) instead of substitution. What is the organic elimination product?",
+   "c": [
+    "CH<sub>2</sub>=CH<sub>2</sub>",
+    "CH<sub>3</sub>CH<sub>2</sub>OH",
+    "CH<sub>3</sub>CH<sub>3</sub>",
+    "CH<sub>2</sub>=CHBr"
+   ],
+   "h": "De-hydro-halogenation: remove an H and a halogen (HX) from neighboring carbons to form a C=C.",
+   "w": "An H from one carbon and the Br from the next are removed as HBr (neutralized by the base), forming a C=C: <b>CH<sub>2</sub>=CH<sub>2</sub></b> (ethene). CH<sub>3</sub>CH<sub>2</sub>OH is the substitution product (OH replaces Br), not elimination; CH<sub>2</sub>=CHBr would require losing H<sub>2</sub> instead of HBr.",
+   "k": 0,
+   "d": 2
+  },
+  "new": {
+   "id": "fb-3B-0237",
+   "t": "hydrocarbons",
+   "q": "Propene, CH<sub>3</sub>CH=CH<sub>2</sub>, reacts with HBr to give 2-bromopropane, CH<sub>3</sub>CHBrCH<sub>3</sub>. Why is this classified as an addition reaction?",
+   "c": [
+    "The H and Br add across the C=C, and no atoms are lost: two reactants give one product",
+    "A Br atom replaces an H atom, and HBr is released",
+    "Atoms are removed from neighboring carbons to form a C=C",
+    "The alkene reacts with O<sub>2</sub> to give CO<sub>2</sub> and H<sub>2</sub>O"
+   ],
+   "h": "Compare the reactants and products. Did the C=C form, break, or stay? Was anything left over?",
+   "w": "In an addition reaction the parts of a reagent add to the two carbons of a C=C, which becomes a single bond. Here <b>H and Br add across the C=C and nothing is lost</b>, so two reactants give one product. (Markovnikov's rule puts the H on CH<sub>2</sub> and the Br on the middle carbon.)",
+   "k": 0,
+   "d": 1,
+   "y": [
+    "That describes a substitution, such as the halogenation of an alkane in light. Here no H atom is replaced and no HBr is released; HBr is used up.",
+    "That describes an elimination, which forms a C=C. Here the C=C is used up.",
+    "That describes combustion. This reaction uses HBr, not O<sub>2</sub>."
+   ]
+  }
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0238",
+  "kind": "replace",
+  "old": {
+   "id": "fb-3B-0238",
+   "t": "hydrocarbons",
+   "q": "Which reactant gives propene, CH<sub>3</sub>CH=CH<sub>2</sub>, by dehalogenation?",
+   "c": [
+    "CH<sub>3</sub>CHBrCH<sub>2</sub>Br",
+    "CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>Br",
+    "CH<sub>3</sub>CH(OH)CH<sub>3</sub>",
+    "CH<sub>3</sub>CH<sub>2</sub>CH<sub>3</sub>"
+   ],
+   "h": "Dehalogenation removes X<sub>2</sub>, so the reactant needs a halogen on each of two neighboring carbons.",
+   "w": "Removing Br<sub>2</sub> from 1,2-dibromopropane forms the C=C: <b>CH<sub>3</sub>CHBrCH<sub>2</sub>Br</b>. The others give propene by dehydrohalogenation (loses HBr), dehydration (loses H<sub>2</sub>O) and dehydrogenation (loses H<sub>2</sub>).",
+   "k": 0,
+   "d": 2
+  },
+  "new": {
+   "id": "fb-3B-0238",
+   "t": "hydrocarbons",
+   "q": "Which reactant gives propene, CH<sub>3</sub>CH=CH<sub>2</sub>, when it is heated with concentrated H<sub>2</sub>SO<sub>4</sub> (dehydration)?",
+   "c": [
+    "CH<sub>3</sub>CH(OH)CH<sub>3</sub>",
+    "CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>Br",
+    "CH<sub>3</sub>CH<sub>2</sub>CH<sub>3</sub>",
+    "CH<sub>3</sub>CH<sub>2</sub>CHO"
+   ],
+   "h": "Dehydration removes H<sub>2</sub>O, so the reactant needs an –OH group.",
+   "w": "Dehydration removes an –OH and an H from neighboring carbons as H<sub>2</sub>O, forming a C=C. <b>2-Propanol, CH<sub>3</sub>CH(OH)CH<sub>3</sub></b>, loses water to give propene. This elimination is the reverse of the hydration of propene.",
+   "k": 0,
+   "d": 1,
+   "y": [
+    "This compound has no –OH group, so it cannot lose H<sub>2</sub>O.",
+    "Propane has no –OH group to lose as water. Alkanes do not undergo dehydration.",
+    "Propanal is an aldehyde. Its oxygen is in a C=O, not an –OH, so it does not lose water to form an alkene."
+   ]
+  }
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0239",
+  "kind": "replace",
+  "old": {
+   "id": "fb-3B-0239",
+   "t": "hydrocarbons",
+   "q": "Ethane is converted to ethene at high temperature over a catalyst, as shown below. What is removed, and what is the reaction called?",
+   "c": [
+    "H<sub>2</sub>; dehydrogenation",
+    "H<sub>2</sub>O; dehydration",
+    "H<sub>2</sub>; hydrogenation",
+    "HCl; dehydrohalogenation"
+   ],
+   "h": "Compare formulas: C<sub>2</sub>H<sub>6</sub> → C<sub>2</sub>H<sub>4</sub>. What is missing?",
+   "w": "Two H atoms are lost as H<sub>2</sub>: <b>H<sub>2</sub>; dehydrogenation</b>. Hydrogenation is the reverse addition of H<sub>2</sub> to an alkene.",
+   "k": 0,
+   "d": 1,
+   "f": [
+    {
+     "type": "eq",
+     "text": "CH<sub>3</sub>CH<sub>3</sub> → CH<sub>2</sub>=CH<sub>2</sub> + ?"
+    }
+   ]
+  },
+  "new": {
+   "id": "fb-3B-0239",
+   "t": "hydrocarbons",
+   "q": "Ethanol is heated with concentrated H<sub>2</sub>SO<sub>4</sub> and gives ethene, as shown below. What is removed, and what is the reaction called?",
+   "c": [
+    "H<sub>2</sub>O; dehydration (an elimination)",
+    "H<sub>2</sub>; dehydrogenation",
+    "H<sub>2</sub>O; hydration (an addition)",
+    "OH<sup>−</sup>; substitution"
+   ],
+   "h": "Compare formulas: C<sub>2</sub>H<sub>6</sub>O → C<sub>2</sub>H<sub>4</sub>. What is missing?",
+   "w": "C<sub>2</sub>H<sub>6</sub>O minus C<sub>2</sub>H<sub>4</sub> leaves H<sub>2</sub>O, so water is removed and a C=C forms: <b>dehydration, an elimination reaction</b>. Hydration is the reverse addition of water to an alkene.",
+   "k": 0,
+   "d": 1,
+   "f": [
+    {
+     "type": "eq",
+     "text": "CH<sub>3</sub>CH<sub>2</sub>OH → CH<sub>2</sub>=CH<sub>2</sub> + ? (conc. H<sub>2</sub>SO<sub>4</sub>, heat)"
+    }
+   ],
+   "y": [
+    "Removing only H<sub>2</sub> would leave the oxygen behind in the product. The product, ethene, has no oxygen.",
+    "Hydration adds water to an alkene. Here water is removed from an alcohol, so the name needs a prefix meaning removal.",
+    "In a substitution one group replaces another and no C=C forms. Here a C=C forms and a water molecule leaves."
+   ]
+  }
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0246",
+  "kind": "replace",
+  "old": {
+   "id": "fb-3B-0246",
+   "t": "carbonyls",
+   "q": "Propanoic acid, CH<sub>3</sub>CH<sub>2</sub>COOH, is partially reduced. What is the first organic product?",
+   "c": [
+    "CH<sub>3</sub>CH<sub>2</sub>CHO",
+    "CH<sub>3</sub>COCH<sub>3</sub>",
+    "CH<sub>3</sub>CH(OH)CH<sub>3</sub>",
+    "CH<sub>3</sub>CH<sub>2</sub>CH<sub>3</sub>"
+   ],
+   "h": "Reduction reverses the oxidation sequence: primary alcohol → aldehyde → carboxylic acid.",
+   "w": "Run the oxidation sequence backward: carboxylic acid → aldehyde → primary alcohol. The first product is propanal, <b>CH<sub>3</sub>CH<sub>2</sub>CHO</b>, which can be reduced further to 1-propanol. A ketone or secondary alcohol cannot form because the C=O stays on the end carbon.",
+   "k": 0,
+   "d": 1
+  },
+  "new": {
+   "id": "fb-3B-0246",
+   "t": "carbonyls",
+   "q": "Which compound is oxidized to propanoic acid, CH<sub>3</sub>CH<sub>2</sub>COOH, by a mild oxidizing agent and reduced to 1-propanol, CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>OH, by [H] (a reducing agent)?",
+   "c": [
+    "propanal, CH<sub>3</sub>CH<sub>2</sub>CHO",
+    "propanone, CH<sub>3</sub>COCH<sub>3</sub>",
+    "2-propanol, CH<sub>3</sub>CH(OH)CH<sub>3</sub>",
+    "propane, CH<sub>3</sub>CH<sub>2</sub>CH<sub>3</sub>"
+   ],
+   "h": "Which compound sits between a 1° alcohol and a carboxylic acid on the oxidation line?",
+   "w": "An aldehyde sits in the middle of the oxidation line: 1° alcohol ⇌ aldehyde → carboxylic acid. <b>Propanal</b> is oxidized to propanoic acid and reduced to 1-propanol, with the C=O staying on the end carbon.",
+   "k": 0,
+   "d": 2,
+   "y": [
+    "Propanone is a ketone. It is not oxidized by mild oxidizing agents, and its reduction gives 2-propanol, not 1-propanol.",
+    "2-Propanol is a 2° alcohol. Oxidizing it gives propanone, a ketone, not propanoic acid.",
+    "Propane is an alkane with no oxygen. It is neither oxidized to an acid by a mild oxidizing agent nor reduced by [H]."
+   ]
+  }
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0251",
+  "kind": "text",
+  "field": "x[3]",
+  "old": "This has no C=O, so it is a sulfide. Condensation keeps the acid's carbonyl group.",
+  "new": "This has no C=O, so it is a thioether. Condensation keeps the acid's carbonyl group."
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0352",
+  "kind": "text",
+  "field": "q",
+  "old": "Octane is a major component of gasoline. When the equation below for its complete combustion is balanced with the smallest whole numbers, what is the coefficient of O<sub>2</sub>?",
+  "new": "Octane is one of the hydrocarbons in gasoline. When the equation below for its complete combustion is balanced with the smallest whole numbers, what is the coefficient of O<sub>2</sub>?"
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0372",
+  "kind": "text",
+  "field": "x[3]",
+  "old": "Hydration adds water, giving two –OH groups. Here the reactant adding is ethanol, which brings an –OCH<sub>2</sub>CH<sub>3</sub>.",
+  "new": "Hydration adds water (H and OH). Here the molecule adding is ethanol, which brings an –OCH<sub>2</sub>CH<sub>3</sub> instead of an –OH."
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0375",
+  "kind": "text",
+  "field": "x[2]",
+  "old": "In 2-methyl-1-butanol the branch is next to the –CH<sub>2</sub>OH carbon. In this ester the branch is two carbons further from the O.",
+  "new": "In 2-methyl-1-butanol the branch is next to the –CH<sub>2</sub>OH carbon. In this ester the branch is one carbon farther away, on the third carbon from the O."
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0380",
+  "kind": "text",
+  "field": "w",
+  "old": "Aspirin's ester is Ar–O–CO–CH<sub>3</sub>. Hydrolysis breaks that C–O bond: the C=O side becomes acetic acid and the O side becomes the phenol –OH of salicylic acid: <b>salicylic acid and acetic acid</b>. Methanol would come from methyl salicylate, a different ester.",
+  "new": "Aspirin's ester is ring–O–CO–CH<sub>3</sub>. Hydrolysis breaks that C–O bond: the C=O side becomes acetic acid and the O side becomes the phenol –OH of salicylic acid: <b>salicylic acid and acetic acid</b>. Methanol would come from methyl salicylate, a different ester."
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0387",
+  "kind": "text",
+  "field": "c[3]",
+  "old": "propanamine and H<sub>2</sub>O",
+  "new": "1-propanamine and H<sub>2</sub>O"
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0387",
+  "kind": "text",
+  "field": "x[3]",
+  "old": "Propanamine has no C=O, and hydrolysis adds water rather than producing it. The amide C–N bond is what breaks.",
+  "new": "1-Propanamine has no C=O, and hydrolysis adds water rather than producing it. The amide C–N bond is what breaks."
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0511",
+  "kind": "text",
+  "field": "h",
+  "old": "Oxidation of thiols removes the H from each –SH group and joins the two sulfur atoms.",
+  "new": "Each thiol loses the hydrogen from its S–H group. What can the two sulfur atoms do next?"
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0511",
+  "kind": "text",
+  "field": "w",
+  "old": "Each –SH loses its H and the two S atoms bond: R–SH + HS–R → <b>R–S–S–R</b>, dipropyl disulfide (the same reaction links cysteines in proteins). The sulfide has lost a sulfur atom, and the peroxide replaces S with O.",
+  "new": "Each –SH loses its H and the two S atoms bond: R–SH + HS–R → <b>R–S–S–R</b>, dipropyl disulfide (the same reaction links cysteines in proteins). The thioether has lost a sulfur atom, and the peroxide replaces S with O."
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0511",
+  "kind": "text",
+  "field": "x[1]",
+  "old": "This sulfide has only one S, so a sulfur atom was lost. Oxidation removes just the H from each –SH.",
+  "new": "This thioether has only one S, so a sulfur atom was lost. Oxidation removes just the H from each –SH."
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0515",
+  "kind": "text",
+  "field": "w",
+  "old": "Ethanal + 2 ethanol → <b>acetal</b> (two –OCH<sub>2</sub>CH<sub>3</sub> groups on the former carbonyl carbon) + H<sub>2</sub>O. The structure with one OH and one OEt is only the hemiacetal intermediate. Ethyl acetate is an ester, and placing the two OEt groups on different carbons is wrong: both bond to the former carbonyl carbon.",
+  "new": "Ethanal + 2 ethanol → <b>acetal</b> (two –OCH<sub>2</sub>CH<sub>3</sub> groups on the former carbonyl carbon) + H<sub>2</sub>O. The structure with one –OH and one –OCH<sub>2</sub>CH<sub>3</sub> is only the hemiacetal intermediate. Ethyl acetate is an ester, and placing the two –OCH<sub>2</sub>CH<sub>3</sub> groups on different carbons is wrong: both bond to the former carbonyl carbon."
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0516",
+  "kind": "text",
+  "field": "w",
+  "old": "The ethoxy group adds to the carbonyl carbon and the C=O becomes C–OH: a <b>hemiketal</b> (C bonded to OH, OCH<sub>2</sub>CH<sub>3</sub> and two CH<sub>3</sub>). Two ethoxy groups (ketal) need a second ethanol; the ether has lost an oxygen; the last choice puts the groups on two different carbons.",
+  "new": "The ethoxy group adds to the carbonyl carbon and the C=O becomes C–OH: a <b>hemiketal</b> (C bonded to OH, OCH<sub>2</sub>CH<sub>3</sub> and two CH<sub>3</sub>). Two ethoxy groups (ketal) need a second ethanol; the ether has lost an oxygen; the remaining drawing puts the –OH and the ethoxy group on two different carbons."
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0517",
+  "kind": "text",
+  "field": "q",
+  "old": "Acetic acid and isoamyl alcohol react with an acid catalyst (H<sup>+</sup>) to make isoamyl acetate, which smells like bananas. Which structure is the ester formed?",
+  "new": "Acetic acid and isoamyl alcohol react with an acid catalyst (H<sup>+</sup>) to make isoamyl acetate (also called isopentyl acetate), which smells like bananas. Which structure is the ester formed?"
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0517",
+  "kind": "text",
+  "field": "w",
+  "old": "The –OH from the acid and the H from the alcohol leave as H<sub>2</sub>O, joining CH<sub>3</sub>C(=O)– to –O–CH<sub>2</sub>CH<sub>2</sub>CH(CH<sub>3</sub>)<sub>2</sub>: <b>isoamyl acetate</b>. The first wrong ester puts the C=O on the alcohol side (ethyl 3-methylbutanoate); the ether has lost the C=O; the last one attaches the O to the wrong carbon of the alcohol.",
+  "new": "The –OH from the acid and the H from the alcohol leave as H<sub>2</sub>O, joining CH<sub>3</sub>C(=O)– to –O–CH<sub>2</sub>CH<sub>2</sub>CH(CH<sub>3</sub>)<sub>2</sub>: <b>isoamyl acetate</b>. The ester with an ethyl group on the O puts the C=O on the alcohol side (ethyl 3-methylbutanoate); the ether has lost the C=O; the ester with its O on a branched carbon attaches the O to the wrong carbon of the alcohol."
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0521",
+  "kind": "text",
+  "field": "q",
+  "old": "Methyl benzoate, shown, is saponified with NaOH. One product, sodium benzoate, is used as a food preservative. What are the products?",
+  "new": "Methyl benzoate, shown, is saponified with NaOH. One product is used as a food preservative. What are the products?"
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0521",
+  "kind": "text",
+  "field": "w",
+  "old": "The ester splits at the C–O bond next to the C=O: the benzoyl part becomes <b>sodium benzoate</b> and the –OCH<sub>3</sub> part becomes <b>methanol</b>. Benzoic acid + methanol form in acid, not base; the last choice puts the C=O on the wrong side of the ester oxygen (acetate + phenol).",
+  "new": "The ester splits at the C–O bond next to the C=O: the benzoyl part becomes <b>sodium benzoate</b> and the –OCH<sub>3</sub> part becomes <b>methanol</b>. Benzoic acid + methanol form in acid, not base; the choice with sodium acetate and phenol puts the C=O on the wrong side of the ester oxygen."
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0522",
+  "kind": "text",
+  "field": "x[2]",
+  "old": "This drawing is an amine (N-methylpropylamine) with no C=O. Amidation keeps the acid's carbonyl oxygen.",
+  "new": "This drawing is an amine (methylpropylamine) with no C=O. Amidation keeps the acid's carbonyl oxygen."
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0524",
+  "kind": "text",
+  "field": "q",
+  "old": "Trimethylamine gives spoiled fish its odor. It reacts with HCl as shown. What is the product?",
+  "new": "Trimethylamine gives spoiled fish its odor. It reacts with HCl. What is the product?"
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0659",
+  "kind": "text",
+  "field": "w",
+  "old": "In <b>1-ethylcyclohexene</b> the ring carbon holding the ethyl group has no H, so H adds to its neighbor and Cl adds to the ethyl-bearing carbon, giving the product shown. In 3- and 4-ethylcyclohexene the C=C carbons have no ethyl group, so the Cl cannot end up on the ethyl-bearing carbon. Vinylcyclohexane puts Cl on the side chain: 1-chloro-1-cyclohexylethane.",
+  "new": "In <b>1-ethylcyclohexene</b> the ring carbon holding the ethyl group has no H, so H adds to its neighbor and Cl adds to the ethyl-bearing carbon, giving the product shown. In 3- and 4-ethylcyclohexene the C=C carbons have no ethyl group, so the Cl cannot end up on the ethyl-bearing carbon. 1,2-Dimethylcyclohexene has two methyl groups in place of the ethyl group, so its product is 1-chloro-1,2-dimethylcyclohexane."
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0659",
+  "kind": "text",
+  "field": "x[2]",
+  "old": "Here the C=C is in the side chain, not the ring. HCl would put the Cl on the side-chain carbon next to the ring, not on a ring carbon.",
+  "new": "This is 1,2-dimethylcyclohexene. It has two methyl groups and no ethyl group, so HCl gives 1-chloro-1,2-dimethylcyclohexane. Count the carbons on each branch of the product shown."
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0659",
+  "kind": "text",
+  "field": "cs",
+  "old": [
+   {
+    "skel": true,
+    "a": [
+     [
+      "C",
+      0,
+      -0.443,
+      0,
+      0
+     ],
+     [
+      "C",
+      1.017,
+      0.66,
+      0,
+      0
+     ],
+     [
+      "C",
+      2.481,
+      0.33,
+      0,
+      0
+     ],
+     [
+      "C",
+      3.498,
+      1.432,
+      0,
+      0
+     ],
+     [
+      "C",
+      4.961,
+      1.102,
+      0,
+      0
+     ],
+     [
+      "C",
+      5.407,
+      -0.33,
+      0,
+      0
+     ],
+     [
+      "C",
+      4.39,
+      -1.432,
+      0,
+      0
+     ],
+     [
+      "C",
+      2.926,
+      -1.102,
+      0,
+      0
+     ]
+    ],
+    "b": [
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      2,
+      1
+     ],
+     [
+      2,
+      3,
+      2
+     ],
+     [
+      3,
+      4,
+      1
+     ],
+     [
+      4,
+      5,
+      1
+     ],
+     [
+      5,
+      6,
+      1
+     ],
+     [
+      6,
+      7,
+      1
+     ],
+     [
+      7,
+      2,
+      1
+     ]
+    ]
+   },
+   {
+    "skel": true,
+    "a": [
+     [
+      "C",
+      0,
+      -0.443,
+      0,
+      0
+     ],
+     [
+      "C",
+      1.017,
+      0.66,
+      0,
+      0
+     ],
+     [
+      "C",
+      2.481,
+      0.33,
+      0,
+      0
+     ],
+     [
+      "C",
+      3.498,
+      1.432,
+      0,
+      0
+     ],
+     [
+      "C",
+      4.961,
+      1.102,
+      0,
+      0
+     ],
+     [
+      "C",
+      5.407,
+      -0.33,
+      0,
+      0
+     ],
+     [
+      "C",
+      4.39,
+      -1.432,
+      0,
+      0
+     ],
+     [
+      "C",
+      2.926,
+      -1.102,
+      0,
+      0
+     ]
+    ],
+    "b": [
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      2,
+      1
+     ],
+     [
+      2,
+      3,
+      1
+     ],
+     [
+      3,
+      4,
+      2
+     ],
+     [
+      4,
+      5,
+      1
+     ],
+     [
+      5,
+      6,
+      1
+     ],
+     [
+      6,
+      7,
+      1
+     ],
+     [
+      7,
+      2,
+      1
+     ]
+    ]
+   },
+   {
+    "skel": true,
+    "a": [
+     [
+      "C",
+      0,
+      -0.443,
+      0,
+      0
+     ],
+     [
+      "C",
+      1.017,
+      0.66,
+      0,
+      0
+     ],
+     [
+      "C",
+      2.481,
+      0.33,
+      0,
+      0
+     ],
+     [
+      "C",
+      3.498,
+      1.432,
+      0,
+      0
+     ],
+     [
+      "C",
+      4.961,
+      1.102,
+      0,
+      0
+     ],
+     [
+      "C",
+      5.407,
+      -0.33,
+      0,
+      0
+     ],
+     [
+      "C",
+      4.39,
+      -1.432,
+      0,
+      0
+     ],
+     [
+      "C",
+      2.926,
+      -1.102,
+      0,
+      0
+     ]
+    ],
+    "b": [
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      1
+     ],
+     [
+      2,
+      3,
+      1
+     ],
+     [
+      3,
+      4,
+      1
+     ],
+     [
+      4,
+      5,
+      1
+     ],
+     [
+      5,
+      6,
+      1
+     ],
+     [
+      6,
+      7,
+      1
+     ],
+     [
+      7,
+      2,
+      1
+     ]
+    ]
+   },
+   {
+    "skel": true,
+    "a": [
+     [
+      "C",
+      0,
+      -0.443,
+      0,
+      0
+     ],
+     [
+      "C",
+      1.017,
+      0.66,
+      0,
+      0
+     ],
+     [
+      "C",
+      2.481,
+      0.33,
+      0,
+      0
+     ],
+     [
+      "C",
+      3.498,
+      1.432,
+      0,
+      0
+     ],
+     [
+      "C",
+      4.961,
+      1.102,
+      0,
+      0
+     ],
+     [
+      "C",
+      5.407,
+      -0.33,
+      0,
+      0
+     ],
+     [
+      "C",
+      4.39,
+      -1.432,
+      0,
+      0
+     ],
+     [
+      "C",
+      2.926,
+      -1.102,
+      0,
+      0
+     ]
+    ],
+    "b": [
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      2,
+      1
+     ],
+     [
+      2,
+      3,
+      1
+     ],
+     [
+      3,
+      4,
+      1
+     ],
+     [
+      4,
+      5,
+      1
+     ],
+     [
+      5,
+      6,
+      2
+     ],
+     [
+      6,
+      7,
+      1
+     ],
+     [
+      7,
+      2,
+      1
+     ]
+    ]
+   }
+  ],
+  "new": [
+   {
+    "skel": true,
+    "a": [
+     [
+      "C",
+      0.0,
+      -0.443,
+      0,
+      0
+     ],
+     [
+      "C",
+      1.017,
+      0.66,
+      0,
+      0
+     ],
+     [
+      "C",
+      2.481,
+      0.33,
+      0,
+      0
+     ],
+     [
+      "C",
+      3.498,
+      1.432,
+      0,
+      0
+     ],
+     [
+      "C",
+      4.961,
+      1.102,
+      0,
+      0
+     ],
+     [
+      "C",
+      5.407,
+      -0.33,
+      0,
+      0
+     ],
+     [
+      "C",
+      4.39,
+      -1.432,
+      0,
+      0
+     ],
+     [
+      "C",
+      2.926,
+      -1.102,
+      0,
+      0
+     ]
+    ],
+    "b": [
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      2,
+      1
+     ],
+     [
+      2,
+      3,
+      2
+     ],
+     [
+      3,
+      4,
+      1
+     ],
+     [
+      4,
+      5,
+      1
+     ],
+     [
+      5,
+      6,
+      1
+     ],
+     [
+      6,
+      7,
+      1
+     ],
+     [
+      7,
+      2,
+      1
+     ]
+    ]
+   },
+   {
+    "skel": true,
+    "a": [
+     [
+      "C",
+      0.0,
+      -0.443,
+      0,
+      0
+     ],
+     [
+      "C",
+      1.017,
+      0.66,
+      0,
+      0
+     ],
+     [
+      "C",
+      2.481,
+      0.33,
+      0,
+      0
+     ],
+     [
+      "C",
+      3.498,
+      1.432,
+      0,
+      0
+     ],
+     [
+      "C",
+      4.961,
+      1.102,
+      0,
+      0
+     ],
+     [
+      "C",
+      5.407,
+      -0.33,
+      0,
+      0
+     ],
+     [
+      "C",
+      4.39,
+      -1.432,
+      0,
+      0
+     ],
+     [
+      "C",
+      2.926,
+      -1.102,
+      0,
+      0
+     ]
+    ],
+    "b": [
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      2,
+      1
+     ],
+     [
+      2,
+      3,
+      1
+     ],
+     [
+      3,
+      4,
+      2
+     ],
+     [
+      4,
+      5,
+      1
+     ],
+     [
+      5,
+      6,
+      1
+     ],
+     [
+      6,
+      7,
+      1
+     ],
+     [
+      7,
+      2,
+      1
+     ]
+    ]
+   },
+   {
+    "skel": true,
+    "a": [
+     [
+      "C",
+      -1.949,
+      1.5,
+      0,
+      0
+     ],
+     [
+      "C",
+      -0.65,
+      0.75,
+      0,
+      0
+     ],
+     [
+      "C",
+      -0.65,
+      -0.75,
+      0,
+      0
+     ],
+     [
+      "C",
+      -1.949,
+      -1.5,
+      0,
+      0
+     ],
+     [
+      "C",
+      0.65,
+      -1.5,
+      0,
+      0
+     ],
+     [
+      "C",
+      1.949,
+      -0.75,
+      0,
+      0
+     ],
+     [
+      "C",
+      1.949,
+      0.75,
+      0,
+      0
+     ],
+     [
+      "C",
+      0.65,
+      1.5,
+      0,
+      0
+     ]
+    ],
+    "b": [
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      2,
+      2
+     ],
+     [
+      2,
+      3,
+      1
+     ],
+     [
+      2,
+      4,
+      1
+     ],
+     [
+      4,
+      5,
+      1
+     ],
+     [
+      5,
+      6,
+      1
+     ],
+     [
+      6,
+      7,
+      1
+     ],
+     [
+      7,
+      1,
+      1
+     ]
+    ]
+   },
+   {
+    "skel": true,
+    "a": [
+     [
+      "C",
+      0.0,
+      -0.443,
+      0,
+      0
+     ],
+     [
+      "C",
+      1.017,
+      0.66,
+      0,
+      0
+     ],
+     [
+      "C",
+      2.481,
+      0.33,
+      0,
+      0
+     ],
+     [
+      "C",
+      3.498,
+      1.432,
+      0,
+      0
+     ],
+     [
+      "C",
+      4.961,
+      1.102,
+      0,
+      0
+     ],
+     [
+      "C",
+      5.407,
+      -0.33,
+      0,
+      0
+     ],
+     [
+      "C",
+      4.39,
+      -1.432,
+      0,
+      0
+     ],
+     [
+      "C",
+      2.926,
+      -1.102,
+      0,
+      0
+     ]
+    ],
+    "b": [
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      2,
+      1
+     ],
+     [
+      2,
+      3,
+      1
+     ],
+     [
+      3,
+      4,
+      1
+     ],
+     [
+      4,
+      5,
+      1
+     ],
+     [
+      5,
+      6,
+      2
+     ],
+     [
+      6,
+      7,
+      1
+     ],
+     [
+      7,
+      2,
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0679",
+  "kind": "text",
+  "field": "w",
+  "old": "Each –SH loses its H and the two S atoms bond: 2 R–SH + [O] → <b>R–S–S–R</b> + H<sub>2</sub>O, here diisopropyl disulfide (the same S–S link joins cysteines in proteins). The sulfide has lost a sulfur atom, the peroxide has O in place of S, and dipropyl disulfide attaches S to the end carbon instead of the middle one.",
+  "new": "Each –SH loses its H and the two S atoms bond: 2 R–SH + [O] → <b>R–S–S–R</b> + H<sub>2</sub>O, here diisopropyl disulfide (the same S–S link joins cysteines in proteins). The thioether has lost a sulfur atom, the peroxide has O in place of S, and dipropyl disulfide attaches S to the end carbon instead of the middle one."
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0681",
+  "kind": "text",
+  "field": "s",
+  "old": [
+   {
+    "skel": true,
+    "a": [
+     [
+      "C",
+      0,
+      0.488,
+      0,
+      0
+     ],
+     [
+      "C",
+      1.36,
+      -0.145,
+      0,
+      0
+     ],
+     [
+      "C",
+      2.588,
+      0.718,
+      0,
+      0
+     ],
+     [
+      "C",
+      3.948,
+      0.085,
+      0,
+      0
+     ],
+     [
+      "C",
+      5.176,
+      0.949,
+      0,
+      0
+     ],
+     [
+      "C",
+      6.536,
+      0.316,
+      0,
+      0
+     ],
+     [
+      "C",
+      7.764,
+      1.179,
+      0,
+      0
+     ],
+     [
+      "O",
+      6.669,
+      -1.179,
+      0,
+      0
+     ]
+    ],
+    "b": [
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      2,
+      1
+     ],
+     [
+      2,
+      3,
+      1
+     ],
+     [
+      3,
+      4,
+      1
+     ],
+     [
+      4,
+      5,
+      1
+     ],
+     [
+      5,
+      6,
+      1
+     ],
+     [
+      5,
+      7,
+      2
+     ]
+    ]
+   },
+   {
+    "arrow": "H<sub>2</sub>, Ni"
+   }
+  ],
+  "new": [
+   {
+    "skel": true,
+    "a": [
+     [
+      "C",
+      0.0,
+      0.488,
+      0,
+      0
+     ],
+     [
+      "C",
+      1.36,
+      -0.145,
+      0,
+      0
+     ],
+     [
+      "C",
+      2.588,
+      0.718,
+      0,
+      0
+     ],
+     [
+      "C",
+      3.948,
+      0.085,
+      0,
+      0
+     ],
+     [
+      "C",
+      5.176,
+      0.949,
+      0,
+      0
+     ],
+     [
+      "C",
+      6.536,
+      0.316,
+      0,
+      0
+     ],
+     [
+      "C",
+      7.764,
+      1.179,
+      0,
+      0
+     ],
+     [
+      "O",
+      6.669,
+      -1.179,
+      0,
+      0
+     ]
+    ],
+    "b": [
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      2,
+      1
+     ],
+     [
+      2,
+      3,
+      1
+     ],
+     [
+      3,
+      4,
+      1
+     ],
+     [
+      4,
+      5,
+      1
+     ],
+     [
+      5,
+      6,
+      1
+     ],
+     [
+      5,
+      7,
+      2
+     ]
+    ]
+   },
+   {
+    "arrow": "[H]"
+   }
+  ]
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0682",
+  "kind": "text",
+  "field": "s",
+  "old": [
+   {
+    "skel": true,
+    "a": [
+     [
+      "C",
+      0,
+      -1.125,
+      0,
+      0
+     ],
+     [
+      "C",
+      1.299,
+      -0.375,
+      0,
+      0
+     ],
+     [
+      "C",
+      1.299,
+      1.125,
+      0,
+      0
+     ],
+     [
+      "C",
+      2.598,
+      -1.125,
+      0,
+      0
+     ],
+     [
+      "O",
+      3.897,
+      -0.375,
+      0,
+      0
+     ]
+    ],
+    "b": [
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      2,
+      1
+     ],
+     [
+      1,
+      3,
+      1
+     ],
+     [
+      3,
+      4,
+      2
+     ]
+    ]
+   },
+   {
+    "arrow": "H<sub>2</sub>, Ni"
+   }
+  ],
+  "new": [
+   {
+    "skel": true,
+    "a": [
+     [
+      "C",
+      0.0,
+      -1.125,
+      0,
+      0
+     ],
+     [
+      "C",
+      1.299,
+      -0.375,
+      0,
+      0
+     ],
+     [
+      "C",
+      1.299,
+      1.125,
+      0,
+      0
+     ],
+     [
+      "C",
+      2.598,
+      -1.125,
+      0,
+      0
+     ],
+     [
+      "O",
+      3.897,
+      -0.375,
+      0,
+      0
+     ]
+    ],
+    "b": [
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      2,
+      1
+     ],
+     [
+      1,
+      3,
+      1
+     ],
+     [
+      3,
+      4,
+      2
+     ]
+    ]
+   },
+   {
+    "arrow": "[H]"
+   }
+  ]
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0687",
+  "kind": "text",
+  "field": "w",
+  "old": "The carbonyl O leaves in H<sub>2</sub>O and the former C=O carbon ends up with two –OCH<sub>3</sub> groups: the <b>acetal</b> 1,1-dimethoxybutane. The structure with one OH and one OCH<sub>3</sub> is the hemiacetal that forms first. Methyl butanoate is an ester, and the last choice puts the two –OCH<sub>3</sub> groups on different carbons.",
+  "new": "The carbonyl O leaves in H<sub>2</sub>O and the former C=O carbon ends up with two –OCH<sub>3</sub> groups: the <b>acetal</b> 1,1-dimethoxybutane. The structure with one OH and one OCH<sub>3</sub> is the hemiacetal that forms first. Methyl butanoate is an ester, and the remaining drawing puts the two –OCH<sub>3</sub> groups on different carbons."
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0692",
+  "kind": "text",
+  "field": "s",
+  "old": [
+   {
+    "skel": true,
+    "a": [
+     [
+      "O",
+      0.25,
+      -0.534,
+      0,
+      0
+     ],
+     [
+      "C",
+      1.377,
+      0.456,
+      0,
+      0
+     ],
+     [
+      "C",
+      2.798,
+      -0.026,
+      0,
+      0
+     ],
+     [
+      "C",
+      3.925,
+      0.963,
+      0,
+      0
+     ],
+     [
+      "C",
+      5.346,
+      0.482,
+      0,
+      0
+     ],
+     [
+      "C",
+      6.473,
+      1.471,
+      0,
+      0
+     ],
+     [
+      "C",
+      7.894,
+      0.99,
+      0,
+      0
+     ],
+     [
+      "C",
+      8.187,
+      -0.481,
+      0,
+      0
+     ],
+     [
+      "C",
+      7.06,
+      -1.471,
+      0,
+      0
+     ],
+     [
+      "C",
+      5.639,
+      -0.989,
+      0,
+      0
+     ]
+    ],
+    "b": [
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      1
+     ],
+     [
+      2,
+      3,
+      1
+     ],
+     [
+      3,
+      4,
+      1
+     ],
+     [
+      4,
+      5,
+      2
+     ],
+     [
+      5,
+      6,
+      1
+     ],
+     [
+      6,
+      7,
+      2
+     ],
+     [
+      7,
+      8,
+      1
+     ],
+     [
+      8,
+      9,
+      2
+     ],
+     [
+      9,
+      4,
+      1
+     ]
+    ]
+   },
+   {
+    "arrow": "H<sub>2</sub>, Ni"
+   }
+  ],
+  "new": [
+   {
+    "skel": true,
+    "a": [
+     [
+      "O",
+      0.25,
+      -0.534,
+      0,
+      0
+     ],
+     [
+      "C",
+      1.377,
+      0.456,
+      0,
+      0
+     ],
+     [
+      "C",
+      2.798,
+      -0.026,
+      0,
+      0
+     ],
+     [
+      "C",
+      3.925,
+      0.963,
+      0,
+      0
+     ],
+     [
+      "C",
+      5.346,
+      0.482,
+      0,
+      0
+     ],
+     [
+      "C",
+      6.473,
+      1.471,
+      0,
+      0
+     ],
+     [
+      "C",
+      7.894,
+      0.99,
+      0,
+      0
+     ],
+     [
+      "C",
+      8.187,
+      -0.481,
+      0,
+      0
+     ],
+     [
+      "C",
+      7.06,
+      -1.471,
+      0,
+      0
+     ],
+     [
+      "C",
+      5.639,
+      -0.989,
+      0,
+      0
+     ]
+    ],
+    "b": [
+     [
+      0,
+      1,
+      2
+     ],
+     [
+      1,
+      2,
+      1
+     ],
+     [
+      2,
+      3,
+      1
+     ],
+     [
+      3,
+      4,
+      1
+     ],
+     [
+      4,
+      5,
+      2
+     ],
+     [
+      5,
+      6,
+      1
+     ],
+     [
+      6,
+      7,
+      2
+     ],
+     [
+      7,
+      8,
+      1
+     ],
+     [
+      8,
+      9,
+      2
+     ],
+     [
+      9,
+      4,
+      1
+     ]
+    ]
+   },
+   {
+    "arrow": "[H]"
+   }
+  ]
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0708",
+  "kind": "text",
+  "field": "h",
+  "old": "Base hydrolysis breaks the C–N bond next to the C=O. In base, the acid part is a salt and the amine is neutral.",
+  "new": "Base hydrolysis breaks the C–N bond next to the C=O. In NaOH, which product gives up an H<sup>+</sup>?"
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0709",
+  "kind": "text",
+  "field": "h",
+  "old": "In acid, the carbonyl side becomes a carboxylic acid and the nitrogen side picks up H<sup>+</sup>.",
+  "new": "Hydrolysis breaks the C–N bond next to the C=O. In acid, what happens to the amine that forms?"
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0710",
+  "kind": "text",
+  "field": "q",
+  "old": "Amphetamine, a prescription stimulant, is sold as a salt made by the reaction shown. What is the product?",
+  "new": "Amphetamine, a prescription stimulant, is an amine, so it forms a salt with an acid. What is the product of the reaction shown?"
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0710",
+  "kind": "text",
+  "field": "h",
+  "old": "Amines are bases. Only the N changes: –NH<sub>2</sub> picks up H<sup>+</sup> and becomes –<span class=\"nw\">NH<span class=\"ss\"><sup>+</sup><sub>3</sub></span>.</span>",
+  "new": "Amines are bases. What does the lone pair on N do with the H<sup>+</sup> from HCl?"
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0714",
+  "kind": "text",
+  "field": "h",
+  "old": "Base hydrolysis: the carbonyl side becomes a carboxylate salt and the nitrogen comes off as NH<sub>3</sub>.",
+  "new": "Hydrolysis breaks the C–N bond next to the C=O. In NaOH, can a carboxylic acid or an ammonium ion keep its H<sup>+</sup>?"
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0718",
+  "kind": "text",
+  "field": "w",
+  "old": "One ring H is replaced by –NO<sub>2</sub>: <b>1,4-dichloro-2-nitrobenzene</b> + H<sub>2</sub>O. 4-Chloronitrobenzene has the –NO<sub>2</sub> replacing a Cl instead of an H. –NH<sub>2</sub> is not formed by nitration. Adding H–O and –NO<sub>2</sub> across a ring double bond is addition, which the aromatic ring resists.",
+  "new": "One ring H is replaced by –NO<sub>2</sub>: <b>1,4-dichloro-2-nitrobenzene</b> + H<sub>2</sub>O. 4-Chloronitrobenzene has the –NO<sub>2</sub> replacing a Cl instead of an H. –NH<sub>2</sub> is not formed by nitration. Adding –OH and –NO<sub>2</sub> across a ring double bond is addition, which the aromatic ring resists."
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0719",
+  "kind": "text",
+  "field": "cs",
+  "old": [
+   {
+    "skel": true,
+    "a": [
+     [
+      "C",
+      0,
+      2.25,
+      0,
+      0
+     ],
+     [
+      "C",
+      1.299,
+      1.5,
+      0,
+      0
+     ],
+     [
+      "C",
+      2.598,
+      2.25,
+      0,
+      0
+     ],
+     [
+      "C",
+      3.897,
+      1.5,
+      0,
+      0
+     ],
+     [
+      "C",
+      5.196,
+      2.25,
+      0,
+      0
+     ],
+     [
+      "C",
+      3.897,
+      0,
+      0,
+      0
+     ],
+     [
+      "C",
+      5.196,
+      -0.75,
+      0,
+      0
+     ],
+     [
+      "C",
+      2.598,
+      -0.75,
+      0,
+      0
+     ],
+     [
+      "Cl",
+      2.598,
+      -2.25,
+      0,
+      0
+     ],
+     [
+      "C",
+      1.299,
+      0,
+      0,
+      0
+     ],
+     [
+      "C",
+      0,
+      -0.75,
+      0,
+      0
+     ]
+    ],
+    "b": [
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      2,
+      2
+     ],
+     [
+      2,
+      3,
+      1
+     ],
+     [
+      3,
+      4,
+      1
+     ],
+     [
+      3,
+      5,
+      2
+     ],
+     [
+      5,
+      6,
+      1
+     ],
+     [
+      5,
+      7,
+      1
+     ],
+     [
+      7,
+      8,
+      1
+     ],
+     [
+      7,
+      9,
+      2
+     ],
+     [
+      9,
+      10,
+      1
+     ],
+     [
+      9,
+      1,
+      1
+     ]
+    ]
+   },
+   {
+    "skel": true,
+    "a": [
+     [
+      "C",
+      6.5,
+      0,
+      0,
+      0
+     ],
+     [
+      "C",
+      5,
+      0,
+      0,
+      0
+     ],
+     [
+      "C",
+      4.25,
+      -1.299,
+      0,
+      0
+     ],
+     [
+      "C",
+      5,
+      -2.598,
+      0,
+      0
+     ],
+     [
+      "C",
+      2.75,
+      -1.299,
+      0,
+      0
+     ],
+     [
+      "Cl",
+      2,
+      -2.598,
+      0,
+      0
+     ],
+     [
+      "C",
+      2,
+      0,
+      0,
+      0
+     ],
+     [
+      "Cl",
+      0.5,
+      0,
+      0,
+      0
+     ],
+     [
+      "C",
+      2.75,
+      1.299,
+      0,
+      0
+     ],
+     [
+      "C",
+      2,
+      2.598,
+      0,
+      0
+     ],
+     [
+      "C",
+      4.25,
+      1.299,
+      0,
+      0
+     ],
+     [
+      "C",
+      5,
+      2.598,
+      0,
+      0
+     ]
+    ],
+    "b": [
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      2,
+      2
+     ],
+     [
+      2,
+      3,
+      1
+     ],
+     [
+      2,
+      4,
+      1
+     ],
+     [
+      4,
+      5,
+      1
+     ],
+     [
+      4,
+      6,
+      1
+     ],
+     [
+      6,
+      7,
+      1
+     ],
+     [
+      6,
+      8,
+      1
+     ],
+     [
+      8,
+      9,
+      1
+     ],
+     [
+      8,
+      10,
+      2
+     ],
+     [
+      10,
+      11,
+      1
+     ],
+     [
+      10,
+      1,
+      1
+     ]
+    ]
+   },
+   {
+    "skel": true,
+    "a": [
+     [
+      "Cl",
+      0.5,
+      0.42,
+      0,
+      0
+     ],
+     [
+      "C",
+      1.732,
+      1.276,
+      0,
+      0
+     ],
+     [
+      "C",
+      3.089,
+      0.638,
+      0,
+      0
+     ],
+     [
+      "C",
+      4.321,
+      1.495,
+      0,
+      0
+     ],
+     [
+      "C",
+      5.678,
+      0.856,
+      0,
+      0
+     ],
+     [
+      "C",
+      6.91,
+      1.713,
+      0,
+      0
+     ],
+     [
+      "C",
+      5.804,
+      -0.638,
+      0,
+      0
+     ],
+     [
+      "C",
+      7.162,
+      -1.277,
+      0,
+      0
+     ],
+     [
+      "C",
+      4.573,
+      -1.495,
+      0,
+      0
+     ],
+     [
+      "C",
+      3.215,
+      -0.857,
+      0,
+      0
+     ],
+     [
+      "C",
+      1.984,
+      -1.713,
+      0,
+      0
+     ]
+    ],
+    "b": [
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      2,
+      1
+     ],
+     [
+      2,
+      3,
+      1
+     ],
+     [
+      3,
+      4,
+      2
+     ],
+     [
+      4,
+      5,
+      1
+     ],
+     [
+      4,
+      6,
+      1
+     ],
+     [
+      6,
+      7,
+      1
+     ],
+     [
+      6,
+      8,
+      2
+     ],
+     [
+      8,
+      9,
+      1
+     ],
+     [
+      9,
+      10,
+      1
+     ],
+     [
+      9,
+      2,
+      2
+     ]
+    ]
+   },
+   {
+    "skel": true,
+    "a": [
+     [
+      "C",
+      6,
+      0,
+      0,
+      0
+     ],
+     [
+      "C",
+      4.5,
+      0,
+      0,
+      0
+     ],
+     [
+      "C",
+      3.75,
+      -1.299,
+      0,
+      0
+     ],
+     [
+      "C",
+      4.5,
+      -2.598,
+      0,
+      0
+     ],
+     [
+      "C",
+      2.25,
+      -1.299,
+      0,
+      0
+     ],
+     [
+      "Cl",
+      1.5,
+      -2.598,
+      0,
+      0
+     ],
+     [
+      "C",
+      1.5,
+      0,
+      0,
+      0
+     ],
+     [
+      "C",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "C",
+      2.25,
+      1.299,
+      0,
+      0
+     ],
+     [
+      "C",
+      1.5,
+      2.598,
+      0,
+      0
+     ],
+     [
+      "C",
+      3.75,
+      1.299,
+      0,
+      0
+     ],
+     [
+      "Cl",
+      4.5,
+      2.598,
+      0,
+      0
+     ]
+    ],
+    "b": [
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      2,
+      2
+     ],
+     [
+      2,
+      3,
+      1
+     ],
+     [
+      2,
+      4,
+      1
+     ],
+     [
+      4,
+      5,
+      1
+     ],
+     [
+      4,
+      6,
+      2
+     ],
+     [
+      6,
+      7,
+      1
+     ],
+     [
+      6,
+      8,
+      1
+     ],
+     [
+      8,
+      9,
+      1
+     ],
+     [
+      8,
+      10,
+      2
+     ],
+     [
+      10,
+      11,
+      1
+     ],
+     [
+      10,
+      1,
+      1
+     ]
+    ]
+   }
+  ],
+  "new": [
+   {
+    "skel": true,
+    "a": [
+     [
+      "C",
+      0.0,
+      2.25,
+      0,
+      0
+     ],
+     [
+      "C",
+      1.299,
+      1.5,
+      0,
+      0
+     ],
+     [
+      "C",
+      2.598,
+      2.25,
+      0,
+      0
+     ],
+     [
+      "C",
+      3.897,
+      1.5,
+      0,
+      0
+     ],
+     [
+      "C",
+      5.196,
+      2.25,
+      0,
+      0
+     ],
+     [
+      "C",
+      3.897,
+      0.0,
+      0,
+      0
+     ],
+     [
+      "C",
+      5.196,
+      -0.75,
+      0,
+      0
+     ],
+     [
+      "C",
+      2.598,
+      -0.75,
+      0,
+      0
+     ],
+     [
+      "Cl",
+      2.598,
+      -2.25,
+      0,
+      0
+     ],
+     [
+      "C",
+      1.299,
+      0.0,
+      0,
+      0
+     ],
+     [
+      "C",
+      0.0,
+      -0.75,
+      0,
+      0
+     ]
+    ],
+    "b": [
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      2,
+      2
+     ],
+     [
+      2,
+      3,
+      1
+     ],
+     [
+      3,
+      4,
+      1
+     ],
+     [
+      3,
+      5,
+      2
+     ],
+     [
+      5,
+      6,
+      1
+     ],
+     [
+      5,
+      7,
+      1
+     ],
+     [
+      7,
+      8,
+      1
+     ],
+     [
+      7,
+      9,
+      2
+     ],
+     [
+      9,
+      10,
+      1
+     ],
+     [
+      9,
+      1,
+      1
+     ]
+    ]
+   },
+   {
+    "skel": true,
+    "a": [
+     [
+      "Cl",
+      0.01,
+      2.659,
+      0,
+      0
+     ],
+     [
+      "C",
+      0.098,
+      1.162,
+      0,
+      0
+     ],
+     [
+      "C",
+      -1.155,
+      0.337,
+      0,
+      0
+     ],
+     [
+      "C",
+      -1.749,
+      1.714,
+      0,
+      0
+     ],
+     [
+      "Cl",
+      -2.614,
+      -0.009,
+      0,
+      0
+     ],
+     [
+      "C",
+      -1.067,
+      -1.16,
+      0,
+      0
+     ],
+     [
+      "C",
+      -2.32,
+      -1.985,
+      0,
+      0
+     ],
+     [
+      "C",
+      0.273,
+      -1.833,
+      0,
+      0
+     ],
+     [
+      "C",
+      1.526,
+      -1.008,
+      0,
+      0
+     ],
+     [
+      "C",
+      2.867,
+      -1.681,
+      0,
+      0
+     ],
+     [
+      "C",
+      1.439,
+      0.489,
+      0,
+      0
+     ],
+     [
+      "C",
+      2.692,
+      1.314,
+      0,
+      0
+     ]
+    ],
+    "b": [
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      2,
+      1
+     ],
+     [
+      2,
+      3,
+      1
+     ],
+     [
+      2,
+      4,
+      1
+     ],
+     [
+      2,
+      5,
+      1
+     ],
+     [
+      5,
+      6,
+      1
+     ],
+     [
+      5,
+      7,
+      2
+     ],
+     [
+      7,
+      8,
+      1
+     ],
+     [
+      8,
+      9,
+      1
+     ],
+     [
+      8,
+      10,
+      2
+     ],
+     [
+      10,
+      11,
+      1
+     ],
+     [
+      10,
+      1,
+      1
+     ]
+    ]
+   },
+   {
+    "skel": true,
+    "a": [
+     [
+      "Cl",
+      0.5,
+      0.42,
+      0,
+      0
+     ],
+     [
+      "C",
+      1.732,
+      1.276,
+      0,
+      0
+     ],
+     [
+      "C",
+      3.089,
+      0.638,
+      0,
+      0
+     ],
+     [
+      "C",
+      4.321,
+      1.495,
+      0,
+      0
+     ],
+     [
+      "C",
+      5.678,
+      0.856,
+      0,
+      0
+     ],
+     [
+      "C",
+      6.91,
+      1.713,
+      0,
+      0
+     ],
+     [
+      "C",
+      5.804,
+      -0.638,
+      0,
+      0
+     ],
+     [
+      "C",
+      7.162,
+      -1.277,
+      0,
+      0
+     ],
+     [
+      "C",
+      4.573,
+      -1.495,
+      0,
+      0
+     ],
+     [
+      "C",
+      3.215,
+      -0.857,
+      0,
+      0
+     ],
+     [
+      "C",
+      1.984,
+      -1.713,
+      0,
+      0
+     ]
+    ],
+    "b": [
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      2,
+      1
+     ],
+     [
+      2,
+      3,
+      1
+     ],
+     [
+      3,
+      4,
+      2
+     ],
+     [
+      4,
+      5,
+      1
+     ],
+     [
+      4,
+      6,
+      1
+     ],
+     [
+      6,
+      7,
+      1
+     ],
+     [
+      6,
+      8,
+      2
+     ],
+     [
+      8,
+      9,
+      1
+     ],
+     [
+      9,
+      10,
+      1
+     ],
+     [
+      9,
+      2,
+      2
+     ]
+    ]
+   },
+   {
+    "skel": true,
+    "a": [
+     [
+      "C",
+      6.0,
+      0.0,
+      0,
+      0
+     ],
+     [
+      "C",
+      4.5,
+      0.0,
+      0,
+      0
+     ],
+     [
+      "C",
+      3.75,
+      -1.299,
+      0,
+      0
+     ],
+     [
+      "C",
+      4.5,
+      -2.598,
+      0,
+      0
+     ],
+     [
+      "C",
+      2.25,
+      -1.299,
+      0,
+      0
+     ],
+     [
+      "Cl",
+      1.5,
+      -2.598,
+      0,
+      0
+     ],
+     [
+      "C",
+      1.5,
+      0.0,
+      0,
+      0
+     ],
+     [
+      "C",
+      0.0,
+      0.0,
+      0,
+      0
+     ],
+     [
+      "C",
+      2.25,
+      1.299,
+      0,
+      0
+     ],
+     [
+      "C",
+      1.5,
+      2.598,
+      0,
+      0
+     ],
+     [
+      "C",
+      3.75,
+      1.299,
+      0,
+      0
+     ],
+     [
+      "Cl",
+      4.5,
+      2.598,
+      0,
+      0
+     ]
+    ],
+    "b": [
+     [
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      2,
+      2
+     ],
+     [
+      2,
+      3,
+      1
+     ],
+     [
+      2,
+      4,
+      1
+     ],
+     [
+      4,
+      5,
+      1
+     ],
+     [
+      4,
+      6,
+      2
+     ],
+     [
+      6,
+      7,
+      1
+     ],
+     [
+      6,
+      8,
+      1
+     ],
+     [
+      8,
+      9,
+      1
+     ],
+     [
+      8,
+      10,
+      2
+     ],
+     [
+      10,
+      11,
+      1
+     ],
+     [
+      10,
+      1,
+      1
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0914",
+  "kind": "replace",
+  "old": {
+   "id": "fb-3B-0914",
+   "t": "hydrocarbons",
+   "q": "Heating cyclohexane over platinum strips one H<sub>2</sub> from the ring (dehydrogenation). Which drawing is the resulting hydrocarbon?",
+   "c": [
+    "§A",
+    "§B",
+    "§C",
+    "§D"
+   ],
+   "h": "Dehydrogenation removes H from two neighboring carbons and leaves a double bond between them.",
+   "w": "Removing two H atoms from adjacent ring carbons creates one C=C: <b>cyclohexene</b>. Benzene would need three H<sub>2</sub> molecules removed. 1-Hexene has the same formula as cyclohexene but requires breaking the ring, which dehydrogenation does not do. Cyclohexanol adds an O that is not present.",
+   "k": 0,
+   "d": 1,
+   "cs": [
+    {
+     "skel": true,
+     "a": [
+      [
+       "C",
+       3,
+       0,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.25,
+       -1.299,
+       0,
+       0
+      ],
+      [
+       "C",
+       0.75,
+       -1.299,
+       0,
+       0
+      ],
+      [
+       "C",
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       "C",
+       0.75,
+       1.299,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.25,
+       1.299,
+       0,
+       0
+      ]
+     ],
+     "b": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       2,
+       3,
+       1
+      ],
+      [
+       3,
+       4,
+       1
+      ],
+      [
+       4,
+       5,
+       1
+      ],
+      [
+       5,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "skel": true,
+     "a": [
+      [
+       "C",
+       3,
+       0,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.25,
+       -1.299,
+       0,
+       0
+      ],
+      [
+       "C",
+       0.75,
+       -1.299,
+       0,
+       0
+      ],
+      [
+       "C",
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       "C",
+       0.75,
+       1.299,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.25,
+       1.299,
+       0,
+       0
+      ]
+     ],
+     "b": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       2
+      ],
+      [
+       2,
+       3,
+       1
+      ],
+      [
+       3,
+       4,
+       2
+      ],
+      [
+       4,
+       5,
+       1
+      ],
+      [
+       5,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "skel": true,
+     "a": [
+      [
+       "C",
+       0,
+       0.21,
+       0,
+       0
+      ],
+      [
+       "C",
+       1.335,
+       -0.473,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.594,
+       0.342,
+       0,
+       0
+      ],
+      [
+       "C",
+       3.93,
+       -0.342,
+       0,
+       0
+      ],
+      [
+       "C",
+       5.189,
+       0.473,
+       0,
+       0
+      ],
+      [
+       "C",
+       6.524,
+       -0.21,
+       0,
+       0
+      ]
+     ],
+     "b": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       2,
+       3,
+       1
+      ],
+      [
+       3,
+       4,
+       1
+      ],
+      [
+       4,
+       5,
+       1
+      ]
+     ]
+    },
+    {
+     "skel": true,
+     "a": [
+      [
+       "OH",
+       4.5,
+       0,
+       0,
+       0
+      ],
+      [
+       "C",
+       3,
+       0,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.25,
+       -1.299,
+       0,
+       0
+      ],
+      [
+       "C",
+       0.75,
+       -1.299,
+       0,
+       0
+      ],
+      [
+       "C",
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       "C",
+       0.75,
+       1.299,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.25,
+       1.299,
+       0,
+       0
+      ]
+     ],
+     "b": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       2,
+       3,
+       1
+      ],
+      [
+       3,
+       4,
+       1
+      ],
+      [
+       4,
+       5,
+       1
+      ],
+      [
+       5,
+       6,
+       1
+      ],
+      [
+       6,
+       1,
+       1
+      ]
+     ]
+    }
+   ],
+   "s": [
+    {
+     "skel": true,
+     "a": [
+      [
+       "C",
+       3,
+       0,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.25,
+       -1.299,
+       0,
+       0
+      ],
+      [
+       "C",
+       0.75,
+       -1.299,
+       0,
+       0
+      ],
+      [
+       "C",
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       "C",
+       0.75,
+       1.299,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.25,
+       1.299,
+       0,
+       0
+      ]
+     ],
+     "b": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       2,
+       3,
+       1
+      ],
+      [
+       3,
+       4,
+       1
+      ],
+      [
+       4,
+       5,
+       1
+      ],
+      [
+       5,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "arrow": "Pt, heat",
+     "below": "−H<sub>2</sub>"
+    }
+   ]
+  },
+  "new": {
+   "id": "fb-3B-0914",
+   "t": "hydrocarbons",
+   "q": "Cyclohexene, C<sub>6</sub>H<sub>10</sub>, reacts with H<sub>2</sub> over a platinum catalyst. What is the product?",
+   "c": [
+    "cyclohexane, C<sub>6</sub>H<sub>12</sub>",
+    "benzene, C<sub>6</sub>H<sub>6</sub>",
+    "hexane, C<sub>6</sub>H<sub>14</sub>",
+    "cyclohexanol, C<sub>6</sub>H<sub>11</sub>OH"
+   ],
+   "h": "Hydrogenation adds one H<sub>2</sub> across each C=C. Does the ring open?",
+   "w": "H<sub>2</sub> adds across the one C=C, giving the saturated ring <b>cyclohexane, C<sub>6</sub>H<sub>12</sub></b>. The ring stays closed.",
+   "k": 0,
+   "d": 1,
+   "y": [
+    "Benzene has fewer H atoms than cyclohexene. Hydrogenation adds hydrogen; it does not remove it.",
+    "Hexane is an open chain. Hydrogenation adds H<sub>2</sub> to the C=C but does not break the ring.",
+    "Cyclohexanol would come from adding H<sub>2</sub>O (hydration), not H<sub>2</sub>."
+   ]
+  }
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0915",
+  "kind": "replace",
+  "old": {
+   "id": "fb-3B-0915",
+   "t": "hydrocarbons",
+   "q": "2-Bromo-2-methylpropane is heated with KOH, which removes HBr. What is the alkene formed in the reaction shown?",
+   "c": [
+    "§A",
+    "§B",
+    "§C",
+    "§D"
+   ],
+   "h": "Elimination: remove the Br and an H from a neighboring carbon; the double bond forms between those two carbons.",
+   "w": "The Br leaves from the central carbon and an H leaves from one of the CH<sub>3</sub> groups next to it, so the C=C forms between them: <b>2-methylpropene</b>. 1-Butene has the wrong (unbranched) skeleton. 2-Methyl-2-propanol is the substitution product (OH replaces Br) rather than an elimination. 2-Methylpropane would result from replacing Br with H, which KOH does not do.",
+   "k": 0,
+   "d": 2,
+   "cs": [
+    {
+     "skel": true,
+     "a": [
+      [
+       "C",
+       0,
+       1.125,
+       0,
+       0
+      ],
+      [
+       "C",
+       1.299,
+       0.375,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.598,
+       1.125,
+       0,
+       0
+      ],
+      [
+       "C",
+       1.299,
+       -1.125,
+       0,
+       0
+      ]
+     ],
+     "b": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       1,
+       3,
+       2
+      ]
+     ]
+    },
+    {
+     "skel": true,
+     "a": [
+      [
+       "C",
+       0,
+       0.136,
+       0,
+       0
+      ],
+      [
+       "C",
+       1.381,
+       -0.451,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.579,
+       0.451,
+       0,
+       0
+      ],
+      [
+       "C",
+       3.96,
+       -0.136,
+       0,
+       0
+      ]
+     ],
+     "b": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       2,
+       3,
+       1
+      ]
+     ]
+    },
+    {
+     "skel": true,
+     "a": [
+      [
+       "C",
+       0,
+       0.75,
+       0,
+       0
+      ],
+      [
+       "C",
+       1.299,
+       0,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.598,
+       -0.75,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.049,
+       1.299,
+       0,
+       0
+      ],
+      [
+       "OH",
+       0.549,
+       -1.299,
+       0,
+       0
+      ]
+     ],
+     "b": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       1,
+       3,
+       1
+      ],
+      [
+       1,
+       4,
+       1
+      ]
+     ]
+    },
+    {
+     "skel": true,
+     "a": [
+      [
+       "C",
+       0,
+       1.125,
+       0,
+       0
+      ],
+      [
+       "C",
+       1.299,
+       0.375,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.598,
+       1.125,
+       0,
+       0
+      ],
+      [
+       "C",
+       1.299,
+       -1.125,
+       0,
+       0
+      ]
+     ],
+     "b": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       1,
+       3,
+       1
+      ]
+     ]
+    }
+   ],
+   "s": [
+    {
+     "skel": true,
+     "a": [
+      [
+       "C",
+       0,
+       0.75,
+       0,
+       0
+      ],
+      [
+       "C",
+       1.299,
+       0,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.598,
+       -0.75,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.049,
+       1.299,
+       0,
+       0
+      ],
+      [
+       "Br",
+       0.549,
+       -1.299,
+       0,
+       0
+      ]
+     ],
+     "b": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       1,
+       3,
+       1
+      ],
+      [
+       1,
+       4,
+       1
+      ]
+     ]
+    },
+    {
+     "arrow": "KOH, heat",
+     "below": "−HBr"
+    }
+   ]
+  },
+  "new": {
+   "id": "fb-3B-0915",
+   "t": "hydrocarbons",
+   "q": "Which alkene gives 2-methyl-2-propanol, (CH<sub>3</sub>)<sub>3</sub>COH, as the major product when it reacts with H<sub>2</sub>O and an acid catalyst?",
+   "c": [
+    "2-methylpropene, (CH<sub>3</sub>)<sub>2</sub>C=CH<sub>2</sub>",
+    "1-butene, CH<sub>2</sub>=CHCH<sub>2</sub>CH<sub>3</sub>",
+    "2-butene, CH<sub>3</sub>CH=CHCH<sub>3</sub>",
+    "propene, CH<sub>3</sub>CH=CH<sub>2</sub>"
+   ],
+   "h": "Work backward. The –OH is on a carbon bonded to three CH<sub>3</sub> groups. Which alkene has that branched skeleton?",
+   "w": "Hydration does not change the carbon skeleton. Only <b>2-methylpropene</b> has the branched four-carbon skeleton, and by Markovnikov's rule the H adds to the CH<sub>2</sub> and the –OH goes to the carbon with the two CH<sub>3</sub> groups, giving (CH<sub>3</sub>)<sub>3</sub>COH.",
+   "k": 0,
+   "d": 2,
+   "y": [
+    "1-Butene has an unbranched chain. Its major hydration product is 2-butanol, CH<sub>3</sub>CH(OH)CH<sub>2</sub>CH<sub>3</sub>.",
+    "2-Butene is unbranched and gives 2-butanol. The product here has a branched skeleton.",
+    "Propene has only three carbons and gives 2-propanol. The product here has four carbons."
+   ]
+  }
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0916",
+  "kind": "replace",
+  "old": {
+   "id": "fb-3B-0916",
+   "t": "hydrocarbons",
+   "q": "Zinc metal pulls Br<sub>2</sub> out of 2,3-dibromobutane (dehalogenation). Which alkene results?",
+   "c": [
+    "§A",
+    "§B",
+    "§C",
+    "§D"
+   ],
+   "h": "Dehalogenation takes a halogen from each of two neighboring carbons and puts a double bond between them.",
+   "w": "The two Br atoms on C2 and C3 are removed together, so the double bond forms between C2 and C3: <b>2-butene</b>. 1-Butene puts the double bond where there was no Br. 3-Bromo-1-butene removes only HBr (that would be dehydrohalogenation, and from the wrong carbons). Butanone needs oxygen, which dehalogenation does not supply.",
+   "k": 0,
+   "d": 2,
+   "cs": [
+    {
+     "skel": true,
+     "a": [
+      [
+       "C",
+       0,
+       0.136,
+       0,
+       0
+      ],
+      [
+       "C",
+       1.381,
+       -0.451,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.579,
+       0.451,
+       0,
+       0
+      ],
+      [
+       "C",
+       3.96,
+       -0.136,
+       0,
+       0
+      ]
+     ],
+     "b": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       2
+      ],
+      [
+       2,
+       3,
+       1
+      ]
+     ]
+    },
+    {
+     "skel": true,
+     "a": [
+      [
+       "C",
+       0,
+       0.136,
+       0,
+       0
+      ],
+      [
+       "C",
+       1.381,
+       -0.451,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.579,
+       0.451,
+       0,
+       0
+      ],
+      [
+       "C",
+       3.96,
+       -0.136,
+       0,
+       0
+      ]
+     ],
+     "b": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       2,
+       3,
+       1
+      ]
+     ]
+    },
+    {
+     "skel": true,
+     "a": [
+      [
+       "C",
+       0,
+       1.125,
+       0,
+       0
+      ],
+      [
+       "C",
+       1.299,
+       0.375,
+       0,
+       0
+      ],
+      [
+       "Br",
+       1.299,
+       -1.125,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.598,
+       1.125,
+       0,
+       0
+      ],
+      [
+       "C",
+       3.897,
+       0.375,
+       0,
+       0
+      ]
+     ],
+     "b": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       1,
+       3,
+       1
+      ],
+      [
+       3,
+       4,
+       2
+      ]
+     ]
+    },
+    {
+     "skel": true,
+     "a": [
+      [
+       "C",
+       0,
+       1.125,
+       0,
+       0
+      ],
+      [
+       "C",
+       1.299,
+       0.375,
+       0,
+       0
+      ],
+      [
+       "O",
+       1.299,
+       -1.125,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.598,
+       1.125,
+       0,
+       0
+      ],
+      [
+       "C",
+       3.897,
+       0.375,
+       0,
+       0
+      ]
+     ],
+     "b": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       2
+      ],
+      [
+       1,
+       3,
+       1
+      ],
+      [
+       3,
+       4,
+       1
+      ]
+     ]
+    }
+   ],
+   "s": [
+    {
+     "skel": true,
+     "a": [
+      [
+       "C",
+       3,
+       -1.299,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.25,
+       0,
+       0,
+       0
+      ],
+      [
+       "Br",
+       3,
+       1.299,
+       0,
+       0
+      ],
+      [
+       "C",
+       0.75,
+       0,
+       0,
+       0
+      ],
+      [
+       "C",
+       0,
+       1.299,
+       0,
+       0
+      ],
+      [
+       "Br",
+       0,
+       -1.299,
+       0,
+       0
+      ]
+     ],
+     "b": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       1,
+       3,
+       1
+      ],
+      [
+       3,
+       4,
+       1
+      ],
+      [
+       3,
+       5,
+       1
+      ]
+     ]
+    },
+    {
+     "arrow": "Zn",
+     "below": "−Br<sub>2</sub>"
+    }
+   ]
+  },
+  "new": {
+   "id": "fb-3B-0916",
+   "t": "hydrocarbons",
+   "q": "Which alkene reacts with Br<sub>2</sub> to give 2,3-dibromobutane, CH<sub>3</sub>CHBrCHBrCH<sub>3</sub>?",
+   "c": [
+    "2-butene, CH<sub>3</sub>CH=CHCH<sub>3</sub>",
+    "1-butene, CH<sub>2</sub>=CHCH<sub>2</sub>CH<sub>3</sub>",
+    "butane, CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub>",
+    "2-methylpropene, (CH<sub>3</sub>)<sub>2</sub>C=CH<sub>2</sub>"
+   ],
+   "h": "In halogenation of an alkene, the two Br atoms add to the two carbons that were joined by the C=C.",
+   "w": "The Br atoms end up on C2 and C3, so the C=C was between C2 and C3: <b>2-butene</b>. Addition of Br<sub>2</sub> is the reaction behind the bromine test, in which the red-brown color disappears.",
+   "k": 0,
+   "d": 2,
+   "y": [
+    "1-Butene has its C=C between C1 and C2, so it gives 1,2-dibromobutane.",
+    "Butane has no C=C, so Br<sub>2</sub> cannot add to it. In light it would undergo substitution and give a single Br plus HBr.",
+    "2-Methylpropene has a branched skeleton and gives 1,2-dibromo-2-methylpropane, not an unbranched product."
+   ]
+  }
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0924",
+  "kind": "text",
+  "field": "w",
+  "old": "Condensation of a carboxylic acid with a thiol gives a <b>thioester</b>, CH<sub>3</sub>CH<sub>2</sub>C(=O)–S–CH<sub>3</sub>: the C=O side comes from the acid and the S from the thiol. The ester (C(=O)–O–CH<sub>3</sub>) is the product with an alcohol, not a thiol. The thioester with the groups swapped would have to come from acetic acid and ethanethiol. A sulfide (C–S–C with no C=O) requires losing the carbonyl, which does not happen.",
+  "new": "Condensation of a carboxylic acid with a thiol gives a <b>thioester</b>, CH<sub>3</sub>CH<sub>2</sub>C(=O)–S–CH<sub>3</sub>: the C=O side comes from the acid and the S from the thiol. The ester (C(=O)–O–CH<sub>3</sub>) is the product with an alcohol, not a thiol. The thioester with the groups swapped would have to come from acetic acid and ethanethiol. A thioether (C–S–C with no C=O) requires losing the carbonyl, which does not happen."
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0924",
+  "kind": "text",
+  "field": "x[3]",
+  "old": "This is a sulfide with no C=O. Condensation keeps the acid's carbonyl group.",
+  "new": "This is a thioether with no C=O. Condensation keeps the acid's carbonyl group."
+ },
+ {
+  "game": "organicreactions",
+  "id": "fb-3B-0926",
+  "kind": "replace",
+  "old": {
+   "id": "fb-3B-0926",
+   "t": "carbonyls",
+   "q": "Butanoic acid is reduced completely with a reducing agent [H], passing through an aldehyde on the way. What is the final organic product of the reaction shown?",
+   "c": [
+    "§A",
+    "§B",
+    "§C",
+    "§D"
+   ],
+   "h": "Reduction is the reverse of oxidation: acid → aldehyde → primary alcohol. \"Completely\" means go all the way.",
+   "w": "Reducing the –COOH first gives butanal (the aldehyde), and reducing the aldehyde gives <b>1-butanol</b>, a primary alcohol: the oxygen stays on the end carbon. Stopping at butanal is only partial reduction. 2-Butanol would come from reducing a ketone (butanone). Butane would require removing the oxygen entirely, which [H] does not do.",
+   "k": 0,
+   "d": 2,
+   "cs": [
+    {
+     "skel": true,
+     "a": [
+      [
+       "C",
+       0,
+       0.375,
+       0,
+       0
+      ],
+      [
+       "C",
+       1.299,
+       -0.375,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.598,
+       0.375,
+       0,
+       0
+      ],
+      [
+       "C",
+       3.897,
+       -0.375,
+       0,
+       0
+      ],
+      [
+       "OH",
+       5.196,
+       0.375,
+       0,
+       0
+      ]
+     ],
+     "b": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       2,
+       3,
+       1
+      ],
+      [
+       3,
+       4,
+       1
+      ]
+     ]
+    },
+    {
+     "skel": true,
+     "a": [
+      [
+       "C",
+       0,
+       0.375,
+       0,
+       0
+      ],
+      [
+       "C",
+       1.299,
+       -0.375,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.598,
+       0.375,
+       0,
+       0
+      ],
+      [
+       "C",
+       3.897,
+       -0.375,
+       0,
+       0
+      ],
+      [
+       "O",
+       5.196,
+       0.375,
+       0,
+       0
+      ]
+     ],
+     "b": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       2,
+       3,
+       1
+      ],
+      [
+       3,
+       4,
+       2
+      ]
+     ]
+    },
+    {
+     "skel": true,
+     "a": [
+      [
+       "C",
+       0,
+       -0.375,
+       0,
+       0
+      ],
+      [
+       "C",
+       1.299,
+       -1.125,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.598,
+       -0.375,
+       0,
+       0
+      ],
+      [
+       "OH",
+       2.598,
+       1.125,
+       0,
+       0
+      ],
+      [
+       "C",
+       3.897,
+       -1.125,
+       0,
+       0
+      ]
+     ],
+     "b": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       2,
+       3,
+       1
+      ],
+      [
+       2,
+       4,
+       1
+      ]
+     ]
+    },
+    {
+     "skel": true,
+     "a": [
+      [
+       "C",
+       0,
+       0.136,
+       0,
+       0
+      ],
+      [
+       "C",
+       1.381,
+       -0.451,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.579,
+       0.451,
+       0,
+       0
+      ],
+      [
+       "C",
+       3.96,
+       -0.136,
+       0,
+       0
+      ]
+     ],
+     "b": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       2,
+       3,
+       1
+      ]
+     ]
+    }
+   ],
+   "s": [
+    {
+     "skel": true,
+     "a": [
+      [
+       "C",
+       0,
+       0.47,
+       0,
+       0
+      ],
+      [
+       "C",
+       1.392,
+       -0.089,
+       0,
+       0
+      ],
+      [
+       "C",
+       2.572,
+       0.838,
+       0,
+       0
+      ],
+      [
+       "C",
+       3.964,
+       0.28,
+       0,
+       0
+      ],
+      [
+       "O",
+       4.177,
+       -1.206,
+       0,
+       0
+      ],
+      [
+       "OH",
+       5.144,
+       1.206,
+       0,
+       0
+      ]
+     ],
+     "b": [
+      [
+       0,
+       1,
+       1
+      ],
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       2,
+       3,
+       1
+      ],
+      [
+       3,
+       4,
+       2
+      ],
+      [
+       3,
+       5,
+       1
+      ]
+     ]
+    },
+    {
+     "arrow": "[H], excess"
+    }
+   ]
+  },
+  "new": {
+   "id": "fb-3B-0926",
+   "t": "carbonyls",
+   "q": "Butanal, CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CHO, and butanone, CH<sub>3</sub>COCH<sub>2</sub>CH<sub>3</sub>, are each reduced with [H] (a reducing agent). Which pair of products forms?",
+   "c": [
+    "butanal → 1-butanol (1°); butanone → 2-butanol (2°)",
+    "butanal → 2-butanol (2°); butanone → 1-butanol (1°)",
+    "both give 1-butanol",
+    "butanal → butanoic acid; butanone → no reaction"
+   ],
+   "h": "Reduction turns the C=O into CH–OH on the same carbon. Where is the C=O in each compound?",
+   "w": "Reduction adds two H atoms across the C=O, so the –OH ends up on the carbon that held the C=O. The aldehyde carbon is at the end of the chain, giving a 1° alcohol; the ketone carbon is in the chain, giving a 2° alcohol: <b>1-butanol and 2-butanol</b>.",
+   "k": 0,
+   "d": 2,
+   "y": [
+    "This swaps the two. The aldehyde's C=O is on the end carbon, so it gives the 1° alcohol.",
+    "Butanone's C=O is on carbon 2, so its –OH ends up on carbon 2 as well, giving 2-butanol.",
+    "That describes oxidation with a mild oxidizing agent. [H] reduces both aldehydes and ketones."
+   ]
+  }
+ }
+]

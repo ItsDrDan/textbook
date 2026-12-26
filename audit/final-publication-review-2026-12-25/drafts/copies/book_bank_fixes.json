@@ -1,0 +1,429 @@
+[
+ {
+  "id": "fb-3B-0269",
+  "field": "w",
+  "old": "Prostaglandins are made from arachidonic acid (20 C) and contain <b>a five-membered ring within the 20-carbon fatty acid chain</b>. Four fused rings describes a steroid; glycerol + 3 fatty acids is a triacylglycerol; the last choice is sphingomyelin.",
+  "new": "Prostaglandins are made from arachidonic acid (20 C) and contain <b>a five-membered ring within the 20-carbon fatty acid chain</b>. Four fused rings describes a steroid; glycerol + 3 fatty acids is a triacylglycerol; sphingosine with a fatty acid, phosphate and choline is sphingomyelin.",
+  "why": "The choices are shuffled, so \"first\", \"second\" or \"last\" can point at the wrong one."
+ },
+ {
+  "id": "fb-3B-0551",
+  "field": "w",
+  "old": "The O is bonded to a CH<sub>2</sub> on one side and a CH<sub>3</sub> on the other, with no H on O: an ether, <b>ethyl methyl ether</b>. 1-Propanol and 2-propanol have the same formula (C<sub>3</sub>H<sub>8</sub>O) but contain O–H; the last drawing has an extra CH<sub>2</sub>.",
+  "new": "The O is bonded to a CH<sub>2</sub> on one side and a CH<sub>3</sub> on the other, with no H on O: an ether, <b>ethyl methyl ether</b>. 1-Propanol and 2-propanol have the same formula (C<sub>3</sub>H<sub>8</sub>O) but contain O–H; the remaining drawing has an extra CH<sub>2</sub>.",
+  "why": "The choices are shuffled, so \"first\", \"second\" or \"last\" can point at the wrong one."
+ },
+ {
+  "id": "fb-3B-0858",
+  "field": "w",
+  "old": "Among the 18-carbon acids, melting point drops from 70 °C (0 C=C) to 13 °C (1 cis C=C) to −5 °C (2 cis C=C): <b>each cis double bond lowers the melting point</b> because the kinks weaken packing. Among saturated acids, a longer chain melts <i>higher</i> (44 → 63 → 70 °C), so the second choice reverses the trend.",
+  "new": "Among the 18-carbon acids, melting point drops from 70 °C (0 C=C) to 13 °C (1 cis C=C) to −5 °C (2 cis C=C): <b>each cis double bond lowers the melting point</b> because the kinks weaken packing. Among saturated acids, a longer chain melts <i>higher</i> (44 → 63 → 70 °C), so the claim that a longer saturated chain melts lower reverses the trend.",
+  "why": "The choices are shuffled, so \"first\", \"second\" or \"last\" can point at the wrong one."
+ },
+ {
+  "id": "fb-3B-0898",
+  "field": "w",
+  "old": "Only the first structure has <b>N bonded to a C=O carbon</b>: it is N-methylpropanamide. The compound with N but no C=O is an amine; the one with –O– next to C=O is an ester; the C=O flanked by two carbons is a ketone.",
+  "new": "Only one structure has <b>N bonded to a C=O carbon</b>: it is N-methylpropanamide. The compound with N but no C=O is an amine; the one with –O– next to C=O is an ester; the C=O flanked by two carbons is a ketone.",
+  "why": "The choices are shuffled, so \"first\", \"second\" or \"last\" can point at the wrong one."
+ },
+ {
+  "id": "fb-3B-0917",
+  "field": "w",
+  "old": "In the first reaction a Br atom <b>replaces an H atom</b> on ethane and HBr is released: the halogenation of an alkane, a substitution. The second and fourth reactions add to a C=C (addition), and the third removes water to form a C=C (elimination, dehydration).",
+  "new": "In the reaction of ethane with Br<sub>2</sub>, a Br atom <b>replaces an H atom</b> on ethane and HBr is released: the halogenation of an alkane, a substitution. The HBr and H<sub>2</sub> reactions add to a C=C (addition), and the ethanol reaction removes water to form a C=C (elimination, dehydration).",
+  "why": "The choices are shuffled, so \"first\", \"second\" or \"last\" can point at the wrong one."
+ },
+ {
+  "id": "fb-3B-0922",
+  "field": "w",
+  "old": "Only the first structure has an <b>–SH group</b> (1-butanethiol, a skunk-like odorant). The –OH compound is an alcohol; the C–S–C compound is a thioether; the S–S compound is a disulfide, the product of oxidizing two thiols.",
+  "new": "Only one structure has an <b>–SH group</b> (1-butanethiol, a skunk-like odorant). The –OH compound is an alcohol; the C–S–C compound is a thioether; the S–S compound is a disulfide, the product of oxidizing two thiols.",
+  "why": "The choices are shuffled, so \"first\", \"second\" or \"last\" can point at the wrong one."
+ },
+ {
+  "id": "fb-3B-1004",
+  "field": "w",
+  "old": "The two phosphorylations of the six-carbon sugar use ATP: <b>glucose &rarr; glucose 6-phosphate</b> and <b>fructose 6-phosphate &rarr; fructose 1,6-bisphosphate</b>. The two later steps listed in the second choice make ATP.",
+  "new": "The two phosphorylations of the six-carbon sugar use ATP: <b>glucose &rarr; glucose 6-phosphate</b> and <b>fructose 6-phosphate &rarr; fructose 1,6-bisphosphate</b>. The steps 1,3-bisphosphoglycerate &rarr; 3-phosphoglycerate and phosphoenolpyruvate &rarr; pyruvate come later, and they make ATP.",
+  "why": "The choices are shuffled, so \"first\", \"second\" or \"last\" can point at the wrong one."
+ },
+ {
+  "id": "fb-3B-0570",
+  "field": "x[1]",
+  "old": "Turn §B around: the branch is on the second carbon from the right end, so it is 2-methylpentane again, the same compound.",
+  "new": "Turn §B around: the branch is on the second carbon from the left end, so it is 2-methylpentane again, the same compound.",
+  "why": "In the drawing, the branch is on the left. The main explanation already says left."
+ },
+ {
+  "id": "fb-3B-0107",
+  "field": "x[2]",
+  "old": "4 counts the two linoleic acids correctly but leaves out the oleic acid's double bond, or vice versa. Add up all three chains.",
+  "new": "4 counts the two linoleic acids correctly but leaves out the oleic acid's double bond. Add up all three chains.",
+  "why": "Takes out \"or vice versa\". Leaving out the linoleic acids does not give 4."
+ },
+ {
+  "id": "fb-3B-0329",
+  "field": "x[1]",
+  "old": "These are the letters complementary to the coding strand, but that makes them template-like, not mRNA. The mRNA has the coding strand's sequence instead.",
+  "new": "These letters are the complement of the coding strand, but the 5′ and 3′ ends are not reversed. The mRNA has the same sequence and direction as the coding strand, with U in place of T.",
+  "why": "Says what is wrong: the ends are not reversed. \"Template-like\" was not a clear reason."
+ },
+ {
+  "id": "fb-3B-0467",
+  "field": "w",
+  "old": "NADH: 2 + 2 + 6 = 10 × 2.5 = 25; FADH<sub>2</sub>: 2 × 1.5 = 3; ATP + GTP made directly: 2 + 2 = 4. Total = <b>32 ATP</b>. 34 counts the 4 ATP made in glycolysis without subtracting the 2 invested; 36 and 38 come from the older 3 ATP/NADH and 2 ATP/FADH<sub>2</sub> values.",
+  "new": "NADH: 2 + 2 + 6 = 10 × 2.5 = 25; FADH<sub>2</sub>: 2 × 1.5 = 3; ATP + GTP made directly: 2 + 2 = 4. Total = <b>32 ATP</b>. 34 counts the 4 ATP made in glycolysis without subtracting the 2 invested; 38 comes from the older 3 ATP/NADH and 2 ATP/FADH<sub>2</sub> values, and 36 uses those values but counts each glycolysis NADH as only 2 ATP.",
+  "why": "Only 38 comes from the older values alone. 36 also counts each glycolysis NADH as 2 ATP."
+ },
+ {
+  "id": "fb-3B-0467",
+  "field": "x[2]",
+  "old": "36 is an older total based on 3 ATP per NADH and 2 per FADH<sub>2</sub>. Use 2.5 and 1.5 from the table.",
+  "new": "36 is an older total that uses 3 ATP per NADH and 2 per FADH<sub>2</sub> but counts each glycolysis NADH as only 2 ATP. Use 2.5 and 1.5 from the table for every carrier.",
+  "why": "Same point as the explanation."
+ },
+ {
+  "id": "fb-3B-0821",
+  "field": "x[1]",
+  "old": "Diastereomers need at least two chiral carbons. 2-Bromobutane has only one.",
+  "new": "For a molecule like this, a diastereomer needs at least two chiral carbons. 2-Bromobutane has only one.",
+  "why": "Cis and trans isomers are diastereomers with no chiral carbon, so the rule needs \"for a molecule like this\"."
+ },
+ {
+  "id": "fb-3B-0370",
+  "field": "f",
+  "old": [
+   {
+    "type": "table",
+    "head": [
+     "Compound",
+     "Molar mass (g mol<sup>−1</sup>)",
+     "Boiling point (°C)"
+    ],
+    "rows": [
+     [
+      "propanal, CH<sub>3</sub>CH<sub>2</sub>CHO",
+      "58",
+      "49"
+     ],
+     [
+      "butane",
+      "58",
+      "−1"
+     ]
+    ]
+   }
+  ],
+  "new": [
+   {
+    "type": "table",
+    "head": [
+     "Compound",
+     "Molar mass (g/mol)",
+     "Boiling point (°C)"
+    ],
+    "rows": [
+     [
+      "propanal, CH<sub>3</sub>CH<sub>2</sub>CHO",
+      "58",
+      "49"
+     ],
+     [
+      "butane",
+      "58",
+      "−1"
+     ]
+    ]
+   }
+  ],
+  "why": "The rest of the book writes g/mol and kJ/mol."
+ },
+ {
+  "id": "fb-3B-0426",
+  "field": "f",
+  "old": [
+   {
+    "type": "table",
+    "head": [
+     "Substance",
+     "Molar mass (g mol<sup>−1</sup>)"
+    ],
+    "rows": [
+     [
+      "sucrose",
+      "342.3"
+     ],
+     [
+      "glucose",
+      "180.16"
+     ]
+    ]
+   }
+  ],
+  "new": [
+   {
+    "type": "table",
+    "head": [
+     "Substance",
+     "Molar mass (g/mol)"
+    ],
+    "rows": [
+     [
+      "sucrose",
+      "342.3"
+     ],
+     [
+      "glucose",
+      "180.16"
+     ]
+    ]
+   }
+  ],
+  "why": "The rest of the book writes g/mol and kJ/mol."
+ },
+ {
+  "id": "fb-3B-0831",
+  "field": "w",
+  "old": "Both curves start at the same reactant energy and end at the same product energy, so <b>ΔH is unchanged</b> (−20 kJ mol<sup>−1</sup> either way). The enzyme provides a path with a lower peak: it <b>lowers the activation energy</b>. A catalyst never changes the energy of reactants or products, so it cannot make a reaction more exothermic.",
+  "new": "Both curves start at the same reactant energy and end at the same product energy, so <b>ΔH is unchanged</b> (−20 kJ/mol either way). The enzyme provides a path with a lower peak: it <b>lowers the activation energy</b>. A catalyst never changes the energy of reactants or products, so it cannot make a reaction more exothermic.",
+  "why": "The rest of the book writes g/mol and kJ/mol."
+ },
+ {
+  "id": "fb-3B-0832",
+  "field": "c[0]",
+  "old": "35 kJ mol<sup>−1</sup>",
+  "new": "35 kJ/mol",
+  "why": "The rest of the book writes g/mol and kJ/mol."
+ },
+ {
+  "id": "fb-3B-0832",
+  "field": "c[1]",
+  "old": "60 kJ mol<sup>−1</sup>",
+  "new": "60 kJ/mol",
+  "why": "The rest of the book writes g/mol and kJ/mol."
+ },
+ {
+  "id": "fb-3B-0832",
+  "field": "c[2]",
+  "old": "25 kJ mol<sup>−1</sup>",
+  "new": "25 kJ/mol",
+  "why": "The rest of the book writes g/mol and kJ/mol."
+ },
+ {
+  "id": "fb-3B-0832",
+  "field": "c[3]",
+  "old": "45 kJ mol<sup>−1</sup>",
+  "new": "45 kJ/mol",
+  "why": "The rest of the book writes g/mol and kJ/mol."
+ },
+ {
+  "id": "fb-3B-0832",
+  "field": "w",
+  "old": "E<sub>a</sub>(no enzyme) = 90 − 30 = 60 kJ mol<sup>−1</sup>; E<sub>a</sub>(enzyme) = 55 − 30 = 25 kJ mol<sup>−1</sup>. The decrease is 60 − 25 = <b>35 kJ mol<sup>−1</sup></b>. 60 and 25 are the two activation energies themselves, not the difference; 45 comes from measuring the catalyzed peak from the products instead of the reactants.",
+  "new": "E<sub>a</sub>(no enzyme) = 90 − 30 = 60 kJ/mol; E<sub>a</sub>(enzyme) = 55 − 30 = 25 kJ/mol. The decrease is 60 − 25 = <b>35 kJ/mol</b>. 60 and 25 are the two activation energies themselves, not the difference; 45 comes from measuring the catalyzed peak from the products instead of the reactants.",
+  "why": "The rest of the book writes g/mol and kJ/mol."
+ },
+ {
+  "id": "fb-3B-0832",
+  "field": "x[1]",
+  "old": "60 kJ mol<sup>−1</sup> is the activation energy without the enzyme. The question asks how much the enzyme lowers it.",
+  "new": "60 kJ/mol is the activation energy without the enzyme. The question asks how much the enzyme lowers it.",
+  "why": "The rest of the book writes g/mol and kJ/mol."
+ },
+ {
+  "id": "fb-3B-0832",
+  "field": "x[2]",
+  "old": "25 kJ mol<sup>−1</sup> is the activation energy with the enzyme. Subtract it from the uncatalyzed activation energy.",
+  "new": "25 kJ/mol is the activation energy with the enzyme. Subtract it from the uncatalyzed activation energy.",
+  "why": "The rest of the book writes g/mol and kJ/mol."
+ },
+ {
+  "id": "fb-3B-0408",
+  "field": "f",
+  "old": [
+   {
+    "type": "table",
+    "head": [
+     "Compound",
+     "Molar mass (g mol<sup>−1</sup>)"
+    ],
+    "rows": [
+     [
+      "acetic acid",
+      "60"
+     ],
+     [
+      "1-propanol",
+      "60"
+     ],
+     [
+      "propanal",
+      "58"
+     ],
+     [
+      "butane",
+      "58"
+     ]
+    ]
+   }
+  ],
+  "new": [
+   {
+    "type": "table",
+    "head": [
+     "Compound",
+     "Molar mass (g/mol)"
+    ],
+    "rows": [
+     [
+      "acetic acid",
+      "60"
+     ],
+     [
+      "1-propanol",
+      "60"
+     ],
+     [
+      "propanal",
+      "58"
+     ],
+     [
+      "butane",
+      "58"
+     ]
+    ]
+   }
+  ],
+  "why": "The rest of the book writes g/mol and kJ/mol."
+ },
+ {
+  "id": "fb-3B-0908",
+  "field": "c[0]",
+  "old": "152.14 g mol<sup>−1</sup>",
+  "new": "152.14 g/mol",
+  "why": "The rest of the book writes g/mol and kJ/mol."
+ },
+ {
+  "id": "fb-3B-0908",
+  "field": "c[1]",
+  "old": "148.11 g mol<sup>−1</sup>",
+  "new": "148.11 g/mol",
+  "why": "The rest of the book writes g/mol and kJ/mol."
+ },
+ {
+  "id": "fb-3B-0908",
+  "field": "c[2]",
+  "old": "160.21 g mol<sup>−1</sup>",
+  "new": "160.21 g/mol",
+  "why": "The rest of the book writes g/mol and kJ/mol."
+ },
+ {
+  "id": "fb-3B-0908",
+  "field": "c[3]",
+  "old": "136.14 g mol<sup>−1</sup>",
+  "new": "136.14 g/mol",
+  "why": "The rest of the book writes g/mol and kJ/mol."
+ },
+ {
+  "id": "fb-3B-0908",
+  "field": "w",
+  "old": "The formula is C<sub>8</sub>H<sub>8</sub>O<sub>3</sub>: 8(12.01) + 8(1.008) + 3(16.00) = 96.08 + 8.06 + 48.00 = <b>152.14 g mol<sup>−1</sup></b>. Forgetting the four hidden H atoms on the ring gives 148.11; missing one oxygen gives 136.14; doubling the H count gives 160.21.",
+  "new": "The formula is C<sub>8</sub>H<sub>8</sub>O<sub>3</sub>: 8(12.01) + 8(1.008) + 3(16.00) = 96.08 + 8.06 + 48.00 = <b>152.14 g/mol</b>. Forgetting the four hidden H atoms on the ring gives 148.11; missing one oxygen gives 136.14; doubling the H count gives 160.21.",
+  "why": "The rest of the book writes g/mol and kJ/mol."
+ },
+ {
+  "id": "fb-3B-0908",
+  "field": "f",
+  "old": [
+   {
+    "type": "table",
+    "head": [
+     "Element",
+     "Atomic mass (g mol<sup>−1</sup>)"
+    ],
+    "rows": [
+     [
+      "H",
+      "1.008"
+     ],
+     [
+      "C",
+      "12.01"
+     ],
+     [
+      "O",
+      "16.00"
+     ]
+    ]
+   }
+  ],
+  "new": [
+   {
+    "type": "table",
+    "head": [
+     "Element",
+     "Atomic mass (g/mol)"
+    ],
+    "rows": [
+     [
+      "H",
+      "1.008"
+     ],
+     [
+      "C",
+      "12.01"
+     ],
+     [
+      "O",
+      "16.00"
+     ]
+    ]
+   }
+  ],
+  "why": "The rest of the book writes g/mol and kJ/mol."
+ },
+ {
+  "id": "fb-3B-0447",
+  "field": "f",
+  "old": [
+   {
+    "type": "table",
+    "head": [
+     "Substance",
+     "Molar mass (g mol<sup>−1</sup>)"
+    ],
+    "rows": [
+     [
+      "glycine",
+      "75.07"
+     ],
+     [
+      "water",
+      "18.02"
+     ]
+    ]
+   }
+  ],
+  "new": [
+   {
+    "type": "table",
+    "head": [
+     "Substance",
+     "Molar mass (g/mol)"
+    ],
+    "rows": [
+     [
+      "glycine",
+      "75.07"
+     ],
+     [
+      "water",
+      "18.02"
+     ]
+    ]
+   }
+  ],
+  "why": "The rest of the book writes g/mol and kJ/mol."
+ }
+]
