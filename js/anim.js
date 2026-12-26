@@ -212,7 +212,7 @@ var A = {
 };
 var q = new URLSearchParams(location.search), S = A[q.get('a')] || A.bilayer, cv = document.getElementById('c'), ctx = cv.getContext('2d'), b = document.getElementById('b'), stage = document.getElementById('stage');
 var still = q.has('still'), u = still ? (parseFloat(q.get('still')) || S.still) : S.still, last = 0, raf = 0, playing = false;
-document.title = S.title; cv.setAttribute('aria-label', S.alt);
+document.title = S.title; var h1 = document.querySelector('h1'); if (h1) h1.textContent = S.title; cv.setAttribute('aria-label', S.alt);
 if (still) document.body.className = 'still';
 function paint() { var k = cv.width / S.w; ctx.setTransform(k, 0, 0, k, 0, 0); S.draw(ctx, u); }
 function size() {
