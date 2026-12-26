@@ -1,0 +1,9 @@
+{
+ "title": "Version 1.5",
+ "look": [
+  "<b>Nothing here is live.</b> Three pages change: the title page, About This Book and the Accessibility Conformance Report.",
+  "<b>The version history entry</b> is the one to read. It lists what readers will notice since version 1.4.",
+  "<b>Order:</b> these pages have to be saved before the PDF is made, because the PDF prints the version number."
+ ],
+ "held": []
+}

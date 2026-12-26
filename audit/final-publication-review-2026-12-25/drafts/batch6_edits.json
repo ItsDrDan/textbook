@@ -1,0 +1,86 @@
+[
+ {
+  "batch": 6,
+  "page": "488226",
+  "id": "v15-title",
+  "title": "TitlePage",
+  "old": "Version 1.4, December 2026",
+  "new": "Version 1.5, December 2026",
+  "count": 1,
+  "why": "New version number on the title page.",
+  "kind": "text",
+  "teach": false
+ },
+ {
+  "batch": 6,
+  "page": "597270",
+  "id": "v15-about-top",
+  "title": "About This Book",
+  "old": "<strong>Version 1.4, December 2026</strong> (last updated December 23, 2026).",
+  "new": "<strong>Version 1.5, December 2026</strong> (last updated December 26, 2026).",
+  "count": 1,
+  "why": "The version line at the top of About This Book.",
+  "kind": "text",
+  "teach": false
+ },
+ {
+  "batch": 6,
+  "page": "597270",
+  "id": "v15-about-review",
+  "title": "About This Book",
+  "old": "This is version 1.4.",
+  "new": "This is version 1.5.",
+  "count": 1,
+  "why": "The same number in the peer review note.",
+  "kind": "text",
+  "teach": false
+ },
+ {
+  "batch": 6,
+  "page": "597270",
+  "id": "v15-history",
+  "title": "About This Book",
+  "old": "<li><strong>1.4 (December 23, 2026).</strong>",
+  "new": "<li><strong>1.5 (December 26, 2026).</strong> A final publication review of the whole book. <em>Corrections:</em> science, wording and answer key errors were fixed, including the bromine test with benzocaine (3.10), and Section 7.10 was rewritten. <em>Practice:</em> 25 new practice problems and boxes, and more than 200 practice questions corrected or made clearer. <em>Objectives:</em> the learning objectives in 103 sections were revised to match what each section teaches. <em>Figures:</em> many drawings were corrected or redrawn, and the metabolic cycles and pathways now show structures. <em>Audio:</em> every chapter now has &ldquo;Listen to this section&rdquo; recordings. <em>Sources and credits:</em> health statements have more and newer sources, and text and figures from OpenStax are now credited to OpenStax. <em>Accessibility:</em> picture descriptions no longer give away answers, and table headers are marked for screen readers. Section numbers did not change.</li>\n<li><strong>1.4 (December 23, 2026).</strong>",
+  "count": 1,
+  "why": "New entry in the version history. It covers everything since December 23, the cycle drawings and recordings of December 24 included.",
+  "kind": "text",
+  "teach": false
+ },
+ {
+  "batch": 6,
+  "page": "598376",
+  "id": "v15-acr-changed",
+  "title": "Accessibility Conformance Report",
+  "old": "and the updates of December 24 and 25 changed most pages.",
+  "new": "and the updates of December 24 and 25, now part of version 1.5, changed most pages.",
+  "count": 1,
+  "why": "The report names the version its checks apply to.",
+  "kind": "text",
+  "teach": false
+ },
+ {
+  "batch": 6,
+  "page": "598376",
+  "id": "v15-acr-test",
+  "title": "Accessibility Conformance Report",
+  "old": "has not been repeated on version 1.4.</p>",
+  "new": "has not been repeated on version 1.5.</p>",
+  "count": 1,
+  "why": "Still true: the full test has not been repeated.",
+  "kind": "text",
+  "teach": false
+ },
+ {
+  "batch": 6,
+  "page": "598376",
+  "id": "v15-acr-todo",
+  "title": "Accessibility Conformance Report",
+  "old": "The full live-page scan has to be repeated on version 1.4.",
+  "new": "The full live-page scan has to be repeated on version 1.5.",
+  "count": 1,
+  "why": "Same, in the to-do list.",
+  "kind": "text",
+  "teach": false
+ }
+]
