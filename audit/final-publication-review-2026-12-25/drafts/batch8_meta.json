@@ -1,0 +1,10 @@
+{
+ "title": "Fixes from the LibreTexts Accessibility Checker",
+ "look": [
+  "<b>What this is:</b> 11 links and 3 tables. No chemistry changes.",
+  "<b>Links:</b> each link gets a name. The address stays beside it for print.",
+  "<b>Tables:</b> 12.2, 12.5 and the Chapter 12 practice problems get row and column labels. They look the same.",
+  "<b>Left alone on purpose:</b> the OpenStax credits in 1.3, 1.8 and 7.9. OpenStax asks for that address to be shown in the credit line."
+ ],
+ "held": []
+}

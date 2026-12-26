@@ -1,0 +1,39 @@
+{
+ "release": "2026-12-26d",
+ "what": "Names for 11 links that showed a bare web address; row and column labels on 3 tables",
+ "pages": {
+  "488223": {
+   "before": "885fbd59acdaa4570231e7ad2ffc086c7ef67ea1ba3181f680579b1da508e361",
+   "after": "825d4284eeec016a24d38fc169f1eb543b36d08acd94c9d0836224c2c1f590a9"
+  },
+  "597176": {
+   "before": "c7a82694ba338929a4461338c073aaab127bf6c16f421b9e3142ab3a45376434",
+   "after": "2dd58b8f5c552718b058bf22a914fc60e3988bc05bf0ecc29d2cd282468d644f"
+  },
+  "597183": {
+   "before": "bec13fbc26841691fc715e45b987bc87382b4b4fc9468b35a6387645f77db2eb",
+   "after": "3d2f41ade3ee8146b1d187f634fd82f937152c9e752a0218aa5cc919705686fa"
+  },
+  "597185": {
+   "before": "6d98e34979e9e41a49df8aa74774c0f9897b1b995df3f591c29a32fb6868a26c",
+   "after": "9a3a9892e7d2322353d834f636a5e97d3a1bb4b76acb9d416b5696036b7bfa2c"
+  },
+  "597270": {
+   "before": "6b7dfcce30628d17dcbec861d12c918a42b4ebe0ebe2466c50130154c8a6a7e2",
+   "after": "a570eaa192258f28bc64a2f5b73e77f94a06a465e8e91e4dd2352e03f86afa57"
+  },
+  "597272": {
+   "before": "656413a2a4985cbbb104181a8270b9bfe78580f09fd34d003ad43c9c9f312190",
+   "after": "9fc8ae7b10021bb612d5143a1bb1741f5a62a96d4745ee9851f92ab13616492d"
+  },
+  "597396": {
+   "before": "d70afe4b1fc8473ec76b2d4238db184697838a3a9eb49a4ccdc51b6958d5b533",
+   "after": "d0d8ab1232f880971da664169008667a74a4191bf5e365b50b0006dca2099a64"
+  },
+  "598376": {
+   "before": "a603beded537e35a343c5db0b0e2aa106aac15462c73c80be3d7b95757e1aac2",
+   "after": "195fe2af0fc4f3e22f86920fdfcdfa883066269cf6c34c7329de29c9bf0462b2"
+  }
+ },
+ "published": "2026-12-26"
+}
