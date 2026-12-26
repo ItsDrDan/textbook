@@ -183,4 +183,4 @@ When the answer choices are drawn structures, the A–D grid is shuffled for eac
 - **Read back:** all 61 match the bank (question, choices, key, feedback, hint, pictures), no duplicate titles, and the other 1,109 did not change.
 - The picture address holds a 7-day expiry, but ADAPT writes a fresh one each time a question is opened. A picture from November 4 still loads.
 - **Exports:** `CHEM3B_ChNN_dec26_QTI.zip` (12 chapters) and 61 new rows in the CSV, built by `tools/adapt_dec26.py`. Same choice order as the live course.
-- The "Graded Homework in ADAPT" box on 12 chapter pages gives the bank size, so it changes with every addition (edits in `tools/release_2026-12-26c.json`).
+- The "Graded Homework in ADAPT" box on 12 chapter pages gives the bank size, so it changes with every addition (saved on LibreTexts 2026-12-26, edits in `tools/release_2026-12-26c.json`; the v1.5 PDFs still show the old sizes).
