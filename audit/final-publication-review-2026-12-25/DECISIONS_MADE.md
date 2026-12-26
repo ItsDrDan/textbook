@@ -48,6 +48,33 @@ These set what gets drafted. Nothing here goes live until he approves the finish
 | Award and Try It code | front-a-F013 | He confirms the games and the Try It code were built outside the OER award. Add one sentence that says so. The code stays all rights reserved. Also say the questions are CC BY 4.0 |
 | Everything else, including the 227 minor items | all other open rows in MASTER_AUDIT_LOG.csv | Draft the suggested fix for each, old and new by chapter. He strikes any he does not want. Mark anything that changes what is taught |
 
+## Draft batch 1 review (December 25, 2026)
+
+He went through all 20 items in `drafts/REVIEW-BATCH-1.html` and approved every draft as written. Do not ask these again. Approving the draft is not an OK to publish.
+
+| Item | Approved draft |
+|---|---|
+| 1. Bond angles, 1.5, 1.9, 1.10 | About 105° for water only; close to 109.5° in alcohols and ethers |
+| 2. Isomers, 2.3 | A moved carbon branch is skeletal; a moved group is positional |
+| 3. H2 on C=C and C=O, 5.4 | Sentence and 3-pentenal figure removed |
+| 4. Vitamin K, 11.5, 11.8 | The one fat-soluble coenzyme |
+| 5. pI rule, 10.2, 10.11 | Far below, far above; near the pI only the sign of the charge |
+| 6. 6.11 concept map | Phosphate esters linked to Esters by a dashed arrow |
+| 7. 7.12 reaction roadmap | New layout with amide hydrolysis |
+| 8. H+ per ATP, 14.4 | About 3 through the enzyme plus 1 with the phosphate |
+| 9. 14.6 concept map | Drawn as a chain |
+| 10. Section 7.10 | New text approved. License tag changes to CC BY 4.0 at publishing |
+| 11. Chapter 1 figures, 1.2, 1.4, 1.5 | All five redrawn figures |
+| 12. Catalysts, 3.4 | Ni and H+ over the arrows; figures, text and answers |
+| 13. Fixed figures, 6.8, 7.1, 7.5, 7.6, 10.4 | All six |
+| 14. 9.6 figures | Steroids, bile acids and lipoprotein |
+| 15. Reverse transcription, 12.3 | Retroviruses such as HIV; "only" removed |
+| 16. Six bank questions | 0195, 0871, 0719, 0780, 0893, 0659 |
+| 17. Course outline page | Soap and urine labs are online simulations, not in the manual yet |
+| 18. Source table | OpenStax rows for 1.3, 1.8, 7.9; 7.10 moved to original sections |
+| 19. Accessibility report and About This Book | Drafts say only what was tested and when |
+| 20. Page summaries | All 85 |
+
 ## Defaults that follow from these
 
 - Aspartic acid pI: use 3.0 everywhere, to match Section 10.2 (bank-proteins-1-F019, F020).
