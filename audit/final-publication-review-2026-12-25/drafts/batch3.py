@@ -247,7 +247,7 @@ State the net ATP from one glucose without oxygen, and recognize that complete o
 obj('13.5', 'ch13-b-F013, cur-c-F014', """For any step of glycolysis, identify the reaction type, the enzyme class and the coenzyme, and give the evidence from the reactant and product.
 Count the ATP and NADH made in glycolysis, and identify the steps that make them.
 Name the three regulated steps of glycolysis, and predict how ATP, AMP, glucose-6-phosphate and acetyl CoA change them.""")
-ed(PID['13.6'], 'ch13-b-F028, cur-c-F019', 'Mannose, a minor dietary sugar, is beyond this course; for the record, hexokinase and an isomerase (phosphomannose isomerase) turn it', 'Mannose is a minor dietary sugar. Hexokinase and an isomerase (phosphomannose isomerase) turn it', 'The objective, the summary and two exercises all ask about mannose, so the page no longer calls it beyond the course. The other choice is to take mannose out of all four.', kind='ask', teach=True)
+ed(PID['13.6'], 'ch13-b-F028, cur-c-F019', 'Mannose, a minor dietary sugar, is beyond this course; for the record, hexokinase and an isomerase (phosphomannose isomerase) turn it', 'Mannose is a minor dietary sugar. Hexokinase and an isomerase (phosphomannose isomerase) turn it', 'The objective, the summary and two exercises all ask about mannose, so the page no longer calls it beyond the course. You chose this.', kind='text', teach=True)
 obj('13.9', 'cur-c-F020', """State the normal fasting blood glucose range and explain why the body defends it so tightly.
 For insulin, glucagon, epinephrine and cortisol, name the source, the trigger, and the pathways each turns on or off.
 Describe the fed–fasting cycle: which fuel supplies blood glucose at 0–4 hours, 4–16 hours, beyond 16 hours, and in prolonged starvation.
@@ -304,6 +304,24 @@ add('4.9', 'cur-a-F035', 'Name thiols and draw them from their names.', 'Naming 
 add('5.5', 'cur-a-F043', 'Decide whether an object or a molecule is chiral.', 'Chirality is taught and tested and had no objective.')
 obj('6.6', 'cur-b-F009', """Explain why esters boil lower than carboxylic acids and alcohols of similar molar mass.
 Explain why small esters still dissolve in water.""", 'The page does not compare the solubility of esters with alcohols.')
+
+# After his review (December 25, 2026): one thiol line, and ten sections that still had the old style
+t = src(PID['4.9']); old = re.search(r'<li>\s*The mild oxidation of thiols gives disulfides\.\s*</li>', t)[0]
+ed(PID['4.9'], 'after review', old, '<li>Predict the disulfide formed when a thiol is mildly oxidized.</li>', 'The old line was a fact, not an objective. You approved this wording.', kind='objectives')
+STY = 'Same content in the same style as the other sections. You approved this wording.'
+for sec, line in {
+ '2.1': 'Recognize the composition and typical properties of organic and inorganic compounds.',
+ '2.5': 'Name alkanes by the IUPAC system, and write formulas for alkanes from their IUPAC names.',
+ '2.6': 'Identify the physical properties of alkanes, and describe the trends in these properties.',
+ '3.5': 'Draw the monomer of an addition polymer, and draw a section of the polymer with three monomer units.',
+ '4.1': 'Describe functional groups, and explain why they are useful in the study of organic chemistry.',
+ '6.2': 'Describe the preparation of carboxylic acids.',
+ '8.1': 'Recognize carbohydrates, and classify them as mono-, di- or polysaccharides.',
+ '10.7': 'Define the secondary structure of proteins, and describe the α-helix, β-pleated sheet, random coil and triple helix.',
+ '10.8': 'Define the tertiary structure of proteins, and describe the interactions that form and maintain it.',
+ '11.3': 'Describe how pH, temperature and the concentrations of enzyme and substrate affect enzyme activity.'}.items():
+    p = PID[sec]; t = src(p); m = re.compile(r'(?s)<(?:ul|ol)[^>]*>.*?</(?:ul|ol)>').search(t, t.index('Learning Objectives</')); assert m[0].count('<li') == 1, (sec, m[0])
+    obj(sec, 'after review', line, STY)
 
 # Printed practice boxes, in the style of Practice 6.6
 FIG = 'https://itsdrdan.github.io/textbook/figures/'

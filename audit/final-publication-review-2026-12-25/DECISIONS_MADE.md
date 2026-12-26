@@ -107,6 +107,18 @@ He went through all 26 items in `drafts/REVIEW-BATCH-2.html`. All approved as dr
 | 25. Questions ahead of the book | 0789, 0159, 0179 moved; 0456, 0872, 0433 reworded |
 | 26. Guessable number questions | 0177, 0303, 0317, 0465, 0582, 0584, 0586, 0588 |
 
+## Draft batch 3 review (December 25, 2026)
+
+He went through `drafts/REVIEW-BATCH-3.html` and approved all of it. Do not ask these again. Approving the draft is not an OK to publish.
+
+| Item | Approved draft |
+|---|---|
+| Mannose, 13.6 | Keep it; the "beyond this course" note goes |
+| Practice boxes | All eight as drafted: 6.7, 6.10, 7.2, 7.6, 8.5, 8.7, 9.3, 9.5 |
+| Objectives, Chapters 1 to 15 | All 93 sections as drafted, dropped objectives included |
+| Thiol line, 4.9 | Now "Predict the disulfide formed when a thiol is mildly oxidized." |
+| Ten more sections | Reworded in the same style: 2.1, 2.5, 2.6, 3.5, 4.1, 6.2, 8.1, 10.7, 10.8, 11.3 |
+
 ## Defaults that follow from these
 
 - Aspartic acid pI: use 3.0 everywhere, to match Section 10.2 (bank-proteins-1-F019, F020).
