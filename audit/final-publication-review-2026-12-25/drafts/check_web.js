@@ -28,19 +28,19 @@ const ty = { '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg',
         await p.waitForTimeout(150); await p.evaluate(axe);
         out[id][k] = await p.evaluate(async () => {
           const r = await axe.run(document, { resultTypes: ['violations'], iframes: false, rules: { 'color-contrast': { enabled: false } }, runOnly: { type: 'tag', values: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'best-practice'] } });
-          return { ax: Object.fromEntries(r.violations.map(v => [v.id, v.nodes.length])), wide: document.documentElement.scrollWidth, broken: [...document.images].filter(m => m.src.includes('batchGV') && !m.naturalWidth).map(m => m.src) };
+          return { ax: Object.fromEntries(r.violations.map(v => [v.id, v.nodes.length])), wide: document.documentElement.scrollWidth, broken: [...document.images].filter(m => /batchG[VW]/.test(m.src) && !m.naturalWidth).map(m => m.src) };
         });
       }
-      const im = await p.$$eval('img[src*="batchGV"]', L => L.map(m => ({ src: m.src.split('/').pop(), w: m.getBoundingClientRect().width })));
+      const im = await p.$$eval('img[src*="batchGV"],img[src*="batchGW"]', L => L.map(m => ({ src: m.src.split('/').slice(-2).join('/'), w: m.getBoundingClientRect().width })));
       for (const m of im) {
-        const t = fs.readFileSync(ROOT + '/figures/batchGV/' + m.src, 'utf8'), vb = +t.match(/viewBox="[-\d.]+ [-\d.]+ ([\d.]+)/)[1];
+        const t = fs.readFileSync(ROOT + '/figures/' + m.src, 'utf8'), vb = +t.match(/viewBox="[-\d.]+ [-\d.]+ ([\d.]+)/)[1];
         const z = [...t.matchAll(/font-size="([\d.]+)"/g)].map(v => +v[1]).filter(v => v >= 12.5);
         const px = Math.min(...z) * m.w / vb; if (px < 10) small.push(`${id} ${m.src} shown ${Math.round(m.w)} px, smallest label ${px.toFixed(1)} px`);
       }
     }
     await x.close();
   };
-  await Promise.all([run(), run(), run(), run()]); await b.close();
+  await Promise.all(Array.from({ length: 8 }, run)); await b.close();
   for (const [id, o] of Object.entries(out)) {
     for (const [r, n] of Object.entries(o.after.ax)) if (n > (o.before.ax[r] || 0)) console.log('AXE WORSE', id, r, o.before.ax[r] || 0, '->', n);
     if (o.after.wide > 392 && o.after.wide > o.before.wide) console.log('WIDE', id, o.before.wide, '->', o.after.wide);

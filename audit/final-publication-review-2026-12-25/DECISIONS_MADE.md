@@ -123,6 +123,12 @@ He went through `drafts/REVIEW-BATCH-3.html` and approved all of it. Do not ask 
 
 His words: "Publish the batches. Saves 128 pages, 85 summaries and the 7.10 tag, then pushes to GitHub main." Done the same day as batch GV.
 
+## Draft batch 4 (December 25, 2026): drafted, not reviewed yet
+
+His words: "Draft the smaller items. About 350 items, the heading test and the award sentence; nothing goes live." Of the 349 open items, 240 are drafted, 97 were already settled, and 12 are held. The review page is `drafts/REVIEW-BATCH-4.html`. The outcome of each item is in `drafts/batch4_outcomes.json`. Nothing here is approved or live.
+
+When it is published, four things go together: the page tags in `drafts/batch4_tags.json`, the widget files in `drafts/js` and `drafts/anim.html`, the short links in `drafts/t`, and the copies of `fbx.js` in Mole-ky Way!, Carbon Cosmos! and the CHEM 3A book.
+
 ## Defaults that follow from these
 
 - Aspartic acid pI: use 3.0 everywhere, to match Section 10.2 (bank-proteins-1-F019, F020).

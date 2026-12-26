@@ -11,7 +11,7 @@ const drawn = l => JSON.stringify([l.old.s, l.old.cs, l.old.f]) !== JSON.stringi
     const ctx = await b.newContext({ viewport: { width: 390, height: 1100 }, deviceScaleFactor: 1.5 });
     await ctx.route('**/*', r => {
       const u = new URL(r.request().url()); if (u.host !== 'book.test') return r.abort();
-      const rel = decodeURIComponent(u.pathname).replace(/^\/textbook\//, ''), d = `${D}/${rel}`, f = over && rel.startsWith('bank/') && fs.existsSync(d) ? d : path.join(ROOT, rel);
+      const rel = decodeURIComponent(u.pathname).replace(/^\/textbook\//, ''), d = `${D}/${rel}`, f = over && /^(bank|js|t)\/|^anim/.test(rel) && fs.existsSync(d) ? d : path.join(ROOT, rel);
       return fs.existsSync(f) ? r.fulfill({ path: f, contentType: type[path.extname(f)] || 'application/octet-stream' }) : r.fulfill({ status: 404, body: '' });
     });
     return ctx.newPage();

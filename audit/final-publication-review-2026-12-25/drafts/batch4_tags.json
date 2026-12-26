@@ -1,0 +1,92 @@
+[
+ {
+  "term": "phenol",
+  "old": "4.1",
+  "new": "4.7"
+ },
+ {
+  "term": "thiol",
+  "old": "4.1",
+  "new": "4.9"
+ },
+ {
+  "term": "ester",
+  "old": "6.1",
+  "new": "6.5"
+ },
+ {
+  "term": "cycloalkane",
+  "old": "2.2",
+  "new": "2.9"
+ },
+ {
+  "term": "acid hydrolysis",
+  "old": "7.7",
+  "new": "6.8"
+ },
+ {
+  "term": "weak acid",
+  "old": "6.4",
+  "new": "4.10"
+ },
+ {
+  "term": "elimination reaction",
+  "old": null,
+  "new": "2.7"
+ },
+ {
+  "term": "hydrolyzable lipid",
+  "old": null,
+  "new": "9.1"
+ },
+ {
+  "term": "non-hydrolyzable lipid",
+  "old": null,
+  "new": "9.1"
+ },
+ {
+  "term": "thromboxanes",
+  "old": null,
+  "new": "9.1"
+ },
+ {
+  "term": "leukotrienes",
+  "old": null,
+  "new": "9.1"
+ },
+ {
+  "term": "cephalin",
+  "old": null,
+  "new": "9.3"
+ },
+ {
+  "term": "sphingomyelin",
+  "old": null,
+  "new": "9.4"
+ },
+ {
+  "term": "cerebroside",
+  "old": null,
+  "new": "9.4"
+ },
+ {
+  "term": "oligopeptide",
+  "old": null,
+  "new": "10.4"
+ },
+ {
+  "term": "protein",
+  "old": null,
+  "new": "10.5"
+ },
+ {
+  "term": "insertion mutation",
+  "old": null,
+  "new": "12.7"
+ },
+ {
+  "term": "deletion mutation",
+  "old": null,
+  "new": "12.7"
+ }
+]

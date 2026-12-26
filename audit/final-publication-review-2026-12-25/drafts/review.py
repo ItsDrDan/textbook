@@ -78,7 +78,9 @@ for p in order:
     if rows: body.append(f'<section><h2>{esc(title)}</h2>{rows}</section>')
 if BK:
     r = ''
+    U = [l for l in BK if l['why'].startswith('Units with a slash')]
     for l in BK:
+        if l in U[1:]: continue
         num += 1; o, w = l['old'], l['new']; shot = f'{D}/shots/{l["id"]}-new.jpg'; keys = [k for k in w if w[k] != o.get(k)]
         def side(q, other, c):
             t = ''
@@ -90,12 +92,13 @@ if BK:
             return t
         pics = {k: (f'<img style="width:100%;max-width:330px" alt="Question {l["id"]} as students see it" src="{uri(D + "/shots/" + l["id"] + "-" + k + ".jpg")}">' if os.path.exists(f'{D}/shots/{l["id"]}-{k}.jpg') else '') for k in ('old', 'new')}
         stem = '' if 'q' in keys else f'<p class="stem">{o["q"]}</p>'
-        r += f'<div class="item" id="c{num}"><p class="why"><b>{num}.</b> {l["id"]}: {esc(l["why"])}</p>{stem}<div class="two"><div class="old"><h4>Now</h4>{side(o, w, "old")}{pics["old"]}</div><div class="new"><h4>Draft</h4>{side(w, o, "new")}{pics["new"]}</div></div></div>'
+        r += f'<div class="item" id="c{num}"><p class="why"><b>{num}.</b> {l["id"]}: {esc(l["why"])}{" The same change is made in " + str(len(U)) + " questions; only this one is shown." if l in U else ""}</p>{stem}<div class="two"><div class="old"><h4>Now</h4>{side(o, w, "old")}{pics["old"]}</div><div class="new"><h4>Draft</h4>{side(w, o, "new")}{pics["new"]}</div></div></div>'
     body.append(f'<section><h2>Try It questions</h2>{r}</section>')
 if META.get('summaries'):
     L = [l for l in json.load(open(D + '/../corrections/page_summaries.json')) if l['change_needed']]
     r = ''.join(f'<tr><td><b>{esc(l["title"])}</b></td><td>{esc(l["current"]) or "<em>Empty</em>"}</td><td>{esc(l["proposed"])}</td></tr>' for l in L)
     body.append(f'<section id="summaries"><h2>Page summaries ({len(L)})</h2><p>These are the short descriptions under each section on the chapter pages.</p><table class="sum"><tr><th>Page</th><th>Now</th><th>Draft</th></tr>{r}</table></section>')
+if META.get('held'): body.append('<section><h2>Nothing drafted for these</h2><div class="top"><ul>' + ''.join(f'<li>{x}</li>' for x in META['held']) + '</ul></div></section>')
 teach = sum(e['teach'] for e in E)
 look = ''.join(f'<li>{x}</li>' for x in META['look'])
 css = '''body{font:16px/1.5 -apple-system,Segoe UI,Roboto,Arial,sans-serif;color:#1c2733;background:#f5f6f8;margin:0}main{max-width:1180px;margin:0 auto;padding:20px 16px 60px}h1{font-size:1.6em;margin:.2em 0}h2{font-size:1.2em;margin:1.6em 0 .5em;color:#1d4f7a}

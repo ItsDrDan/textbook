@@ -34,7 +34,7 @@ def wide(name, cls, w=None, h=None, css=True):
     return (CSS if css else '') + '<span class="fig-scroll-hint" style="display:none">Swipe sideways to see the whole figure.</span>' + f'<div class="fig-scroll" tabindex="0" role="region" aria-label="Scroll sideways: {altx(short)}&hellip;">' + img(name, w, h, cls=f' class="{cls}"') + '</div>'
 def finish(n):
     os.makedirs(D + '/pages', exist_ok=True)
-    pages = sorted({e['page'] for e in EDITS})
+    pages = sorted({e['page'] for e in EDITS if e['page'] in SRC and SRC[e['page']] != open(LIVE + e['page'] + '.html', encoding='utf-8').read()})
     for p in pages: open(f'{D}/pages/{p}.html', 'w', encoding='utf-8').write(SRC[p])
     json.dump([e for e in EDITS if e['batch'] == n], open(f'{D}/batch{n}_edits.json', 'w'), indent=1, ensure_ascii=False)
     print(f'batch {n}:', sum(e['batch'] == n for e in EDITS), 'edits on', len({e['page'] for e in EDITS if e['batch'] == n}), 'pages')

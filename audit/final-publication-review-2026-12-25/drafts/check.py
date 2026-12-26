@@ -46,7 +46,7 @@ for f in sorted(glob.glob(D + '/pages/*.html')):
     for s in b.src + [h for h in b.href if h]:
         m = re.match(r'https://itsdrdan\.github\.io/textbook/([^?#]*)', s or '')
         if m and m[1] and not m[1].startswith('t/') and not os.path.exists(f'{ROOT}/{m[1]}'): R.append(('MISSING FILE', m[1]))
-    if re.search(r'alt="[^"]*[^\x00-\x7f][^"]*"', ''.join(re.findall(r'<img[^>]*batchGV[^>]*>', tb))): R.append(('ALT SYMBOL',))
+    if re.search(r'alt="[^"]*[^\x00-\x7f][^"]*"', ''.join(re.findall(r'<img[^>]*batchG[VW][^>]*>', tb))): R.append(('ALT SYMBOL',))
     hard += sum(r[0].isupper() for r in R)
     if R: print(i, R)
 print('pages', len(glob.glob(D + '/pages/*.html')), 'hard problems', hard)
