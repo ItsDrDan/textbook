@@ -1,0 +1,9 @@
+{
+ "title": "Print fixes for the version 1.5 PDF",
+ "look": [
+  "<b>Why:</b> the new full PDF leaves out 35 pictures on 8 pages: Sections 1.7, 4.7, 9.3, 9.4, 9.5, 10.7, 10.10 and 12.4. An accessibility change I made on December 25 caused it.",
+  "<b>What changes online:</b> nothing you can see. The figure code gets one mark back, and 8.5 gets a print-only rule.",
+  "<b>One line to read:</b> the accessibility report now says why the mark is there."
+ ],
+ "held": []
+}
