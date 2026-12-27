@@ -43,7 +43,7 @@ These set what gets drafted. Nothing here goes live until he approves the finish
 
 | Item | Findings | Decision |
 |---|---|---|
-| Box titles as headings | ch01-a-F002 | Test one chapter first: page menu, print and phone. Then bring him the rest of the book |
+| Box titles as headings | ch01-a-F002 | Test one chapter first: page menu, print and phone. Then bring him the rest of the book. Done December 26, 2026: he listened to 1.10, then said "Publish the headings" (178 pages) |
 | Printed practice | 6.7, 6.10, 7.2, 7.6, 8.5, 8.7, 9.3, 9.5 | One short practice box each, 2 or 3 parts with a hidden answer, in the style of Practice 6.6 |
 | Award and Try It code | front-a-F013 | He confirms the games and the Try It code were built outside the OER award. Add one sentence that says so. The code stays all rights reserved. Also say the questions are CC BY 4.0 |
 | Everything else, including the 227 minor items | all other open rows in MASTER_AUDIT_LOG.csv | Draft the suggested fix for each, old and new by chapter. He strikes any he does not want. Mark anything that changes what is taught |

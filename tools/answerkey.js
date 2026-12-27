@@ -25,7 +25,7 @@
     const out = body.replace(/<details\b([^>]*)>\s*<summary>Answer<\/summary>([\s\S]*?)<\/details>/g, (m, attrs, content, off) => {
       k++;
       const before = body.slice(Math.max(0, off - 4000), off);
-      const bt = [...before.matchAll(/<p class="boxtitle">([\s\S]*?)<\/p>/g)].pop();
+      const bt = [...before.matchAll(/<p class="boxtitle"[^>]*>([\s\S]*?)<\/p>/g)].pop();
       const boxStart = before.lastIndexOf('<div class="box-');
       let label = bt && before.lastIndexOf(bt[0]) >= boxStart ? bt[1].replace(/<[^>]+>/g, '').trim() : '';
       if (!label) {
