@@ -1,0 +1,25 @@
+{
+ "release": "2026-12-26i",
+ "what": "Text and box headings restored after the LibreTexts BradBot run (192 pages); Section 3.9 numbers",
+ "pages": {
+  "488232": {
+   "before": "7d748c850e76435a754ab5c65948046a204b089229de9dabc2712303268b100c",
+   "after": "28f5b19ee61fcab0c52b6cc52c0ed71bec29db23c23328a71a2fab59ce4b7a2e"
+  },
+  "597041": {
+   "before": "be4a2e654957e2f4c14fb8441ff59fe2bea0095964191e8a597a140e2e1f8bcf",
+   "after": "8c2a83b538cfc4a38df84e374cd622ef3d79b2bd6f5b1e563485cf6ea116998d"
+  },
+  "597271": {
+   "before": "3a686745cb1e64c9646e239f045a81450f1e65f8eff5a05426f6a7970b2e3284",
+   "after": "91b944ce298c677bc740075b91e4208cb23c8a46d158bc3de7d80de2c1936211"
+  },
+  "598376": {
+   "before": "80529e929b12e7ce1b25ac15328454df9c72967c9d8ceb12c929b7cce0cc86c9",
+   "after": "efa9ac05e244fd4bdaeed33c10b8075f0795eeddfe80d1002ad3b1febf778f63"
+  }
+ },
+ "restored": 192,
+ "note": "Each live page was set to its own revision from just before BradBot, plus later edits, and read back exactly. Live code differs from pages/live only by LibreTexts lt-chem-<id> classes and by picture addresses (/@api/deki/files/...), and by width/height such as 60px. Compare text or normalise before hashing. 488233 is LibreTexts text and was left alone.",
+ "published": "2026-12-26"
+}
