@@ -1,0 +1,23 @@
+{
+ "release": "2026-12-26h",
+ "what": "Recordings described as a shorter spoken version (three pages and the player)",
+ "pages": {
+  "598377": {
+   "before": "24290f2021b87399057e39f6412436a57eb1cef5c375514b12e1cfcbc17303ab",
+   "after": "1f3be8862181b88ad11d60da454f796064c449e77c0420ed9a502778eb7d81a8"
+  },
+  "597270": {
+   "before": "42ccb916deef46e13270103b17235fc75ed935935f5fb14d8f22f972a7fc2d01",
+   "after": "2c3ee08b5ebb4f26d335826950286570118c8a2c9f976767486f045f7d2d6682"
+  },
+  "598376": {
+   "before": "f422f51e102c087f6ae01fef4e5ce00217920608117730b279946699afc82f97",
+   "after": "80529e929b12e7ce1b25ac15328454df9c72967c9d8ceb12c929b7cce0cc86c9"
+  }
+ },
+ "files": [
+  "listen.html"
+ ],
+ "note": "The live pages also carry LibreTexts bot formatting from 2026-12-27 01:09 to 01:21 UTC, so their hashes differ from pages/live. The wording is the same.",
+ "published": "2026-12-26"
+}

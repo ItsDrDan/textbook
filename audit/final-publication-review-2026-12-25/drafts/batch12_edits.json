@@ -1,0 +1,50 @@
+[
+ {
+  "batch": 12,
+  "page": "598377",
+  "id": "listen-line",
+  "title": "How to Use This Book",
+  "old": "plays a recording of the page&rsquo;s text in a computer voice. On the website, the player is near the top of every section page, after the learning objectives.",
+  "new": "plays a shorter spoken version of the section in a computer voice. It does not match the page word for word; to follow along, open <strong>Read the words</strong> in the player. On the website, the player is near the top of every section page, after the learning objectives. Use it to preview or review, and read the page for the full text, tables and figures.",
+  "count": 1,
+  "why": "The recordings are spoken scripts, shorter than the page, so they do not match it word for word.",
+  "kind": "text",
+  "teach": false
+ },
+ {
+  "batch": 12,
+  "page": "597270",
+  "id": "listen-ai",
+  "title": "About This Book",
+  "old": "which is a computer (text-to-speech) voice reading the section text.",
+  "new": "which is a computer (text-to-speech) voice reading a shorter spoken version of the section.",
+  "count": 1,
+  "why": "The recordings are spoken scripts, shorter than the page, so they do not match it word for word.",
+  "kind": "text",
+  "teach": false
+ },
+ {
+  "batch": 12,
+  "page": "598376",
+  "id": "listen-acr-1",
+  "title": "Accessibility Conformance Report",
+  "old": "a recording of the section in a computer voice.",
+  "new": "a shorter spoken version of the section in a computer voice.",
+  "count": 1,
+  "why": "The recordings are spoken scripts, shorter than the page, so they do not match it word for word.",
+  "kind": "text",
+  "teach": false
+ },
+ {
+  "batch": 12,
+  "page": "598376",
+  "id": "listen-acr-2",
+  "title": "Accessibility Conformance Report",
+  "old": "They read the page&rsquo;s own text aloud, so the page is the text alternative, and the player links to the words it reads.",
+  "new": "Each one is a shorter spoken version of its page, not a word-for-word reading. The text alternative is the &ldquo;Read the words&rdquo; link in the player, which opens the exact words of the recording.",
+  "count": 1,
+  "why": "The recordings are spoken scripts, shorter than the page, so they do not match it word for word.",
+  "kind": "text",
+  "teach": false
+ }
+]
