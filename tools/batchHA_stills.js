@@ -11,7 +11,14 @@ const P = { // [variant, step, f, caption]; cols; crop [x, y, w, h] of the 480-w
   hydrolysis: [3, [10, 5, 460, 330], [[0, 1, 1, '1. The water scissors line up'], [0, 2, 1, '2. Snip! Two open ends'], [0, 4, 1, '3. OH and H cap the ends']]],
   condensation: [3, [10, 5, 460, 338], [[0, 0, 1, '1. OH and H face each other'], [0, 2, 1, '2. They leave as water'], [0, 4, 1, '3. The open ends join']]],
   oxidation: [3, [34, 10, 440, 312], [[0, 0, 1, '1. One C–O bond'], [0, 1, 1, '2. Lose two H'], [0, 4, 1, '3. Gain an O']]],
-  reduction: [2, [60, 10, 410, 312], [[0, 0, 1, '1. An aldehyde meets [H]'], [0, 3, 1, '2. It gained two H'], [2, 0, 1, '3. An acid meets [H]'], [2, 2, 1, '4. It lost an O']]] };
+  reduction: [2, [60, 10, 410, 312], [[0, 0, 1, '1. An aldehyde meets [H]'], [0, 3, 1, '2. It gained two H'], [2, 0, 1, '3. An acid meets [H]'], [2, 2, 1, '4. It lost an O']]],
+  soap: [2, [0, 0, 480, 366], [[0, 0, 1, '1. A fat and three NaOH'], [0, 2, 1, '2. Three snips, one at each ester'], [0, 4, 1, '3. Glycerol and three soaps'], [2, 4, 1, '4. Soap surrounds the grease']]],
+  disulfide: [2, [0, 6, 480, 356], [[0, 0, 1, '1. Two –SH groups meet [O]'], [0, 3, 1, '2. Lose H: a disulfide bond'], [2, 0, 1, '3. Straight hair'], [2, 4, 1, '4. New S–S bonds hold the curl']]],
+  transamination: [3, [0, 8, 480, 374], [[0, 0, 1, '1. NH₃⁺ on the left, O on the right'], [0, 2, 0.5, '2. They trade places'], [0, 3, 1, '3. A new keto acid and amino acid']]],
+  betaox: [2, [0, 4, 480, 362], [[0, 1, 1, '1. Lose H: close the doors'], [0, 2, 1, '2. Add water: open the doors'], [0, 3, 1, '3. Lose H again: close the doors'], [0, 6, 1, '4. Cut: two carbons leave']]],
+  amine: [3, [30, 14, 430, 306], [[0, 1, 1, '1. A base meets an acid'], [0, 2, 1, '2. The lone pair receives H⁺'], [2, 3, 1, '3. OH⁻ sets the amine free']]],
+  benzene: [2, [30, 14, 440, 306], [[0, 0, 1, '1. Benzene and Br₂'], [0, 3, 1, '2. One Br replaces one H'], [1, 0, 1, '3. An alkene and Br₂'], [1, 4, 1, '4. Both Br add']]],
+  denature: [3, [0, 4, 480, 336], [[0, 0, 1, '1. Folded'], [0, 3, 1, '2. Heat: the weak forces let go'], [1, 3, 1, '3. Water scissors: every link cut']]] };
 const only = process.argv.slice(3);
 (async () => {
   const b = await chromium.launch(), out = {};

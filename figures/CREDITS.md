@@ -58,4 +58,4 @@ Batch FA (2026-12-23):
 
 ## figures/anim-rx (2026-12-30 reaction animations)
 
-- `doors.png`, `friends.png`, `hunt.png`, `hemiacetal.png`, `snake.png`, `haworth.png`, `hydrolysis.png`, `condensation.png`, `oxidation.png`, `reduction.png`: print pictures from js/anim-rx.js, made by tools/batchHA_stills.js. Daniel Kwasniewski, CC BY 4.0.
+- `doors.png`, `friends.png`, `hunt.png`, `hemiacetal.png`, `snake.png`, `haworth.png`, `hydrolysis.png`, `condensation.png`, `oxidation.png`, `reduction.png`, `soap.png`, `disulfide.png`, `transamination.png`, `betaox.png`, `amine.png`, `benzene.png`, `denature.png`: print pictures from js/anim-rx.js and js/anim-rx2.js, made by tools/batchHA_stills.js. Daniel Kwasniewski, CC BY 4.0.

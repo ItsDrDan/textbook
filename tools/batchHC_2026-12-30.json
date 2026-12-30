@@ -1,0 +1,105 @@
+{
+ "uploads": [],
+ "edits": {
+  "597145": [
+   {
+    "old": "the 18:2 chain). Three NaOH are used.</div></details></div>\n",
+    "new": "the 18:2 chain). Three NaOH are used.</div></details></div>\n<div class=\"box-note\" style=\"border-left:6px solid #1b5fa8;page-break-inside:avoid;\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"4\">See It Happen: Three Snips Make Soap</p>\n<p>Watch three NaOH take a fat apart. The second button is a shortcut for writing the products: trade the positives. The third shows soap lifting grease off skin. Predict which end of the soap goes into the grease.</p>\n<p class=\"hideprint\"><iframe src=\"https://itsdrdan.github.io/textbook/anim.html?a=soap\" width=\"100%\" height=\"720\" style=\"border:0;border-radius:12px;background:#fff;\" title=\"Step-by-step animation: Three Snips Make Soap\" loading=\"lazy\"></iframe></p>\n<div class=\"hideprint dd-noprint\">\n<p style=\"font-size:0.9em;\">Not loading? <a style=\"text-decoration:underline\" target=\"_blank\" rel=\"noopener\" href=\"https://itsdrdan.github.io/textbook/anim.html?a=soap\">Open this animation in a new tab</a>.</p>\n</div>\n<div class=\"showprint\" style=\"text-align:center;page-break-inside:avoid;\"><img class=\"dd-rx4\" src=\"https://itsdrdan.github.io/textbook/figures/anim-rx/soap.png\" alt=\"Four moments from the animation. 1: a fat, glycerol joined to three long chains by three ester links, with three NaOH below it. 2: all three ester links are cut between the C=O carbon and the linking O. 3: glycerol, with an H on each O, and three soaps, each with O minus on the C=O carbon and Na plus beside it. 4: a grease drop above skin cells, surrounded by soap: tails in the grease, negative heads in the water.\" width=\"422\" style=\"max-width:100%;height:auto;\" /></div>\n<div class=\"showprint\" style=\"font-size:0.9em;overflow:hidden;page-break-inside:avoid;\"><img src=\"https://itsdrdan.github.io/textbook/qr/597145soap.svg\" alt=\"QR code for itsdrdan.github.io/textbook/t/597145soap\" width=\"96\" height=\"96\" style=\"float:right;width:96px;height:96px;margin:0 0 6px 12px;\" /><p>This animation runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597145soap</strong>.</p></div>\n</div>\n",
+    "count": 1,
+    "note": "9.2: after Figure 9.2.4 (saponification), before the paragraph on why soap cleans",
+    "why": "Author request 2026-12-30: seven more reaction animations, revised from his notes (\"Prepare all seven\")"
+   },
+   {
+    "last_style_add": " @media print { img.dd-rx3 { width: 6in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } img.dd-rx4 { width: 4.4in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } }",
+    "note": "print size of the stills"
+   }
+  ],
+  "597098": [
+   {
+    "old": "the reactant is always <em>two</em> thiol molecules.</p>\n</div>\n",
+    "new": "the reactant is always <em>two</em> thiol molecules.</p>\n</div>\n<div class=\"box-note\" style=\"border-left:6px solid #1b5fa8;page-break-inside:avoid;\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"4\">See It Happen: Link Up, Break Apart, Curl</p>\n<p>Watch [O] take an H from each thiol so the two sulfur atoms can join, then watch [H] break them apart. The third button uses both reactions in order: that is how a hair perm works.</p>\n<p class=\"hideprint\"><iframe src=\"https://itsdrdan.github.io/textbook/anim.html?a=disulfide\" width=\"100%\" height=\"720\" style=\"border:0;border-radius:12px;background:#fff;\" title=\"Step-by-step animation: Link Up, Break Apart, Curl\" loading=\"lazy\"></iframe></p>\n<div class=\"hideprint dd-noprint\">\n<p style=\"font-size:0.9em;\">Not loading? <a style=\"text-decoration:underline\" target=\"_blank\" rel=\"noopener\" href=\"https://itsdrdan.github.io/textbook/anim.html?a=disulfide\">Open this animation in a new tab</a>.</p>\n</div>\n<div class=\"showprint\" style=\"text-align:center;page-break-inside:avoid;\"><img class=\"dd-rx4\" src=\"https://itsdrdan.github.io/textbook/figures/anim-rx/disulfide.png\" alt=\"Four moments from the animation. 1: two protein chains, each with a cysteine whose side chain ends in S-H, and an oxidizing agent, [O]. 2: the two H atoms have left as water and the two S atoms are joined by a disulfide bond. 3: straight hair, two chains side by side held by four S-S bonds. 4: the chains are bent around a roller and three new S-S bonds, between different partners, hold the curl.\" width=\"422\" style=\"max-width:100%;height:auto;\" /></div>\n<div class=\"showprint\" style=\"font-size:0.9em;overflow:hidden;page-break-inside:avoid;\"><img src=\"https://itsdrdan.github.io/textbook/qr/597098ss.svg\" alt=\"QR code for itsdrdan.github.io/textbook/t/597098ss\" width=\"96\" height=\"96\" style=\"float:right;width:96px;height:96px;margin:0 0 6px 12px;\" /><p>This animation runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597098ss</strong>.</p></div>\n</div>\n",
+    "count": 1,
+    "note": "4.9: after the Professor Tip on thiol oxidation, before Thiols in the mouth",
+    "why": "Author request 2026-12-30: seven more reaction animations, revised from his notes (\"Prepare all seven\")"
+   },
+   {
+    "last_style_add": " @media print { img.dd-rx3 { width: 6in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } img.dd-rx4 { width: 4.4in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } }",
+    "note": "print size of the stills"
+   }
+  ],
+  "597208": [
+   {
+    "old": "into one molecule, glutamate.</p>\n",
+    "new": "into one molecule, glutamate.</p>\n<div class=\"box-note\" style=\"border-left:6px solid #1b5fa8;page-break-inside:avoid;\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"4\">See It Happen: Trade Places</p>\n<p>Watch the amino group and the C=O oxygen trade places, first with alanine and then with aspartate. The third button runs it backward, the way your body makes some amino acids. The molecules are drawn as ions, as they are at pH 7.4.</p>\n<p class=\"hideprint\"><iframe src=\"https://itsdrdan.github.io/textbook/anim.html?a=transamination\" width=\"100%\" height=\"720\" style=\"border:0;border-radius:12px;background:#fff;\" title=\"Step-by-step animation: Trade Places\" loading=\"lazy\"></iframe></p>\n<div class=\"hideprint dd-noprint\">\n<p style=\"font-size:0.9em;\">Not loading? <a style=\"text-decoration:underline\" target=\"_blank\" rel=\"noopener\" href=\"https://itsdrdan.github.io/textbook/anim.html?a=transamination\">Open this animation in a new tab</a>.</p>\n</div>\n<div class=\"showprint\" style=\"text-align:center;page-break-inside:avoid;\"><img class=\"dd-rx3\" src=\"https://itsdrdan.github.io/textbook/figures/anim-rx/transamination.png\" alt=\"Three moments from the animation. 1: alanine, with NH3 plus and H on its central carbon, next to alpha-ketoglutarate, with a C=O. 2: NH3 plus and H cross to the right while O crosses to the left. 3: pyruvate, now with the C=O, and glutamate, now with NH3 plus and H. The carbon skeletons have not changed.\" width=\"576\" style=\"max-width:100%;height:auto;\" /></div>\n<div class=\"showprint\" style=\"font-size:0.9em;overflow:hidden;page-break-inside:avoid;\"><img src=\"https://itsdrdan.github.io/textbook/qr/597208trade.svg\" alt=\"QR code for itsdrdan.github.io/textbook/t/597208trade\" width=\"96\" height=\"96\" style=\"float:right;width:96px;height:96px;margin:0 0 6px 12px;\" /><p>This animation runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597208trade</strong>.</p></div>\n</div>\n",
+    "count": 1,
+    "note": "15.8: after the paragraph on ALT and AST, before Example 1",
+    "why": "Author request 2026-12-30: seven more reaction animations, revised from his notes (\"Prepare all seven\")"
+   },
+   {
+    "last_style_add": " @media print { img.dd-rx3 { width: 6in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } img.dd-rx4 { width: 4.4in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } }",
+    "note": "print size of the stills"
+   }
+  ],
+  "597209": [
+   {
+    "old": "= 8~\\beta\\text{-oxidation cycles}\\). </p>\n",
+    "new": "= 8~\\beta\\text{-oxidation cycles}\\). </p>\n<div class=\"box-note\" style=\"border-left:6px solid #1b5fa8;page-break-inside:avoid;\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"4\">See It Happen: Close the Doors, Open the Doors, Cut</p>\n<p>One turn of &beta;-oxidation, one reaction at a time. When H leaves, the doors close and a double bond forms. When water adds, the doors open. Then the scissors cut off two carbons. The second button counts the cuts for a 16-carbon chain.</p>\n<p class=\"hideprint\"><iframe src=\"https://itsdrdan.github.io/textbook/anim.html?a=betaox\" width=\"100%\" height=\"720\" style=\"border:0;border-radius:12px;background:#fff;\" title=\"Step-by-step animation: Close the Doors, Open the Doors, Cut\" loading=\"lazy\"></iframe></p>\n<div class=\"hideprint dd-noprint\">\n<p style=\"font-size:0.9em;\">Not loading? <a style=\"text-decoration:underline\" target=\"_blank\" rel=\"noopener\" href=\"https://itsdrdan.github.io/textbook/anim.html?a=betaox\">Open this animation in a new tab</a>.</p>\n</div>\n<div class=\"showprint\" style=\"text-align:center;page-break-inside:avoid;\"><img class=\"dd-rx4\" src=\"https://itsdrdan.github.io/textbook/figures/anim-rx/betaox.png\" alt=\"Four moments from the animation. 1: FAD has taken two H, and the alpha and beta carbons share a trans C=C; the cabinet doors are closed. 2: water has added, with OH on the beta carbon and H on the alpha carbon; the doors are open. 3: NAD plus has taken two H, and the beta carbon has a C=O. 4: the chain, two carbons shorter and tied to a new CoA, and the two-carbon piece, acetyl CoA.\" width=\"422\" style=\"max-width:100%;height:auto;\" /></div>\n<div class=\"showprint\" style=\"font-size:0.9em;overflow:hidden;page-break-inside:avoid;\"><img src=\"https://itsdrdan.github.io/textbook/qr/597209beta.svg\" alt=\"QR code for itsdrdan.github.io/textbook/t/597209beta\" width=\"96\" height=\"96\" style=\"float:right;width:96px;height:96px;margin:0 0 6px 12px;\" /><p>This animation runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597209beta</strong>.</p></div>\n</div>\n",
+    "count": 1,
+    "note": "15.4: after the paragraph on counting cycles, before the video",
+    "why": "Author request 2026-12-30: seven more reaction animations, revised from his notes (\"Prepare all seven\")"
+   },
+   {
+    "last_style_add": " @media print { img.dd-rx3 { width: 6in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } img.dd-rx4 { width: 4.4in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } }",
+    "note": "print size of the stills"
+   }
+  ],
+  "597123": [
+   {
+    "old": "fileid=\"512726\" /></p>\n",
+    "new": "fileid=\"512726\" /></p>\n<div class=\"box-note\" style=\"border-left:6px solid #1b5fa8;page-break-inside:avoid;\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"4\">See It Happen: Donate and Receive</p>\n<p>Acids donate protons. Bases receive them. Watch the lone pair on nitrogen receive H<sup>+</sup> from HCl and from the acid in vinegar. Then use the third button to add NaOH and get the free amine back.</p>\n<p class=\"hideprint\"><iframe src=\"https://itsdrdan.github.io/textbook/anim.html?a=amine\" width=\"100%\" height=\"720\" style=\"border:0;border-radius:12px;background:#fff;\" title=\"Step-by-step animation: Donate and Receive\" loading=\"lazy\"></iframe></p>\n<div class=\"hideprint dd-noprint\">\n<p style=\"font-size:0.9em;\">Not loading? <a style=\"text-decoration:underline\" target=\"_blank\" rel=\"noopener\" href=\"https://itsdrdan.github.io/textbook/anim.html?a=amine\">Open this animation in a new tab</a>.</p>\n</div>\n<div class=\"showprint\" style=\"text-align:center;page-break-inside:avoid;\"><img class=\"dd-rx3\" src=\"https://itsdrdan.github.io/textbook/figures/anim-rx/amine.png\" alt=\"Three moments from the animation. 1: methylamine, labeled base, with a lone pair on N, facing HCl, labeled acid. 2: the H plus is now bonded to N, which has four bonds and a plus charge, and Cl minus is left. 3: after OH minus takes the H plus, methylamine has its lone pair back, next to a water molecule.\" width=\"576\" style=\"max-width:100%;height:auto;\" /></div>\n<div class=\"showprint\" style=\"font-size:0.9em;overflow:hidden;page-break-inside:avoid;\"><img src=\"https://itsdrdan.github.io/textbook/qr/597123proton.svg\" alt=\"QR code for itsdrdan.github.io/textbook/t/597123proton\" width=\"96\" height=\"96\" style=\"float:right;width:96px;height:96px;margin:0 0 6px 12px;\" /><p>This animation runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597123proton</strong>.</p></div>\n</div>\n",
+    "count": 1,
+    "note": "7.3: after the octylamine equation, before naming amine salts",
+    "why": "Author request 2026-12-30: seven more reaction animations, revised from his notes (\"Prepare all seven\")"
+   },
+   {
+    "last_style_add": " @media print { img.dd-rx3 { width: 6in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } img.dd-rx4 { width: 4.4in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } }",
+    "note": "print size of the stills"
+   }
+  ],
+  "597084": [
+   {
+    "old": "is the core of the sulfa antibiotics.</p>\n",
+    "new": "is the core of the sulfa antibiotics.</p>\n<div class=\"box-note\" style=\"border-left:6px solid #1b5fa8;page-break-inside:avoid;\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"4\">See It Happen: Swap One H, or Open the Doors</p>\n<p>Benzene and cyclohexene both meet Br<sub>2</sub>. One ring swaps an H. The other opens its doors and adds. Predict which is which, then watch.</p>\n<p class=\"hideprint\"><iframe src=\"https://itsdrdan.github.io/textbook/anim.html?a=benzene\" width=\"100%\" height=\"720\" style=\"border:0;border-radius:12px;background:#fff;\" title=\"Step-by-step animation: Swap One H, or Open the Doors\" loading=\"lazy\"></iframe></p>\n<div class=\"hideprint dd-noprint\">\n<p style=\"font-size:0.9em;\">Not loading? <a style=\"text-decoration:underline\" target=\"_blank\" rel=\"noopener\" href=\"https://itsdrdan.github.io/textbook/anim.html?a=benzene\">Open this animation in a new tab</a>.</p>\n</div>\n<div class=\"showprint\" style=\"text-align:center;page-break-inside:avoid;\"><img class=\"dd-rx4\" src=\"https://itsdrdan.github.io/textbook/figures/anim-rx/benzene.png\" alt=\"Four moments from the animation. 1: benzene, drawn with a circle for its six shared electrons, one H shown, and Br2. 2: bromobenzene and HBr; the circle is still there. 3: cyclohexene, its double bond drawn as closed cabinet doors, and Br2. 4: 1,2-dibromocyclohexane, with one Br on each of the two carbons.\" width=\"422\" style=\"max-width:100%;height:auto;\" /></div>\n<div class=\"showprint\" style=\"font-size:0.9em;overflow:hidden;page-break-inside:avoid;\"><img src=\"https://itsdrdan.github.io/textbook/qr/597084swap.svg\" alt=\"QR code for itsdrdan.github.io/textbook/t/597084swap\" width=\"96\" height=\"96\" style=\"float:right;width:96px;height:96px;margin:0 0 6px 12px;\" /><p>This animation runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597084swap</strong>.</p></div>\n</div>\n",
+    "count": 1,
+    "note": "3.7: after the paragraph on substituted benzenes, before Example 1",
+    "why": "Author request 2026-12-30: seven more reaction animations, revised from his notes (\"Prepare all seven\")"
+   },
+   {
+    "last_style_add": " @media print { img.dd-rx3 { width: 6in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } img.dd-rx4 { width: 4.4in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } }",
+    "note": "print size of the stills"
+   }
+  ],
+  "597163": [
+   {
+    "old": "taken by mouth stops being a drug.</p>\n",
+    "new": "taken by mouth stops being a drug.</p>\n<div class=\"box-note\" style=\"border-left:6px solid #1b5fa8;page-break-inside:avoid;\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"4\">See It Happen: Unfold It or Cut It</p>\n<p>Heat a folded protein and watch what lets go. Then use the water scissors. Keep an eye on the count of peptide bonds: only one of the two changes it.</p>\n<p class=\"hideprint\"><iframe src=\"https://itsdrdan.github.io/textbook/anim.html?a=denature\" width=\"100%\" height=\"720\" style=\"border:0;border-radius:12px;background:#fff;\" title=\"Step-by-step animation: Unfold It or Cut It\" loading=\"lazy\"></iframe></p>\n<div class=\"hideprint dd-noprint\">\n<p style=\"font-size:0.9em;\">Not loading? <a style=\"text-decoration:underline\" target=\"_blank\" rel=\"noopener\" href=\"https://itsdrdan.github.io/textbook/anim.html?a=denature\">Open this animation in a new tab</a>.</p>\n</div>\n<div class=\"showprint\" style=\"text-align:center;page-break-inside:avoid;\"><img class=\"dd-rx3\" src=\"https://itsdrdan.github.io/textbook/figures/anim-rx/denature.png\" alt=\"Three moments from the animation. 1: a folded chain of 15 amino acids held by hydrogen bonds, a salt bridge and nonpolar side chains packed inside. 2: the chain is unfolded, and all 14 peptide bonds are still there. 3: after hydrolysis the 15 amino acids are separate, no peptide bonds are left, and 14 waters were used.\" width=\"576\" style=\"max-width:100%;height:auto;\" /></div>\n<div class=\"showprint\" style=\"font-size:0.9em;overflow:hidden;page-break-inside:avoid;\"><img src=\"https://itsdrdan.github.io/textbook/qr/597163cut.svg\" alt=\"QR code for itsdrdan.github.io/textbook/t/597163cut\" width=\"96\" height=\"96\" style=\"float:right;width:96px;height:96px;margin:0 0 6px 12px;\" /><p>This animation runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597163cut</strong>.</p></div>\n</div>\n",
+    "count": 1,
+    "note": "10.10: at the end of the part on hydrolysis, before Misfolding",
+    "why": "Author request 2026-12-30: seven more reaction animations, revised from his notes (\"Prepare all seven\")"
+   },
+   {
+    "last_style_add": " @media print { img.dd-rx3 { width: 6in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } img.dd-rx4 { width: 4.4in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } }",
+    "note": "print size of the stills"
+   }
+  ],
+  "597116": [
+   {
+    "old": "One NaOH is used up for each ester.</figcaption></figure>\n",
+    "new": "One NaOH is used up for each ester.</figcaption></figure>\n<p>Watch a fat turn into soap, one snip at a time, in <a title=\"9.2\" href=\"/@go/page/597145\">Section 9.2</a>.</p>\n",
+    "count": 1,
+    "note": "6.8: after Figure 6.8.2, a link to the box in 9.2",
+    "why": "Author request 2026-12-30: seven more reaction animations, revised from his notes (\"Prepare all seven\")"
+   }
+  ]
+ }
+}
