@@ -1,0 +1,24 @@
+{
+ "release": "2026-12-30a",
+ "what": "Batch HA: six See It Happen animation boxes on 3.4, 4.5, 5.3, 8.4",
+ "pages": {
+  "597081": {
+   "before": "9e3a70da85d36214e7b93bd1c53a90640cb59e63864994d2af1fc99d673adef0",
+   "after": "9b0496cf74a944724eb177dbb12b302f7f6c6b156f97eda53f56e04c9ddd0ea4"
+  },
+  "597094": {
+   "before": "9fccf336149adc62d059cf837b7d6da0eb035b2ea23f7b94f9dfa090d053a0ce",
+   "after": "2528069a148f7421894ff60cdd061660d4443d0bd9e266563736a6fbe8b2395c"
+  },
+  "597104": {
+   "before": "285aa11d63cf8adfd426b4896ba74bf7d958fc7327bb57060ea88061701361ef",
+   "after": "08161e663c179533dd912cae59e1d41b3081952f17003b9dd344a41834a294a6"
+  },
+  "597137": {
+   "before": "ea95c69209242f8f5e1ceb4b8e667da9f740774ed67a138d6ec65db2d1fd9f6a",
+   "after": "8cf5fed1c6501fb21b83ccb98ed8bde784ee5549633c5b295e1bf1d072dffbc6"
+  }
+ },
+ "note": "Hashes are of the live source (it has lt-chem classes); read back exactly. pages/live has the same boxes without those classes. batchHA_build.py was run on the pages before the boxes; do not rerun it.",
+ "published": "2026-12-30"
+}
