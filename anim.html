@@ -6,7 +6,8 @@
 <title>Animation</title>
 <!-- Four animations for the CHEM 3B textbook, each with a Pause button (WCAG 2.2.2).
      anim.html?a=bilayer | ventilation | insulin | atp     &still=0.3 draws one still frame (used to make the print pictures).
-     Stepped reaction scenes (js/anim-rx.js): a=doors | friends | hunt | hemiacetal | snake | haworth | hydrolysis | condensation | oxidation | reduction   &v=0|1 version   &step=1.. first step.
+     Stepped reaction scenes (js/anim-rx.js): a=doors | friends | hunt | hemiacetal | snake | haworth | hydrolysis | condensation | oxidation | reduction,
+     and (js/anim-rx2.js) soap | disulfide | transamination | betaox | amine | benzene | denature   &v=0|1 version   &step=1.. first step.
      Drawn by Daniel Kwasniewski, CC BY 4.0. Insulin coordinates: PDB 3I40 (CC0). -->
 <style>
 *{box-sizing:border-box}
@@ -54,7 +55,8 @@ body.still #top,body.still #panel{display:none}
 <div id="panel"><p id="count"></p><p id="cap" aria-live="polite"></p><div id="ask" role="group" aria-label="Your prediction"></div><p id="note"></p><p id="say" aria-live="polite"></p>
 <div id="nav"><button type="button" id="back">Back</button><button type="button" id="again">Replay</button><button type="button" id="next">Next</button></div></div>
 </main>
-<script src="js/anim-rx.js?v=2"></script>
+<script src="js/anim-rx.js?v=3"></script>
+<script src="js/anim-rx2.js?v=1"></script>
 <script src="js/anim.js?v=4"></script>
 </body>
 </html>

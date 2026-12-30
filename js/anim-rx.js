@@ -415,6 +415,7 @@ var reds = [
   redVariant({ name: 'Aldehyde', meet: 'Meet acetaldehyde, an aldehyde.', start: 'acetaldehyde', end: 'Ethanol, a primary alcohol.', path: 'aldehyde → 1° alcohol' }),
   redVariant({ name: 'Ketone', ketone: 1, meet: 'Meet acetone, a ketone.', start: 'acetone', end: '2-Propanol, a secondary alcohol.', path: 'ketone → 2° alcohol' }), loseO];
 
+window.ddRx = { TAU: TAU, INK: INK, BLUE: BLUE, RED: RED, KIND: KIND, ease: ease, seg: seg, lerp: lerp, text: text, line: line, alpha: alpha, eyes: eyes, atom: atom, mol: mol, place: place, doors: doors, badge: badge, dots: dots, arrow: arrow, glow: glow, flash: flash, face: face, blades: blades }; // for js/anim-rx2.js
 window.ddScenes = {
   doors: { w: 480, h: 330, title: 'Addition: open the doors', note: 'These drawings track which bonds change. The pieces do not all move at the same instant in the flask.', variants: [
     doorsVariant({ name: 'Add Br₂', k: 'Br', piece: 'one Br', meet: 'Br₂ is waiting above.', done: 'The product is 1,2-dibromoethane.', prod: 'CH₂=CH₂ + Br₂ → BrCH₂–CH₂Br', pname: '1,2-dibromoethane' }),
