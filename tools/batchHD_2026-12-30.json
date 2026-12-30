@@ -1,0 +1,92 @@
+{
+ "uploads": [],
+ "edits": {
+  "597169": [
+   {
+    "old": "does <em>not</em> reverse the inhibitory effect.</p>\n",
+    "new": "does <em>not</em> reverse the inhibitory effect.</p>\n<div class=\"box-note\" style=\"border-left:6px solid #1b5fa8;page-break-inside:avoid;\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"4\">See It Happen: One Parking Spot</p>\n<p>Think of the active site as a parking spot. Watch sucrase cut sucrose. Then watch one inhibitor take the spot and another change its shape. Predict which one you can beat by adding more substrate.</p>\n<p class=\"hideprint\"><iframe src=\"https://itsdrdan.github.io/textbook/anim.html?a=enzyme\" width=\"100%\" height=\"750\" style=\"border:0;border-radius:12px;background:#fff;\" title=\"Step-by-step animation: One Parking Spot\" loading=\"lazy\"></iframe></p>\n<div class=\"hideprint dd-noprint\">\n<p style=\"font-size:0.9em;\">Not loading? <a style=\"text-decoration:underline\" target=\"_blank\" rel=\"noopener\" href=\"https://itsdrdan.github.io/textbook/anim.html?a=enzyme\">Open this animation in a new tab</a>.</p>\n</div>\n<div class=\"showprint\" style=\"text-align:center;page-break-inside:avoid;\"><img class=\"dd-rx3\" src=\"https://itsdrdan.github.io/textbook/figures/anim-rx/enzyme.png\" alt=\"Four moments from the animation. 1: sucrose, glucose joined to fructose, sits in the active site of sucrase. 2: glucose and fructose have left and the active site is open again. 3: a competitive inhibitor, shaped like the substrate, sits in the active site while the substrate waits outside. 4: a noncompetitive inhibitor sits in the allosteric site; the active site has changed shape, and more substrate does not fit.\" width=\"576\" style=\"max-width:100%;height:auto;\" /></div>\n<div class=\"showprint\" style=\"font-size:0.9em;overflow:hidden;page-break-inside:avoid;\"><img src=\"https://itsdrdan.github.io/textbook/qr/597169park.svg\" alt=\"QR code for itsdrdan.github.io/textbook/t/597169park\" width=\"96\" height=\"96\" style=\"float:right;width:96px;height:96px;margin:0 0 6px 12px;\" /><p>This animation runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597169park</strong>.</p></div>\n</div>\n",
+    "count": 1,
+    "note": "11.4: after the paragraph on noncompetitive inhibitors, before the Summary",
+    "why": "Author request 2026-12-30: six biochemistry animations, polished from his notes (\"prepare the boxes, stills and QR codes for all six\")"
+   },
+   {
+    "last_style_add": " @media print { img.dd-rx3 { width: 6in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } img.dd-rx4 { width: 4.4in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } }",
+    "note": "print size of the stills"
+   }
+  ],
+  "597155": [
+   {
+    "old": "the amino group is still &ndash;NH<sub>3</sub><sup>+</sup>.)</li>\n</ul>\n",
+    "new": "the amino group is still &ndash;NH<sub>3</sub><sup>+</sup>.)</li>\n</ul>\n<div class=\"box-note\" style=\"border-left:6px solid #1b5fa8;page-break-inside:avoid;\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"4\">See It Happen: Low pH, Add H. High pH, Remove H.</p>\n<p>Acids donate protons. Bases receive them. Watch alanine do both to make a zwitterion, then move the pH down and up. The third button shows lysine, which has a second amino group.</p>\n<p class=\"hideprint\"><iframe src=\"https://itsdrdan.github.io/textbook/anim.html?a=aaph\" width=\"100%\" height=\"750\" style=\"border:0;border-radius:12px;background:#fff;\" title=\"Step-by-step animation: Low pH, Add H. High pH, Remove H.\" loading=\"lazy\"></iframe></p>\n<div class=\"hideprint dd-noprint\">\n<p style=\"font-size:0.9em;\">Not loading? <a style=\"text-decoration:underline\" target=\"_blank\" rel=\"noopener\" href=\"https://itsdrdan.github.io/textbook/anim.html?a=aaph\">Open this animation in a new tab</a>.</p>\n</div>\n<div class=\"showprint\" style=\"text-align:center;page-break-inside:avoid;\"><img class=\"dd-rx3\" src=\"https://itsdrdan.github.io/textbook/figures/anim-rx/aaph.png\" alt=\"Four moments from the animation, each with a pH scale. 1: alanine at pH 1, with NH3 plus and COOH, net charge +1. 2: alanine at its pI, pH 6.0, with NH3 plus and COO minus, net charge 0. 3: alanine at pH 12, with NH2 and COO minus, net charge -1. 4: lysine at pH 7.4, with two NH3 plus groups and one COO minus, net charge +1.\" width=\"576\" style=\"max-width:100%;height:auto;\" /></div>\n<div class=\"showprint\" style=\"font-size:0.9em;overflow:hidden;page-break-inside:avoid;\"><img src=\"https://itsdrdan.github.io/textbook/qr/597155ph.svg\" alt=\"QR code for itsdrdan.github.io/textbook/t/597155ph\" width=\"96\" height=\"96\" style=\"float:right;width:96px;height:96px;margin:0 0 6px 12px;\" /><p>This animation runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597155ph</strong>.</p></div>\n</div>\n",
+    "count": 1,
+    "note": "10.2: after the three rules for the sign of the net charge, before Electrophoresis",
+    "why": "Author request 2026-12-30: six biochemistry animations, polished from his notes (\"prepare the boxes, stills and QR codes for all six\")"
+   },
+   {
+    "last_style_add": " @media print { img.dd-rx3 { width: 6in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } img.dd-rx4 { width: 4.4in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } }",
+    "note": "print size of the stills"
+   }
+  ],
+  "597179": [
+   {
+    "old": "will be repeated until the ribosome reaches a stop codon.</li>\n</ul>\n",
+    "new": "will be repeated until the ribosome reaches a stop codon.</li>\n</ul>\n<div class=\"box-note\" style=\"border-left:6px solid #1b5fa8;page-break-inside:avoid;\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"4\">See It Happen: DNA to Protein</p>\n<p>Follow a tiny gene from the nucleus to a ribosome. First copy the DNA into mRNA, then read the mRNA three letters at a time. The third button changes one letter, the change behind sickle cell disease.</p>\n<p class=\"hideprint\"><iframe src=\"https://itsdrdan.github.io/textbook/anim.html?a=protein\" width=\"100%\" height=\"750\" style=\"border:0;border-radius:12px;background:#fff;\" title=\"Step-by-step animation: DNA to Protein\" loading=\"lazy\"></iframe></p>\n<div class=\"hideprint dd-noprint\">\n<p style=\"font-size:0.9em;\">Not loading? <a style=\"text-decoration:underline\" target=\"_blank\" rel=\"noopener\" href=\"https://itsdrdan.github.io/textbook/anim.html?a=protein\">Open this animation in a new tab</a>.</p>\n</div>\n<div class=\"showprint\" style=\"text-align:center;page-break-inside:avoid;\"><img class=\"dd-rx3\" src=\"https://itsdrdan.github.io/textbook/figures/anim-rx/protein.png\" alt=\"Four moments from the animation. 1: RNA polymerase moves along the DNA template strand and builds mRNA, with U across from A. 2: the mRNA leaves the nucleus through a pore and heads to a ribosome. 3: on the ribosome, a tRNA with the anticodon AAA pairs with the codon UUU, and its Phe is now joined to Met. 4: after one letter changes, Val replaces Glu; normal red blood cells are round and the changed ones are sickle-shaped.\" width=\"576\" style=\"max-width:100%;height:auto;\" /></div>\n<div class=\"showprint\" style=\"font-size:0.9em;overflow:hidden;page-break-inside:avoid;\"><img src=\"https://itsdrdan.github.io/textbook/qr/597179make.svg\" alt=\"QR code for itsdrdan.github.io/textbook/t/597179make\" width=\"96\" height=\"96\" style=\"float:right;width:96px;height:96px;margin:0 0 6px 12px;\" /><p>This animation runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597179make</strong>.</p></div>\n</div>\n",
+    "count": 1,
+    "note": "12.6: after the four steps of elongation, before the history of the genetic code",
+    "why": "Author request 2026-12-30: six biochemistry animations, polished from his notes (\"prepare the boxes, stills and QR codes for all six\")"
+   },
+   {
+    "last_style_add": " @media print { img.dd-rx3 { width: 6in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } img.dd-rx4 { width: 4.4in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } }",
+    "note": "print size of the stills"
+   }
+  ],
+  "597193": [
+   {
+    "old": "Step 10 also runs twice per glucose, so it makes 2 ATP.</p>\n",
+    "new": "Step 10 also runs twice per glucose, so it makes 2 ATP.</p>\n<div class=\"box-note\" style=\"border-left:6px solid #1b5fa8;page-break-inside:avoid;\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"4\">See It Happen: Spend, Cut, Earn</p>\n<p>Start with the simple carbon count. Then use the Reactions buttons to see the full structures. A purple tag names the organic reaction at each step, so you can see where you met it before. The last two buttons show what happens to pyruvate.</p>\n<p class=\"hideprint\"><iframe src=\"https://itsdrdan.github.io/textbook/anim.html?a=glycolysis\" width=\"100%\" height=\"750\" style=\"border:0;border-radius:12px;background:#fff;\" title=\"Step-by-step animation: Spend, Cut, Earn\" loading=\"lazy\"></iframe></p>\n<div class=\"hideprint dd-noprint\">\n<p style=\"font-size:0.9em;\">Not loading? <a style=\"text-decoration:underline\" target=\"_blank\" rel=\"noopener\" href=\"https://itsdrdan.github.io/textbook/anim.html?a=glycolysis\">Open this animation in a new tab</a>.</p>\n</div>\n<div class=\"showprint\" style=\"text-align:center;page-break-inside:avoid;\"><img class=\"dd-rx3\" src=\"https://itsdrdan.github.io/textbook/figures/anim-rx/glycolysis.png\" alt=\"Four moments from the animation. 1: glucose 6-phosphate, a ring with a phosphate on carbon 6; one ATP has been spent. 2: the open chain has been cut between carbons 3 and 4 into DHAP and G3P, each with one phosphate. 3: the aldehyde of G3P has been oxidized to 1,3-bisphosphoglycerate, and NADH is made. 4: PEP has handed its phosphate to ADP, which makes ATP and leaves an enol. A simple count of carbons, ATP and NADH is at the side of each picture.\" width=\"576\" style=\"max-width:100%;height:auto;\" /></div>\n<div class=\"showprint\" style=\"font-size:0.9em;overflow:hidden;page-break-inside:avoid;\"><img src=\"https://itsdrdan.github.io/textbook/qr/597193cut.svg\" alt=\"QR code for itsdrdan.github.io/textbook/t/597193cut\" width=\"96\" height=\"96\" style=\"float:right;width:96px;height:96px;margin:0 0 6px 12px;\" /><p>This animation runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597193cut</strong>.</p></div>\n</div>\n",
+    "count": 1,
+    "note": "13.5: after the ten reactions, before the video",
+    "why": "Author request 2026-12-30: six biochemistry animations, polished from his notes (\"prepare the boxes, stills and QR codes for all six\")"
+   },
+   {
+    "last_style_add": " @media print { img.dd-rx3 { width: 6in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } img.dd-rx4 { width: 4.4in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } }",
+    "note": "print size of the stills"
+   }
+  ],
+  "597202": [
+   {
+    "old": "worth 20 ATP in all after electron transport (Section 14.5).</p>\n</section>\n",
+    "new": "worth 20 ATP in all after electron transport (Section 14.5).</p>\n</section>\n<div class=\"box-note\" style=\"border-left:6px solid #1b5fa8;page-break-inside:avoid;\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"4\">See It Happen: Two In, Two Out</p>\n<p>Watch two carbons join the cycle and two leave as CO<sub>2</sub>. The Reactions buttons show the full structures and name the organic reaction at each step. Watch for the doors: they close when H leaves and open when water adds.</p>\n<p class=\"hideprint\"><iframe src=\"https://itsdrdan.github.io/textbook/anim.html?a=cac\" width=\"100%\" height=\"750\" style=\"border:0;border-radius:12px;background:#fff;\" title=\"Step-by-step animation: Two In, Two Out\" loading=\"lazy\"></iframe></p>\n<div class=\"hideprint dd-noprint\">\n<p style=\"font-size:0.9em;\">Not loading? <a style=\"text-decoration:underline\" target=\"_blank\" rel=\"noopener\" href=\"https://itsdrdan.github.io/textbook/anim.html?a=cac\">Open this animation in a new tab</a>.</p>\n</div>\n<div class=\"showprint\" style=\"text-align:center;page-break-inside:avoid;\"><img class=\"dd-rx3\" src=\"https://itsdrdan.github.io/textbook/figures/anim-rx/cac.png\" alt=\"Four moments from the animation. 1: the CH2 of acetyl CoA, in gold, has added to the C=O of oxaloacetate; the cabinet doors are open. 2: isocitrate has been oxidized; its C-OH is now C=O, and NADH is made. 3: succinate has lost two H and become fumarate, with a trans C=C; the doors are closed and FADH2 is made. 4: water has added to fumarate and made malate, with a new OH; the doors are open. A small wheel at the side of each picture shows the place in the cycle.\" width=\"576\" style=\"max-width:100%;height:auto;\" /></div>\n<div class=\"showprint\" style=\"font-size:0.9em;overflow:hidden;page-break-inside:avoid;\"><img src=\"https://itsdrdan.github.io/textbook/qr/597202turn.svg\" alt=\"QR code for itsdrdan.github.io/textbook/t/597202turn\" width=\"96\" height=\"96\" style=\"float:right;width:96px;height:96px;margin:0 0 6px 12px;\" /><p>This animation runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597202turn</strong>.</p></div>\n</div>\n",
+    "count": 1,
+    "note": "14.3: after the totals for two turns, before the note on predicting energetic molecules",
+    "why": "Author request 2026-12-30: six biochemistry animations, polished from his notes (\"prepare the boxes, stills and QR codes for all six\")"
+   },
+   {
+    "last_style_add": " @media print { img.dd-rx3 { width: 6in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } img.dd-rx4 { width: 4.4in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } }",
+    "note": "print size of the stills"
+   }
+  ],
+  "597203": [
+   {
+    "old": "and the ATP is released (Figure \\(\\PageIndex{2}\\) c).</p>\n",
+    "new": "and the ATP is released (Figure \\(\\PageIndex{2}\\) c).</p>\n<div class=\"box-note\" style=\"border-left:6px solid #1b5fa8;page-break-inside:avoid;\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"4\">See It Happen: Pump, Then Spin</p>\n<p>Zoom into a mitochondrion and follow two electrons from NADH to oxygen. Watch H<sup>+</sup> pile up on one side, then rush back and spin ATP synthase. The third button shows what cyanide and an uncoupler do.</p>\n<p class=\"hideprint\"><iframe src=\"https://itsdrdan.github.io/textbook/anim.html?a=etc\" width=\"100%\" height=\"750\" style=\"border:0;border-radius:12px;background:#fff;\" title=\"Step-by-step animation: Pump, Then Spin\" loading=\"lazy\"></iframe></p>\n<div class=\"hideprint dd-noprint\">\n<p style=\"font-size:0.9em;\">Not loading? <a style=\"text-decoration:underline\" target=\"_blank\" rel=\"noopener\" href=\"https://itsdrdan.github.io/textbook/anim.html?a=etc\">Open this animation in a new tab</a>.</p>\n</div>\n<div class=\"showprint\" style=\"text-align:center;page-break-inside:avoid;\"><img class=\"dd-rx3\" src=\"https://itsdrdan.github.io/textbook/figures/anim-rx/etc.png\" alt=\"Four moments from the animation, all at the inner membrane with Complexes I to IV and ATP synthase. 1: NADH has dropped off two electrons, which are now on Q, and Complex I has pumped H plus into the intermembrane space. 2: oxygen has received the electrons and become water, and H plus is crowded in the intermembrane space. 3: H plus flows back through ATP synthase, which spins and makes ATP. 4: cyanide blocks Complex IV, the electrons are stuck, no H plus is pumped and no ATP is made.\" width=\"576\" style=\"max-width:100%;height:auto;\" /></div>\n<div class=\"showprint\" style=\"font-size:0.9em;overflow:hidden;page-break-inside:avoid;\"><img src=\"https://itsdrdan.github.io/textbook/qr/597203pump.svg\" alt=\"QR code for itsdrdan.github.io/textbook/t/597203pump\" width=\"96\" height=\"96\" style=\"float:right;width:96px;height:96px;margin:0 0 6px 12px;\" /><p>This animation runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597203pump</strong>.</p></div>\n</div>\n",
+    "count": 1,
+    "note": "14.4: after the F1 part of ATP synthase, before Heating the body",
+    "why": "Author request 2026-12-30: six biochemistry animations, polished from his notes (\"prepare the boxes, stills and QR codes for all six\")"
+   },
+   {
+    "last_style_add": " @media print { img.dd-rx3 { width: 6in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } img.dd-rx4 { width: 4.4in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } }",
+    "note": "print size of the stills"
+   }
+  ],
+  "597178": [
+   {
+    "old": "the sequence of a gene is usually written as its coding strand.</p>\n",
+    "new": "the sequence of a gene is usually written as its coding strand.</p>\n<p>Watch a gene being copied into mRNA, one letter at a time, in <a title=\"12.6\" href=\"/@go/page/597179\">Section 12.6</a>.</p>\n",
+    "count": 1,
+    "note": "12.4: after the template and coding strands, a link to the box in 12.6",
+    "why": "Author request 2026-12-30: six biochemistry animations, polished from his notes (\"prepare the boxes, stills and QR codes for all six\")"
+   }
+  ]
+ }
+}

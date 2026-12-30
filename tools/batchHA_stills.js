@@ -18,7 +18,13 @@ const P = { // [variant, step, f, caption]; cols; crop [x, y, w, h] of the 480-w
   betaox: [2, [0, 4, 480, 362], [[0, 1, 1, '1. Lose H: close the doors'], [0, 2, 1, '2. Add water: open the doors'], [0, 3, 1, '3. Lose H again: close the doors'], [0, 6, 1, '4. Cut: two carbons leave']]],
   amine: [3, [30, 14, 430, 306], [[0, 1, 1, '1. A base meets an acid'], [0, 2, 1, '2. The lone pair receives H⁺'], [2, 3, 1, '3. OH⁻ sets the amine free']]],
   benzene: [2, [30, 14, 440, 306], [[0, 0, 1, '1. Benzene and Br₂'], [0, 3, 1, '2. One Br replaces one H'], [1, 0, 1, '3. An alkene and Br₂'], [1, 4, 1, '4. Both Br add']]],
-  denature: [3, [0, 4, 480, 336], [[0, 0, 1, '1. Folded'], [0, 3, 1, '2. Heat: the weak forces let go'], [1, 3, 1, '3. Water scissors: every link cut']]] };
+  denature: [3, [0, 4, 480, 336], [[0, 0, 1, '1. Folded'], [0, 3, 1, '2. Heat: the weak forces let go'], [1, 3, 1, '3. Water scissors: every link cut']]],
+  enzyme: [2, [0, 6, 480, 352], [[0, 1, 1, '1. The substrate fits the active site'], [0, 4, 1, '2. Products leave, enzyme unchanged'], [1, 2, 1, '3. Competitive: the spot is taken'], [2, 3, 1, '4. Noncompetitive: the spot changed']]],
+  aaph: [2, [0, 4, 480, 360], [[1, 2, 1, '1. Low pH: add H, net charge +1'], [1, 0, 1, '2. At the pI: zwitterion, net 0'], [1, 4, 1, '3. High pH: remove H, net charge –1'], [2, 1, 1, '4. Lysine in your blood: net +1']]],
+  protein: [2, [0, 4, 480, 350], [[0, 4, 0.5, '1. RNA polymerase copies the template'], [0, 6, 0.5, '2. The mRNA leaves the nucleus'], [1, 3, 1, '3. A tRNA adds the next amino acid'], [2, 3, 1, '4. One letter changes the protein']]],
+  glycolysis: [2, [0, 0, 480, 366], [[1, 1, 1, '1. Spend: ATP adds a phosphate'], [1, 5, 1, '2. Cut: two three-carbon pieces'], [2, 1, 1, '3. Oxidize: NADH is made'], [2, 6, 1, '4. Earn: ADP becomes ATP']]],
+  cac: [2, [0, 0, 480, 368], [[1, 1, 1, '1. Two carbons join: open the doors'], [1, 6, 1, '2. Oxidize the alcohol'], [2, 2, 1, '3. Lose H: close the doors'], [2, 4, 1, '4. Add water: open the doors']]],
+  etc: [2, [0, 4, 480, 354], [[0, 2, 1, '1. NADH drops off two electrons'], [0, 4, 1, '2. Oxygen takes them: water'], [0, 6, 0.6, '3. H⁺ spins ATP synthase'], [2, 2, 1, '4. Cyanide: electrons stop, no ATP']]] };
 const only = process.argv.slice(3);
 (async () => {
   const b = await chromium.launch(), out = {};
