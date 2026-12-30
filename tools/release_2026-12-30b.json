@@ -1,0 +1,48 @@
+{
+ "release": "2026-12-30b",
+ "what": "Batches HB and HC: eleven See It Happen boxes on 3.7, 4.9, 5.4 (two), 6.7, 6.8, 7.3, 9.2, 10.10, 15.4, 15.8, and a sentence in 6.8 that links to 9.2",
+ "pages": {
+  "597084": {
+   "before_first12": "a9cef8904b18",
+   "after": "1e885f7017c2fb53c369ae9b406743f9d82f57ecd8fe8b60e5af09efe80ddb0a"
+  },
+  "597098": {
+   "before_first12": "7db04c34787e",
+   "after": "73e393ae040e63b8f77d8f6d23cd67bf0e4a6ab4b87294c57282eb005589b3ef"
+  },
+  "597105": {
+   "before_first12": "053a7c311c10",
+   "after": "5a0d2f3ebc5453faebf73755b726e7316913957643f7f2d4ea5db8040ca0de3c"
+  },
+  "597115": {
+   "before_first12": "989d9fd9a2b8",
+   "after": "0a3279209ac56d3d18a3725aed518d9a622b46abf0ce92c3680328da0cb2313c"
+  },
+  "597116": {
+   "before_first12": "9cd4af822823",
+   "after": "c5a927bd83126011789277a63d75c810ad7490dcc98b0b498b57225095fc049d"
+  },
+  "597123": {
+   "before_first12": "c968f1c06ea8",
+   "after": "16e52e1ef686ca1f0b6d32d717a4cb026c035702dab448c13ac94914aed77332"
+  },
+  "597145": {
+   "before_first12": "f7f3bd3ec8fa",
+   "after": "40744841fd7bbf2616a41efb913d89c5f29479c99928b213c98e47b104ac289e"
+  },
+  "597163": {
+   "before_first12": "8f1bf8cd8aa4",
+   "after": "7d5ffcd4bdf3044829b9e11a0cc36dd287a294ae737378eb8a45929abac96c2c"
+  },
+  "597208": {
+   "before_first12": "e9fae604905f",
+   "after": "981b2eec520e139f0f1d5fe89d1fd3dc93031e1d1f7e2a601bed64ff0190b3c4"
+  },
+  "597209": {
+   "before_first12": "ba021beececc",
+   "after": "3b05c86609e948d034445f2ce19000890e5c9afd85aaa6515eb0b79a6acd86fb"
+  }
+ },
+ "note": "Hashes are of the live source; all ten read back exactly. pages/live has the same boxes. Do not rerun batchHB_build.py or batchHC_build.py. On 6.8 the live page has a figure in a scroll wrapper that pages/live does not, so the box went in after that wrapper.",
+ "published": "2026-12-30"
+}
