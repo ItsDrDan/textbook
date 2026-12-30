@@ -1,0 +1,36 @@
+{
+ "release": "2026-12-30c",
+ "what": "Batch HD: six biochemistry See It Happen boxes on 10.2, 11.4, 12.6, 13.5, 14.3, 14.4, and a sentence in 12.4 that links to 12.6",
+ "pages": {
+  "597155": {
+   "before_first12": "54a9dba2c275",
+   "after": "3103f016ae019839387e26f17f9288619b74931fab0175db14201758fc0ce8c1"
+  },
+  "597169": {
+   "before_first12": "22d44103c5ce",
+   "after": "c86720afef69819e72a709be1d222c447d309ce039b9fb399335fd9a5d179678"
+  },
+  "597178": {
+   "before_first12": "a0f6b2b74cf9",
+   "after": "f74fedc53ee58b06457a834eb66ac4c1d318ed12246b0d0c601ce81ee8f1cd96"
+  },
+  "597179": {
+   "before_first12": "02d469533041",
+   "after": "60f4de93a88aee1b494bce549239e0228b86bffed316ad4f2c17ca873f652e16"
+  },
+  "597193": {
+   "before_first12": "1cc89c144a6e",
+   "after": "e210bc9ec2a9b04be22f5bd24f79d48ea7ffd9750cf3173291d135f7e7b12676"
+  },
+  "597202": {
+   "before_first12": "420192dea1ce",
+   "after": "375274159d99e1804c44f42d8e39379519782d4659bcbf58fb5e0642d06c74d8"
+  },
+  "597203": {
+   "before_first12": "8644674beb05",
+   "after": "49d76aa06397c58d5b7041f02e0d6cc67cc3183f5c6fdd26faa1ad6b569c9124"
+  }
+ },
+ "note": "Hashes are of the live source; all seven read back exactly. pages/live has the same boxes. Do not rerun batchHD_build.py.",
+ "published": "2026-12-30"
+}
