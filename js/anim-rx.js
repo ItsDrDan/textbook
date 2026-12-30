@@ -1,6 +1,7 @@
 /* Stepped reaction animations for anim.html (loaded before anim.js, which plays them).
    Scenes: doors (addition), friends (Markovnikov), hunt (Zaitsev), hemiacetal (two molecules, or one that closes into a ring),
-   snake (D-glucose closes: aldehyde head, tail = OH on the last chiral carbon), haworth (Fischer to Haworth, and back).
+   snake (D-glucose closes: aldehyde head, tail = OH on the last chiral carbon), haworth (Fischer to Haworth, and back),
+   hydrolysis (water scissors), condensation (remove water), oxidation ([O]) and reduction ([H]).
    Each scene: {w, h, title, variants: [{name, steps: [{cap, secs, draw(ctx, f), ask}]}]}; f runs 0 to 1 once per step.
    The stories come from Dr. Dan's lectures, videos and hemiacetal notes. */
 (function () {
@@ -289,6 +290,115 @@ var toFischer = { name: 'Haworth to Fischer', steps: [
   { cap: 'Check it. The CH₂OH was up in the ring, so this is a D sugar, and the OH on carbon 5 is on the right. Carbon 4 has its OH on the left, so this is D-galactose.', secs: 0.8, draw: function (c, f) { sugar(c, GAL, UP, { star: [4, 5] }); alpha(c, ease(f), function () { text(c, 'D-galactose', 400, 190, 20, { color: BLUE }); }); } }
 ] };
 
+/* 6. Hydrolysis: water scissors. The water molecule is the scissors: O is the pivot, the two H atoms are the handles.
+   Condensation runs the same states the other way, without the blades. ------ */
+KIND.N = ['#1f4fa8', '#fff', 19]; KIND.OX = [RED, '#fff', 25]; KIND.HX = ['#fff', INK, 25];
+function blades(c, P, open, a) { // P: the water atoms; two crossed blades below the pivot O, a finger loop around each H
+  var x = P.W[0], y = P.W[1];
+  alpha(c, a, function () {
+    [[-1, 'Ha', '#a9c4de'], [1, 'Hb', '#d5e4f2']].forEach(function (q) {
+      var H = P[q[1]]; line(c, x, y, H[0], H[1], 15, BLUE); c.beginPath(); c.arc(H[0], H[1], 25, 0, TAU); c.fillStyle = '#fff'; c.fill(); c.lineWidth = 7; c.strokeStyle = BLUE; c.stroke();
+      c.save(); c.translate(x, y); c.rotate(q[0] * open); c.beginPath(); c.moveTo(-q[0] * 11, 0); c.lineTo(q[0] * 9, 4); c.quadraticCurveTo(q[0] * 11, 60, -q[0] * 3, 104); c.closePath(); c.fillStyle = q[2]; c.fill(); c.lineJoin = 'round'; c.lineWidth = 2.5; c.strokeStyle = BLUE; c.stroke(); c.restore();
+    });
+  });
+}
+function linkSet(x) { // every position used by hydrolysis and condensation
+  var sugar = !!x.sugar, at = { C: sugar ? ['G', 'glucose'] : ['C', 'C'], L: [x.link, x.link], M2: sugar ? ['G', 'glucose'] : ['G', 'CH₃'], W: ['O', 'O'], Ha: ['H', 'H'], Hb: ['H', 'H'] };
+  if (!sugar) { at.M = ['G', 'CH₃']; at.O1 = ['O', 'O']; } if (x.link === 'N') at.Nh = ['H', 'H'];
+  function P(l, r, W, Ha, Hb) { var p = { C: [l, 205], L: [r, 205], M2: [r + (sugar ? 94 : 84), 205], W: W, Ha: Ha, Hb: Hb }; if (!sugar) { p.M = [l - 84, 205]; p.O1 = [l, 290]; } if (at.Nh) p.Nh = [r, 266]; return p; }
+  var b = ['L-M2', 'W-Ha'].concat(sugar ? [] : ['M-C', 'C-O1:2'], at.Nh ? ['L-Nh'] : []), whole = b.concat('C-L', 'W-Hb'), cutb = b.concat('W-Hb'), capped = b.concat('C-W', 'L-Hb'), l = sugar ? 140 : 170;
+  return { at: at,
+    far: { p: P(l, 265, [405, 92], [364, 38], [446, 38]), b: whole }, over: { p: P(l, 265, [217, 108], [176, 54], [258, 54]), b: whole }, snip: { p: P(l, 265, [217, 108], [189, 48], [245, 48]), b: whole },
+    split: { p: P(l - 35, 310, [217, 108], [189, 48], [245, 48]), b: cutb }, done: { p: P(sugar ? 62 : 125, sugar ? 325 : 345, sugar ? [160, 205] : [200, 205], sugar ? [160, 146] : [200, 146], sugar ? [265, 205] : [284, 205]), b: capped } };
+}
+function ends(c, x, f, back) { alpha(c, ease(f), function () { text(c, x.left, x.sugar ? 90 : 118, 92, 18, { color: BLUE }); text(c, x.right, 365, 92, 18, { color: BLUE }); }); }
+function cutVariant(x) {
+  var S = linkSet(x), OP = 0.4;
+  return { name: x.name, steps: [
+    { cap: x.meet + ' Here comes water, and it works like a pair of scissors. Hydro means water, and lysis means to split.', secs: 1.8, draw: function (c, f) { var P = place(S.far, S.over, ease(f)); blades(c, P, OP, 1); mol(c, S.at, S.far, S.over, f); text(c, x.what, 235, 318, 18, { color: BLUE }); } },
+    { cap: 'Predict first. Which bond do the water scissors cut?', secs: 1, draw: function (c, f) { blades(c, S.over.p, OP + 0.07 * Math.sin(f * TAU * 2), 1); mol(c, S.at, S.over, S.over, f); },
+      ask: { a: x.a, ok: 0, right: x.yes, wrong: x.no } },
+    { cap: 'Snip! ' + x.snip + ' The molecule is now in two pieces, and each piece has an open end.', secs: 2.4, draw: function (c, f) { var g = seg(f, 0, 0.4), h = seg(f, 0.45, 1); blades(c, place(S.over, S.snip, ease(g)), lerp(OP, 0.03, ease(g)), 1); if (f < 0.45) mol(c, S.at, S.over, S.snip, g); else mol(c, S.at, S.snip, S.split, h, { cut: [0, 0.15] }); } },
+    { cap: 'Now add the water. The scissors come apart into OH and H, and one piece caps each open end. ' + x.cap, secs: 2.4, draw: function (c, f) { blades(c, S.split.p, 0.03, 1 - seg(f, 0, 0.2)); mol(c, S.at, S.split, S.done, f, { move: [0.15, 0.9], cut: [0.1, 0.3], join: [0.7, 1] }); } },
+    { cap: 'One bond cut, one water used. ' + x.end, secs: 0.8, draw: function (c, f) { mol(c, S.at, S.done, S.done, f); alpha(c, ease(f), function () { text(c, x.eq, 240, 34, 20); }); ends(c, x, f); } }
+  ] };
+}
+/* 7. Condensation: two molecules join and water leaves ----------------------- */
+function joinVariant(x) {
+  var S = linkSet(x), away = { p: Object.assign({}, S.over.p, { W: [400, 92], Ha: [363, 48], Hb: [437, 48] }), b: S.over.b };
+  function ring(c, a) { alpha(c, a, function () { c.save(); c.setLineDash([7, 6]); c.lineWidth = 3; c.strokeStyle = BLUE; var l = S.done.p.W[0] - 28; c.strokeRect(l, 118, S.done.p.Hb[0] + 25 - l, 118); c.restore(); }); }
+  return { name: x.name, steps: [
+    { cap: x.meet + ' Condensation joins them into one bigger molecule.', secs: 0.8, draw: function (c, f) { mol(c, S.at, S.done, S.done, f); ends(c, x, 1); } },
+    { cap: 'Predict first. To make room for a new bond, something small has to leave. What is it?', secs: 0.8, draw: function (c, f) { mol(c, S.at, S.done, S.done, f); ends(c, x, 1); },
+      ask: { a: ['Water, H₂O', 'Oxygen, O₂'], ok: 0, right: 'Yes! OH leaves from one molecule and H leaves from the other. OH and H together make water.', wrong: 'Not this time. Look at the two ends that face each other: OH on one and H on the other. Together they make water, H₂O.' } },
+    { cap: 'Remove the water. ' + x.lose + ' They leave together as H₂O.', secs: 2.6, draw: function (c, f) { ring(c, 1 - seg(f, 0.1, 0.3)); mol(c, S.at, S.done, S.split, f, { move: [0.25, 0.95], cut: [0.15, 0.35], join: [0.75, 1] }); alpha(c, seg(f, 0.85, 1), function () { text(c, 'H₂O', 290, 108, 18, { color: BLUE }); }); } },
+    { cap: 'Two open ends are left, and they join. The new bond is ' + x.bond + '.', secs: 2, draw: function (c, f) { mol(c, S.at, S.split, away, f, { join: [0.6, 1] }); alpha(c, 1 - seg(f, 0, 0.15), function () { text(c, 'H₂O', 290, 108, 18, { color: BLUE }); }); alpha(c, seg(f, 0.8, 1), function () { text(c, 'H₂O', 400, 130, 18, { color: BLUE }); }); } },
+    { cap: 'One bond made, one water removed. ' + x.end + ' Hydrolysis is this same reaction run backward.', secs: 0.8, draw: function (c, f) { mol(c, S.at, away, away, f, { fade: { W: 1 - seg(f, 0, 0.5), Ha: 1 - seg(f, 0, 0.5), Hb: 1 - seg(f, 0, 0.5) } }); alpha(c, seg(f, 0.5, 1), function () { c.fillStyle = '#fff'; c.fillRect(330, 20, 150, 120); text(c, x.eq, 240, 34, 20); text(c, x.what, 235, 92, 19, { color: BLUE }); }); } }
+  ] };
+}
+/* 8 and 9. Oxidation [O] and reduction [H], counted at the carbon that holds the oxygen ---- */
+var spot = { C: [200, 195], M: [112, 195], O: [200, 105], Ho: [256, 78], R: [286, 195], D: [200, 280] };
+function count(c, n, x, a) { alpha(c, a === undefined ? 1 : a, function () { badge(c, 'C–O bonds: ' + n, 385, 300, x || '#4a5661'); }); }
+function relabel(at, o) { return Object.assign({}, at, o); }
+function oxVariant(x) { // x.kind 1, 2 or 3 (primary, secondary, tertiary)
+  var k = x.kind, at = { C: ['C', 'C'], M: ['G', 'CH₃'], O: ['O', 'O'], Ho: ['H', 'H'], R: k === 3 ? ['G', 'CH₃'] : ['H', 'H'], D: k === 1 ? ['H', 'H'] : ['G', 'CH₃'], A: ['OX', '[O]'] };
+  var hot = Object.assign({}, spot, { A: [400, 92] }), near = Object.assign({}, hot, { A: [322, 122] }), b0 = ['C-M', 'C-O', 'O-Ho', 'C-R', 'C-D'];
+  var S0 = { p: hot, b: b0 }, S1 = { p: near, b: b0 }, plain = relabel(at, { A: ['O', 'O'] }), S = [];
+  S.push({ cap: x.meet + ' [O] stands for any oxidizing agent.', secs: 0.8, draw: function (c, f) { mol(c, at, S0, S0, f); count(c, 1); text(c, x.start, 170, 28, 20, { color: BLUE }); } });
+  if (k === 3) {
+    S.push({ cap: 'Predict first. [O] needs an H on the carbon that holds the OH. Can it react here?', secs: 0.8, draw: function (c, f) { mol(c, at, S0, S0, f); count(c, 1); }, ask: { a: ['Yes', 'No'], ok: 1, right: 'Right! That carbon holds three carbon groups and no H.', wrong: 'Look again. The carbon with the OH holds three CH₃ groups. It has no H to give up.' } });
+    S.push({ cap: '[O] comes in, finds no H on that carbon, and leaves again. No reaction. A tertiary alcohol is not oxidized this way.', secs: 2.6, draw: function (c, f) { var g = f < 0.5 ? ease(f * 2) : 1 - ease(f * 2 - 1); mol(c, at, { p: place(S0, S1, g), b: b0 }, { p: place(S0, S1, g), b: b0 }, 1); count(c, 1); alpha(c, seg(f, 0.7, 1), function () { text(c, 'no reaction', 300, 28, 20, { color: BLUE }); }); } });
+    return { name: x.name, steps: S };
+  }
+  var p2 = Object.assign({}, spot, { A: [400, 92], Ho: [362, 50], R: [438, 50] }), b2 = ['C-M', 'C-O:2', 'C-D', 'A-Ho', 'A-R'], S2 = { p: p2, b: b2 };
+  S.push({ cap: 'Lose H. [O] takes two H atoms: the H on the O, and an H on the carbon that holds the OH. They leave as water.', secs: 3, draw: function (c, f) { if (f < 0.35) mol(c, at, S0, S1, f / 0.35); else mol(c, plain, S1, S2, seg(f, 0.35, 1), { move: [0.1, 0.9], cut: [0, 0.3], join: [0.6, 0.95] }); count(c, f < 0.9 ? 1 : 2, f < 0.9 ? 0 : BLUE); alpha(c, seg(f, 0.85, 1), function () { text(c, 'H₂O', 400, 130, 18, { color: BLUE }); }); } });
+  var at3 = relabel(plain, { B: ['OX', '[O]'] }), q = Object.assign({}, spot, { B: [400, 180] }); delete q.Ho; delete q.R; var a3 = { C: at.C, M: at.M, O: at.O, D: at.D, B: at3.B };
+  var T0 = { p: q, b: ['C-M', 'C-O:2', 'C-D'] };
+  S.push({ cap: x.mid + ' The carbon now has two bonds to O instead of one. Predict: can [O] do it again?', secs: 0.8, draw: function (c, f) { mol(c, a3, T0, T0, f, { fade: { B: f } }); count(c, 2, BLUE); text(c, x.midName, 170, 28, 20, { color: BLUE }); }, ask: k === 1 ? { a: ['Yes', 'No'], ok: 0, right: 'Yes! That carbon still has an H, so there is one more step.', wrong: 'Look at the C=O carbon again. It still has an H, so [O] can work once more.' } : { a: ['Yes', 'No'], ok: 1, right: 'Right! The C=O carbon has no H left, so a ketone stops here.', wrong: 'Look at the C=O carbon again. It holds two carbon groups and no H, so [O] has nothing to take.' } });
+  if (k === 1) {
+    var T1 = { p: Object.assign({}, q, { B: [272, 245], D: [200, 280] }), b: T0.b }, T2 = { p: Object.assign({}, q, { B: [272, 245], D: [330, 220] }), b: ['C-M', 'C-O:2', 'C-B', 'B-D'] }, a4 = relabel(a3, { B: ['O', 'O'] });
+    S.push({ cap: 'Add O. This time an O goes in between the carbon and its H. The H becomes part of a new OH.', secs: 3, draw: function (c, f) { if (f < 0.35) mol(c, a3, T0, T1, f / 0.35); else mol(c, a4, T1, T2, seg(f, 0.35, 1), { cut: [0, 0.3], join: [0.55, 0.95] }); count(c, f < 0.9 ? 2 : 3, BLUE); } });
+    S.push({ cap: 'Acetic acid, a carboxylic acid. The C–O bonds went 1, 2, 3. That is oxidation: gain O, or lose H. The carbon has no H left, so it stops here.', secs: 0.8, draw: function (c, f) { mol(c, a4, T2, T2, f); count(c, 3, BLUE); text(c, x.path, 240, 28, 19, { color: BLUE }); } });
+  } else S.push({ cap: 'Secondary alcohol to ketone, one step, and done. That is oxidation: gain O, or lose H. Here the alcohol lost two H atoms.', secs: 0.8, draw: function (c, f) { mol(c, a3, T0, T0, f, { fade: { B: 1 - f } }); count(c, 2, BLUE); text(c, x.path, 240, 28, 19, { color: BLUE }); } });
+  return { name: x.name, steps: S };
+}
+function redVariant(x) {
+  var at = { C: ['C', 'C'], M: ['G', 'CH₃'], O: ['O', 'O'], D: x.ketone ? ['G', 'CH₃'] : ['H', 'H'], X: ['HX', '[H]'], Y: ['HX', '[H]'] }, pl = relabel(at, { X: ['H', 'H'], Y: ['H', 'H'] });
+  var S0 = { p: { C: spot.C, M: spot.M, O: spot.O, D: spot.D, X: [356, 92], Y: [424, 92] }, b: ['C-M', 'C-O:2', 'C-D'] }, S1 = { p: Object.assign({}, S0.p, { X: spot.Ho, Y: spot.R }), b: ['C-M', 'C-O', 'C-D', 'O-X', 'C-Y'] };
+  return { name: x.name, steps: [
+    { cap: x.meet + ' Reduction is oxidation run backward. [H] stands for any reducing agent.', secs: 0.8, draw: function (c, f) { mol(c, at, S0, S0, f); count(c, 2); text(c, x.start, 170, 28, 20, { color: BLUE }); } },
+    { cap: 'Predict first. One bond of C=O is about to open. Where do the two H atoms go?', secs: 0.8, draw: function (c, f) { mol(c, at, S0, S0, f); count(c, 2); }, ask: { a: ['One on C, one on O', 'Both on C'], ok: 0, right: 'Yes! When one bond of C=O opens, C and O each have room for one new bond.', wrong: 'Not this time. C has room for only one more bond after C=O opens. The other H goes on the O.' } },
+    { cap: 'Gain H. One H joins the carbon and one H joins the oxygen. C=O becomes C–OH.', secs: 2.6, draw: function (c, f) { mol(c, f < 0.5 ? at : pl, S0, S1, f, { cut: [0.35, 0.6], join: [0.65, 0.95] }); count(c, f < 0.9 ? 2 : 1, f < 0.9 ? 0 : BLUE); } },
+    { cap: x.end + ' The C–O bonds went from 2 to 1. That is reduction: gain H, or lose O.', secs: 0.8, draw: function (c, f) { mol(c, pl, S1, S1, f); count(c, 1, BLUE); text(c, x.path, 240, 28, 19, { color: BLUE }); } }
+  ] };
+}
+var loseO = (function () { // an acid loses an O: the last oxidation step, backward
+  var at = { C: ['C', 'C'], M: ['G', 'CH₃'], O: ['O', 'O'], B: ['O', 'O'], D: ['H', 'H'], X: ['HX', '[H]'], Y: ['HX', '[H]'] }, pl = relabel(at, { X: ['H', 'H'], Y: ['H', 'H'] });
+  var S0 = { p: { C: spot.C, M: spot.M, O: spot.O, B: [272, 245], D: [330, 220], X: [424, 92], Y: [356, 92] }, b: ['C-M', 'C-O:2', 'C-B', 'B-D'] };
+  var S1 = { p: { C: spot.C, M: spot.M, O: spot.O, B: [400, 180], D: [360, 138], X: [440, 138], Y: spot.D }, b: ['C-M', 'C-O:2', 'B-D', 'B-X', 'C-Y'] };
+  return { name: 'Remove an O', steps: [
+    { cap: 'Meet acetic acid, a carboxylic acid. Its C=O carbon has three bonds to O.', secs: 0.8, draw: function (c, f) { mol(c, at, S0, S0, f); count(c, 3); text(c, 'acetic acid', 170, 28, 20, { color: BLUE }); } },
+    { cap: 'Lose O. One [H] helps the OH leave as water. The other [H] takes its place on the carbon.', secs: 3, draw: function (c, f) { mol(c, f < 0.4 ? at : pl, S0, S1, f, { cut: [0.1, 0.35], join: [0.65, 0.95] }); count(c, f < 0.9 ? 3 : 2, f < 0.9 ? 0 : BLUE); alpha(c, seg(f, 0.85, 1), function () { text(c, 'H₂O', 400, 218, 18, { color: BLUE }); }); } },
+    { cap: 'Acetaldehyde, an aldehyde. The carbon lost an O, so this is reduction. In the lab this step is much harder than reducing an aldehyde. The idea to keep: oxidation gains O or loses H, and reduction loses O or gains H.', secs: 0.8, draw: function (c, f) { mol(c, pl, S1, S1, f); count(c, 2, BLUE); text(c, 'H₂O', 400, 218, 18, { color: BLUE }); text(c, 'carboxylic acid → aldehyde', 240, 28, 19, { color: BLUE }); } }
+  ] };
+})();
+var ESTER = { link: 'O', what: 'methyl acetate, an ester' }, AMIDE = { link: 'N', what: 'N-methylacetamide, an amide' }, MALT = { link: 'O', sugar: 1, what: 'maltose: two glucose units' };
+var cuts = [
+  cutVariant(Object.assign({ name: 'Cut an ester', meet: 'Meet an ester.', a: ['C–O next to the C=O', 'The C=O bond'], yes: 'Yes! They cut the single bond between the C=O carbon and the linking O.', no: 'Not this time. The C=O stays whole. The scissors cut the single bond between the C=O carbon and the linking O.', snip: 'The bond between the C=O carbon and the linking O is cut.', cap: 'OH goes on the C=O carbon, and H goes on the O.', left: 'carboxylic acid', right: 'alcohol', eq: 'ester + H₂O → acid + alcohol', end: 'The products are acetic acid and methanol. With acid (H⁺) as the catalyst, this can also run backward.' }, ESTER)),
+  cutVariant(Object.assign({ name: 'Cut an amide', meet: 'Meet an amide, the same kind of link that holds proteins together.', a: ['The C–N bond', 'The C=O bond'], yes: 'Yes! They cut the single bond between the C=O carbon and the N.', no: 'Not this time. The C=O stays whole. The scissors cut the single bond between the C=O carbon and the N.', snip: 'The C–N bond is cut.', cap: 'OH goes on the C=O carbon, and H goes on the N.', left: 'carboxylic acid', right: 'amine', eq: 'amide + H₂O → acid + amine', end: 'The products are acetic acid and methylamine. In acid, the amine then picks up H⁺ and becomes an ammonium ion.' }, AMIDE)),
+  cutVariant(Object.assign({ name: 'Cut a sugar', meet: 'Meet maltose, two glucose units joined through an O.', a: ['A bond to the linking O', 'A bond inside a ring'], yes: 'Yes! They cut the glycosidic bond, from carbon 1 of the first glucose to the linking O.', no: 'Not this time. Both rings stay whole. The scissors cut the glycosidic bond, next to the linking O.', snip: 'The glycosidic bond is cut.', cap: 'OH goes on carbon 1 of the first glucose, and H goes on the O of the second.', left: 'glucose', right: 'glucose', eq: 'maltose + H₂O → 2 glucose', end: 'This is digestion. The enzyme maltase holds the scissors.' }, MALT))];
+var joins = [
+  joinVariant(Object.assign({ name: 'Make an ester', meet: 'A carboxylic acid (left) meets an alcohol (right), with an acid catalyst and heat.', left: 'carboxylic acid', right: 'alcohol', lose: 'The acid gives up its OH, and the alcohol gives up its H.', bond: 'an ester link', eq: 'acid + alcohol → ester + H₂O', end: 'The product is methyl acetate, an ester.' }, ESTER)),
+  joinVariant(Object.assign({ name: 'Make an amide', meet: 'A carboxylic acid (left) meets an amine (right), with heat.', left: 'carboxylic acid', right: 'amine', lose: 'The acid gives up its OH, and the amine gives up an H.', bond: 'an amide link', eq: 'acid + amine → amide + H₂O', end: 'The product is an amide. In a protein, this link is called a peptide bond.' }, AMIDE)),
+  joinVariant(Object.assign({ name: 'Join two sugars', meet: 'Two glucose molecules meet.', left: 'glucose', right: 'glucose', lose: 'One glucose gives up the OH on carbon 1, and the other gives up an H.', bond: 'a glycosidic bond', eq: '2 glucose → maltose + H₂O', end: 'The product is maltose. Starch and glycogen are long chains held together by links like this one.' }, MALT))];
+var oxs = [
+  oxVariant({ kind: 1, name: 'Primary', meet: 'Meet ethanol, a primary alcohol.', start: 'ethanol (1°)', mid: 'Acetaldehyde, an aldehyde.', midName: 'acetaldehyde', path: '1° alcohol → aldehyde → carboxylic acid' }),
+  oxVariant({ kind: 2, name: 'Secondary', meet: 'Meet 2-propanol, a secondary alcohol.', start: '2-propanol (2°)', mid: 'Acetone, a ketone.', midName: 'acetone', path: '2° alcohol → ketone' }),
+  oxVariant({ kind: 3, name: 'Tertiary', meet: 'Meet 2-methyl-2-propanol, a tertiary alcohol.', start: '2-methyl-2-propanol (3°)' })];
+var reds = [
+  redVariant({ name: 'Aldehyde', meet: 'Meet acetaldehyde, an aldehyde.', start: 'acetaldehyde', end: 'Ethanol, a primary alcohol.', path: 'aldehyde → 1° alcohol' }),
+  redVariant({ name: 'Ketone', ketone: 1, meet: 'Meet acetone, a ketone.', start: 'acetone', end: '2-Propanol, a secondary alcohol.', path: 'ketone → 2° alcohol' }), loseO];
+
 window.ddScenes = {
   doors: { w: 480, h: 330, title: 'Addition: open the doors', note: 'These drawings track which bonds change. The pieces do not all move at the same instant in the flask.', variants: [
     doorsVariant({ name: 'Add Br₂', k: 'Br', piece: 'one Br', meet: 'Br₂ is waiting above.', done: 'The product is 1,2-dibromoethane.', prod: 'CH₂=CH₂ + Br₂ → BrCH₂–CH₂Br', pname: '1,2-dibromoethane' }),
@@ -299,6 +409,10 @@ window.ddScenes = {
   hunt: { w: 480, h: 330, title: 'Zaitsev’s rule: predator and prey', note: 'These drawings track which bonds change. In the flask, acid helps and the bonds change over several smaller steps.', variants: hunt },
   hemiacetal: { w: 480, h: 330, title: 'Hemiacetals: break 2, form 2', note: 'These drawings track which bonds change. In the flask, acid helps and the bonds change over several smaller steps.', variants: [two, ring] },
   snake: { w: 480, h: 364, title: 'Glucose: the snake bites its own tail', note: 'These drawings track which bonds change. In water the change happens in smaller steps, and it can run backward.', variants: [bite] },
-  haworth: { w: 480, h: 364, title: 'Fischer to Haworth, and back', note: 'The real ring is puckered, not flat. The Haworth drawing shows which groups are up and which are down.', variants: [toHaworth, toFischer] }
+  haworth: { w: 480, h: 364, title: 'Fischer to Haworth, and back', note: 'The real ring is puckered, not flat. The Haworth drawing shows which groups are up and which are down.', variants: [toHaworth, toFischer] },
+  hydrolysis: { w: 480, h: 336, title: 'Hydrolysis: water scissors', note: 'These drawings track which bonds change. Acid, base or an enzyme helps, and the bonds change over several smaller steps.', variants: cuts },
+  condensation: { w: 480, h: 336, title: 'Condensation: remove the water', note: 'These drawings track which bonds change. A catalyst, heat or an enzyme helps, and the bonds change over several smaller steps.', variants: joins },
+  oxidation: { w: 480, h: 330, title: 'Oxidation: gain O or lose H', note: '[O] is a shorthand for an oxidizing agent, such as dichromate. It is not a loose oxygen atom.', variants: oxs },
+  reduction: { w: 480, h: 330, title: 'Reduction: gain H or lose O', note: '[H] is a shorthand for a reducing agent, such as NaBH₄, or NADH in the body. It is not a loose hydrogen atom.', variants: reds }
 };
 })();
