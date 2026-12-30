@@ -8,6 +8,11 @@
   "kind": "not a study game: keep off the Study Hub and the FCC-Chem/tools catalog",
   "provides": [
     {
+      "what": "Stepped reaction animations: open the doors, hydrogen makes friends, predator and prey, hemiacetal and acetal, glucose snake, Fischer to Haworth and back",
+      "where": "anim.html?a=doors|friends|hunt|hemiacetal|snake|haworth + js/anim-rx.js",
+      "use": "Embed in a frame about 720 px tall; sugar(c, right, state) in anim-rx.js draws D-aldohexoses from Fischer to Haworth"
+    },
+    {
       "what": "Structure drawing, compound library, reaction templates, name checking (from Bond Voyage!)",
       "where": "js/engine.js"
     },

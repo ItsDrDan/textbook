@@ -210,10 +210,35 @@ var A = {
   insulin: { w: 480, h: 360, secs: 14, still: 0.04, draw: insulin, title: 'Animation: rotating insulin model', alt: 'Rotating ribbon model of a human insulin monomer: three alpha helices as red coiled ribbons, one beta strand as a yellow arrow, and random coils as thin white tubes joining them.' },
   atp: { w: 500, h: 450, secs: 18, still: 0.16, draw: atp, title: 'Animation: how the F1 head of ATP synthase makes ATP', alt: 'Animation of the F1 head of ATP synthase seen end on: a circle with three sites around a central stalk labeled gamma. The sites are named open, loose and tight. Each third of a turn of the stalk changes every site: in the site that goes from loose to tight, ADP and Pi become ATP; the site that goes from tight to open lets go of its ATP, and new ADP and Pi enter it. One full turn makes 3 ATP.' }
 };
-var q = new URLSearchParams(location.search), S = A[q.get('a')] || A.bilayer, cv = document.getElementById('c'), ctx = cv.getContext('2d'), b = document.getElementById('b'), stage = document.getElementById('stage');
+/* Player for stepped scenes (js/anim-rx.js): Back and Next, a caption for each step, and a prediction question on some steps. */
+function stepped() {
+  var $ = function (i) { return document.getElementById(i); }, v = Math.min(S.variants.length - 1, parseInt(q.get('v'), 10) || 0), n = Math.max(0, (parseInt(q.get('step'), 10) || 1) - 1), f = 0, t0 = 0, calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.body.className += ' steps';
+  function st() { return S.variants[v].steps[n]; }
+  function draw() { var k = cv.width / S.w; if (!k) return; ctx.setTransform(k, 0, 0, k, 0, 0); ctx.globalAlpha = 1; ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, S.w, S.h); st().draw(ctx, f); }
+  function fit() { var k = Math.min(stage.clientWidth / S.w, stage.clientHeight / S.h), d = window.devicePixelRatio || 1; if (!(k > 0)) return; cv.style.width = S.w * k + 'px'; cv.style.height = S.h * k + 'px'; cv.width = Math.round(S.w * k * d); cv.height = Math.round(S.h * k * d); draw(); }
+  function run(t) { if (!t0) t0 = t; f = Math.min(1, (t - t0) / 1000 / st().secs); draw(); if (f < 1) raf = requestAnimationFrame(run); }
+  function show(anim) {
+    var s = st(), last = n === S.variants[v].steps.length - 1; cancelAnimationFrame(raf); t0 = 0; f = anim && !calm ? 0 : 1;
+    cv.setAttribute('aria-label', 'Drawing for this step. ' + s.cap); $('count').textContent = 'Step ' + (n + 1) + ' of ' + S.variants[v].steps.length; $('cap').textContent = s.cap; $('say').textContent = ''; $('say').className = '';
+    $('note').textContent = last && S.note ? S.note : ''; $('ask').innerHTML = ''; if (s.ask) s.ask.a.forEach(function (a, i) { var x = document.createElement('button'); x.type = 'button'; x.className = 'line'; x.textContent = a; x.onclick = function () { var ok = i === s.ask.ok; $('say').textContent = ok ? s.ask.right : s.ask.wrong; $('say').className = ok ? 'ok' : 'no'; fit(); }; $('ask').appendChild(x); });
+    $('back').disabled = n === 0; $('next').textContent = last ? 'Start over' : 'Next'; [].forEach.call($('vars').children, function (x, i) { x.setAttribute('aria-pressed', i === v); });
+    fit(); if (f < 1) raf = requestAnimationFrame(run);
+  }
+  if (still) { f = parseFloat(q.get('still')) || 1; fit(); window.addEventListener('resize', fit); return; }
+  $('ttl').textContent = S.title;
+  if (S.variants.length > 1) S.variants.forEach(function (o, i) { var x = document.createElement('button'); x.type = 'button'; x.className = 'line'; x.textContent = o.name; x.onclick = function () { v = i; n = 0; show(true); }; $('vars').appendChild(x); });
+  $('back').onclick = function () { if (n) { n--; show(true); } }; $('again').onclick = function () { show(true); };
+  $('next').onclick = function () { n = (n + 1) % S.variants[v].steps.length; show(true); };
+  window.addEventListener('resize', fit); show(true);
+  window.ddAnim = { go: function (V, N, F) { v = V; n = N; show(false); f = F; draw(); }, state: function () { return { v: v, n: n, f: f }; } };
+}
+if (window.ddScenes) for (var sk in window.ddScenes) A[sk] = window.ddScenes[sk];
+var q = new URLSearchParams(window.ddQuery || location.search), S = A[q.get('a')] || A.bilayer, cv = document.getElementById('c'), ctx = cv.getContext('2d'), b = document.getElementById('b'), stage = document.getElementById('stage');
 var still = q.has('still'), u = still ? (parseFloat(q.get('still')) || S.still) : S.still, last = 0, raf = 0, playing = false;
 document.title = S.title; var h1 = document.querySelector('h1'); if (h1) h1.textContent = S.title; cv.setAttribute('aria-label', S.alt);
 if (still) document.body.className = 'still';
+if (S.variants) { stepped(); return; }
 function paint() { var k = cv.width / S.w; ctx.setTransform(k, 0, 0, k, 0, 0); S.draw(ctx, u); }
 function size() {
   var w = stage.clientWidth, h = stage.clientHeight, k = Math.min(w / S.w, h / S.h), d = window.devicePixelRatio || 1; if (!(k > 0)) return;

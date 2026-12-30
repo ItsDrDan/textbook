@@ -55,3 +55,7 @@ Batch FA (2026-12-23):
 - `glucose-summary.png`: *Introduction to Organic and Biochemistry* (Malik), public domain; charges and 2 H+ added.
 - `lipoprotein.png`, `bilayer-dimensions.png`: edited copies of the images already on pages 597149 and 597146 (one spelling; the color key). Same source and license as the originals.
 - All other files: Daniel Kwasniewski, CC BY 4.0.
+
+## figures/anim-rx (2026-12-30 reaction animations)
+
+- `doors.png`, `friends.png`, `hunt.png`, `hemiacetal.png`, `snake.png`, `haworth.png`: print pictures from js/anim-rx.js, made by tools/batchHA_stills.js. Daniel Kwasniewski, CC BY 4.0.
