@@ -8,9 +8,9 @@
   "kind": "not a study game: keep off the Study Hub and the FCC-Chem/tools catalog",
   "provides": [
     {
-      "what": "Stepped reaction animations: open the doors, hydrogen makes friends, predator and prey, hemiacetal and acetal, glucose snake, Fischer to Haworth and back, hydrolysis (water scissors), condensation, oxidation, reduction, saponification and micelle, disulfide bonds and a hair perm, transamination, beta-oxidation, amine and acid, benzene substitution, denaturation or hydrolysis",
-      "where": "anim.html?a=doors|friends|hunt|hemiacetal|snake|haworth|hydrolysis|condensation|oxidation|reduction|soap|disulfide|transamination|betaox|amine|benzene|denature + js/anim-rx.js, js/anim-rx2.js",
-      "use": "Embed in a frame about 720 px tall; sugar(c, right, state) in anim-rx.js draws D-aldohexoses from Fischer to Haworth"
+      "what": "Stepped reaction animations: open the doors, hydrogen makes friends, predator and prey, hemiacetal and acetal, glucose snake, Fischer to Haworth and back, hydrolysis (water scissors), condensation, oxidation, reduction, saponification and micelle, disulfide bonds and a hair perm, transamination, beta-oxidation, amine and acid, benzene substitution, denaturation or hydrolysis, enzyme and inhibitors, amino acid and pH, DNA to protein, glycolysis, citric acid cycle, electron transport (glycolysis and the cycle have a simple count and full structures)",
+      "where": "anim.html?a=doors|friends|hunt|hemiacetal|snake|haworth|hydrolysis|condensation|oxidation|reduction|soap|disulfide|transamination|betaox|amine|benzene|denature|enzyme|aaph|protein|glycolysis|cac|etc + js/anim-rx.js, anim-rx2.js, anim-bio.js (proteins, membrane, mitochondrion, helix, tRNA, ribosome), anim-rx3.js, anim-rx4.js, anim-path.js",
+      "use": "Embed in a frame about 750 px tall; sugar(c, right, state) in anim-rx.js draws D-aldohexoses from Fischer to Haworth"
     },
     {
       "what": "Structure drawing, compound library, reaction templates, name checking (from Bond Voyage!)",
