@@ -32,8 +32,9 @@ function atom(c, k, label, x, y) {
     c.beginPath(); for (var i = 0; i < 6; i++) c.lineTo(x + 46 * Math.cos(i * TAU / 6), y + 46 * Math.sin(i * TAU / 6)); c.closePath(); c.fillStyle = '#fdf3dc'; c.fill(); c.lineWidth = 4; c.lineJoin = 'round'; c.strokeStyle = INK; c.stroke();
     line(c, x - 23, y + 40, x + 23, y + 40, 8); c.beginPath(); c.arc(x + 23, y - 40, 14, 0, TAU); c.fillStyle = RED; c.fill(); c.lineWidth = 1.8; c.strokeStyle = INK; c.stroke(); text(c, 'O', x + 23, y - 39, 16, { color: '#fff', halo: 0 }); text(c, label, x - 1, y + 3, 17, { halo: 0 }); return;
   }
-  if (k === 'G') { // a whole group, such as CH3
-    c.font = '700 19px Inter,Helvetica,Arial,sans-serif'; var w = c.measureText(label).width + 16;
+  if (k === 'X') return; // a bond end with nothing drawn
+  if (k[0] === 'G') { // a whole group, such as CH3. GL: the first letter sits on the bond; GR: the last letter does
+    c.font = '700 19px Inter,Helvetica,Arial,sans-serif'; var w = c.measureText(label).width + 16; if (k === 'GL') x += w / 2 - 8 - c.measureText(label[0]).width / 2; if (k === 'GR') x -= w / 2 - 8 - c.measureText(label.slice(-1)).width / 2;
     c.beginPath(); c.moveTo(x - w / 2 + 9, y - 16); c.arcTo(x + w / 2, y - 16, x + w / 2, y + 16, 9); c.arcTo(x + w / 2, y + 16, x - w / 2, y + 16, 9); c.arcTo(x - w / 2, y + 16, x - w / 2, y - 16, 9); c.arcTo(x - w / 2, y - 16, x + w / 2, y - 16, 9); c.closePath();
   } else { c.beginPath(); c.arc(x, y, K[2], 0, TAU); }
   c.fillStyle = K[0]; c.fill(); c.lineWidth = 1.8; c.strokeStyle = INK; c.stroke();
@@ -415,7 +416,7 @@ var reds = [
   redVariant({ name: 'Aldehyde', meet: 'Meet acetaldehyde, an aldehyde.', start: 'acetaldehyde', end: 'Ethanol, a primary alcohol.', path: 'aldehyde → 1° alcohol' }),
   redVariant({ name: 'Ketone', ketone: 1, meet: 'Meet acetone, a ketone.', start: 'acetone', end: '2-Propanol, a secondary alcohol.', path: 'ketone → 2° alcohol' }), loseO];
 
-window.ddRx = { TAU: TAU, INK: INK, BLUE: BLUE, RED: RED, KIND: KIND, ease: ease, seg: seg, lerp: lerp, text: text, line: line, alpha: alpha, eyes: eyes, atom: atom, mol: mol, place: place, doors: doors, badge: badge, dots: dots, arrow: arrow, glow: glow, flash: flash, face: face, blades: blades }; // for js/anim-rx2.js
+window.ddRx = { TAU: TAU, INK: INK, BLUE: BLUE, RED: RED, KIND: KIND, ease: ease, seg: seg, lerp: lerp, text: text, line: line, alpha: alpha, eyes: eyes, atom: atom, mol: mol, place: place, doors: doors, cabinet: cabinet, badge: badge, dots: dots, arrow: arrow, glow: glow, flash: flash, face: face, blades: blades }; // for js/anim-rx2.js
 window.ddScenes = {
   doors: { w: 480, h: 330, title: 'Addition: open the doors', note: 'These drawings track which bonds change. The pieces do not all move at the same instant in the flask.', variants: [
     doorsVariant({ name: 'Add Br₂', k: 'Br', piece: 'one Br', meet: 'Br₂ is waiting above.', done: 'The product is 1,2-dibromoethane.', prod: 'CH₂=CH₂ + Br₂ → BrCH₂–CH₂Br', pname: '1,2-dibromoethane' }),
