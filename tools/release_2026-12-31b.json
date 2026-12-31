@@ -1,0 +1,289 @@
+{
+ "release": "2026-12-31b",
+ "what": "Lab boxes, lab table and lab manual notes match the Spring 2027 lab manual: new experiment numbers, steps and PDF links. 35 pages in 488223, 34 in 600201.",
+ "checked": "all 69 read back exact; signed-out pages checked after clearing the public copy with ?nocache",
+ "waiting": [
+  "25 read-aloud recordings per the list in CHEM 3B Lab Box Updates 2026-12-31",
+  "both sets of PDFs",
+  "index.html download card",
+  "links to the LibreTexts lab manual pages, if wanted, once that book is public"
+ ],
+ "pages": {
+  "488223": {
+   "revision_before": 8,
+   "revision_after": 9
+  },
+  "597058": {
+   "revision_before": 62,
+   "revision_after": 63
+  },
+  "597065": {
+   "revision_before": 33,
+   "revision_after": 34
+  },
+  "597068": {
+   "revision_before": 43,
+   "revision_after": 44
+  },
+  "597081": {
+   "revision_before": 54,
+   "revision_after": 55
+  },
+  "597084": {
+   "revision_before": 53,
+   "revision_after": 54
+  },
+  "597092": {
+   "revision_before": 44,
+   "revision_after": 45
+  },
+  "597094": {
+   "revision_before": 73,
+   "revision_after": 74
+  },
+  "597096": {
+   "revision_before": 59,
+   "revision_after": 60
+  },
+  "597099": {
+   "revision_before": 49,
+   "revision_after": 50
+  },
+  "597103": {
+   "revision_before": 59,
+   "revision_after": 60
+  },
+  "597105": {
+   "revision_before": 83,
+   "revision_after": 84
+  },
+  "597106": {
+   "revision_before": 70,
+   "revision_after": 71
+  },
+  "597112": {
+   "revision_before": 45,
+   "revision_after": 46
+  },
+  "597114": {
+   "revision_before": 40,
+   "revision_after": 41
+  },
+  "597115": {
+   "revision_before": 54,
+   "revision_after": 55
+  },
+  "597116": {
+   "revision_before": 63,
+   "revision_after": 64
+  },
+  "597123": {
+   "revision_before": 62,
+   "revision_after": 63
+  },
+  "597127": {
+   "revision_before": 54,
+   "revision_after": 55
+  },
+  "597137": {
+   "revision_before": 66,
+   "revision_after": 67
+  },
+  "597138": {
+   "revision_before": 69,
+   "revision_after": 70
+  },
+  "597140": {
+   "revision_before": 51,
+   "revision_after": 52
+  },
+  "597145": {
+   "revision_before": 78,
+   "revision_after": 79
+  },
+  "597156": {
+   "revision_before": 38,
+   "revision_after": 39
+  },
+  "597163": {
+   "revision_before": 59,
+   "revision_after": 60
+  },
+  "597168": {
+   "revision_before": 60,
+   "revision_after": 61
+  },
+  "597170": {
+   "revision_before": 50,
+   "revision_after": 51
+  },
+  "597173": {
+   "revision_before": 59,
+   "revision_after": 60
+  },
+  "597177": {
+   "revision_before": 56,
+   "revision_after": 57
+  },
+  "597191": {
+   "revision_before": 59,
+   "revision_after": 60
+  },
+  "597215": {
+   "revision_before": 51,
+   "revision_after": 52
+  },
+  "597270": {
+   "revision_before": 57,
+   "revision_after": 58
+  },
+  "597272": {
+   "revision_before": 21,
+   "revision_after": 22
+  },
+  "597396": {
+   "revision_before": 16,
+   "revision_after": 17
+  },
+  "598377": {
+   "revision_before": 14,
+   "revision_after": 15
+  },
+  "600217": {
+   "revision_before": 4,
+   "revision_after": 5
+  },
+  "600218": {
+   "revision_before": 4,
+   "revision_after": 5
+  },
+  "600223": {
+   "revision_before": 4,
+   "revision_after": 5
+  },
+  "600235": {
+   "revision_before": 5,
+   "revision_after": 6
+  },
+  "600237": {
+   "revision_before": 4,
+   "revision_after": 5
+  },
+  "600258": {
+   "revision_before": 4,
+   "revision_after": 5
+  },
+  "600262": {
+   "revision_before": 4,
+   "revision_after": 5
+  },
+  "600263": {
+   "revision_before": 4,
+   "revision_after": 5
+  },
+  "600266": {
+   "revision_before": 4,
+   "revision_after": 5
+  },
+  "600267": {
+   "revision_before": 5,
+   "revision_after": 6
+  },
+  "600272": {
+   "revision_before": 4,
+   "revision_after": 5
+  },
+  "600274": {
+   "revision_before": 5,
+   "revision_after": 6
+  },
+  "600276": {
+   "revision_before": 7,
+   "revision_after": 8
+  },
+  "600280": {
+   "revision_before": 6,
+   "revision_after": 7
+  },
+  "600284": {
+   "revision_before": 5,
+   "revision_after": 6
+  },
+  "600288": {
+   "revision_before": 5,
+   "revision_after": 6
+  },
+  "600289": {
+   "revision_before": 6,
+   "revision_after": 7
+  },
+  "600292": {
+   "revision_before": 5,
+   "revision_after": 6
+  },
+  "600310": {
+   "revision_before": 4,
+   "revision_after": 5
+  },
+  "600311": {
+   "revision_before": 6,
+   "revision_after": 7
+  },
+  "600312": {
+   "revision_before": 4,
+   "revision_after": 5
+  },
+  "600317": {
+   "revision_before": 5,
+   "revision_after": 6
+  },
+  "600327": {
+   "revision_before": 4,
+   "revision_after": 5
+  },
+  "600333": {
+   "revision_before": 5,
+   "revision_after": 6
+  },
+  "600337": {
+   "revision_before": 4,
+   "revision_after": 5
+  },
+  "600339": {
+   "revision_before": 4,
+   "revision_after": 5
+  },
+  "600342": {
+   "revision_before": 3,
+   "revision_after": 4
+  },
+  "600347": {
+   "revision_before": 6,
+   "revision_after": 7
+  },
+  "600359": {
+   "revision_before": 5,
+   "revision_after": 6
+  },
+  "600383": {
+   "revision_before": 5,
+   "revision_after": 6
+  },
+  "600391": {
+   "revision_before": 7,
+   "revision_after": 8
+  },
+  "600392": {
+   "revision_before": 5,
+   "revision_after": 6
+  },
+  "600393": {
+   "revision_before": 2,
+   "revision_after": 3
+  },
+  "600394": {
+   "revision_before": 3,
+   "revision_after": 4
+  }
+ }
+}
