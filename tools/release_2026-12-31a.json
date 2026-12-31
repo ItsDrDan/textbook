@@ -19,7 +19,8 @@
  },
  "checked": "read back exact, and read signed out",
  "waiting": [
-  "recordings 15.9, 15.10, 12.9, 12.10 and both sets of PDFs still say 3 ATP",
+  "both sets of PDFs still say 3 ATP",
   "lab names and links wait for the LibreTexts lab manual to open"
- ]
+ ],
+ "recordings": "15.9 and 15.10 here, 12.9 and 12.10 in textbook-alex-audio: re-recorded with 4 ATP 2026-12-31"
 }
