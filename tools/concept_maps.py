@@ -23,7 +23,7 @@ M = {
   ("addition","Four reactions",[("add","H2, X2, HX, H2O"),("HX, H2O follow","Markovnikov's rule")]),
   ("reverse","Elimination",[("major product","Zaitsev's rule")]),
   ("chains of","Addition polymers",[]),
-  ("special ring","Benzene (aromatic)",[("reacts by","substitution, not addition")])]),
+  ("special ring","Benzene (aromatic)",[("reacts by","substitution, not addition"),("resonance","one real blend of two drawings")])]),
 4:("Alcohols, phenols, ethers, thiols","C–O and C–S single bonds",[
   ("R–OH","Alcohols",[("classified","1°, 2°, 3°"),("hydrogen bond","high bp, small ones soluble")]),
   ("Ar–OH","Phenols",[("more acidic than","alcohols")]),
@@ -133,6 +133,7 @@ for ch,(title,root,br) in M.items():
         parts.append(s)
     alt=f"Concept map for Chapter {ch}, {title}. "+". ".join(parts)+"."
     sp["alt"]=alt; alts[ch]=alt
-    open(f"figures/conceptmaps/ch{ch:02d}.svg","w").write(render(sp))
+    name="ch03-v2" if ch==3 else f"ch{ch:02d}"  # chapter 3 has a new file name (resonance added 2026-12-31); ch03.svg stays for older pages
+    open(f"figures/conceptmaps/{name}.svg","w").write(render(sp))
 json.dump(alts,open("/tmp/cm_alts.json","w"),ensure_ascii=False,indent=0)
 print("done", len(os.listdir("figures/conceptmaps")))

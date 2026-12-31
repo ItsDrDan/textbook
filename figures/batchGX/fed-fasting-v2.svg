@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 390" width="780" height="390" style="max-width:100%;height:auto;display:block;margin:0 auto" role="img" aria-label="Timeline of fuel sources after a meal. From 0 to about 4 hours, absorbed glucose from the meal supplies the blood and insulin is high. From about 4 to 16 hours, liver glycogen is broken down and glucagon rises. After about 16 hours, gluconeogenesis from amino acids, lactate and glycerol becomes the main glucose source and ketone bodies made from fat begin to rise. In prolonged starvation of days to weeks, ketone bodies supply most of the brain's energy, which spares muscle protein, and gluconeogenesis slows." font-family="Nunito,Inter,Helvetica,Arial,sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#ffffff" stroke="#e2dccd" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="20" y="30" font-size="16" font-weight="800" fill="#2d3f4b">Where does blood glucose come from after a meal?</text>
+<g font-size="13" font-weight="700" text-anchor="middle">
+ <rect x="200" y="48" width="100" height="58" rx="10" fill="#e8f6ef" stroke="#a9d9c2" stroke-width="2"/>
+ <text x="250" y="70" fill="#23704f">Fed</text><text x="250" y="88" fill="#23704f">0-4 h</text>
+ <rect x="306" y="48" width="134" height="58" rx="10" fill="#fff6e2" stroke="#e2c77a" stroke-width="2"/>
+ <text x="373" y="70" fill="#80601a">Early fasting</text><text x="373" y="88" fill="#80601a">4-16 h</text>
+ <rect x="446" y="48" width="154" height="58" rx="10" fill="#f3effd" stroke="#c9b8ea" stroke-width="2"/>
+ <text x="523" y="70" fill="#4a3a73">Fasting</text><text x="523" y="88" fill="#4a3a73">16 h to ~2 days</text>
+ <rect x="606" y="48" width="152" height="58" rx="10" fill="#fdeeee" stroke="#e3a3a3" stroke-width="2"/>
+ <text x="682" y="70" fill="#8a2f2f">Starvation</text><text x="682" y="88" fill="#8a2f2f">days to weeks</text>
+</g>
+<path d="M200 112 L758 112" stroke="#8fa6b8" stroke-width="1.5"/>
+<g font-size="11" fill="#4f5a74" text-anchor="middle">
+ <text x="200" y="124">0 h</text><text x="303" y="124">4 h</text><text x="443" y="124">16 h</text><text x="603" y="124">~2 d</text><text x="750" y="124">weeks</text>
+</g>
+<g font-size="13" fill="#2d3f4b" font-weight="700">
+ <text x="20" y="150">Glucose from the meal</text>
+ <text x="20" y="195">Liver glycogen</text>
+ <text x="20" y="240">Gluconeogenesis</text>
+ <text x="20" y="285">Ketone bodies (from fat)</text>
+</g>
+<g stroke-linecap="round" fill="none">
+ <path d="M200 146 L300 146" stroke="#23704f" stroke-width="10"/>
+ <path d="M306 191 L440 191" stroke="#c9a227" stroke-width="10"/>
+ <path d="M446 191 L500 191" stroke="#c9a227" stroke-width="4" stroke-dasharray="2 6"/>
+ <path d="M390 236 L446 236" stroke="#6b4fa0" stroke-width="4" stroke-dasharray="2 6"/>
+ <path d="M446 236 L600 236" stroke="#6b4fa0" stroke-width="10"/>
+ <path d="M606 236 L758 236" stroke="#6b4fa0" stroke-width="5"/>
+ <path d="M500 281 L600 281" stroke="#b04545" stroke-width="4" stroke-dasharray="2 6"/>
+ <path d="M606 281 L758 281" stroke="#b04545" stroke-width="10"/>
+</g>
+<g font-size="12" fill="#4f5a74" font-style="italic">
+ <text x="310" y="160">insulin high: glucose is stored as glycogen and fat</text>
+ <text x="510" y="184">glycogen is gone by ~24 h</text>
+ <text x="300" y="206">glucagon rising</text>
+ <text x="610" y="252">slows: protein is spared</text>
+ <text x="606" y="272" text-anchor="start">brain shifts to ketones</text>
+<text x="606" y="301" text-anchor="start">its main fuel after a week or so</text>
+</g>
+<text x="20" y="325" font-size="13" font-weight="700" fill="#2d3f4b">Insulin : glucagon ratio</text>
+<text x="200" y="325" font-size="12" font-weight="700" fill="#23704f">high (insulin dominates)</text>
+<text x="758" y="325" font-size="12" font-weight="700" fill="#8a2f2f" text-anchor="end">low (glucagon dominates)</text>
+<path d="M360 321 L590 321" stroke="#4f5a74" stroke-width="2" stroke-linecap="round"/>
+<path d="M592 321 L582 316 L582 326 Z" fill="#4f5a74"/>
+<text x="479" y="360" font-size="12" fill="#4f5a74" font-style="italic" text-anchor="middle">time since the last meal (not to scale)</text>
+</svg>
