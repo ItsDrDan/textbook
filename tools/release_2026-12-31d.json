@@ -85,5 +85,18 @@
    "revision_after": 3
   }
  },
- "not changed": "Properties and Reactions Edition (600201) pages. Its 600325 and 600342 still list cysteine as polar neutral."
+ "not changed": "Properties and Reactions Edition pages other than 600325 and 600342. Its 600343 (Problem 8.19 answer) still says cysteine is polar neutral.",
+ "Properties and Reactions Edition": {
+  "what": "cysteine nonpolar, same wording as 597154 and 597164; the cross-reference goes to its Section 2.14 (600241)",
+  "pages": {
+   "600325": {
+    "revision_before": 4,
+    "revision_after": 5
+   },
+   "600342": {
+    "revision_before": 4,
+    "revision_after": 5
+   }
+  }
+ }
 }
