@@ -1,0 +1,92 @@
+{
+ "release": "2026-12-30d",
+ "what": "Virtual lab links: old experiment numbers removed (23 links, 21 pages). The hub now follows the Spring 2027 lab manual order.",
+ "pages": {
+  "597058": {
+   "revision_before": 61,
+   "revision_after": 62
+  },
+  "597065": {
+   "revision_before": 32,
+   "revision_after": 33
+  },
+  "597068": {
+   "revision_before": 42,
+   "revision_after": 43
+  },
+  "597084": {
+   "revision_before": 52,
+   "revision_after": 53
+  },
+  "597092": {
+   "revision_before": 43,
+   "revision_after": 44
+  },
+  "597094": {
+   "revision_before": 71,
+   "revision_after": 72
+  },
+  "597096": {
+   "revision_before": 58,
+   "revision_after": 59
+  },
+  "597099": {
+   "revision_before": 47,
+   "revision_after": 48
+  },
+  "597115": {
+   "revision_before": 53,
+   "revision_after": 54
+  },
+  "597123": {
+   "revision_before": 61,
+   "revision_after": 62
+  },
+  "597127": {
+   "revision_before": 52,
+   "revision_after": 53
+  },
+  "597138": {
+   "revision_before": 68,
+   "revision_after": 69
+  },
+  "597140": {
+   "revision_before": 50,
+   "revision_after": 51
+  },
+  "597145": {
+   "revision_before": 77,
+   "revision_after": 78
+  },
+  "597156": {
+   "revision_before": 37,
+   "revision_after": 38
+  },
+  "597163": {
+   "revision_before": 58,
+   "revision_after": 59
+  },
+  "597168": {
+   "revision_before": 59,
+   "revision_after": 60
+  },
+  "597170": {
+   "revision_before": 49,
+   "revision_after": 50
+  },
+  "597177": {
+   "revision_before": 53,
+   "revision_after": 54
+  },
+  "597191": {
+   "revision_before": 57,
+   "revision_after": 58
+  },
+  "597215": {
+   "revision_before": 49,
+   "revision_after": 50
+  }
+ },
+ "note": "Numbers are LibreTexts page revisions; all 21 read back exactly, signed-out pages checked. Exp 5 and Exp 6 links keep their numbers (unchanged in the new manual). PDF links still open the November 2026 manual with its own numbers.",
+ "published": "2026-12-30"
+}
