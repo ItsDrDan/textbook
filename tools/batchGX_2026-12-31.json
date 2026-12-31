@@ -1,0 +1,311 @@
+{
+ "what": "Second corrections 2026-12-31: exact text edits for 20 pages. \"MOVE_CYS\" moves the cysteine row in Table 10.1.1 to follow methionine.",
+ "edits": {
+  "597154": [
+   {
+    "old": "<td rowspan=\"7\"><strong>Nonpolar, aliphatic</strong><br />(hydrocarbon or sulfide; ",
+    "new": "<td rowspan=\"8\"><strong>Nonpolar, aliphatic</strong><br />(hydrocarbon, sulfide or thiol; ",
+    "n": 1
+   },
+   {
+    "old": "<tr><td>Cysteine</td><td>Cys</td><td>C</td><td>&ndash;CH<sub>2</sub>SH (a thiol; forms disulfide bonds)</td><td>no</td></tr>\n",
+    "new": "",
+    "n": 1
+   },
+   {
+    "old": "&ndash;S&ndash;CH<sub>3</sub> (a thioether)</td><td><strong>yes</strong></td></tr>\n",
+    "new": "&ndash;S&ndash;CH<sub>3</sub> (a thioether)</td><td><strong>yes</strong></td></tr>\n<tr><td>Cysteine</td><td>Cys</td><td>C</td><td>&ndash;CH<sub>2</sub>SH (a thiol; forms disulfide bonds)</td><td>no</td></tr>\n",
+    "n": 1
+   },
+   {
+    "old": "<td rowspan=\"6\"><strong>Polar neutral</strong><br />(&ndash;OH, &ndash;SH, or amide;",
+    "new": "<td rowspan=\"5\"><strong>Polar neutral</strong><br />(&ndash;OH or amide;",
+    "n": 1
+   },
+   {
+    "old": "only C and H, or C, H and a thioether S; tryptophan",
+    "new": "only C and H, or C, H and S; tryptophan",
+    "n": 1
+   },
+   {
+    "old": "it has an O&ndash;H, S&ndash;H, amide, carboxylate",
+    "new": "it has an O&ndash;H, amide, carboxylate",
+    "n": 1
+   },
+   {
+    "old": "Ser, Thr, Tyr, Cys, Asn, Gln.</li>",
+    "new": "Ser, Thr, Tyr, Asn, Gln.</li>",
+    "n": 1
+   },
+   {
+    "old": "Gly, Ala, Val, Leu, Ile, Phe, Met, Pro, Trp. The other eleven are hydrophilic.",
+    "new": "Gly, Ala, Val, Leu, Ile, Phe, Met, Cys, Pro, Trp. The other ten are hydrophilic.",
+    "n": 1
+   },
+   {
+    "old": "so lecture and this book file it under hydrophilic (polar neutral).</p>",
+    "new": "so lecture and this book file it under hydrophilic (polar neutral). Cysteine is <strong>nonpolar</strong> in this course, the same as in the lab manual: its S&ndash;H bond is only slightly polar and barely hydrogen-bonds (Section <a href=\"/@go/page/597098\">4.9</a>). Some other books list cysteine as polar.</p>",
+    "n": 1
+   },
+   "MOVE_CYS"
+  ],
+  "597164": [
+   {
+    "old": "Gly, Ala, Val, Leu, Ile, Pro, Met, Phe, Trp)",
+    "new": "Gly, Ala, Val, Leu, Ile, Pro, Met, Cys, Phe, Trp)",
+    "n": 1
+   },
+   {
+    "old": "(Ser, Thr, Cys, Tyr, Asn, Gln)",
+    "new": "(Ser, Thr, Tyr, Asn, Gln)",
+    "n": 1
+   }
+  ],
+  "597165": [
+   {
+    "old": "Cys, C; polar neutral: the &ndash;SH is polar but does not ionize at pH 7.4.",
+    "new": "Cys, C; nonpolar: the S&ndash;H bond is only slightly polar and barely hydrogen-bonds. (Some other books list cysteine as polar.)",
+    "n": 2
+   }
+  ],
+  "597108": [
+   {
+    "old": "<div class=\"box-exercise\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"3\">Problem 5.74</p>",
+    "new": "</div><div class=\"mt-section\" id=\"section_mp\"><h2 class=\"editable\">More Mixed Practice</h2>\n<p>These are regular problems. No student answer is given.</p>\n<div class=\"box-exercise\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"3\">Problem 5.74</p>",
+    "n": 1
+   }
+  ],
+  "597133": [
+   {
+    "old": "<div class=\"box-exercise\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"3\">Problem 7.78</p>",
+    "new": "</div><div class=\"mt-section\" id=\"section_mp\"><h2 class=\"editable\">More Mixed Practice</h2>\n<p>These are regular problems. No student answer is given.</p>\n<div class=\"box-exercise\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"3\">Problem 7.78</p>",
+    "n": 1
+   }
+  ],
+  "597185": [
+   {
+    "old": "<div class=\"box-exercise\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"3\">Problem 12.77</p>",
+    "new": "</div><div class=\"mt-section\" id=\"section_mp\"><h2 class=\"editable\">More Mixed Practice</h2>\n<p>These are regular problems. No student answer is given.</p>\n<div class=\"box-exercise\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"3\">Problem 12.77</p>",
+    "n": 1
+   }
+  ],
+  "597174": [
+   {
+    "old": "<div class=\"box-exercise\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"3\">Problem 11.78</p>",
+    "new": "</div><div class=\"mt-section\" id=\"section_mp\"><h2 class=\"editable\">More Mixed Practice</h2>\n<p>These are regular problems. No student answer is given.</p>\n<div class=\"box-exercise\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"3\">Problem 11.78</p>",
+    "n": 1
+   },
+   {
+    "old": "Giving thiamine first restores the coenzyme before the glucose arrives.",
+    "new": "Giving thiamine first restores the coenzyme before the glucose arrives. (If the blood glucose is dangerously low, glucose is given right away and does not wait for the thiamine.)",
+    "n": 2
+   }
+  ],
+  "597087": [
+   {
+    "old": "<div class=\"box-exercise\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"3\">Problem 3.79</p>",
+    "new": "</div><div class=\"mt-section\" id=\"section_mp\"><h2 class=\"editable\">More Mixed Practice</h2>\n<p>These are regular problems. No student answer is given.</p>\n<div class=\"box-exercise\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"3\">Problem 3.79</p>",
+    "n": 1
+   },
+   {
+    "old": "would let you tell all three apart, naming any organic product that forms. (c)",
+    "new": "can identify one of the three vials, and name the organic product of each test. Why can these two tests not tell the other two vials apart, and what change in conditions would? (c)",
+    "n": 1
+   },
+   {
+    "old": "</div><div class=\"mt-section\" id=\"section_12\"><h2 class=\"editable\">Cumulative Review: Chapters 1&ndash;3</h2>",
+    "new": "<div class=\"box-exercise\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"3\">Problem 3.80</p>\n<p>The formate ion, HCOO<sup>&minus;</sup>, has two resonance structures. (a) Describe or draw both. (b) How do the lengths of its two carbon&ndash;oxygen bonds compare? (c) Why is the double-headed arrow (&harr;) drawn between them, and not an equilibrium arrow?</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>(a) One drawing has the C=O to the first oxygen and the negative charge on the second oxygen. The other drawing has them the other way around. The atoms do not move. (b) They are the same length, partway between a single and a double bond. (c) They are two drawings of one ion. The ion does not change back and forth between them. Review: Section 3.9.</div></details></div>\n</div>\n\n<div class=\"box-exercise\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"3\">Problem 3.81</p>\n<p>Propanamide is CH<sub>3</sub>CH<sub>2</sub>CONH<sub>2</sub>. (a) Its usual drawing has a C=O and a lone pair on N. What does its second resonance structure look like? (b) Is the nitrogen basic, like the nitrogen of an amine? Explain.</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>(a) The second drawing has a C=N double bond, a single-bonded O with a negative charge, and a positive charge on N: CH<sub>3</sub>CH<sub>2</sub>C(O<sup>&minus;</sup>)=NH<sub>2</sub><sup>+</sup>. (b) No. The lone pair on N is shared with the C=O, so it is not free to pick up an H<sup>+</sup>. In an amine the lone pair stays on N. Review: Section 3.9.</div></details></div>\n</div>\n\n</div><div class=\"mt-section\" id=\"section_12\"><h2 class=\"editable\">Cumulative Review: Chapters 1&ndash;3</h2>",
+    "n": 1
+   },
+   {
+    "old": "<div class=\"answer-key-item\"><p style=\"page-break-after:avoid;break-after:avoid\"><strong>Cumulative Problem 3.1 (Chapters 2 and 3)</strong></p>",
+    "new": "<div class=\"answer-key-item\"><p style=\"page-break-after:avoid;break-after:avoid\"><strong>Problem 3.80</strong></p><div>(a) One drawing has the C=O to the first oxygen and the negative charge on the second oxygen. The other drawing has them the other way around. The atoms do not move. (b) They are the same length, partway between a single and a double bond. (c) They are two drawings of one ion. The ion does not change back and forth between them. Review: Section 3.9.</div></div>\n<div class=\"answer-key-item\"><p style=\"page-break-after:avoid;break-after:avoid\"><strong>Problem 3.81</strong></p><div>(a) The second drawing has a C=N double bond, a single-bonded O with a negative charge, and a positive charge on N: CH<sub>3</sub>CH<sub>2</sub>C(O<sup>&minus;</sup>)=NH<sub>2</sub><sup>+</sup>. (b) No. The lone pair on N is shared with the C=O, so it is not free to pick up an H<sup>+</sup>. In an amine the lone pair stays on N. Review: Section 3.9.</div></div>\n<div class=\"answer-key-item\"><p style=\"page-break-after:avoid;break-after:avoid\"><strong>Cumulative Problem 3.1 (Chapters 2 and 3)</strong></p>",
+    "n": 1
+   }
+  ],
+  "597086": [
+   {
+    "old": "<li>Name polysubstituted benzenes",
+    "new": "<li>Draw the resonance structures of benzene and a carboxylate ion, and use resonance to explain why the nitrogen of an amide is not basic.</li>\n<li>Name polysubstituted benzenes",
+    "n": 1
+   },
+   {
+    "old": "Structure and figures: Section <a href=\"/@go/page/597084\">3.7</a>;",
+    "new": "The two drawings of benzene are <strong>resonance structures</strong>: the atoms stay in place, only the electrons are drawn differently, and the real molecule is one blend of both. The same idea explains why a carboxylate ion is stable and why the nitrogen of an amide is not basic (Section <a href=\"/@go/page/600397\">3.9</a>). Structure and figures: Section <a href=\"/@go/page/597084\">3.7</a>;",
+    "n": 1
+   },
+   {
+    "old": "<figcaption>Figure 3.9.1:",
+    "new": "<figcaption>Figure 3.10.1:",
+    "n": 1
+   },
+   {
+    "old": "conceptmaps/ch03.svg?v=20261113u",
+    "new": "conceptmaps/ch03-v2.svg",
+    "n": 2
+   },
+   {
+    "old": "(special ring; reacts by substitution, not addition).\" width=\"1266\" height=\"378\"",
+    "new": "(special ring; reacts by substitution, not addition; resonance: one real blend of two drawings).\" width=\"1266\" height=\"466\"",
+    "n": 1
+   },
+   {
+    "old": "<p>The 17 terms",
+    "new": "<p>The 19 terms",
+    "n": 1
+   },
+   {
+    "old": "several, found in smoke and charred food, are carcinogens.</td><td><a href=\"/@go/page/597085\">3.8</a></td></tr>\n",
+    "new": "several, found in smoke and charred food, are carcinogens.</td><td><a href=\"/@go/page/597085\">3.8</a></td></tr>\n<tr><td><strong>resonance structures</strong><br /><span lang=\"es\" style=\"font-size:0.9em;\"><em>Espa&ntilde;ol:</em> estructuras de resonancia</span></td><td>Two or more correct Lewis structures of the same molecule or ion that differ only in where the double bonds, lone pairs and charges are drawn.</td><td><a href=\"/@go/page/600397\">3.9</a></td></tr>\n<tr><td><strong>resonance hybrid</strong><br /><span lang=\"es\" style=\"font-size:0.9em;\"><em>Espa&ntilde;ol:</em> h&iacute;brido de resonancia</span></td><td>The real molecule: one blend of all its resonance structures. It does not switch between them.</td><td><a href=\"/@go/page/600397\">3.9</a></td></tr>\n",
+    "n": 1
+   },
+   {
+    "old": "2-bromophenol (<em>o</em>-bromophenol); the phenol OH is C1. Benzene + HNO<sub>3</sub>/H<sub>2</sub>SO<sub>4</sub> gives nitrobenzene + H<sub>2</sub>O (nitration, a substitution).</div></details></div>\n</div>\n",
+    "new": "2-bromophenol (<em>o</em>-bromophenol); the phenol OH is C1. Benzene + HNO<sub>3</sub>/H<sub>2</sub>SO<sub>4</sub> gives nitrobenzene + H<sub>2</sub>O (nitration, a substitution).</div></details></div>\n</div>\n\n<div class=\"box-exercise\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"3\">Exercise 8</p>\n<p>Benzene can be drawn with its three double bonds in two different places. (a) Are these two different compounds? (b) What are the six carbon&ndash;carbon bonds of real benzene like?</p>\n<div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>(a) No. They are two resonance structures of one compound: only the double bonds are drawn in different places, and no atom moves. (b) All six are the same length, partway between a single and a double bond.</div></details></div>\n</div>\n",
+    "n": 1
+   },
+   {
+    "old": "2-bromophenol (<em>o</em>-bromophenol); the phenol OH is C1. Benzene + HNO<sub>3</sub>/H<sub>2</sub>SO<sub>4</sub> gives nitrobenzene + H<sub>2</sub>O (nitration, a substitution).</div></div>\n",
+    "new": "2-bromophenol (<em>o</em>-bromophenol); the phenol OH is C1. Benzene + HNO<sub>3</sub>/H<sub>2</sub>SO<sub>4</sub> gives nitrobenzene + H<sub>2</sub>O (nitration, a substitution).</div></div>\n<div class=\"answer-key-item\"><p style=\"page-break-after:avoid;break-after:avoid\"><strong>Exercise 8</strong></p><div>(a) No. They are two resonance structures of one compound: only the double bonds are drawn in different places, and no atom moves. (b) All six are the same length, partway between a single and a double bond.</div></div>\n",
+    "n": 1
+   }
+  ],
+  "597084": [
+   {
+    "old": "Use the bromine and permanganate tests to tell an alkane, an alkene and an aromatic compound apart.",
+    "new": "Use the bromine and permanganate tests to pick out an alkene, and use light (with Br<sub>2</sub>) or a flame to tell an alkane from an aromatic compound.",
+    "n": 1
+   }
+  ],
+  "600397": [
+   {
+    "old": "</div>\n<p class=\"adapted-note\"",
+    "new": "<div class=\"box-exercise\"><p class=\"boxtitle\" role=\"heading\" aria-level=\"3\">Exercise 5</p><p>Ethylamine, CH<sub>3</sub>CH<sub>2</sub>NH<sub>2</sub>, is a base, but ethanamide, CH<sub>3</sub>CONH<sub>2</sub>, is not. Use the two drawings of ethanamide to explain why.</p><div class=\"hideprint answer-inline\"><details class=\"hideprint\"><summary>Answer</summary><div>In ethanamide the lone pair on N is shared with the C=O, so it is not free to pick up an H<sup>+</sup>. In ethylamine there is no C=O next to the N, so the lone pair stays on N and can pick up an H<sup>+</sup>.</div></details></div></div>\n</div>\n<p class=\"adapted-note\"",
+    "n": 1
+   },
+   {
+    "old": "so the double-headed resonance arrow (&harr;) belongs there.</div></div>\n",
+    "new": "so the double-headed resonance arrow (&harr;) belongs there.</div></div>\n<div class=\"answer-key-item\"><p><strong>Exercise 5</strong></p><div>In ethanamide the lone pair on N is shared with the C=O, so it is not free to pick up an H<sup>+</sup>. In ethylamine there is no C=O next to the N, so the lone pair stays on N and can pick up an H<sup>+</sup>.</div></div>\n",
+    "n": 1
+   }
+  ],
+  "597139": [
+   {
+    "old": "and infants must be fed a lactose-free formula, because every lactose molecule hydrolyzed in the gut releases a galactose.",
+    "new": "and infants need a formula with no lactose and no galactose (usually soy-based), because every lactose molecule hydrolyzed in the gut releases a galactose. &ldquo;Lactose-free&rdquo; milk that was treated with lactase is not safe for them: its lactose is already split, and the galactose is still in the milk.",
+    "n": 1
+   }
+  ],
+  "597141": [
+   {
+    "old": "calls for lactose-free formula (Section",
+    "new": "calls for a formula with no lactose and no galactose, usually soy-based (Section",
+    "n": 1
+   }
+  ],
+  "597149": [
+   {
+    "old": "a deficiency takes months to appear, but",
+    "new": "a deficiency of A, D or E usually takes months to appear (vitamin K runs low much sooner, because the body stores very little of it), but",
+    "n": 1
+   }
+  ],
+  "597170": [
+   {
+    "old": "and giving IV glucose without thiamine can precipitate <em>Wernicke encephalopathy</em>",
+    "new": "and a long course of IV glucose without thiamine can bring on or worsen <em>Wernicke encephalopathy</em>",
+    "n": 1
+   },
+   {
+    "old": "without TPP; thiamine is given first.",
+    "new": "without TPP. Thiamine is given before or with the glucose. (Dangerously low blood glucose is an emergency: glucose is given right away and does not wait for the thiamine.)",
+    "n": 1
+   },
+   {
+    "old": "must be replenished regularly, and are unlikely to be toxic.",
+    "new": "must be replenished regularly, and are unlikely to be toxic from food (high-dose supplements can still do harm: too much vitamin B<sub>6</sub> over a long time damages nerves).",
+    "n": 1
+   }
+  ],
+  "597173": [
+   {
+    "old": "<li><strong>Nursing &ndash; thiamine first:</strong> IV glucose without thiamine can precipitate Wernicke encephalopathy in a thiamine-deficient patient (Section 11.5).",
+    "new": "<li><strong>Nursing &ndash; thiamine before or with glucose:</strong> a long course of IV glucose without thiamine can bring on or worsen Wernicke encephalopathy in a thiamine-deficient patient. Dangerously low blood glucose is treated right away, without waiting (Section 11.5).",
+    "n": 1
+   }
+  ],
+  "597199": [
+   {
+    "old": "<div class=\"box-exercise\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"3\">Problem 13.69</p>",
+    "new": "</div><div class=\"mt-section\" id=\"section_mp\"><h2 class=\"editable\">More Mixed Practice</h2>\n<p>These are regular problems. No student answer is given.</p>\n<div class=\"box-exercise\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"3\">Problem 13.69</p>",
+    "n": 1
+   },
+   {
+    "old": "starves the brain of aerobic ATP; this can precipitate or worsen Wernicke encephalopathy.",
+    "new": "starves the brain of aerobic ATP. This is the chemical reason for the concern about Wernicke encephalopathy. The evidence is mostly case reports, and they point to glucose given for a long time without thiamine; a single dose of dextrose appears unlikely to cause it.",
+    "n": 2
+   },
+   {
+    "old": "the infant is switched to a lactose-free formula and galactose",
+    "new": "the infant is switched to a formula with no lactose and no galactose (usually soy-based), and galactose",
+    "n": 2
+   }
+  ],
+  "597060": [
+   {
+    "old": "(b) Cyclopentanol, the five-membered ring with one OH.",
+    "new": "(b) Cyclopentanol, the five-membered ring with one OH. Can a one-line condensed formula show this molecule? If not, how would you write it?",
+    "n": 1
+   },
+   {
+    "old": "<p>(b) The ring has five carbons:",
+    "new": "<p>(b) No, a one-line formula cannot show it. The ring has five carbons:",
+    "n": 1
+   },
+   {
+    "old": "or draw the ring of CH<sub>2</sub> units with bond lines closing the loop.</p>",
+    "new": "or draw the ring of CH<sub>2</sub> units with bond lines closing the loop. <strong>Answer: keep the pentagon, with OH on one corner</strong> (C<sub>5</sub>H<sub>10</sub>O).</p>",
+    "n": 1
+   }
+  ],
+  "597120": [
+   {
+    "old": "octanoic acid, acetic acid, butanoic acid.",
+    "new": "octanoic acid, acetic acid, hexanoic acid.",
+    "n": 1
+   },
+   {
+    "old": "<div>octanoic &lt; butanoic &lt; acetic</div>",
+    "new": "<div>octanoic &lt; hexanoic &lt; acetic. Each has one &ndash;COOH, so the longest carbon chain is the least soluble. Acetic acid mixes with water in any amount; hexanoic acid dissolves only about 1.1 g/100 g of water (Section 6.3).</div>",
+    "n": 2
+   },
+   {
+    "old": "(c) Which form is more soluble in water, and why?</p>",
+    "new": "(c) Benzoic acid, C<sub>6</sub>H<sub>5</sub>COOH, also has a &ndash;COOH group. Which is more soluble in water, benzoic acid or the benzoate ion, and why?</p>",
+    "n": 1
+   },
+   {
+    "old": "(c) The <strong>ion</strong>: a charge attracts water molecules far more strongly than a neutral molecule can",
+    "new": "(c) The <strong>benzoate ion</strong>. Benzoic acid dissolves only 0.29 g/100 g of water (Section 6.3), but a charge attracts water molecules far more strongly than a neutral molecule can",
+    "n": 2
+   }
+  ],
+  "597195": [
+   {
+    "old": "A hiker lost for three days has eaten nothing. Which fuel",
+    "new": "A hiker lost for two weeks has had water but no food. Which fuel",
+    "n": 1
+   },
+   {
+    "old": "By day three the brain still runs mainly on glucose, now made by gluconeogenesis, while ketone bodies made in the liver from fatty acids supply a growing share (they become its main fuel only after more days of fasting). The glucose demand (red cells, brain) is met",
+    "new": "After two weeks the brain runs mainly on ketone bodies, made in the liver from fatty acids, and still uses some glucose. The glucose demand (red cells, and the rest of the brain&rsquo;s fuel) is met",
+    "n": 2
+   },
+   {
+    "old": "src=\"/@api/deki/files/512611/fig-p597195-2.svg\" fileid=\"512611\"",
+    "new": "src=\"https://itsdrdan.github.io/textbook/figures/batchGX/fed-fasting-v2.svg\"",
+    "n": 1
+   }
+  ]
+ }
+}
