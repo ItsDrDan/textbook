@@ -278,7 +278,7 @@ var chop = { name: 'Cut it', steps: [
   { cap: 'Only single amino acids are left. Hydrolysis breaks the primary structure. Denaturation never does. This is what digestion does to the protein you eat.', secs: 0.8, draw: function (c, f) { protein(c, from(apart, apart, 0), 0, 0); tally(c, 0, 14); label(c, 'hydrolyzed: 15 amino acids', 240, 24, f); } }
 ] };
 
-Object.assign(R, { P2: P2, still: still, label: label, snips: snips, tube: tube, h2o: h2o, bead: bead, seg3: seg3 }); // for js/anim-rx3.js
+Object.assign(R, { P2: P2, still: still, label: label, snips: snips, tube: tube, h2o: h2o, bead: bead, seg3: seg3, fatKit: { at: fatAt, fat: fat, Y: Y, tails: tails, corner: corner } }); // for js/anim-rx3.js and anim-rx5.js
 var TRACK = 'These drawings track where the atoms end up. ';
 Object.assign(window.ddScenes, {
   soap: { w: 480, h: 366, title: 'Saponification: making soap', note: TRACK + 'In the pot, OH⁻ joins the C=O carbon first, and an H⁺ moves over at the end.', variants: [makeSoap, trade, washV] },

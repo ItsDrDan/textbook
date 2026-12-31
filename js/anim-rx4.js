@@ -187,6 +187,7 @@ var mut = { name: 'One letter changes', steps: [
   { cap: 'Glu is negative and likes water. Val is nonpolar. In hemoglobin, this one swap makes the proteins stick together, and red blood cells bend.', secs: 0.8, draw: function (c) { chain(c, [[52, 90], [122, 90], [192, 90]], AMI); label(c, 'before', 122, 40, 1, '#8a2f62'); chain(c, [[52, 236], [122, 236], [192, 236]], ['Met', 'Phe', 'Val']); label(c, 'after', 122, 186, 1, '#8a2f62'); label(c, 'negative', 192, 130, 1, RED); label(c, 'nonpolar', 192, 276, 1, '#8a4a00'); B.redCell(c, 326, 72, 34); B.redCell(c, 408, 96, 34); label(c, 'round red blood cells', 366, 152); B.sickle(c, 326, 222, 38); B.sickle(c, 410, 238, 38); label(c, 'sickle shape', 366, 298, 1, RED); } }
 ] };
 
+window.ddNA = { nt: nt, nx: nx, strand: strand, dna: dna, ends: ends, TEMP: TEMP, CODE: CODE }; // for js/anim-rx5.js
 Object.assign(window.ddScenes, {
   glycolysis: { w: 480, h: 358, title: 'Glycolysis: spend, cut, earn', note: 'The Reactions buttons show the full structures. The enzymes are in Section 13.5.', variants: [gly].concat(on('cytosol', 358, [lac]), on('matrix', 358, [ace])) },
   cac: { w: 480, h: 368, title: 'The citric acid cycle: two in, two out', note: 'The Reactions buttons show the full structures. Gold carbons came from acetyl CoA. The two halves of succinate are the same, so after reaction 5 either end could be the gold one.', variants: [one, count] },

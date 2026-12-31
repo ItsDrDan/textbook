@@ -1,0 +1,290 @@
+{
+ "why": "Author request 2026-12-30: \"Draft all three\" (reuse the animations, DNA replication, version 1.6)",
+ "edits": {
+  "597126": [
+   {
+    "kind": "box",
+    "a": "the same bookkeeping you will reverse in Section 7.7.</p></div></details>\n</div>\n",
+    "before": false,
+    "add": "<div class=\"box-note\" style=\"border-left:6px solid #1b5fa8;page-break-inside:avoid;\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"4\">See It Happen: Remove the Water</p>\n<p>Here are acetic acid and methylamine from the example again. Predict what has to leave, then watch the amide link form.</p>\n<p class=\"hideprint\"><iframe src=\"https://itsdrdan.github.io/textbook/anim.html?a=condensation&amp;v=1\" width=\"100%\" height=\"750\" style=\"border:0;border-radius:12px;background:#fff;\" title=\"Step-by-step animation: Remove the Water\" loading=\"lazy\"></iframe></p>\n<div class=\"hideprint dd-noprint\">\n<p style=\"font-size:0.9em;\">Not loading? <a style=\"text-decoration:underline\" target=\"_blank\" rel=\"noopener\" href=\"https://itsdrdan.github.io/textbook/anim.html?a=condensation&amp;v=1\">Open this animation in a new tab</a>.</p>\n</div>\n<div class=\"showprint\" style=\"text-align:center;page-break-inside:avoid;\"><img class=\"dd-rx3\" src=\"https://itsdrdan.github.io/textbook/figures/anim-rx/join-amide.png\" alt=\"Three moments from the animation. 1: acetic acid and methylamine, with the OH of the acid facing an H on the N of the amine. 2: the OH and the H have left together as water, and each molecule has an open end. 3: the C=O carbon and the N are joined, which makes N-methylacetamide, an amide, plus water.\" width=\"576\" style=\"max-width:100%;height:auto;\" /></div>\n<div class=\"showprint\" style=\"font-size:0.9em;overflow:hidden;page-break-inside:avoid;\"><img src=\"https://itsdrdan.github.io/textbook/qr/597126join.svg\" alt=\"QR code for itsdrdan.github.io/textbook/t/597126join\" width=\"96\" height=\"96\" style=\"float:right;width:96px;height:96px;margin:0 0 6px 12px;\" /><p>This animation runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597126join</strong>.</p></div>\n</div>\n",
+    "note": "7.6: after Example 1 (the same two molecules), before the Professor Tip"
+   },
+   {
+    "kind": "style",
+    "add": " @media print { img.dd-rx3 { width: 6in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } img.dd-rx4 { width: 4.4in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } }",
+    "note": "print size of the stills"
+   }
+  ],
+  "600290": [
+   {
+    "kind": "box",
+    "a": "the same bookkeeping you will reverse in Section 5.9.</p></div></details>\n</div>\n",
+    "before": false,
+    "add": "<div class=\"box-note\" style=\"border-left:6px solid #1b5fa8;page-break-inside:avoid;\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"4\">See It Happen: Remove the Water</p>\n<p>Here are acetic acid and methylamine from the example again. Predict what has to leave, then watch the amide link form.</p>\n<p class=\"hideprint\"><iframe src=\"https://itsdrdan.github.io/textbook/anim.html?a=condensation&amp;v=1\" width=\"100%\" height=\"750\" style=\"border:0;border-radius:12px;background:#fff;\" title=\"Step-by-step animation: Remove the Water\" loading=\"lazy\"></iframe></p>\n<div class=\"hideprint dd-noprint\">\n<p style=\"font-size:0.9em;\">Not loading? <a style=\"text-decoration:underline\" target=\"_blank\" rel=\"noopener\" href=\"https://itsdrdan.github.io/textbook/anim.html?a=condensation&amp;v=1\">Open this animation in a new tab</a>.</p>\n</div>\n<div class=\"showprint\" style=\"text-align:center;page-break-inside:avoid;\"><img class=\"dd-rx3\" src=\"https://itsdrdan.github.io/textbook/figures/anim-rx/join-amide.png\" alt=\"Three moments from the animation. 1: acetic acid and methylamine, with the OH of the acid facing an H on the N of the amine. 2: the OH and the H have left together as water, and each molecule has an open end. 3: the C=O carbon and the N are joined, which makes N-methylacetamide, an amide, plus water.\" width=\"576\" style=\"max-width:100%;height:auto;\" /></div>\n<div class=\"showprint\" style=\"font-size:0.9em;overflow:hidden;page-break-inside:avoid;\"><img src=\"https://itsdrdan.github.io/textbook/qr/597126join.svg\" alt=\"QR code for itsdrdan.github.io/textbook/t/597126join\" width=\"96\" height=\"96\" style=\"float:right;width:96px;height:96px;margin:0 0 6px 12px;\" /><p>This animation runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597126join</strong>.</p></div>\n</div>\n",
+    "note": "5.8: after Example 1 (the same two molecules), before the Professor Tip"
+   },
+   {
+    "kind": "style",
+    "add": " @media print { img.dd-rx3 { width: 6in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } img.dd-rx4 { width: 4.4in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } }",
+    "note": "print size of the stills"
+   }
+  ],
+  "597127": [
+   {
+    "kind": "box",
+    "a": "What changes is what the second piece does afterward.</p>\n",
+    "before": false,
+    "add": "<div class=\"box-note\" style=\"border-left:6px solid #1b5fa8;page-break-inside:avoid;\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"4\">See It Happen: Water Scissors Cut an Amide</p>\n<p>The water scissors are back. Predict which bond they cut, then watch. Choose &ldquo;Cut an ester&rdquo; to compare: the cut lands in the same place.</p>\n<p class=\"hideprint\"><iframe src=\"https://itsdrdan.github.io/textbook/anim.html?a=hydrolysis&amp;v=1\" width=\"100%\" height=\"750\" style=\"border:0;border-radius:12px;background:#fff;\" title=\"Step-by-step animation: Water Scissors Cut an Amide\" loading=\"lazy\"></iframe></p>\n<div class=\"hideprint dd-noprint\">\n<p style=\"font-size:0.9em;\">Not loading? <a style=\"text-decoration:underline\" target=\"_blank\" rel=\"noopener\" href=\"https://itsdrdan.github.io/textbook/anim.html?a=hydrolysis&amp;v=1\">Open this animation in a new tab</a>.</p>\n</div>\n<div class=\"showprint\" style=\"text-align:center;page-break-inside:avoid;\"><img class=\"dd-rx3\" src=\"https://itsdrdan.github.io/textbook/figures/anim-rx/cut-amide.png\" alt=\"Three moments from the animation. 1: a water molecule drawn as scissors lines up over the bond between the C=O carbon and the N of N-methylacetamide. 2: the bond is cut, and each piece has an open end. 3: OH is on the C=O carbon and H is on the N, which gives acetic acid and methylamine.\" width=\"576\" style=\"max-width:100%;height:auto;\" /></div>\n<div class=\"showprint\" style=\"font-size:0.9em;overflow:hidden;page-break-inside:avoid;\"><img src=\"https://itsdrdan.github.io/textbook/qr/597127cut.svg\" alt=\"QR code for itsdrdan.github.io/textbook/t/597127cut\" width=\"96\" height=\"96\" style=\"float:right;width:96px;height:96px;margin:0 0 6px 12px;\" /><p>This animation runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597127cut</strong>.</p></div>\n</div>\n",
+    "note": "7.7: after the first paragraph of \"Same cut, different salts\", before the table with the same amide"
+   },
+   {
+    "kind": "style",
+    "add": " @media print { img.dd-rx3 { width: 6in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } img.dd-rx4 { width: 4.4in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } }",
+    "note": "print size of the stills"
+   }
+  ],
+  "600292": [
+   {
+    "kind": "box",
+    "a": "What changes is what the second piece does afterward.</p>\n",
+    "before": false,
+    "add": "<div class=\"box-note\" style=\"border-left:6px solid #1b5fa8;page-break-inside:avoid;\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"4\">See It Happen: Water Scissors Cut an Amide</p>\n<p>The water scissors are back. Predict which bond they cut, then watch. Choose &ldquo;Cut an ester&rdquo; to compare: the cut lands in the same place.</p>\n<p class=\"hideprint\"><iframe src=\"https://itsdrdan.github.io/textbook/anim.html?a=hydrolysis&amp;v=1\" width=\"100%\" height=\"750\" style=\"border:0;border-radius:12px;background:#fff;\" title=\"Step-by-step animation: Water Scissors Cut an Amide\" loading=\"lazy\"></iframe></p>\n<div class=\"hideprint dd-noprint\">\n<p style=\"font-size:0.9em;\">Not loading? <a style=\"text-decoration:underline\" target=\"_blank\" rel=\"noopener\" href=\"https://itsdrdan.github.io/textbook/anim.html?a=hydrolysis&amp;v=1\">Open this animation in a new tab</a>.</p>\n</div>\n<div class=\"showprint\" style=\"text-align:center;page-break-inside:avoid;\"><img class=\"dd-rx3\" src=\"https://itsdrdan.github.io/textbook/figures/anim-rx/cut-amide.png\" alt=\"Three moments from the animation. 1: a water molecule drawn as scissors lines up over the bond between the C=O carbon and the N of N-methylacetamide. 2: the bond is cut, and each piece has an open end. 3: OH is on the C=O carbon and H is on the N, which gives acetic acid and methylamine.\" width=\"576\" style=\"max-width:100%;height:auto;\" /></div>\n<div class=\"showprint\" style=\"font-size:0.9em;overflow:hidden;page-break-inside:avoid;\"><img src=\"https://itsdrdan.github.io/textbook/qr/597127cut.svg\" alt=\"QR code for itsdrdan.github.io/textbook/t/597127cut\" width=\"96\" height=\"96\" style=\"float:right;width:96px;height:96px;margin:0 0 6px 12px;\" /><p>This animation runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597127cut</strong>.</p></div>\n</div>\n",
+    "note": "5.9: after the first paragraph of \"Same cut, different salts\", before the table with the same amide"
+   },
+   {
+    "kind": "style",
+    "add": " @media print { img.dd-rx3 { width: 6in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } img.dd-rx4 { width: 4.4in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } }",
+    "note": "print size of the stills"
+   }
+  ],
+  "597139": [
+   {
+    "kind": "box",
+    "a": "identifies the disaccharide as alpha-maltose.\" class=\"internal\" src=\"/@api/deki/files/128190/clipboard_e59adac2eba78e674c1b814824f4c5950.png\" fileid=\"128190\" /></p>\n",
+    "before": false,
+    "add": "<div class=\"box-note\" style=\"border-left:6px solid #1b5fa8;page-break-inside:avoid;\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"3\">See It Happen: Join Two Sugars</p>\n<p>Two glucose molecules meet. Predict what has to leave, then watch the glycosidic bond form.</p>\n<p class=\"hideprint\"><iframe src=\"https://itsdrdan.github.io/textbook/anim.html?a=condensation&amp;v=2\" width=\"100%\" height=\"750\" style=\"border:0;border-radius:12px;background:#fff;\" title=\"Step-by-step animation: Join Two Sugars\" loading=\"lazy\"></iframe></p>\n<div class=\"hideprint dd-noprint\">\n<p style=\"font-size:0.9em;\">Not loading? <a style=\"text-decoration:underline\" target=\"_blank\" rel=\"noopener\" href=\"https://itsdrdan.github.io/textbook/anim.html?a=condensation&amp;v=2\">Open this animation in a new tab</a>.</p>\n</div>\n<div class=\"showprint\" style=\"text-align:center;page-break-inside:avoid;\"><img class=\"dd-rx3\" src=\"https://itsdrdan.github.io/textbook/figures/anim-rx/join-sugars.png\" alt=\"Three moments from the animation. 1: two glucose rings, with an OH on carbon 1 of the first facing an H on an OH of the second. 2: OH and H have left together as water. 3: an O links the two rings, which makes maltose, plus water.\" width=\"576\" style=\"max-width:100%;height:auto;\" /></div>\n<div class=\"showprint\" style=\"font-size:0.9em;overflow:hidden;page-break-inside:avoid;\"><img src=\"https://itsdrdan.github.io/textbook/qr/597139join.svg\" alt=\"QR code for itsdrdan.github.io/textbook/t/597139join\" width=\"96\" height=\"96\" style=\"float:right;width:96px;height:96px;margin:0 0 6px 12px;\" /><p>This animation runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597139join</strong>.</p></div>\n</div>\n",
+    "note": "8.6: after the picture of maltose forming, before the three common disaccharides",
+    "a2": "src=\"/@api/deki/files/128190/clipboard_e59adac2eba78e674c1b814824f4c5950.png\" /></p>\n"
+   },
+   {
+    "kind": "box",
+    "a": "<p>Maltose is a <a title=\"Reducing Sugar\"",
+    "before": true,
+    "add": "<div class=\"box-note\" style=\"border-left:6px solid #1b5fa8;page-break-inside:avoid;\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"4\">See It Happen: Water Scissors Cut a Sugar</p>\n<p>Now run it backward. Predict where the water scissors cut maltose, then watch.</p>\n<p class=\"hideprint\"><iframe src=\"https://itsdrdan.github.io/textbook/anim.html?a=hydrolysis&amp;v=2\" width=\"100%\" height=\"750\" style=\"border:0;border-radius:12px;background:#fff;\" title=\"Step-by-step animation: Water Scissors Cut a Sugar\" loading=\"lazy\"></iframe></p>\n<div class=\"hideprint dd-noprint\">\n<p style=\"font-size:0.9em;\">Not loading? <a style=\"text-decoration:underline\" target=\"_blank\" rel=\"noopener\" href=\"https://itsdrdan.github.io/textbook/anim.html?a=hydrolysis&amp;v=2\">Open this animation in a new tab</a>.</p>\n</div>\n<div class=\"showprint\" style=\"text-align:center;page-break-inside:avoid;\"><img class=\"dd-rx3\" src=\"https://itsdrdan.github.io/textbook/figures/anim-rx/cut-sugar.png\" alt=\"Three moments from the animation. 1: a water molecule drawn as scissors lines up over the glycosidic bond of maltose. 2: the bond is cut, and each piece has an open end. 3: OH is on carbon 1 of the first glucose and H is on the O of the second, which gives two glucose molecules.\" width=\"576\" style=\"max-width:100%;height:auto;\" /></div>\n<div class=\"showprint\" style=\"font-size:0.9em;overflow:hidden;page-break-inside:avoid;\"><img src=\"https://itsdrdan.github.io/textbook/qr/597139cut.svg\" alt=\"QR code for itsdrdan.github.io/textbook/t/597139cut\" width=\"96\" height=\"96\" style=\"float:right;width:96px;height:96px;margin:0 0 6px 12px;\" /><p>This animation runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597139cut</strong>.</p></div>\n</div>\n",
+    "note": "8.6: after the equation for the hydrolysis of maltose, before the reducing sugar paragraph",
+    "a2": "<p class=\"lt-chem-597139\">Maltose is a <a title=\"Reducing Sugar\""
+   },
+   {
+    "kind": "style",
+    "add": " @media print { img.dd-rx3 { width: 6in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } img.dd-rx4 { width: 4.4in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } }",
+    "note": "print size of the stills"
+   }
+  ],
+  "600309": [
+   {
+    "kind": "box",
+    "a": "identifies the disaccharide as alpha-maltose.\" class=\"internal\" src=\"/@api/deki/files/128190/clipboard_e59adac2eba78e674c1b814824f4c5950.png\" fileid=\"128190\" /></p>\n",
+    "before": false,
+    "add": "<div class=\"box-note\" style=\"border-left:6px solid #1b5fa8;page-break-inside:avoid;\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"3\">See It Happen: Join Two Sugars</p>\n<p>Two glucose molecules meet. Predict what has to leave, then watch the glycosidic bond form.</p>\n<p class=\"hideprint\"><iframe src=\"https://itsdrdan.github.io/textbook/anim.html?a=condensation&amp;v=2\" width=\"100%\" height=\"750\" style=\"border:0;border-radius:12px;background:#fff;\" title=\"Step-by-step animation: Join Two Sugars\" loading=\"lazy\"></iframe></p>\n<div class=\"hideprint dd-noprint\">\n<p style=\"font-size:0.9em;\">Not loading? <a style=\"text-decoration:underline\" target=\"_blank\" rel=\"noopener\" href=\"https://itsdrdan.github.io/textbook/anim.html?a=condensation&amp;v=2\">Open this animation in a new tab</a>.</p>\n</div>\n<div class=\"showprint\" style=\"text-align:center;page-break-inside:avoid;\"><img class=\"dd-rx3\" src=\"https://itsdrdan.github.io/textbook/figures/anim-rx/join-sugars.png\" alt=\"Three moments from the animation. 1: two glucose rings, with an OH on carbon 1 of the first facing an H on an OH of the second. 2: OH and H have left together as water. 3: an O links the two rings, which makes maltose, plus water.\" width=\"576\" style=\"max-width:100%;height:auto;\" /></div>\n<div class=\"showprint\" style=\"font-size:0.9em;overflow:hidden;page-break-inside:avoid;\"><img src=\"https://itsdrdan.github.io/textbook/qr/597139join.svg\" alt=\"QR code for itsdrdan.github.io/textbook/t/597139join\" width=\"96\" height=\"96\" style=\"float:right;width:96px;height:96px;margin:0 0 6px 12px;\" /><p>This animation runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597139join</strong>.</p></div>\n</div>\n",
+    "note": "6.6: after the picture of maltose forming, before the three common disaccharides",
+    "a2": "src=\"/@api/deki/files/128190/clipboard_e59adac2eba78e674c1b814824f4c5950.png\" /></p>\n"
+   },
+   {
+    "kind": "box",
+    "a": "<p>Maltose is a <a title=\"Reducing Sugar\"",
+    "before": true,
+    "add": "<div class=\"box-note\" style=\"border-left:6px solid #1b5fa8;page-break-inside:avoid;\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"4\">See It Happen: Water Scissors Cut a Sugar</p>\n<p>Now run it backward. Predict where the water scissors cut maltose, then watch.</p>\n<p class=\"hideprint\"><iframe src=\"https://itsdrdan.github.io/textbook/anim.html?a=hydrolysis&amp;v=2\" width=\"100%\" height=\"750\" style=\"border:0;border-radius:12px;background:#fff;\" title=\"Step-by-step animation: Water Scissors Cut a Sugar\" loading=\"lazy\"></iframe></p>\n<div class=\"hideprint dd-noprint\">\n<p style=\"font-size:0.9em;\">Not loading? <a style=\"text-decoration:underline\" target=\"_blank\" rel=\"noopener\" href=\"https://itsdrdan.github.io/textbook/anim.html?a=hydrolysis&amp;v=2\">Open this animation in a new tab</a>.</p>\n</div>\n<div class=\"showprint\" style=\"text-align:center;page-break-inside:avoid;\"><img class=\"dd-rx3\" src=\"https://itsdrdan.github.io/textbook/figures/anim-rx/cut-sugar.png\" alt=\"Three moments from the animation. 1: a water molecule drawn as scissors lines up over the glycosidic bond of maltose. 2: the bond is cut, and each piece has an open end. 3: OH is on carbon 1 of the first glucose and H is on the O of the second, which gives two glucose molecules.\" width=\"576\" style=\"max-width:100%;height:auto;\" /></div>\n<div class=\"showprint\" style=\"font-size:0.9em;overflow:hidden;page-break-inside:avoid;\"><img src=\"https://itsdrdan.github.io/textbook/qr/597139cut.svg\" alt=\"QR code for itsdrdan.github.io/textbook/t/597139cut\" width=\"96\" height=\"96\" style=\"float:right;width:96px;height:96px;margin:0 0 6px 12px;\" /><p>This animation runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597139cut</strong>.</p></div>\n</div>\n",
+    "note": "6.6: after the equation for the hydrolysis of maltose, before the reducing sugar paragraph"
+   },
+   {
+    "kind": "style",
+    "add": " @media print { img.dd-rx3 { width: 6in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } img.dd-rx4 { width: 4.4in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } }",
+    "note": "print size of the stills"
+   }
+  ],
+  "597177": [
+   {
+    "kind": "box",
+    "a": "on the lagging strand; ligase joins the fragments.</figcaption>\n</figure>\n",
+    "before": false,
+    "add": "<div class=\"box-note\" style=\"border-left:6px solid #1b5fa8;page-break-inside:avoid;\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"4\">See It Happen: One Helix Becomes Two</p>\n<p>Unzip the DNA and copy both strands, one letter at a time. Then choose &ldquo;The replication fork&rdquo; to see why one new strand is made in a single piece and the other in short pieces.</p>\n<p class=\"hideprint\"><iframe src=\"https://itsdrdan.github.io/textbook/anim.html?a=replication\" width=\"100%\" height=\"750\" style=\"border:0;border-radius:12px;background:#fff;\" title=\"Step-by-step animation: One Helix Becomes Two\" loading=\"lazy\"></iframe></p>\n<div class=\"hideprint dd-noprint\">\n<p style=\"font-size:0.9em;\">Not loading? <a style=\"text-decoration:underline\" target=\"_blank\" rel=\"noopener\" href=\"https://itsdrdan.github.io/textbook/anim.html?a=replication\">Open this animation in a new tab</a>.</p>\n</div>\n<div class=\"showprint\" style=\"text-align:center;page-break-inside:avoid;\"><img class=\"dd-rx3\" src=\"https://itsdrdan.github.io/textbook/figures/anim-rx/replication.png\" alt=\"Four moments from the animation. 1: helicase has separated the two old strands. 2: two copies, each with one old strand in blue and one new strand in orange. 3: at the replication fork, the leading strand is one long piece that grows toward the fork, and the lagging strand is three Okazaki fragments that grow away from it, each starting with an RNA primer. 4: DNA has replaced the primers, and ligase seals the gaps.\" width=\"576\" style=\"max-width:100%;height:auto;\" /></div>\n<div class=\"showprint\" style=\"font-size:0.9em;overflow:hidden;page-break-inside:avoid;\"><img src=\"https://itsdrdan.github.io/textbook/qr/597177copy.svg\" alt=\"QR code for itsdrdan.github.io/textbook/t/597177copy\" width=\"96\" height=\"96\" style=\"float:right;width:96px;height:96px;margin:0 0 6px 12px;\" /><p>This animation runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597177copy</strong>.</p></div>\n</div>\n",
+    "note": "12.3: after the figure of the replication fork, before the Professor Tip"
+   },
+   {
+    "kind": "style",
+    "add": " @media print { img.dd-rx3 { width: 6in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } img.dd-rx4 { width: 4.4in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } }",
+    "note": "print size of the stills"
+   }
+  ],
+  "600347": [
+   {
+    "kind": "box",
+    "a": "on the lagging strand; ligase joins the fragments.</figcaption>\n</figure>\n",
+    "before": false,
+    "add": "<div class=\"box-note\" style=\"border-left:6px solid #1b5fa8;page-break-inside:avoid;\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"4\">See It Happen: One Helix Becomes Two</p>\n<p>Unzip the DNA and copy both strands, one letter at a time. Then choose &ldquo;The replication fork&rdquo; to see why one new strand is made in a single piece and the other in short pieces.</p>\n<p class=\"hideprint\"><iframe src=\"https://itsdrdan.github.io/textbook/anim.html?a=replication\" width=\"100%\" height=\"750\" style=\"border:0;border-radius:12px;background:#fff;\" title=\"Step-by-step animation: One Helix Becomes Two\" loading=\"lazy\"></iframe></p>\n<div class=\"hideprint dd-noprint\">\n<p style=\"font-size:0.9em;\">Not loading? <a style=\"text-decoration:underline\" target=\"_blank\" rel=\"noopener\" href=\"https://itsdrdan.github.io/textbook/anim.html?a=replication\">Open this animation in a new tab</a>.</p>\n</div>\n<div class=\"showprint\" style=\"text-align:center;page-break-inside:avoid;\"><img class=\"dd-rx3\" src=\"https://itsdrdan.github.io/textbook/figures/anim-rx/replication.png\" alt=\"Four moments from the animation. 1: helicase has separated the two old strands. 2: two copies, each with one old strand in blue and one new strand in orange. 3: at the replication fork, the leading strand is one long piece that grows toward the fork, and the lagging strand is three Okazaki fragments that grow away from it, each starting with an RNA primer. 4: DNA has replaced the primers, and ligase seals the gaps.\" width=\"576\" style=\"max-width:100%;height:auto;\" /></div>\n<div class=\"showprint\" style=\"font-size:0.9em;overflow:hidden;page-break-inside:avoid;\"><img src=\"https://itsdrdan.github.io/textbook/qr/597177copy.svg\" alt=\"QR code for itsdrdan.github.io/textbook/t/597177copy\" width=\"96\" height=\"96\" style=\"float:right;width:96px;height:96px;margin:0 0 6px 12px;\" /><p>This animation runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597177copy</strong>.</p></div>\n</div>\n",
+    "note": "9.3: after the figure of the replication fork, before the Professor Tip"
+   },
+   {
+    "kind": "style",
+    "add": " @media print { img.dd-rx3 { width: 6in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } img.dd-rx4 { width: 4.4in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } }",
+    "note": "print size of the stills"
+   }
+  ],
+  "597191": [
+   {
+    "kind": "box",
+    "a": "What happens at the brush border and afterward is below.</p>\n",
+    "before": false,
+    "add": "<div class=\"box-note\" style=\"border-left:6px solid #1b5fa8;page-break-inside:avoid;\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"4\">See It Happen: Digestion Is Water Scissors</p>\n<p>Every enzyme in this table does the same thing: it cuts a bond with water. Watch maltase cut maltose. The other two buttons show a fat and a protein. One bond is cut and one water is used, every time.</p>\n<p class=\"hideprint\"><iframe src=\"https://itsdrdan.github.io/textbook/anim.html?a=digest\" width=\"100%\" height=\"750\" style=\"border:0;border-radius:12px;background:#fff;\" title=\"Step-by-step animation: Digestion Is Water Scissors\" loading=\"lazy\"></iframe></p>\n<div class=\"hideprint dd-noprint\">\n<p style=\"font-size:0.9em;\">Not loading? <a style=\"text-decoration:underline\" target=\"_blank\" rel=\"noopener\" href=\"https://itsdrdan.github.io/textbook/anim.html?a=digest\">Open this animation in a new tab</a>.</p>\n</div>\n<div class=\"showprint\" style=\"text-align:center;page-break-inside:avoid;\"><img class=\"dd-rx3\" src=\"https://itsdrdan.github.io/textbook/figures/anim-rx/digest.png\" alt=\"Three moments from the animation. 1: water scissors cut maltose next to the linking O. 2: pancreatic lipase has cut the two outer ester bonds of a fat and left the middle one. 3: small scissors cut a protein chain, one peptide bond at a time.\" width=\"576\" style=\"max-width:100%;height:auto;\" /></div>\n<div class=\"showprint\" style=\"font-size:0.9em;overflow:hidden;page-break-inside:avoid;\"><img src=\"https://itsdrdan.github.io/textbook/qr/597191cut.svg\" alt=\"QR code for itsdrdan.github.io/textbook/t/597191cut\" width=\"96\" height=\"96\" style=\"float:right;width:96px;height:96px;margin:0 0 6px 12px;\" /><p>This animation runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597191cut</strong>.</p></div>\n</div>\n",
+    "note": "13.3: after the enzyme table and its summary, before the Professor Tip"
+   },
+   {
+    "kind": "style",
+    "add": " @media print { img.dd-rx3 { width: 6in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } img.dd-rx4 { width: 4.4in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } }",
+    "note": "print size of the stills"
+   }
+  ],
+  "600359": [
+   {
+    "kind": "box",
+    "a": "What happens at the brush border and afterward is below.</p>\n",
+    "before": false,
+    "add": "<div class=\"box-note\" style=\"border-left:6px solid #1b5fa8;page-break-inside:avoid;\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"4\">See It Happen: Digestion Is Water Scissors</p>\n<p>Every enzyme in this table does the same thing: it cuts a bond with water. Watch maltase cut maltose. The other two buttons show a fat and a protein. One bond is cut and one water is used, every time.</p>\n<p class=\"hideprint\"><iframe src=\"https://itsdrdan.github.io/textbook/anim.html?a=digest\" width=\"100%\" height=\"750\" style=\"border:0;border-radius:12px;background:#fff;\" title=\"Step-by-step animation: Digestion Is Water Scissors\" loading=\"lazy\"></iframe></p>\n<div class=\"hideprint dd-noprint\">\n<p style=\"font-size:0.9em;\">Not loading? <a style=\"text-decoration:underline\" target=\"_blank\" rel=\"noopener\" href=\"https://itsdrdan.github.io/textbook/anim.html?a=digest\">Open this animation in a new tab</a>.</p>\n</div>\n<div class=\"showprint\" style=\"text-align:center;page-break-inside:avoid;\"><img class=\"dd-rx3\" src=\"https://itsdrdan.github.io/textbook/figures/anim-rx/digest.png\" alt=\"Three moments from the animation. 1: water scissors cut maltose next to the linking O. 2: pancreatic lipase has cut the two outer ester bonds of a fat and left the middle one. 3: small scissors cut a protein chain, one peptide bond at a time.\" width=\"576\" style=\"max-width:100%;height:auto;\" /></div>\n<div class=\"showprint\" style=\"font-size:0.9em;overflow:hidden;page-break-inside:avoid;\"><img src=\"https://itsdrdan.github.io/textbook/qr/597191cut.svg\" alt=\"QR code for itsdrdan.github.io/textbook/t/597191cut\" width=\"96\" height=\"96\" style=\"float:right;width:96px;height:96px;margin:0 0 6px 12px;\" /><p>This animation runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597191cut</strong>.</p></div>\n</div>\n",
+    "note": "10.3: after the enzyme table and its summary, before the Professor Tip"
+   },
+   {
+    "kind": "style",
+    "add": " @media print { img.dd-rx3 { width: 6in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } img.dd-rx4 { width: 4.4in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } }",
+    "note": "print size of the stills"
+   }
+  ],
+  "597211": [
+   {
+    "kind": "box",
+    "a": "lipoprotein lipase releases fatty acids at the tissues.</figcaption></figure>\n",
+    "before": false,
+    "add": "<div class=\"box-note\" style=\"border-left:6px solid #1b5fa8;page-break-inside:avoid;\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"4\">See It Happen: Lipase Cuts Two</p>\n<p>How many of the three fatty acids does pancreatic lipase cut off? Make your prediction, then watch the water scissors at work on a fat.</p>\n<p class=\"hideprint\"><iframe src=\"https://itsdrdan.github.io/textbook/anim.html?a=digest&amp;v=1\" width=\"100%\" height=\"750\" style=\"border:0;border-radius:12px;background:#fff;\" title=\"Step-by-step animation: Lipase Cuts Two\" loading=\"lazy\"></iframe></p>\n<div class=\"hideprint dd-noprint\">\n<p style=\"font-size:0.9em;\">Not loading? <a style=\"text-decoration:underline\" target=\"_blank\" rel=\"noopener\" href=\"https://itsdrdan.github.io/textbook/anim.html?a=digest&amp;v=1\">Open this animation in a new tab</a>.</p>\n</div>\n<div class=\"showprint\" style=\"text-align:center;page-break-inside:avoid;\"><img class=\"dd-rx3\" src=\"https://itsdrdan.github.io/textbook/figures/anim-rx/digest.png\" alt=\"Three moments from the animation. 1: water scissors cut maltose next to the linking O. 2: pancreatic lipase has cut the two outer ester bonds of a fat and left the middle one. 3: small scissors cut a protein chain, one peptide bond at a time.\" width=\"576\" style=\"max-width:100%;height:auto;\" /></div>\n<div class=\"showprint\" style=\"font-size:0.9em;overflow:hidden;page-break-inside:avoid;\"><img src=\"https://itsdrdan.github.io/textbook/qr/597211cut.svg\" alt=\"QR code for itsdrdan.github.io/textbook/t/597211cut\" width=\"96\" height=\"96\" style=\"float:right;width:96px;height:96px;margin:0 0 6px 12px;\" /><p>This animation runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597211cut</strong>.</p></div>\n</div>\n",
+    "note": "15.1: after the figure of fat digestion, before the Professor Tip"
+   },
+   {
+    "kind": "style",
+    "add": " @media print { img.dd-rx3 { width: 6in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } img.dd-rx4 { width: 4.4in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } }",
+    "note": "print size of the stills"
+   }
+  ],
+  "600377": [
+   {
+    "kind": "box",
+    "a": "lipoprotein lipase releases fatty acids at the tissues.</figcaption></figure>\n",
+    "before": false,
+    "add": "<div class=\"box-note\" style=\"border-left:6px solid #1b5fa8;page-break-inside:avoid;\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"4\">See It Happen: Lipase Cuts Two</p>\n<p>How many of the three fatty acids does pancreatic lipase cut off? Make your prediction, then watch the water scissors at work on a fat.</p>\n<p class=\"hideprint\"><iframe src=\"https://itsdrdan.github.io/textbook/anim.html?a=digest&amp;v=1\" width=\"100%\" height=\"750\" style=\"border:0;border-radius:12px;background:#fff;\" title=\"Step-by-step animation: Lipase Cuts Two\" loading=\"lazy\"></iframe></p>\n<div class=\"hideprint dd-noprint\">\n<p style=\"font-size:0.9em;\">Not loading? <a style=\"text-decoration:underline\" target=\"_blank\" rel=\"noopener\" href=\"https://itsdrdan.github.io/textbook/anim.html?a=digest&amp;v=1\">Open this animation in a new tab</a>.</p>\n</div>\n<div class=\"showprint\" style=\"text-align:center;page-break-inside:avoid;\"><img class=\"dd-rx3\" src=\"https://itsdrdan.github.io/textbook/figures/anim-rx/digest.png\" alt=\"Three moments from the animation. 1: water scissors cut maltose next to the linking O. 2: pancreatic lipase has cut the two outer ester bonds of a fat and left the middle one. 3: small scissors cut a protein chain, one peptide bond at a time.\" width=\"576\" style=\"max-width:100%;height:auto;\" /></div>\n<div class=\"showprint\" style=\"font-size:0.9em;overflow:hidden;page-break-inside:avoid;\"><img src=\"https://itsdrdan.github.io/textbook/qr/597211cut.svg\" alt=\"QR code for itsdrdan.github.io/textbook/t/597211cut\" width=\"96\" height=\"96\" style=\"float:right;width:96px;height:96px;margin:0 0 6px 12px;\" /><p>This animation runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597211cut</strong>.</p></div>\n</div>\n",
+    "note": "12.1: after the figure of fat digestion, before the Professor Tip"
+   },
+   {
+    "kind": "style",
+    "add": " @media print { img.dd-rx3 { width: 6in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } img.dd-rx4 { width: 4.4in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } }",
+    "note": "print size of the stills"
+   }
+  ],
+  "597215": [
+   {
+    "kind": "box",
+    "a": "would catalyze hydrolysis of the peptide bonds.</p>\n",
+    "before": false,
+    "add": "<div class=\"box-note\" style=\"border-left:6px solid #1b5fa8;page-break-inside:avoid;\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"3\">See It Happen: Cut a Protein into Amino Acids</p>\n<p>The protein is already unfolded, thanks to stomach acid. Predict how many waters it takes to free 15 amino acids, then watch every peptide bond get cut.</p>\n<p class=\"hideprint\"><iframe src=\"https://itsdrdan.github.io/textbook/anim.html?a=digest&amp;v=2\" width=\"100%\" height=\"750\" style=\"border:0;border-radius:12px;background:#fff;\" title=\"Step-by-step animation: Cut a Protein into Amino Acids\" loading=\"lazy\"></iframe></p>\n<div class=\"hideprint dd-noprint\">\n<p style=\"font-size:0.9em;\">Not loading? <a style=\"text-decoration:underline\" target=\"_blank\" rel=\"noopener\" href=\"https://itsdrdan.github.io/textbook/anim.html?a=digest&amp;v=2\">Open this animation in a new tab</a>.</p>\n</div>\n<div class=\"showprint\" style=\"text-align:center;page-break-inside:avoid;\"><img class=\"dd-rx3\" src=\"https://itsdrdan.github.io/textbook/figures/anim-rx/digest.png\" alt=\"Three moments from the animation. 1: water scissors cut maltose next to the linking O. 2: pancreatic lipase has cut the two outer ester bonds of a fat and left the middle one. 3: small scissors cut a protein chain, one peptide bond at a time.\" width=\"576\" style=\"max-width:100%;height:auto;\" /></div>\n<div class=\"showprint\" style=\"font-size:0.9em;overflow:hidden;page-break-inside:avoid;\"><img src=\"https://itsdrdan.github.io/textbook/qr/597215cut.svg\" alt=\"QR code for itsdrdan.github.io/textbook/t/597215cut\" width=\"96\" height=\"96\" style=\"float:right;width:96px;height:96px;margin:0 0 6px 12px;\" /><p>This animation runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597215cut</strong>.</p></div>\n</div>\n",
+    "note": "15.7: at the end of the adapted text, after the figure of the peptidases"
+   },
+   {
+    "kind": "style",
+    "add": " @media print { img.dd-rx3 { width: 6in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } img.dd-rx4 { width: 4.4in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } }",
+    "note": "print size of the stills"
+   }
+  ],
+  "600383": [
+   {
+    "kind": "box",
+    "a": "would catalyze hydrolysis of the peptide bonds.</p>\n",
+    "before": false,
+    "add": "<div class=\"box-note\" style=\"border-left:6px solid #1b5fa8;page-break-inside:avoid;\">\n<p class=\"boxtitle\" role=\"heading\" aria-level=\"3\">See It Happen: Cut a Protein into Amino Acids</p>\n<p>The protein is already unfolded, thanks to stomach acid. Predict how many waters it takes to free 15 amino acids, then watch every peptide bond get cut.</p>\n<p class=\"hideprint\"><iframe src=\"https://itsdrdan.github.io/textbook/anim.html?a=digest&amp;v=2\" width=\"100%\" height=\"750\" style=\"border:0;border-radius:12px;background:#fff;\" title=\"Step-by-step animation: Cut a Protein into Amino Acids\" loading=\"lazy\"></iframe></p>\n<div class=\"hideprint dd-noprint\">\n<p style=\"font-size:0.9em;\">Not loading? <a style=\"text-decoration:underline\" target=\"_blank\" rel=\"noopener\" href=\"https://itsdrdan.github.io/textbook/anim.html?a=digest&amp;v=2\">Open this animation in a new tab</a>.</p>\n</div>\n<div class=\"showprint\" style=\"text-align:center;page-break-inside:avoid;\"><img class=\"dd-rx3\" src=\"https://itsdrdan.github.io/textbook/figures/anim-rx/digest.png\" alt=\"Three moments from the animation. 1: water scissors cut maltose next to the linking O. 2: pancreatic lipase has cut the two outer ester bonds of a fat and left the middle one. 3: small scissors cut a protein chain, one peptide bond at a time.\" width=\"576\" style=\"max-width:100%;height:auto;\" /></div>\n<div class=\"showprint\" style=\"font-size:0.9em;overflow:hidden;page-break-inside:avoid;\"><img src=\"https://itsdrdan.github.io/textbook/qr/597215cut.svg\" alt=\"QR code for itsdrdan.github.io/textbook/t/597215cut\" width=\"96\" height=\"96\" style=\"float:right;width:96px;height:96px;margin:0 0 6px 12px;\" /><p>This animation runs online. Scan the QR code or go to <strong>itsdrdan.github.io/textbook/t/597215cut</strong>.</p></div>\n</div>\n",
+    "note": "12.7: at the end of the adapted text, after the figure of the peptidases"
+   },
+   {
+    "kind": "style",
+    "add": " @media print { img.dd-rx3 { width: 6in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } img.dd-rx4 { width: 4.4in !important; height: auto !important; max-width: 100% !important; max-height: 8in !important; } }",
+    "note": "print size of the stills"
+   }
+  ],
+  "488226": [
+   {
+    "kind": "rep",
+    "a": "Version 1.5, December 2026",
+    "b": "Version 1.6, December 2026",
+    "note": "title page"
+   }
+  ],
+  "597270": [
+   {
+    "kind": "rep",
+    "a": "<strong>Version 1.5, December 2026</strong> (last updated December 26, 2026).",
+    "b": "<strong>Version 1.6, December 2026</strong> (last updated December 30, 2026).",
+    "note": "version line"
+   },
+   {
+    "kind": "rep",
+    "a": "This is version 1.5. It has been reviewed",
+    "b": "This is version 1.6. It has been reviewed",
+    "note": "review paragraph"
+   },
+   {
+    "kind": "rep",
+    "a": "code the Try It boxes, the study games and the virtual lab simulations,",
+    "b": "code the Try It boxes, the step-by-step animations, the study games and the virtual lab simulations,",
+    "note": "what AI tools helped with"
+   },
+   {
+    "kind": "rep",
+    "a": "The Try It boxes use ordinary buttons and text fields and work from the keyboard.",
+    "b": "The Try It boxes use ordinary buttons and text fields and work from the keyboard; the step-by-step animations use ordinary buttons, describe each step in words, and skip the movement if your device is set to reduce motion.",
+    "note": "accessibility"
+   },
+   {
+    "kind": "rep",
+    "a": "<ul>\n<li><strong>Update (December 26, 2026).</strong> New <a",
+    "b": "<ul>\n<li><strong>1.6 (December 30, 2026).</strong> <em>Animations:</em> 31 step-by-step &ldquo;See It Happen&rdquo; animations on 27 pages show reactions and pathways as they happen, from the &ldquo;water scissors&rdquo; of hydrolysis to DNA replication. Each one asks you to predict before you watch, and the PDF has still pictures and a QR code. <em>Authors:</em> Alexandra Aloia is now the second author. <em>Corrections:</em> an equation in 13.1 that showed an error message was fixed, and wide equations in 1.7, 13.1 and 14.3 now scroll on a phone. <em>Audio:</em> the recordings of the pages with new animations were updated. Section numbers did not change.</li>\n<li><strong>Update (December 26, 2026).</strong> New <a",
+    "note": "what's new"
+   }
+  ],
+  "600391": [
+   {
+    "kind": "rep",
+    "a": "Built from version 1.5 of the regular book (December 2026). By",
+    "b": "Built from version 1.6 of the regular book (December 2026). By",
+    "note": "version line"
+   },
+   {
+    "kind": "rep",
+    "a": "code the Try It boxes, the study games and the virtual lab simulations,",
+    "b": "code the Try It boxes, the step-by-step animations, the study games and the virtual lab simulations,",
+    "note": "what AI tools helped with"
+   },
+   {
+    "kind": "rep",
+    "a": "The Try It boxes use ordinary buttons and text fields and work from the keyboard.",
+    "b": "The Try It boxes use ordinary buttons and text fields and work from the keyboard; the step-by-step animations use ordinary buttons, describe each step in words, and skip the movement if your device is set to reduce motion.",
+    "note": "accessibility"
+   },
+   {
+    "kind": "rep",
+    "a": "This edition has no recordings of the text yet; the read-aloud tool in your browser works on every page.",
+    "b": "Most section pages also have a &ldquo;Listen to this section&rdquo; recording, and the read-aloud tool in your browser works on every page.",
+    "note": "out of date: this edition has recordings now"
+   },
+   {
+    "kind": "rep",
+    "a": "<li><strong>Draft (December 2026).</strong> First complete draft",
+    "b": "<li><strong>Draft, updated December 30, 2026.</strong> <em>Animations:</em> 31 step-by-step &ldquo;See It Happen&rdquo; animations on 27 pages show reactions and pathways as they happen, from the &ldquo;water scissors&rdquo; of hydrolysis to DNA replication. Each one asks you to predict before you watch, and the PDF has still pictures and a QR code. <em>Authors:</em> Alexandra Aloia is now the second author. <em>Corrections:</em> an equation in 10.1 that showed an error message was fixed. This draft now matches version 1.6 of the regular book.</li>\n<li><strong>Draft (December 2026).</strong> First complete draft",
+    "note": "what's new"
+   }
+  ]
+ }
+}

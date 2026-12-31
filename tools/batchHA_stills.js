@@ -24,13 +24,20 @@ const P = { // [variant, step, f, caption]; cols; crop [x, y, w, h] of the 480-w
   protein: [2, [0, 4, 480, 350], [[0, 4, 0.5, '1. RNA polymerase copies the template'], [0, 6, 0.5, '2. The mRNA leaves the nucleus'], [1, 3, 1, '3. A tRNA adds the next amino acid'], [2, 3, 1, '4. One letter changes the protein']]],
   glycolysis: [2, [0, 0, 480, 366], [[1, 1, 1, '1. Spend: ATP adds a phosphate'], [1, 5, 1, '2. Cut: two three-carbon pieces'], [2, 1, 1, '3. Oxidize: NADH is made'], [2, 6, 1, '4. Earn: ADP becomes ATP']]],
   cac: [2, [0, 0, 480, 368], [[1, 1, 1, '1. Two carbons join: open the doors'], [1, 6, 1, '2. Oxidize the alcohol'], [2, 2, 1, '3. Lose H: close the doors'], [2, 4, 1, '4. Add water: open the doors']]],
-  etc: [2, [0, 4, 480, 354], [[0, 2, 1, '1. NADH drops off two electrons'], [0, 4, 1, '2. Oxygen takes them: water'], [0, 6, 0.6, '3. H⁺ spins ATP synthase'], [2, 2, 1, '4. Cyanide: electrons stop, no ATP']]] };
+  etc: [2, [0, 4, 480, 354], [[0, 2, 1, '1. NADH drops off two electrons'], [0, 4, 1, '2. Oxygen takes them: water'], [0, 6, 0.6, '3. H⁺ spins ATP synthase'], [2, 2, 1, '4. Cyanide: electrons stop, no ATP']]],
+  // pictures of one version: the last item names the scene (the key is the file name)
+  'join-amide': [3, [10, 5, 460, 338], [[1, 0, 1, '1. An acid meets an amine'], [1, 2, 1, '2. OH and H leave as water'], [1, 4, 1, '3. A new amide link']], 'condensation'],
+  'cut-amide': [3, [10, 5, 460, 330], [[1, 1, 1, '1. The water scissors line up'], [1, 2, 1, '2. Snip! Two open ends'], [1, 4, 1, '3. OH and H cap the ends']], 'hydrolysis'],
+  'join-sugars': [3, [10, 5, 460, 338], [[2, 0, 1, '1. Two glucose molecules'], [2, 2, 1, '2. OH and H leave as water'], [2, 4, 1, '3. Maltose']], 'condensation'],
+  'cut-sugar': [3, [10, 5, 460, 330], [[2, 1, 1, '1. The water scissors line up'], [2, 2, 1, '2. Snip! Two open ends'], [2, 4, 1, '3. Two glucose molecules']], 'hydrolysis'],
+  digest: [3, [0, 0, 480, 366], [[0, 2, 1, '1. Carbohydrate: cut at the linking O'], [1, 2, 1, '2. Fat: cut the two outer esters'], [2, 2, 0.45, '3. Protein: cut the peptide bonds']]],
+  replication: [2, [0, 0, 480, 356], [[0, 1, 1, '1. Helicase unzips the DNA'], [0, 4, 1, '2. Two copies: one old, one new'], [1, 3, 1, '3. The fork: leading and lagging'], [1, 4, 1, '4. Ligase seals the gaps']]] };
 const ed = process.argv.includes('ed=pr'), only = process.argv.slice(3).filter(a => a !== 'ed=pr'); // ed=pr: section numbers of the Properties and Reactions Edition, saved as <scene>-pr.png
 (async () => {
   const b = await chromium.launch(), out = {};
   await Promise.all(Object.keys(P).filter(a => !only.length || only.includes(a)).map(async a => {
-    const p = await b.newPage({ viewport: { width: 760, height: 900 }, deviceScaleFactor: 3 }), [cols, crop, S] = P[a];
-    await p.goto(base + 'anim.html?a=' + a + (ed ? '&ed=pr' : ''));
+    const p = await b.newPage({ viewport: { width: 760, height: 900 }, deviceScaleFactor: 3 }), [cols, crop, S, scene] = P[a];
+    await p.goto(base + 'anim.html?a=' + (scene || a) + (ed ? '&ed=pr' : ''));
     const url = await p.evaluate(async ([cols, [x, y, w, h], S]) => {
       const k = 2.5, cap = 34, gap = 10, rows = Math.ceil(S.length / cols), W = cols * w + (cols - 1) * gap, H = rows * (h + cap) + (rows - 1) * gap, o = document.createElement('canvas'), c = o.getContext('2d'), src = document.getElementById('c');
       o.width = W * k; o.height = H * k; c.scale(k, k); c.fillStyle = '#fff'; c.fillRect(0, 0, W, H);
