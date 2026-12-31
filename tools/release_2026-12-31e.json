@@ -1,0 +1,166 @@
+{
+ "release": "2026-12-31e",
+ "what": "Third corrections from the independent audit (author approved): counting carbons (2.3, 2.5), general formulas (3.1), Tollens' and simple ketones (5.6, Glossary), potassium benzoate as ions (6.8), blood buffer shifts (6.10), deoxyribose and L sugars (8.1, 8.4), lyase wording (11.1, 11.8), one cross-reference (11.6), reduction by NADPH/NADH and the beta-oxidation comparison (15.6, 15.12, 15.13), gluconeogenesis arrow in Figure 15.10.2. Alt text for 71 images on 25 pages. Read-aloud 2.3, 2.5, 3.1, 8.1, 8.4.",
+ "edits": "tools/batchGY_2026-12-31.json",
+ "figures": "figures/batchGY/ (new names; the old files stay for the Properties and Reactions Edition)",
+ "checked": "39 pages read back and compared with the drafts; signed-out pages show the new wording, figures and no empty or file-name alt text; figures and audio served from GitHub Pages match",
+ "pages": {
+  "488232": {
+   "revision_before": 28,
+   "revision_after": 29
+  },
+  "597067": {
+   "revision_before": 47,
+   "revision_after": 48
+  },
+  "597069": {
+   "revision_before": 55,
+   "revision_after": 56
+  },
+  "597078": {
+   "revision_before": 44,
+   "revision_after": 45
+  },
+  "597105": {
+   "revision_before": 84,
+   "revision_after": 85
+  },
+  "597107": {
+   "revision_before": 60,
+   "revision_after": 61
+  },
+  "597116": {
+   "revision_before": 64,
+   "revision_after": 65
+  },
+  "597118": {
+   "revision_before": 57,
+   "revision_after": 58
+  },
+  "597134": {
+   "revision_before": 30,
+   "revision_after": 31
+  },
+  "597137": {
+   "revision_before": 67,
+   "revision_after": 68
+  },
+  "597166": {
+   "revision_before": 55,
+   "revision_after": 56
+  },
+  "597171": {
+   "revision_before": 50,
+   "revision_after": 51
+  },
+  "597173": {
+   "revision_before": 61,
+   "revision_after": 62
+  },
+  "597178": {
+   "revision_before": 54,
+   "revision_after": 55
+  },
+  "597188": {
+   "revision_before": 80,
+   "revision_after": 81
+  },
+  "597193": {
+   "revision_before": 77,
+   "revision_after": 78
+  },
+  "597194": {
+   "revision_before": 51,
+   "revision_after": 52
+  },
+  "597197": {
+   "revision_before": 61,
+   "revision_after": 62
+  },
+  "597203": {
+   "revision_before": 94,
+   "revision_after": 95
+  },
+  "597210": {
+   "revision_before": 62,
+   "revision_after": 63
+  },
+  "597214": {
+   "revision_before": 49,
+   "revision_after": 50
+  },
+  "597217": {
+   "revision_before": 46,
+   "revision_after": 47
+  },
+  "597218": {
+   "revision_before": 58,
+   "revision_after": 59
+  },
+  "597219": {
+   "revision_before": 45,
+   "revision_after": 46
+  },
+  "597231": {
+   "revision_before": 21,
+   "revision_after": 22
+  },
+  "597232": {
+   "revision_before": 24,
+   "revision_after": 25
+  },
+  "597233": {
+   "revision_before": 20,
+   "revision_after": 21
+  },
+  "597234": {
+   "revision_before": 22,
+   "revision_after": 23
+  },
+  "597235": {
+   "revision_before": 21,
+   "revision_after": 22
+  },
+  "597236": {
+   "revision_before": 21,
+   "revision_after": 22
+  },
+  "597237": {
+   "revision_before": 22,
+   "revision_after": 23
+  },
+  "597238": {
+   "revision_before": 21,
+   "revision_after": 22
+  },
+  "597239": {
+   "revision_before": 23,
+   "revision_after": 24
+  },
+  "597240": {
+   "revision_before": 23,
+   "revision_after": 24
+  },
+  "597241": {
+   "revision_before": 21,
+   "revision_after": 22
+  },
+  "597242": {
+   "revision_before": 23,
+   "revision_after": 24
+  },
+  "597243": {
+   "revision_before": 26,
+   "revision_after": 27
+  },
+  "597244": {
+   "revision_before": 26,
+   "revision_after": 27
+  },
+  "597245": {
+   "revision_before": 27,
+   "revision_after": 28
+  }
+ },
+ "not changed": "Properties and Reactions Edition"
+}

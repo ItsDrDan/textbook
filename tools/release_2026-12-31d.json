@@ -87,7 +87,7 @@
  },
  "not changed": "All other Properties and Reactions Edition pages.",
  "Properties and Reactions Edition": {
-  "what": "cysteine nonpolar, same wording as 597154, 597164 and 597165; the cross-reference goes to its Section 2.14 (600241); its 8.1 recording matches (textbook-alex-audio 6fa4e63)",
+  "what": "cysteine nonpolar, same wording as 597154, 597164 and 597165; the cross-reference goes to its Section 2.14 (600241); its 8.1 recording matches (textbook-alex-audio 6fa4e63); Problem 12.53 (600389) says emergency care right away, as 15.53 does in the main book",
   "pages": {
    "600325": {
     "revision_before": 4,
@@ -98,6 +98,10 @@
     "revision_after": 5
    },
    "600343": {
+    "revision_before": 4,
+    "revision_after": 5
+   },
+   "600389": {
     "revision_before": 4,
     "revision_after": 5
    }
