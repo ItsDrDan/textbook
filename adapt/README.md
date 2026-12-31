@@ -184,3 +184,11 @@ When the answer choices are drawn structures, the A–D grid is shuffled for eac
 - The picture address holds a 7-day expiry, but ADAPT writes a fresh one each time a question is opened. A picture from November 4 still loads.
 - **Exports:** `CHEM3B_ChNN_dec26_QTI.zip` (12 chapters) and 61 new rows in the CSV, built by `tools/adapt_dec26.py`. Same choice order as the live course.
 - The "Graded Homework in ADAPT" box on 12 chapter pages gives the bank size, so it changes with every addition (saved on LibreTexts 2026-12-26, edits in `tools/release_2026-12-26c.json`; the v1.5 PDFs still show the old sizes).
+
+## Update of 2026-12-30: links to the reaction animations
+
+- 44 live questions got one line at the end of the correct-answer explanation: "See it happen: … (animation, opens in a new tab)", linking to `https://itsdrdan.github.io/textbook/anim.html?a=<scene>`. Students see it only after a right answer. Reason recorded: "Added a link to the matching reaction animation in the explanation (2026-12-30)."
+- doors: 0021, 0346, 0916 · friends: 0024 · hunt: 0044 · hemiacetal: 0368 · snake: 0101 · haworth: 0091 · oxidation: 0045, 0047, 2343 · condensation: 0253 · hydrolysis: 0074, 0381, 0387 · soap: 0106, 0430 · disulfide: 2273 · transamination: 0155 · betaox: 0486 · amine: 0084, 2348 · benzene: 0034, 0414, 2329 · denature: 0125 · enzyme: 0135, 0983 · aaph: 0116, 0438 · protein: 0146, 0202, 0289, 0201 · glycolysis: 0153, 1004, 2010 · cac: 0294, 0295, 0296 · etc: 0156, 0171, 0172, 0173.
+- Read back: question, choices, key, wrong-answer hint, Show Hint, license and public flag unchanged on all 44.
+- **The bank does not hold these links.** Any later sync that writes the explanation (`w`) from the bank must add the line back.
+- `CHEM3B_ADAPT_question_list.csv` is not the full list of live questions (725 rows). Use GET `/api/assignments/{223782..223796}/questions/summary` for what is live.
