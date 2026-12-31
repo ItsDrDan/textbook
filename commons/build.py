@@ -44,13 +44,13 @@ start_body = f'''<h2>Welcome to CHEM 3B</h2>
 <p>Some content in this work is reproduced or adapted from other sources and is subject to separate licensing terms. Such content is identified individually, with its applicable license and attribution information provided where it appears.</p>
 <p>The textbook adapts <em>The Basics of General, Organic, and Biological Chemistry</em> by David W. Ball, John W. Hill and Rhonda J. Scott (CC BY-NC-SA), <em>Introduction to Organic and Biochemistry</em> by Muhammad Arif Malik (public domain) and <em>Fundamentals of General, Organic, and Biological Chemistry</em> (LibreTexts, CC BY-NC-SA). Pages adapted from the CC BY-NC-SA sources are marked CC BY-NC-SA 4.0 on the page. A section-by-section list is on the {link(ATTRIB, "Source Attributions by Section")} page.</p>
 <p>The study games linked from this course are &copy; ItsDrDan, all rights reserved. They are free for students to play, but they are not part of the openly licensed material and may not be copied or redistributed without permission.</p>
-<p><strong>Suggested attribution:</strong> &ldquo;{esc(TITLE)}&rdquo; by Dr. Dan (Daniel Kwasniewski), Fresno City College, licensed CC BY 4.0 except where otherwise indicated.</p>
+<p><strong>Suggested attribution:</strong> &ldquo;{esc(TITLE)}&rdquo; by Daniel Kwasniewski and Alexandra Aloia, Fresno City College, licensed CC BY 4.0 except where otherwise indicated.</p>
 <h3>Funding</h3>
 <p>Development of this course and textbook was supported by the Fresno City College OER Award Program, funded by the State of California.</p>
 <h3>Accessibility</h3>
 <p>Every figure in the textbook has a text description, headings are in order for screen readers, and embedded videos have captions (use the CC button). If anything is hard to use, please contact the author so it can be fixed.</p>
 <h3>Contact</h3>
-<p>Dr. Dan (Daniel Kwasniewski), Department of Chemistry, Fresno City College.</p>'''
+<p>Daniel Kwasniewski (Dr. Dan) and Alexandra Aloia, Department of Chemistry, Fresno City College.</p>'''
 
 guide_body = f'''<h2>Instructor Guide</h2>
 <p>This page is for instructors who want to adopt or adapt the course. Students can skip it.</p>

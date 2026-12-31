@@ -25,12 +25,12 @@ const P = { // [variant, step, f, caption]; cols; crop [x, y, w, h] of the 480-w
   glycolysis: [2, [0, 0, 480, 366], [[1, 1, 1, '1. Spend: ATP adds a phosphate'], [1, 5, 1, '2. Cut: two three-carbon pieces'], [2, 1, 1, '3. Oxidize: NADH is made'], [2, 6, 1, '4. Earn: ADP becomes ATP']]],
   cac: [2, [0, 0, 480, 368], [[1, 1, 1, '1. Two carbons join: open the doors'], [1, 6, 1, '2. Oxidize the alcohol'], [2, 2, 1, '3. Lose H: close the doors'], [2, 4, 1, '4. Add water: open the doors']]],
   etc: [2, [0, 4, 480, 354], [[0, 2, 1, '1. NADH drops off two electrons'], [0, 4, 1, '2. Oxygen takes them: water'], [0, 6, 0.6, '3. H⁺ spins ATP synthase'], [2, 2, 1, '4. Cyanide: electrons stop, no ATP']]] };
-const only = process.argv.slice(3);
+const ed = process.argv.includes('ed=pr'), only = process.argv.slice(3).filter(a => a !== 'ed=pr'); // ed=pr: section numbers of the Properties and Reactions Edition, saved as <scene>-pr.png
 (async () => {
   const b = await chromium.launch(), out = {};
   await Promise.all(Object.keys(P).filter(a => !only.length || only.includes(a)).map(async a => {
     const p = await b.newPage({ viewport: { width: 760, height: 900 }, deviceScaleFactor: 3 }), [cols, crop, S] = P[a];
-    await p.goto(base + 'anim.html?a=' + a);
+    await p.goto(base + 'anim.html?a=' + a + (ed ? '&ed=pr' : ''));
     const url = await p.evaluate(async ([cols, [x, y, w, h], S]) => {
       const k = 2.5, cap = 34, gap = 10, rows = Math.ceil(S.length / cols), W = cols * w + (cols - 1) * gap, H = rows * (h + cap) + (rows - 1) * gap, o = document.createElement('canvas'), c = o.getContext('2d'), src = document.getElementById('c');
       o.width = W * k; o.height = H * k; c.scale(k, k); c.fillStyle = '#fff'; c.fillRect(0, 0, W, H);
@@ -38,7 +38,7 @@ const only = process.argv.slice(3);
         c.drawImage(src, x * q, y * q, w * q, h * q, X, Y + cap, w, h); c.strokeStyle = '#a9b3bc'; c.lineWidth = 1.2; c.strokeRect(X + 0.6, Y + 0.6, w - 1.2, h + cap - 1.2); c.fillStyle = '#1d2b36'; c.font = '700 20px Inter,Helvetica,Arial,sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(t, X + w / 2, Y + cap / 2 + 3); });
       return o.toDataURL('image/png');
     }, [cols, crop, S]);
-    fs.writeFileSync('figures/anim-rx/' + a + '.png', Buffer.from(url.split(',')[1], 'base64')); await p.close();
+    fs.writeFileSync('figures/anim-rx/' + a + (ed ? '-pr' : '') + '.png', Buffer.from(url.split(',')[1], 'base64')); await p.close();
   }));
   await b.close();
 })();

@@ -4,7 +4,11 @@
 (function () {
 'use strict';
 var R = window.ddRx, B = window.ddBio, T = window.ddRx3, TAU = R.TAU, INK = R.INK, BLUE = R.BLUE, ease = R.ease, seg = R.seg, lerp = R.lerp, text = R.text, line = R.line, alpha = R.alpha, cabinet = R.cabinet, flash = R.flash, next = B.next, play = B.play, ball = T.ball, chip = T.chip, GREEN = T.GREEN, GOLD = T.GOLD, H = 366;
-function tag(c, s, sec) { c.font = '700 17px Inter,Helvetica,Arial,sans-serif'; var t = sec ? s + ' (' + sec + ')' : s, w = c.measureText(t).width + 22; B.pill(c, 146 - w / 2, 6, w, 28); c.fillStyle = '#5b3a8c'; c.fill(); text(c, t, 146, 21, 17, { color: '#fff', halo: 0 }); }
+// ?ed=pr shows the section numbers of the Properties and Reactions Edition; without it the numbers are the regular book's
+var PR = { '3.4': '5.1', '4.5': '5.3', '5.3': '5.4', '5.4': '4.5', '6.8': '5.6', '6.9': '5.7', '13.5': '10.5', '14.3': '11.3', '15.4': '12.4' }, pr = /[?&]ed=pr\b/.test('?' + String(window.ddQuery || location.search).replace(/^\?/, ''));
+window.ddSec = function (n) { return pr && PR[n] || n; };
+window.ddSecText = function (t) { return t && t.replace(/(\(|Section )(\d+\.\d+)(?!\d)/g, function (m, a, n) { return a + window.ddSec(n); }); };
+function tag(c, s, sec) { sec = sec && window.ddSec(sec); c.font = '700 17px Inter,Helvetica,Arial,sans-serif'; var t = sec ? s + ' (' + sec + ')' : s, w = c.measureText(t).width + 22; B.pill(c, 146 - w / 2, 6, w, 28); c.fillStyle = '#5b3a8c'; c.fill(); text(c, t, 146, 21, 17, { color: '#fff', halo: 0 }); }
 function name(c, s, y) { c.font = '700 18px Inter,Helvetica,Arial,sans-serif'; text(c, s, Math.min(192, 292 - c.measureText(s).width / 2), y || 338, 18, { color: BLUE }); }
 function wood(c, o) { cabinet(c, 10, 294, o); }
 function side(c, title) { c.beginPath(); c.moveTo(314, 8); c.arcTo(472, 8, 472, 358, 12); c.arcTo(472, 358, 302, 358, 12); c.arcTo(302, 358, 302, 8, 12); c.arcTo(302, 8, 472, 8, 12); c.closePath(); c.fillStyle = 'rgba(255,255,255,.86)'; c.fill(); c.lineWidth = 2; c.strokeStyle = '#b9c5ce'; c.stroke(); text(c, 'Simple view', 387, 27, 17, { halo: 0, color: '#46535f' }); text(c, title, 387, 341, 17, { halo: 0, color: '#46535f' }); }

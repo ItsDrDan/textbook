@@ -238,6 +238,7 @@ var q = new URLSearchParams(window.ddQuery || location.search), S = A[q.get('a')
 var still = q.has('still'), u = still ? (parseFloat(q.get('still')) || S.still) : S.still, last = 0, raf = 0, playing = false;
 document.title = S.title; var h1 = document.querySelector('h1'); if (h1) h1.textContent = S.title; cv.setAttribute('aria-label', S.alt);
 if (still) document.body.className = 'still';
+if (S.variants && window.ddSecText) { S.note = ddSecText(S.note); S.variants.forEach(function (o) { o.steps.forEach(function (p) { p.cap = ddSecText(p.cap); if (p.ask) { p.ask.right = ddSecText(p.ask.right); p.ask.wrong = ddSecText(p.ask.wrong); } }); }); }
 if (S.variants) { stepped(); return; }
 function paint() { var k = cv.width / S.w; ctx.setTransform(k, 0, 0, k, 0, 0); S.draw(ctx, u); }
 function size() {
