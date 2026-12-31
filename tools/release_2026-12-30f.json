@@ -1,0 +1,175 @@
+{
+ "release": "2026-12-30f",
+ "what": "Phone fixes in both editions: swipe hints on every wide figure and equation, stacked bonds centered (25 equations per edition), 13.1 / 10.1 box headings, sliding rule restored on 600280",
+ "edits": "tools/batchHF_edit.js with tools/batchHF_2026-12-30.json",
+ "pages": {
+  "597060": {
+   "revision_after": 65
+  },
+  "597094": {
+   "revision_after": 73
+  },
+  "597099": {
+   "revision_after": 49
+  },
+  "597104": {
+   "revision_after": 62
+  },
+  "597105": {
+   "revision_after": 83
+  },
+  "597107": {
+   "revision_after": 60
+  },
+  "597116": {
+   "revision_after": 63
+  },
+  "597118": {
+   "revision_after": 57
+  },
+  "597119": {
+   "revision_after": 63
+  },
+  "597132": {
+   "revision_after": 66
+  },
+  "597137": {
+   "revision_after": 66
+  },
+  "597144": {
+   "revision_after": 60
+  },
+  "597157": {
+   "revision_after": 49
+  },
+  "597161": {
+   "revision_after": 44
+  },
+  "597175": {
+   "revision_after": 44
+  },
+  "597177": {
+   "revision_after": 56
+  },
+  "597178": {
+   "revision_after": 54
+  },
+  "597188": {
+   "revision_after": 80
+  },
+  "597192": {
+   "revision_after": 68
+  },
+  "597193": {
+   "revision_after": 77
+  },
+  "597194": {
+   "revision_after": 51
+  },
+  "597195": {
+   "revision_after": 56
+  },
+  "597197": {
+   "revision_after": 61
+  },
+  "597202": {
+   "revision_after": 88
+  },
+  "597203": {
+   "revision_after": 93
+  },
+  "597204": {
+   "revision_after": 50
+  },
+  "597209": {
+   "revision_after": 88
+  },
+  "597212": {
+   "revision_after": 46
+  },
+  "597216": {
+   "revision_after": 62
+  },
+  "600219": {
+   "revision_after": 4
+  },
+  "600267": {
+   "revision_after": 5
+  },
+  "600273": {
+   "revision_after": 6
+  },
+  "600276": {
+   "revision_after": 7
+  },
+  "600280": {
+   "revision_after": 6
+  },
+  "600287": {
+   "revision_after": 6
+  },
+  "600289": {
+   "revision_after": 6
+  },
+  "600296": {
+   "revision_after": 6
+  },
+  "600311": {
+   "revision_after": 6
+  },
+  "600316": {
+   "revision_after": 5
+  },
+  "600328": {
+   "revision_after": 5
+  },
+  "600332": {
+   "revision_after": 5
+  },
+  "600345": {
+   "revision_after": 5
+  },
+  "600347": {
+   "revision_after": 6
+  },
+  "600348": {
+   "revision_after": 6
+  },
+  "600357": {
+   "revision_after": 6
+  },
+  "600360": {
+   "revision_after": 5
+  },
+  "600361": {
+   "revision_after": 6
+  },
+  "600362": {
+   "revision_after": 5
+  },
+  "600364": {
+   "revision_after": 5
+  },
+  "600366": {
+   "revision_after": 5
+  },
+  "600371": {
+   "revision_after": 6
+  },
+  "600372": {
+   "revision_after": 6
+  },
+  "600373": {
+   "revision_after": 5
+  },
+  "600378": {
+   "revision_after": 5
+  },
+  "600380": {
+   "revision_after": 6
+  },
+  "600385": {
+   "revision_after": 5
+  }
+ }
+}
