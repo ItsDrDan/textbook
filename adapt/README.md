@@ -198,3 +198,11 @@ When the answer choices are drawn structures, the A–D grid is shuffled for eac
 - Read back: text matches the bank, public, CC BY 4.0, 68 questions in the assignment, nothing waiting on a revision. The first save got a 502 error from the server and changed nothing; the second went through.
 - fb-3B-2311 changed in the bank only (a reason for one wrong choice). ADAPT does not hold per-choice reasons, so its copy (356042) needed no edit.
 - The CSV row and the Chapter 15 QTI zip match.
+
+## Update of 2026-12-31: 9 questions match the second corrections
+
+- 9 live questions updated in place (reason "Brought in line with the textbook question bank (2026-12-31)."): fb-3B-2300 (356031; cysteine is nonpolar, so the correct choice changed), 0652 (354850), 0935 (354996), 0936 (355051), and the hints of 0745 to 0749 (355026 to 355030).
+- Not changed: 14 other bank questions of that release changed only in per-choice notes, which ADAPT does not store. fb-3B-0313 is not in ADAPT.
+- fb-3B-2300 was saved first and checked. Read back: all 9 match the bank, pictures, license and author unchanged. Course total still 1,170, no duplicate titles, nothing waiting on a revision.
+- **Recording the save body:** block only `/api/questions` and `/api/questions/{id}`. If `/api/current-question-editor/{id}` is blocked too, the editor opens blank and Save tries to create a new question. Check that `isEdit` is true and the form id is right before calling `initSaveQuestion()`.
+- **Exports:** four QTI zips (Ch 5 more, Ch 8 more, and both Ch 10 files) and the CSV updated to match.
