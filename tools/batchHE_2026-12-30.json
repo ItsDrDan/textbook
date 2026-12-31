@@ -231,6 +231,12 @@
    },
    {
     "kind": "rep",
+    "a": "Daniel Kwasniewski remixed and wrote the book.",
+    "b": "Daniel Kwasniewski, Ph.D., Instructor of Chemistry, remixed and wrote the book.",
+    "note": "degree and title, About page only (instructor, 2026-12-30)"
+   },
+   {
+    "kind": "rep",
     "a": "This is version 1.5. It has been reviewed",
     "b": "This is version 1.6. It has been reviewed",
     "note": "review paragraph"
@@ -260,6 +266,12 @@
     "a": "Built from version 1.5 of the regular book (December 2026). By",
     "b": "Built from version 1.6 of the regular book (December 2026). By",
     "note": "version line"
+   },
+   {
+    "kind": "rep",
+    "a": "Daniel Kwasniewski remixed and wrote the book.",
+    "b": "Daniel Kwasniewski, Ph.D., Instructor of Chemistry, remixed and wrote the book.",
+    "note": "degree and title, About page only (instructor, 2026-12-30)"
    },
    {
     "kind": "rep",

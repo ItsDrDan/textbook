@@ -1,4 +1,4 @@
-"""Batch HE (2026-12-30, DRAFT for version 1.6): eight "See It Happen" boxes on seven pages of each edition, and the version 1.6 wording.
+"""Batch HE (2026-12-30, version 1.6): eight "See It Happen" boxes on seven pages of each edition, and the version 1.6 wording.
 7.6 and 7.7 amides, 8.6 disaccharides (two boxes), 12.3 DNA replication (new), 13.3, 15.1 and 15.7 digestion.
 Same box, short addresses and QR codes as batch HA. Both editions share the short addresses, because the scenes name no section numbers.
 Stills: node tools/batchHA_stills.js <base url> join-amide cut-amide join-sugars cut-sugar digest replication, then tools/shrink_stills.py
@@ -44,11 +44,13 @@ WHATS = ('<em>Animations:</em> 31 step-by-step &ldquo;See It Happen&rdquo; anima
 TEXT = {  # (page, her file): [(old, new, note)]
  '488226': [('Version 1.5, December 2026', 'Version 1.6, December 2026', 'title page')],
  '597270': [('<strong>Version 1.5, December 2026</strong> (last updated December 26, 2026).', f'<strong>Version 1.6, December 2026</strong> (last updated {DATE}).', 'version line'),
+  ('Daniel Kwasniewski remixed and wrote the book.', 'Daniel Kwasniewski, Ph.D., Instructor of Chemistry, remixed and wrote the book.', 'degree and title, About page only (instructor, 2026-12-30)'),
   ('This is version 1.5. It has been reviewed', 'This is version 1.6. It has been reviewed', 'review paragraph'),
   ('code the Try It boxes, the study games and the virtual lab simulations,', 'code the Try It boxes, the step-by-step animations, the study games and the virtual lab simulations,', 'what AI tools helped with'),
   ('The Try It boxes use ordinary buttons and text fields and work from the keyboard.', 'The Try It boxes use ordinary buttons and text fields and work from the keyboard; ' + ISAID + '.', 'accessibility'),
   ('<ul>\n<li><strong>Update (December 26, 2026).</strong> New <a', f'<ul>\n<li><strong>1.6 ({DATE}).</strong> {WHATS}<em>Authors:</em> Alexandra Aloia is now the second author. <em>Corrections:</em> an equation in 13.1 that showed an error message was fixed, and wide equations in 1.7, 13.1 and 14.3 now scroll on a phone. <em>Audio:</em> the recordings of the pages with new animations were updated. Section numbers did not change.</li>\n<li><strong>Update (December 26, 2026).</strong> New <a', "what's new")],
  '600391': [('Built from version 1.5 of the regular book (December 2026). By', 'Built from version 1.6 of the regular book (December 2026). By', 'version line'),
+  ('Daniel Kwasniewski remixed and wrote the book.', 'Daniel Kwasniewski, Ph.D., Instructor of Chemistry, remixed and wrote the book.', 'degree and title, About page only (instructor, 2026-12-30)'),
   ('code the Try It boxes, the study games and the virtual lab simulations,', 'code the Try It boxes, the step-by-step animations, the study games and the virtual lab simulations,', 'what AI tools helped with'),
   ('The Try It boxes use ordinary buttons and text fields and work from the keyboard.', 'The Try It boxes use ordinary buttons and text fields and work from the keyboard; ' + ISAID + '.', 'accessibility'),
   ('This edition has no recordings of the text yet; the read-aloud tool in your browser works on every page.', 'Most section pages also have a &ldquo;Listen to this section&rdquo; recording, and the read-aloud tool in your browser works on every page.', 'out of date: this edition has recordings now'),
