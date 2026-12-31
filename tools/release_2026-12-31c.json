@@ -1,0 +1,32 @@
+{
+ "release": "2026-12-31c",
+ "what": "First corrections from the independent audit (author approved): 15.13 Problem 15.53 and the 15.5 dental hygiene box say emergency care, as 15.2 does; 11.5 oxidized vitamin C has a single C-C bond; 14.3 step 3 shading; 14.4 printed animation picture shows 2.5 ATP. Read-aloud 15.5 re-recorded (one line).",
+ "checked": "five pages read back; LibreTexts strips ?v= from its own file links, so 11.5 and 14.3 use new revisions of files 514212 and 516204 (revision 2); signed-out pages checked after ?nocache",
+ "pages": {
+  "597170": {
+   "revision_before": 51,
+   "revision_after": 52
+  },
+  "597202": {
+   "revision_before": 88,
+   "revision_after": 88
+  },
+  "597203": {
+   "revision_before": 93,
+   "revision_after": 94
+  },
+  "597213": {
+   "revision_before": 63,
+   "revision_after": 64
+  },
+  "597219": {
+   "revision_before": 44,
+   "revision_after": 45
+  }
+ },
+ "files": {
+  "514212": 2,
+  "516204": 2
+ },
+ "not changed": "Properties and Reactions Edition (600201) pages"
+}
