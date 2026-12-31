@@ -1,0 +1,89 @@
+{
+ "release": "2026-12-31d",
+ "what": "Second corrections from the independent audit (author approved): cysteine is nonpolar, as in the lab manual (10.1, 10.11, 10.12, practice bank); resonance added to the Chapter 3 guide, concept map and problems; ordinary problems moved out of 'Find the Error'; unsolvable problems fixed; galactosemia, thiamine, vitamin K and vitamin B6 wording; fed-fasting figure. 24 bank questions, 9 ADAPT questions, read-aloud 3.7, 3.9, 8.6, 9.6, 10.1, 11.5, 13.9.",
+ "edits": "tools/batchGX_2026-12-31.json",
+ "checked": "20 pages read back and compared with the tested copies; signed-out pages checked after ?nocache; audio, bank and figures served from GitHub Pages match; ADAPT read back",
+ "pages": {
+  "597060": {
+   "revision_before": 65,
+   "revision_after": 66
+  },
+  "597084": {
+   "revision_before": 54,
+   "revision_after": 55
+  },
+  "597086": {
+   "revision_before": 65,
+   "revision_after": 66
+  },
+  "597087": {
+   "revision_before": 42,
+   "revision_after": 43
+  },
+  "597108": {
+   "revision_before": 54,
+   "revision_after": 55
+  },
+  "597120": {
+   "revision_before": 44,
+   "revision_after": 45
+  },
+  "597133": {
+   "revision_before": 41,
+   "revision_after": 42
+  },
+  "597139": {
+   "revision_before": 63,
+   "revision_after": 64
+  },
+  "597141": {
+   "revision_before": 52,
+   "revision_after": 53
+  },
+  "597149": {
+   "revision_before": 49,
+   "revision_after": 50
+  },
+  "597154": {
+   "revision_before": 59,
+   "revision_after": 60
+  },
+  "597164": {
+   "revision_before": 51,
+   "revision_after": 52
+  },
+  "597165": {
+   "revision_before": 51,
+   "revision_after": 52
+  },
+  "597170": {
+   "revision_before": 52,
+   "revision_after": 53
+  },
+  "597173": {
+   "revision_before": 60,
+   "revision_after": 61
+  },
+  "597174": {
+   "revision_before": 46,
+   "revision_after": 47
+  },
+  "597185": {
+   "revision_before": 42,
+   "revision_after": 43
+  },
+  "597195": {
+   "revision_before": 56,
+   "revision_after": 57
+  },
+  "597199": {
+   "revision_before": 46,
+   "revision_after": 47
+  },
+  "600397": {
+   "revision_before": 2,
+   "revision_after": 3
+  }
+ },
+ "not changed": "Properties and Reactions Edition (600201) pages. Its 600325 and 600342 still list cysteine as polar neutral."
+}
