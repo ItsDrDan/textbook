@@ -1,0 +1,114 @@
+{
+ "why": "Author request 2026-12-30: \"Fix all three\" (phone review) and \"make sure the O's line up with double bonds\". Applied to the live source of both editions by the rules in tools/batchHF_edit.js.",
+ "equations": [
+  [
+   "\\(\\ce{\\small{\\ce{CH3}}-\\overset{\\overset{\\huge{\\!\\!\\!\\!\\ce{CH}_{\\Large 3}\\!\\!\\!\\!\\!\\!\\!}}|}{\\ce{C}}H-CH3}\\)",
+   "\\(\\ce{\\small{\\ce{CH3}}-{\\overset{\\overset{\\huge{\\ce{C}\\rlap{\\ce{H}_{\\Large 3}}}}{|}}{\\ce{C}}}H-CH3}\\)"
+  ],
+  [
+   "\\(\\ce{\\small{\\ce{H}}-\\overset{\\overset{\\huge{\\ce{H}}}|}{\\underset{\\underset{\\huge{\\ce{H}}}|}{\\ce{C}}}-\\overset{\\overset{\\huge{\\ce{O}\\!}}||}{\\ce{C}}-\\overset{\\overset{\\huge{\\ce{H}}}|}{\\underset{\\underset{\\huge{\\ce{H}}}|}{\\ce{C}}}-H}\\)",
+   "\\(\\ce{\\small{\\ce{H}}-\\overset{\\overset{\\huge{\\ce{H}}}|}{\\underset{\\underset{\\huge{\\ce{H}}}|}{\\ce{C}}}-\\overset{\\overset{\\huge{\\ce{O}}}{|\\,|}}{\\ce{C}}-\\overset{\\overset{\\huge{\\ce{H}}}|}{\\underset{\\underset{\\huge{\\ce{H}}}|}{\\ce{C}}}-H}\\)"
+  ],
+  [
+   "\\(\\ce{\\small{CH3}\\overset{\\overset{\\Large{O\\!}}||}{C}{CH3}}\\)",
+   "\\(\\small{\\ce{CH3}\\overset{\\overset{\\huge{\\ce{O}}}{|\\,|}}{\\ce{C}}\\ce{CH3}}\\)"
+  ],
+  [
+   "\\(\\ce{R-\\!\\!{\\overset{\\overset{\\Huge\\enspace\\!{\\overset{\\Large{\\delta{-}}}{\\ce{O}}}}|\\!\\!|\\enspace}{\\overset{\\delta{+}}{\\ce{C}}}}\\!\\!-R'}\\)",
+   "\\(\\ce{R-{\\overset{\\overset{\\Huge{\\ce{O}}\\rlap{\\,\\Large\\delta{-}}}{|\\,|}}{\\ce{C}}}{}_{\\delta{+}}-R'}\\)"
+  ],
+  [
+   "\\(\\ce{R-\\!\\!{\\overset{\\overset{\\Huge\\enspace\\!{\\ce{O}}}|\\!\\!|\\enspace}{\\ce{C}}}\\!\\!-OH}\\)",
+   "\\(\\ce{R-{\\overset{\\overset{\\Huge{\\ce{O}}}{|\\,|}}{\\ce{C}}}-OH}\\)"
+  ],
+  [
+   "\\(\\ce{R-\\!\\!{\\overset{\\overset{\\Huge\\enspace\\!{\\ce{O}}}|\\!\\!|\\enspace}{\\ce{C}}}\\!\\!-O^{-}}\\)",
+   "\\(\\ce{R-{\\overset{\\overset{\\Huge{\\ce{O}}}{|\\,|}}{\\ce{C}}}-O^{-}}\\)"
+  ],
+  [
+   "\\(\\ce{R-\\!\\!\\!\\!\\!\\!\\!\\!{\\underset{\\underset{\\Huge\\enspace\\,{\\ce{NH2}}}|}{\\ce{C}}}\\!\\!\\!\\!\\!\\!\\!\\!H-\\!\\!{\\overset{\\overset{\\Huge\\enspace\\!{\\ce{O}}}|\\!\\!|\\enspace}{\\ce{C}}}\\!\\!-OH}\\)",
+   "\\(\\ce{R-{\\underset{\\underset{\\Huge{\\ce{N}\\rlap{\\ce{H}_{\\Large 2}}}}{|}}{\\ce{C}}}H-{\\overset{\\overset{\\Huge{\\ce{O}}}{|\\,|}}{\\ce{C}}}-OH}\\)"
+  ],
+  [
+   "\\(\\ce{R-\\!\\!\\!\\!\\!\\!\\!\\!\\!{\\underset{\\underset{\\Huge\\enspace\\;\\ce{NH3+}}|}{\\ce{C}}}\\!\\!\\!\\!\\!\\!\\!\\!\\!H-\\!\\!{\\overset{\\overset{\\Huge\\enspace\\!{\\ce{O}}}|\\!\\!|\\enspace}{\\ce{C}}}\\!\\!-O^{-}}\\)",
+   "\\(\\ce{R-{\\underset{\\underset{\\Huge{\\ce{N}\\rlap{\\ce{H}_{\\Large 3}^{\\Large +}}}}{|}}{\\ce{C}}}H-{\\overset{\\overset{\\Huge{\\ce{O}}}{|\\,|}}{\\ce{C}}}-O^{-}}\\)"
+  ],
+  [
+   "\\(\\ce{RO-\\!\\!\\!\\!{\\overset{\\overset{\\Huge\\,{\\ce{O}}}|\\!\\!|\\enspace}{\\underset{\\underset{\\Huge\\;{\\ce{OR}}}|}{\\ce{P}}}}\\!\\!\\!\\!-OH}\\)",
+   "\\(\\ce{RO-{\\overset{\\overset{\\Huge{\\ce{O}}}{|\\,|}}{\\underset{\\underset{\\Huge{\\ce{O}\\rlap{\\ce{R}}}}{|}}{\\ce{P}}}}-OH}\\)"
+  ],
+  [
+   "\\(\\ce{RO-\\!\\!\\!{\\overset{\\overset{\\Huge\\,{\\ce{O}}}|\\!\\!|\\enspace}{\\underset{\\underset{\\Huge\\;{\\ce{OR}}}|}{\\ce{P}}}}\\!\\!\\!-O^{-}}\\)",
+   "\\(\\ce{RO-{\\overset{\\overset{\\Huge{\\ce{O}}}{|\\,|}}{\\underset{\\underset{\\Huge{\\ce{O}\\rlap{\\ce{R}}}}{|}}{\\ce{P}}}}-O^{-}}\\)"
+  ],
+  [
+   "\\(\\underbrace{\\ce{CH3-\\!\\!{\\overset{\\overset{\\Huge\\enspace\\!{\\ce{O}}}|\\!\\!|\\enspace}{\\ce{C}}}\\!\\!-\\!\\!{\\overset{\\overset{\\Huge\\enspace\\!{\\ce{O}}}|\\!\\!|\\enspace}{\\ce{C}}}\\!\\!-O^{-}}}_{\\text{Pyruvate}} \\ce{+ NADH + H^{+} &lt;=&gt;[\\text{Lactate dehydrogenase}]} \\underbrace{\\ce{CH3-\\!\\!\\!\\!\\!{\\overset{\\overset{\\Huge\\;\\,{\\ce{OH}}}|}{\\enspace\\;{\\ce{CH}}}}\\!-\\!\\!{\\overset{\\overset{\\Huge\\enspace\\!{\\ce{O}}}|\\!\\!|\\enspace}{\\ce{C}}}\\!\\!-O^{-}}}_{\\text{Lactate}} \\ce{+ NAD^{+}}\\)",
+   "\\(\\underbrace{\\ce{CH3-{\\overset{\\overset{\\Huge{\\ce{O}}}{|\\,|}}{\\ce{C}}}-{\\overset{\\overset{\\Huge{\\ce{O}}}{|\\,|}}{\\ce{C}}}-O^{-}}}_{\\text{Pyruvate}} \\ce{+ NADH + H^{+} &lt;=&gt;[\\text{Lactate dehydrogenase}]} \\underbrace{\\ce{CH3-{\\overset{\\overset{\\Huge{\\ce{O}\\rlap{\\ce{H}}}}{|}}{\\ce{C}}}H-{\\overset{\\overset{\\Huge{\\ce{O}}}{|\\,|}}{\\ce{C}}}-O^{-}}}_{\\text{Lactate}} \\ce{+ NAD^{+}}\\)"
+  ],
+  [
+   "\\(\\ce{CH3CH2CH=CHCH2CH3 + H2O -&gt;[H2SO4] CH3CH2CH2-\\!\\!\\!\\!\\!{\\overset{\\overset{\\Huge\\;\\,{\\ce{OH}}}|}{\\enspace\\;{\\ce{CH}}}}\\!-CH2CH3}\\)",
+   "\\(\\ce{CH3CH2CH=CHCH2CH3 + H2O -&gt;[H2SO4] CH3CH2CH2-{\\overset{\\overset{\\Huge{\\ce{O}\\rlap{\\ce{H}}}}{|}}{\\ce{C}}}H-CH2CH3}\\)"
+  ],
+  [
+   "\\(\\ce{R-\\!\\!\\!\\!\\!{\\overset{\\overset{\\Huge\\;\\,{\\ce{OH}}}|}{\\enspace\\;{\\ce{CH}}}-R'}}\\)",
+   "\\(\\ce{R-{\\overset{\\overset{\\Huge{\\ce{O}\\rlap{\\ce{H}}}}{|}}{\\ce{C}}}H-R'}\\)"
+  ],
+  [
+   "\\(\\ce{R-\\!\\!{\\overset{\\overset{\\Huge\\enspace\\!{\\ce{O}}}|\\!\\!|\\enspace}{\\ce{C}}}\\!\\!-R'}\\)",
+   "\\(\\ce{R-{\\overset{\\overset{\\Huge{\\ce{O}}}{|\\,|}}{\\ce{C}}}-R'}\\)"
+  ],
+  [
+   "\\(\\ce{R-\\!\\!{\\overset{\\overset{\\Huge\\enspace\\!{\\ce{O}}}|\\!\\!|\\enspace}{\\ce{C}}}\\!\\!-CH2R'}\\)",
+   "\\(\\ce{R-{\\overset{\\overset{\\Huge{\\ce{O}}}{|\\,|}}{\\ce{C}}}-CH2R'}\\)"
+  ],
+  [
+   "\\(\\ce{R-\\!\\!{\\overset{\\overset{\\Huge\\enspace\\!{\\ce{O}}}|\\!\\!|\\enspace}{\\ce{C}}}\\!\\!-SCH2R'}\\)",
+   "\\(\\ce{R-{\\overset{\\overset{\\Huge{\\ce{O}}}{|\\,|}}{\\ce{C}}}-SCH2R'}\\)"
+  ],
+  [
+   "\\(\\ce{\\underbrace{R-\\!\\!\\!\\!\\!{\\overset{\\overset{\\Huge\\;\\,{\\ce{OH}}}|}{\\enspace\\;{\\ce{CH}}}\\!-R'}}_{Alcohol}}\\)",
+   "\\(\\ce{\\underbrace{R-{\\overset{\\overset{\\Huge{\\ce{O}\\rlap{\\ce{H}}}}{|}}{\\ce{C}}}H-R'}_{Alcohol}}\\)"
+  ],
+  [
+   "\\(\\ce{\\underbrace{R-\\!\\!{\\overset{\\overset{\\Huge\\enspace\\!{\\ce{O}}}|\\!\\!|\\enspace}{\\ce{C}}\\!\\!-R'}}_{Carbonyl}}\\)",
+   "\\(\\underbrace{\\ce{R-{\\overset{\\overset{\\Huge{\\ce{O}}}{|\\,|}}{\\ce{C}}}-R'}}_{\\text{Carbonyl}}\\)"
+  ],
+  [
+   "\\(\\ce{\\underbrace{C6H12O6}_{Glucose} + 2NAD^{+} + 2ADP + 2P_{i} -&gt; 2\\underbrace{CH3-\\!\\!{\\overset{\\overset{\\Huge\\enspace\\!{\\ce{O}}}|\\!\\!|\\enspace}{\\ce{C}}}\\!\\!-\\!\\!{\\overset{\\overset{\\Huge\\enspace\\!{\\ce{O}}}|\\!\\!|\\enspace}{\\ce{C}}}\\!\\!-O^{-}}_{Pyruvate} + 2NADH + 2ATP + 2H^{+} + 2H2O}\\)",
+   "\\(\\ce{\\underbrace{C6H12O6}_{Glucose} + 2NAD^{+} + 2ADP + 2P_{i} -&gt; 2\\underbrace{CH3-{\\overset{\\overset{\\Huge{\\ce{O}}}{|\\,|}}{\\ce{C}}}-{\\overset{\\overset{\\Huge{\\ce{O}}}{|\\,|}}{\\ce{C}}}-O^{-}}_{Pyruvate} + 2NADH + 2ATP + 2H^{+} + 2H2O}\\)"
+  ],
+  [
+   "\\(\\ce{ \\underbrace{CH3-\\!\\!-\\!\\!{\\overset{\\overset{\\Huge\\enspace\\!{\\ce{O}}}|\\!\\!|\\enspace}{\\ce{C}}}\\!\\!-S-CoA}_{Acetyl\\;CoA} + 3NAD^{+} + FAD + GDP + P_{i} + 2H2O -&gt; HS-CoA + 3NADH + 3H^{+} + FADH_{2} + GTP + 2CO2}\\)",
+   "\\(\\ce{ \\underbrace{CH3-{\\overset{\\overset{\\Huge{\\ce{O}}}{|\\,|}}{\\ce{C}}}-S-CoA}_{Acetyl\\;CoA} + 3NAD^{+} + FAD + GDP + P_{i} + 2H2O -&gt; HS-CoA + 3NADH + 3H^{+} + FADH_{2} + GTP + 2CO2}\\)"
+  ],
+  [
+   "\\(\\ce{R-\\!\\!-\\!\\!{\\overset{\\overset{\\Huge\\enspace\\!{\\ce{O}}}|\\!\\!|\\enspace}{\\ce{C}}}\\!\\!-R'}\\)",
+   "\\(\\ce{R-{\\overset{\\overset{\\Huge{\\ce{O}}}{|\\,|}}{\\ce{C}}}-R'}\\)"
+  ],
+  [
+   "\\(\\ce{R-\\!\\!-\\!\\!{\\overset{\\overset{\\Huge\\enspace\\!{\\ce{O}}}|\\!\\!|\\enspace}{\\ce{C}}}\\!\\!-S-R&quot;}\\)",
+   "\\(\\ce{R-{\\overset{\\overset{\\Huge{\\ce{O}}}{|\\,|}}{\\ce{C}}}-S-R&quot;}\\)"
+  ],
+  [
+   "\\(\\ce{ R-\\!\\!-\\!\\!{\\overset{\\overset{\\Huge\\enspace\\!{\\ce{O}}}|\\!\\!|\\enspace}{\\ce{C}}}\\!\\!-}\\)",
+   "\\(\\ce{ R-{\\overset{\\overset{\\Huge{\\ce{O}}}{|\\,|}}{\\ce{C}}}\\bond{-}}\\)"
+  ]
+ ],
+ "wide": [
+  "\\(\\ce{ \\underbrace{CH3-\\!\\!-\\!\\!{\\overset{\\overset{\\Huge\\enspace\\!{\\ce{O}}}|\\!\\!|\\enspace}{\\ce{C}}}\\!\\!-S-CoA}_{Acetyl\\;CoA} + 3NAD^{+} + FAD + GDP + P_{i} + 2H2O -> HS-CoA + 3NADH + 3H^{+} + FADH_{2} + GTP + 2CO2}\\)",
+  "\\(\\ce{4Cyt \\; c_{red} + O2 + 8H^{+}_{matrix} -> 4Cyt \\; c_{ox} + 2H2O + 4H^{+}_{intermembrane}}\\)",
+  "\\(\\ce{6CO2 + 6H2O + Energy (2808 kJ/mol) -> C6H12O6 + 6O2}\\)",
+  "\\(\\ce{ADP + P_{i} +4H^{+}_{intermembrane} <=> ATP + H2O + 4H^{+}_{matrix}}\\)",
+  "\\(\\ce{ATP}~\\text{produced per fatty acid containing}~n~\\text{carbons} = ((0.5\\times{n}-1)\\times{14} + 10 -2)~\\ce{ATP}\\)",
+  "\\(\\ce{ATP}~\\text{produced per fatty acid containing}~n~\\text{carbons} = (7\\times{n}-6)~\\ce{ATP}\\)",
+  "\\(\\ce{C6H12O6 + 6O2 -> 6CO2 + 6H2O + Energy (2808 kJ/mol)}\\)",
+  "\\(\\ce{CH3CH2CH=CHCH2CH3 + H2O ->[H2SO4] CH3CH2CH2-\\!\\!\\!\\!\\!{\\overset{\\overset{\\Huge\\;\\,{\\ce{OH}}}|}{\\enspace\\;{\\ce{CH}}}}\\!-CH2CH3}\\)",
+  "\\(\\ce{NADH + Q +5H^{+}_{matrix} -> NAD^{+} + QH_{2} + 4H^{+}_{intermembrane}}\\)",
+  "\\(\\ce{QH2 + 2Cyt \\;  c_{ox} + 2H^{+}_{matrix} -> Q + 2Cyt \\; c_{red} + 4H^{+}_{intermembrane}}\\)",
+  "\\(\\ce{R-SH + HS-R' ->[Oxidation] R-S-S-R' + 2H^{+} + 2e^{-}}\\)",
+  "\\(\\ce{\\underbrace{C6H12O6}_{Glucose} + 2NAD^{+} + 2ADP + 2P_{i} -> 2\\underbrace{CH3-\\!\\!{\\overset{\\overset{\\Huge\\enspace\\!{\\ce{O}}}|\\!\\!|\\enspace}{\\ce{C}}}\\!\\!-\\!\\!{\\overset{\\overset{\\Huge\\enspace\\!{\\ce{O}}}|\\!\\!|\\enspace}{\\ce{C}}}\\!\\!-O^{-}}_{Pyruvate} + 2NADH + 2ATP + 2H^{+} + 2H2O}\\)",
+  "\\(\\ce{\\underbrace{C6H12O6}_{Glucose} + 6O2  + 32ADP + 32P_{i} -> 6CO2 + 6H2O + 32ATP}\\)",
+  "\\(\\underbrace{\\ce{CH3-\\!\\!{\\overset{\\overset{\\Huge\\enspace\\!{\\ce{O}}}|\\!\\!|\\enspace}{\\ce{C}}}\\!\\!-\\!\\!{\\overset{\\overset{\\Huge\\enspace\\!{\\ce{O}}}|\\!\\!|\\enspace}{\\ce{C}}}\\!\\!-O^{-}}}_{\\text{Pyruvate}} \\ce{+ NADH + H^{+} <=>[\\text{Lactate dehydrogenase}]} \\underbrace{\\ce{CH3-\\!\\!\\!\\!\\!{\\overset{\\overset{\\Huge\\;\\,{\\ce{OH}}}|}{\\enspace\\;{\\ce{CH}}}}\\!-\\!\\!{\\overset{\\overset{\\Huge\\enspace\\!{\\ce{O}}}|\\!\\!|\\enspace}{\\ce{C}}}\\!\\!-O^{-}}}_{\\text{Lactate}} \\ce{+ NAD^{+}}\\)",
+  "\\[\\mathrm{nucleic\\: acids \\underset{down\\: into}{\\xrightarrow{can\\: be\\: broken}} nucleotides \\underset{down\\: into}{\\xrightarrow{can\\: be\\: broken}} H_3PO_4 + nitrogen\\: base + pentose\\: sugar} \\nonumber \\]"
+ ]
+}

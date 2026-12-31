@@ -216,7 +216,7 @@ function stepped() {
   document.body.className += ' steps';
   function st() { return S.variants[v].steps[n]; }
   function draw() { var k = cv.width / S.w; if (!k) return; ctx.setTransform(k, 0, 0, k, 0, 0); ctx.globalAlpha = 1; ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, S.w, S.h); st().draw(ctx, f); }
-  function fit() { var k = Math.min(stage.clientWidth / S.w, stage.clientHeight / S.h), d = window.devicePixelRatio || 1; if (!(k > 0)) return; cv.style.width = S.w * k + 'px'; cv.style.height = S.h * k + 'px'; cv.width = Math.round(S.w * k * d); cv.height = Math.round(S.h * k * d); draw(); }
+  function fit() { stage.style.flex = innerWidth <= 600 && !still ? '0 1 ' + Math.ceil(stage.clientWidth * S.h / S.w) + 'px' : ''; var k = Math.min(stage.clientWidth / S.w, stage.clientHeight / S.h), d = window.devicePixelRatio || 1; if (!(k > 0)) return; cv.style.width = S.w * k + 'px'; cv.style.height = S.h * k + 'px'; cv.width = Math.round(S.w * k * d); cv.height = Math.round(S.h * k * d); draw(); }
   function run(t) { if (!t0) t0 = t; f = Math.min(1, (t - t0) / 1000 / st().secs); draw(); if (f < 1) raf = requestAnimationFrame(run); }
   function show(anim) {
     var s = st(), last = n === S.variants[v].steps.length - 1; cancelAnimationFrame(raf); t0 = 0; f = anim && !calm ? 0 : 1;
