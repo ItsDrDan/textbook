@@ -5,7 +5,7 @@
 'use strict';
 var R = window.ddRx, B = window.ddBio, T = window.ddRx3, TAU = R.TAU, INK = R.INK, BLUE = R.BLUE, ease = R.ease, seg = R.seg, lerp = R.lerp, text = R.text, line = R.line, alpha = R.alpha, cabinet = R.cabinet, flash = R.flash, next = B.next, play = B.play, ball = T.ball, chip = T.chip, GREEN = T.GREEN, GOLD = T.GOLD, H = 366;
 // ?ed=pr shows the section numbers of the Properties and Reactions Edition; without it the numbers are the regular book's
-var PR = { '3.4': '5.1', '4.5': '5.3', '5.3': '5.4', '5.4': '4.5', '6.8': '5.6', '6.9': '5.7', '13.5': '10.5', '14.3': '11.3', '15.4': '12.4' }, pr = /[?&]ed=pr\b/.test('?' + String(window.ddQuery || location.search).replace(/^\?/, ''));
+var PR = { '3.4': '5.1', '4.5': '5.3', '5.3': '5.4', '5.4': '4.5', '6.8': '5.6', '6.9': '5.7', '13.5': '10.4', '14.3': '11.3', '15.4': '12.4' }, pr = /[?&]ed=pr\b/.test('?' + String(window.ddQuery || location.search).replace(/^\?/, ''));
 window.ddSec = function (n) { return pr && PR[n] || n; };
 window.ddSecText = function (t) { return t && t.replace(/(\(|Section )(\d+\.\d+)(?!\d)/g, function (m, a, n) { return a + window.ddSec(n); }); };
 function tag(c, s, sec) { sec = sec && window.ddSec(sec); c.font = '700 17px Inter,Helvetica,Arial,sans-serif'; var t = sec ? s + ' (' + sec + ')' : s, w = c.measureText(t).width + 22; B.pill(c, 146 - w / 2, 6, w, 28); c.fillStyle = '#5b3a8c'; c.fill(); text(c, t, 146, 21, 17, { color: '#fff', halo: 0 }); }
