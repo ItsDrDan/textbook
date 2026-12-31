@@ -192,3 +192,9 @@ When the answer choices are drawn structures, the A–D grid is shuffled for eac
 - Read back: question, choices, key, wrong-answer hint, Show Hint, license and public flag unchanged on all 44.
 - **The bank does not hold these links.** Any later sync that writes the explanation (`w`) from the bank must add the line back.
 - `CHEM3B_ADAPT_question_list.csv` is not the full list of live questions (725 rows). Use GET `/api/assignments/{223782..223796}/questions/summary` for what is live.
+
+## Update of 2026-12-31: urea costs the equivalent of 4 ATP
+- fb-3B-2314 (ADAPT 356045, Chapter 15 assignment 223796): the question now reads "Making one urea uses 3 ATP molecules, at a cost equal to 4 ATP. Where are the 3 ATP molecules used?" and the explanation adds that the ATP split to AMP counts as 2. Choices, key and hint are unchanged. Reason recorded: "Urea cost given as the equivalent of 4 ATP to match the textbook (2026-12-31)."
+- Read back: text matches the bank, public, CC BY 4.0, 68 questions in the assignment, nothing waiting on a revision. The first save got a 502 error from the server and changed nothing; the second went through.
+- fb-3B-2311 changed in the bank only (a reason for one wrong choice). ADAPT does not hold per-choice reasons, so its copy (356042) needed no edit.
+- The CSV row and the Chapter 15 QTI zip match.

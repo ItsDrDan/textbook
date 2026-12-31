@@ -22,7 +22,7 @@ If you change a convention, update every "Depends on it" location in the same pa
 | Point mutation = substitution; insertion and deletion separate | 12.7 | 12.10 guide |
 | DNA written 5′-GTAC-3′ (no "d"); template read 3′→5′, RNA built 5′→3′; coding strand | 12.2, 12.4 | 12.3, 12.11 problems, Find-the-Error 12.76 |
 | Ten essential amino acids (arginine counted) | 15.11 | 15.12 guide |
-| Urea cycle: entry step + four steps; "equivalent of 3 ATP" per urea | 15.9 | 15.10 tip |
+| Urea cycle: entry step + four steps; "equivalent of 4 ATP" per urea (3 ATP molecules, the one split to AMP counts as 2; decided 2026-12-31) | 15.9 | 15.10 tip |
 | Oxidation = more C–O / fewer C–H; [O]/[H] over arrows | 5.4 | 4.5, 13.x pathway tables |
 | Water bent ~105°, amine ~107°; ideal angle by electron groups | 1.5 | 1.9 guide |
 | IMF = dispersion, dipole–dipole, H bonding only (ionic and network solids compared separately) | 1.8 | 1.2, 2.x–9.x property rankings |

@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-31",
+ "what": "Urea = equivalent of 4 ATP; cystathionine beta-synthase; draft notes removed from the Properties and Reactions Edition",
+ "source": "Feedback from Alexandra Aloia, approved by Dr. Dan 2026-12-31",
+ "pages": {
+  "597216": "15.9 urea",
+  "600385": "12.9 urea",
+  "597210": "15.10 urea",
+  "600386": "12.10 urea",
+  "597218": "Ch 15 guide urea",
+  "600388": "Module 12 guide urea",
+  "597180": "12.7 enzyme name",
+  "600351": "9.7 enzyme name",
+  "600268": "3.13 draft banner removed",
+  "600391": "About: draft wording removed",
+  "600392": "draft wording removed",
+  "600394": "draft wording removed",
+  "600395": "draft wording removed"
+ },
+ "checked": "read back exact, and read signed out",
+ "waiting": [
+  "recordings 15.9, 15.10, 12.9, 12.10 and both sets of PDFs still say 3 ATP",
+  "lab names and links wait for the LibreTexts lab manual to open"
+ ]
+}
