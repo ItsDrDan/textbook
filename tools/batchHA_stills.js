@@ -24,7 +24,7 @@ const P = { // [variant, step, f, caption]; cols; crop [x, y, w, h] of the 480-w
   protein: [2, [0, 4, 480, 350], [[0, 4, 0.5, '1. RNA polymerase copies the template'], [0, 6, 0.5, '2. The mRNA leaves the nucleus'], [1, 3, 1, '3. A tRNA adds the next amino acid'], [2, 3, 1, '4. One letter changes the protein']]],
   glycolysis: [2, [0, 0, 480, 366], [[1, 1, 1, '1. Spend: ATP adds a phosphate'], [1, 5, 1, '2. Cut: two three-carbon pieces'], [2, 1, 1, '3. Oxidize: NADH is made'], [2, 6, 1, '4. Earn: ADP becomes ATP']]],
   cac: [2, [0, 0, 480, 368], [[1, 1, 1, '1. Two carbons join: open the doors'], [1, 6, 1, '2. Oxidize the alcohol'], [2, 2, 1, '3. Lose H: close the doors'], [2, 4, 1, '4. Add water: open the doors']]],
-  etc: [2, [0, 4, 480, 354], [[0, 2, 1, '1. NADH drops off two electrons'], [0, 4, 1, '2. Oxygen takes them: water'], [0, 6, 0.6, '3. H⁺ spins ATP synthase'], [2, 2, 1, '4. Cyanide: electrons stop, no ATP']]],
+  etc: [2, [0, 4, 480, 354], [[0, 2, 1, '1. NADH drops off two electrons'], [0, 4, 1, '2. Oxygen takes them: water'], [0, 6, 1, '3. H⁺ spins ATP synthase'], [2, 2, 1, '4. Cyanide: electrons stop, no ATP']]],
   // pictures of one version: the last item names the scene (the key is the file name)
   'join-amide': [3, [10, 5, 460, 338], [[1, 0, 1, '1. An acid meets an amine'], [1, 2, 1, '2. OH and H leave as water'], [1, 4, 1, '3. A new amide link']], 'condensation'],
   'cut-amide': [3, [10, 5, 460, 330], [[1, 1, 1, '1. The water scissors line up'], [1, 2, 1, '2. Snip! Two open ends'], [1, 4, 1, '3. OH and H cap the ends']], 'hydrolysis'],

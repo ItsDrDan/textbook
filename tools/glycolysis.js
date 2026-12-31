@@ -176,7 +176,7 @@ const CAC_MOL = {
   oaa: { name: 'Oxaloacetate', draw: h => chain([CR(), { c: 'C', rd: 'O', on: h.includes(1) }, CH2(), CR()]) },
   cit: { name: 'Citrate', draw: h => chain([CR(), CH2(h.includes(1)), { c: 'C', l: 'HO', r: 'COO^−', on: h.includes(2) }, CH2(h.includes(3)), CR(h.includes(4))]) },
   icit: { name: 'Isocitrate', draw: h => chain([CR(), CH2(), { c: 'C', l: 'H', r: 'COO^−', on: h.includes(2) }, { c: 'C', l: 'HO', r: 'H', on: h.includes(3) }, CR()]) },
-  akg: { name: 'α-Ketoglutarate', draw: h => chain([CR(), CH2(), CH2(), { c: 'C', rd: 'O', on: h.includes(3) }, CR(h.includes(4))]) },
+  akg: { name: 'α-Ketoglutarate', draw: h => chain([CR(), CH2(), CH2(h.includes(2)), { c: 'C', rd: 'O', on: h.includes(3) }, CR(h.includes(4))]) },
   scoa: { name: 'Succinyl CoA', draw: h => chain([CR(), CH2(), CH2(), { c: 'C', rd: 'O' }, { lab: 'S–CoA', on: h.includes(4) }]) },
   suc: { name: 'Succinate', draw: h => chain([CR(), CH2(h.includes(1)), CH2(h.includes(2)), CR(h.includes(3))]) },
   fum: { name: 'Fumarate', draw: h => chain([CR(), { c: 'C', l: 'H', dn: true, on: h.includes(1) }, { c: 'C', r: 'H', on: h.includes(2) }, CR()]) },
@@ -185,7 +185,7 @@ const CAC_MOL = {
 const CAC_STEPS = {
   1: { from: ['oaa', [1]], to: [['cit', [1, 2]]], below: 'acetyl CoA + H_2O', outBelow: 'CoA–SH', enz: 'citrate synthase', what: 'Acetyl CoA (2 C) joins oxaloacetate (4 C) to make citrate (6 C).' },
   2: { from: ['cit', [2, 3]], to: [['icit', [2, 3]]], enz: 'aconitase', what: 'The –OH moves to the next carbon. Same atoms, rearranged.' },
-  3: { from: ['icit', [3, 4]], to: [['akg', [3, 4]]], inn: 'NAD^+', out: 'NADH + H^+', outBelow: 'CO_2', enz: 'isocitrate dehydrogenase', what: 'The alcohol is oxidized to a ketone (NAD⁺ takes the H) and one carbon leaves as CO₂.' },
+  3: { from: ['icit', [2, 3]], to: [['akg', [2, 3]]], inn: 'NAD^+', out: 'NADH + H^+', outBelow: 'CO_2', enz: 'isocitrate dehydrogenase', what: 'The alcohol is oxidized to a ketone (NAD⁺ takes the H) and one carbon leaves as CO₂.' },
   4: { from: ['akg', [3, 4]], to: [['scoa', [4]]], inn: 'NAD^+', out: 'NADH + H^+', below: 'CoA–SH', outBelow: 'CO_2', enz: 'α-ketoglutarate dehydrogenase', what: 'Another carbon leaves as CO₂, NAD⁺ is reduced, and CoA is attached.' },
   5: { from: ['scoa', [4]], to: [['suc', [3]]], inn: 'GDP + Ⓟ_i', out: 'GTP', outBelow: 'CoA–SH', enz: 'succinyl CoA synthetase', what: 'Breaking the thioester bond releases enough energy to make GTP.' },
   6: { from: ['suc', [1, 2]], to: [['fum', [1, 2]]], inn: 'FAD', out: 'FADH_2', enz: 'succinate dehydrogenase', what: 'FAD removes two H, leaving a C=C double bond.' },
