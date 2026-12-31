@@ -1,0 +1,214 @@
+{
+ "what": "Third corrections 2026-12-31: exact text edits, new figures in figures/batchGY, and alt text for images that had none (count per page).",
+ "edits": {
+  "597067": [
+   {
+    "old": "groups and count the carbons in between.",
+    "new": "groups and count the carbons from one to the other, including both ends.",
+    "n": 1
+   }
+  ],
+  "597069": [
+   {
+    "old": "count the carbons between each pair of ends.",
+    "new": "count the carbons from one end to the other, including both end CH<sub>3</sub> carbons.",
+    "n": 1
+   },
+   {
+    "old": "Count between each pair:",
+    "new": "For each pair, count from one end to the other, including both ends:",
+    "n": 1
+   }
+  ],
+  "597078": [
+   {
+    "old": "Alkenes (C=C) have the general formula C<sub><em>n</em></sub>H<sub>2<em>n</em></sub> and alkynes (C&equiv;C) have C<sub><em>n</em></sub>H<sub>2<em>n</em>&minus;2</sub>.",
+    "new": "Open-chain alkenes with one C=C have the general formula C<sub><em>n</em></sub>H<sub>2<em>n</em></sub>, and open-chain alkynes with one C&equiv;C have C<sub><em>n</em></sub>H<sub>2<em>n</em>&minus;2</sub>. A ring or a second multiple bond removes two more H atoms, so cyclohexene is C<sub>6</sub>H<sub>10</sub>.",
+    "n": 1
+   }
+  ],
+  "488232": [
+   {
+    "old": "reduced to a silver mirror. Ketones give no reaction.",
+    "new": "reduced to a silver mirror. Simple ketones give no reaction (&alpha;-hydroxy ketones such as fructose do react).",
+    "n": 1
+   }
+  ],
+  "597107": [
+   {
+    "old": "reduced to a silver mirror. Ketones give no reaction.",
+    "new": "reduced to a silver mirror. Simple ketones give no reaction (&alpha;-hydroxy ketones such as fructose do react).",
+    "n": 1
+   },
+   {
+    "old": "becomes &ndash;COOH. Ketones do not react.",
+    "new": "becomes &ndash;COOH. Simple ketones do not react.",
+    "n": 1
+   },
+   {
+    "old": "<strong>ketones do not oxidize</strong> (write &quot;no reaction&quot;)",
+    "new": "<strong>simple ketones do not oxidize</strong> (write &quot;no reaction&quot;)",
+    "n": 1
+   }
+  ],
+  "597116": [
+   {
+    "old": "<img alt=\"Methyl benzoate (a benzene ring attached to C(=O)-OCH3) plus KOH(aq), with an arrow, gives potassium benzoate (ring with C(=O)-OK) plus CH3OH (green).\"",
+    "new": "<img alt=\"Methyl benzoate (a benzene ring attached to C(=O)-OCH3, with OCH3 in green) plus KOH(aq), with an arrow, gives potassium benzoate (ring with C(=O)-O minus and K plus, both blue) plus methanol, with CH3O in green and H in blue.\"",
+    "n": 1
+   },
+   {
+    "old": "https://itsdrdan.github.io/textbook/figures/batchGG/p597116-567.svg",
+    "new": "https://itsdrdan.github.io/textbook/figures/batchGY/potassium-benzoate.svg",
+    "n": 1
+   }
+  ],
+  "597118": [
+   {
+    "old": "the Clinical Connection above, one stress at a time.",
+    "new": "the Clinical Connection above, one stress at a time. Predict each shift with Le Chatelier&rsquo;s principle. <strong>Added H<sup>+</sup></strong> (lactic acid) shifts the equilibrium left: HCO<sub>3</sub><sup>&minus;</sup> takes up H<sup>+</sup> and makes CO<sub>2</sub>, which you breathe out. <strong>Breathing fast</strong> removes CO<sub>2</sub>, which also shifts it left, so H<sup>+</sup> falls and the pH rises (respiratory alkalosis). <strong>Holding your breath</strong> adds CO<sub>2</sub> and shifts it right, so H<sup>+</sup> rises and the pH falls (respiratory acidosis).",
+    "n": 1
+   }
+  ],
+  "597134": [
+   {
+    "old": "somewhere is not a monosaccharide.",
+    "new": "somewhere is not a monosaccharide. (One exception comes in Chapter 12: deoxyribose, the sugar in DNA, has lost the OH on C2.)",
+    "n": 1
+   }
+  ],
+  "597137": [
+   {
+    "old": "The new anomeric OH on C1 can be down (&alpha;) or up (&beta;).",
+    "new": "The new anomeric OH on C1 can be down (&alpha;) or up (&beta;) in a D sugar.",
+    "n": 1
+   },
+   {
+    "old": "the new OH on C1 is drawn down (&alpha;) or up (&beta;).",
+    "new": "the new OH on C1 is drawn down (&alpha;) or up (&beta;) for a D sugar. For an L sugar it is the reverse: &alpha; is always on the opposite side from the CH<sub>2</sub>OH.",
+    "n": 1
+   }
+  ],
+  "597166": [
+   {
+    "old": "Breaks or forms a bond <em>without</em> water and <em>without</em> redox,",
+    "new": "Breaks or forms a bond <em>without</em> hydrolysis and <em>without</em> redox,",
+    "n": 1
+   }
+  ],
+  "597173": [
+   {
+    "old": "with no water and no redox;",
+    "new": "with no hydrolysis and no redox (water may add across a C=C);",
+    "n": 1
+   }
+  ],
+  "597171": [
+   {
+    "old": "In the previous section you learned",
+    "new": "In Section 11.4 you learned",
+    "n": 1
+   }
+  ],
+  "597210": [
+   {
+    "old": "citric acid cycle intermediates that can be turned into glucose.",
+    "new": "citric acid cycle intermediates. Oxaloacetate goes on to glucose by gluconeogenesis, a one-way arrow, so glucogenic amino acids can become glucose.",
+    "n": 1
+   },
+   {
+    "old": "(the step that keeps fat from becoming glucose) and pyruvate to oxaloacetate (pyruvate carboxylase).",
+    "new": "(the step that keeps fat from becoming glucose), pyruvate to oxaloacetate (pyruvate carboxylase), and oxaloacetate to glucose (gluconeogenesis), the road that lets glucogenic amino acids become glucose.",
+    "n": 1
+   },
+   {
+    "old": "https://itsdrdan.github.io/textbook/figures/print/fig-p597210-1-v2-1.svg",
+    "new": "https://itsdrdan.github.io/textbook/figures/batchGY/hub-v3-1.svg",
+    "n": 1
+   },
+   {
+    "old": "https://itsdrdan.github.io/textbook/figures/print/fig-p597210-1-v2-2.svg",
+    "new": "https://itsdrdan.github.io/textbook/figures/batchGY/hub-v3-2.svg",
+    "n": 1
+   },
+   {
+    "old": "https://itsdrdan.github.io/textbook/figures/print/fig-p597210-1-v2-3.svg",
+    "new": "https://itsdrdan.github.io/textbook/figures/batchGY/hub-v3-3.svg",
+    "n": 1
+   }
+  ],
+  "597214": [
+   {
+    "old": "Condensation, hydrogenation (NADPH), dehydration, hydrogenation (NADPH)",
+    "new": "Condensation, reduction (NADPH), dehydration, reduction (NADPH)",
+    "n": 1
+   },
+   {
+    "old": "https://itsdrdan.github.io/textbook/figures/batchFZ/fatty-acid-synthesis.svg",
+    "new": "https://itsdrdan.github.io/textbook/figures/batchGY/fatty-acid-synthesis-v2.svg",
+    "n": 1
+   },
+   {
+    "old": "dehydration and reduction, the reverse pattern of &beta;-oxidation.",
+    "new": "dehydration and reduction. Steps 2, 3 and 4 are the reverse of &beta;-oxidation steps 3, 2 and 1.",
+    "n": 1
+   }
+  ],
+  "597218": [
+   {
+    "old": "condensation, hydrogenation (NADPH), dehydration, hydrogenation (NADPH)",
+    "new": "condensation, reduction (NADPH), dehydration, reduction (NADPH)",
+    "n": 1
+   },
+   {
+    "old": "(hydrogenation of the ketone,",
+    "new": "(reduction of the ketone,",
+    "n": 1
+   },
+   {
+    "old": "(a) A <strong>hydrogenation</strong> (reduction):",
+    "new": "(a) A <strong>reduction</strong>:",
+    "n": 1
+   }
+  ],
+  "597219": [
+   {
+    "old": "Acetoacetate is reduced (hydrogenated) by NADH",
+    "new": "Acetoacetate is reduced by NADH",
+    "n": 2
+   }
+  ]
+ },
+ "alts": {
+  "597231": 2,
+  "597232": 3,
+  "597233": 3,
+  "597234": 3,
+  "597235": 3,
+  "597236": 3,
+  "597237": 3,
+  "597238": 3,
+  "597239": 3,
+  "597240": 3,
+  "597241": 2,
+  "597242": 3,
+  "597243": 3,
+  "597244": 3,
+  "597245": 2,
+  "597105": 3,
+  "597178": 1,
+  "597188": 1,
+  "597193": 11,
+  "597194": 3,
+  "597197": 2,
+  "597203": 3,
+  "597210": 2,
+  "597214": 1,
+  "597217": 2
+ },
+ "icons": {
+  "carboncosmos": "Carbon Cosmos! game icon",
+  "trailmixture": "Trail Mixture! game icon",
+  "periodicpursuit": "Periodic Pursuit! game icon"
+ }
+}
