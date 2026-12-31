@@ -1,0 +1,75 @@
+{
+ "release": "2026-12-30e",
+ "what": "Version 1.6: eight See It Happen boxes on seven pages of each edition, the version 1.6 wording, and the instructor's Ph.D. on the About page of each edition",
+ "edits": "tools/batchHE_2026-12-30.json",
+ "pages": {
+  "597126": {
+   "revision_before": 42,
+   "revision_after": 43
+  },
+  "600290": {
+   "revision_before": 4,
+   "revision_after": 5
+  },
+  "597127": {
+   "revision_before": 53,
+   "revision_after": 54
+  },
+  "600292": {
+   "revision_before": 4,
+   "revision_after": 5
+  },
+  "597139": {
+   "revision_before": 62,
+   "revision_after": 63
+  },
+  "600309": {
+   "revision_before": 4,
+   "revision_after": 5
+  },
+  "597177": {
+   "revision_before": 54,
+   "revision_after": 55
+  },
+  "600347": {
+   "revision_before": 4,
+   "revision_after": 5
+  },
+  "597191": {
+   "revision_before": 58,
+   "revision_after": 59
+  },
+  "600359": {
+   "revision_before": 4,
+   "revision_after": 5
+  },
+  "597211": {
+   "revision_before": 46,
+   "revision_after": 47
+  },
+  "600377": {
+   "revision_before": 4,
+   "revision_after": 5
+  },
+  "597215": {
+   "revision_before": 50,
+   "revision_after": 51
+  },
+  "600383": {
+   "revision_before": 4,
+   "revision_after": 5
+  },
+  "488226": {
+   "revision_before": 16,
+   "revision_after": 17
+  },
+  "597270": {
+   "revision_before": 56,
+   "revision_after": 57
+  },
+  "600391": {
+   "revision_before": 5,
+   "revision_after": 6
+  }
+ }
+}
