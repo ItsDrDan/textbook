@@ -1,0 +1,8 @@
+const NM='../../../node_modules/';const {chromium}=require(NM+'playwright');const fs=require('fs');const axe=fs.readFileSync(NM+'axe-core/axe.min.js','utf8');
+const D='../tb2/pages/live/';const ids=fs.readdirSync(D).filter(f=>/^\d+\.html$/.test(f)).map(f=>f.slice(0,-5));let i=0;const T={pass:0,viol:0,inc:{}},ex={},V=[];
+const css='body{margin:0;padding:0 10px;font:14.4px/1.2 Tahoma,Arial,serif;color:#000;background:#fff}a{color:rgb(3,114,166)}img{max-width:100%}';
+(async()=>{const b=await chromium.launch();const run=async()=>{const c=await b.newContext({viewport:{width:1000,height:900}});await c.route('**/*',r=>r.abort());const p=await c.newPage();
+while(i<ids.length){const id=ids[i++];await p.setContent('<!doctype html><html lang="en"><head><title>t</title><style>'+css+'</style></head><body><main><h1>Page title</h1>'+fs.readFileSync(D+id+'.html','utf8')+'</main></body></html>',{waitUntil:'domcontentloaded'});await p.evaluate(axe);
+const r=await p.evaluate(async()=>{document.querySelectorAll('details').forEach(d=>d.open=true);const x=await axe.run(document,{iframes:false,runOnly:{type:'rule',values:['color-contrast']}});const g=a=>a.flatMap(v=>v.nodes.map(n=>({k:(n.any[0]||{}).data?.messageKey,c:(n.any[0]||{}).data?.contrastRatio,h:n.html.slice(0,120)})));return{p:g(x.passes).length,v:g(x.violations),i:g(x.incomplete)}});
+T.pass+=r.p;T.viol+=r.v.length;r.v.forEach(x=>V.push(id+' '+x.c+' '+x.h));r.i.forEach(x=>{T.inc[x.k]=(T.inc[x.k]||0)+1;(ex[x.k]=ex[x.k]||[]).push(id+' '+x.h)})}};
+await Promise.all([1,2,3,4,5].map(run));await b.close();console.log(T);console.log(V.slice(0,12));for(const k in ex)console.log(k,ex[k].slice(0,4))})()

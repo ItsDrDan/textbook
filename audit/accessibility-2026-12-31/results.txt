@@ -1,0 +1,160 @@
+ANIM frames 12 steps 142 scans 340 keyboard ok 10 pause ok 2 reduced ok 24 problems 0
+ANIM frames 12 steps 147 scans 355 keyboard ok 11 pause ok 1 reduced ok 24 problems 0
+ANIM frames 11 steps 131 scans 317 keyboard ok 10 pause ok 1 reduced ok 22 problems 0
+TRY boxes 32 scanned 32 answered with announced feedback 31
+1 before: label-content-name-mismatch x4 <button type="button" class="fbx-opt" data-k="0" aria-pressed="false" aria-label="Choice A: skeletal structure, 5 carbons, longest | Fix any of the following: Text insid [ 't=structure,isomers,acids_esters&ids=fb-3B-0006,fb-3B-0069,f' ]
+1 before: label-content-name-mismatch x4 <button type="button" class="fbx-opt" data-k="0" aria-pressed="false" aria-label="Choice A: skeletal structure, 7 carbons, longest | Fix any of the following: Text insid [ 't=acids_esters&n=12&title=Carboxylic+acids+and+esters&game=f' ]
+1 after: label-content-name-mismatch x4 <button type="button" class="fbx-opt right" data-k="0" aria-pressed="true" aria-label="Choice A: skeletal structure, 5 carbons, lo | Fix any of the following: Text insid [ 't=structure,isomers,acids_esters&ids=fb-3B-0006,fb-3B-0069,f' ]
+1 after: label-content-name-mismatch x4 <button type="button" class="fbx-opt right" data-k="0" aria-pressed="true" aria-label="Choice A: skeletal s..." disabled=""> | Fix any of the following: Text inside the  [ 't=acids_esters&n=12&title=Carboxylic+acids+and+esters&game=f' ]
+1 no option found [
+  'rxn=dehydration,ox1Ald,ox1Acid,ox2&mode=mix&title=Alcohol+reactions&game=orgrxn'
+]
+TRY boxes 32 scanned 32 answered with announced feedback 31
+1 no option found [ 'rxn=esterification&mode=mix&n=10&title=Esterification' ]
+1 before: label-content-name-mismatch x4 <button type="button" class="fbx-opt" data-k="1" aria-pressed="false" aria-label="Choice A: skeletal structure, 5 carbons, longest | Fix any of the following: Text insid [ 't=structure,properties,hydrocarbons,isomers,aromatic,alcohol' ]
+1 after: label-content-name-mismatch x4 <button type="button" class="fbx-opt wrong" data-k="1" aria-pressed="false" aria-label="Choice A: skeletal structure, 5 carbons, l | Fix any of the following: Text insid [ 't=structure,properties,hydrocarbons,isomers,aromatic,alcohol' ]
+1 before: label-content-name-mismatch x4 <button type="button" class="fbx-opt" data-k="1" aria-pressed="false" aria-label="Choice A: skeletal structure, 3 carbons, O joini | Fix any of the following: Text insid [ 't=structure,properties,hydrocarbons,isomers,aromatic,alcohol' ]
+1 after: label-content-name-mismatch x4 <button type="button" class="fbx-opt wrong" data-k="1" aria-pressed="false" aria-label="Choice A: skeletal structure, 3 carbons, O | Fix any of the following: Text insid [ 't=structure,properties,hydrocarbons,isomers,aromatic,alcohol' ]
+TRY boxes 31 scanned 31 answered with announced feedback 30
+1 before: label-content-name-mismatch x4 <button type="button" class="fbx-opt" data-k="2" aria-pressed="false" aria-label="Choice A: skeletal structure, 5 carbons, longest | Fix any of the following: Text insid [ 't=structure&ids=fb-3B-0009,fb-3B-0010,fb-3B-0404,fb-3B-0405,' ]
+1 after: label-content-name-mismatch x4 <button type="button" class="fbx-opt wrong" data-k="2" aria-pressed="false" aria-label="Choice A: skeletal structure, 5 carbons, l | Fix any of the following: Text insid [ 't=structure&ids=fb-3B-0009,fb-3B-0010,fb-3B-0404,fb-3B-0405,' ]
+1 before: label-content-name-mismatch x4 <button type="button" class="fbx-opt" data-k="1" aria-pressed="false" aria-label="Choice A: skeletal structure, 8 carbons, 6-membe | Fix any of the following: Text insid [ 't=aromatic&n=10&title=Aromatic%20compounds' ]
+1 before: label-content-name-mismatch x4 <button type="button" class="fbx-opt" data-k="0" aria-pressed="false" aria-label="Choice A: skeletal structure, 3 carbons, OH on a | Fix any of the following: Text insid [ 't=properties,alcohols&ids=fb-3B-0042,fb-3B-0043,fb-3B-0223,f' ]
+1 after: label-content-name-mismatch x4 <button type="button" class="fbx-opt wrong" data-k="1" aria-pressed="false" aria-label="Choice A: skeletal s..." disabled=""> | Fix any of the following: Text inside the [ 't=aromatic&n=10&title=Aromatic%20compounds' ]
+1 after: label-content-name-mismatch x4 <button type="button" class="fbx-opt right" data-k="0" aria-pressed="true" aria-label="Choice A: skeletal structure, 3 carbons, OH | Fix any of the following: Text insid [ 't=properties,alcohols&ids=fb-3B-0042,fb-3B-0043,fb-3B-0223,f' ]
+1 no option found [
+  'rxn=esterHydrolysis%2Csaponification&mode=mix&n=10&title=Ester%20hydrolysis%20and%20saponi'
+]
+1 before: label-content-name-mismatch x4 <button type="button" class="fbx-opt" data-k="1" aria-pressed="false" aria-label="Choice A: skeletal structure, 6 carbons, longest | Fix any of the following: Text insid [ 't=structure,properties,hydrocarbons,isomers,aromatic,alcohol' ]
+1 after: label-content-name-mismatch x4 <button type="button" class="fbx-opt wrong" data-k="1" aria-pressed="false" aria-label="Choice A: skeletal structure, 6 carbons, l | Fix any of the following: Text insid [ 't=structure,properties,hydrocarbons,isomers,aromatic,alcohol' ]
+TRY boxes 31 scanned 31 answered with announced feedback 31
+1 before: label-content-name-mismatch x4 <button type="button" class="fbx-opt" data-k="2" aria-pressed="false" aria-label="Choice A: skeletal structure, 2 carbons, 2 × N o | Fix any of the following: Text insid [ 't=properties,amines&ids=fb-3B-0085,fb-3B-0222,fb-3B-0597,fb-' ]
+1 after: label-content-name-mismatch x4 <button type="button" class="fbx-opt wrong" data-k="2" aria-pressed="false" aria-label="Choice A: skeletal structure, 2 carbons, 2 | Fix any of the following: Text insid [ 't=properties,amines&ids=fb-3B-0085,fb-3B-0222,fb-3B-0597,fb-' ]
+1 before: label-content-name-mismatch x4 <button type="button" class="fbx-opt" data-k="3" aria-pressed="false" aria-label="Choice A: skeletal s..."> | Fix any of the following: Text inside the element is not in [ 't=proteins&ids=fb-3B-0118,fb-3B-0119,fb-3B-0120,fb-3B-0273,f' ]
+1 after: label-content-name-mismatch x4 <button type="button" class="fbx-opt wrong" data-k="3" aria-pressed="false" aria-label="Choice A: skeletal s..." disabled=""> | Fix any of the following: Text inside the [ 't=proteins&ids=fb-3B-0118,fb-3B-0119,fb-3B-0120,fb-3B-0273,f' ]
+LAB/GAME frames 36 loaded 36
+1 label-content-name-mismatch x1 <div class="flash" id="flash" tabindex="0" role="button" aria-label="Flashcard: tap to flip"> | Fix any of the following: Text inside the element is not included in the accessible name [ 'organic/' ]
+1 color-contrast x1 <span class="dd-start">Start here</span> | Fix any of the following: Element has insufficient color contrast of 3.62 (foreground color: #ffffff, background color: #3b8ccb, font size: 8.3pt (11p [ 'organicreactions/' ]
+1 color-contrast x1 <small>Games collect anonymous practice stats (no names or student IDs) to help plan new lessons.</small> | Fix any of the following: Element has insufficient color contrast of 3.38 (foreground color: #8c83a4, ba [ 'games/3b.html' ]
+planted: color-contrast,document-title,html-has-lang,image-alt,landmark-one-main,page-has-heading-one,region
+v {
+ "aria-allowed-role": {
+  "n": 14,
+  "pg": "10 pages 597060,597096,597106,597146,597147,597148",
+  "t": "best-practice",
+  "ex": "<figure role=\"group\">"
+ },
+ "heading-order": {
+  "n": 5,
+  "pg": "5 pages 597105,597116,597139,597179,597193",
+  "t": "best-practice",
+  "ex": "<p class=\"boxtitle\" role=\"heading\" aria-level=\"4\">See It Happen: Lose H, or Gain O</p>"
+ },
+ "target-size": {
+  "n": 8,
+  "pg": "1 pages 597272",
+  "t": "wcag22aa,wcag258",
+  "ex": "<a title=\"Fatty Acids\" href=\"/@go/page/597144\">9.1</a>"
+ }
+}
+inc {
+ "color-contrast": {
+  "n": 1922,
+  "pg": "202 pages 488223,488225,488226,488227,488228,488229",
+  "t": "wcag2aa,wcag143",
+  "ex": "<h1>Page title</h1>"
+ },
+ "frame-tested": {
+  "n": 458,
+  "pg": "179 pages 597039,597040,597046,597047,597048,597049",
+  "t": "best-practice",
+  "ex": "<iframe src=\"https://www.youtube....\" title=\"Properties of Water ...\" frameborder=\"0\" style=\"width:100%;height:10...\" allow=\"accelerometer; clipb...\" allowfullscreen=\"true\">"
+ },
+ "th-has-data-cells": {
+  "n": 4,
+  "pg": "4 pages 597072,597145,597179,597184",
+  "t": "wcag2a,wcag131",
+  "ex": "<table align=\"center\" cellpadding=\"0\" cellspacing=\"0\" class=\"mt-responsive-table\" tabindex=\"0\">"
+ },
+ "frame-title-unique": {
+  "n": 4,
+  "pg": "2 pages 597155,597209",
+  "t": "wcag2a,wcag412",
+  "ex": "<iframe src=\"https://itsdrdan.git...\" width=\"100%\" height=\"620\" style=\"border:0;border-radi...\" title=\"Try It: Amino acids ...\" loading=\"lazy\">"
+ }
+}
+pages 202 errors [] opened 2018 overflow [
+  '488227:269 ',
+  '488232:237 <table class="mt-table-big glossaryTable mt-responsive-table">\n' +
+    '<caption>Glossary Entries</',
+  '597059:46 <table class="mt-responsive-table" tabindex="0"><caption>Common functional groups: how to ',
+  '597060:389 <span role="img" aria-label="Lewis structure of isobutane (2-methylpropane): a chain of th',
+  '597061:62 <table class="mt-responsive-table" tabindex="0"><caption>Three compounds of similar size: ',
+  '597066:125 <table align="center" cellpadding="0" cellspacing="0" class="mt-responsive-table" tabindex',
+  '597070:49 <table align="center" border="1" cellpadding="0" cellspacing="0" class="mt-responsive-tabl',
+  '597071:74 <table class="mt-responsive-table" tabindex="0"><caption>Addition, substitution and elimin',
+  '597072:132 <table align="center" cellpadding="0" cellspacing="0" class="mt-responsive-table" tabindex',
+  '597078:44 <table align="center" border="1" cellpadding="0" cellspacing="0" class="mt-responsive-tabl',
+  '597080:14 <table class="mt-responsive-table" tabindex="0"><caption>Boiling points and water solubili',
+  '597081:16 <table class="mt-responsive-table" tabindex="0"><caption>Addition reactions of alkenes</ca',
+  '597082:164 <table align="center" border="1" cellpadding="0" cellspacing="0" class="mt-responsive-tabl',
+  '597084:63 <table class="mt-responsive-table" tabindex="0"><caption>Substitution reactions of benzene',
+  '597086:36 <img class="fig-w780" src="https://itsdrdan.github.io/textbook/figures/conceptmaps/ch03-v2',
+  '597091:20 <table align="center" cellpadding="0" cellspacing="0" class="mt-responsive-table" tabindex',
+  '597092:4 <table class="mt-responsive-table" tabindex="0"><caption>Boiling points of compounds with ',
+  '597097:85 <table align="center" cellpadding="0" cellspacing="0" class="mt-responsive-table" tabindex',
+  '597099:157 <table class="mt-responsive-table" tabindex="0"><caption>Acidity of alcohols, phenols and ',
+  '597101:78 <table class="mt-responsive-table" tabindex="0"><caption>Four compounds of nearly the same',
+  '597103:46 <table align="center" cellpadding="0" cellspacing="0" class="mt-responsive-table" tabindex',
+  '597104:68 <span role="img" aria-label="Carbonyl group, R–C–R prime, where the C has a double bond to',
+  '597109:75 <table class="mt-responsive-table" tabindex="0"><caption>Common carboxylic acids: common a',
+  '597111:27 <table align="center" cellpadding="0" cellspacing="0" class="mt-responsive-table" tabindex',
+  '597114:151 <table class="mt-responsive-table" align="center" cellpadding="0" cellspacing="0" tabindex',
+  '597117:42 <div style="display:inline-block;vertical-align:top;width:300px;margin:4px 6px;text-align:',
+  '597118:97 <span role="img" aria-label="Amino acid, un-ionized form: R–CH–C–OH. An NH2 group is attac',
+  '597121:151 <table class="mt-responsive-table" tabindex="0"><caption>Naming amines: common names, IUPA',
+  '597122:101 <table align="center" cellpadding="0" cellspacing="0" class="mt-responsive-table mt-table-',
+  '597123:77 ',
+  '597124:135 <table class="mt-responsive-table" tabindex="0"><caption>Naming amides: common names, IUPA',
+  '597125:80 <table align="center" cellpadding="0" cellspacing="0" class="mt-responsive-table" tabindex',
+  '597127:89 <img class="fig-w480" alt="Butanamide, CH3CH2CH2-C(=O)-NH2, plus H2O, with an arrow, gives',
+  '597133:9 <table class="mt-responsive-table" tabindex="0"><caption>Boiling points of four compounds ',
+  '597138:13 <table class="mt-responsive-table" tabindex="0"><caption>Sugar acids formed by oxidizing g',
+  '597139:175 <table class="mt-responsive-table" tabindex="0"><caption>The three dietary disaccharides c',
+  '597140:56 <img class="dd-tall fig-w780" alt="Top: a branch point drawn with Haworth rings. The main ',
+  '597144:215 <table align="center" cellpadding="0" cellspacing="0" class="mt-responsive-table" tabindex',
+  '597145:109 <table align="center" cellpadding="0" cellspacing="0" class="mt-responsive-table mt-table-',
+  '597146:3 <table class="mt-responsive-table" tabindex="0"><caption>Classes of membrane and steroid l',
+  '597148:113 <table class="mt-responsive-table" tabindex="0"><caption>Types of membrane transport</capt',
+  '597149:114 <img class="fig-w540" alt="Cutaway drawing of a lipoprotein particle. The core holds triac',
+  '597151:53 <sub>2</sub>',
+  '597154:159 <table cellpadding="0" cellspacing="0" class="mt-responsive-table" tabindex="0">\n' +
+    '    <capt',
+  '597158:36 <img class="dd-tall fig-w600" alt="One protein chain, drawn as a purple ribbon folded into',
+  '597163:30 <table class="mt-responsive-table" tabindex="0"><caption>Denaturing agents and the interac',
+  '597166:94 <table class="mt-responsive-table" tabindex="0"><caption>The six enzyme classes with examp',
+  '597169:231 <img class="dd-tall fig-w780" alt="Competitive inhibition of succinate dehydrogenase, draw',
+  '597170:110 <img class="fig-w900" alt="Skeletal structures of three vitamins, with nonpolar hydrocarbo',
+  '597171:285 <img class="fig-w780" alt="How a regulator controls an enzyme from the allosteric site, a ',
+  '597172:130 <img class="fig-w780" alt="How hormones switch the two glycogen enzymes by adding or remov',
+  '597173:127 <table class="mt-responsive-table" tabindex="0"><caption>Ways cells regulate enzymes: spee',
+  '597175:37 <table class="mt-responsive-table" tabindex="0"><caption>Names of nucleosides and nucleoti',
+  '597177:51 <table class="mt-responsive-table" tabindex="0"><caption>Replication, transcription and tr',
+  '597180:7 <img class="fig-w780" alt="Three types of mutation. Each panel shows the DNA template stra',
+  '597183:47 <table class="mt-responsive-table" tabindex="0"><caption>The three main types of RNA compa',
+  '597188:84 <img style="display:block;max-width:100%;height:auto;margin:0 auto 8px;" alt="Overview of ',
+  '597193:256 <img class="fig-w780" src="https://itsdrdan.github.io/textbook/figures/pathways/glycolysis',
+  '597195:163 <table class="mt-responsive-table" tabindex="0"><caption>Hormones that control blood gluco',
+  '597196:137 <table class="mt-responsive-table" tabindex="0"><caption>Table 13.7.1: Steps of glycogenes',
+  '597197:249 <table class="mt-responsive-table" tabindex="0"><caption>Table 13.8.1: The four bypass enz',
+  '597199:246 <table class="mt-responsive-table" tabindex="0"><caption>Steps of glycolysis to complete</',
+  '597202:218 <img class="fig-w780" src="https://itsdrdan.github.io/textbook/figures/pathways/cac/step1.',
+  '597204:55 <img width="760" class="dd-tall fig-w860" alt="Bookkeeping flow for one glucose. Glycolysi',
+  '597206:29 <table class="mt-responsive-table" tabindex="0"><caption>Effects of test compounds on mito',
+  '597209:228 <img class="fig-w780" alt="Fatty acid activation, part 1. A fatty acid, R-C(=O)-O minus, r',
+  '597212:50 <table class="mt-responsive-table" tabindex="0"><caption>Glycogen and fat stores in a typi',
+  '597213:193 <img class="dd-tall dd-h64 fig-w780" alt="Making the ketone bodies, drawn with structures;',
+  '597214:145 <img class="dd-tall fig-w780" alt="How the body switches between building fat and burning ',
+  '597216:147 <table class="mt-responsive-table" tabindex="0"><caption>Steps of the urea cycle</caption>',
+  '597271:184 <table class="mt-responsive-table" tabindex="0"><caption>Source of each adapted section</c'
+]

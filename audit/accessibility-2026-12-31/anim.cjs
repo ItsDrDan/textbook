@@ -1,0 +1,15 @@
+const {disk,chromium,ax,urls,L,pool}=require('./lib.cjs');(async()=>{const b=await chromium.launch();const A=urls.filter(u=>/anim\.html/.test(u)).filter((u,i)=>i%3==+process.argv[2]);const bad=[];let steps=0,scans=0,key=0,still=0,pause=0,over=0;
+await pool(3,A,async u=>{for(const w of [700,320]){const c=await b.newContext({viewport:{width:w,height:620},reducedMotion:'reduce'});await disk(c);const p=await c.newPage();const er=[];p.on('pageerror',e=>er.push(e.message));await p.goto(L(u));await p.waitForTimeout(250);
+ const st=await p.evaluate(()=>document.body.className.includes('steps'));const chk=async t=>{const v=await ax(p);scans++;v.forEach(x=>bad.push(u.split('?')[1]+' w'+w+' '+t+' '+x));const o=await p.evaluate(()=>document.documentElement.scrollWidth-innerWidth);if(o>1){over++;bad.push(u.split('?')[1]+' w'+w+' wide '+o)}const al=await p.evaluate(()=>document.querySelector('#c').getAttribute('aria-label')||'');if(al.length<25)bad.push(u+' short label '+al)};
+ if(st){const nv=Math.max(1,await p.locator('#vars button').count());
+  for(let v=0;v<nv;v++){if(await p.locator('#vars button').count())await p.locator('#vars button').nth(v).click();const n=+(await p.textContent('#count')).match(/of (\d+)/)[1];
+   for(let s=0;s<n;s++){if(w==700)steps++;await chk('v'+v+' s'+(s+1));const q=await p.locator('#ask button').count();if(q){await p.locator('#ask button').first().click();if(!(await p.textContent('#say')).trim())bad.push(u+' no feedback');await chk('v'+v+' s'+(s+1)+' answered')}
+    const f0=await p.evaluate(()=>ddAnim.state().f);if(f0!==1)bad.push(u+' moves with reduced motion');if(s<n-1)await p.locator('#next').click()}}
+  still++;
+  if(w==700){ // keyboard only
+   await p.goto(L(u));await p.waitForTimeout(150);let hit=false;for(let k=0;k<12&&!hit;k++){await p.keyboard.press('Tab');hit=await p.evaluate(()=>document.activeElement.id==='next')}const ring=await p.evaluate(()=>getComputedStyle(document.activeElement).outlineStyle+getComputedStyle(document.activeElement).outlineWidth);await p.keyboard.press('Enter');const ok=(await p.textContent('#count')).startsWith('Step 2');if(hit&&ok&&/solid3px/.test(ring))key++;else bad.push(u+' keyboard '+hit+ok+ring);
+   let out=false;for(let k=0;k<12&&!out;k++){await p.keyboard.press('Tab');out=await p.evaluate(()=>document.activeElement===document.body)}if(!out)bad.push(u+' focus did not leave')}
+ }else{await chk('paused');const s=await p.evaluate(()=>ddAnim.state().playing);if(s)bad.push(u+' plays under reduced motion');else still++;
+  if(w==700){await p.keyboard.press('Tab');await p.keyboard.press('Enter');const pl=await p.evaluate(()=>ddAnim.state().playing);await chk('playing');await p.keyboard.press('Enter');const pa=await p.evaluate(()=>!ddAnim.state().playing);if(pl&&pa)pause++;else bad.push(u+' pause '+pl+pa)}}
+ er.forEach(e=>bad.push(u+' error '+e));await c.close()}});
+await b.close();console.log('ANIM frames',A.length,'steps',steps,'scans',scans,'keyboard ok',key,'pause ok',pause,'reduced ok',still,'problems',bad.length);console.log([...new Set(bad)].slice(0,25).join('\n'))})()
